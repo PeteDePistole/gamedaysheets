@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T21:44:00+02:00",
+  "updated": "2026-12-16T00:33:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -596,7 +596,7 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Arnold Ebiketie"
+   "bk": "Mason Reiger"
   },
   {
    "u": "def",
@@ -653,24 +653,20 @@
   },
   {
    "u": "def",
-   "n": 52,
-   "name": "Jonathan Greenard",
-   "short": "Greenard",
+   "n": 17,
+   "name": "Arnold Ebiketie",
+   "short": "Ebiketie",
    "pos": "OLB",
    "role": "Ulkolinebacker / edge",
-   "age": 29,
+   "age": 27,
    "ht": "6'3",
-   "wt": 263,
-   "exp": 7,
-   "col": "Florida",
+   "wt": 256,
+   "exp": 5,
+   "col": "Penn State",
    "st": [
     [
-     "12",
+     "35",
      "Taklaukset"
-    ],
-    [
-     "2,0",
-     "Säkit"
     ]
    ],
    "x": 80,
@@ -1068,23 +1064,18 @@
    },
    {
     "u": "def",
-    "n": 17,
-    "name": "Arnold Ebiketie",
-    "short": "Ebiketie",
+    "n": 43,
+    "name": "Mason Reiger",
+    "short": "Reiger",
     "pos": "OLB",
     "role": "Ulkolinebacker / edge",
-    "age": 27,
-    "ht": "6'3",
-    "wt": 256,
-    "exp": 5,
-    "col": "Penn State",
-    "st": [
-     [
-      "35",
-      "Taklaukset"
-     ]
-    ],
-    "desc": "OLB · 35 taklausta"
+    "age": 24,
+    "ht": "6'4",
+    "wt": 251,
+    "exp": 0,
+    "col": "Wisconsin",
+    "st": [],
+    "desc": "OLB"
    },
    {
     "u": "def",
@@ -1139,7 +1130,7 @@
       "Taklaukset"
      ]
     ],
-    "inj": "Epävarma",
+    "inj": "Loukkaantuneiden lista (IR)",
     "desc": "OLB · 27 taklausta"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T21:44:00+02:00",
+  "updated": "2026-12-16T00:33:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -338,7 +338,7 @@
    "inj": "Epävarma",
    "x": 30,
    "y": 48,
-   "bk": "Trent Brown"
+   "bk": "Nate Thomas"
   },
   {
    "u": "off",
@@ -946,6 +946,21 @@
    },
    {
     "u": "off",
+    "n": 78,
+    "name": "Nate Thomas",
+    "short": "Thomas",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 330,
+    "exp": 3,
+    "col": "Louisiana",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
     "n": 64,
     "name": "Febechi Nwaiwu",
     "short": "Nwaiwu",
@@ -1003,35 +1018,6 @@
     "col": "Auburn",
     "st": [],
     "desc": "RT"
-   },
-   {
-    "u": "off",
-    "n": 14,
-    "name": "Kayshon Boutte",
-    "short": "Boutte",
-    "pos": "WR",
-    "role": "Laitahyökkääjä",
-    "age": 24,
-    "ht": "6'0",
-    "wt": 197,
-    "exp": 4,
-    "col": "LSU",
-    "st": [
-     [
-      "359",
-      "Vastaanottojaardit"
-     ],
-     [
-      "21",
-      "Kiinniotot"
-     ],
-     [
-      "3",
-      "Vastaanotto-TD"
-     ]
-    ],
-    "inj": "Epävarma",
-    "desc": "WR · 359 vastaanottojaardia"
    }
   ],
   "def": [
