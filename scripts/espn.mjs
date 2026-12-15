@@ -392,7 +392,7 @@ export async function buildAll({ only, skip = [], concurrency = 4, log = () => {
   ctx.season = (sb0.season && sb0.season.year) || now.getFullYear();
 
   const index = { updated: ctx.updated, season: ctx.season, teams: [], round };
-  const out = {};
+  const out = {}, errors = [];
   const queue = teams.slice();
   const work = async () => {
     for (let t; (t = queue.shift());) {
@@ -406,7 +406,8 @@ export async function buildAll({ only, skip = [], concurrency = 4, log = () => {
         curated: skip.includes(abbr) || undefined });
       if (skip.includes(abbr) || (only && !only.includes(abbr))) continue;
       log(`${abbr}…`);
-      out[abbr] = await buildTeam(t, ctx);
+      try { out[abbr] = await buildTeam(t, ctx); }
+      catch (e) { errors.push(`${abbr}: ${e && e.stack ? e.stack.split("\n").slice(0, 3).join(" | ") : e}`); }
     }
   };
   await Promise.all(Array.from({ length: concurrency }, work));
@@ -424,7 +425,7 @@ export async function buildAll({ only, skip = [], concurrency = 4, log = () => {
       pv.next.when + ".",
     ];
   }
-  return { index, teams: out };
+  return { index, teams: out, errors };
 }
 
 function standFi(s) {
