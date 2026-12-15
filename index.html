@@ -1,0 +1,640 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Bills Gameday Sheet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: broadcast-style header → interactive top-down field with player card beside it → season strip, leaders and trivia below.
+   All content comes from bills-data.json; this file only holds design and rendering. */
+:root{
+  --bg:#F2F4F9; --surface:#FFFFFF; --line:#DDE2EE; --ink:#0D1730; --muted:#5B6683;
+  --blue:#00338D; --red:#C60C30; --amber:#C98A00; --win:#1F7A4C;
+  --turf:#2F6B43; --turf2:#2A623D; --chalk:rgba(255,255,255,.82);
+  --token-off:#00338D;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:14px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A1020; --surface:#121A2E; --line:#22304D; --ink:#E9EEF9; --muted:#97A3C0;
+  --blue:#4F7FE0; --red:#EE4B66; --amber:#E7AE2C; --win:#3FBF7F;
+  --turf:#1F4A2E; --turf2:#1B4229; --chalk:rgba(255,255,255,.7);
+  --token-off:#1F4FB8; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A1020; --surface:#121A2E; --line:#22304D; --ink:#E9EEF9; --muted:#97A3C0;
+  --blue:#4F7FE0; --red:#EE4B66; --amber:#E7AE2C; --win:#3FBF7F;
+  --turf:#1F4A2E; --turf2:#1B4229; --chalk:rgba(255,255,255,.7);
+  --token-off:#1F4FB8; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:.01em}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+
+header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;border-bottom:3px solid var(--blue);padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:14px}
+.crest{width:52px;height:52px;flex:none;position:relative;border:0;padding:0;border-radius:12px;background:var(--blue);display:grid;place-items:center;color:#fff;font:800 24px/1 var(--display);box-shadow:inset 0 -5px 0 var(--red);cursor:pointer;transition:transform .15s}
+.crest:hover{transform:scale(1.05)}
+.crest:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.crest .rf{position:absolute;right:-7px;bottom:-7px;width:22px;height:22px;border-radius:50%;background:var(--surface);border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center}
+.crest .rf svg{width:12px;height:12px;display:block}
+.crest[aria-busy="true"] .rf svg{animation:spin 1.1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.crest{transition:none}.crest[aria-busy="true"] .rf svg{animation:none}}
+.upd .rs{color:var(--muted)}
+.upd .rs.ok{color:var(--win);font-weight:600}
+.upd .rs.err{color:var(--red);font-weight:600}
+.brand h1{font-size:clamp(30px,5vw,44px);font-weight:800;line-height:1;text-transform:uppercase}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.record{display:flex;gap:22px;align-items:flex-end}
+.record div{display:flex;flex-direction:column}
+.record b{font-family:var(--display);font-size:34px;line-height:1;font-weight:700}
+.record b.wl{color:var(--blue)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;font-size:13px}
+.next strong{font-family:var(--display);font-size:20px;display:block;line-height:1.1}
+
+.upd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:12.5px;color:var(--muted);margin-top:-14px}
+.upd .dotlive{width:8px;height:8px;border-radius:50%;background:var(--win);display:inline-block;margin-right:6px}
+.upd details{min-width:0}
+.upd summary{cursor:pointer;color:var(--blue);font-weight:600}
+.upd ul{margin:6px 0 0;padding-left:18px;color:var(--ink)}
+
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{font:600 13px var(--body);letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.tab:focus-visible,.p:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start;margin-top:12px}
+@media (max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}}
+/* Height is set by render(): the field is cropped to the players, and one stripe is 10 data units. */
+.field{position:relative;width:100%;height:240px;max-width:100%;border-radius:var(--r);overflow:hidden;
+  background:repeating-linear-gradient(180deg,var(--turf) 0 var(--stripe,40px),var(--turf2) var(--stripe,40px) calc(var(--stripe,40px)*2))}
+.dir.bot{top:auto;bottom:10px}
+.field svg.lines{position:absolute;inset:0;width:100%;height:100%}
+.los{position:absolute;background:#5BA3FF;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.ltg{position:absolute;background:#F5C518;opacity:.9}
+.flabel{position:absolute;left:10px;font:700 10px var(--body);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);background:rgba(0,0,0,.25);padding:2px 6px;border-radius:4px}
+.dir{position:absolute;right:10px;top:10px;font:700 10px var(--body);letter-spacing:.12em;color:#fff;text-transform:uppercase;background:rgba(0,0,0,.25);padding:3px 7px;border-radius:4px}
+
+/* Player medallion: the name curves along the top rim and the position along the bottom rim,
+   like the engraving on a coin. Each label stays inside its own circle, so labels can never collide. */
+.p{position:absolute;transform:translate(-50%,-50%);width:var(--ring,60px);height:var(--ring,60px);background:none;border:0;padding:0;cursor:pointer;border-radius:50%;transition:transform .15s;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.p svg{width:100%;height:100%;display:block;overflow:visible}
+.p .disc{fill:rgba(6,12,26,.68)}
+.p .halo{fill:none;stroke:#F5C518;stroke-width:4;opacity:0}
+.p .dot{fill:var(--tok);stroke:#fff;stroke-width:3}
+.p .no{fill:var(--tokfg);font:800 31px var(--display);text-anchor:middle;dominant-baseline:central}
+.p .nm{fill:#fff;font:700 17px var(--display);letter-spacing:1.2px}
+.p .ps{fill:#F5C518;font:700 12.5px var(--body);letter-spacing:1.5px}
+.p .inj circle{fill:#E7AE2C;stroke:#fff;stroke-width:2}
+.p .inj text{fill:#111;font:800 12px var(--body);text-anchor:middle;dominant-baseline:central}
+.p.off{--tok:var(--token-off);--tokfg:#fff}
+.p.def{--tok:#fff;--tokfg:#0D1730}
+.p.st{--tok:#C60C30;--tokfg:#fff}
+.p:hover,.p.active{transform:translate(-50%,-50%) scale(1.08);z-index:3}
+.p.active .halo{opacity:1}
+@media (prefers-reduced-motion:reduce){.p{transition:none}}
+
+/* Every player's card has the same height: sizeCard() measures all cards and sets the tallest one's
+   height; shorter cards keep the college/backup line at the bottom. */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);display:flex;flex-direction:column}
+.card .card-body{flex:1;min-height:0;overflow:auto}
+.card .meta{margin-top:auto}
+.card-head{display:flex;gap:14px;align-items:center;padding:16px 18px;color:#fff;position:relative}
+.card-head .big{font:800 54px/0.9 var(--display);min-width:62px;text-align:center}
+.card-head h3{font-size:26px;line-height:1.05;font-weight:700}
+.card-head .role{font-size:12px;opacity:.85;letter-spacing:.05em;text-transform:uppercase;font-weight:600}
+.card-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--red)}
+.card-body{padding:16px 18px;display:flex;flex-direction:column;gap:14px}
+.bio{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bio div{display:flex;flex-direction:column}
+.bio b{font:700 18px/1.1 var(--display)}
+.bio small{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stats div{background:var(--surface);padding:8px 10px;display:flex;flex-direction:column}
+.stats b{font:700 22px/1.05 var(--display);font-variant-numeric:tabular-nums}
+.stats small{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.note{font-size:13.5px;margin:0}
+.note::before{content:"Tiesitkö? ";font-weight:700;color:var(--red)}
+.meta{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--amber) 18%,transparent);color:var(--ink);border:1px solid color-mix(in srgb,var(--amber) 50%,transparent);width:max-content;max-width:100%}
+.career{display:flex;flex-direction:column;gap:6px}
+.career h4{margin:0;font:600 10.5px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between}
+.career ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.career li{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 10px;font-size:13px;border-top:1px solid var(--line)}
+.career li:first-child{border-top:0}
+.career .ab{font:700 14px/1 var(--display);letter-spacing:.03em;color:var(--muted)}
+.career .tm{min-width:0}
+.career .tm small{display:block;color:var(--muted);font-size:11px}
+.career .yr{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.career .yr b{font:700 16px/1 var(--display);margin-left:6px}
+.career li.cur{background:color-mix(in srgb,var(--blue) 9%,transparent)}
+.career li.cur .ab{color:var(--blue)}
+.career .how{font-size:12.5px;color:var(--muted)}
+.career .how strong{color:var(--ink);font-weight:600}
+.hint{font-size:12.5px;color:var(--muted);margin:8px 2px 0}
+.bench{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.bench .b{font:600 12px var(--body);border:1px dashed var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:6px 10px;text-align:left;margin:0}
+.bench .b .d{color:var(--muted)}
+.bench button.b{cursor:pointer;border-style:solid;transition:border-color .15s,background-color .15s}
+.bench button.b:hover{border-color:var(--muted)}
+.bench button.b:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.bench button.b.active{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 14%,var(--surface))}
+.bench b{font-family:var(--display);font-size:15px;margin-right:4px;color:var(--blue)}
+
+section h2{font-size:28px;font-weight:700;text-transform:uppercase;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+section h2 .eyebrow{font-family:var(--body)}
+/* One row for the whole season: columns share the width equally and never drop below 50 px;
+   on a phone the row scrolls sideways inside its own box instead of wrapping. */
+.games{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(50px,1fr);gap:4px;margin-top:12px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+.g{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 2px 5px;text-align:center;display:flex;flex-direction:column;gap:2px;min-width:0;white-space:nowrap}
+.g .wk{font-size:9.5px;color:var(--muted);letter-spacing:.04em}
+.g .opp{font:700 15px/1 var(--display)}
+.g .sc{font-size:10.5px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.g .bar{height:28px;display:flex;align-items:flex-end;justify-content:center;margin-top:4px}
+.g .bar i{display:block;width:56%;border-radius:3px 3px 0 0}
+.g .res small{font:700 9.5px var(--body);margin-left:2px;letter-spacing:.02em}
+.g.nx .res{font-size:11px}
+.g.W .res{color:var(--win)} .g.L .res{color:var(--red)} .g.T .res{color:var(--muted)}
+.g .res{font:800 13px var(--display)}
+.g.bye,.g.nx{background:transparent;border-style:dashed}
+.g.nx{border-color:var(--blue)}
+.g.fut{background:transparent;border-style:dashed}
+.g.fut .sc{color:var(--muted)}
+.gd.fut{border-top-color:var(--muted)}
+.gd.fut .score{color:var(--muted)}
+/* Cards with a recap or preview are buttons; the open one is tinted and its text opens in .gd below the row. */
+button.g{font:inherit;color:inherit;width:100%;margin:0;cursor:pointer;transition:border-color .15s,background-color .15s}
+button.g:hover{border-color:var(--muted)}
+button.g:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+button.g[aria-expanded="true"]{border:1px solid var(--blue);background:color-mix(in srgb,var(--blue) 14%,var(--surface))}
+.gd{margin-top:10px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:var(--r);padding:14px 18px 18px;position:relative}
+.gd.W{border-top-color:var(--win)} .gd.L{border-top-color:var(--red)} .gd.T{border-top-color:var(--muted)}
+.gd .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding-right:40px}
+.gd .score{font:700 30px/1 var(--display);font-variant-numeric:tabular-nums}
+.gd .score .r{margin-right:8px}
+.gd.W .score .r{color:var(--win)} .gd.L .score .r{color:var(--red)} .gd.nx .score{color:var(--blue)}
+.gd .vs{font-size:13px;color:var(--muted)}
+.gd h3{font-size:22px;line-height:1.15;margin:8px 0 6px}
+.gd p{margin:0 0 8px;max-width:75ch;font-size:14.5px;line-height:1.6}
+.gd p:last-child{margin-bottom:0}
+.gd .when{font-size:13px;color:var(--muted);margin:0 0 8px}
+.gd .x{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font:400 20px/1 var(--body);display:grid;place-items:center}
+.gd .x:hover{color:var(--ink);border-color:var(--muted)}
+.gd .x:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:14px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;min-width:0}
+.panel h3{font-size:18px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px}
+.lead{display:grid;grid-template-columns:110px minmax(0,1fr) 56px;align-items:center;gap:10px;font-size:13px;padding:4px 0}
+.lead .track{height:10px;border-radius:5px;background:color-mix(in srgb,var(--blue) 10%,transparent);overflow:hidden}
+.lead .track i{display:block;height:100%;background:var(--blue);border-radius:5px}
+.lead b{font-family:var(--display);font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.kpi b{font:700 30px/1 var(--display);display:block;font-variant-numeric:tabular-nums}
+.kpi small{color:var(--muted);font-size:12px}
+
+.trivia{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.trivia li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.trivia b{font:800 30px/1 var(--display);color:var(--blue)}
+.trivia span{font-size:13.5px}
+footer{font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.loading{padding:40px 0;text-align:center;color:var(--muted)}
+</style>
+
+<div class="wrap" id="app">
+  <p class="loading" id="loading">Ladataan joukkueen tietoja…</p>
+</div>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cm = h => { const [f,i] = String(h).split("'").map(Number); return Math.round((f*12+(i||0))*2.54); };
+const kg = lb => Math.round(lb*0.4536);
+const fmtDate = iso => { try { return new Date(iso).toLocaleString("fi-FI",{day:"numeric",month:"numeric",year:"numeric",hour:"2-digit",minute:"2-digit"}); } catch(e){ return iso; } };
+
+const TEAMS = {ARI:"Arizona Cardinals",ATL:"Atlanta Falcons",BAL:"Baltimore Ravens",BUF:"Buffalo Bills",CAR:"Carolina Panthers",CHI:"Chicago Bears",
+  CIN:"Cincinnati Bengals",CLE:"Cleveland Browns",DAL:"Dallas Cowboys",DEN:"Denver Broncos",DET:"Detroit Lions",GB:"Green Bay Packers",
+  HOU:"Houston Texans",IND:"Indianapolis Colts",JAX:"Jacksonville Jaguars",KC:"Kansas City Chiefs",LV:"Las Vegas Raiders",LAC:"Los Angeles Chargers",
+  LAR:"Los Angeles Rams",MIA:"Miami Dolphins",MIN:"Minnesota Vikings",NE:"New England Patriots",NO:"New Orleans Saints",NYG:"New York Giants",
+  NYJ:"New York Jets",PHI:"Philadelphia Eagles",PIT:"Pittsburgh Steelers",SF:"San Francisco 49ers",SEA:"Seattle Seahawks",TB:"Tampa Bay Buccaneers",
+  TEN:"Tennessee Titans",WAS:"Washington Commanders"};
+
+function careerHtml(p){
+  const c = p.career || []; if(!c.length) return "";
+  const total = c.reduce((s,r)=>s+(+r.n||0),0);
+  const only = c.length===1 && c[0].t===D.team.abbr;
+  let items = c.map((r,i)=>({...r, cur: r.t===D.team.abbr && i===c.length-1}));
+  // A long path with several practice-squad or camp-only stops (0 seasons) shows them as one row,
+  // so a single journeyman doesn't make every player's card taller.
+  const zero = items.filter(r=>!(+r.n) && !r.cur);
+  if(items.length > 4 && zero.length > 1){
+    const yrs = zero.flatMap(r=>String(r.y).match(/\d{4}/g)||[]).map(Number);
+    const lo = Math.min(...yrs), hi = Math.max(...yrs), at = items.indexOf(zero[0]);
+    items = items.filter(r=>!zero.includes(r));
+    items.splice(at, 0, {grp:true, t:"–", y: yrs.length ? (lo===hi ? String(lo) : lo+"–"+hi) : "",
+      x: zero.map(r=>`${r.t} ${r.y}`).join(", ")});
+  }
+  const rows = items.map(r=>{
+    const cnt = +r.n ? `<b>${+r.n}</b> ${+r.n===1?"kausi":"kautta"}` : "";
+    return `<li class="${r.cur?"cur":""}"><span class="ab">${esc(r.t)}</span>
+      <span class="tm">${r.grp ? "Harjoitusryhmät ja leirit" : esc(TEAMS[r.t]||r.t)}${r.x?`<small>${esc(r.x)}</small>`:""}</span>
+      <span class="yr">${esc(r.y)}${cnt?" ·":""}${cnt}</span></li>`;
+  }).join("");
+  return `<div class="career"><h4><span>NFL-ura${only?" · vain Bills":""}</span><span>${total} ${total===1?"kausi":"kautta"}</span></h4>
+    <ol>${rows}</ol>${p.joined?`<div class="how">Tuli Billsiin: <strong>${esc(p.joined)}</strong></div>`:""}</div>`;
+}
+
+let D, unit = "off", sel = null;
+
+function shell(){
+  const t = D.team, nx = D.next, m = D.meta || {};
+  document.getElementById("app").innerHTML = `
+  <header class="top">
+    <div class="brand">
+      <button type="button" class="crest" id="refresh" title="Päivitä tiedot" aria-label="Päivitä tiedot" aria-busy="${busy}">${esc(t.abbr)}<span class="rf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></span></button>
+      <div><h1>${esc(t.name)}</h1><p>${esc(t.division)} · Päävalmentaja ${esc(t.coach)} · Kausi ${esc(t.season)}</p></div>
+    </div>
+    <div class="record">
+      <div><span class="eyebrow">Tilanne</span><b class="wl num">${esc(t.record)}</b></div>
+      <div><span class="eyebrow">Pisteet / ott.</span><b class="num">${esc(t.ppg)}</b></div>
+      <div><span class="eyebrow">Päästetty</span><b class="num">${esc(t.papg)}</b></div>
+    </div>
+    ${nx ? `<div class="next"><span class="eyebrow">Seuraava · Viikko ${esc(nx.week)}</span><strong>${esc(nx.title)}</strong>${esc(nx.when)}</div>` : ""}
+  </header>
+  <div class="upd">
+    <span><span class="dotlive"></span>Päivitetty ${esc(fmtDate(m.updated))} · ${esc(m.status)}</span>
+    <span class="rs ${RS.cls}" id="rs" role="status">${esc(RS.text)}</span>
+    ${m.changes && m.changes.length ? `<details><summary>Mitä muuttui (${m.changes.length})</summary><ul>${m.changes.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></details>` : ""}
+  </div>
+
+  <div>
+    <div class="tabs" role="tablist" aria-label="Kokoonpano">
+      <button class="tab" role="tab" id="tab-off" data-unit="off" aria-selected="true">Hyökkäys</button>
+      <button class="tab" role="tab" id="tab-def" data-unit="def" aria-selected="false">Puolustus</button>
+      <button class="tab" role="tab" id="tab-st" data-unit="st" aria-selected="false">Erikoisjoukkueet</button>
+    </div>
+    <div class="stage">
+      <div style="min-width:0">
+        <div class="field" id="field" aria-label="Kenttä"></div>
+        
+        <div class="bench" id="bench"></div>
+      </div>
+      <aside class="card" id="card" aria-live="polite"></aside>
+    </div>
+  </div>
+
+  <section>
+    <h2>Kausi ${esc(t.season)}</h2>
+    <div class="games" id="games"></div>
+    <div class="gd" id="gd" role="region" aria-label="Otteluraportti" hidden></div>
+  </section>
+
+  <section>
+    <h2>Tilastojohtajat</h2>
+    <div class="grid2">
+      <div class="panel"><h3>Vastaanottojaardit</h3><div id="rec"></div></div>
+      <div class="panel"><h3>Juoksujaardit</h3><div id="rush"></div></div>
+      <div class="panel"><h3>Joukkue</h3><div class="kpis">${(D.kpis||[]).map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Knoppitietoa</h2>
+    <ul class="trivia">${(D.trivia||[]).map(([b,s])=>`<li><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
+  </section>
+
+  <footer>Tiedot: ${esc(D.sources)} Pituus ja paino muunnettu metrisiksi.</footer>`;
+
+  document.querySelectorAll(".tab").forEach(tb=>tb.addEventListener("click",()=>{
+    document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected", x===tb));
+    unit = tb.dataset.unit; sel = null; render();
+    try{ localStorage.setItem("bills-tab",unit) }catch(e){}
+  }));
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected", x.dataset.unit===unit));
+  document.getElementById("refresh").addEventListener("click", refresh);
+  games(); leaders();
+}
+
+// Field geometry. The field is never turned sideways: offense always attacks up the screen.
+// Medallions scale with the field width (linemen stand 10 % apart, so 9 % never overlaps); below
+// 48 px the curved name and position would be unreadable, so they switch to compact mode (a bigger
+// number only; the name is in aria-label and on the player card).
+// The field is cropped to the players: one data unit of y is S px, so 16 units (the tightest gap
+// between medallions in the same column) still clears a medallion, and only the room the lines,
+// the label and the medallions need is drawn above and below them.
+let RING = 60, COMPACT = false, FW = 0;
+function orient(){
+  const f = document.getElementById("field");
+  const w = f.clientWidth || f.parentElement.clientWidth || 800;
+  RING = Math.min(64, w*0.09);
+  f.style.setProperty("--ring", RING.toFixed(1)+"px");
+  const compact = RING < 48, changed = compact !== COMPACT || Math.abs(w - FW) > 1;
+  COMPACT = compact; FW = w; return changed;
+}
+
+function lines(W, H, S){
+  const ln = (x1,y1,x2,y2,sw) => `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="var(--chalk)" stroke-width="${sw}"/>`;
+  let s = `<svg class="lines" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">`;
+  for(let y=S*5; y<H; y+=S*10) s += ln(0,y,W,y,1.4);
+  for(let y=S; y<H; y+=S*2) s += ln(W*.38,y,W*.392,y,1) + ln(W*.608,y,W*.62,y,1);
+  return s + "</svg>";
+}
+
+function token(p, top){
+  const id = unit+"-"+(+p.n), name = String(p.short || p.name).toUpperCase();
+  const fit = name.length > 9 ? ' textLength="104" lengthAdjust="spacingAndGlyphs"' : "";
+  return `<button class="p ${unit}" style="left:${+p.x}%;top:${top.toFixed(1)}px" data-n="${+p.n}" aria-label="${esc(p.pos)} ${esc(p.name)}, numero ${+p.n}${p.inj?", "+esc(p.inj):""}">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs><path id="t-${id}" d="M15,50 A35,35 0 0 1 85,50"/><path id="b-${id}" d="M6,50 A44,44 0 0 0 94,50"/></defs>
+      <circle class="halo" cx="50" cy="50" r="50"/>
+      <circle class="disc" cx="50" cy="50" r="48"/>
+      <circle class="dot" cx="50" cy="50" r="${COMPACT?40:26}"/>
+      <text class="no" x="50" y="51"${COMPACT?' style="font-size:46px"':""}>${+p.n}</text>
+      ${COMPACT ? "" : `<text class="nm"><textPath href="#t-${id}" xlink:href="#t-${id}" startOffset="50%" text-anchor="middle"${fit}>${esc(name)}</textPath></text>
+      <text class="ps"><textPath href="#b-${id}" xlink:href="#b-${id}" startOffset="50%" text-anchor="middle">${esc(p.pos)}</textPath></text>`}
+      ${p.inj ? '<g class="inj"><circle cx="85" cy="76" r="9"/><text x="85" y="77">!</text></g>' : ""}
+    </svg></button>`;
+}
+
+// Vertical layout of one unit at field width W, in px from the front medallion's centre
+// (negative = towards the opponent). The line of scrimmage sits just in front of the closest
+// medallion, the 1st & 10 line 12 units beyond it, and the returner waits beyond the line, drawn
+// close so the field stays compact. `top` is the room above them, including the direction label
+// (special teams keep their label at the bottom); H is the height this unit needs on its own.
+function layout(u, W){
+  const R = RING, S = W*0.0062, st = u==="st";
+  const own = D.players.filter(p=>p.u===u && p.pos!=="KR/PR"); if(!own.length) return null;
+  const ys = own.map(p=>+p.y), front = Math.min(...ys), back = Math.max(...ys);
+  const los = -(R*0.54 + 6), ltg = los - 12*S, kr = los - Math.max(14*S, R*1.2);
+  const top = (st ? 10 : 32) - (u==="off" ? ltg : st ? kr - R/2 : los);
+  return {S, st, front, los, ltg, kr, top, H: top + (back-front)*S + R/2 + (st ? 40 : 12)};
+}
+
+function render(){
+  orient();
+  const field = document.getElementById("field"), W = FW, L = layout(unit, W);
+  if(!L) return;
+  const all = D.players.filter(p=>p.u===unit), {S, st, front, los, ltg, kr} = L;
+  // One height for all three units (the tallest one's), so the field keeps its size between tabs;
+  // a shorter formation is centred in it.
+  const H = Math.round(Math.max(...["off","def","st"].map(u=>(layout(u, W)||{H:0}).H)));
+  const off = L.top + (H - L.H)/2;
+  field.style.height = H + "px";
+  field.style.setProperty("--stripe", (S*10).toFixed(2) + "px");
+  const bar = (y, cls) => `<div class="${cls}" style="top:${(off+y).toFixed(1)}px;left:0;right:0;height:3px"></div>`;
+  let h = lines(W, H, S) + bar(los,"los");
+  if(unit==="off") h += bar(ltg,"ltg");
+  const dir = unit==="off" ? "Hyökkäyssuunta ↑" : unit==="def" ? "Vastustaja hyökkää ↓" : "Kenttämaaliyksikkö + palauttaja";
+  h += `<span class="dir${st?" bot":""}">${dir}</span>`;
+  all.forEach(p=>{ h += token(p, off + (p.pos==="KR/PR" ? kr : (+p.y-front)*S)); });
+  field.innerHTML = h;
+  field.querySelectorAll(".p").forEach(b=>{
+    const go = ()=>show(+b.dataset.n);
+    b.addEventListener("mouseenter",go); b.addEventListener("focus",go); b.addEventListener("click",go);
+  });
+  // Bench: a player with full details is a button that opens the same player card.
+  document.getElementById("bench").innerHTML = benchOf(unit).map(b=>{
+    const inner = `<b>${+b.n}</b>${esc(b.name)}${b.desc?` <span class="d">· ${esc(b.desc)}</span>`:""}`;
+    return (b.pos || b.age || b.st) ? `<button type="button" class="b" data-bn="${+b.n}" title="Avaa pelaajakortti">${inner}</button>` : `<span class="b">${inner}</span>`;
+  }).join("");
+  document.querySelectorAll("#bench button.b").forEach(b=>b.addEventListener("click",()=>show(+b.dataset.bn, true)));
+  const onBench = typeof sel==="string" && benchOf(unit).some(b=>"b"+b.n===sel);
+  if(onBench) show(+sel.slice(1), true);
+  else if(all.length) show(all.some(p=>p.n===sel) ? sel : all[0].n);
+  sizeCard();
+}
+
+// Bench entries: full player objects, or the older [number, name, description] triple.
+const benchOf = u => ((D.bench||{})[u]||[]).map(b => Array.isArray(b) ? {n:+b[0], name:b[1], desc:b[2]} : {...b, n:+b.n});
+
+function show(n, bench){
+  const p = bench ? benchOf(unit).find(b=>b.n===n) : D.players.find(q=>q.n===n && q.u===unit); if(!p) return;
+  sel = bench ? "b"+n : n;
+  document.querySelectorAll("#field .p").forEach(b=>b.classList.toggle("active", !bench && +b.dataset.n===n));
+  document.querySelectorAll("#bench button.b").forEach(b=>b.classList.toggle("active", !!bench && +b.dataset.bn===n));
+  document.getElementById("card").innerHTML = cardHtml(p, bench, unit);
+}
+
+// Measure every starter's and bench player's card at the card's current width and give the card
+// the tallest height. Re-measured when the width, the data or the loaded fonts change.
+let CARD_KEY = "", FONTS_OK = 0;
+function sizeCard(){
+  const card = document.getElementById("card"); if(!card || !D) return;
+  const w = card.getBoundingClientRect().width; if(!w) return;
+  const key = Math.round(w) + "|" + ((D.meta||{}).updated||"") + "|" + FONTS_OK;
+  if(key===CARD_KEY) return; CARD_KEY = key;
+  const probe = document.createElement("aside");
+  probe.className = "card"; probe.setAttribute("aria-hidden","true");
+  probe.style.cssText = `position:absolute;left:-10000px;top:0;visibility:hidden;width:${w}px;height:auto`;
+  document.body.appendChild(probe);
+  let max = 0;
+  for(const u of ["off","def","st"]){
+    D.players.filter(q=>q.u===u).forEach(p=>{ probe.innerHTML = cardHtml(p, false, u); max = Math.max(max, probe.offsetHeight); });
+    benchOf(u).filter(b=>b.pos||b.age||b.st).forEach(b=>{ probe.innerHTML = cardHtml(b, true, u); max = Math.max(max, probe.offsetHeight); });
+  }
+  probe.remove();
+  if(max) card.style.height = Math.ceil(max) + "px";
+}
+try{ document.fonts.ready.then(()=>{ FONTS_OK = 1; sizeCard(); }); }catch(e){}
+
+function cardHtml(p, bench, u){
+  const headBg = u==="def" ? "#0D1730" : u==="st" ? "#C60C30" : "#00338D";
+  const role = [bench ? "Varapelaaja" : "", p.pos, p.role].filter(Boolean).map(esc).join(" · ");
+  return `
+    <div class="card-head" style="background:${headBg}">
+      <div class="big">${+p.n}</div>
+      <div><div class="role">${role}</div><h3>${esc(p.name)}</h3></div>
+    </div>
+    <div class="card-body">
+      ${p.inj?`<span class="chip">● ${esc(p.inj)}</span>`:""}
+      ${p.age!=null ? `<div class="bio">
+        <div><b>${esc(p.age)}</b><small>Ikä</small></div>
+        <div><b>${p.ht?cm(p.ht):"–"}</b><small>cm</small></div>
+        <div><b>${p.wt?kg(p.wt):"–"}</b><small>kg</small></div>
+        <div><b>${p.exp===0?"R":esc(p.exp)}</b><small>${p.exp===0?"Tulokas":"Kautta"}</small></div>
+      </div>` : ""}
+      ${(p.st||[]).length ? `<div class="stats" style="grid-template-columns:repeat(${p.st.length===4?2:3},minmax(0,1fr))">${p.st.map(([v,l])=>`<div><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div>` : ""}
+      ${careerHtml(p)}
+      ${p.note?`<p class="note">${esc(p.note)}</p>`:(bench && p.desc?`<p class="note">${esc(p.desc)}</p>`:"")}
+      ${p.col || (!bench && p.bk && p.bk!=="–") ? `<div class="meta">${p.col?`<span>Yliopisto: <strong>${esc(p.col)}</strong></span>`:""}${!bench && p.bk && p.bk!=="–"?`<span>Varalla: <strong>${esc(p.bk)}</strong></span>`:""}</div>` : ""}
+    </div>`;
+}
+
+// Season strip: the whole known schedule. Played games open a recap, the next game a preview and
+// later games (future) their date, Finnish kick-off time and channel, all in #gd below the row;
+// pressing the open card again, or ×, closes it. Playoff games carry rd (e.g. "WC") instead of a week label.
+let openWk = null;
+const resOf = g => g.pf>g.pa ? "W" : g.pf<g.pa ? "L" : "T";
+const hasText = g => !!(g.recap || g.preview || (g.future && g.when));
+const wkTag = g => g.rd ? esc(g.rd) : "VK " + (+g.wk);
+function games(){
+  const el = document.getElementById("games");
+  el.innerHTML = (D.games||[]).map(g=>{
+    if(g.bye) return `<div class="g bye"><span class="wk">${wkTag(g)}</span><span class="opp" style="color:var(--muted)">Vapaa</span></div>`;
+    const has = hasText(g), tag = has ? "button" : "div";
+    const btn = has ? ` type="button" data-wk="${+g.wk}" aria-expanded="false" aria-controls="gd"` : "";
+    if(g.upcoming) return `<${tag} class="g nx"${btn}${has?' aria-label="Viikko '+(+g.wk)+', '+esc(g.opp)+', avaa ennakko"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc" style="color:var(--blue)">${esc(g.label||"")}</span><span class="res" style="color:var(--blue)">Seuraava</span></${tag}>`;
+    if(g.future || g.pf==null) return `<${tag} class="g fut"${btn}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${esc(g.label||"")}</span></${tag}>`;
+    const r = resOf(g), d = Math.abs(g.pf-g.pa), hgt = Math.max(3, Math.min(28, d/26*28));
+    const col = r==="W" ? "var(--win)" : r==="L" ? "var(--red)" : "var(--muted)";
+    return `<${tag} class="g ${r}"${btn}${g.ot?' title="Jatkoaika"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${+g.pf}–${+g.pa}</span>
+      <span class="bar"><i style="height:${hgt}px;background:${col}"></i></span><span class="res">${r==="W"?"V":r==="L"?"H":"T"}${g.ot?"<small>JA</small>":""}</span></${tag}>`;
+  }).join("");
+  el.querySelectorAll("button.g").forEach(b=>b.addEventListener("click",()=>{
+    const wk = +b.dataset.wk; openWk = openWk===wk ? null : wk; gdetail();
+  }));
+  // phone: scroll so the next game sits near the right edge, with the latest results before it
+  const nx = el.querySelector(".g.nx") || [...el.querySelectorAll(".g:not(.fut)")].pop();
+  el.scrollLeft = nx ? Math.max(0, nx.offsetLeft + nx.offsetWidth - el.clientWidth + 60) : el.scrollWidth;
+  gdetail();
+}
+
+function gdetail(){
+  const box = document.getElementById("gd");
+  const g = (D.games||[]).find(x=>+x.wk===openWk && hasText(x));
+  if(!g) openWk = null;
+  document.querySelectorAll("#games button.g").forEach(b=>b.setAttribute("aria-expanded", String(+b.dataset.wk===openWk)));
+  if(!g){ box.hidden = true; box.innerHTML = ""; return; }
+  const code = String(g.opp||"").replace(/^@/,""), away = String(g.opp||"").startsWith("@");
+  const vs = `${away ? "Vieraissa" : "Kotona"} · ${esc(TEAMS[code]||code)}`;
+  const paras = [].concat(g.upcoming ? g.preview : g.recap).filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join("");
+  let cls, top, when = "";
+  const wkName = g.rd ? "Pudotuspelit · " + esc(g.rd) : "Viikko " + (+g.wk);
+  if(g.future && !g.upcoming){
+    cls = "fut";
+    top = `<span class="eyebrow">Tuleva ottelu · ${wkName}</span><span class="score">${esc(g.label||"")}</span><span class="vs">${vs}</span>`;
+    when = `<p class="when">${esc(g.when||"")}</p><p>Ennakko julkaistaan, kun ottelu on seuraavana vuorossa.</p>`;
+  } else if(g.upcoming){
+    cls = "nx";
+    top = `<span class="eyebrow">Ennakko · ${wkName}</span><span class="score">${esc(g.label||"Seuraava")}</span><span class="vs">${vs}</span>`;
+    if(D.next && +D.next.week===+g.wk && D.next.when) when = `<p class="when">${esc(D.next.when)}</p>`;
+  } else {
+    cls = resOf(g);
+    const word = cls==="W" ? "Voitto" : cls==="L" ? "Tappio" : "Tasapeli";
+    top = `<span class="eyebrow">Otteluraportti · ${wkName}</span><span class="score"><span class="r">${word}</span>${+g.pf}–${+g.pa}${g.ot?" JA":""}</span><span class="vs">${vs}</span>`;
+  }
+  box.className = "gd " + cls;
+  box.innerHTML = `<button type="button" class="x" aria-label="Sulje">×</button>
+    <div class="top">${top}</div>${g.head ? `<h3>${esc(g.head)}</h3>` : ""}${when}${paras}`;
+  box.hidden = false;
+  box.querySelector(".x").addEventListener("click",()=>{
+    const wk = openWk; openWk = null; gdetail();
+    const b = document.querySelector(`#games button.g[data-wk="${wk}"]`); if(b) b.focus();
+  });
+}
+
+function leaders(){
+  const bars = (el, rows) => { const max = Math.max(...rows.map(r=>r[1]), 1) * 1.05;
+    document.getElementById(el).innerHTML = rows.map(([n,v])=>`<div class="lead"><span>${esc(n)}</span><span class="track"><i style="width:${v/max*100}%"></i></span><b>${Number(v).toLocaleString("fi-FI")}</b></div>`).join(""); };
+  bars("rec", (D.leaders||{}).receiving||[]); bars("rush", (D.leaders||{}).rushing||[]);
+}
+
+/* ---- Refresh: the BUF crest fires a Claude scheduled task that researches fresh data
+   and republishes bills-data.json. The page then polls the file and redraws when it changes. ---- */
+const REFRESH_TASK = "trig_01QfcVuca1KrkmR1QuKyRu49";  // scheduled task id
+const REFRESH_SERVER = "Claude Code Remote";
+const WINDOW_MS = 20*60*1000;               // how long one refresh is expected to take at most
+const POLL_MS = 45*1000;
+let RS = {text:"", cls:""}, busy = false, pollT = null, RO = null;
+
+const hhmm = ms => new Date(ms).toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"});
+const getStarted = () => { try{ return +localStorage.getItem("bills-refresh-at") || 0 }catch(e){ return 0 } };
+const setStarted = v => { try{ v ? localStorage.setItem("bills-refresh-at", String(v)) : localStorage.removeItem("bills-refresh-at") }catch(e){} };
+function setStatus(text, cls){
+  RS = {text, cls:cls||""};
+  const el = document.getElementById("rs"); if(el){ el.textContent = text; el.className = "rs " + RS.cls; }
+}
+function setBusy(b){ busy = b; const c = document.getElementById("refresh"); if(c) c.setAttribute("aria-busy", String(b)); }
+
+function errText(e){
+  const code = e && e.code;
+  switch(code){
+    case "needs_reauth": return "Claude Code Remote -yhteys on vanhentunut. Yhdistä se uudelleen claude.ai:n asetuksista (Connectors) ja paina BUF-merkkiä uudelleen.";
+    case "server_not_connected": case "server_not_found": return "Claude Code Remote -yhteyttä ei löytynyt. Lisää se claude.ai:n asetuksista (Connectors) ja paina BUF-merkkiä uudelleen.";
+    case "selection_required": return "Valitse, mitä Claude Code Remote -yhteyttä sivu käyttää, ja paina BUF-merkkiä uudelleen.";
+    case "approval_required": case "consent_required": return "Päivitys tarvitsee luvan. Paina BUF-merkkiä uudelleen ja salli yhteys, kun Claude kysyy.";
+    case "not_in_manifest": return "Sivulla ei ole lupaa käynnistää päivitystä. Salli Claude Code Remote sivun lupavalikosta (Permissions) ja paina uudelleen.";
+    case "blocked_by_policy": return "Organisaation asetukset estävät päivityksen käynnistämisen tältä sivulta.";
+    // Usually the scheduled task was deleted ("not found"); show the service's own reason.
+    case "tool_error": return "Päivitystehtävä ei käynnistynyt" + (e && e.message ? ": " + String(e.message).slice(0, 200) : ".") + " Jos tehtävä on poistettu, pyydä Claudea luomaan se uudelleen.";
+    case "not_granted": case "capability_disabled": case "capability_removed": return "Päivitys ei ole käytettävissä tässä näkymässä. Avaa sivu claude.ai:ssa tai Claude-sovelluksessa.";
+    default: return "Päivitystä ei voitu käynnistää" + (code ? " (" + code + ")" : "") + ".";
+  }
+}
+
+async function refresh(){
+  if(busy) return;
+  if(!REFRESH_TASK){ setStatus("Päivitystehtävää ei ole vielä kytketty sivuun.", "err"); return; }
+  const started = getStarted();
+  if(started && Date.now() - started < WINDOW_MS){
+    setStatus(`Päivitys käynnistettiin jo klo ${hhmm(started)}. Uudet tiedot tulevat sivulle muutaman minuutin kuluessa.`, "");
+    watch(started); return;
+  }
+  setBusy(true); setStatus("Käynnistetään päivitystä…");
+  let mcp = null;
+  try{ mcp = await window.claude.use("mcp"); }catch(e){}
+  if(!mcp){ setBusy(false); setStatus("Päivitys toimii, kun sivu on avattu claude.ai:ssa tai Claude-sovelluksessa.", "err"); return; }
+  try{
+    await mcp.callTool(REFRESH_SERVER, "fire_trigger", {trigger_id: REFRESH_TASK}, {cache:false});
+    const now = Date.now(); setStarted(now);
+    setStatus(`Päivitys käynnistetty klo ${hhmm(now)}. Claude hakee tuoreet tiedot ja julkaisee ne tälle sivulle, yleensä 5–10 minuutissa.`, "ok");
+    watch(now);
+  }catch(e){
+    const code = e && e.code;
+    if(code==="server_unavailable" || code==="upstream_error" || code==="cancelled"){
+      // Ambiguous: the task may still have started. Watch for new data, never re-fire on our own.
+      const now = Date.now(); setStarted(now);
+      setStatus("Yhteys ei vastannut ajoissa, mutta päivitys saattoi silti käynnistyä. Sivu odottaa uusia tietoja.", "");
+      watch(now); return;
+    }
+    setBusy(false); setStatus(errText(e), "err");
+  }
+}
+
+function newer(data){ return data && data.meta && D && D.meta && data.meta.updated !== D.meta.updated; }
+
+function watch(since){
+  setBusy(true); clearTimeout(pollT);
+  const tick = async () => {
+    try{
+      const r = await fetch("bills-data.json", {cache:"no-store"});
+      if(r.ok){ const data = await r.json();
+        if(newer(data)){ D = data; setStarted(0); setBusy(false);
+          setStatus(`Tiedot päivitetty klo ${hhmm(Date.now())}.`, "ok"); mount(); return; } }
+    }catch(e){}
+    if(Date.now() - since > WINDOW_MS){ setStarted(0); setBusy(false);
+      setStatus("Uudet tiedot eivät vielä näy tässä näkymässä. Lataa sivu uudelleen.", ""); return; }
+    pollT = setTimeout(tick, POLL_MS);
+  };
+  pollT = setTimeout(tick, POLL_MS);
+}
+
+function mount(){
+  shell(); render();
+  try{ if(RO) RO.disconnect(); RO = new ResizeObserver(()=>{ if(orient()) render(); }); RO.observe(document.getElementById("field")); }catch(e){}
+}
+
+fetch("bills-data.json", {cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(data=>{
+  D = data;
+  let saved = null; try{ saved = localStorage.getItem("bills-tab") }catch(e){}
+  if(["off","def","st"].includes(saved)) unit = saved;
+  // A refresh started before a reload: finished if the data is newer than the press, else keep waiting.
+  const started = getStarted();
+  if(started){
+    const upd = Date.parse((D.meta||{}).updated) || 0;
+    if(upd > started){ setStarted(0); RS = {text:`Tiedot päivitetty klo ${hhmm(upd)}.`, cls:"ok"}; }
+    else if(Date.now() - started < WINDOW_MS){ busy = true; RS = {text:`Päivitys käynnistetty klo ${hhmm(started)}. Odotetaan uusia tietoja…`, cls:""}; }
+    else setStarted(0);
+  }
+  mount();
+  if(busy) watch(started);
+}).catch(()=>{
+  document.getElementById("loading").textContent = "Joukkueen tietoja ei saatu ladattua. Lataa sivu uudelleen.";
+});
+</script>
+
+</body></html>

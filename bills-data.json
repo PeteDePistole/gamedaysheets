@@ -1,0 +1,1651 @@
+{
+ "meta": {
+  "updated": "2026-12-14T19:40:00+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [
+   "Viikko 14: Bills voitti Packersin vieraissa 40–37 nousten 17 pisteen tappioasemasta; tilanne 11–2",
+   "Allen 28/34, 256 jaardia, 4 syöttö-TD:tä ja juoksu-TD voiton ratkaisseella työnnöllä 21 sekuntia ennen loppua",
+   "James Cook teki juoksu-TD:n 12. peräkkäisessä ottelussa, mikä sivuaa NFL:n ennätystä",
+   "Dee Alford mursi kyynärvartensa ja ranteensa, kausi todennäköisesti ohi; Jordan Hancock nousee nickel-kulmaksi",
+   "Seuraavaksi Bears (11–2, kahdeksan voiton putki) kotona la 19.12.; Bills 2,5 pisteen suosikki"
+  ]
+ },
+ "team": {
+  "name": "Buffalo Bills",
+  "abbr": "BUF",
+  "division": "AFC East",
+  "coach": "Joe Brady",
+  "season": 2026,
+  "record": "11–2",
+  "ppg": "30,0",
+  "papg": "21,6"
+ },
+ "next": {
+  "week": 15,
+  "opp": "CHI",
+  "title": "Chicago (11–2)",
+  "when": "La 19.12. · 20.20 ET = su 03.20 Suomen aikaa · CBS",
+  "short": "LA 19.12."
+ },
+ "players": [
+  {
+   "u": "off",
+   "n": 17,
+   "name": "Josh Allen",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2018–",
+     "n": 9
+    }
+   ],
+   "joined": "Varaus 2018, 1. kierros (7.)",
+   "short": "Allen",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "x": 50,
+   "y": 70,
+   "age": 30,
+   "ht": "6'5",
+   "wt": 237,
+   "exp": 9,
+   "col": "Wyoming",
+   "st": [
+    [
+     "3 081",
+     "Syöttöjaardit"
+    ],
+    [
+     "20–13",
+     "TD–INT"
+    ],
+    [
+     "452",
+     "Juoksujaardit"
+    ],
+    [
+     "12",
+     "Juoksu-TD"
+    ]
+   ],
+   "note": "Vuoden 2024 MVP. Johti Green Bayssa 17 pisteen kirin: 28/34, 256 jaardia, 4 TD-syöttöä ja voittomaali työnnöllä 21 sekuntia ennen loppua. Tasoitti Jim Kellyn seuraennätyksen runkosarjan TD-syötöissä (237). Sieppaus nyt seitsemässä peräkkäisessä ottelussa.",
+   "bk": "Kyle Allen"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "James Cook III",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2022–",
+     "n": 5
+    }
+   ],
+   "joined": "Varaus 2022, 2. kierros (63.)",
+   "short": "Cook",
+   "pos": "RB",
+   "role": "Juoksija",
+   "x": 62,
+   "y": 71,
+   "age": 27,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 5,
+   "col": "Georgia",
+   "st": [
+    [
+     "1 326",
+     "Juoksujaardit"
+    ],
+    [
+     "4,9",
+     "Jaardia / yritys"
+    ],
+    [
+     "13",
+     "Juoksu-TD"
+    ],
+    [
+     "20",
+     "Kiinniotot"
+    ]
+   ],
+   "note": "Juoksu-TD 12 peräkkäisessä ottelussa: sivuaa LaDainian Tomlinsonin ja John Rigginsin NFL-ennätystä. Packersia vastaan 96 juoksujaardia, 34 jaardin TD-juoksu ja kauden ensimmäinen vastaanotto-TD.",
+   "bk": "Ty Johnson"
+  },
+  {
+   "u": "off",
+   "n": 2,
+   "name": "DJ Moore",
+   "career": [
+    {
+     "t": "CAR",
+     "y": "2018–2022",
+     "n": 5
+    },
+    {
+     "t": "CHI",
+     "y": "2023–2025",
+     "n": 3
+    },
+    {
+     "t": "BUF",
+     "y": "2026–",
+     "n": 1
+    }
+   ],
+   "joined": "Vaihtokauppa Chicagosta 3/2026",
+   "short": "Moore",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "x": 7,
+   "y": 46,
+   "age": 29,
+   "ht": "6'0",
+   "wt": 213,
+   "exp": 9,
+   "col": "Maryland",
+   "st": [
+    [
+     "44",
+     "Kiinniotot"
+    ],
+    [
+     "614",
+     "Jaardit"
+    ],
+    [
+     "5",
+     "TD"
+    ],
+    [
+     "14,0",
+     "Jaardia / koppi"
+    ]
+   ],
+   "note": "Joukkueen eniten vastaanotto-TD:itä (5). Packersia vastaan 7 koppia, 98 jaardia ja TD, vaikka menetti alussa pallon ja kävi sivussa olkapäävamman takia. Kohtaa lauantaina entisen seuransa Bearsin.",
+   "bk": "Tyrell Shavers"
+  },
+  {
+   "u": "off",
+   "n": 10,
+   "name": "Khalil Shakir",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2022–",
+     "n": 5
+    }
+   ],
+   "joined": "Varaus 2022, 5. kierros (148.)",
+   "short": "Shakir",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "x": 19,
+   "y": 54,
+   "age": 26,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 5,
+   "col": "Boise State",
+   "st": [
+    [
+     "55",
+     "Kiinniotot"
+    ],
+    [
+     "730",
+     "Jaardit"
+    ],
+    [
+     "3",
+     "TD"
+    ],
+    [
+     "13,3",
+     "Jaardia / koppi"
+    ]
+   ],
+   "note": "Joukkueen kiinniotto- ja jaardijohtaja. Packersia vastaan ottelun eniten koppeja (9), 68 jaardia ja 5 jaardin TD.",
+   "bk": "Greg Dortch"
+  },
+  {
+   "u": "off",
+   "n": 0,
+   "name": "Keon Coleman",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2024–",
+     "n": 3
+    }
+   ],
+   "joined": "Varaus 2024, 2. kierros (33.)",
+   "short": "Coleman",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "x": 93,
+   "y": 46,
+   "age": 23,
+   "ht": "6'3",
+   "wt": 213,
+   "exp": 3,
+   "col": "Florida State",
+   "st": [
+    [
+     "27",
+     "Kiinniotot"
+    ],
+    [
+     "347",
+     "Jaardit"
+    ],
+    [
+     "3",
+     "TD"
+    ],
+    [
+     "12,9",
+     "Jaardia / koppi"
+    ]
+   ],
+   "note": "Pelaa harvinaisella numerolla 0. Palasi Packersia vastaan kokoonpanoon Patriots-ottelun sisäisen sivuunjätön jälkeen, mutta sai vain yhden kopin (15 jaardia). Kuudessa viime ottelussa yhteensä 64 vastaanottojaardia.",
+   "bk": "Tyrell Shavers"
+  },
+  {
+   "u": "off",
+   "n": 86,
+   "name": "Dalton Kincaid",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2023–",
+     "n": 4
+    }
+   ],
+   "joined": "Varaus 2023, 1. kierros (25.)",
+   "short": "Kincaid",
+   "pos": "TE",
+   "role": "Tight end",
+   "x": 80,
+   "y": 48,
+   "age": 27,
+   "ht": "6'3",
+   "wt": 246,
+   "exp": 4,
+   "col": "Utah",
+   "st": [
+    [
+     "42",
+     "Kiinniotot"
+    ],
+    [
+     "579",
+     "Jaardit"
+    ],
+    [
+     "3",
+     "TD"
+    ],
+    [
+     "13,8",
+     "Jaardia / koppi"
+    ]
+   ],
+   "note": "Joukkueen kolmanneksi eniten vastaanottojaardeja. Packersia vastaan 4 koppia ja 38 jaardia.",
+   "bk": "Dawson Knox"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Dion Dawkins",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2017–",
+     "n": 10
+    }
+   ],
+   "joined": "Varaus 2017, 2. kierros (63.)",
+   "short": "Dawkins",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "x": 30,
+   "y": 48,
+   "age": 32,
+   "ht": "6'5",
+   "wt": 320,
+   "exp": 10,
+   "col": "Temple",
+   "st": [
+    [
+     "21",
+     "Sallitut säkit (linja)"
+    ],
+    [
+     "145,5",
+     "Juoksujaardia / ott. (joukkue)"
+    ],
+    [
+     "25",
+     "Juoksu-TD (joukkue)"
+    ]
+   ],
+   "note": "Suojaa Allenin sokeaa puolta. Kymmenes kausi, kaikki Buffalossa. Linja ei sallinut Green Bayssa yhtään säkkiä Micah Parsonsin rynnäköistä huolimatta.",
+   "bk": "Tylan Grable"
+  },
+  {
+   "u": "off",
+   "n": 70,
+   "name": "Alec Anderson",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2022–",
+     "n": 5,
+     "x": "2022 harjoitusryhmässä"
+    }
+   ],
+   "joined": "Varaamaton vapaa agentti 2022",
+   "short": "Anderson",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "x": 40,
+   "y": 48,
+   "age": 27,
+   "ht": "6'5",
+   "wt": 305,
+   "exp": 4,
+   "col": "UCLA",
+   "st": [
+    [
+     "21",
+     "Sallitut säkit (linja)"
+    ],
+    [
+     "145,5",
+     "Juoksujaardia / ott. (joukkue)"
+    ],
+    [
+     "25",
+     "Juoksu-TD (joukkue)"
+    ]
+   ],
+   "note": "Alun perin tackle, pelaa nyt vasenta guardia. Väänsi Green Bayssa saman oikean nilkan kuin Foxboroughissa, mutta ei menettänyt yhtään snäppiä.",
+   "bk": "Austin Corbett"
+  },
+  {
+   "u": "off",
+   "n": 66,
+   "name": "Connor McGovern",
+   "career": [
+    {
+     "t": "DAL",
+     "y": "2019–2022",
+     "n": 4
+    },
+    {
+     "t": "BUF",
+     "y": "2023–",
+     "n": 4
+    }
+   ],
+   "joined": "Vapaa agentti 3/2023",
+   "short": "McGovern",
+   "pos": "C",
+   "role": "Sentteri",
+   "x": 50,
+   "y": 48,
+   "age": 29,
+   "ht": "6'6",
+   "wt": 318,
+   "exp": 8,
+   "col": "Penn State",
+   "st": [
+    [
+     "21",
+     "Sallitut säkit (linja)"
+    ],
+    [
+     "145,5",
+     "Juoksujaardia / ott. (joukkue)"
+    ],
+    [
+     "25",
+     "Juoksu-TD (joukkue)"
+    ]
+   ],
+   "note": "Snäppää pallon Allenille ja huutaa linjan blokkikutsut. Loukkasi kylkiluunsa toisella neljänneksellä Green Bayssa, mutta palasi kolmannella neljänneksellä kylkiluusuojan kanssa.",
+   "bk": "Lloyd Cushenberry III",
+   "inj": "Kylkiluut: pelasi loppuun, tila tarkentuu viikon raportissa"
+  },
+  {
+   "u": "off",
+   "n": 64,
+   "name": "O'Cyrus Torrence",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2023–",
+     "n": 4
+    }
+   ],
+   "joined": "Varaus 2023, 2. kierros (59.)",
+   "short": "Torrence",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "x": 60,
+   "y": 48,
+   "age": 26,
+   "ht": "6'5",
+   "wt": 330,
+   "exp": 4,
+   "col": "Florida",
+   "st": [
+    [
+     "21",
+     "Sallitut säkit (linja)"
+    ],
+    [
+     "145,5",
+     "Juoksujaardia / ott. (joukkue)"
+    ],
+    [
+     "25",
+     "Juoksu-TD (joukkue)"
+    ]
+   ],
+   "note": "Linjan painavin, 150 kg. Cookin juoksujen ykkösraivaaja; Bills juoksi Green Bayssa 139 jaardia ja kaksi TD:tä, toisella puoliajalla 107 jaardia.",
+   "bk": "Austin Corbett"
+  },
+  {
+   "u": "off",
+   "n": 79,
+   "name": "Spencer Brown",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2021–",
+     "n": 6
+    }
+   ],
+   "joined": "Varaus 2021, 3. kierros (93.)",
+   "short": "Brown",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "x": 70,
+   "y": 48,
+   "age": 28,
+   "ht": "6'8",
+   "wt": 311,
+   "exp": 6,
+   "col": "Northern Iowa",
+   "st": [
+    [
+     "21",
+     "Sallitut säkit (linja)"
+    ],
+    [
+     "145,5",
+     "Juoksujaardia / ott. (joukkue)"
+    ],
+    [
+     "25",
+     "Juoksu-TD (joukkue)"
+    ]
+   ],
+   "note": "Joukkueen pisin pelaaja, 203 cm.",
+   "bk": "Tylan Grable"
+  },
+  {
+   "u": "def",
+   "n": 9,
+   "name": "Bradley Chubb",
+   "career": [
+    {
+     "t": "DEN",
+     "y": "2018–2022",
+     "n": 5,
+     "x": "2022 jaettu"
+    },
+    {
+     "t": "MIA",
+     "y": "2022–2025",
+     "n": 4,
+     "x": "2024 sivussa"
+    },
+    {
+     "t": "BUF",
+     "y": "2026–",
+     "n": 1
+    }
+   ],
+   "joined": "Sopimus 3/2026, kun Miami vapautti",
+   "short": "Chubb",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "x": 20,
+   "y": 40,
+   "age": 30,
+   "ht": "6'4",
+   "wt": 268,
+   "exp": 9,
+   "col": "NC State",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ],
+    [
+     "2,5",
+     "Tappiotaklaukset"
+    ],
+    [
+     "1",
+     "Torjutut syötöt"
+    ]
+   ],
+   "note": "Kokenut syöttöryntääjä vasemmalta laidalta. Vastuu kasvoi Rousseaun poissa ollessa, mutta Billsin edget eivät saaneet Green Bayssa yhtään osumaa Loveen.",
+   "bk": "TJ Parker"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "T.J. Sanders",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2025–",
+     "n": 2
+    }
+   ],
+   "joined": "Varaus 2025, 2. kierros (41.)",
+   "short": "Sanders",
+   "pos": "DE",
+   "role": "Puolustuspäätty",
+   "x": 36,
+   "y": 40,
+   "age": 23,
+   "ht": "6'4",
+   "wt": 297,
+   "exp": 2,
+   "col": "South Carolina",
+   "st": [
+    [
+     "11",
+     "Taklaukset"
+    ],
+    [
+     "0",
+     "Säkit"
+    ],
+    [
+     "7",
+     "Ottelut"
+    ]
+   ],
+   "note": "Toisen vuoden pelaaja linjan vasemmassa päässä. Palasi Green Bayssa kolmen ottelun olkapäävammatauolta.",
+   "bk": "Landon Jackson"
+  },
+  {
+   "u": "def",
+   "n": 96,
+   "name": "Deone Walker",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2025–",
+     "n": 2
+    }
+   ],
+   "joined": "Varaus 2025, 4. kierros (109.)",
+   "short": "Walker",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "x": 50,
+   "y": 40,
+   "age": 22,
+   "ht": "6'7",
+   "wt": 331,
+   "exp": 2,
+   "col": "Kentucky",
+   "st": [
+    [
+     "38",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Säkit"
+    ],
+    [
+     "6",
+     "Tappiotaklaukset"
+    ],
+    [
+     "6",
+     "Torjutut syötöt"
+    ]
+   ],
+   "note": "Valtava keskusta: 201 cm ja 150 kg. Packersia vastaan 4 taklausta ja tappiotaklaus.",
+   "bk": "Greg Gaines"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Ed Oliver",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2019–",
+     "n": 8
+    }
+   ],
+   "joined": "Varaus 2019, 1. kierros (9.)",
+   "short": "Oliver",
+   "pos": "DE",
+   "role": "Puolustuspäätty",
+   "x": 64,
+   "y": 40,
+   "age": 28,
+   "ht": "6'1",
+   "wt": 287,
+   "exp": 8,
+   "col": "Houston",
+   "st": [
+    [
+     "22",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Säkit"
+    ],
+    [
+     "2,5",
+     "Tappiotaklaukset"
+    ],
+    [
+     "9",
+     "Ottelut"
+    ]
+   ],
+   "note": "Linjan räjähtävin. Matala ja nopea läpimurtaja, joka teki Patriotsia vastaan 1,5 säkkiä.",
+   "bk": "DeWayne Carter"
+  },
+  {
+   "u": "def",
+   "n": 15,
+   "name": "Greg Rousseau",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2021–",
+     "n": 6
+    }
+   ],
+   "joined": "Varaus 2021, 1. kierros (30.)",
+   "short": "Rousseau",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "x": 80,
+   "y": 40,
+   "age": 26,
+   "ht": "6'6",
+   "wt": 266,
+   "exp": 6,
+   "col": "Miami",
+   "st": [
+    [
+     "12",
+     "Säkit"
+    ],
+    [
+     "12",
+     "Tappiotaklaukset"
+    ],
+    [
+     "3",
+     "Pakotetut kaadot"
+    ],
+    [
+     "35",
+     "Taklaukset"
+    ]
+   ],
+   "note": "Joukkueen säkkikuningas: 12 säkkiä kahdessatoista ottelussa. Polvivamma piti hänet sivussa Green Bayssa, eikä Bills saanut ilman häntä yhtään säkkiä.",
+   "bk": "Michael Hoecht",
+   "inj": "Polvi: jäi pois viikolta 14, pelikunto Bearsia vastaan avoin"
+  },
+  {
+   "u": "def",
+   "n": 42,
+   "name": "Dorian Williams",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2023–",
+     "n": 4
+    }
+   ],
+   "joined": "Varaus 2023, 3. kierros (91.)",
+   "short": "Williams",
+   "pos": "ILB",
+   "role": "Linebacker (MIKE)",
+   "x": 40,
+   "y": 56,
+   "age": 25,
+   "ht": "6'1",
+   "wt": 228,
+   "exp": 4,
+   "col": "Tulane",
+   "st": [
+    [
+     "80",
+     "Taklaukset"
+    ],
+    [
+     "5",
+     "Tappiotaklaukset"
+    ],
+    [
+     "2",
+     "INT"
+    ],
+    [
+     "1",
+     "Säkit"
+    ]
+   ],
+   "note": "Jaettu joukkueen sieppausjohto (2). Billsin paras taklaaja Green Bayssa (8).",
+   "bk": "Kaleb Elarms-Orr"
+  },
+  {
+   "u": "def",
+   "n": 8,
+   "name": "Terrel Bernard",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2022–",
+     "n": 5
+    }
+   ],
+   "joined": "Varaus 2022, 3. kierros (89.)",
+   "short": "Bernard",
+   "pos": "ILB",
+   "role": "Linebacker (WILL)",
+   "x": 60,
+   "y": 56,
+   "age": 27,
+   "ht": "6'1",
+   "wt": 224,
+   "exp": 5,
+   "col": "Baylor",
+   "st": [
+    [
+     "84",
+     "Taklaukset"
+    ],
+    [
+     "4",
+     "Tappiotaklaukset"
+    ],
+    [
+     "3",
+     "Torjutut syötöt"
+    ],
+    [
+     "1",
+     "INT"
+    ]
+   ],
+   "note": "Joukkueen taklausjohtaja ja puolustuksen kommunikoija. Packersia vastaan 7 taklausta ja tappiotaklaus.",
+   "bk": "Joe Andreessen"
+  },
+  {
+   "u": "def",
+   "n": 1,
+   "name": "Maxwell Hairston",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2025–",
+     "n": 2
+    }
+   ],
+   "joined": "Varaus 2025, 1. kierros (30.)",
+   "short": "Hairston",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "x": 7,
+   "y": 44,
+   "age": 23,
+   "ht": "5'11",
+   "wt": 192,
+   "exp": 2,
+   "col": "Kentucky",
+   "st": [
+    [
+     "18",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Torjutut syötöt"
+    ],
+    [
+     "0",
+     "INT"
+    ],
+    [
+     "12",
+     "Ottelut"
+    ]
+   ],
+   "note": "Aloitti Benfordin poissa ollessa Miami- ja Chiefs-otteluissa; puolustus päästi Mahomesille vain 174 syöttöjaardia. Nyt Benfordin varamies ulkokulmalla.",
+   "bk": "Kani Walker"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Davison Igbinosun",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2026–",
+     "n": 1
+    }
+   ],
+   "joined": "Varaus 2026, 2. kierros (62.)",
+   "short": "Igbinosun",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "x": 93,
+   "y": 44,
+   "age": 22,
+   "ht": "6'2",
+   "wt": 193,
+   "exp": 0,
+   "col": "Ohio State",
+   "st": [
+    [
+     "2",
+     "INT"
+    ],
+    [
+     "13",
+     "Torjutut syötöt"
+    ],
+    [
+     "52",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Tappiotaklaukset"
+    ]
+   ],
+   "note": "Tulokas, jolla joukkueen eniten torjuttuja syöttöjä (13). Marraskuussa häntä vastaan heitettyjen syöttöjen passer rating oli vain 33,4, NFL:n neljänneksi paras.",
+   "bk": "Dorian Strong"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Cole Bishop",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2024–",
+     "n": 3
+    }
+   ],
+   "joined": "Varaus 2024, 2. kierros (60.)",
+   "short": "Bishop",
+   "pos": "FS",
+   "role": "Free safety",
+   "x": 36,
+   "y": 80,
+   "age": 24,
+   "ht": "6'2",
+   "wt": 206,
+   "exp": 2,
+   "col": "Utah",
+   "st": [
+    [
+     "74",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Tappiotaklaukset"
+    ],
+    [
+     "5",
+     "Torjutut syötöt"
+    ],
+    [
+     "1",
+     "Pakotetut kaadot"
+    ]
+   ],
+   "note": "Viimeinen lukko syvällä. Joukkueen kolmanneksi eniten taklauksia; Packersia vastaan 5 taklausta ja 2 torjuttua syöttöä.",
+   "bk": "Damar Hamlin"
+  },
+  {
+   "u": "def",
+   "n": 22,
+   "name": "Amani Hooker",
+   "career": [
+    {
+     "t": "TEN",
+     "y": "2019–2026",
+     "n": 8
+    },
+    {
+     "t": "BUF",
+     "y": "2026–",
+     "n": 1,
+     "x": "marraskuusta"
+    }
+   ],
+   "joined": "Vaihtokauppa Tennesseestä 10.11.2026",
+   "short": "Hooker",
+   "pos": "SS",
+   "role": "Strong safety",
+   "x": 64,
+   "y": 74,
+   "age": 28,
+   "ht": "5'11",
+   "wt": 210,
+   "exp": 8,
+   "col": "Iowa",
+   "st": [
+    [
+     "15",
+     "Taklaukset (BUF)"
+    ],
+    [
+     "3",
+     "Torjutut syötöt (BUF)"
+    ],
+    [
+     "3",
+     "Ottelut (BUF)"
+    ]
+   ],
+   "note": "Pelasi kahdeksan kautta Titansissa ennen kuin Bills hankki hänet vaihtokaupalla marraskuussa. Green Bayssa 6 taklausta; kävi hetken sivussa olkapään hermovamman takia mutta palasi seuraavaan sarjaan.",
+   "bk": "Damar Hamlin"
+  },
+  {
+   "u": "st",
+   "n": 69,
+   "name": "Reid Ferguson",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2016–",
+     "n": 11,
+     "x": "2016 harjoitusryhmässä"
+    }
+   ],
+   "joined": "Varaamaton vapaa agentti 2016",
+   "short": "Ferguson",
+   "pos": "LS",
+   "role": "Long snapper",
+   "x": 50,
+   "y": 58,
+   "age": 32,
+   "ht": "6'2",
+   "wt": 235,
+   "exp": 10,
+   "col": "LSU",
+   "st": [
+    [
+     "13",
+     "Ottelut"
+    ],
+    [
+     "28",
+     "FG-snäpit"
+    ],
+    [
+     "41",
+     "PAT-snäpit"
+    ],
+    [
+     "31",
+     "Punttisnäpit"
+    ]
+   ],
+   "note": "Hyvä long snapper huomataan vain kun jokin menee pieleen. Fergusonista ei ole kuultu.",
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 39,
+   "name": "Tommy Doman Jr.",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2026–",
+     "n": 1
+    }
+   ],
+   "joined": "Varaus 2026, 7. kierros (239.)",
+   "short": "Doman",
+   "pos": "P",
+   "role": "Punttaaja ja pitäjä",
+   "x": 50,
+   "y": 76,
+   "age": 24,
+   "ht": "6'4",
+   "wt": 214,
+   "exp": 0,
+   "col": "Florida",
+   "st": [
+    [
+     "47,2",
+     "Ka. jaardia"
+    ],
+    [
+     "42,5",
+     "Nettokeskiarvo"
+    ],
+    [
+     "12",
+     "Sisään 20 jaardin"
+    ],
+    [
+     "63",
+     "Pisin"
+    ]
+   ],
+   "note": "Tulokas, joka heitti feikkipuntista syötön ensimmäiseen downiin Miamia vastaan. Green Bayssa vain kaksi punttia, keskiarvo 45,0.",
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 16,
+   "name": "Tyler Bass",
+   "career": [
+    {
+     "t": "BUF",
+     "y": "2020–",
+     "n": 7,
+     "x": "2025 loukkaantuneena"
+    }
+   ],
+   "joined": "Varaus 2020, 6. kierros (188.)",
+   "short": "Bass",
+   "pos": "K",
+   "role": "Potkaisija",
+   "x": 40,
+   "y": 86,
+   "age": 29,
+   "ht": "5'10",
+   "wt": 183,
+   "exp": 7,
+   "col": "Georgia Southern",
+   "st": [
+    [
+     "27/28",
+     "Kenttämaalit"
+    ],
+    [
+     "6/7",
+     "50+ jaardia"
+    ],
+    [
+     "57",
+     "Pisin"
+    ],
+    [
+     "37/41",
+     "Lisäpisteet"
+    ]
+   ],
+   "note": "Ratkaisi Chiefs-ottelun 57 jaardin kenttämaalilla ajan päättyessä. Joukkueen paras pistetehtailija, 118 pistettä; Green Bayssa kaksi lisäpistettä ohi, viimeisin voittomaalin jälkeen.",
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Greg Dortch",
+   "career": [
+    {
+     "t": "NYJ",
+     "y": "2019",
+     "n": 0,
+     "x": "harjoitusryhmä"
+    },
+    {
+     "t": "CAR",
+     "y": "2019",
+     "n": 1
+    },
+    {
+     "t": "LAR",
+     "y": "2019",
+     "n": 0,
+     "x": "harjoitusryhmä"
+    },
+    {
+     "t": "ATL",
+     "y": "2020",
+     "n": 0,
+     "x": "harjoitusryhmä"
+    },
+    {
+     "t": "ARI",
+     "y": "2021–2025",
+     "n": 5
+    },
+    {
+     "t": "DET",
+     "y": "2026",
+     "n": 0,
+     "x": "vain harjoitusleiri"
+    },
+    {
+     "t": "BUF",
+     "y": "2026–",
+     "n": 1
+    }
+   ],
+   "joined": "Harjoitusryhmään 8/2026, pelaajistoon 9/2026",
+   "short": "Dortch",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "x": 50,
+   "y": 14,
+   "age": 28,
+   "ht": "5'7",
+   "wt": 183,
+   "exp": 6,
+   "col": "Wake Forest",
+   "st": [
+    [
+     "27,9",
+     "Ka. / potkunpalautus"
+    ],
+    [
+     "9,3",
+     "Ka. / puntinpalautus"
+    ],
+    [
+     "988",
+     "Palautusjaardit"
+    ],
+    [
+     "58",
+     "Pisin palautus"
+    ]
+   ],
+   "note": "Joukkueen lyhyin pelaaja, 170 cm. Green Bayssa Ray Davis hoiti suurimman osan potkunpalautuksista (4 palautusta, 141 jaardia, pisin 49).",
+   "bk": "Ray Davis"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "n": 26,
+    "name": "Ty Johnson",
+    "short": "Johnson",
+    "pos": "RB",
+    "role": "Varajuoksija (3rd down)",
+    "desc": "RB · 29 koppia, 292 jaardia",
+    "age": 29,
+    "ht": "5'10",
+    "wt": 210,
+    "exp": 8,
+    "col": "Maryland",
+    "career": [
+     {
+      "t": "DET",
+      "y": "2019–2020",
+      "n": 1,
+      "x": "2020: kolme ottelua"
+     },
+     {
+      "t": "NYJ",
+      "y": "2020–2022",
+      "n": 3
+     },
+     {
+      "t": "BUF",
+      "y": "2023–",
+      "n": 4,
+      "x": "2023 aloitti harjoitusryhmästä"
+     }
+    ],
+    "joined": "Vapaa agentti 8/2023, ensin harjoitusryhmään",
+    "st": [
+     [
+      "29",
+      "Kiinniotot"
+     ],
+     [
+      "292",
+      "Vastaanottojaardit"
+     ],
+     [
+      "10,1",
+      "Jaardia / koppi"
+     ],
+     [
+      "20",
+      "Juoksujaardit"
+     ]
+    ],
+    "note": "Kolmansien downien takamies, jota käytetään enemmän syötönkoppaajana kuin kantajana: 27 koppia mutta vain 8 juoksuyritystä."
+   },
+   {
+    "n": 88,
+    "name": "Dawson Knox",
+    "short": "Knox",
+    "pos": "TE",
+    "role": "Tight end (kahden TE:n kokoonpanot)",
+    "desc": "TE · 19 koppia, 1 TD",
+    "age": 30,
+    "ht": "6'4",
+    "wt": 254,
+    "exp": 8,
+    "col": "Ole Miss",
+    "career": [
+     {
+      "t": "BUF",
+      "y": "2019–",
+      "n": 8
+     }
+    ],
+    "joined": "Varaus 2019, 3. kierros (96.)",
+    "st": [
+     [
+      "19",
+      "Kiinniotot"
+     ],
+     [
+      "143",
+      "Jaardit"
+     ],
+     [
+      "1",
+      "TD"
+     ],
+     [
+      "7,5",
+      "Jaardia / koppi"
+     ]
+    ],
+    "note": "Blokkaavampi tight end Kincaidin rinnalla, aloittanut kahden TE:n kokoonpanoissa. Tuli Ole Missiin walk-on-pelaajana; uusi kolmen vuoden sopimus maaliskuussa 2026."
+   }
+  ],
+  "def": [
+   {
+    "n": 47,
+    "name": "Christian Benford",
+    "short": "Benford",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "desc": "CB · 10 torjuttua syöttöä · olkapää kunnossa",
+    "age": 26,
+    "ht": "6'1",
+    "wt": 205,
+    "exp": 5,
+    "col": "Villanova",
+    "career": [
+     {
+      "t": "BUF",
+      "y": "2022–",
+      "n": 5
+     }
+    ],
+    "joined": "Varaus 2022, 6. kierros (185.)",
+    "st": [
+     [
+      "39",
+      "Taklaukset"
+     ],
+     [
+      "10",
+      "Torjutut syötöt"
+     ],
+     [
+      "0",
+      "INT"
+     ],
+     [
+      "10",
+      "Ottelut"
+     ]
+    ],
+    "note": "Pienen koulun myöhäinen varaus, josta tuli ykköskulma ja 69 miljoonan dollarin jatkosopimus 2025. Kävi Green Bayssa sarjan verran sivussa olkapään hermovamman takia mutta palasi peliin."
+   },
+   {
+    "n": 23,
+    "name": "Dee Alford",
+    "short": "Alford",
+    "pos": "CB",
+    "role": "Nickel-kulmapuolustaja",
+    "desc": "Nickel-CB · murtunut kyynärvarsi, kausi luultavasti ohi",
+    "age": 29,
+    "ht": "5'11",
+    "wt": 180,
+    "exp": 5,
+    "col": "Tusculum",
+    "career": [
+     {
+      "t": "ATL",
+      "y": "2022–2025",
+      "n": 4,
+      "x": "varaamaton vapaa agentti"
+     },
+     {
+      "t": "BUF",
+      "y": "2026–",
+      "n": 1
+     }
+    ],
+    "joined": "Vapaa agentti 3/2026, kolmen vuoden sopimus",
+    "st": [
+     [
+      "22",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "INT"
+     ],
+     [
+      "37",
+      "INT-palautusjaardit"
+     ]
+    ],
+    "note": "Pelasi ennen NFL:ää CFL:n Winnipeg Blue Bombersissa ja voitti Grey Cupin 2021. Loukkaantui Green Bayssa toisen puoliajan ensimmäisessä pelissä; nickel-paikalle nousee Jordan Hancock.",
+    "inj": "Kyynärvarren ja ranteen murtuma: leikkaus, poissa 6–8 viikkoa"
+   },
+   {
+    "n": 99,
+    "name": "TJ Parker",
+    "short": "Parker",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge (rotaatio)",
+    "desc": "OLB-tulokas · 5 säkkiä",
+    "age": 22,
+    "ht": "6'4",
+    "wt": 263,
+    "exp": 0,
+    "col": "Clemson",
+    "career": [
+     {
+      "t": "BUF",
+      "y": "2026–",
+      "n": 1
+     }
+    ],
+    "joined": "Varaus 2026, 2. kierros (35.)",
+    "st": [
+     [
+      "5",
+      "Säkit"
+     ],
+     [
+      "32",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "Pakotetut kaadot"
+     ]
+    ],
+    "note": "Billsin ensimmäinen varaus 2026, kun seura oli vaihtanut ensimmäiseltä kierrokselta taaksepäin kolmesti. Teki Patriotsia vastaan 1,5 säkkiä."
+   }
+  ],
+  "st": []
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@HOU",
+   "pf": 36,
+   "pa": 31,
+   "head": "Palmer ratkaisi 1.36 ennen loppua",
+   "recap": "Joe Bradyn ensimmäinen ottelu päävalmentajana oli vauhdikasta vaihtokauppaa. Texans siirtyi neljännellä neljänneksellä 31–30-johtoon Ka'imi Fairbairnin 58 jaardin kenttämaalilla noin seitsemän minuuttia ennen loppua, mutta Josh Allen ajoi Billsin vielä maaliin ja löysi Joshua Palmerin 34 jaardin TD-syötöllä 1.36 ennen loppua. Allen syötti 334 jaardia ja kaksi TD:tä ja juoksi itse kaksi maalia. DJ Moore teki Buffalo-debyytissään 100 jaardia ja TD:n, Dalton Kincaid nappasi 130 jaardia. Greg Rousseau irrotti kaksi palloa säkeillään, ja Terrel Bernardin pallonriisto omalla 28 jaardin linjalla sinetöi voiton. Allen voitti Houstonissa ensimmäistä kertaa neljän tappion jälkeen."
+  },
+  {
+   "wk": 2,
+   "opp": "DET",
+   "pf": 41,
+   "pa": 31,
+   "head": "27–0-avaus uuden stadionin avajaisissa",
+   "recap": "Uuden Highmark Stadiumin ensimmäinen runkosarjaottelu alkoi täydellisesti: Bills teki pisteet neljällä ensimmäisellä hyökkäyksellään ja johti 27–0 ennen kuin Lions pääsi taululle. Josh Allen teki viisi touchdownia, kolme syöttäen ja kaksi juosten. James Cook juoksi 135 jaardia ja sinetöi voiton 1 jaardin juoksulla neljännellä neljänneksellä, kun Detroit oli kirinyt kymmenen pisteen päähän. Jared Goff heitti 327 jaardia ja neljä TD:tä, ja Amon-Ra St. Brown nappasi 142 jaardia ja kaksi maalia. Bills ei menettänyt palloa kertaakaan ja onnistui kolmansissa downeissa 9/12. Varjopuolena DJ Moore loukkasi olkapäänsä, ja Ed Oliver jäi sivuun jo alkulämmittelyssä saadun lonkkavamman takia."
+  },
+  {
+   "wk": 3,
+   "opp": "LAC",
+   "pf": 24,
+   "pa": 16,
+   "head": "Viisi pallonmenetystä, silti voitto",
+   "recap": "Bills voitti, vaikka menetti pallon viisi kertaa. Edellisen kerran se oli onnistunut samassa vuonna 1997. Chargers karkasi Billsin kahden ensimmäisen menetyksen turvin 10–0-johtoon, ja puoliajalla oli tasan 10–10. Ratkaisu tuli puolustukselta: C.J. Gardner-Johnson sieppasi Justin Herbertin syötön maaliviivalla, ja Josh Allen juoksi 1 jaardin TD:n 7.35 ennen loppua, mikä antoi Billsille ensimmäisen johdon. Neljännen downin pysäytyksen jälkeen James Cook (154 juoksujaardia) teki 3 jaardin maalin. Chargersin kuusi hyökkäystä päättyi Billsin 30 jaardin sisäpuolelle, mutta niistä syntyi vain touchdown ja kolme kenttämaalia. Allen nousi kahdella juoksumaalillaan Thurman Thomasin ja Andre Reedin rinnalle seuran touchdown-ennätyksessä (87)."
+  },
+  {
+   "wk": 4,
+   "opp": "NE",
+   "pf": 26,
+   "pa": 29,
+   "head": "Kauden ainoa tappio: Chism viimeisellä hyökkäyksellä",
+   "recap": "Patriots voitti ensimmäisenä vierasjoukkueena Billsin uudella stadionilla. Drake Maye menetti pallon kahdesti ensimmäisellä puoliajalla, mutta heitti lopulta 269 jaardia ja kolme TD:tä. Bills johti 26–21 Keon Colemanin 34 jaardin TD-kopin jälkeen, kunnes Maye ajoi 73 jaardin hyökkäyksen ja Efton Chism III nappasi yhden käden TD-syötön 1.50 ennen loppua. Billsin viimeinen hyökkäys päättyi Allenin sieppaukseen Craig Woodsonille. Allen syötti 253 jaardia ja juoksi maalin, jolla hän ohitti Thomasin ja Reedin seuran touchdown-ennätyksessä. DJ Moore poistui olkapäävamman takia ensimmäisellä puoliajalla ja jäi sivuun kahdesta seuraavasta ottelusta."
+  },
+  {
+   "wk": 5,
+   "opp": "@LAR",
+   "pf": 37,
+   "pa": 34,
+   "ot": true,
+   "head": "Rousseaun blokki ja Bassin potku jatkoajalla",
+   "recap": "Maanantai-illan trillerissä johto vaihtui kuusi kertaa. James Cook vei Billsin johtoon 1.39 ennen loppua, mutta Matthew Stafford (383 jaardia, 3 TD) ajoi Ramsin tasoihin, ja Kyren Williams puski maaliin 4 sekuntia ennen loppua. Jatkoajalla Cook menetti pallon, mutta Greg Rousseau blokkasi Harrison Mevisin kenttämaaliyrityksen. Sen jälkeen Allen juoksi 19 ja 13 jaardia, ja Tyler Bass potkaisi 45 jaardin voittomaalin. Allen keräsi 331 jaardia (210 syöttäen, 121 juosten) ja voitti uransa ensimmäisen jatkoaikaottelun. Ramsin Puka Nacua nappasi uransa ennätykselliset 17 syöttöä. Oikea tackle Spencer Brown loukkasi selkänsä."
+  },
+  {
+   "wk": 6,
+   "opp": "@LV",
+   "pf": 33,
+   "pa": 30,
+   "head": "Allen Jim Kellyn rinnalle",
+   "recap": "Bills ei menettänyt Las Vegasissa palloa kertaakaan, mikä tapahtui kauden aikana ensimmäistä kertaa. Edellisissä kolmessa ottelussa menetyksiä oli kertynyt yhdeksän. Allen heitti 255 jaardia ja kaksi TD:tä ja nousi Jim Kellyn rinnalle seuran syöttö-TD-ennätyksessä (258). Raiders tasoitti 23–23:een, mutta James Cookin 3 jaardin juoksu 4.43 ennen loppua ja Tyler Bassin 38 jaardin kenttämaali ratkaisivat, eikä Tre Tuckerin 44 jaardin TD 1.32 ennen loppua riittänyt Raidersille. Neljännen neljänneksen alussa puolustus pysäytti Raidersin 1 jaardin linjalle: Greg Gaines kaatoi Ashton Jeantyn tappiolle ja Davison Igbinosun torjui syötön maalialueella. C.J. Gardner-Johnson ajettiin ulos ensimmäisellä puoliajalla sylkemisestä."
+  },
+  {
+   "wk": 7,
+   "bye": true
+  },
+  {
+   "wk": 8,
+   "opp": "BAL",
+   "pf": 36,
+   "pa": 10,
+   "head": "Toisen puoliajan murskavoitto, Jackson loukkaantui",
+   "recap": "Vapaaviikon jälkeen Bills murskasi Ravensin toisella puoliajalla. Lamar Jackson loukkasi oikean peukalonsa jo Baltimoren ensimmäisellä hyökkäyspelillä osuessaan Greg Rousseaun käteen. Myös Tyler Huntley loukkaantui, ja Ravens pelasi loppuun debytoivalla kolmosvartijalla Joe Fagnanolla. Bills johti vain 16–10 toisen puoliajan alussa, mutta teki sen jälkeen touchdownin kolmella neljästä hyökkäyksestään: Cook juoksi maaliin DJ Mooren 49 jaardin kopin jälkeen, ja Kincaid ja Moore nappasivat TD-syötöt. Allen heitti 289 jaardia ja kaksi TD:tä ja juoksi maalin. Puolustus pakotti kolme menetystä ja päästi vain 144 jaardia. Tyler Bass teki kolme kenttämaalia, pisimmän 56 jaardista, ja rikkoi seuran putkiennätyksen (21 peräkkäistä onnistumista)."
+  },
+  {
+   "wk": 9,
+   "opp": "@MIN",
+   "pf": 23,
+   "pa": 6,
+   "head": "Puolustus näivetti Vikingsin",
+   "recap": "Maanantai-illan vääntö Minneapolisissa, jossa Bills piti palloa 42.32. Vikings pelasi ilman loukkaantunutta Kyler Murrayta, ja Carson Wentz jäi lukemiin 8/25 ja 81 jaardia sekä kolmeen menetykseen. Allen löysi Keleki Latun 25 jaardin TD-syötöllä 44 sekuntia ennen puoliaikaa, Tyler Bass lisäsi kolme kenttämaalia, ja James Cook (31 yritystä, 107 jaardia) juoksi lopussa maaliin. Linebackerit Terrel Bernard ja Dorian Williams sieppasivat kumpikin syötön, ja Justin Jefferson jäi kolmeen koppiin. Bills nousi 7–1:een, mikä on sen paras alku sitten vuoden 1993."
+  },
+  {
+   "wk": 10,
+   "opp": "@NYJ",
+   "pf": 31,
+   "pa": 12,
+   "head": "Cookin 74 jaardin juoksu sinetöi",
+   "recap": "Bills otti toisella puoliajalla ohjat ja nousi 8–1:een, mikä on seuran paras alku sitten vuoden 1991. Puoliajalla johto oli vain 10–6, ja Jets kirosi 10–9:ään tulokas Cade Klubnikin johdolla, kun Geno Smith oli loukannut nilkkansa. Sen jälkeen Allen löysi Dalton Kincaidin 54 jaardin syötöllä ja juoksi itse maaliin, heitti DJ Moorelle 45 jaardin TD:n, ja James Cook (157 jaardia) sinetöi ottelun 74 jaardin TD-juoksulla. Jason Sanders teki Jetsin kaikki pisteet neljällä kenttämaalilla. Allen ohitti 325 runkosarjan touchdownillaan Peyton Manningin ennätyksen ensimmäisten kymmenen kauden ajalta. Dee Alford sai aivotärähdyksen ja Dorian Williams pohjevamman."
+  },
+  {
+   "wk": 11,
+   "opp": "MIA",
+   "pf": 26,
+   "pa": 9,
+   "head": "Taas ilman päästettyä touchdownia",
+   "recap": "Bills johti avausmaalista loppuun asti, ja puolustus piti Dolphinsin jälleen ilman touchdownia: Miami sai vain kolme Daniel Carlsonin kenttämaalia, 10 avausdownia ja 185 jaardia. Toista kertaa aloittanut Kyle McCord jäi lukemiin 12/33. Allen heitti kauden ennätykselliset 45 syöttöä, 304 jaardia ja TD:n DJ Moorelle, mutta myös kaksi sieppausta. James Cook juoksi 89 jaardia ja maalin. Tulokaspuntteri Tommy Doman Jr. heitti feikkipuntista syötön Keleki Latulle, ja Tyler Bass teki neljä kenttämaalia, mutta hänen seuraennätykselliset 27 peräkkäistä onnistumistaan katkesivat ohi menneeseen 54 jaardin yritykseen. Greg Rousseau teki kaksi säkkiä (kaudella 10), ja Damar Hamlin sieppasi. Joe Brady on ensimmäinen ensimmäisen vuoden päävalmentaja sitten Jim Harbaughin 2011, jonka joukkue aloittaa 9–1."
+  },
+  {
+   "wk": 12,
+   "opp": "KC",
+   "pf": 13,
+   "pa": 10,
+   "head": "Bassin 57 jaardin potku viimeisellä sekunnilla",
+   "recap": "Kiitospäivän sadeottelu ratkesi viimeisellä sekunnilla. Märissä ja tuulisissa oloissa hyökkäykset takkusivat: Josh Allen jäi lukemiin 10/21 ja 81 jaardia, ja hänen kaksi sieppaustaan tulivat Chiefsin 20 jaardin sisäpuolelta. James Cook kantoi peliä 32 yrityksellä, 117 jaardilla ja Billsin ainoalla touchdownilla. Chiefsin Emmett Johnson katkaisi Billsin puolustuksen TD-tauon 1 jaardin juoksulla kolmannella neljänneksellä, mutta Harrison Butker ohitti 46 jaardin kenttämaalin noin kuusi minuuttia ennen loppua. Tommy Doman Jr. painoi Chiefsin kahdesti oman 10 jaardin linjan taakse. Matt Araizan viimeinen puntti osui osittaiseen blokkiin 15 sekuntia ennen loppua, Greg Dortch palautti sen Chiefsin 39 jaardin linjalle, ja Tyler Bass potkaisi 57 jaardin voittomaalin ajan loppuessa."
+  },
+  {
+   "wk": 13,
+   "opp": "@NE",
+   "pf": 24,
+   "pa": 26,
+   "head": "Allen pysäytettiin tuuman päähän maalista",
+   "recap": "Patriots voitti Billsin tällä kaudella toisen kerran ja katkaisi sen seitsemän ottelun voittoputken. Drake Mayen tuuraaja Tommy DeVito heitti 265 jaardia ja kaksi TD:tä (19/25), Andrés Borregales potkaisi neljä kenttämaalia neljästä, ja Patriots johti puoliajalla 20–10 sen jälkeen, kun Marcus Jones oli siepannut Allenin syötön. Bills nousi Dalton Kincaidin 7 jaardin TD-kopilla ja James Cookin 5 jaardin juoksulla 24–23-johtoon 11.27 ennen loppua, mutta Borregalesin 41 jaardin potku 7.13 ennen loppua käänsi ottelun uudelleen. Joe Brady lähti 4th & goal -tilanteessa 1 jaardin linjalta tavoittelemaan voittoa, mutta Allenin työntö pysäytettiin ja videotarkistus vahvisti ratkaisun; Patriots otti heti kaksi avausdownia ja ajoi kellon loppuun. Allen syötti 217 jaardia, kaksi TD:tä ja sieppauksen ja juoksi 70 jaardia, Khalil Shakir nappasi 90 jaardia ja 61 jaardin TD:n, Patriotsin Rhamondre Stevenson juoksi 92 jaardia, ja Ed Oliver ja TJ Parker säkittivät DeVitoa 1,5 kertaa kumpikin. Kincaid testattiin pään vamman varalta Robert Spillanen korkean taklauksen jälkeen, mutta hän palasi kentälle."
+  },
+  {
+   "wk": 14,
+   "opp": "@GB",
+   "head": "Allenin kirin 17 pisteen tappioasemasta",
+   "pf": 40,
+   "pa": 37,
+   "recap": "Sunnuntai-illan trilleri Lambeau Fieldillä kääntyi täysin toisella puoliajalla. Packers johti puoliajalla 23–13 ja Christian Watsonin 9 jaardin TD-kopin jälkeen 30–13, kun Jordan Love (25/35, 282 jaardia, 3 TD) oli heittänyt Matthew Goldenille (4 koppia, 94 jaardia) 38 jaardin maalin ja DJ Mooren kaadettu pallo oli poikinut Packersille kenttämaalin. Sen jälkeen Bills teki touchdownin viidellä peräkkäisellä hyökkäyksellään: Allen löysi Mooren, James Cook juoksi 34 jaardin maalin, Tyrell Shavers nappasi 10 jaardin TD:n Goldenin toisen maalin jälkeen, ja Allen puski voittomaalin 1 jaardin työnnöllä 21 sekuntia ennen loppua. Allen heitti 28/34, 256 jaardia, neljä TD:tä ja Xavier McKinneyn sieppaaman syötön sekä juoksi 49 jaardia; Moore nappasi 98 jaardia ja Khalil Shakir 9 koppia, ja Cook teki juoksu-TD:n 12. peräkkäisessä ottelussa, mikä sivuaa NFL:n ennätystä. Packersin Josh Jacobs juoksi 76 jaardia ja maalin, ja Trey Smack ohitti 59 jaardin kenttämaalin kolmannella neljänneksellä. Billsin nickel-kulma Dee Alford mursi kyynärvartensa ja ranteensa, ja Packersin Tucker Kraft kärrättiin kentältä."
+  },
+  {
+   "wk": 15,
+   "opp": "CHI",
+   "label": "LA 19.12.",
+   "upcoming": true,
+   "head": "AFC:n ja NFC:n kärkijoukkueet kohtaavat",
+   "preview": "Kahden 11–2-joukkueen kohtaamisessa vastakkain ovat AFC:n ja NFC:n kärkiehdokkaat. Bills tulee Highmark Stadiumille Green Bayn 40–37-kirivoiton jälkeen, kun se nousi 17 pisteen tappioasemasta Josh Allenin viiden touchdownin voimin; Chicago puolestaan voitti Miamin vieraissa 29–23 ja on nyt voittanut kahdeksan peräkkäistä, liigan pisin aktiivinen putki. Joukkueet eivät ole kohdanneet tällä kaudella, ja DJ Moore pelaa ensimmäistä kertaa entistä seuraansa vastaan. Bearsin Caleb Williams on heittänyt vähintään kaksi TD-syöttöä viidessä peräkkäisessä ottelussa, mutta osui kahdessa viime ottelussa vain noin puoleen syötöistään; Billsin puolustukselta puuttuu nickel-kulma Dee Alford (murtunut kyynärvarsi), jonka tilalle nousee Jordan Hancock, ja Greg Rousseaun (polvi) pelikunto on avoin, sillä ilman häntä Bills jäi Green Bayssa ilman säkkejä. Avainasetelma on Allenin pallonhallinta: hän on heittänyt sieppauksen seitsemässä peräkkäisessä ottelussa, kun taas James Cook tavoittelee NFL-ennätystä 13. peräkkäisellä juoksu-TD-ottelulla. Bills on 2,5 pisteen suosikki, ja yli/alle-raja on 52,5–54,5 pistettä."
+  },
+  {
+   "wk": 16,
+   "opp": "@DEN",
+   "future": true,
+   "label": "PE 25.12.",
+   "when": "Joulupäivä pe 25.12. · 16.30 ET = 23.30 Suomen aikaa · Netflix"
+  },
+  {
+   "wk": 17,
+   "opp": "@MIA",
+   "future": true,
+   "label": "SU 3.1.",
+   "when": "Su 3.1.2027 · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 18,
+   "opp": "NYJ",
+   "future": true,
+   "label": "AVOIN",
+   "when": "Päivä, aika ja kanava vahvistetaan viikon 17 jälkeen (viikonloppu 9.–10.1.2027)"
+  }
+ ],
+ "leaders": {
+  "receiving": [
+   [
+    "Khalil Shakir",
+    730
+   ],
+   [
+    "DJ Moore",
+    614
+   ],
+   [
+    "Dalton Kincaid",
+    579
+   ],
+   [
+    "Keon Coleman",
+    347
+   ],
+   [
+    "Ty Johnson",
+    292
+   ]
+  ],
+  "rushing": [
+   [
+    "James Cook III",
+    1326
+   ],
+   [
+    "Josh Allen",
+    452
+   ],
+   [
+    "Ray Davis",
+    67
+   ],
+   [
+    "Ty Johnson",
+    20
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "398,2",
+   "jaardia / ottelu"
+  ],
+  [
+   "145,5",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "29",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "15",
+   "riistoa (8 INT, 7 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "17",
+   "pisteen tappioasemasta Bills nousi Green Bayssa voittoon 40–37 tekemällä viisi touchdownia peräkkäin."
+  ],
+  [
+   "12",
+   "peräkkäistä ottelua juoksu-TD:llä: James Cook sivuaa LaDainian Tomlinsonin ja John Rigginsin NFL-ennätystä."
+  ],
+  [
+   "237",
+   "runkosarjan TD-syöttöä: Josh Allen tasoitti Green Bayssa Jim Kellyn seuraennätyksen."
+  ],
+  [
+   "2",
+   "tappiota kaudella, molemmat Patriotsille ja yhteensä viidellä pisteellä (26–29 ja 24–26)."
+  ],
+  [
+   "57",
+   "jaardin kenttämaali ajan päättyessä: Tyler Bass kaatoi Chiefsin 13–10 kiitospäivänä."
+  ],
+  [
+   "7",
+   "peräkkäistä ottelua, joissa Allen on heittänyt sieppauksen; kauden saldo 13."
+  ],
+  [
+   "5/5",
+   "Billsin punaisen alueen vierailut päättyivät Green Bayssa touchdowniin."
+  ],
+  [
+   "27/28",
+   "Tyler Bassin kenttämaalit, yli 50 jaardin potkuista 6/7."
+  ],
+  [
+   "12",
+   "Greg Rousseaun säkit kahdessatoista ottelussa."
+  ]
+ ],
+ "sources": "buffalobills.com, Bleacher Report ja Yardbarker (Chiefs-ottelun tilastot 26.11.), Boston Globe ja Yahoo Sports / AP (ottelun kulku), Fox Sports ja CalendarX (viikon 13 ottelu), aiemmat tilastot ESPN, CBS Sports, Pro Football Network ja Bills On SI. Otteluraportit ja ennakko: AP, ESPN, CBS Sports, buffalobills.com, NFL.com, Sports Illustrated, TeamRankings ja Dimers (kertoimet 27.–28.11.). Otteluohjelma: buffalobills.com ja NFL.com. Päivitys 30.11.: theScore, Yahoo Sports / Roundtable ja Pats Pulpit (Patriots–Chargers 35–10), TeamRankings ja Dimers (kertoimet 30.11.), Boston Globe (Patriotsin loukkaantumiset). Päivitys 1.12.: Democrat and Chronicle / Yahoo Sports (Palmer), Athlon Sports / Yahoo Sports (Brady, Allenin vire), TeamRankings (kerroin 1.12.). Päivitys 3.12.: patriots.com ja Bills On SI (viikon 13 viralliset loukkaantumisraportit 2.12.), Patriots On SI, Yahoo Sports / Democrat and Chronicle (Benford, Bradyn kommentit), Bills On SI (Palmer), Sports Illustrated / DraftKings ja TeamRankings (kerroin), buffalobills.com (otteluohjelma). Päivitys 5.12.: buffalobills.com ja BuffaLowDown (Billsin lopullinen loukkaantumisraportti 4.12.), patriots.com ja Boston.com (Patriotsin lopullinen raportti), TeamRankings ja Dimers (kerroin 4.12.). Päivitys 6.12.: Boston.com, NFLTradeRumors ja NBC Sports / ProFootballTalk (Patriotsin lauantain siirrot, Doubs), Yahoo Sports / Heavy (Bradyn pelipäivän päätökset 4.12.), VegasInsider (kerroin 5.12.). Päivitys 7.12.: ESPN (Patriots–Bills 26–24, boxscore ja ottelusivu), WCVB ja VAVEL (ottelun kulku), Boston.com (4. neljännes), Heavy (4th & goal -päätös), Bills On SI (sieppaus ja Kincaidin taklaus), buffalobills.com ja Yahoo Sports (inaktiiviset), Bills PR (Kincaid), AP / ABC News (Packers–Saints 33–20), TeamRankings (viikon 14 kerroin). Päivitys 7.12. iltapäivä: Democrat and Chronicle / Yahoo Sports (viikon 14 loukkaantumiset, Torrence), The Big Lead / Yahoo Sports ja ClutchPoints (Bradyn kommentit Colemanista), TeamRankings (kerroin). Päivitys 11.12.: packers.com (viralliset loukkaantumisraportit 9.–10.12.), Bills On SI, Yahoo Sports / Buffalo Rumblings ja Heavy (Rousseau, Sanders, Dawkins, Van Ness), TeamRankings ja Dimers (kerroin 10.12.). Päivitys 12.12.: NBC Sports / ProFootballTalk ja Lombardi Ave (Packersin lopullinen loukkaantumisraportti 11.12.), Lombardi Ave ja Sureno (Billsin lopullinen raportti, Rousseau), Sports Illustrated / DraftKings ja TeamRankings (kerroin 11.12.). Päivitys 13.12.: packers.com ja NFLTradeRumors (Packersin lauantain siirrot 12.12.), Packers On SI (siirtojen taustat), Yahoo Sports ja NBC Sports (Jacobs), CBS Sports ja Covers (kerroin ja sää 12.12.). Päivitys 14.12.: packers.com, NBC Sports / ProFootballTalk, BuffaLowDown ja Yahoo Sports (ottelun inaktiiviset 13.12.). Päivitys 14.12. ilta: buffalobills.com, ESPN ja Yahoo Sports (Bills–Packers 40–37, ottelun kulku), StatChasers (boxscore), buffalobills.com/team/stats (kauden tilastot ennen viikkoa 14), Banged Up Bills (ottelun loukkaantumiset), Athlon Sports ja Pro Football Rumors (Alford), chicagobears.com ja CBS Sports (Bears–Dolphins 29–23), Sports Illustrated ja Dimers (viikon 15 kerroin)."
+}
