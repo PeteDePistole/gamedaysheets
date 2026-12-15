@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "MIA",
    "pf": 27,
    "pa": 13,
-   "head": "Kirk Cousins syötti: 21/30, 160 jaardia, 3 TD, 2 sieppausta",
+   "head": "Kirk Cousins syötti 160 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 27–13 Miami Dolphins.",
     "Kirk Cousins syötti: 21/30, 160 jaardia, 3 TD, 2 sieppausta. Ashton Jeanty juoksi: 23 yritystä, 102 jaardia. Ashton Jeanty nappasi: 6 koppia, 45 jaardia, 2 TD.",
@@ -42,7 +42,7 @@
    "opp": "@LAC",
    "pf": 26,
    "pa": 14,
-   "head": "Kirk Cousins syötti: 19/29, 253 jaardia, 3 TD, 1 sieppausta",
+   "head": "Kirk Cousins syötti 253 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (SoFi Stadium): Las Vegas Raiders 26–14 Los Angeles Chargers.",
     "Kirk Cousins syötti: 19/29, 253 jaardia, 3 TD, 1 sieppausta. Ashton Jeanty juoksi: 21 yritystä, 48 jaardia. Tre Tucker nappasi: 5 koppia, 119 jaardia, 1 TD.",
@@ -54,7 +54,7 @@
    "opp": "@NO",
    "pf": 35,
    "pa": 27,
-   "head": "Kirk Cousins syötti: 22/33, 248 jaardia, 3 TD",
+   "head": "Kirk Cousins syötti 248 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Caesars Superdome): Las Vegas Raiders 35–27 New Orleans Saints.",
     "Kirk Cousins syötti: 22/33, 248 jaardia, 3 TD. Ashton Jeanty juoksi: 19 yritystä, 56 jaardia. Brock Bowers nappasi: 10 koppia, 116 jaardia, 1 TD.",
@@ -66,7 +66,7 @@
    "opp": "KC",
    "pf": 27,
    "pa": 30,
-   "head": "Kirk Cousins syötti: 31/52, 365 jaardia, 2 TD, 1 sieppausta",
+   "head": "Kirk Cousins syötti 365 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 27–30 Kansas City Chiefs.",
     "Kirk Cousins syötti: 31/52, 365 jaardia, 2 TD, 1 sieppausta. Ashton Jeanty juoksi: 15 yritystä, 58 jaardia. Brock Bowers nappasi: 6 koppia, 86 jaardia, 1 TD.",
@@ -78,7 +78,7 @@
    "opp": "@NE",
    "pf": 17,
    "pa": 45,
-   "head": "Kirk Cousins syötti: 19/28, 243 jaardia, 1 TD",
+   "head": "Kirk Cousins syötti 243 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Gillette Stadium): Las Vegas Raiders 17–45 New England Patriots.",
     "Kirk Cousins syötti: 19/28, 243 jaardia, 1 TD. Ashton Jeanty juoksi: 10 yritystä, 27 jaardia. Brock Bowers nappasi: 8 koppia, 110 jaardia, 1 TD.",
@@ -90,7 +90,7 @@
    "opp": "BUF",
    "pf": 30,
    "pa": 33,
-   "head": "Kirk Cousins syötti: 23/41, 313 jaardia, 2 TD, 1 sieppausta",
+   "head": "Kirk Cousins syötti 313 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 30–33 Buffalo Bills.",
     "Kirk Cousins syötti: 23/41, 313 jaardia, 2 TD, 1 sieppausta. Mike Washington Jr. juoksi: 9 yritystä, 43 jaardia. Tre Tucker nappasi: 5 koppia, 97 jaardia, 2 TD.",
@@ -102,7 +102,7 @@
    "opp": "LAR",
    "pf": 21,
    "pa": 35,
-   "head": "Kirk Cousins syötti: 26/44, 295 jaardia, 2 TD",
+   "head": "Kirk Cousins syötti 295 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 21–35 Los Angeles Rams.",
     "Kirk Cousins syötti: 26/44, 295 jaardia, 2 TD. Mike Washington Jr. juoksi: 6 yritystä, 27 jaardia. Tre Tucker nappasi: 5 koppia, 103 jaardia, 1 TD.",
@@ -114,7 +114,7 @@
    "opp": "@NYJ",
    "pf": 38,
    "pa": 33,
-   "head": "Kirk Cousins syötti: 19/26, 247 jaardia, 3 TD",
+   "head": "Kirk Cousins syötti 247 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (MetLife Stadium): Las Vegas Raiders 38–33 New York Jets.",
     "Kirk Cousins syötti: 19/26, 247 jaardia, 3 TD. Mike Washington Jr. juoksi: 25 yritystä, 83 jaardia. Brock Bowers nappasi: 7 koppia, 92 jaardia, 2 TD.",
@@ -126,7 +126,7 @@
    "opp": "@SF",
    "pf": 17,
    "pa": 38,
-   "head": "Kirk Cousins syötti: 22/32, 216 jaardia, 1 TD, 3 sieppausta",
+   "head": "Kirk Cousins syötti 216 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Levi's Stadium): Las Vegas Raiders 17–38 San Francisco 49ers.",
     "Kirk Cousins syötti: 22/32, 216 jaardia, 1 TD, 3 sieppausta. Ashton Jeanty juoksi: 6 yritystä, 25 jaardia. Brock Bowers nappasi: 7 koppia, 111 jaardia, 1 TD.",
@@ -138,7 +138,7 @@
    "opp": "SEA",
    "pf": 13,
    "pa": 21,
-   "head": "Fernando Mendoza syötti: 17/29, 143 jaardia",
+   "head": "Fernando Mendoza syötti 143 jaardia",
    "recap": [
     "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 13–21 Seattle Seahawks.",
     "Fernando Mendoza syötti: 17/29, 143 jaardia. Mike Washington Jr. juoksi: 8 yritystä, 23 jaardia. Ashton Jeanty nappasi: 4 koppia, 46 jaardia.",
@@ -150,7 +150,7 @@
    "opp": "@DEN",
    "pf": 24,
    "pa": 38,
-   "head": "Fernando Mendoza syötti: 18/37, 267 jaardia, 3 TD, 1 sieppau",
+   "head": "Fernando Mendoza syötti 267 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Empower Field at Mile High): Las Vegas Raiders 24–38 Denver Broncos.",
     "Fernando Mendoza syötti: 18/37, 267 jaardia, 3 TD, 1 sieppausta. Ashton Jeanty juoksi: 11 yritystä, 79 jaardia. Ashton Jeanty nappasi: 5 koppia, 90 jaardia, 1 TD.",
@@ -162,7 +162,7 @@
    "opp": "@CLE",
    "pf": 16,
    "pa": 13,
-   "head": "Fernando Mendoza syötti: 11/15, 174 jaardia, 1 TD",
+   "head": "Fernando Mendoza syötti 174 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Huntington Bank Field): Las Vegas Raiders 16–13 Cleveland Browns.",
     "Fernando Mendoza syötti: 11/15, 174 jaardia, 1 TD. Ashton Jeanty juoksi: 15 yritystä, 42 jaardia. Michael Mayer nappasi: 5 koppia, 73 jaardia, 1 TD.",
@@ -178,7 +178,7 @@
    "opp": "LAC",
    "pf": 18,
    "pa": 41,
-   "head": "Fernando Mendoza syötti: 17/33, 211 jaardia",
+   "head": "Fernando Mendoza syötti 211 jaardia",
    "recap": [
     "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 18–41 Los Angeles Chargers.",
     "Fernando Mendoza syötti: 17/33, 211 jaardia. Mike Washington Jr. juoksi: 8 yritystä, 58 jaardia. Tre Tucker nappasi: 5 koppia, 87 jaardia, 1 TD.",
@@ -896,7 +896,7 @@
       "Syöttö-TD"
      ]
     ],
-    "desc": "QB · 92 syöttöjaardit"
+    "desc": "QB · 92 syöttöjaardia"
    },
    {
     "u": "off",
@@ -928,7 +928,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 417 juoksujaardit"
+    "desc": "RB · 417 juoksujaardia"
    },
    {
     "u": "off",
@@ -956,7 +956,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 508 vastaanottojaardit"
+    "desc": "TE · 508 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1025,7 +1025,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "WR · 36 vastaanottojaardit"
+    "desc": "WR · 36 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1062,7 +1062,7 @@
       "Säkit"
      ]
     ],
-    "desc": "NT · 1,0 säkit"
+    "desc": "NT · 1,0 säkkiä"
    },
    {
     "u": "def",
@@ -1082,7 +1082,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DE · 14 taklaukset"
+    "desc": "DE · 14 taklausta"
    },
    {
     "u": "def",
@@ -1106,7 +1106,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 14 taklaukset"
+    "desc": "OLB · 14 taklausta"
    },
    {
     "u": "def",
@@ -1126,7 +1126,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 29 taklaukset"
+    "desc": "ILB · 29 taklausta"
    },
    {
     "u": "def",
@@ -1146,7 +1146,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 11 taklaukset"
+    "desc": "ILB · 11 taklausta"
    },
    {
     "u": "def",
@@ -1181,7 +1181,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 27 taklaukset"
+    "desc": "CB · 27 taklausta"
    },
    {
     "u": "def",

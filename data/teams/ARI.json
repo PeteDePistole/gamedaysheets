@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "@LAC",
    "pf": 26,
    "pa": 14,
-   "head": "Jacoby Brissett syötti: 27/37, 277 jaardia, 1 TD",
+   "head": "Jacoby Brissett syötti 277 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (SoFi Stadium): Arizona Cardinals 26–14 Los Angeles Chargers.",
     "Jacoby Brissett syötti: 27/37, 277 jaardia, 1 TD. Tyler Allgeier juoksi: 17 yritystä, 61 jaardia. Trey McBride nappasi: 9 koppia, 95 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "SEA",
    "pf": 7,
    "pa": 31,
-   "head": "Jacoby Brissett syötti: 17/28, 95 jaardia, 1 TD, 1 sieppaust",
+   "head": "Jacoby Brissett syötti 95 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (State Farm Stadium): Arizona Cardinals 7–31 Seattle Seahawks.",
     "Jacoby Brissett syötti: 17/28, 95 jaardia, 1 TD, 1 sieppausta. Jeremiyah Love juoksi: 9 yritystä, 29 jaardia. Trey McBride nappasi: 8 koppia, 41 jaardia, 1 TD.",
@@ -54,7 +54,7 @@
    "opp": "@SF",
    "pf": 30,
    "pa": 36,
-   "head": "Jacoby Brissett syötti: 38/52, 280 jaardia, 2 TD",
+   "head": "Jacoby Brissett syötti 280 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Levi's Stadium): Arizona Cardinals 30–36 San Francisco 49ers.",
     "Jacoby Brissett syötti: 38/52, 280 jaardia, 2 TD. Jeremiyah Love juoksi: 21 yritystä, 90 jaardia. Michael Wilson nappasi: 11 koppia, 89 jaardia, 1 TD.",
@@ -66,7 +66,7 @@
    "opp": "@NYG",
    "pf": 24,
    "pa": 36,
-   "head": "Jacoby Brissett syötti: 21/35, 166 jaardia, 2 TD, 3 sieppaus",
+   "head": "Jacoby Brissett syötti 166 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (MetLife Stadium): Arizona Cardinals 24–36 New York Giants.",
     "Jacoby Brissett syötti: 21/35, 166 jaardia, 2 TD, 3 sieppausta. Jeremiyah Love juoksi: 14 yritystä, 63 jaardia. Michael Wilson nappasi: 7 koppia, 95 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "DET",
    "pf": 21,
    "pa": 45,
-   "head": "Jacoby Brissett syötti: 29/47, 292 jaardia, 3 TD, 1 sieppaus",
+   "head": "Jacoby Brissett syötti 292 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (State Farm Stadium): Arizona Cardinals 21–45 Detroit Lions.",
     "Jacoby Brissett syötti: 29/47, 292 jaardia, 3 TD, 1 sieppausta. Jeremiyah Love juoksi: 12 yritystä, 22 jaardia. Kendrick Bourne nappasi: 5 koppia, 70 jaardia.",
@@ -90,7 +90,7 @@
    "opp": "@LAR",
    "pf": 18,
    "pa": 16,
-   "head": "Jacoby Brissett syötti: 24/35, 218 jaardia, 1 sieppausta",
+   "head": "Jacoby Brissett syötti 218 jaardia",
    "recap": [
     "Vierasottelu (SoFi Stadium): Arizona Cardinals 18–16 Los Angeles Rams.",
     "Jacoby Brissett syötti: 24/35, 218 jaardia, 1 sieppausta. Bam Knight juoksi: 15 yritystä, 80 jaardia. Trey McBride nappasi: 7 koppia, 53 jaardia.",
@@ -102,7 +102,7 @@
    "opp": "DEN",
    "pf": 16,
    "pa": 30,
-   "head": "Jacoby Brissett syötti: 27/48, 272 jaardia, 1 TD",
+   "head": "Jacoby Brissett syötti 272 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (State Farm Stadium): Arizona Cardinals 16–30 Denver Broncos.",
     "Jacoby Brissett syötti: 27/48, 272 jaardia, 1 TD. Bam Knight juoksi: 7 yritystä, 48 jaardia. Trey McBride nappasi: 10 koppia, 111 jaardia, 1 TD.",
@@ -115,7 +115,7 @@
    "pf": 33,
    "pa": 30,
    "ot": true,
-   "head": "Gardner Minshew II syötti: 17/23, 188 jaardia, 3 TD",
+   "head": "Gardner Minshew II syötti 188 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (AT&T Stadium): Arizona Cardinals 33–30 Dallas Cowboys jatkoajalla.",
     "Gardner Minshew II syötti: 17/23, 188 jaardia, 3 TD. Tyler Allgeier juoksi: 11 yritystä, 147 jaardia, 1 TD. Michael Wilson nappasi: 8 koppia, 111 jaardia, 1 TD.",
@@ -127,7 +127,7 @@
    "opp": "@SEA",
    "pf": 3,
    "pa": 17,
-   "head": "Gardner Minshew II syötti: 21/30, 166 jaardia",
+   "head": "Gardner Minshew II syötti 166 jaardia",
    "recap": [
     "Vierasottelu (Lumen Field): Arizona Cardinals 3–17 Seattle Seahawks.",
     "Gardner Minshew II syötti: 21/30, 166 jaardia. Tyler Allgeier juoksi: 17 yritystä, 46 jaardia. Michael Wilson nappasi: 6 koppia, 60 jaardia.",
@@ -139,7 +139,7 @@
    "opp": "LAR",
    "pf": 6,
    "pa": 34,
-   "head": "Carson Beck syötti: 11/18, 108 jaardia, 2 sieppausta",
+   "head": "Carson Beck syötti 108 jaardia",
    "recap": [
     "Kotiottelu (State Farm Stadium): Arizona Cardinals 6–34 Los Angeles Rams.",
     "Carson Beck syötti: 11/18, 108 jaardia, 2 sieppausta. Bam Knight juoksi: 5 yritystä, 19 jaardia. Trey McBride nappasi: 5 koppia, 37 jaardia.",
@@ -151,7 +151,7 @@
    "opp": "@KC",
    "pf": 7,
    "pa": 34,
-   "head": "Josh Johnson syötti: 18/31, 155 jaardia, 1 TD",
+   "head": "Josh Johnson syötti 155 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Arrowhead Stadium): Arizona Cardinals 7–34 Kansas City Chiefs.",
     "Josh Johnson syötti: 18/31, 155 jaardia, 1 TD. Bam Knight juoksi: 7 yritystä, 35 jaardia. Harrison Wallace III nappasi: 4 koppia, 57 jaardia.",
@@ -163,7 +163,7 @@
    "opp": "WAS",
    "pf": 17,
    "pa": 27,
-   "head": "Kedon Slovis syötti: 8/11, 98 jaardia, 1 TD, 1 sieppausta",
+   "head": "Kedon Slovis syötti 98 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (State Farm Stadium): Arizona Cardinals 17–27 Washington Commanders.",
     "Kedon Slovis syötti: 8/11, 98 jaardia, 1 TD, 1 sieppausta. Tyler Allgeier juoksi: 21 yritystä, 83 jaardia. Trey McBride nappasi: 6 koppia, 67 jaardia, 1 TD.",
@@ -175,7 +175,7 @@
    "opp": "PHI",
    "pf": 39,
    "pa": 38,
-   "head": "Kedon Slovis syötti: 17/23, 309 jaardia, 3 TD, 1 sieppausta",
+   "head": "Kedon Slovis syötti 309 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (State Farm Stadium): Arizona Cardinals 39–38 Philadelphia Eagles.",
     "Kedon Slovis syötti: 17/23, 309 jaardia, 3 TD, 1 sieppausta. Tyler Allgeier juoksi: 29 yritystä, 141 jaardia, 1 TD. Reggie Virgil nappasi: 2 koppia, 114 jaardia, 2 TD.",
@@ -871,7 +871,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 407 syöttöjaardit"
+    "desc": "QB · 407 syöttöjaardia"
    },
    {
     "u": "off",
@@ -900,7 +900,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "RB · 276 juoksujaardit"
+    "desc": "RB · 276 juoksujaardia"
    },
    {
     "u": "off",
@@ -928,7 +928,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 166 vastaanottojaardit"
+    "desc": "TE · 166 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1003,7 +1003,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 546 vastaanottojaardit"
+    "desc": "WR · 546 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1028,7 +1028,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 263 vastaanottojaardit"
+    "desc": "WR · 263 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1085,7 +1085,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 22 taklaukset"
+    "desc": "DT · 22 taklausta"
    },
    {
     "u": "def",
@@ -1109,7 +1109,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 36 taklaukset"
+    "desc": "DE · 36 taklausta"
    },
    {
     "u": "def",
@@ -1133,7 +1133,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 25 taklaukset"
+    "desc": "OLB · 25 taklausta"
    },
    {
     "u": "def",
@@ -1158,7 +1158,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "MLB · 28 taklaukset"
+    "desc": "MLB · 28 taklausta"
    },
    {
     "u": "def",
@@ -1178,7 +1178,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 10 taklaukset"
+    "desc": "OLB · 10 taklausta"
    },
    {
     "u": "def",
@@ -1198,7 +1198,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 14 taklaukset"
+    "desc": "CB · 14 taklausta"
    }
   ],
   "st": []

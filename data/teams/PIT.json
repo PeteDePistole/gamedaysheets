@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Pittsburgh Steelers",
   "abbr": "PIT",
-  "division": "American Football Conference",
+  "division": "AFC North",
   "coach": "Mike McCarthy",
   "season": 2026,
   "record": "8–5",
@@ -30,7 +30,7 @@
    "opp": "ATL",
    "pf": 20,
    "pa": 13,
-   "head": "Aaron Rodgers syötti: 24/40, 221 jaardia, 1 TD",
+   "head": "Aaron Rodgers syötti 221 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 20–13 Atlanta Falcons.",
     "Aaron Rodgers syötti: 24/40, 221 jaardia, 1 TD. Jaylen Warren juoksi: 10 yritystä, 46 jaardia. Michael Pittman Jr. nappasi: 3 koppia, 58 jaardia.",
@@ -42,7 +42,7 @@
    "opp": "@NE",
    "pf": 3,
    "pa": 20,
-   "head": "Aaron Rodgers syötti: 23/39, 187 jaardia, 1 sieppausta",
+   "head": "Aaron Rodgers syötti 187 jaardia",
    "recap": [
     "Vierasottelu (Gillette Stadium): Pittsburgh Steelers 3–20 New England Patriots.",
     "Aaron Rodgers syötti: 23/39, 187 jaardia, 1 sieppausta. Jaylen Warren juoksi: 11 yritystä, 43 jaardia. Germie Bernard nappasi: 4 koppia, 35 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "CIN",
    "pf": 30,
    "pa": 27,
-   "head": "Aaron Rodgers syötti: 19/34, 292 jaardia, 3 TD, 1 sieppausta",
+   "head": "Aaron Rodgers syötti 292 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 30–27 Cincinnati Bengals.",
     "Aaron Rodgers syötti: 19/34, 292 jaardia, 3 TD, 1 sieppausta. Jaylen Warren juoksi: 17 yritystä, 127 jaardia. Darnell Washington nappasi: 3 koppia, 67 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "@CLE",
    "pf": 24,
    "pa": 27,
-   "head": "Aaron Rodgers syötti: 22/40, 299 jaardia, 3 TD, 2 sieppausta",
+   "head": "Aaron Rodgers syötti 299 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Huntington Bank Field): Pittsburgh Steelers 24–27 Cleveland Browns.",
     "Aaron Rodgers syötti: 22/40, 299 jaardia, 3 TD, 2 sieppausta. Jaylen Warren juoksi: 17 yritystä, 93 jaardia. DK Metcalf nappasi: 5 koppia, 115 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "IND",
    "pf": 34,
    "pa": 22,
-   "head": "Aaron Rodgers syötti: 22/31, 235 jaardia, 3 TD",
+   "head": "Aaron Rodgers syötti 235 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 34–22 Indianapolis Colts.",
     "Aaron Rodgers syötti: 22/31, 235 jaardia, 3 TD. Jaylen Warren juoksi: 15 yritystä, 101 jaardia, 1 TD. Jaylen Warren nappasi: 6 koppia, 87 jaardia, 1 TD.",
@@ -91,7 +91,7 @@
    "pf": 26,
    "pa": 19,
    "ot": true,
-   "head": "Aaron Rodgers syötti: 33/49, 253 jaardia, 2 TD, 1 sieppausta",
+   "head": "Aaron Rodgers syötti 253 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Raymond James Stadium): Pittsburgh Steelers 26–19 Tampa Bay Buccaneers jatkoajalla.",
     "Aaron Rodgers syötti: 33/49, 253 jaardia, 2 TD, 1 sieppausta. Jaylen Warren juoksi: 14 yritystä, 50 jaardia. DK Metcalf nappasi: 11 koppia, 93 jaardia.",
@@ -103,7 +103,7 @@
    "opp": "@NO",
    "pf": 16,
    "pa": 10,
-   "head": "Aaron Rodgers syötti: 19/30, 212 jaardia, 1 TD",
+   "head": "Aaron Rodgers syötti 212 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Stade de France): Pittsburgh Steelers 16–10 New Orleans Saints.",
     "Aaron Rodgers syötti: 19/30, 212 jaardia, 1 TD. Jaylen Warren juoksi: 18 yritystä, 101 jaardia. DK Metcalf nappasi: 2 koppia, 56 jaardia.",
@@ -115,7 +115,7 @@
    "opp": "CLE",
    "pf": 27,
    "pa": 6,
-   "head": "Aaron Rodgers syötti: 13/25, 172 jaardia, 1 sieppausta",
+   "head": "Aaron Rodgers syötti 172 jaardia",
    "recap": [
     "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 27–6 Cleveland Browns.",
     "Aaron Rodgers syötti: 13/25, 172 jaardia, 1 sieppausta. Jaylen Warren juoksi: 17 yritystä, 143 jaardia, 1 TD. Darnell Washington nappasi: 3 koppia, 94 jaardia.",
@@ -131,7 +131,7 @@
    "opp": "@CIN",
    "pf": 18,
    "pa": 38,
-   "head": "Aaron Rodgers syötti: 15/29, 143 jaardia, 2 TD",
+   "head": "Aaron Rodgers syötti 143 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Paycor Stadium): Pittsburgh Steelers 18–38 Cincinnati Bengals.",
     "Aaron Rodgers syötti: 15/29, 143 jaardia, 2 TD. Lew Nichols juoksi: 6 yritystä, 43 jaardia. DK Metcalf nappasi: 2 koppia, 54 jaardia, 1 TD.",
@@ -143,7 +143,7 @@
    "opp": "@PHI",
    "pf": 16,
    "pa": 19,
-   "head": "Aaron Rodgers syötti: 30/44, 227 jaardia, 1 TD",
+   "head": "Aaron Rodgers syötti 227 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lincoln Financial Field): Pittsburgh Steelers 16–19 Philadelphia Eagles.",
     "Aaron Rodgers syötti: 30/44, 227 jaardia, 1 TD. Aaron Rodgers juoksi: 5 yritystä, 29 jaardia. Max Hurleman nappasi: 6 koppia, 61 jaardia, 1 TD.",
@@ -155,10 +155,10 @@
    "opp": "DEN",
    "pf": 27,
    "pa": 5,
-   "head": "Mason Rudolph syötti: 9/15, 142 jaardia, 1 TD",
+   "head": "Mason Rudolph syötti 142 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 27–5 Denver Broncos.",
-    "Mason Rudolph syötti: 9/15, 142 jaardia, 1 TD. Rico Dowdle juoksi: 11 yritystä, 71 jaardia. Germie Bernard nappasi: 1 koppia, 58 jaardia.",
+    "Mason Rudolph syötti: 9/15, 142 jaardia, 1 TD. Rico Dowdle juoksi: 11 yritystä, 71 jaardia. Germie Bernard nappasi: 1 koppi, 58 jaardia.",
     "Ottelun jälkeen tilanne 7–4."
    ]
   },
@@ -167,7 +167,7 @@
    "opp": "HOU",
    "pf": 13,
    "pa": 10,
-   "head": "Mason Rudolph syötti: 20/29, 286 jaardia, 1 TD, 1 sieppausta",
+   "head": "Mason Rudolph syötti 286 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 13–10 Houston Texans.",
     "Mason Rudolph syötti: 20/29, 286 jaardia, 1 TD, 1 sieppausta. Jaylen Warren juoksi: 18 yritystä, 63 jaardia. DK Metcalf nappasi: 4 koppia, 59 jaardia.",
@@ -179,7 +179,7 @@
    "opp": "@JAX",
    "pf": 9,
    "pa": 27,
-   "head": "Mason Rudolph syötti: 19/30, 231 jaardia, 1 sieppausta",
+   "head": "Mason Rudolph syötti 231 jaardia",
    "recap": [
     "Vierasottelu (EverBank Stadium): Pittsburgh Steelers 9–27 Jacksonville Jaguars.",
     "Mason Rudolph syötti: 19/30, 231 jaardia, 1 sieppausta. Jaylen Warren juoksi: 13 yritystä, 42 jaardia. DK Metcalf nappasi: 3 koppia, 91 jaardia.",
@@ -195,7 +195,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
    "preview": [
     "Pittsburgh Steelers (8–5) isännöi Baltimore Ravens -joukkueen (4–9), Acrisure Stadium.",
-    "Pittsburgh Steelers: 6. sijalla, American Football Conference. Baltimore Ravens: 11. sijalla, American Football Conference.",
+    "Pittsburgh Steelers: 6. sijalla, AFC. Baltimore Ravens: 11. sijalla, AFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
    ]
   },
@@ -918,7 +918,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 294 juoksujaardit"
+    "desc": "RB · 294 juoksujaardia"
    },
    {
     "u": "off",
@@ -946,7 +946,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 341 vastaanottojaardit"
+    "desc": "TE · 341 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1019,7 +1019,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 319 vastaanottojaardit"
+    "desc": "WR · 319 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1061,7 +1061,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 8 taklaukset"
+    "desc": "DE · 8 taklausta"
    },
    {
     "u": "def",
@@ -1082,7 +1082,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "NT · 10 taklaukset"
+    "desc": "NT · 10 taklausta"
    },
    {
     "u": "def",
@@ -1103,7 +1103,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "DE · 7 taklaukset"
+    "desc": "DE · 7 taklausta"
    },
    {
     "u": "def",
@@ -1128,7 +1128,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "OLB · 23 taklaukset"
+    "desc": "OLB · 23 taklausta"
    },
    {
     "u": "def",
@@ -1148,7 +1148,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 10 taklaukset"
+    "desc": "ILB · 10 taklausta"
    },
    {
     "u": "def",
@@ -1168,7 +1168,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 13 taklaukset"
+    "desc": "ILB · 13 taklausta"
    },
    {
     "u": "def",
@@ -1192,7 +1192,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 32 taklaukset"
+    "desc": "OLB · 32 taklausta"
    },
    {
     "u": "def",
@@ -1212,7 +1212,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 34 taklaukset"
+    "desc": "CB · 34 taklausta"
    }
   ],
   "st": []

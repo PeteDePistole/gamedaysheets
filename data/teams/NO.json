@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "New Orleans Saints",
   "abbr": "NO",
-  "division": "National Football Conference",
+  "division": "NFC South",
   "coach": "Kellen Moore",
   "season": 2026,
   "record": "3–10",
@@ -31,7 +31,7 @@
    "pf": 30,
    "pa": 31,
    "ot": true,
-   "head": "Tyler Shough syötti: 35/56, 410 jaardia, 3 TD, 2 sieppausta",
+   "head": "Tyler Shough syötti 410 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Ford Field): New Orleans Saints 30–31 Detroit Lions jatkoajalla.",
     "Tyler Shough syötti: 35/56, 410 jaardia, 3 TD, 2 sieppausta. Travis Etienne Jr. juoksi: 9 yritystä, 46 jaardia. Chris Olave nappasi: 10 koppia, 182 jaardia.",
@@ -43,7 +43,7 @@
    "opp": "@BAL",
    "pf": 24,
    "pa": 17,
-   "head": "Tyler Shough syötti: 27/34, 252 jaardia, 1 TD",
+   "head": "Tyler Shough syötti 252 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (M&T Bank Stadium): New Orleans Saints 24–17 Baltimore Ravens.",
     "Tyler Shough syötti: 27/34, 252 jaardia, 1 TD. Travis Etienne Jr. juoksi: 8 yritystä, 25 jaardia. Chris Olave nappasi: 8 koppia, 86 jaardia, 1 TD.",
@@ -55,7 +55,7 @@
    "opp": "LV",
    "pf": 27,
    "pa": 35,
-   "head": "Tyler Shough syötti: 29/42, 255 jaardia, 4 TD, 1 sieppausta",
+   "head": "Tyler Shough syötti 255 jaardia ja 4 TD:tä",
    "recap": [
     "Kotiottelu (Caesars Superdome): New Orleans Saints 27–35 Las Vegas Raiders.",
     "Tyler Shough syötti: 29/42, 255 jaardia, 4 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 13 yritystä, 57 jaardia. Chris Olave nappasi: 9 koppia, 107 jaardia.",
@@ -67,7 +67,7 @@
    "opp": "ATL",
    "pf": 24,
    "pa": 45,
-   "head": "Tyler Shough syötti: 30/48, 286 jaardia, 1 TD",
+   "head": "Tyler Shough syötti 286 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Caesars Superdome): New Orleans Saints 24–45 Atlanta Falcons.",
     "Tyler Shough syötti: 30/48, 286 jaardia, 1 TD. Alvin Kamara juoksi: 7 yritystä, 23 jaardia, 2 TD. Chris Olave nappasi: 8 koppia, 116 jaardia.",
@@ -79,7 +79,7 @@
    "opp": "MIN",
    "pf": 13,
    "pa": 23,
-   "head": "Tyler Shough syötti: 16/25, 96 jaardia, 2 sieppausta",
+   "head": "Tyler Shough syötti 96 jaardia",
    "recap": [
     "Kotiottelu (Caesars Superdome): New Orleans Saints 13–23 Minnesota Vikings.",
     "Tyler Shough syötti: 16/25, 96 jaardia, 2 sieppausta. Kendre Miller juoksi: 10 yritystä, 30 jaardia, 1 TD. Chris Olave nappasi: 4 koppia, 46 jaardia.",
@@ -91,7 +91,7 @@
    "opp": "@NYG",
    "pf": 34,
    "pa": 27,
-   "head": "Tyler Shough syötti: 16/30, 144 jaardia, 3 TD",
+   "head": "Tyler Shough syötti 144 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (MetLife Stadium): New Orleans Saints 34–27 New York Giants.",
     "Tyler Shough syötti: 16/30, 144 jaardia, 3 TD. Kendre Miller juoksi: 20 yritystä, 70 jaardia. Chris Olave nappasi: 4 koppia, 43 jaardia, 1 TD.",
@@ -103,7 +103,7 @@
    "opp": "PIT",
    "pf": 10,
    "pa": 16,
-   "head": "Tyler Shough syötti: 30/38, 278 jaardia, 1 TD, 1 sieppausta",
+   "head": "Tyler Shough syötti 278 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Stade de France): New Orleans Saints 10–16 Pittsburgh Steelers.",
     "Tyler Shough syötti: 30/38, 278 jaardia, 1 TD, 1 sieppausta. Tyler Shough juoksi: 3 yritystä, 7 jaardia. Alvin Kamara nappasi: 7 koppia, 57 jaardia.",
@@ -120,7 +120,7 @@
    "pf": 23,
    "pa": 22,
    "ot": true,
-   "head": "Tyler Shough syötti: 21/35, 265 jaardia, 1 TD",
+   "head": "Tyler Shough syötti 265 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Caesars Superdome): New Orleans Saints 23–22 Cleveland Browns jatkoajalla.",
     "Tyler Shough syötti: 21/35, 265 jaardia, 1 TD. Audric Estime juoksi: 15 yritystä, 72 jaardia, 1 TD. Chris Olave nappasi: 7 koppia, 98 jaardia.",
@@ -132,7 +132,7 @@
    "opp": "CAR",
    "pf": 17,
    "pa": 20,
-   "head": "Tyler Shough syötti: 25/35, 187 jaardia, 1 TD, 1 sieppausta",
+   "head": "Tyler Shough syötti 187 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Caesars Superdome): New Orleans Saints 17–20 Carolina Panthers.",
     "Tyler Shough syötti: 25/35, 187 jaardia, 1 TD, 1 sieppausta. Tyler Shough juoksi: 6 yritystä, 25 jaardia. Jordyn Tyson nappasi: 11 koppia, 80 jaardia.",
@@ -144,7 +144,7 @@
    "opp": "@CHI",
    "pf": 13,
    "pa": 21,
-   "head": "Tyler Shough syötti: 25/42, 222 jaardia, 1 TD, 1 sieppausta",
+   "head": "Tyler Shough syötti 222 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Soldier Field): New Orleans Saints 13–21 Chicago Bears.",
     "Tyler Shough syötti: 25/42, 222 jaardia, 1 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 14 yritystä, 76 jaardia. Chris Olave nappasi: 9 koppia, 102 jaardia.",
@@ -156,7 +156,7 @@
    "opp": "@CIN",
    "pf": 9,
    "pa": 19,
-   "head": "Tyler Shough syötti: 20/38, 238 jaardia, 1 TD, 1 sieppausta",
+   "head": "Tyler Shough syötti 238 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Paycor Stadium): New Orleans Saints 9–19 Cincinnati Bengals.",
     "Tyler Shough syötti: 20/38, 238 jaardia, 1 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 15 yritystä, 47 jaardia. Chris Olave nappasi: 7 koppia, 129 jaardia.",
@@ -168,7 +168,7 @@
    "opp": "GB",
    "pf": 20,
    "pa": 33,
-   "head": "Spencer Rattler syötti: 12/24, 114 jaardia, 2 TD, 1 sieppaus",
+   "head": "Travis Etienne Jr. juoksi 118 jaardia",
    "recap": [
     "Kotiottelu (Caesars Superdome): New Orleans Saints 20–33 Green Bay Packers.",
     "Spencer Rattler syötti: 12/24, 114 jaardia, 2 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 17 yritystä, 118 jaardia. Jordyn Tyson nappasi: 2 koppia, 38 jaardia.",
@@ -180,7 +180,7 @@
    "opp": "@CAR",
    "pf": 35,
    "pa": 52,
-   "head": "Spencer Rattler syötti: 24/35, 327 jaardia, 2 TD, 2 sieppaus",
+   "head": "Spencer Rattler syötti 327 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Bank of America Stadium): New Orleans Saints 35–52 Carolina Panthers.",
     "Spencer Rattler syötti: 24/35, 327 jaardia, 2 TD, 2 sieppausta. Travis Etienne Jr. juoksi: 10 yritystä, 22 jaardia, 1 TD. Chris Olave nappasi: 7 koppia, 146 jaardia, 1 TD.",
@@ -196,7 +196,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
    "preview": [
     "New Orleans Saints (3–10) kohtaa vieraissa Tampa Bay Buccaneers -joukkueen (5–8), Raymond James Stadium.",
-    "New Orleans Saints: 15. sijalla, National Football Conference. Tampa Bay Buccaneers: 11. sijalla, National Football Conference.",
+    "New Orleans Saints: 15. sijalla, NFC. Tampa Bay Buccaneers: 11. sijalla, NFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
    ]
   },
@@ -887,7 +887,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 441 syöttöjaardit"
+    "desc": "QB · 441 syöttöjaardia"
    },
    {
     "u": "off",
@@ -919,7 +919,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 213 juoksujaardit"
+    "desc": "RB · 213 juoksujaardia"
    },
    {
     "u": "off",
@@ -947,7 +947,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 144 vastaanottojaardit"
+    "desc": "TE · 144 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1044,7 +1044,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DE · 20 taklaukset"
+    "desc": "DE · 20 taklausta"
    },
    {
     "u": "def",
@@ -1068,7 +1068,7 @@
       "Säkit"
      ]
     ],
-    "desc": "NT · 31 taklaukset"
+    "desc": "NT · 31 taklausta"
    },
    {
     "u": "def",
@@ -1092,7 +1092,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 23 taklaukset"
+    "desc": "DE · 23 taklausta"
    },
    {
     "u": "def",
@@ -1112,7 +1112,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 30 taklaukset"
+    "desc": "OLB · 30 taklausta"
    },
    {
     "u": "def",
@@ -1132,7 +1132,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 16 taklaukset"
+    "desc": "ILB · 16 taklausta"
    },
    {
     "u": "def",
@@ -1156,7 +1156,7 @@
       "Sieppaukset"
      ]
     ],
-    "desc": "ILB · 68 taklaukset"
+    "desc": "ILB · 68 taklausta"
    },
    {
     "u": "def",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "DEN",
    "pf": 31,
    "pa": 10,
-   "head": "Patrick Mahomes syötti: 15/27, 184 jaardia, 2 TD, 1 sieppaus",
+   "head": "Patrick Mahomes syötti 184 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 31–10 Denver Broncos.",
     "Patrick Mahomes syötti: 15/27, 184 jaardia, 2 TD, 1 sieppausta. Kenneth Walker III juoksi: 23 yritystä, 173 jaardia, 1 TD. Travis Kelce nappasi: 3 koppia, 71 jaardia.",
@@ -43,7 +43,7 @@
    "pf": 33,
    "pa": 30,
    "ot": true,
-   "head": "Patrick Mahomes syötti: 32/47, 382 jaardia, 3 TD",
+   "head": "Patrick Mahomes syötti 382 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 33–30 Indianapolis Colts jatkoajalla.",
     "Patrick Mahomes syötti: 32/47, 382 jaardia, 3 TD. Kenneth Walker III juoksi: 24 yritystä, 117 jaardia. Travis Kelce nappasi: 9 koppia, 101 jaardia, 1 TD.",
@@ -55,7 +55,7 @@
    "opp": "@MIA",
    "pf": 24,
    "pa": 10,
-   "head": "Patrick Mahomes syötti: 20/24, 246 jaardia, 2 TD, 1 sieppaus",
+   "head": "Patrick Mahomes syötti 246 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Hard Rock Stadium): Kansas City Chiefs 24–10 Miami Dolphins.",
     "Patrick Mahomes syötti: 20/24, 246 jaardia, 2 TD, 1 sieppausta. Kenneth Walker III juoksi: 18 yritystä, 70 jaardia, 1 TD. Rashee Rice nappasi: 7 koppia, 88 jaardia.",
@@ -67,7 +67,7 @@
    "opp": "@LV",
    "pf": 30,
    "pa": 27,
-   "head": "Patrick Mahomes syötti: 15/30, 225 jaardia, 2 TD",
+   "head": "Patrick Mahomes syötti 225 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Allegiant Stadium): Kansas City Chiefs 30–27 Las Vegas Raiders.",
     "Patrick Mahomes syötti: 15/30, 225 jaardia, 2 TD. Kenneth Walker III juoksi: 22 yritystä, 177 jaardia, 2 TD. Tyquan Thornton nappasi: 5 koppia, 111 jaardia, 2 TD.",
@@ -83,7 +83,7 @@
    "opp": "LAC",
    "pf": 22,
    "pa": 6,
-   "head": "Patrick Mahomes syötti: 23/30, 272 jaardia, 1 sieppausta",
+   "head": "Patrick Mahomes syötti 272 jaardia",
    "recap": [
     "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 22–6 Los Angeles Chargers.",
     "Patrick Mahomes syötti: 23/30, 272 jaardia, 1 sieppausta. Kenneth Walker III juoksi: 19 yritystä, 128 jaardia, 2 TD. Xavier Worthy nappasi: 7 koppia, 73 jaardia.",
@@ -95,7 +95,7 @@
    "opp": "@SEA",
    "pf": 3,
    "pa": 20,
-   "head": "Patrick Mahomes syötti: 19/33, 165 jaardia, 1 sieppausta",
+   "head": "Patrick Mahomes syötti 165 jaardia",
    "recap": [
     "Vierasottelu (Lumen Field): Kansas City Chiefs 3–20 Seattle Seahawks.",
     "Patrick Mahomes syötti: 19/33, 165 jaardia, 1 sieppausta. Kenneth Walker III juoksi: 14 yritystä, 36 jaardia. Travis Kelce nappasi: 4 koppia, 44 jaardia.",
@@ -107,7 +107,7 @@
    "opp": "@DEN",
    "pf": 24,
    "pa": 28,
-   "head": "Patrick Mahomes syötti: 30/41, 321 jaardia, 3 TD",
+   "head": "Patrick Mahomes syötti 321 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Empower Field at Mile High): Kansas City Chiefs 24–28 Denver Broncos.",
     "Patrick Mahomes syötti: 30/41, 321 jaardia, 3 TD. Kenneth Walker III juoksi: 21 yritystä, 69 jaardia. Emmett Johnson nappasi: 5 koppia, 128 jaardia, 1 TD.",
@@ -119,7 +119,7 @@
    "opp": "NYJ",
    "pf": 35,
    "pa": 12,
-   "head": "Patrick Mahomes syötti: 23/31, 242 jaardia, 2 TD",
+   "head": "Patrick Mahomes syötti 242 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 35–12 New York Jets.",
     "Patrick Mahomes syötti: 23/31, 242 jaardia, 2 TD. Kenneth Walker III juoksi: 18 yritystä, 102 jaardia, 1 TD. Travis Kelce nappasi: 4 koppia, 72 jaardia.",
@@ -131,7 +131,7 @@
    "opp": "@ATL",
    "pf": 35,
    "pa": 13,
-   "head": "Patrick Mahomes syötti: 22/35, 348 jaardia, 5 TD",
+   "head": "Patrick Mahomes syötti 348 jaardia ja 5 TD:tä",
    "recap": [
     "Vierasottelu (Mercedes-Benz Stadium): Kansas City Chiefs 35–13 Atlanta Falcons.",
     "Patrick Mahomes syötti: 22/35, 348 jaardia, 5 TD. Emmett Johnson juoksi: 22 yritystä, 101 jaardia. Rashee Rice nappasi: 5 koppia, 82 jaardia.",
@@ -143,7 +143,7 @@
    "opp": "ARI",
    "pf": 34,
    "pa": 7,
-   "head": "Patrick Mahomes syötti: 27/39, 324 jaardia, 3 TD",
+   "head": "Patrick Mahomes syötti 324 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 34–7 Arizona Cardinals.",
     "Patrick Mahomes syötti: 27/39, 324 jaardia, 3 TD. Emmett Johnson juoksi: 23 yritystä, 105 jaardia, 1 TD. Travis Kelce nappasi: 6 koppia, 74 jaardia, 2 TD.",
@@ -155,7 +155,7 @@
    "opp": "@BUF",
    "pf": 10,
    "pa": 13,
-   "head": "Patrick Mahomes syötti: 16/29, 174 jaardia",
+   "head": "Patrick Mahomes syötti 174 jaardia",
    "recap": [
     "Vierasottelu (Highmark Stadium): Kansas City Chiefs 10–13 Buffalo Bills.",
     "Patrick Mahomes syötti: 16/29, 174 jaardia. Emmett Johnson juoksi: 17 yritystä, 72 jaardia, 1 TD. Travis Kelce nappasi: 4 koppia, 71 jaardia.",
@@ -167,7 +167,7 @@
    "opp": "@LAR",
    "pf": 17,
    "pa": 10,
-   "head": "Patrick Mahomes syötti: 28/43, 315 jaardia, 2 sieppausta",
+   "head": "Patrick Mahomes syötti 315 jaardia",
    "recap": [
     "Vierasottelu (SoFi Stadium): Kansas City Chiefs 17–10 Los Angeles Rams.",
     "Patrick Mahomes syötti: 28/43, 315 jaardia, 2 sieppausta. Kenneth Walker III juoksi: 20 yritystä, 60 jaardia, 1 TD. Josh Downs nappasi: 8 koppia, 86 jaardia.",
@@ -179,7 +179,7 @@
    "opp": "@CIN",
    "pf": 20,
    "pa": 30,
-   "head": "Patrick Mahomes syötti: 19/34, 243 jaardia, 2 TD, 2 sieppaus",
+   "head": "Patrick Mahomes syötti 243 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Paycor Stadium): Kansas City Chiefs 20–30 Cincinnati Bengals.",
     "Patrick Mahomes syötti: 19/34, 243 jaardia, 2 TD, 2 sieppausta. Kenneth Walker III juoksi: 19 yritystä, 59 jaardia. Travis Kelce nappasi: 7 koppia, 100 jaardia, 1 TD.",
@@ -880,7 +880,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · -3 juoksujaardit"
+    "desc": "QB · -3 juoksujaardia"
    },
    {
     "u": "off",
@@ -912,7 +912,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 391 juoksujaardit"
+    "desc": "RB · 391 juoksujaardia"
    },
    {
     "u": "off",
@@ -940,7 +940,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 289 vastaanottojaardit"
+    "desc": "TE · 289 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1028,7 +1028,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 222 vastaanottojaardit"
+    "desc": "WR · 222 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1054,7 +1054,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 44 taklaukset"
+    "desc": "DE · 44 taklausta"
    },
    {
     "u": "def",
@@ -1078,7 +1078,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 15 taklaukset"
+    "desc": "DT · 15 taklausta"
    },
    {
     "u": "def",
@@ -1117,7 +1117,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 10 taklaukset"
+    "desc": "DE · 10 taklausta"
    },
    {
     "u": "def",
@@ -1141,7 +1141,7 @@
       "Sieppaukset"
      ]
     ],
-    "desc": "MLB · 36 taklaukset"
+    "desc": "MLB · 36 taklausta"
    },
    {
     "u": "def",
@@ -1161,7 +1161,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 13 taklaukset"
+    "desc": "OLB · 13 taklausta"
    },
    {
     "u": "def",
@@ -1181,7 +1181,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 42 taklaukset"
+    "desc": "CB · 42 taklausta"
    },
    {
     "u": "def",
@@ -1201,7 +1201,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "SS · 39 taklaukset"
+    "desc": "SS · 39 taklausta"
    }
   ],
   "st": []

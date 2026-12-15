@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Baltimore Ravens",
   "abbr": "BAL",
-  "division": "American Football Conference",
+  "division": "AFC North",
   "coach": "Jesse Minter",
   "season": 2026,
   "record": "4–9",
@@ -30,7 +30,7 @@
    "opp": "@IND",
    "pf": 41,
    "pa": 23,
-   "head": "Lamar Jackson syötti: 17/25, 324 jaardia, 1 TD",
+   "head": "Lamar Jackson syötti 324 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lucas Oil Stadium): Baltimore Ravens 41–23 Indianapolis Colts.",
     "Lamar Jackson syötti: 17/25, 324 jaardia, 1 TD. Derrick Henry juoksi: 24 yritystä, 144 jaardia, 3 TD. Zay Flowers nappasi: 5 koppia, 150 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "NO",
    "pf": 17,
    "pa": 24,
-   "head": "Lamar Jackson syötti: 21/31, 235 jaardia, 1 TD, 1 sieppausta",
+   "head": "Lamar Jackson syötti 235 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 17–24 New Orleans Saints.",
     "Lamar Jackson syötti: 21/31, 235 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 16 yritystä, 68 jaardia, 1 TD. Rashod Bateman nappasi: 7 koppia, 88 jaardia, 1 TD.",
@@ -54,7 +54,7 @@
    "opp": "@DAL",
    "pf": 34,
    "pa": 31,
-   "head": "Lamar Jackson syötti: 15/20, 186 jaardia, 2 TD",
+   "head": "Lamar Jackson syötti 186 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Maracanã Stadium): Baltimore Ravens 34–31 Dallas Cowboys.",
     "Lamar Jackson syötti: 15/20, 186 jaardia, 2 TD. Derrick Henry juoksi: 26 yritystä, 89 jaardia, 2 TD. Zay Flowers nappasi: 5 koppia, 84 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "TEN",
    "pf": 24,
    "pa": 18,
-   "head": "Lamar Jackson syötti: 15/20, 222 jaardia, 2 TD",
+   "head": "Lamar Jackson syötti 222 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 24–18 Tennessee Titans.",
     "Lamar Jackson syötti: 15/20, 222 jaardia, 2 TD. Derrick Henry juoksi: 23 yritystä, 73 jaardia, 1 TD. Zay Flowers nappasi: 8 koppia, 118 jaardia, 1 TD.",
@@ -79,7 +79,7 @@
    "pf": 30,
    "pa": 23,
    "ot": true,
-   "head": "Tyler Huntley syötti: 24/32, 201 jaardia, 2 TD",
+   "head": "Tyler Huntley syötti 201 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Mercedes-Benz Stadium): Baltimore Ravens 30–23 Atlanta Falcons jatkoajalla.",
     "Tyler Huntley syötti: 24/32, 201 jaardia, 2 TD. Derrick Henry juoksi: 24 yritystä, 102 jaardia. Rashod Bateman nappasi: 5 koppia, 62 jaardia.",
@@ -91,7 +91,7 @@
    "opp": "@CLE",
    "pf": 10,
    "pa": 13,
-   "head": "Tyler Huntley syötti: 19/31, 165 jaardia, 1 TD",
+   "head": "Tyler Huntley syötti 165 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Huntington Bank Field): Baltimore Ravens 10–13 Cleveland Browns.",
     "Tyler Huntley syötti: 19/31, 165 jaardia, 1 TD. Derrick Henry juoksi: 17 yritystä, 58 jaardia. Zay Flowers nappasi: 6 koppia, 66 jaardia.",
@@ -103,7 +103,7 @@
    "opp": "CIN",
    "pf": 13,
    "pa": 35,
-   "head": "Tyler Huntley syötti: 23/34, 298 jaardia, 1 TD, 1 sieppausta",
+   "head": "Tyler Huntley syötti 298 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 13–35 Cincinnati Bengals.",
     "Tyler Huntley syötti: 23/34, 298 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 17 yritystä, 45 jaardia. Zay Flowers nappasi: 8 koppia, 137 jaardia, 1 TD.",
@@ -115,10 +115,10 @@
    "opp": "@BUF",
    "pf": 10,
    "pa": 36,
-   "head": "Joe Fagnano syötti: 10/21, 91 jaardia, 1 sieppausta",
+   "head": "Joe Fagnano syötti 91 jaardia",
    "recap": [
     "Vierasottelu (Highmark Stadium): Baltimore Ravens 10–36 Buffalo Bills.",
-    "Joe Fagnano syötti: 10/21, 91 jaardia, 1 sieppausta. Derrick Henry juoksi: 11 yritystä, 53 jaardia, 1 TD. Rashod Bateman nappasi: 1 koppia, 22 jaardia.",
+    "Joe Fagnano syötti: 10/21, 91 jaardia, 1 sieppausta. Derrick Henry juoksi: 11 yritystä, 53 jaardia, 1 TD. Rashod Bateman nappasi: 1 koppi, 22 jaardia.",
     "Ottelun jälkeen tilanne 4–4."
    ]
   },
@@ -127,7 +127,7 @@
    "opp": "JAX",
    "pf": 10,
    "pa": 33,
-   "head": "Joe Fagnano syötti: 10/18, 60 jaardia, 2 sieppausta",
+   "head": "Justice Hill juoksi 85 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 10–33 Jacksonville Jaguars.",
     "Joe Fagnano syötti: 10/18, 60 jaardia, 2 sieppausta. Justice Hill juoksi: 9 yritystä, 85 jaardia, 1 TD. Mark Andrews nappasi: 2 koppia, 19 jaardia.",
@@ -139,7 +139,7 @@
    "opp": "LAC",
    "pf": 20,
    "pa": 23,
-   "head": "Jacoby Brissett syötti: 33/49, 340 jaardia, 1 sieppausta",
+   "head": "Jacoby Brissett syötti 340 jaardia",
    "recap": [
     "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 20–23 Los Angeles Chargers.",
     "Jacoby Brissett syötti: 33/49, 340 jaardia, 1 sieppausta. Derrick Henry juoksi: 10 yritystä, 10 jaardia, 2 TD. Mark Andrews nappasi: 8 koppia, 82 jaardia.",
@@ -151,7 +151,7 @@
    "opp": "@CAR",
    "pf": 33,
    "pa": 35,
-   "head": "Jacoby Brissett syötti: 24/37, 276 jaardia, 1 TD, 1 sieppaus",
+   "head": "Jacoby Brissett syötti 276 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Bank of America Stadium): Baltimore Ravens 33–35 Carolina Panthers.",
     "Jacoby Brissett syötti: 24/37, 276 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 13 yritystä, 94 jaardia, 1 TD. Zay Flowers nappasi: 8 koppia, 97 jaardia.",
@@ -164,7 +164,7 @@
    "pf": 23,
    "pa": 26,
    "ot": true,
-   "head": "Jacoby Brissett syötti: 13/27, 251 jaardia, 1 TD",
+   "head": "Jacoby Brissett syötti 251 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Reliant Stadium): Baltimore Ravens 23–26 Houston Texans jatkoajalla.",
     "Jacoby Brissett syötti: 13/27, 251 jaardia, 1 TD. Derrick Henry juoksi: 20 yritystä, 83 jaardia. Zay Flowers nappasi: 5 koppia, 110 jaardia, 1 TD.",
@@ -180,7 +180,7 @@
    "opp": "TB",
    "pf": 32,
    "pa": 33,
-   "head": "Jacoby Brissett syötti: 19/28, 303 jaardia, 3 TD, 1 sieppaus",
+   "head": "Jacoby Brissett syötti 303 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 32–33 Tampa Bay Buccaneers.",
     "Jacoby Brissett syötti: 19/28, 303 jaardia, 3 TD, 1 sieppausta. Justice Hill juoksi: 4 yritystä, 84 jaardia. Zay Flowers nappasi: 4 koppia, 104 jaardia, 1 TD.",
@@ -196,7 +196,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
    "preview": [
     "Baltimore Ravens (4–9) kohtaa vieraissa Pittsburgh Steelers -joukkueen (8–5), Acrisure Stadium.",
-    "Baltimore Ravens: 11. sijalla, American Football Conference. Pittsburgh Steelers: 6. sijalla, American Football Conference.",
+    "Baltimore Ravens: 11. sijalla, AFC. Pittsburgh Steelers: 6. sijalla, AFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
    ]
   },
@@ -875,7 +875,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 151 syöttöjaardit"
+    "desc": "QB · 151 syöttöjaardia"
    },
    {
     "u": "off",
@@ -907,7 +907,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 438 juoksujaardit"
+    "desc": "RB · 438 juoksujaardia"
    },
    {
     "u": "off",
@@ -935,7 +935,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 171 vastaanottojaardit"
+    "desc": "TE · 171 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1025,7 +1025,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "WR · 179 vastaanottojaardit"
+    "desc": "WR · 179 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1051,7 +1051,7 @@
       "Sieppaukset"
      ]
     ],
-    "desc": "DE · 19 taklaukset"
+    "desc": "DE · 19 taklausta"
    },
    {
     "u": "def",
@@ -1071,7 +1071,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "NT · 13 taklaukset"
+    "desc": "NT · 13 taklausta"
    },
    {
     "u": "def",
@@ -1110,7 +1110,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 23 taklaukset"
+    "desc": "OLB · 23 taklausta"
    },
    {
     "u": "def",
@@ -1130,7 +1130,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 10 taklaukset"
+    "desc": "ILB · 10 taklausta"
    },
    {
     "u": "def",
@@ -1150,7 +1150,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 21 taklaukset"
+    "desc": "ILB · 21 taklausta"
    },
    {
     "u": "def",
@@ -1174,7 +1174,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 26 taklaukset"
+    "desc": "OLB · 26 taklausta"
    },
    {
     "u": "def",
@@ -1194,7 +1194,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 15 taklaukset"
+    "desc": "CB · 15 taklausta"
    }
   ],
   "st": []

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "@LAR",
    "pf": 27,
    "pa": 7,
-   "head": "Brock Purdy syötti: 25/34, 205 jaardia, 3 TD, 1 sieppausta",
+   "head": "Brock Purdy syötti 205 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Melbourne Cricket Ground): San Francisco 49ers 27–7 Los Angeles Rams.",
     "Brock Purdy syötti: 25/34, 205 jaardia, 3 TD, 1 sieppausta. Christian McCaffrey juoksi: 10 yritystä, 68 jaardia. Demarcus Robinson nappasi: 2 koppia, 50 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "MIA",
    "pf": 35,
    "pa": 13,
-   "head": "Brock Purdy syötti: 20/22, 287 jaardia, 2 TD",
+   "head": "Brock Purdy syötti 287 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Levi's Stadium): San Francisco 49ers 35–13 Miami Dolphins.",
     "Brock Purdy syötti: 20/22, 287 jaardia, 2 TD. Brock Purdy juoksi: 3 yritystä, 30 jaardia, 1 TD. George Kittle nappasi: 4 koppia, 80 jaardia, 1 TD.",
@@ -54,7 +54,7 @@
    "opp": "ARI",
    "pf": 36,
    "pa": 30,
-   "head": "Brock Purdy syötti: 15/27, 297 jaardia, 4 TD",
+   "head": "Brock Purdy syötti 297 jaardia ja 4 TD:tä",
    "recap": [
     "Kotiottelu (Levi's Stadium): San Francisco 49ers 36–30 Arizona Cardinals.",
     "Brock Purdy syötti: 15/27, 297 jaardia, 4 TD. Christian McCaffrey juoksi: 15 yritystä, 75 jaardia, 1 TD. George Kittle nappasi: 6 koppia, 82 jaardia, 2 TD.",
@@ -66,7 +66,7 @@
    "opp": "DEN",
    "pf": 24,
    "pa": 14,
-   "head": "Brock Purdy syötti: 19/30, 218 jaardia, 2 TD",
+   "head": "Brock Purdy syötti 218 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Levi's Stadium): San Francisco 49ers 24–14 Denver Broncos.",
     "Brock Purdy syötti: 19/30, 218 jaardia, 2 TD. Christian McCaffrey juoksi: 15 yritystä, 52 jaardia, 1 TD. Mike Evans nappasi: 5 koppia, 76 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "@SEA",
    "pf": 32,
    "pa": 29,
-   "head": "Brock Purdy syötti: 19/29, 189 jaardia, 2 TD, 1 sieppausta",
+   "head": "Brock Purdy syötti 189 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Lumen Field): San Francisco 49ers 32–29 Seattle Seahawks.",
     "Brock Purdy syötti: 19/29, 189 jaardia, 2 TD, 1 sieppausta. Christian McCaffrey juoksi: 11 yritystä, 68 jaardia, 1 TD. Mike Evans nappasi: 7 koppia, 113 jaardia, 1 TD.",
@@ -90,7 +90,7 @@
    "opp": "WAS",
    "pf": 23,
    "pa": 17,
-   "head": "Brock Purdy syötti: 21/29, 264 jaardia, 1 TD",
+   "head": "Brock Purdy syötti 264 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Levi's Stadium): San Francisco 49ers 23–17 Washington Commanders.",
     "Brock Purdy syötti: 21/29, 264 jaardia, 1 TD. Christian McCaffrey juoksi: 16 yritystä, 64 jaardia, 2 TD. Mike Evans nappasi: 3 koppia, 94 jaardia.",
@@ -102,7 +102,7 @@
    "opp": "@ATL",
    "pf": 20,
    "pa": 29,
-   "head": "Brock Purdy syötti: 27/40, 288 jaardia, 1 TD, 2 sieppausta",
+   "head": "Brock Purdy syötti 288 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Mercedes-Benz Stadium): San Francisco 49ers 20–29 Atlanta Falcons.",
     "Brock Purdy syötti: 27/40, 288 jaardia, 1 TD, 2 sieppausta. Kaelon Black juoksi: 12 yritystä, 63 jaardia, 1 TD. George Kittle nappasi: 8 koppia, 88 jaardia.",
@@ -118,7 +118,7 @@
    "opp": "LV",
    "pf": 38,
    "pa": 17,
-   "head": "Brock Purdy syötti: 17/25, 232 jaardia, 2 TD, 1 sieppausta",
+   "head": "Brock Purdy syötti 232 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Levi's Stadium): San Francisco 49ers 38–17 Las Vegas Raiders.",
     "Brock Purdy syötti: 17/25, 232 jaardia, 2 TD, 1 sieppausta. Kaelon Black juoksi: 11 yritystä, 70 jaardia. Jordan Watkins nappasi: 4 koppia, 86 jaardia, 1 TD.",
@@ -130,7 +130,7 @@
    "opp": "@DAL",
    "pf": 46,
    "pa": 40,
-   "head": "Brock Purdy syötti: 22/28, 389 jaardia, 3 TD",
+   "head": "Brock Purdy syötti 389 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (AT&T Stadium): San Francisco 49ers 46–40 Dallas Cowboys.",
     "Brock Purdy syötti: 22/28, 389 jaardia, 3 TD. Deebo Samuel Sr. juoksi: 3 yritystä, 78 jaardia, 1 TD. Christian McCaffrey nappasi: 4 koppia, 161 jaardia, 2 TD.",
@@ -142,7 +142,7 @@
    "opp": "MIN",
    "pf": 35,
    "pa": 10,
-   "head": "Brock Purdy syötti: 21/26, 255 jaardia, 3 TD",
+   "head": "Brock Purdy syötti 255 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Estadio Banorte): San Francisco 49ers 35–10 Minnesota Vikings.",
     "Brock Purdy syötti: 21/26, 255 jaardia, 3 TD. Christian McCaffrey juoksi: 12 yritystä, 49 jaardia, 1 TD. Mike Evans nappasi: 6 koppia, 109 jaardia, 1 TD.",
@@ -154,7 +154,7 @@
    "opp": "SEA",
    "pf": 20,
    "pa": 17,
-   "head": "Mac Jones syötti: 18/35, 225 jaardia, 2 TD, 1 sieppausta",
+   "head": "Mac Jones syötti 225 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Levi's Stadium): San Francisco 49ers 20–17 Seattle Seahawks.",
     "Mac Jones syötti: 18/35, 225 jaardia, 2 TD, 1 sieppausta. Christian McCaffrey juoksi: 13 yritystä, 55 jaardia. Deebo Samuel Sr. nappasi: 6 koppia, 87 jaardia.",
@@ -166,7 +166,7 @@
    "opp": "@NYG",
    "pf": 33,
    "pa": 23,
-   "head": "Brock Purdy syötti: 25/34, 308 jaardia, 4 TD",
+   "head": "Brock Purdy syötti 308 jaardia ja 4 TD:tä",
    "recap": [
     "Vierasottelu (MetLife Stadium): San Francisco 49ers 33–23 New York Giants.",
     "Brock Purdy syötti: 25/34, 308 jaardia, 4 TD. Christian McCaffrey juoksi: 15 yritystä, 95 jaardia. Keenan Allen nappasi: 7 koppia, 99 jaardia, 1 TD.",
@@ -178,7 +178,7 @@
    "opp": "LAR",
    "pf": 27,
    "pa": 12,
-   "head": "Brock Purdy syötti: 20/28, 217 jaardia, 2 TD",
+   "head": "Brock Purdy syötti 217 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Levi's Stadium): San Francisco 49ers 27–12 Los Angeles Rams.",
     "Brock Purdy syötti: 20/28, 217 jaardia, 2 TD. Christian McCaffrey juoksi: 16 yritystä, 69 jaardia. Deebo Samuel Sr. nappasi: 6 koppia, 80 jaardia.",
@@ -904,7 +904,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "QB · 230 syöttöjaardit"
+    "desc": "QB · 230 syöttöjaardia"
    },
    {
     "u": "off",
@@ -936,7 +936,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 449 juoksujaardit"
+    "desc": "RB · 449 juoksujaardia"
    },
    {
     "u": "off",
@@ -964,7 +964,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 63 vastaanottojaardit"
+    "desc": "TE · 63 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1037,7 +1037,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 122 vastaanottojaardit"
+    "desc": "WR · 122 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1065,7 +1065,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 58 vastaanottojaardit"
+    "desc": "WR · 58 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1091,7 +1091,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 14 taklaukset"
+    "desc": "DE · 14 taklausta"
    },
    {
     "u": "def",
@@ -1115,7 +1115,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 14 taklaukset"
+    "desc": "DT · 14 taklausta"
    },
    {
     "u": "def",
@@ -1135,7 +1135,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DT · 19 taklaukset"
+    "desc": "DT · 19 taklausta"
    },
    {
     "u": "def",
@@ -1159,7 +1159,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 16 taklaukset"
+    "desc": "DE · 16 taklausta"
    },
    {
     "u": "def",
@@ -1180,7 +1180,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "OLB · 14 taklaukset"
+    "desc": "OLB · 14 taklausta"
    },
    {
     "u": "def",
@@ -1217,7 +1217,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "OLB · 14 taklaukset"
+    "desc": "OLB · 14 taklausta"
    },
    {
     "u": "def",

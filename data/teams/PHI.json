@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "WAS",
    "pf": 24,
    "pa": 22,
-   "head": "Jalen Hurts syötti: 14/25, 203 jaardia, 3 TD",
+   "head": "Jalen Hurts syötti 203 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 24–22 Washington Commanders.",
     "Jalen Hurts syötti: 14/25, 203 jaardia, 3 TD. Saquon Barkley juoksi: 15 yritystä, 83 jaardia. Dallas Goedert nappasi: 4 koppia, 77 jaardia, 2 TD.",
@@ -42,7 +42,7 @@
    "opp": "@TEN",
    "pf": 24,
    "pa": 20,
-   "head": "Jalen Hurts syötti: 26/37, 264 jaardia, 2 TD, 2 sieppausta",
+   "head": "Jalen Hurts syötti 264 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Nissan Stadium): Philadelphia Eagles 24–20 Tennessee Titans.",
     "Jalen Hurts syötti: 26/37, 264 jaardia, 2 TD, 2 sieppausta. Tank Bigsby juoksi: 13 yritystä, 33 jaardia, 1 TD. DeVonta Smith nappasi: 10 koppia, 117 jaardia, 1 TD.",
@@ -54,7 +54,7 @@
    "opp": "@CHI",
    "pf": 7,
    "pa": 27,
-   "head": "Jalen Hurts syötti: 16/25, 153 jaardia, 1 sieppausta",
+   "head": "Jalen Hurts syötti 153 jaardia",
    "recap": [
     "Vierasottelu (Soldier Field): Philadelphia Eagles 7–27 Chicago Bears.",
     "Jalen Hurts syötti: 16/25, 153 jaardia, 1 sieppausta. Saquon Barkley juoksi: 15 yritystä, 82 jaardia. DeVonta Smith nappasi: 6 koppia, 65 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "LAR",
    "pf": 20,
    "pa": 24,
-   "head": "Jalen Hurts syötti: 12/27, 93 jaardia, 2 TD",
+   "head": "Jalen Hurts syötti 93 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 20–24 Los Angeles Rams.",
     "Jalen Hurts syötti: 12/27, 93 jaardia, 2 TD. Tank Bigsby juoksi: 14 yritystä, 55 jaardia. Darius Cooper nappasi: 3 koppia, 33 jaardia, 2 TD.",
@@ -78,7 +78,7 @@
    "opp": "@JAX",
    "pf": 17,
    "pa": 19,
-   "head": "Jalen Hurts syötti: 21/40, 220 jaardia, 1 TD",
+   "head": "Jalen Hurts syötti 220 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Tottenham Hotspur Stadium): Philadelphia Eagles 17–19 Jacksonville Jaguars.",
     "Jalen Hurts syötti: 21/40, 220 jaardia, 1 TD. Dameon Pierce juoksi: 11 yritystä, 14 jaardia. Darius Cooper nappasi: 2 koppia, 71 jaardia, 1 TD.",
@@ -90,7 +90,7 @@
    "opp": "CAR",
    "pf": 14,
    "pa": 25,
-   "head": "Tanner McKee syötti: 26/45, 215 jaardia, 1 TD",
+   "head": "Tanner McKee syötti 215 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 14–25 Carolina Panthers.",
     "Tanner McKee syötti: 26/45, 215 jaardia, 1 TD. Dameon Pierce juoksi: 12 yritystä, 35 jaardia, 1 TD. DeVonta Smith nappasi: 7 koppia, 75 jaardia, 1 TD.",
@@ -102,7 +102,7 @@
    "opp": "DAL",
    "pf": 21,
    "pa": 38,
-   "head": "Tanner McKee syötti: 23/35, 211 jaardia, 1 TD, 1 sieppausta",
+   "head": "Tanner McKee syötti 211 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 21–38 Dallas Cowboys.",
     "Tanner McKee syötti: 23/35, 211 jaardia, 1 TD, 1 sieppausta. Saquon Barkley juoksi: 7 yritystä, 62 jaardia, 1 TD. Makai Lemon nappasi: 7 koppia, 67 jaardia, 1 TD.",
@@ -114,7 +114,7 @@
    "opp": "@WAS",
    "pf": 10,
    "pa": 27,
-   "head": "Tanner McKee syötti: 23/34, 212 jaardia, 1 sieppausta",
+   "head": "Tanner McKee syötti 212 jaardia",
    "recap": [
     "Vierasottelu (Northwest Stadium): Philadelphia Eagles 10–27 Washington Commanders.",
     "Tanner McKee syötti: 23/34, 212 jaardia, 1 sieppausta. Elijah Mitchell juoksi: 11 yritystä, 34 jaardia. Makai Lemon nappasi: 6 koppia, 57 jaardia.",
@@ -126,7 +126,7 @@
    "opp": "NYG",
    "pf": 11,
    "pa": 19,
-   "head": "Joe Milton III syötti: 18/34, 169 jaardia",
+   "head": "Joe Milton III syötti 169 jaardia",
    "recap": [
     "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 11–19 New York Giants.",
     "Joe Milton III syötti: 18/34, 169 jaardia. Joe Milton III juoksi: 9 yritystä, 64 jaardia. Makai Lemon nappasi: 6 koppia, 61 jaardia.",
@@ -142,7 +142,7 @@
    "opp": "PIT",
    "pf": 19,
    "pa": 16,
-   "head": "Joe Milton III syötti: 11/21, 141 jaardia",
+   "head": "Joe Milton III syötti 141 jaardia",
    "recap": [
     "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 19–16 Pittsburgh Steelers.",
     "Joe Milton III syötti: 11/21, 141 jaardia. Saquon Barkley juoksi: 17 yritystä, 75 jaardia, 1 TD. Darius Cooper nappasi: 4 koppia, 59 jaardia.",
@@ -154,7 +154,7 @@
    "opp": "@DAL",
    "pf": 39,
    "pa": 38,
-   "head": "Joe Milton III syötti: 21/31, 331 jaardia, 3 TD, 1 sieppaust",
+   "head": "Joe Milton III syötti 331 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (AT&T Stadium): Philadelphia Eagles 39–38 Dallas Cowboys.",
     "Joe Milton III syötti: 21/31, 331 jaardia, 3 TD, 1 sieppausta. Will Shipley juoksi: 10 yritystä, 46 jaardia. DeVonta Smith nappasi: 11 koppia, 200 jaardia, 2 TD.",
@@ -166,7 +166,7 @@
    "opp": "@ARI",
    "pf": 38,
    "pa": 39,
-   "head": "Joe Milton III syötti: 15/28, 155 jaardia, 2 TD, 2 sieppaust",
+   "head": "Joe Milton III syötti 155 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (State Farm Stadium): Philadelphia Eagles 38–39 Arizona Cardinals.",
     "Joe Milton III syötti: 15/28, 155 jaardia, 2 TD, 2 sieppausta. Saquon Barkley juoksi: 13 yritystä, 100 jaardia, 2 TD. DeVonta Smith nappasi: 4 koppia, 60 jaardia, 1 TD.",
@@ -178,7 +178,7 @@
    "opp": "IND",
    "pf": 0,
    "pa": 27,
-   "head": "Joe Milton III syötti: 10/18, 69 jaardia, 1 sieppausta",
+   "head": "Joe Milton III syötti 69 jaardia",
    "recap": [
     "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 0–27 Indianapolis Colts.",
     "Joe Milton III syötti: 10/18, 69 jaardia, 1 sieppausta. Saquon Barkley juoksi: 10 yritystä, 43 jaardia. Makai Lemon nappasi: 4 koppia, 47 jaardia.",
@@ -884,7 +884,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 685 syöttöjaardit"
+    "desc": "QB · 685 syöttöjaardia"
    },
    {
     "u": "off",
@@ -916,7 +916,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 96 juoksujaardit"
+    "desc": "RB · 96 juoksujaardia"
    },
    {
     "u": "off",
@@ -940,7 +940,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "TE · 52 vastaanottojaardit"
+    "desc": "TE · 52 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1009,7 +1009,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "WR · 74 vastaanottojaardit"
+    "desc": "WR · 74 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1038,7 +1038,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 284 vastaanottojaardit"
+    "desc": "WR · 284 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1064,7 +1064,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 13 taklaukset"
+    "desc": "DE · 13 taklausta"
    },
    {
     "u": "def",
@@ -1084,7 +1084,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 35 taklaukset"
+    "desc": "OLB · 35 taklausta"
    },
    {
     "u": "def",
@@ -1104,7 +1104,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 41 taklaukset"
+    "desc": "ILB · 41 taklausta"
    },
    {
     "u": "def",
@@ -1140,7 +1140,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "OLB · 27 taklaukset"
+    "desc": "OLB · 27 taklausta"
    },
    {
     "u": "def",
@@ -1161,7 +1161,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "CB · 41 taklaukset"
+    "desc": "CB · 41 taklausta"
    },
    {
     "u": "def",
@@ -1181,7 +1181,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "SS · 15 taklaukset"
+    "desc": "SS · 15 taklausta"
    },
    {
     "u": "def",

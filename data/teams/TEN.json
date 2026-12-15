@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Tennessee Titans",
   "abbr": "TEN",
-  "division": "American Football Conference",
+  "division": "AFC South",
   "coach": "Robert Saleh",
   "season": 2026,
   "record": "2–11",
@@ -30,7 +30,7 @@
    "opp": "NYJ",
    "pf": 10,
    "pa": 23,
-   "head": "Cam Ward syötti: 19/32, 140 jaardia, 1 TD",
+   "head": "Cam Ward syötti 140 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Nissan Stadium): Tennessee Titans 10–23 New York Jets.",
     "Cam Ward syötti: 19/32, 140 jaardia, 1 TD. Tony Pollard juoksi: 7 yritystä, 35 jaardia. Wan'Dale Robinson nappasi: 5 koppia, 38 jaardia.",
@@ -42,7 +42,7 @@
    "opp": "PHI",
    "pf": 20,
    "pa": 24,
-   "head": "Cam Ward syötti: 13/20, 183 jaardia",
+   "head": "Cam Ward syötti 183 jaardia",
    "recap": [
     "Kotiottelu (Nissan Stadium): Tennessee Titans 20–24 Philadelphia Eagles.",
     "Cam Ward syötti: 13/20, 183 jaardia. Tony Pollard juoksi: 14 yritystä, 64 jaardia. Elic Ayomanor nappasi: 2 koppia, 69 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "@NYG",
    "pf": 7,
    "pa": 12,
-   "head": "Cam Ward syötti: 23/36, 181 jaardia, 1 TD, 1 sieppausta",
+   "head": "Cam Ward syötti 181 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (MetLife Stadium): Tennessee Titans 7–12 New York Giants.",
     "Cam Ward syötti: 23/36, 181 jaardia, 1 TD, 1 sieppausta. Tony Pollard juoksi: 17 yritystä, 74 jaardia. Carnell Tate nappasi: 6 koppia, 58 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "@BAL",
    "pf": 18,
    "pa": 24,
-   "head": "Cam Ward syötti: 20/31, 222 jaardia, 1 TD, 1 sieppausta",
+   "head": "Cam Ward syötti 222 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (M&T Bank Stadium): Tennessee Titans 18–24 Baltimore Ravens.",
     "Cam Ward syötti: 20/31, 222 jaardia, 1 TD, 1 sieppausta. Tony Pollard juoksi: 16 yritystä, 48 jaardia, 1 TD. Carnell Tate nappasi: 9 koppia, 145 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "HOU",
    "pf": 3,
    "pa": 26,
-   "head": "Cam Ward syötti: 23/36, 170 jaardia, 1 sieppausta",
+   "head": "Cam Ward syötti 170 jaardia",
    "recap": [
     "Kotiottelu (Nissan Stadium): Tennessee Titans 3–26 Houston Texans.",
     "Cam Ward syötti: 23/36, 170 jaardia, 1 sieppausta. Tony Pollard juoksi: 14 yritystä, 52 jaardia. Wan'Dale Robinson nappasi: 6 koppia, 53 jaardia.",
@@ -90,7 +90,7 @@
    "opp": "@IND",
    "pf": 26,
    "pa": 20,
-   "head": "Cam Ward syötti: 11/22, 102 jaardia, 1 TD, 1 sieppausta",
+   "head": "Cam Ward syötti 102 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lucas Oil Stadium): Tennessee Titans 26–20 Indianapolis Colts.",
     "Cam Ward syötti: 11/22, 102 jaardia, 1 TD, 1 sieppausta. Tony Pollard juoksi: 19 yritystä, 76 jaardia. Carnell Tate nappasi: 6 koppia, 70 jaardia, 1 TD.",
@@ -102,7 +102,7 @@
    "opp": "CLE",
    "pf": 24,
    "pa": 27,
-   "head": "Cam Ward syötti: 20/31, 181 jaardia, 1 sieppausta",
+   "head": "Cam Ward syötti 181 jaardia",
    "recap": [
     "Kotiottelu (Nissan Stadium): Tennessee Titans 24–27 Cleveland Browns.",
     "Cam Ward syötti: 20/31, 181 jaardia, 1 sieppausta. Tony Pollard juoksi: 25 yritystä, 129 jaardia, 3 TD. Carnell Tate nappasi: 5 koppia, 69 jaardia.",
@@ -115,7 +115,7 @@
    "pf": 36,
    "pa": 43,
    "ot": true,
-   "head": "Cam Ward syötti: 26/40, 304 jaardia, 2 TD",
+   "head": "Cam Ward syötti 304 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Paycor Stadium): Tennessee Titans 36–43 Cincinnati Bengals jatkoajalla.",
     "Cam Ward syötti: 26/40, 304 jaardia, 2 TD. Tony Pollard juoksi: 21 yritystä, 117 jaardia, 2 TD. Gunnar Helm nappasi: 5 koppia, 76 jaardia.",
@@ -131,7 +131,7 @@
    "opp": "JAX",
    "pf": 23,
    "pa": 40,
-   "head": "Cam Ward syötti: 28/39, 231 jaardia, 2 TD, 1 sieppausta",
+   "head": "Cam Ward syötti 231 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Nissan Stadium): Tennessee Titans 23–40 Jacksonville Jaguars.",
     "Cam Ward syötti: 28/39, 231 jaardia, 2 TD, 1 sieppausta. Cam Ward juoksi: 3 yritystä, 39 jaardia. Elic Ayomanor nappasi: 5 koppia, 79 jaardia.",
@@ -143,7 +143,7 @@
    "opp": "@DAL",
    "pf": 30,
    "pa": 51,
-   "head": "Cam Ward syötti: 21/30, 248 jaardia, 2 TD",
+   "head": "Cam Ward syötti 248 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (AT&T Stadium): Tennessee Titans 30–51 Dallas Cowboys.",
     "Cam Ward syötti: 21/30, 248 jaardia, 2 TD. Tony Pollard juoksi: 21 yritystä, 110 jaardia. Chimere Dike nappasi: 6 koppia, 69 jaardia.",
@@ -155,7 +155,7 @@
    "opp": "@JAX",
    "pf": 20,
    "pa": 37,
-   "head": "Cam Ward syötti: 27/36, 253 jaardia, 1 TD",
+   "head": "Cam Ward syötti 253 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (EverBank Stadium): Tennessee Titans 20–37 Jacksonville Jaguars.",
     "Cam Ward syötti: 27/36, 253 jaardia, 1 TD. Tony Pollard juoksi: 20 yritystä, 75 jaardia. Carnell Tate nappasi: 8 koppia, 141 jaardia.",
@@ -167,7 +167,7 @@
    "opp": "WAS",
    "pf": 27,
    "pa": 20,
-   "head": "Cam Ward syötti: 19/25, 285 jaardia, 2 TD",
+   "head": "Cam Ward syötti 285 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Nissan Stadium): Tennessee Titans 27–20 Washington Commanders.",
     "Cam Ward syötti: 19/25, 285 jaardia, 2 TD. Tony Pollard juoksi: 37 yritystä, 105 jaardia. Carnell Tate nappasi: 6 koppia, 187 jaardia, 1 TD.",
@@ -179,7 +179,7 @@
    "opp": "@DET",
    "pf": 24,
    "pa": 31,
-   "head": "Cam Ward syötti: 29/40, 256 jaardia, 2 TD",
+   "head": "Cam Ward syötti 256 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Ford Field): Tennessee Titans 24–31 Detroit Lions.",
     "Cam Ward syötti: 29/40, 256 jaardia, 2 TD. Tony Pollard juoksi: 18 yritystä, 62 jaardia, 1 TD. Carnell Tate nappasi: 6 koppia, 112 jaardia, 1 TD.",
@@ -195,7 +195,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
    "preview": [
     "Tennessee Titans (2–11) isännöi Indianapolis Colts -joukkueen (4–9), Nissan Stadium.",
-    "Tennessee Titans: 14. sijalla, American Football Conference. Indianapolis Colts: 11. sijalla, American Football Conference.",
+    "Tennessee Titans: 14. sijalla, AFC. Indianapolis Colts: 11. sijalla, AFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
    ]
   },
@@ -885,7 +885,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 19 juoksujaardit"
+    "desc": "RB · 19 juoksujaardia"
    },
    {
     "u": "off",
@@ -913,7 +913,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 106 vastaanottojaardit"
+    "desc": "TE · 106 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -986,7 +986,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 168 vastaanottojaardit"
+    "desc": "WR · 168 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1015,7 +1015,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 272 vastaanottojaardit"
+    "desc": "WR · 272 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1041,7 +1041,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 16 taklaukset"
+    "desc": "DE · 16 taklausta"
    },
    {
     "u": "def",
@@ -1076,7 +1076,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DT · 15 taklaukset"
+    "desc": "DT · 15 taklausta"
    },
    {
     "u": "def",
@@ -1100,7 +1100,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 24 taklaukset"
+    "desc": "DE · 24 taklausta"
    },
    {
     "u": "def",
@@ -1121,7 +1121,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "OLB · 12 taklaukset"
+    "desc": "OLB · 12 taklausta"
    },
    {
     "u": "def",

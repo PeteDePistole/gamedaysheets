@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Jacksonville Jaguars",
   "abbr": "JAX",
-  "division": "American Football Conference",
+  "division": "AFC South",
   "coach": "Liam Coen",
   "season": 2026,
   "record": "9–4",
@@ -30,7 +30,7 @@
    "opp": "CLE",
    "pf": 34,
    "pa": 10,
-   "head": "Trevor Lawrence syötti: 18/23, 245 jaardia, 4 TD",
+   "head": "Trevor Lawrence syötti 245 jaardia ja 4 TD:tä",
    "recap": [
     "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 34–10 Cleveland Browns.",
     "Trevor Lawrence syötti: 18/23, 245 jaardia, 4 TD. Bhayshul Tuten juoksi: 15 yritystä, 66 jaardia. Parker Washington nappasi: 5 koppia, 83 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "@DEN",
    "pf": 13,
    "pa": 20,
-   "head": "Trevor Lawrence syötti: 17/29, 189 jaardia, 1 sieppausta",
+   "head": "Trevor Lawrence syötti 189 jaardia",
    "recap": [
     "Vierasottelu (Empower Field at Mile High): Jacksonville Jaguars 13–20 Denver Broncos.",
     "Trevor Lawrence syötti: 17/29, 189 jaardia, 1 sieppausta. Bhayshul Tuten juoksi: 13 yritystä, 65 jaardia, 1 TD. Parker Washington nappasi: 7 koppia, 98 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "NE",
    "pf": 35,
    "pa": 6,
-   "head": "Trevor Lawrence syötti: 19/29, 182 jaardia, 3 TD, 1 sieppaus",
+   "head": "Trevor Lawrence syötti 182 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 35–6 New England Patriots.",
     "Trevor Lawrence syötti: 19/29, 182 jaardia, 3 TD, 1 sieppausta. Bhayshul Tuten juoksi: 15 yritystä, 73 jaardia, 1 TD. Jakobi Meyers nappasi: 7 koppia, 64 jaardia, 1 TD.",
@@ -66,7 +66,7 @@
    "opp": "@CIN",
    "pf": 22,
    "pa": 17,
-   "head": "Trevor Lawrence syötti: 18/23, 227 jaardia, 1 TD",
+   "head": "Trevor Lawrence syötti 227 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Paycor Stadium): Jacksonville Jaguars 22–17 Cincinnati Bengals.",
     "Trevor Lawrence syötti: 18/23, 227 jaardia, 1 TD. Bhayshul Tuten juoksi: 17 yritystä, 73 jaardia. Brenton Strange nappasi: 7 koppia, 95 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "PHI",
    "pf": 19,
    "pa": 17,
-   "head": "Trevor Lawrence syötti: 24/39, 331 jaardia, 2 TD, 1 sieppaus",
+   "head": "Trevor Lawrence syötti 331 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Tottenham Hotspur Stadium): Jacksonville Jaguars 19–17 Philadelphia Eagles.",
     "Trevor Lawrence syötti: 24/39, 331 jaardia, 2 TD, 1 sieppausta. Bhayshul Tuten juoksi: 22 yritystä, 72 jaardia. Parker Washington nappasi: 6 koppia, 124 jaardia, 2 TD.",
@@ -90,7 +90,7 @@
    "opp": "HOU",
    "pf": 31,
    "pa": 34,
-   "head": "Trevor Lawrence syötti: 24/41, 306 jaardia, 4 TD, 1 sieppaus",
+   "head": "Trevor Lawrence syötti 306 jaardia ja 4 TD:tä",
    "recap": [
     "Kotiottelu (Wembley Stadium): Jacksonville Jaguars 31–34 Houston Texans.",
     "Trevor Lawrence syötti: 24/41, 306 jaardia, 4 TD, 1 sieppausta. Chris Rodriguez Jr. juoksi: 11 yritystä, 55 jaardia. Jakobi Meyers nappasi: 5 koppia, 83 jaardia.",
@@ -106,7 +106,7 @@
    "opp": "IND",
    "pf": 42,
    "pa": 7,
-   "head": "Trevor Lawrence syötti: 10/14, 210 jaardia, 3 TD",
+   "head": "Trevor Lawrence syötti 210 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 42–7 Indianapolis Colts.",
     "Trevor Lawrence syötti: 10/14, 210 jaardia, 3 TD. Bhayshul Tuten juoksi: 16 yritystä, 104 jaardia, 1 TD. Bhayshul Tuten nappasi: 2 koppia, 55 jaardia, 1 TD.",
@@ -118,7 +118,7 @@
    "opp": "@BAL",
    "pf": 33,
    "pa": 10,
-   "head": "Trevor Lawrence syötti: 16/26, 242 jaardia, 1 TD",
+   "head": "Trevor Lawrence syötti 242 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (M&T Bank Stadium): Jacksonville Jaguars 33–10 Baltimore Ravens.",
     "Trevor Lawrence syötti: 16/26, 242 jaardia, 1 TD. Ameer Abdullah juoksi: 7 yritystä, 30 jaardia. Jakobi Meyers nappasi: 4 koppia, 65 jaardia.",
@@ -130,7 +130,7 @@
    "opp": "@TEN",
    "pf": 40,
    "pa": 23,
-   "head": "Trevor Lawrence syötti: 25/35, 352 jaardia, 3 TD, 1 sieppaus",
+   "head": "Trevor Lawrence syötti 352 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Nissan Stadium): Jacksonville Jaguars 40–23 Tennessee Titans.",
     "Trevor Lawrence syötti: 25/35, 352 jaardia, 3 TD, 1 sieppausta. Bhayshul Tuten juoksi: 26 yritystä, 88 jaardia, 1 TD. Parker Washington nappasi: 7 koppia, 152 jaardia, 1 TD.",
@@ -142,7 +142,7 @@
    "opp": "@NYG",
    "pf": 18,
    "pa": 23,
-   "head": "Trevor Lawrence syötti: 25/47, 301 jaardia, 1 TD, 2 sieppaus",
+   "head": "Trevor Lawrence syötti 301 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (MetLife Stadium): Jacksonville Jaguars 18–23 New York Giants.",
     "Trevor Lawrence syötti: 25/47, 301 jaardia, 1 TD, 2 sieppausta. Bhayshul Tuten juoksi: 10 yritystä, 33 jaardia. Parker Washington nappasi: 8 koppia, 103 jaardia.",
@@ -154,7 +154,7 @@
    "opp": "TEN",
    "pf": 37,
    "pa": 20,
-   "head": "Trevor Lawrence syötti: 25/31, 258 jaardia",
+   "head": "Trevor Lawrence syötti 258 jaardia",
    "recap": [
     "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 37–20 Tennessee Titans.",
     "Trevor Lawrence syötti: 25/31, 258 jaardia. Ameer Abdullah juoksi: 8 yritystä, 43 jaardia. Jakobi Meyers nappasi: 6 koppia, 60 jaardia.",
@@ -166,7 +166,7 @@
    "opp": "@CHI",
    "pf": 9,
    "pa": 27,
-   "head": "Trevor Lawrence syötti: 18/38, 149 jaardia, 3 sieppausta",
+   "head": "Trevor Lawrence syötti 149 jaardia",
    "recap": [
     "Vierasottelu (Soldier Field): Jacksonville Jaguars 9–27 Chicago Bears.",
     "Trevor Lawrence syötti: 18/38, 149 jaardia, 3 sieppausta. Ameer Abdullah juoksi: 12 yritystä, 51 jaardia. Jakobi Meyers nappasi: 9 koppia, 83 jaardia.",
@@ -178,7 +178,7 @@
    "opp": "PIT",
    "pf": 27,
    "pa": 9,
-   "head": "Trevor Lawrence syötti: 17/28, 175 jaardia, 1 TD, 1 sieppaus",
+   "head": "Trevor Lawrence syötti 175 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 27–9 Pittsburgh Steelers.",
     "Trevor Lawrence syötti: 17/28, 175 jaardia, 1 TD, 1 sieppausta. Bhayshul Tuten juoksi: 20 yritystä, 79 jaardia, 1 TD. Jakobi Meyers nappasi: 9 koppia, 88 jaardia, 1 TD.",
@@ -194,7 +194,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
    "preview": [
     "Jacksonville Jaguars (9–4) kohtaa vieraissa Houston Texans -joukkueen (5–8), Reliant Stadium.",
-    "Jacksonville Jaguars: 3. sijalla, American Football Conference. Houston Texans: 9. sijalla, American Football Conference.",
+    "Jacksonville Jaguars: 3. sijalla, AFC. Houston Texans: 9. sijalla, AFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
    ]
   },
@@ -881,7 +881,7 @@
       "Syöttöjaardit"
      ]
     ],
-    "desc": "QB · 8 syöttöjaardit"
+    "desc": "QB · 8 syöttöjaardia"
    },
    {
     "u": "off",
@@ -905,7 +905,7 @@
       "Juoksu-TD"
      ]
     ],
-    "desc": "RB · 47 juoksujaardit"
+    "desc": "RB · 47 juoksujaardia"
    },
    {
     "u": "off",
@@ -933,7 +933,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 186 vastaanottojaardit"
+    "desc": "TE · 186 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -991,7 +991,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 181 vastaanottojaardit"
+    "desc": "WR · 181 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1016,7 +1016,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "WR · 11 vastaanottojaardit"
+    "desc": "WR · 11 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1042,7 +1042,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 15 taklaukset"
+    "desc": "DE · 15 taklausta"
    },
    {
     "u": "def",
@@ -1066,7 +1066,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 19 taklaukset"
+    "desc": "DT · 19 taklausta"
    },
    {
     "u": "def",
@@ -1086,7 +1086,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DT · 12 taklaukset"
+    "desc": "DT · 12 taklausta"
    },
    {
     "u": "def",
@@ -1107,7 +1107,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "DE · 0,5 säkit"
+    "desc": "DE · 0,5 säkkiä"
    },
    {
     "u": "def",
@@ -1127,7 +1127,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 22 taklaukset"
+    "desc": "OLB · 22 taklausta"
    },
    {
     "u": "def",
@@ -1155,7 +1155,7 @@
       "Sieppaukset"
      ]
     ],
-    "desc": "MLB · 30 taklaukset"
+    "desc": "MLB · 30 taklausta"
    },
    {
     "u": "def",
@@ -1175,7 +1175,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 15 taklaukset"
+    "desc": "OLB · 15 taklausta"
    },
    {
     "u": "def",
@@ -1196,7 +1196,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "SS · 16 taklaukset"
+    "desc": "SS · 16 taklausta"
    }
   ],
   "st": []

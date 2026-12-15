@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "NE",
    "pf": 13,
    "pa": 10,
-   "head": "Drew Lock syötti: 16/22, 187 jaardia, 1 TD",
+   "head": "Drew Lock syötti 187 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 13–10 New England Patriots.",
     "Drew Lock syötti: 16/22, 187 jaardia, 1 TD. Jadarian Price juoksi: 10 yritystä, 52 jaardia. Jaxon Smith-Njigba nappasi: 8 koppia, 122 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "@ARI",
    "pf": 31,
    "pa": 7,
-   "head": "Drew Lock syötti: 19/26, 235 jaardia, 3 TD",
+   "head": "Drew Lock syötti 235 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (State Farm Stadium): Seattle Seahawks 31–7 Arizona Cardinals.",
     "Drew Lock syötti: 19/26, 235 jaardia, 3 TD. Emanuel Wilson juoksi: 21 yritystä, 92 jaardia. Jaxon Smith-Njigba nappasi: 9 koppia, 155 jaardia, 3 TD.",
@@ -54,7 +54,7 @@
    "opp": "@WAS",
    "pf": 31,
    "pa": 33,
-   "head": "Sam Darnold syötti: 31/45, 379 jaardia, 4 TD, 2 sieppausta",
+   "head": "Sam Darnold syötti 379 jaardia ja 4 TD:tä",
    "recap": [
     "Vierasottelu (Northwest Stadium): Seattle Seahawks 31–33 Washington Commanders.",
     "Sam Darnold syötti: 31/45, 379 jaardia, 4 TD, 2 sieppausta. Jadarian Price juoksi: 5 yritystä, 15 jaardia. Jaxon Smith-Njigba nappasi: 10 koppia, 128 jaardia, 2 TD.",
@@ -66,7 +66,7 @@
    "opp": "LAC",
    "pf": 30,
    "pa": 23,
-   "head": "Sam Darnold syötti: 13/22, 168 jaardia, 2 TD, 1 sieppausta",
+   "head": "Sam Darnold syötti 168 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 30–23 Los Angeles Chargers.",
     "Sam Darnold syötti: 13/22, 168 jaardia, 2 TD, 1 sieppausta. Emanuel Wilson juoksi: 21 yritystä, 81 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 5 koppia, 76 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "SF",
    "pf": 29,
    "pa": 32,
-   "head": "Sam Darnold syötti: 18/29, 195 jaardia, 1 TD, 2 sieppausta",
+   "head": "Sam Darnold syötti 195 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 29–32 San Francisco 49ers.",
     "Sam Darnold syötti: 18/29, 195 jaardia, 1 TD, 2 sieppausta. Emanuel Wilson juoksi: 20 yritystä, 61 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 5 koppia, 102 jaardia, 1 TD.",
@@ -91,7 +91,7 @@
    "pf": 14,
    "pa": 17,
    "ot": true,
-   "head": "Sam Darnold syötti: 27/51, 278 jaardia, 2 sieppausta",
+   "head": "Sam Darnold syötti 278 jaardia",
    "recap": [
     "Vierasottelu (Empower Field at Mile High): Seattle Seahawks 14–17 Denver Broncos jatkoajalla.",
     "Sam Darnold syötti: 27/51, 278 jaardia, 2 sieppausta. Emanuel Wilson juoksi: 14 yritystä, 52 jaardia. Jaxon Smith-Njigba nappasi: 12 koppia, 134 jaardia.",
@@ -103,7 +103,7 @@
    "opp": "KC",
    "pf": 20,
    "pa": 3,
-   "head": "Sam Darnold syötti: 20/28, 257 jaardia, 1 TD, 1 sieppausta",
+   "head": "Sam Darnold syötti 257 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 20–3 Kansas City Chiefs.",
     "Sam Darnold syötti: 20/28, 257 jaardia, 1 TD, 1 sieppausta. Emanuel Wilson juoksi: 24 yritystä, 100 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 9 koppia, 150 jaardia, 1 TD.",
@@ -115,7 +115,7 @@
    "opp": "CHI",
    "pf": 17,
    "pa": 34,
-   "head": "Sam Darnold syötti: 17/34, 188 jaardia, 2 TD, 1 sieppausta",
+   "head": "Sam Darnold syötti 188 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 17–34 Chicago Bears.",
     "Sam Darnold syötti: 17/34, 188 jaardia, 2 TD, 1 sieppausta. Jadarian Price juoksi: 10 yritystä, 29 jaardia. Jaxon Smith-Njigba nappasi: 6 koppia, 118 jaardia, 1 TD.",
@@ -127,7 +127,7 @@
    "opp": "ARI",
    "pf": 17,
    "pa": 3,
-   "head": "Drew Lock syötti: 19/28, 175 jaardia, 1 TD",
+   "head": "Drew Lock syötti 175 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 17–3 Arizona Cardinals.",
     "Drew Lock syötti: 19/28, 175 jaardia, 1 TD. Zach Charbonnet juoksi: 16 yritystä, 77 jaardia. Jadarian Price nappasi: 4 koppia, 54 jaardia.",
@@ -139,7 +139,7 @@
    "opp": "@LV",
    "pf": 21,
    "pa": 13,
-   "head": "Drew Lock syötti: 14/17, 240 jaardia, 2 TD",
+   "head": "Drew Lock syötti 240 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Allegiant Stadium): Seattle Seahawks 21–13 Las Vegas Raiders.",
     "Drew Lock syötti: 14/17, 240 jaardia, 2 TD. Zach Charbonnet juoksi: 20 yritystä, 94 jaardia. Jaxon Smith-Njigba nappasi: 8 koppia, 171 jaardia, 1 TD.",
@@ -155,7 +155,7 @@
    "opp": "@SF",
    "pf": 17,
    "pa": 20,
-   "head": "Sam Darnold syötti: 19/27, 211 jaardia, 2 TD, 2 sieppausta",
+   "head": "Sam Darnold syötti 211 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Levi's Stadium): Seattle Seahawks 17–20 San Francisco 49ers.",
     "Sam Darnold syötti: 19/27, 211 jaardia, 2 TD, 2 sieppausta. Zach Charbonnet juoksi: 15 yritystä, 58 jaardia. Jaxon Smith-Njigba nappasi: 7 koppia, 138 jaardia, 1 TD.",
@@ -167,10 +167,10 @@
    "opp": "DAL",
    "pf": 36,
    "pa": 10,
-   "head": "Sam Darnold syötti: 10/14, 137 jaardia",
+   "head": "Sam Darnold syötti 137 jaardia",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 36–10 Dallas Cowboys.",
-    "Sam Darnold syötti: 10/14, 137 jaardia. Zach Charbonnet juoksi: 23 yritystä, 111 jaardia, 2 TD. AJ Barner nappasi: 1 koppia, 34 jaardia.",
+    "Sam Darnold syötti: 10/14, 137 jaardia. Zach Charbonnet juoksi: 23 yritystä, 111 jaardia, 2 TD. AJ Barner nappasi: 1 koppi, 34 jaardia.",
     "Ottelun jälkeen tilanne 7–5."
    ]
   },
@@ -179,7 +179,7 @@
    "opp": "NYG",
    "pf": 38,
    "pa": 10,
-   "head": "Sam Darnold syötti: 14/18, 234 jaardia, 5 TD",
+   "head": "Sam Darnold syötti 234 jaardia ja 5 TD:tä",
    "recap": [
     "Kotiottelu (Lumen Field): Seattle Seahawks 38–10 New York Giants.",
     "Sam Darnold syötti: 14/18, 234 jaardia, 5 TD. Emanuel Wilson juoksi: 10 yritystä, 72 jaardia. Jaxon Smith-Njigba nappasi: 7 koppia, 171 jaardia, 3 TD.",
@@ -929,7 +929,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 562 juoksujaardit"
+    "desc": "RB · 562 juoksujaardia"
    },
    {
     "u": "off",
@@ -957,7 +957,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 30 vastaanottojaardit"
+    "desc": "TE · 30 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1030,7 +1030,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 115 vastaanottojaardit"
+    "desc": "WR · 115 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1072,7 +1072,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 17 taklaukset"
+    "desc": "DE · 17 taklausta"
    },
    {
     "u": "def",
@@ -1092,7 +1092,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "NT · 9 taklaukset"
+    "desc": "NT · 9 taklausta"
    },
    {
     "u": "def",
@@ -1116,7 +1116,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 16 taklaukset"
+    "desc": "DE · 16 taklausta"
    },
    {
     "u": "def",
@@ -1140,7 +1140,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 12 taklaukset"
+    "desc": "OLB · 12 taklausta"
    },
    {
     "u": "def",
@@ -1160,7 +1160,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 22 taklaukset"
+    "desc": "ILB · 22 taklausta"
    },
    {
     "u": "def",
@@ -1180,7 +1180,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 13 taklaukset"
+    "desc": "ILB · 13 taklausta"
    },
    {
     "u": "def",
@@ -1204,7 +1204,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 33 taklaukset"
+    "desc": "OLB · 33 taklausta"
    },
    {
     "u": "def",
@@ -1229,7 +1229,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "CB · 21 taklaukset"
+    "desc": "CB · 21 taklausta"
    }
   ],
   "st": []

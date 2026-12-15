@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Chicago Bears",
   "abbr": "CHI",
-  "division": "National Football Conference",
+  "division": "NFC North",
   "coach": "Ben Johnson",
   "season": 2026,
   "record": "11–2",
@@ -30,7 +30,7 @@
    "opp": "@CAR",
    "pf": 59,
    "pa": 37,
-   "head": "Caleb Williams syötti: 21/29, 269 jaardia, 2 TD",
+   "head": "Caleb Williams syötti 269 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Bank of America Stadium): Chicago Bears 59–37 Carolina Panthers.",
     "Caleb Williams syötti: 21/29, 269 jaardia, 2 TD. D'Andre Swift juoksi: 18 yritystä, 124 jaardia, 3 TD. Kalif Raymond nappasi: 8 koppia, 84 jaardia.",
@@ -42,7 +42,7 @@
    "opp": "MIN",
    "pf": 3,
    "pa": 9,
-   "head": "Caleb Williams syötti: 15/26, 138 jaardia, 1 sieppausta",
+   "head": "Caleb Williams syötti 138 jaardia",
    "recap": [
     "Kotiottelu (Soldier Field): Chicago Bears 3–9 Minnesota Vikings.",
     "Caleb Williams syötti: 15/26, 138 jaardia, 1 sieppausta. Kyle Monangai juoksi: 10 yritystä, 47 jaardia. D'Andre Swift nappasi: 5 koppia, 54 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "PHI",
    "pf": 27,
    "pa": 7,
-   "head": "Case Keenum syötti: 24/34, 247 jaardia, 2 TD",
+   "head": "Case Keenum syötti 247 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Soldier Field): Chicago Bears 27–7 Philadelphia Eagles.",
     "Case Keenum syötti: 24/34, 247 jaardia, 2 TD. D'Andre Swift juoksi: 20 yritystä, 84 jaardia. Kalif Raymond nappasi: 6 koppia, 90 jaardia, 1 TD.",
@@ -66,7 +66,7 @@
    "opp": "NYJ",
    "pf": 23,
    "pa": 12,
-   "head": "Tyson Bagent syötti: 25/34, 268 jaardia, 1 sieppausta",
+   "head": "Tyson Bagent syötti 268 jaardia",
    "recap": [
     "Kotiottelu (Soldier Field): Chicago Bears 23–12 New York Jets.",
     "Tyson Bagent syötti: 25/34, 268 jaardia, 1 sieppausta. Kyle Monangai juoksi: 30 yritystä, 146 jaardia, 2 TD. Rome Odunze nappasi: 6 koppia, 94 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "@GB",
    "pf": 7,
    "pa": 31,
-   "head": "Case Keenum syötti: 11/19, 108 jaardia, 1 sieppausta",
+   "head": "Case Keenum syötti 108 jaardia",
    "recap": [
     "Vierasottelu (Lambeau Field): Chicago Bears 7–31 Green Bay Packers.",
     "Case Keenum syötti: 11/19, 108 jaardia, 1 sieppausta. D'Andre Swift juoksi: 9 yritystä, 43 jaardia, 1 TD. Luther Burden III nappasi: 4 koppia, 47 jaardia.",
@@ -90,7 +90,7 @@
    "opp": "@ATL",
    "pf": 31,
    "pa": 23,
-   "head": "Caleb Williams syötti: 30/36, 305 jaardia, 1 TD",
+   "head": "Caleb Williams syötti 305 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Mercedes-Benz Stadium): Chicago Bears 31–23 Atlanta Falcons.",
     "Caleb Williams syötti: 30/36, 305 jaardia, 1 TD. Roschon Johnson juoksi: 13 yritystä, 51 jaardia, 1 TD. Luther Burden III nappasi: 8 koppia, 95 jaardia.",
@@ -102,7 +102,7 @@
    "opp": "NE",
    "pf": 30,
    "pa": 24,
-   "head": "Caleb Williams syötti: 22/33, 308 jaardia, 2 TD",
+   "head": "Caleb Williams syötti 308 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Soldier Field): Chicago Bears 30–24 New England Patriots.",
     "Caleb Williams syötti: 22/33, 308 jaardia, 2 TD. D'Andre Swift juoksi: 22 yritystä, 78 jaardia, 1 TD. Luther Burden III nappasi: 4 koppia, 130 jaardia, 1 TD.",
@@ -114,7 +114,7 @@
    "opp": "@SEA",
    "pf": 34,
    "pa": 17,
-   "head": "Caleb Williams syötti: 24/34, 247 jaardia, 1 TD",
+   "head": "Caleb Williams syötti 247 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lumen Field): Chicago Bears 34–17 Seattle Seahawks.",
     "Caleb Williams syötti: 24/34, 247 jaardia, 1 TD. D'Andre Swift juoksi: 27 yritystä, 69 jaardia, 3 TD. Rome Odunze nappasi: 4 koppia, 87 jaardia.",
@@ -126,7 +126,7 @@
    "opp": "TB",
    "pf": 27,
    "pa": 24,
-   "head": "Caleb Williams syötti: 22/37, 279 jaardia, 2 TD, 4 sieppaust",
+   "head": "Caleb Williams syötti 279 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Soldier Field): Chicago Bears 27–24 Tampa Bay Buccaneers.",
     "Caleb Williams syötti: 22/37, 279 jaardia, 2 TD, 4 sieppausta. D'Andre Swift juoksi: 12 yritystä, 31 jaardia. Luther Burden III nappasi: 7 koppia, 97 jaardia, 1 TD.",
@@ -138,7 +138,7 @@
    "opp": "NO",
    "pf": 21,
    "pa": 13,
-   "head": "Caleb Williams syötti: 15/23, 181 jaardia, 2 TD, 1 sieppaust",
+   "head": "Caleb Williams syötti 181 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Soldier Field): Chicago Bears 21–13 New Orleans Saints.",
     "Caleb Williams syötti: 15/23, 181 jaardia, 2 TD, 1 sieppausta. D'Andre Swift juoksi: 13 yritystä, 51 jaardia. Zavion Thomas nappasi: 2 koppia, 56 jaardia.",
@@ -150,7 +150,7 @@
    "opp": "@DET",
    "pf": 39,
    "pa": 35,
-   "head": "Caleb Williams syötti: 30/44, 345 jaardia, 2 TD",
+   "head": "Caleb Williams syötti 345 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Ford Field): Chicago Bears 39–35 Detroit Lions.",
     "Caleb Williams syötti: 30/44, 345 jaardia, 2 TD. D'Andre Swift juoksi: 9 yritystä, 65 jaardia, 1 TD. D'Andre Swift nappasi: 7 koppia, 97 jaardia.",
@@ -162,7 +162,7 @@
    "opp": "JAX",
    "pf": 27,
    "pa": 9,
-   "head": "Caleb Williams syötti: 17/34, 234 jaardia, 3 TD",
+   "head": "Caleb Williams syötti 234 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Soldier Field): Chicago Bears 27–9 Jacksonville Jaguars.",
     "Caleb Williams syötti: 17/34, 234 jaardia, 3 TD. Kyle Monangai juoksi: 12 yritystä, 55 jaardia. Rome Odunze nappasi: 5 koppia, 129 jaardia, 2 TD.",
@@ -174,7 +174,7 @@
    "opp": "@MIA",
    "pf": 29,
    "pa": 23,
-   "head": "Caleb Williams syötti: 13/25, 222 jaardia, 2 TD, 1 sieppaust",
+   "head": "Caleb Williams syötti 222 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Hard Rock Stadium): Chicago Bears 29–23 Miami Dolphins.",
     "Caleb Williams syötti: 13/25, 222 jaardia, 2 TD, 1 sieppausta. Kyle Monangai juoksi: 21 yritystä, 82 jaardia, 1 TD. Rome Odunze nappasi: 4 koppia, 63 jaardia.",
@@ -190,7 +190,7 @@
    "when": "La 19.12. · 20.20 ET = su 03.20 Suomen aikaa · CBS",
    "preview": [
     "Chicago Bears (11–2) kohtaa vieraissa Buffalo Bills -joukkueen (11–2), Highmark Stadium.",
-    "Chicago Bears: 2. sijalla, National Football Conference. Buffalo Bills: 1. sijalla, AFC East.",
+    "Chicago Bears: 2. sijalla, NFC. Buffalo Bills: 1. sijalla, AFC East.",
     "La 19.12. · 20.20 ET = su 03.20 Suomen aikaa · CBS."
    ]
   },
@@ -905,7 +905,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 409 syöttöjaardit"
+    "desc": "QB · 409 syöttöjaardia"
    },
    {
     "u": "off",
@@ -937,7 +937,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 494 juoksujaardit"
+    "desc": "RB · 494 juoksujaardia"
    },
    {
     "u": "off",
@@ -961,7 +961,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "TE · 134 vastaanottojaardit"
+    "desc": "TE · 134 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1049,7 +1049,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 149 vastaanottojaardit"
+    "desc": "WR · 149 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1076,7 +1076,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "DE · 40 taklaukset"
+    "desc": "DE · 40 taklausta"
    },
    {
     "u": "def",
@@ -1096,7 +1096,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DT · 11 taklaukset"
+    "desc": "DT · 11 taklausta"
    },
    {
     "u": "def",
@@ -1116,7 +1116,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 1,0 säkit"
+    "desc": "DT · 1,0 säkkiä"
    },
    {
     "u": "def",
@@ -1141,7 +1141,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 9 taklaukset"
+    "desc": "DE · 9 taklausta"
    },
    {
     "u": "def",
@@ -1208,7 +1208,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "CB · 8 taklaukset"
+    "desc": "CB · 8 taklausta"
    }
   ],
   "st": []

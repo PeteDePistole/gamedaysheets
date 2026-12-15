@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "@NYG",
    "pf": 20,
    "pa": 28,
-   "head": "Dak Prescott syötti: 22/34, 175 jaardia, 2 TD, 1 sieppausta",
+   "head": "Dak Prescott syötti 175 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (MetLife Stadium): Dallas Cowboys 20–28 New York Giants.",
     "Dak Prescott syötti: 22/34, 175 jaardia, 2 TD, 1 sieppausta. Javonte Williams juoksi: 12 yritystä, 41 jaardia, 1 TD. CeeDee Lamb nappasi: 5 koppia, 44 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "WAS",
    "pf": 37,
    "pa": 20,
-   "head": "Dak Prescott syötti: 26/31, 279 jaardia, 4 TD",
+   "head": "Dak Prescott syötti 279 jaardia ja 4 TD:tä",
    "recap": [
     "Kotiottelu (AT&T Stadium): Dallas Cowboys 37–20 Washington Commanders.",
     "Dak Prescott syötti: 26/31, 279 jaardia, 4 TD. Javonte Williams juoksi: 12 yritystä, 30 jaardia. CeeDee Lamb nappasi: 8 koppia, 153 jaardia, 2 TD.",
@@ -54,7 +54,7 @@
    "opp": "BAL",
    "pf": 31,
    "pa": 34,
-   "head": "Dak Prescott syötti: 25/40, 276 jaardia, 1 TD",
+   "head": "Dak Prescott syötti 276 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Maracanã Stadium): Dallas Cowboys 31–34 Baltimore Ravens.",
     "Dak Prescott syötti: 25/40, 276 jaardia, 1 TD. Javonte Williams juoksi: 19 yritystä, 98 jaardia, 1 TD. CeeDee Lamb nappasi: 7 koppia, 112 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "@HOU",
    "pf": 34,
    "pa": 30,
-   "head": "Dak Prescott syötti: 32/45, 335 jaardia, 1 TD",
+   "head": "Dak Prescott syötti 335 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Reliant Stadium): Dallas Cowboys 34–30 Houston Texans.",
     "Dak Prescott syötti: 32/45, 335 jaardia, 1 TD. Javonte Williams juoksi: 19 yritystä, 62 jaardia, 3 TD. CeeDee Lamb nappasi: 17 koppia, 189 jaardia, 1 TD.",
@@ -78,7 +78,7 @@
    "opp": "TB",
    "pf": 16,
    "pa": 24,
-   "head": "Dak Prescott syötti: 24/42, 316 jaardia, 1 TD, 2 sieppausta",
+   "head": "Dak Prescott syötti 316 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (AT&T Stadium): Dallas Cowboys 16–24 Tampa Bay Buccaneers.",
     "Dak Prescott syötti: 24/42, 316 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 12 yritystä, 45 jaardia, 1 TD. George Pickens nappasi: 9 koppia, 130 jaardia, 1 TD.",
@@ -90,7 +90,7 @@
    "opp": "@GB",
    "pf": 13,
    "pa": 23,
-   "head": "Dak Prescott syötti: 34/54, 258 jaardia, 1 TD, 2 sieppausta",
+   "head": "Dak Prescott syötti 258 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lambeau Field): Dallas Cowboys 13–23 Green Bay Packers.",
     "Dak Prescott syötti: 34/54, 258 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 11 yritystä, 41 jaardia, 1 TD. George Pickens nappasi: 6 koppia, 73 jaardia.",
@@ -102,7 +102,7 @@
    "opp": "@PHI",
    "pf": 38,
    "pa": 21,
-   "head": "Dak Prescott syötti: 15/27, 212 jaardia, 3 TD",
+   "head": "Dak Prescott syötti 212 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Lincoln Financial Field): Dallas Cowboys 38–21 Philadelphia Eagles.",
     "Dak Prescott syötti: 15/27, 212 jaardia, 3 TD. Javonte Williams juoksi: 25 yritystä, 155 jaardia, 1 TD. CeeDee Lamb nappasi: 5 koppia, 74 jaardia, 2 TD.",
@@ -115,7 +115,7 @@
    "pf": 30,
    "pa": 33,
    "ot": true,
-   "head": "Dak Prescott syötti: 19/29, 195 jaardia, 1 TD",
+   "head": "Dak Prescott syötti 195 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (AT&T Stadium): Dallas Cowboys 30–33 Arizona Cardinals jatkoajalla.",
     "Dak Prescott syötti: 19/29, 195 jaardia, 1 TD. Javonte Williams juoksi: 24 yritystä, 56 jaardia. CeeDee Lamb nappasi: 7 koppia, 58 jaardia.",
@@ -127,7 +127,7 @@
    "opp": "@IND",
    "pf": 27,
    "pa": 23,
-   "head": "Dak Prescott syötti: 21/34, 335 jaardia, 2 TD",
+   "head": "Dak Prescott syötti 335 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Lucas Oil Stadium): Dallas Cowboys 27–23 Indianapolis Colts.",
     "Dak Prescott syötti: 21/34, 335 jaardia, 2 TD. Javonte Williams juoksi: 20 yritystä, 101 jaardia, 1 TD. CeeDee Lamb nappasi: 10 koppia, 195 jaardia, 1 TD.",
@@ -139,7 +139,7 @@
    "opp": "SF",
    "pf": 40,
    "pa": 46,
-   "head": "Dak Prescott syötti: 30/51, 343 jaardia, 5 TD, 1 sieppausta",
+   "head": "Dak Prescott syötti 343 jaardia ja 5 TD:tä",
    "recap": [
     "Kotiottelu (AT&T Stadium): Dallas Cowboys 40–46 San Francisco 49ers.",
     "Dak Prescott syötti: 30/51, 343 jaardia, 5 TD, 1 sieppausta. Javonte Williams juoksi: 16 yritystä, 63 jaardia. George Pickens nappasi: 11 koppia, 145 jaardia, 3 TD.",
@@ -151,7 +151,7 @@
    "opp": "TEN",
    "pf": 51,
    "pa": 30,
-   "head": "Dak Prescott syötti: 28/33, 325 jaardia, 4 TD",
+   "head": "Dak Prescott syötti 325 jaardia ja 4 TD:tä",
    "recap": [
     "Kotiottelu (AT&T Stadium): Dallas Cowboys 51–30 Tennessee Titans.",
     "Dak Prescott syötti: 28/33, 325 jaardia, 4 TD. Javonte Williams juoksi: 18 yritystä, 67 jaardia, 1 TD. CeeDee Lamb nappasi: 11 koppia, 132 jaardia, 1 TD.",
@@ -163,7 +163,7 @@
    "opp": "PHI",
    "pf": 38,
    "pa": 39,
-   "head": "Dak Prescott syötti: 19/28, 291 jaardia, 2 TD, 1 sieppausta",
+   "head": "Dak Prescott syötti 291 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (AT&T Stadium): Dallas Cowboys 38–39 Philadelphia Eagles.",
     "Dak Prescott syötti: 19/28, 291 jaardia, 2 TD, 1 sieppausta. Javonte Williams juoksi: 29 yritystä, 101 jaardia, 2 TD. CeeDee Lamb nappasi: 7 koppia, 134 jaardia.",
@@ -175,7 +175,7 @@
    "opp": "@SEA",
    "pf": 10,
    "pa": 36,
-   "head": "Dak Prescott syötti: 16/24, 193 jaardia, 1 TD, 2 sieppausta",
+   "head": "Dak Prescott syötti 193 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lumen Field): Dallas Cowboys 10–36 Seattle Seahawks.",
     "Dak Prescott syötti: 16/24, 193 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 14 yritystä, 32 jaardia. CeeDee Lamb nappasi: 5 koppia, 99 jaardia, 1 TD.",
@@ -880,7 +880,7 @@
       "Syöttöjaardit"
      ]
     ],
-    "desc": "QB · 20 syöttöjaardit"
+    "desc": "QB · 20 syöttöjaardia"
    },
    {
     "u": "off",
@@ -909,7 +909,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "RB · 163 juoksujaardit"
+    "desc": "RB · 163 juoksujaardia"
    },
    {
     "u": "off",
@@ -937,7 +937,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 201 vastaanottojaardit"
+    "desc": "TE · 201 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1022,7 +1022,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "WR · 53 vastaanottojaardit"
+    "desc": "WR · 53 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1049,7 +1049,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 16 taklaukset"
+    "desc": "DE · 16 taklausta"
    },
    {
     "u": "def",
@@ -1069,7 +1069,7 @@
       "Säkit"
      ]
     ],
-    "desc": "NT · 1,5 säkit"
+    "desc": "NT · 1,5 säkkiä"
    },
    {
     "u": "def",
@@ -1093,7 +1093,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 23 taklaukset"
+    "desc": "DE · 23 taklausta"
    },
    {
     "u": "def",
@@ -1117,7 +1117,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 16 taklaukset"
+    "desc": "OLB · 16 taklausta"
    },
    {
     "u": "def",
@@ -1145,7 +1145,7 @@
       "Sieppaukset"
      ]
     ],
-    "desc": "ILB · 41 taklaukset"
+    "desc": "ILB · 41 taklausta"
    },
    {
     "u": "def",
@@ -1165,7 +1165,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 18 taklaukset"
+    "desc": "ILB · 18 taklausta"
    },
    {
     "u": "def",
@@ -1189,7 +1189,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 20 taklaukset"
+    "desc": "OLB · 20 taklausta"
    },
    {
     "u": "def",
@@ -1209,7 +1209,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 24 taklaukset"
+    "desc": "CB · 24 taklausta"
    }
   ],
   "st": []

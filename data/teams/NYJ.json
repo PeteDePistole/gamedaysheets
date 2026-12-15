@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "@TEN",
    "pf": 23,
    "pa": 10,
-   "head": "Geno Smith syötti: 19/24, 215 jaardia",
+   "head": "Geno Smith syötti 215 jaardia",
    "recap": [
     "Vierasottelu (Nissan Stadium): New York Jets 23–10 Tennessee Titans.",
     "Geno Smith syötti: 19/24, 215 jaardia. Breece Hall juoksi: 22 yritystä, 102 jaardia, 1 TD. Garrett Wilson nappasi: 6 koppia, 79 jaardia.",
@@ -43,7 +43,7 @@
    "pf": 17,
    "pa": 20,
    "ot": true,
-   "head": "Geno Smith syötti: 27/41, 247 jaardia, 1 TD",
+   "head": "Geno Smith syötti 247 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Jets 17–20 Green Bay Packers jatkoajalla.",
     "Geno Smith syötti: 27/41, 247 jaardia, 1 TD. Breece Hall juoksi: 16 yritystä, 29 jaardia. Breece Hall nappasi: 5 koppia, 63 jaardia.",
@@ -55,7 +55,7 @@
    "opp": "@DET",
    "pf": 24,
    "pa": 31,
-   "head": "Geno Smith syötti: 31/37, 321 jaardia, 3 TD",
+   "head": "Geno Smith syötti 321 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Ford Field): New York Jets 24–31 Detroit Lions.",
     "Geno Smith syötti: 31/37, 321 jaardia, 3 TD. Breece Hall juoksi: 13 yritystä, 32 jaardia. Garrett Wilson nappasi: 10 koppia, 107 jaardia, 1 TD.",
@@ -67,7 +67,7 @@
    "opp": "@CHI",
    "pf": 12,
    "pa": 23,
-   "head": "Geno Smith syötti: 8/15, 119 jaardia, 1 TD",
+   "head": "Geno Smith syötti 119 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Soldier Field): New York Jets 12–23 Chicago Bears.",
     "Geno Smith syötti: 8/15, 119 jaardia, 1 TD. Braelon Allen juoksi: 14 yritystä, 59 jaardia. Isaiah Williams nappasi: 2 koppia, 73 jaardia, 1 TD.",
@@ -79,7 +79,7 @@
    "opp": "CLE",
    "pf": 17,
    "pa": 12,
-   "head": "Geno Smith syötti: 17/30, 182 jaardia, 1 TD",
+   "head": "Geno Smith syötti 182 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Jets 17–12 Cleveland Browns.",
     "Geno Smith syötti: 17/30, 182 jaardia, 1 TD. Braelon Allen juoksi: 24 yritystä, 116 jaardia, 1 TD. Garrett Wilson nappasi: 7 koppia, 104 jaardia, 1 TD.",
@@ -91,7 +91,7 @@
    "opp": "@NE",
    "pf": 19,
    "pa": 26,
-   "head": "Geno Smith syötti: 20/30, 252 jaardia, 1 TD, 1 sieppausta",
+   "head": "Geno Smith syötti 252 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Gillette Stadium): New York Jets 19–26 New England Patriots.",
     "Geno Smith syötti: 20/30, 252 jaardia, 1 TD, 1 sieppausta. Braelon Allen juoksi: 17 yritystä, 78 jaardia. Omar Cooper Jr. nappasi: 6 koppia, 103 jaardia, 1 TD.",
@@ -103,7 +103,7 @@
    "opp": "MIA",
    "pf": 25,
    "pa": 28,
-   "head": "Geno Smith syötti: 23/30, 287 jaardia, 3 TD, 1 sieppausta",
+   "head": "Geno Smith syötti 287 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Jets 25–28 Miami Dolphins.",
     "Geno Smith syötti: 23/30, 287 jaardia, 3 TD, 1 sieppausta. Braelon Allen juoksi: 17 yritystä, 104 jaardia. Omar Cooper Jr. nappasi: 5 koppia, 115 jaardia, 1 TD.",
@@ -115,7 +115,7 @@
    "opp": "LV",
    "pf": 33,
    "pa": 38,
-   "head": "Geno Smith syötti: 20/32, 290 jaardia, 2 TD, 1 sieppausta",
+   "head": "Geno Smith syötti 290 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Jets 33–38 Las Vegas Raiders.",
     "Geno Smith syötti: 20/32, 290 jaardia, 2 TD, 1 sieppausta. Braelon Allen juoksi: 21 yritystä, 147 jaardia, 1 TD. Adonai Mitchell nappasi: 7 koppia, 142 jaardia, 1 TD.",
@@ -127,7 +127,7 @@
    "opp": "@KC",
    "pf": 12,
    "pa": 35,
-   "head": "Geno Smith syötti: 18/32, 165 jaardia",
+   "head": "Geno Smith syötti 165 jaardia",
    "recap": [
     "Vierasottelu (Arrowhead Stadium): New York Jets 12–35 Kansas City Chiefs.",
     "Geno Smith syötti: 18/32, 165 jaardia. Breece Hall juoksi: 15 yritystä, 61 jaardia. Omar Cooper Jr. nappasi: 8 koppia, 58 jaardia.",
@@ -139,7 +139,7 @@
    "opp": "BUF",
    "pf": 12,
    "pa": 31,
-   "head": "Geno Smith syötti: 13/21, 148 jaardia",
+   "head": "Geno Smith syötti 148 jaardia",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Jets 12–31 Buffalo Bills.",
     "Geno Smith syötti: 13/21, 148 jaardia. Breece Hall juoksi: 11 yritystä, 41 jaardia. Garrett Wilson nappasi: 7 koppia, 106 jaardia.",
@@ -151,7 +151,7 @@
    "opp": "@LAC",
    "pf": 27,
    "pa": 24,
-   "head": "Geno Smith syötti: 17/21, 176 jaardia, 3 TD",
+   "head": "Geno Smith syötti 176 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (SoFi Stadium): New York Jets 27–24 Los Angeles Chargers.",
     "Geno Smith syötti: 17/21, 176 jaardia, 3 TD. Breece Hall juoksi: 20 yritystä, 86 jaardia. Garrett Wilson nappasi: 3 koppia, 39 jaardia.",
@@ -163,7 +163,7 @@
    "opp": "@MIA",
    "pf": 23,
    "pa": 12,
-   "head": "Geno Smith syötti: 14/22, 243 jaardia, 1 TD",
+   "head": "Geno Smith syötti 243 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Hard Rock Stadium): New York Jets 23–12 Miami Dolphins.",
     "Geno Smith syötti: 14/22, 243 jaardia, 1 TD. Braelon Allen juoksi: 13 yritystä, 54 jaardia. Garrett Wilson nappasi: 4 koppia, 94 jaardia.",
@@ -179,7 +179,7 @@
    "opp": "DEN",
    "pf": 22,
    "pa": 24,
-   "head": "Geno Smith syötti: 20/39, 171 jaardia, 1 TD",
+   "head": "Geno Smith syötti 171 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Jets 22–24 Denver Broncos.",
     "Geno Smith syötti: 20/39, 171 jaardia, 1 TD. Braelon Allen juoksi: 16 yritystä, 62 jaardia. Mason Taylor nappasi: 4 koppia, 54 jaardia.",
@@ -869,7 +869,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 137 syöttöjaardit"
+    "desc": "QB · 137 syöttöjaardia"
    },
    {
     "u": "off",
@@ -901,7 +901,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 829 juoksujaardit"
+    "desc": "RB · 829 juoksujaardia"
    },
    {
     "u": "off",
@@ -929,7 +929,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 301 vastaanottojaardit"
+    "desc": "TE · 301 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1003,7 +1003,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 198 vastaanottojaardit"
+    "desc": "WR · 198 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1027,7 +1027,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "WR · 46 vastaanottojaardit"
+    "desc": "WR · 46 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1049,7 +1049,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DE · 12 taklaukset"
+    "desc": "DE · 12 taklausta"
    },
    {
     "u": "def",
@@ -1073,7 +1073,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 41 taklaukset"
+    "desc": "DT · 41 taklausta"
    },
    {
     "u": "def",
@@ -1097,7 +1097,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 35 taklaukset"
+    "desc": "DT · 35 taklausta"
    },
    {
     "u": "def",
@@ -1121,7 +1121,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 21 taklaukset"
+    "desc": "DE · 21 taklausta"
    },
    {
     "u": "def",
@@ -1141,7 +1141,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 7 taklaukset"
+    "desc": "OLB · 7 taklausta"
    },
    {
     "u": "def",
@@ -1161,7 +1161,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "MLB · 9 taklaukset"
+    "desc": "MLB · 9 taklausta"
    },
    {
     "u": "def",

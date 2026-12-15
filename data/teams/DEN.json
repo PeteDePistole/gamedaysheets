@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "@KC",
    "pf": 10,
    "pa": 31,
-   "head": "Bo Nix syötti: 17/28, 131 jaardia, 1 TD, 1 sieppausta",
+   "head": "Bo Nix syötti 131 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Arrowhead Stadium): Denver Broncos 10–31 Kansas City Chiefs.",
     "Bo Nix syötti: 17/28, 131 jaardia, 1 TD, 1 sieppausta. J.K. Dobbins juoksi: 8 yritystä, 36 jaardia. Evan Engram nappasi: 4 koppia, 43 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "JAX",
    "pf": 20,
    "pa": 13,
-   "head": "Bo Nix syötti: 22/31, 288 jaardia, 1 TD, 1 sieppausta",
+   "head": "Bo Nix syötti 288 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Empower Field at Mile High): Denver Broncos 20–13 Jacksonville Jaguars.",
     "Bo Nix syötti: 22/31, 288 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 10 yritystä, 39 jaardia, 1 TD. Jaylen Waddle nappasi: 8 koppia, 138 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "LAR",
    "pf": 30,
    "pa": 26,
-   "head": "Bo Nix syötti: 17/34, 186 jaardia, 2 TD, 1 sieppausta",
+   "head": "Bo Nix syötti 186 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Empower Field at Mile High): Denver Broncos 30–26 Los Angeles Rams.",
     "Bo Nix syötti: 17/34, 186 jaardia, 2 TD, 1 sieppausta. J.K. Dobbins juoksi: 17 yritystä, 49 jaardia. Courtland Sutton nappasi: 3 koppia, 46 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "@SF",
    "pf": 14,
    "pa": 24,
-   "head": "Bo Nix syötti: 25/42, 214 jaardia, 1 TD",
+   "head": "Bo Nix syötti 214 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Levi's Stadium): Denver Broncos 14–24 San Francisco 49ers.",
     "Bo Nix syötti: 25/42, 214 jaardia, 1 TD. J.K. Dobbins juoksi: 11 yritystä, 40 jaardia. RJ Harvey nappasi: 10 koppia, 68 jaardia.",
@@ -78,7 +78,7 @@
    "opp": "@LAC",
    "pf": 23,
    "pa": 17,
-   "head": "Bo Nix syötti: 16/27, 123 jaardia, 1 TD",
+   "head": "Bo Nix syötti 123 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (SoFi Stadium): Denver Broncos 23–17 Los Angeles Chargers.",
     "Bo Nix syötti: 16/27, 123 jaardia, 1 TD. J.K. Dobbins juoksi: 18 yritystä, 68 jaardia, 1 TD. Evan Engram nappasi: 4 koppia, 55 jaardia.",
@@ -91,7 +91,7 @@
    "pf": 17,
    "pa": 14,
    "ot": true,
-   "head": "Bo Nix syötti: 17/27, 107 jaardia",
+   "head": "Bo Nix syötti 107 jaardia",
    "recap": [
     "Kotiottelu (Empower Field at Mile High): Denver Broncos 17–14 Seattle Seahawks jatkoajalla.",
     "Bo Nix syötti: 17/27, 107 jaardia. J.K. Dobbins juoksi: 17 yritystä, 41 jaardia, 1 TD. RJ Harvey nappasi: 3 koppia, 31 jaardia.",
@@ -103,7 +103,7 @@
    "opp": "@ARI",
    "pf": 30,
    "pa": 16,
-   "head": "Bo Nix syötti: 15/29, 222 jaardia, 1 TD",
+   "head": "Bo Nix syötti 222 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (State Farm Stadium): Denver Broncos 30–16 Arizona Cardinals.",
     "Bo Nix syötti: 15/29, 222 jaardia, 1 TD. Bo Nix juoksi: 7 yritystä, 73 jaardia, 1 TD. RJ Harvey nappasi: 2 koppia, 54 jaardia, 1 TD.",
@@ -115,7 +115,7 @@
    "opp": "KC",
    "pf": 28,
    "pa": 24,
-   "head": "Bo Nix syötti: 20/32, 222 jaardia, 2 TD",
+   "head": "Bo Nix syötti 222 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Empower Field at Mile High): Denver Broncos 28–24 Kansas City Chiefs.",
     "Bo Nix syötti: 20/32, 222 jaardia, 2 TD. Jonah Coleman juoksi: 11 yritystä, 41 jaardia, 1 TD. Jonah Coleman nappasi: 4 koppia, 63 jaardia.",
@@ -127,7 +127,7 @@
    "opp": "@CAR",
    "pf": 26,
    "pa": 21,
-   "head": "Bo Nix syötti: 25/37, 237 jaardia, 2 TD, 1 sieppausta",
+   "head": "Bo Nix syötti 237 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Bank of America Stadium): Denver Broncos 26–21 Carolina Panthers.",
     "Bo Nix syötti: 25/37, 237 jaardia, 2 TD, 1 sieppausta. Jonah Coleman juoksi: 17 yritystä, 57 jaardia, 1 TD. Pat Bryant nappasi: 4 koppia, 56 jaardia, 1 TD.",
@@ -143,7 +143,7 @@
    "opp": "LV",
    "pf": 38,
    "pa": 24,
-   "head": "Bo Nix syötti: 19/35, 225 jaardia, 1 TD, 1 sieppausta",
+   "head": "Bo Nix syötti 225 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Empower Field at Mile High): Denver Broncos 38–24 Las Vegas Raiders.",
     "Bo Nix syötti: 19/35, 225 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 24 yritystä, 111 jaardia, 3 TD. Evan Engram nappasi: 6 koppia, 74 jaardia.",
@@ -155,7 +155,7 @@
    "opp": "@PIT",
    "pf": 5,
    "pa": 27,
-   "head": "Bo Nix syötti: 22/40, 169 jaardia, 2 sieppausta",
+   "head": "Bo Nix syötti 169 jaardia",
    "recap": [
     "Vierasottelu (Acrisure Stadium): Denver Broncos 5–27 Pittsburgh Steelers.",
     "Bo Nix syötti: 22/40, 169 jaardia, 2 sieppausta. Cody Schrader juoksi: 7 yritystä, 27 jaardia. Jaylen Waddle nappasi: 5 koppia, 53 jaardia.",
@@ -167,7 +167,7 @@
    "opp": "MIA",
    "pf": 41,
    "pa": 10,
-   "head": "Bo Nix syötti: 23/27, 258 jaardia, 3 TD",
+   "head": "Bo Nix syötti 258 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Empower Field at Mile High): Denver Broncos 41–10 Miami Dolphins.",
     "Bo Nix syötti: 23/27, 258 jaardia, 3 TD. Jonah Coleman juoksi: 18 yritystä, 90 jaardia, 1 TD. Pat Bryant nappasi: 8 koppia, 115 jaardia, 2 TD.",
@@ -179,7 +179,7 @@
    "opp": "@NYJ",
    "pf": 24,
    "pa": 22,
-   "head": "Bo Nix syötti: 24/37, 314 jaardia, 1 TD, 1 sieppausta",
+   "head": "Bo Nix syötti 314 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (MetLife Stadium): Denver Broncos 24–22 New York Jets.",
     "Bo Nix syötti: 24/37, 314 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 14 yritystä, 39 jaardia, 1 TD. Pat Bryant nappasi: 4 koppia, 79 jaardia, 1 TD.",
@@ -879,7 +879,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 14 syöttöjaardit"
+    "desc": "QB · 14 syöttöjaardia"
    },
    {
     "u": "off",
@@ -911,7 +911,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 119 juoksujaardit"
+    "desc": "RB · 119 juoksujaardia"
    },
    {
     "u": "off",
@@ -939,7 +939,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "TE · 102 vastaanottojaardit"
+    "desc": "TE · 102 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1008,7 +1008,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "WR · 152 vastaanottojaardit"
+    "desc": "WR · 152 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1031,7 +1031,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 1,0 säkit"
+    "desc": "DE · 1,0 säkkiä"
    },
    {
     "u": "def",
@@ -1051,7 +1051,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "NT · 10 taklaukset"
+    "desc": "NT · 10 taklausta"
    },
    {
     "u": "def",
@@ -1075,7 +1075,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 33 taklaukset"
+    "desc": "DE · 33 taklausta"
    },
    {
     "u": "def",
@@ -1095,7 +1095,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 30 taklaukset"
+    "desc": "OLB · 30 taklausta"
    },
    {
     "u": "def",
@@ -1115,7 +1115,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 13 taklaukset"
+    "desc": "ILB · 13 taklausta"
    },
    {
     "u": "def",
@@ -1155,7 +1155,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 36 taklaukset"
+    "desc": "OLB · 36 taklausta"
    },
    {
     "u": "def",
@@ -1175,7 +1175,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 37 taklaukset"
+    "desc": "CB · 37 taklausta"
    }
   ],
   "st": []

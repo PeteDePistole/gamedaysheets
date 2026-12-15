@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -30,7 +30,7 @@
    "opp": "DAL",
    "pf": 28,
    "pa": 20,
-   "head": "Jaxson Dart syötti: 23/29, 230 jaardia, 3 TD",
+   "head": "Jaxson Dart syötti 230 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Giants 28–20 Dallas Cowboys.",
     "Jaxson Dart syötti: 23/29, 230 jaardia, 3 TD. Cam Skattebo juoksi: 18 yritystä, 81 jaardia, 1 TD. Isaiah Likely nappasi: 8 koppia, 78 jaardia, 2 TD.",
@@ -42,7 +42,7 @@
    "opp": "@LAR",
    "pf": 6,
    "pa": 28,
-   "head": "Jameis Winston syötti: 11/27, 111 jaardia, 1 sieppausta",
+   "head": "Jameis Winston syötti 111 jaardia",
    "recap": [
     "Vierasottelu (SoFi Stadium): New York Giants 6–28 Los Angeles Rams.",
     "Jameis Winston syötti: 11/27, 111 jaardia, 1 sieppausta. Cam Skattebo juoksi: 12 yritystä, 36 jaardia. Darnell Mooney nappasi: 2 koppia, 48 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "TEN",
    "pf": 12,
    "pa": 7,
-   "head": "Jameis Winston syötti: 14/22, 118 jaardia",
+   "head": "Jameis Winston syötti 118 jaardia",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Giants 12–7 Tennessee Titans.",
     "Jameis Winston syötti: 14/22, 118 jaardia. Cam Skattebo juoksi: 20 yritystä, 60 jaardia. Cam Skattebo nappasi: 3 koppia, 40 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "ARI",
    "pf": 36,
    "pa": 24,
-   "head": "Jameis Winston syötti: 18/29, 250 jaardia, 3 TD, 2 sieppaust",
+   "head": "Jameis Winston syötti 250 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Giants 36–24 Arizona Cardinals.",
     "Jameis Winston syötti: 18/29, 250 jaardia, 3 TD, 2 sieppausta. Cam Skattebo juoksi: 18 yritystä, 58 jaardia. Malik Nabers nappasi: 6 koppia, 112 jaardia, 1 TD.",
@@ -79,7 +79,7 @@
    "pf": 27,
    "pa": 27,
    "ot": true,
-   "head": "Jameis Winston syötti: 33/54, 326 jaardia, 3 TD",
+   "head": "Jameis Winston syötti 326 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Northwest Stadium): New York Giants 27–27 Washington Commanders jatkoajalla.",
     "Jameis Winston syötti: 33/54, 326 jaardia, 3 TD. Cam Skattebo juoksi: 13 yritystä, 59 jaardia. Malik Nabers nappasi: 11 koppia, 121 jaardia, 1 TD.",
@@ -91,7 +91,7 @@
    "opp": "NO",
    "pf": 27,
    "pa": 34,
-   "head": "J.J. McCarthy syötti: 11/21, 243 jaardia, 1 TD, 1 sieppausta",
+   "head": "J.J. McCarthy syötti 243 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Giants 27–34 New Orleans Saints.",
     "J.J. McCarthy syötti: 11/21, 243 jaardia, 1 TD, 1 sieppausta. J.J. McCarthy juoksi: 2 yritystä, 26 jaardia. Malik Nabers nappasi: 12 koppia, 165 jaardia.",
@@ -104,7 +104,7 @@
    "pf": 27,
    "pa": 21,
    "ot": true,
-   "head": "J.J. McCarthy syötti: 20/28, 252 jaardia",
+   "head": "J.J. McCarthy syötti 252 jaardia",
    "recap": [
     "Vierasottelu (Reliant Stadium): New York Giants 27–21 Houston Texans jatkoajalla.",
     "J.J. McCarthy syötti: 20/28, 252 jaardia. Cam Skattebo juoksi: 17 yritystä, 124 jaardia, 1 TD. Malik Nabers nappasi: 7 koppia, 111 jaardia.",
@@ -120,7 +120,7 @@
    "opp": "@PHI",
    "pf": 19,
    "pa": 11,
-   "head": "J.J. McCarthy syötti: 12/19, 127 jaardia",
+   "head": "J.J. McCarthy syötti 127 jaardia",
    "recap": [
     "Vierasottelu (Lincoln Financial Field): New York Giants 19–11 Philadelphia Eagles.",
     "J.J. McCarthy syötti: 12/19, 127 jaardia. Devin Singletary juoksi: 21 yritystä, 31 jaardia. Darnell Mooney nappasi: 3 koppia, 54 jaardia.",
@@ -132,7 +132,7 @@
    "opp": "WAS",
    "pf": 21,
    "pa": 24,
-   "head": "J.J. McCarthy syötti: 23/36, 293 jaardia, 1 TD, 1 sieppausta",
+   "head": "J.J. McCarthy syötti 293 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Giants 21–24 Washington Commanders.",
     "J.J. McCarthy syötti: 23/36, 293 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 18 yritystä, 78 jaardia, 2 TD. Isaiah Likely nappasi: 9 koppia, 127 jaardia, 1 TD.",
@@ -144,7 +144,7 @@
    "opp": "JAX",
    "pf": 23,
    "pa": 18,
-   "head": "J.J. McCarthy syötti: 18/38, 173 jaardia, 1 TD",
+   "head": "J.J. McCarthy syötti 173 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Giants 23–18 Jacksonville Jaguars.",
     "J.J. McCarthy syötti: 18/38, 173 jaardia, 1 TD. Cam Skattebo juoksi: 14 yritystä, 34 jaardia. Malik Nabers nappasi: 7 koppia, 55 jaardia, 1 TD.",
@@ -156,7 +156,7 @@
    "opp": "@IND",
    "pf": 34,
    "pa": 30,
-   "head": "J.J. McCarthy syötti: 13/22, 268 jaardia, 1 TD, 1 sieppausta",
+   "head": "J.J. McCarthy syötti 268 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lucas Oil Stadium): New York Giants 34–30 Indianapolis Colts.",
     "J.J. McCarthy syötti: 13/22, 268 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 13 yritystä, 53 jaardia. Malachi Fields nappasi: 4 koppia, 140 jaardia, 1 TD.",
@@ -168,7 +168,7 @@
    "opp": "SF",
    "pf": 23,
    "pa": 33,
-   "head": "J.J. McCarthy syötti: 19/34, 238 jaardia, 2 TD, 2 sieppausta",
+   "head": "J.J. McCarthy syötti 238 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (MetLife Stadium): New York Giants 23–33 San Francisco 49ers.",
     "J.J. McCarthy syötti: 19/34, 238 jaardia, 2 TD, 2 sieppausta. Devin Singletary juoksi: 8 yritystä, 21 jaardia. Darnell Mooney nappasi: 3 koppia, 106 jaardia.",
@@ -180,7 +180,7 @@
    "opp": "@SEA",
    "pf": 10,
    "pa": 38,
-   "head": "J.J. McCarthy syötti: 17/30, 166 jaardia, 1 TD, 1 sieppausta",
+   "head": "J.J. McCarthy syötti 166 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lumen Field): New York Giants 10–38 Seattle Seahawks.",
     "J.J. McCarthy syötti: 17/30, 166 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 11 yritystä, 45 jaardia. Isaiah Likely nappasi: 7 koppia, 66 jaardia, 1 TD.",
@@ -196,7 +196,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
    "preview": [
     "New York Giants (7–5–1) isännöi Cleveland Browns -joukkueen (8–5), MetLife Stadium.",
-    "New York Giants: 1. sijalla, NFC East. Cleveland Browns: 6. sijalla, American Football Conference.",
+    "New York Giants: 1. sijalla, NFC East. Cleveland Browns: 6. sijalla, AFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
    ]
   },
@@ -895,7 +895,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 1 028 syöttöjaardit"
+    "desc": "QB · 1 028 syöttöjaardia"
    },
    {
     "u": "off",
@@ -927,7 +927,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 60 juoksujaardit"
+    "desc": "RB · 60 juoksujaardia"
    },
    {
     "u": "off",
@@ -951,7 +951,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "TE · 37 vastaanottojaardit"
+    "desc": "TE · 37 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1052,7 +1052,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 13 taklaukset"
+    "desc": "DE · 13 taklausta"
    },
    {
     "u": "def",
@@ -1071,7 +1071,7 @@
       "Säkit"
      ]
     ],
-    "desc": "NT · 1,0 säkit"
+    "desc": "NT · 1,0 säkkiä"
    },
    {
     "u": "def",
@@ -1092,7 +1092,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 12 taklaukset"
+    "desc": "DE · 12 taklausta"
    },
    {
     "u": "def",
@@ -1112,7 +1112,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 0,5 säkit"
+    "desc": "OLB · 0,5 säkkiä"
    },
    {
     "u": "def",
@@ -1147,7 +1147,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 20 taklaukset"
+    "desc": "ILB · 20 taklausta"
    },
    {
     "u": "def",
@@ -1171,7 +1171,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 7 taklaukset"
+    "desc": "OLB · 7 taklausta"
    },
    {
     "u": "def",

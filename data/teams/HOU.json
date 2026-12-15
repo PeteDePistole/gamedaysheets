@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Houston Texans",
   "abbr": "HOU",
-  "division": "American Football Conference",
+  "division": "AFC South",
   "coach": "DeMeco Ryans",
   "season": 2026,
   "record": "5–8",
@@ -30,7 +30,7 @@
    "opp": "BUF",
    "pf": 31,
    "pa": 36,
-   "head": "C.J. Stroud syötti: 26/38, 274 jaardia, 2 TD",
+   "head": "C.J. Stroud syötti 274 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Reliant Stadium): Houston Texans 31–36 Buffalo Bills.",
     "C.J. Stroud syötti: 26/38, 274 jaardia, 2 TD. David Montgomery juoksi: 20 yritystä, 60 jaardia, 2 TD. Nico Collins nappasi: 7 koppia, 75 jaardia, 1 TD.",
@@ -42,7 +42,7 @@
    "opp": "CIN",
    "pf": 6,
    "pa": 20,
-   "head": "C.J. Stroud syötti: 30/55, 353 jaardia",
+   "head": "C.J. Stroud syötti 353 jaardia",
    "recap": [
     "Kotiottelu (Reliant Stadium): Houston Texans 6–20 Cincinnati Bengals.",
     "C.J. Stroud syötti: 30/55, 353 jaardia. C.J. Stroud juoksi: 3 yritystä, 29 jaardia. Dalton Schultz nappasi: 12 koppia, 140 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "@IND",
    "pf": 17,
    "pa": 19,
-   "head": "C.J. Stroud syötti: 16/27, 167 jaardia, 1 TD",
+   "head": "C.J. Stroud syötti 167 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lucas Oil Stadium): Houston Texans 17–19 Indianapolis Colts.",
     "C.J. Stroud syötti: 16/27, 167 jaardia, 1 TD. David Montgomery juoksi: 11 yritystä, 33 jaardia. Xavier Hutchinson nappasi: 3 koppia, 51 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "DAL",
    "pf": 30,
    "pa": 34,
-   "head": "C.J. Stroud syötti: 21/31, 347 jaardia, 2 TD",
+   "head": "C.J. Stroud syötti 347 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Reliant Stadium): Houston Texans 30–34 Dallas Cowboys.",
     "C.J. Stroud syötti: 21/31, 347 jaardia, 2 TD. David Montgomery juoksi: 10 yritystä, 24 jaardia. Nico Collins nappasi: 7 koppia, 118 jaardia, 2 TD.",
@@ -78,7 +78,7 @@
    "opp": "@TEN",
    "pf": 26,
    "pa": 3,
-   "head": "C.J. Stroud syötti: 26/34, 261 jaardia, 1 TD",
+   "head": "C.J. Stroud syötti 261 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Nissan Stadium): Houston Texans 26–3 Tennessee Titans.",
     "C.J. Stroud syötti: 26/34, 261 jaardia, 1 TD. Woody Marks juoksi: 15 yritystä, 62 jaardia. Xavier Hutchinson nappasi: 4 koppia, 65 jaardia.",
@@ -90,7 +90,7 @@
    "opp": "@JAX",
    "pf": 34,
    "pa": 31,
-   "head": "C.J. Stroud syötti: 24/34, 312 jaardia, 3 TD, 1 sieppausta",
+   "head": "C.J. Stroud syötti 312 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Wembley Stadium): Houston Texans 34–31 Jacksonville Jaguars.",
     "C.J. Stroud syötti: 24/34, 312 jaardia, 3 TD, 1 sieppausta. Woody Marks juoksi: 15 yritystä, 56 jaardia. Jaylin Noel nappasi: 4 koppia, 107 jaardia, 1 TD.",
@@ -103,7 +103,7 @@
    "pf": 21,
    "pa": 27,
    "ot": true,
-   "head": "C.J. Stroud syötti: 17/28, 153 jaardia, 2 TD",
+   "head": "C.J. Stroud syötti 153 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Reliant Stadium): Houston Texans 21–27 New York Giants jatkoajalla.",
     "C.J. Stroud syötti: 17/28, 153 jaardia, 2 TD. Woody Marks juoksi: 19 yritystä, 66 jaardia. Dalton Schultz nappasi: 5 koppia, 45 jaardia.",
@@ -119,7 +119,7 @@
    "opp": "@LAC",
    "pf": 44,
    "pa": 22,
-   "head": "C.J. Stroud syötti: 21/35, 384 jaardia, 5 TD, 1 sieppausta",
+   "head": "C.J. Stroud syötti 384 jaardia ja 5 TD:tä",
    "recap": [
     "Vierasottelu (SoFi Stadium): Houston Texans 44–22 Los Angeles Chargers.",
     "C.J. Stroud syötti: 21/35, 384 jaardia, 5 TD, 1 sieppausta. Woody Marks juoksi: 18 yritystä, 70 jaardia. Kayshon Boutte nappasi: 4 koppia, 125 jaardia, 2 TD.",
@@ -131,7 +131,7 @@
    "opp": "@CLE",
    "pf": 24,
    "pa": 27,
-   "head": "C.J. Stroud syötti: 20/38, 211 jaardia, 3 TD, 1 sieppausta",
+   "head": "C.J. Stroud syötti 211 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Huntington Bank Field): Houston Texans 24–27 Cleveland Browns.",
     "C.J. Stroud syötti: 20/38, 211 jaardia, 3 TD, 1 sieppausta. Woody Marks juoksi: 12 yritystä, 50 jaardia. Nico Collins nappasi: 9 koppia, 94 jaardia, 1 TD.",
@@ -143,7 +143,7 @@
    "opp": "IND",
    "pf": 26,
    "pa": 3,
-   "head": "C.J. Stroud syötti: 21/27, 194 jaardia, 3 TD, 1 sieppausta",
+   "head": "C.J. Stroud syötti 194 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Reliant Stadium): Houston Texans 26–3 Indianapolis Colts.",
     "C.J. Stroud syötti: 21/27, 194 jaardia, 3 TD, 1 sieppausta. David Montgomery juoksi: 26 yritystä, 107 jaardia. Nico Collins nappasi: 3 koppia, 58 jaardia, 1 TD.",
@@ -156,7 +156,7 @@
    "pf": 26,
    "pa": 23,
    "ot": true,
-   "head": "C.J. Stroud syötti: 26/42, 346 jaardia, 2 TD",
+   "head": "C.J. Stroud syötti 346 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Reliant Stadium): Houston Texans 26–23 Baltimore Ravens jatkoajalla.",
     "C.J. Stroud syötti: 26/42, 346 jaardia, 2 TD. David Montgomery juoksi: 13 yritystä, 35 jaardia. Nico Collins nappasi: 6 koppia, 102 jaardia.",
@@ -168,7 +168,7 @@
    "opp": "@PIT",
    "pf": 10,
    "pa": 13,
-   "head": "C.J. Stroud syötti: 25/39, 238 jaardia, 1 TD, 1 sieppausta",
+   "head": "C.J. Stroud syötti 238 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Acrisure Stadium): Houston Texans 10–13 Pittsburgh Steelers.",
     "C.J. Stroud syötti: 25/39, 238 jaardia, 1 TD, 1 sieppausta. Woody Marks juoksi: 10 yritystä, 45 jaardia. Xavier Hutchinson nappasi: 4 koppia, 83 jaardia.",
@@ -181,7 +181,7 @@
    "pf": 19,
    "pa": 22,
    "ot": true,
-   "head": "C.J. Stroud syötti: 32/50, 254 jaardia, 1 TD, 1 sieppausta",
+   "head": "C.J. Stroud syötti 254 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Northwest Stadium): Houston Texans 19–22 Washington Commanders jatkoajalla.",
     "C.J. Stroud syötti: 32/50, 254 jaardia, 1 TD, 1 sieppausta. Woody Marks juoksi: 13 yritystä, 40 jaardia. Nico Collins nappasi: 7 koppia, 83 jaardia.",
@@ -197,7 +197,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
    "preview": [
     "Houston Texans (5–8) isännöi Jacksonville Jaguars -joukkueen (9–4), Reliant Stadium.",
-    "Houston Texans: 9. sijalla, American Football Conference. Jacksonville Jaguars: 3. sijalla, American Football Conference.",
+    "Houston Texans: 9. sijalla, AFC. Jacksonville Jaguars: 3. sijalla, AFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
    ]
   },
@@ -885,7 +885,7 @@
       "Syöttöjaardit"
      ]
     ],
-    "desc": "QB · 7 syöttöjaardit"
+    "desc": "QB · 7 syöttöjaardia"
    },
    {
     "u": "off",
@@ -913,7 +913,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 65 juoksujaardit"
+    "desc": "RB · 65 juoksujaardia"
    },
    {
     "u": "off",
@@ -942,7 +942,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "TE · 84 vastaanottojaardit"
+    "desc": "TE · 84 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1031,7 +1031,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "WR · 359 vastaanottojaardit"
+    "desc": "WR · 359 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1053,7 +1053,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DE · 13 taklaukset"
+    "desc": "DE · 13 taklausta"
    },
    {
     "u": "def",
@@ -1073,7 +1073,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DT · 20 taklaukset"
+    "desc": "DT · 20 taklausta"
    },
    {
     "u": "def",
@@ -1097,7 +1097,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 18 taklaukset"
+    "desc": "DT · 18 taklausta"
    },
    {
     "u": "def",
@@ -1121,7 +1121,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DE · 24 taklaukset"
+    "desc": "DE · 24 taklausta"
    },
    {
     "u": "def",
@@ -1156,7 +1156,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "MLB · 11 taklaukset"
+    "desc": "MLB · 11 taklausta"
    },
    {
     "u": "def",

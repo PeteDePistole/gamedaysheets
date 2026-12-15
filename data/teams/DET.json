@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Detroit Lions",
   "abbr": "DET",
-  "division": "National Football Conference",
+  "division": "NFC North",
   "coach": "Dan Campbell",
   "season": 2026,
   "record": "10–3",
@@ -31,7 +31,7 @@
    "pf": 31,
    "pa": 30,
    "ot": true,
-   "head": "Jared Goff syötti: 26/39, 206 jaardia, 2 TD",
+   "head": "Jared Goff syötti 206 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Ford Field): Detroit Lions 31–30 New Orleans Saints jatkoajalla.",
     "Jared Goff syötti: 26/39, 206 jaardia, 2 TD. Jahmyr Gibbs juoksi: 29 yritystä, 156 jaardia, 2 TD. Amon-Ra St. Brown nappasi: 10 koppia, 67 jaardia, 2 TD.",
@@ -43,7 +43,7 @@
    "opp": "@BUF",
    "pf": 31,
    "pa": 41,
-   "head": "Jared Goff syötti: 26/38, 327 jaardia, 4 TD",
+   "head": "Jared Goff syötti 327 jaardia ja 4 TD:tä",
    "recap": [
     "Vierasottelu (Highmark Stadium): Detroit Lions 31–41 Buffalo Bills.",
     "Jared Goff syötti: 26/38, 327 jaardia, 4 TD. Jahmyr Gibbs juoksi: 16 yritystä, 52 jaardia. Amon-Ra St. Brown nappasi: 9 koppia, 142 jaardia, 2 TD.",
@@ -55,7 +55,7 @@
    "opp": "NYJ",
    "pf": 31,
    "pa": 24,
-   "head": "Jared Goff syötti: 25/32, 269 jaardia, 2 TD",
+   "head": "Jared Goff syötti 269 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Ford Field): Detroit Lions 31–24 New York Jets.",
     "Jared Goff syötti: 25/32, 269 jaardia, 2 TD. Jahmyr Gibbs juoksi: 20 yritystä, 99 jaardia, 2 TD. Isaac TeSlaa nappasi: 3 koppia, 66 jaardia.",
@@ -67,7 +67,7 @@
    "opp": "@CAR",
    "pf": 26,
    "pa": 32,
-   "head": "Jared Goff syötti: 32/52, 412 jaardia, 1 TD",
+   "head": "Jared Goff syötti 412 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Bank of America Stadium): Detroit Lions 26–32 Carolina Panthers.",
     "Jared Goff syötti: 32/52, 412 jaardia, 1 TD. Jahmyr Gibbs juoksi: 15 yritystä, 46 jaardia, 1 TD. Jameson Williams nappasi: 6 koppia, 102 jaardia.",
@@ -79,7 +79,7 @@
    "opp": "@ARI",
    "pf": 45,
    "pa": 21,
-   "head": "Jared Goff syötti: 19/30, 271 jaardia, 3 TD",
+   "head": "Jared Goff syötti 271 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (State Farm Stadium): Detroit Lions 45–21 Arizona Cardinals.",
     "Jared Goff syötti: 19/30, 271 jaardia, 3 TD. Jahmyr Gibbs juoksi: 25 yritystä, 151 jaardia, 2 TD. Sam LaPorta nappasi: 5 koppia, 88 jaardia, 1 TD.",
@@ -95,7 +95,7 @@
    "opp": "GB",
    "pf": 20,
    "pa": 17,
-   "head": "Jared Goff syötti: 22/32, 303 jaardia, 2 TD",
+   "head": "Jared Goff syötti 303 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Ford Field): Detroit Lions 20–17 Green Bay Packers.",
     "Jared Goff syötti: 22/32, 303 jaardia, 2 TD. Jahmyr Gibbs juoksi: 29 yritystä, 116 jaardia. Amon-Ra St. Brown nappasi: 9 koppia, 153 jaardia.",
@@ -107,7 +107,7 @@
    "opp": "MIN",
    "pf": 19,
    "pa": 15,
-   "head": "Jared Goff syötti: 18/25, 176 jaardia, 1 TD, 1 sieppausta",
+   "head": "Jared Goff syötti 176 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Ford Field): Detroit Lions 19–15 Minnesota Vikings.",
     "Jared Goff syötti: 18/25, 176 jaardia, 1 TD, 1 sieppausta. Jahmyr Gibbs juoksi: 23 yritystä, 153 jaardia, 1 TD. Jameson Williams nappasi: 4 koppia, 70 jaardia, 1 TD.",
@@ -119,7 +119,7 @@
    "opp": "@MIA",
    "pf": 19,
    "pa": 9,
-   "head": "Jared Goff syötti: 17/25, 170 jaardia, 1 sieppausta",
+   "head": "Jared Goff syötti 170 jaardia",
    "recap": [
     "Vierasottelu (Hard Rock Stadium): Detroit Lions 19–9 Miami Dolphins.",
     "Jared Goff syötti: 17/25, 170 jaardia, 1 sieppausta. Jahmyr Gibbs juoksi: 20 yritystä, 74 jaardia, 1 TD. Amon-Ra St. Brown nappasi: 8 koppia, 86 jaardia.",
@@ -131,7 +131,7 @@
    "opp": "NE",
    "pf": 35,
    "pa": 10,
-   "head": "Jared Goff syötti: 20/31, 303 jaardia, 3 TD, 2 sieppausta",
+   "head": "Jared Goff syötti 303 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (FC Bayern Munich Stadium): Detroit Lions 35–10 New England Patriots.",
     "Jared Goff syötti: 20/31, 303 jaardia, 3 TD, 2 sieppausta. Jahmyr Gibbs juoksi: 22 yritystä, 153 jaardia, 2 TD. Jahmyr Gibbs nappasi: 7 koppia, 99 jaardia.",
@@ -143,7 +143,7 @@
    "opp": "TB",
    "pf": 31,
    "pa": 21,
-   "head": "Jared Goff syötti: 20/28, 279 jaardia, 2 TD",
+   "head": "Jared Goff syötti 279 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Ford Field): Detroit Lions 31–21 Tampa Bay Buccaneers.",
     "Jared Goff syötti: 20/28, 279 jaardia, 2 TD. Jahmyr Gibbs juoksi: 23 yritystä, 98 jaardia, 2 TD. Jameson Williams nappasi: 4 koppia, 93 jaardia, 1 TD.",
@@ -155,7 +155,7 @@
    "opp": "CHI",
    "pf": 35,
    "pa": 39,
-   "head": "Jared Goff syötti: 25/36, 313 jaardia, 1 TD, 1 sieppausta",
+   "head": "Jared Goff syötti 313 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Ford Field): Detroit Lions 35–39 Chicago Bears.",
     "Jared Goff syötti: 25/36, 313 jaardia, 1 TD, 1 sieppausta. Jahmyr Gibbs juoksi: 21 yritystä, 205 jaardia, 3 TD. Amon-Ra St. Brown nappasi: 7 koppia, 146 jaardia.",
@@ -167,7 +167,7 @@
    "opp": "@ATL",
    "pf": 20,
    "pa": 12,
-   "head": "Jared Goff syötti: 19/29, 258 jaardia, 1 TD",
+   "head": "Jared Goff syötti 258 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Mercedes-Benz Stadium): Detroit Lions 20–12 Atlanta Falcons.",
     "Jared Goff syötti: 19/29, 258 jaardia, 1 TD. Sione Vaki juoksi: 9 yritystä, 50 jaardia. Jahmyr Gibbs nappasi: 5 koppia, 91 jaardia.",
@@ -179,7 +179,7 @@
    "opp": "TEN",
    "pf": 31,
    "pa": 24,
-   "head": "Jared Goff syötti: 24/33, 286 jaardia, 2 TD",
+   "head": "Jared Goff syötti 286 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Ford Field): Detroit Lions 31–24 Tennessee Titans.",
     "Jared Goff syötti: 24/33, 286 jaardia, 2 TD. Isiah Pacheco juoksi: 15 yritystä, 57 jaardia. Jameson Williams nappasi: 6 koppia, 132 jaardia, 1 TD.",
@@ -195,7 +195,7 @@
    "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
    "preview": [
     "Detroit Lions (10–3) kohtaa vieraissa Minnesota Vikings -joukkueen (10–3), U.S. Bank Stadium.",
-    "Detroit Lions: 5. sijalla, National Football Conference. Minnesota Vikings: 5. sijalla, National Football Conference.",
+    "Detroit Lions: 5. sijalla, NFC. Minnesota Vikings: 5. sijalla, NFC.",
     "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC."
    ]
   },
@@ -899,7 +899,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 7 syöttöjaardit"
+    "desc": "QB · 7 syöttöjaardia"
    },
    {
     "u": "off",
@@ -928,7 +928,7 @@
      ]
     ],
     "inj": "Epävarma",
-    "desc": "RB · 267 juoksujaardit"
+    "desc": "RB · 267 juoksujaardia"
    },
    {
     "u": "off",
@@ -952,7 +952,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "TE · 86 vastaanottojaardit"
+    "desc": "TE · 86 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1023,7 +1023,7 @@
       "Kiinniotot"
      ]
     ],
-    "desc": "WR · 21 vastaanottojaardit"
+    "desc": "WR · 21 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1107,7 +1107,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "DE · 17 taklaukset"
+    "desc": "DE · 17 taklausta"
    },
    {
     "u": "def",
@@ -1157,7 +1157,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "OLB · 15 taklaukset"
+    "desc": "OLB · 15 taklausta"
    },
    {
     "u": "def",
@@ -1181,7 +1181,7 @@
       "Sieppaukset"
      ]
     ],
-    "desc": "CB · 50 taklaukset"
+    "desc": "CB · 50 taklausta"
    }
   ],
   "st": []

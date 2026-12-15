@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:02:17+02:00",
+  "updated": "2026-12-15T13:05:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -8,7 +8,7 @@
  "team": {
   "name": "Carolina Panthers",
   "abbr": "CAR",
-  "division": "National Football Conference",
+  "division": "NFC South",
   "coach": "Dave Canales",
   "season": 2026,
   "record": "7–6",
@@ -30,7 +30,7 @@
    "opp": "CHI",
    "pf": 37,
    "pa": 59,
-   "head": "Bryce Young syötti: 23/37, 361 jaardia, 3 TD, 1 sieppausta",
+   "head": "Bryce Young syötti 361 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Bank of America Stadium): Carolina Panthers 37–59 Chicago Bears.",
     "Bryce Young syötti: 23/37, 361 jaardia, 3 TD, 1 sieppausta. Chuba Hubbard juoksi: 10 yritystä, 49 jaardia, 1 TD. Jalen Coker nappasi: 8 koppia, 138 jaardia, 2 TD.",
@@ -42,7 +42,7 @@
    "opp": "@ATL",
    "pf": 34,
    "pa": 3,
-   "head": "Bryce Young syötti: 23/36, 287 jaardia, 3 TD",
+   "head": "Bryce Young syötti 287 jaardia ja 3 TD:tä",
    "recap": [
     "Vierasottelu (Mercedes-Benz Stadium): Carolina Panthers 34–3 Atlanta Falcons.",
     "Bryce Young syötti: 23/36, 287 jaardia, 3 TD. Chuba Hubbard juoksi: 12 yritystä, 53 jaardia. Tetairoa McMillan nappasi: 5 koppia, 101 jaardia.",
@@ -54,7 +54,7 @@
    "opp": "@CLE",
    "pf": 18,
    "pa": 21,
-   "head": "Bryce Young syötti: 26/48, 291 jaardia, 1 TD, 1 sieppausta",
+   "head": "Bryce Young syötti 291 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Huntington Bank Field): Carolina Panthers 18–21 Cleveland Browns.",
     "Bryce Young syötti: 26/48, 291 jaardia, 1 TD, 1 sieppausta. Chuba Hubbard juoksi: 19 yritystä, 82 jaardia. Brycen Tremayne nappasi: 4 koppia, 83 jaardia.",
@@ -66,7 +66,7 @@
    "opp": "DET",
    "pf": 32,
    "pa": 26,
-   "head": "Bryce Young syötti: 29/41, 329 jaardia, 2 TD",
+   "head": "Bryce Young syötti 329 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Bank of America Stadium): Carolina Panthers 32–26 Detroit Lions.",
     "Bryce Young syötti: 29/41, 329 jaardia, 2 TD. Chuba Hubbard juoksi: 20 yritystä, 122 jaardia, 2 TD. Tetairoa McMillan nappasi: 14 koppia, 192 jaardia, 2 TD.",
@@ -82,7 +82,7 @@
    "opp": "@PHI",
    "pf": 25,
    "pa": 14,
-   "head": "Bryce Young syötti: 20/39, 281 jaardia, 2 TD",
+   "head": "Bryce Young syötti 281 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Lincoln Financial Field): Carolina Panthers 25–14 Philadelphia Eagles.",
     "Bryce Young syötti: 20/39, 281 jaardia, 2 TD. Chuba Hubbard juoksi: 28 yritystä, 120 jaardia, 1 TD. Jalen Coker nappasi: 6 koppia, 97 jaardia.",
@@ -94,10 +94,10 @@
    "opp": "TB",
    "pf": 13,
    "pa": 43,
-   "head": "Bryce Young syötti: 14/27, 163 jaardia, 1 TD, 2 sieppausta",
+   "head": "Bryce Young syötti 163 jaardia ja 1 TD:n",
    "recap": [
     "Kotiottelu (Bank of America Stadium): Carolina Panthers 13–43 Tampa Bay Buccaneers.",
-    "Bryce Young syötti: 14/27, 163 jaardia, 1 TD, 2 sieppausta. Chuba Hubbard juoksi: 7 yritystä, 33 jaardia. Darren Waller nappasi: 1 koppia, 50 jaardia, 1 TD.",
+    "Bryce Young syötti: 14/27, 163 jaardia, 1 TD, 2 sieppausta. Chuba Hubbard juoksi: 7 yritystä, 33 jaardia. Darren Waller nappasi: 1 koppi, 50 jaardia, 1 TD.",
     "Ottelun jälkeen tilanne 3–3."
    ]
   },
@@ -106,7 +106,7 @@
    "opp": "@GB",
    "pf": 19,
    "pa": 27,
-   "head": "Bryce Young syötti: 23/41, 209 jaardia, 1 TD, 1 sieppausta",
+   "head": "Bryce Young syötti 209 jaardia ja 1 TD:n",
    "recap": [
     "Vierasottelu (Lambeau Field): Carolina Panthers 19–27 Green Bay Packers.",
     "Bryce Young syötti: 23/41, 209 jaardia, 1 TD, 1 sieppausta. Chuba Hubbard juoksi: 22 yritystä, 81 jaardia, 1 TD. Tetairoa McMillan nappasi: 6 koppia, 58 jaardia.",
@@ -118,7 +118,7 @@
    "opp": "DEN",
    "pf": 21,
    "pa": 26,
-   "head": "Bryce Young syötti: 28/39, 276 jaardia, 3 TD, 1 sieppausta",
+   "head": "Bryce Young syötti 276 jaardia ja 3 TD:tä",
    "recap": [
     "Kotiottelu (Bank of America Stadium): Carolina Panthers 21–26 Denver Broncos.",
     "Bryce Young syötti: 28/39, 276 jaardia, 3 TD, 1 sieppausta. Chuba Hubbard juoksi: 16 yritystä, 79 jaardia. Darren Waller nappasi: 8 koppia, 90 jaardia, 1 TD.",
@@ -130,7 +130,7 @@
    "opp": "@NO",
    "pf": 20,
    "pa": 17,
-   "head": "Bryce Young syötti: 17/30, 200 jaardia",
+   "head": "Bryce Young syötti 200 jaardia",
    "recap": [
     "Vierasottelu (Caesars Superdome): Carolina Panthers 20–17 New Orleans Saints.",
     "Bryce Young syötti: 17/30, 200 jaardia. Chuba Hubbard juoksi: 27 yritystä, 92 jaardia, 2 TD. Chuba Hubbard nappasi: 5 koppia, 80 jaardia.",
@@ -142,7 +142,7 @@
    "opp": "BAL",
    "pf": 35,
    "pa": 33,
-   "head": "Bryce Young syötti: 22/30, 254 jaardia, 2 TD, 1 sieppausta",
+   "head": "Bryce Young syötti 254 jaardia ja 2 TD:tä",
    "recap": [
     "Kotiottelu (Bank of America Stadium): Carolina Panthers 35–33 Baltimore Ravens.",
     "Bryce Young syötti: 22/30, 254 jaardia, 2 TD, 1 sieppausta. Chuba Hubbard juoksi: 27 yritystä, 120 jaardia, 2 TD. Tetairoa McMillan nappasi: 6 koppia, 71 jaardia, 1 TD.",
@@ -154,7 +154,7 @@
    "opp": "@TB",
    "pf": 38,
    "pa": 20,
-   "head": "Bryce Young syötti: 22/29, 304 jaardia, 2 TD",
+   "head": "Bryce Young syötti 304 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (Raymond James Stadium): Carolina Panthers 38–20 Tampa Bay Buccaneers.",
     "Bryce Young syötti: 22/29, 304 jaardia, 2 TD. Chuba Hubbard juoksi: 25 yritystä, 198 jaardia, 3 TD. Jalen Coker nappasi: 6 koppia, 162 jaardia, 1 TD.",
@@ -166,7 +166,7 @@
    "opp": "@MIN",
    "pf": 17,
    "pa": 30,
-   "head": "Bryce Young syötti: 23/38, 255 jaardia, 2 TD",
+   "head": "Bryce Young syötti 255 jaardia ja 2 TD:tä",
    "recap": [
     "Vierasottelu (U.S. Bank Stadium): Carolina Panthers 17–30 Minnesota Vikings.",
     "Bryce Young syötti: 23/38, 255 jaardia, 2 TD. Chuba Hubbard juoksi: 11 yritystä, 51 jaardia. Tetairoa McMillan nappasi: 5 koppia, 94 jaardia, 1 TD.",
@@ -178,7 +178,7 @@
    "opp": "NO",
    "pf": 52,
    "pa": 35,
-   "head": "Bryce Young syötti: 23/30, 312 jaardia, 4 TD",
+   "head": "Bryce Young syötti 312 jaardia ja 4 TD:tä",
    "recap": [
     "Kotiottelu (Bank of America Stadium): Carolina Panthers 52–35 New Orleans Saints.",
     "Bryce Young syötti: 23/30, 312 jaardia, 4 TD. Chuba Hubbard juoksi: 31 yritystä, 174 jaardia, 3 TD. Jalen Coker nappasi: 8 koppia, 90 jaardia.",
@@ -194,7 +194,7 @@
    "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
    "preview": [
     "Carolina Panthers (7–6) isännöi Cincinnati Bengals -joukkueen (9–4), Bank of America Stadium.",
-    "Carolina Panthers: 4. sijalla, National Football Conference. Cincinnati Bengals: 3. sijalla, American Football Conference.",
+    "Carolina Panthers: 4. sijalla, NFC. Cincinnati Bengals: 3. sijalla, AFC.",
     "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
    ]
   },
@@ -888,7 +888,7 @@
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 47 syöttöjaardit"
+    "desc": "QB · 47 syöttöjaardia"
    },
    {
     "u": "off",
@@ -916,7 +916,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 69 juoksujaardit"
+    "desc": "RB · 69 juoksujaardia"
    },
    {
     "u": "off",
@@ -945,7 +945,7 @@
      ]
     ],
     "inj": "Pois",
-    "desc": "TE · 410 vastaanottojaardit"
+    "desc": "TE · 410 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1018,7 +1018,7 @@
       "Vastaanotto-TD"
      ]
     ],
-    "desc": "WR · 190 vastaanottojaardit"
+    "desc": "WR · 190 vastaanottojaardia"
    },
    {
     "u": "off",
@@ -1043,7 +1043,7 @@
      ]
     ],
     "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 64 vastaanottojaardit"
+    "desc": "WR · 64 vastaanottojaardia"
    }
   ],
   "def": [
@@ -1065,7 +1065,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "DE · 21 taklaukset"
+    "desc": "DE · 21 taklausta"
    },
    {
     "u": "def",
@@ -1085,7 +1085,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "NT · 11 taklaukset"
+    "desc": "NT · 11 taklausta"
    },
    {
     "u": "def",
@@ -1124,7 +1124,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 22 taklaukset"
+    "desc": "OLB · 22 taklausta"
    },
    {
     "u": "def",
@@ -1144,7 +1144,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "ILB · 20 taklaukset"
+    "desc": "ILB · 20 taklausta"
    },
    {
     "u": "def",
@@ -1171,7 +1171,7 @@
       "Sieppaukset"
      ]
     ],
-    "desc": "ILB · 51 taklaukset"
+    "desc": "ILB · 51 taklausta"
    },
    {
     "u": "def",
@@ -1195,7 +1195,7 @@
       "Säkit"
      ]
     ],
-    "desc": "OLB · 28 taklaukset"
+    "desc": "OLB · 28 taklausta"
    },
    {
     "u": "def",
@@ -1215,7 +1215,7 @@
       "Taklaukset"
      ]
     ],
-    "desc": "CB · 16 taklaukset"
+    "desc": "CB · 16 taklausta"
    }
   ],
   "st": []
