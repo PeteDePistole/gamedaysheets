@@ -245,9 +245,9 @@ export async function buildTeam(t, ctx) {
   // Schedule
   const recOf = c => { const r = (c.record || c.records || []).find(x => x.type === "total") || (c.record || c.records || [])[0]; return r ? dash(r.displayValue || r.summary) : ""; };
   const tvOf = comp => { const b = (comp.broadcasts || [])[0]; return b ? ((b.media && b.media.shortName) || (b.names || [])[0] || "") : ""; };
-  const lineFi = s => String(s || "").replace(/ YDS/g, " jaardia").replace(/ CAR/g, " yritystä").replace(/ REC/g, " koppia").replace(/ INT/g, " sieppausta").replace(/,/g, ",");
+  const lineFi = s => String(s || "").replace(/ YDS/g, " jaardia").replace(/ CAR/g, " yritystä").replace(/ REC/g, " koppia").replace(/ INT/g, " sieppausta");
   const leaderLines = (c, who) => (c.leaders || []).map(l => {
-    const x = (l.leaders || [])[0]; if (!x) return null;
+    const x = ((l && l.leaders) || [])[0]; if (!x || !x.athlete) return null;
     const kind = l.name === "passingLeader" ? "syötti" : l.name === "rushingLeader" ? "juoksi" : "nappasi";
     return `${x.athlete.displayName} ${kind}: ${lineFi(x.displayValue)}`;
   }).filter(Boolean);
