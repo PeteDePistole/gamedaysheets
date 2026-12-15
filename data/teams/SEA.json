@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T18:52:33+02:00",
+  "updated": "2026-12-15T21:44:00+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -739,10 +739,10 @@
      "Sieppaukset"
     ]
    ],
-   "inj": "Epätodennäköinen",
+   "inj": "Pois",
    "x": 64,
    "y": 74,
-   "bk": "Bud Clark"
+   "bk": "Rodney Thomas II"
   },
   {
    "u": "def",
@@ -772,7 +772,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Rodney Thomas II"
+   "bk": "–"
   },
   {
    "u": "def",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T18:52:33+02:00",
+  "updated": "2026-12-15T21:44:00+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -944,7 +944,7 @@
     "exp": 4,
     "col": "BYU",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Pois",
     "desc": "LT"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T18:52:33+02:00",
+  "updated": "2026-12-15T21:44:00+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -465,7 +465,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Jared Wayne"
+   "bk": "Jalen Reagor"
   },
   {
    "u": "off",
@@ -495,7 +495,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Jalen Reagor"
+   "bk": "Malik Washington"
   },
   {
    "u": "def",
@@ -1002,19 +1002,27 @@
    },
    {
     "u": "off",
-    "n": 86,
-    "name": "Jared Wayne",
-    "short": "Wayne",
+    "n": 88,
+    "name": "Jalen Reagor",
+    "short": "Reagor",
     "pos": "WR",
     "role": "Laitahyökkääjä",
-    "age": 26,
-    "ht": "6'3",
-    "wt": 210,
-    "exp": 1,
-    "col": "Pittsburgh",
-    "st": [],
-    "inj": "Epävarma",
-    "desc": "WR"
+    "age": 27,
+    "ht": "5'11",
+    "wt": 197,
+    "exp": 7,
+    "col": "TCU",
+    "st": [
+     [
+      "6",
+      "Vastaanottojaardit"
+     ],
+     [
+      "1",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 6 vastaanottojaardia"
    }
   ],
   "def": [
