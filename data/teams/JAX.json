@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:05:42+02:00",
+  "updated": "2026-12-15T15:57:20+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -431,7 +431,7 @@
      "Vastaanotto-TD"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 7,
    "y": 46,
    "bk": "Brian Thomas Jr."
@@ -855,7 +855,7 @@
      "Kiinniotot"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 50,
    "y": 14,
    "bk": "Alijah Huzzie"
@@ -1015,7 +1015,6 @@
       "Kiinniotot"
      ]
     ],
-    "inj": "Pois",
     "desc": "WR · 11 vastaanottojaardia"
    }
   ],
@@ -1106,7 +1105,6 @@
       "Säkit"
      ]
     ],
-    "inj": "Pois",
     "desc": "DE · 0,5 säkkiä"
    },
    {
@@ -1195,7 +1193,6 @@
       "Taklaukset"
      ]
     ],
-    "inj": "Pois",
     "desc": "SS · 16 taklausta"
    }
   ],

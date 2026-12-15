@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:05:42+02:00",
+  "updated": "2026-12-15T15:57:20+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -281,7 +281,7 @@
      "Vastaanottojaardit"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 62,
    "y": 71,
    "bk": "Kyle Monangai"

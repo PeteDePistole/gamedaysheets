@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:05:42+02:00",
+  "updated": "2026-12-15T15:57:20+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -385,7 +385,7 @@
    "exp": 0,
    "col": "Penn State",
    "st": [],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 60,
    "y": 48,
    "bk": "Chuma Edoga"
@@ -463,7 +463,7 @@
      "Vastaanotto-TD"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 93,
    "y": 46,
    "bk": "Elijah Sarratt"
@@ -680,7 +680,7 @@
      "Säkit"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 80,
    "y": 40,
    "bk": "Zion Young"

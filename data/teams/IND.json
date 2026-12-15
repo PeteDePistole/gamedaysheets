@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:05:42+02:00",
+  "updated": "2026-12-15T15:57:20+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -513,7 +513,7 @@
      "Säkit"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 26,
    "y": 40,
    "bk": "Jaylahn Tuimoloau"
@@ -891,7 +891,7 @@
       "Vastaanottojaardit"
      ]
     ],
-    "inj": "Pois",
+    "inj": "Epävarma",
     "desc": "RB · 292 juoksujaardia"
    },
    {
@@ -916,7 +916,7 @@
       "Kiinniotot"
      ]
     ],
-    "inj": "Pois",
+    "inj": "Epävarma",
     "desc": "TE · 20 vastaanottojaardia"
    },
    {

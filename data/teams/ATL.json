@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:05:42+02:00",
+  "updated": "2026-12-15T15:57:20+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -942,7 +942,7 @@
     "exp": 2,
     "col": "Texas",
     "st": [],
-    "inj": "Pois",
+    "inj": "Epävarma",
     "desc": "LT"
    },
    {
@@ -1038,7 +1038,7 @@
       "Säkit"
      ]
     ],
-    "inj": "Pois",
+    "inj": "Epävarma",
     "desc": "DE · 41 taklausta"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:05:42+02:00",
+  "updated": "2026-12-15T15:57:20+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -401,7 +401,7 @@
    "exp": 5,
    "col": "Washington State",
    "st": [],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 70,
    "y": 48,
    "bk": "Josh Jones"
@@ -566,7 +566,7 @@
      "Säkit"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Epävarma",
    "x": 64,
    "y": 40,
    "bk": "Rylie Mills"
@@ -1228,7 +1228,7 @@
       "Sieppaukset"
      ]
     ],
-    "inj": "Pois",
+    "inj": "Epävarma",
     "desc": "CB · 21 taklausta"
    }
   ],
