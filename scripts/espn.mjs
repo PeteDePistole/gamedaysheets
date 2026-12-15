@@ -89,6 +89,15 @@ const CARD_STATS = {
   DEF: [["totalTackles", "Taklaukset"], ["sacks", "Säkit", 1], ["interceptions", "Sieppaukset"]],
   KR: [["receivingYards", "Vastaanottojaardit"], ["rushingYards", "Juoksujaardit"], ["receptions", "Kiinniotot"]],
 };
+// Divisions do not change; ESPN's standing text sometimes gives the conference rank instead.
+const DIVISION = Object.fromEntries(Object.entries({
+  "AFC East": "BUF MIA NE NYJ", "AFC North": "BAL CIN CLE PIT", "AFC South": "HOU IND JAX TEN", "AFC West": "DEN KC LV LAC",
+  "NFC East": "DAL NYG PHI WAS", "NFC North": "CHI DET GB MIN", "NFC South": "ATL CAR NO TB", "NFC West": "ARI LAR SF SEA",
+}).flatMap(([d, list]) => list.split(" ").map(a => [a, d])));
+// Season-stat labels as they read after a number in a bench tile: "409 syöttöjaardia"
+const DESC_FI = { "Syöttöjaardit": "syöttöjaardia", "Juoksujaardit": "juoksujaardia", "Vastaanottojaardit": "vastaanottojaardia",
+  "Kiinniotot": "koppia", "Taklaukset": "taklausta", "Säkit": "säkkiä", "Sieppaukset": "sieppausta", "Syöttö-TD": "syöttö-TD:tä",
+  "Juoksu-TD": "juoksu-TD:tä", "Vastaanotto-TD": "TD-koppia", "Sieppauksia": "sieppausta" };
 const DEF_POS = new Set(["DE", "DT", "NT", "OLB", "ILB", "MLB", "LB", "CB", "NB", "FS", "SS", "S"]);
 
 const refId = ref => (String(ref || "").match(/athletes\/(\d+)/) || [])[1];
@@ -239,7 +248,7 @@ export async function buildTeam(t, ctx) {
       if (seen.has(aid) || players.some(p => p.id === aid)) continue; seen.add(aid);
       const b = person(aid, { u, pos }); if (!b) continue;
       const top = b.st[0];
-      b.desc = `${pos}${top ? ` · ${top[0]} ${top[1].toLowerCase()}` : ""}`;
+      b.desc = `${pos}${top ? ` · ${top[0]} ${DESC_FI[top[1]] || top[1].toLowerCase()}` : ""}`;
       bench[u].push(b);
     }
     bench[u] = bench[u].slice(0, 8);
@@ -248,14 +257,24 @@ export async function buildTeam(t, ctx) {
   // Schedule
   const recOf = c => { const r = (c.record || c.records || []).find(x => x.type === "total") || (c.record || c.records || [])[0]; return r ? dash(r.displayValue || r.summary) : ""; };
   const tvOf = comp => { const b = (comp.broadcasts || [])[0]; return b ? ((b.media && b.media.shortName) || (b.names || [])[0] || "") : ""; };
-  const lineFi = s => String(s || "").replace(/ YDS/g, " jaardia").replace(/ CAR/g, " yritystä").replace(/ REC/g, " koppia").replace(/ INT/g, " sieppausta");
+  const lineFi = s => String(s || "").replace(/ YDS/g, " jaardia").replace(/ CAR/g, " yritystä").replace(/ REC/g, " koppia").replace(/ INT/g, " sieppausta")
+    .replace(/\b1 (sieppaus|yritys|koppi)(tä|a)(?![a-zåäö])/g, "1 $1");
   const leaderLines = (c, who) => (c.leaders || []).map(l => {
     const x = ((l && l.leaders) || [])[0]; if (!x || !x.athlete) return null;
     const kind = l.name === "passingLeader" ? "syötti" : l.name === "rushingLeader" ? "juoksi" : "nappasi";
     return `${x.athlete.displayName} ${kind}: ${lineFi(x.displayValue)}`;
   }).filter(Boolean);
+  // Recap headline from the team's best performer of the game: "Caleb Williams syötti 222 jaardia ja 2 TD:tä"
+  const headline = c => {
+    const best = (c.leaders || []).map(l => ({ l, x: ((l && l.leaders) || [])[0] })).filter(o => o.x && o.x.athlete)
+      .sort((a, b) => (b.x.value || 0) - (a.x.value || 0))[0];
+    if (!best) return "";
+    const d = String(best.x.displayValue || ""), yds = (d.match(/(\d+) YDS/) || [])[1], td = +((d.match(/(\d+) TD/) || [])[1] || 0);
+    const kind = best.l.name === "passingLeader" ? "syötti" : best.l.name === "rushingLeader" ? "juoksi" : "nappasi";
+    return yds ? `${best.x.athlete.displayName} ${kind} ${yds} jaardia${td ? ` ja ${td} TD:${td === 1 ? "n" : "tä"}` : ""}` : "";
+  };
 
-  const events = [...((sched && sched.events) || []), ...((post && post.events) || [])];
+  const events =[...((sched && sched.events) || []), ...((post && post.events) || [])];
   const ROUNDS = { 1: "WC", 2: "DIV", 3: "AFC", 4: "PRO", 5: "SB" };
   const games = [];
   let nextGame = null;
@@ -277,7 +296,7 @@ export async function buildTeam(t, ctx) {
       g.pf = +(me.score && (me.score.value ?? me.score)); g.pa = +(op.score && (op.score.value ?? op.score));
       if ((comp.status.period || 4) > 4) g.ot = true;
       const mine = leaderLines(me), theirs = leaderLines(op);
-      g.head = (mine[0] || `${t.shortDisplayName} ${g.pf}–${g.pa} ${op.team.shortDisplayName || oName}`).slice(0, 60);
+      g.head = headline(me) || `${t.shortDisplayName} ${g.pf}–${g.pa} ${op.team.shortDisplayName || oName}`;
       const recap = [`${home ? "Kotiottelu" : "Vierasottelu"}${place ? ` (${place})` : ""}: ${t.displayName} ${g.pf}–${g.pa} ${oName}${g.ot ? " jatkoajalla" : ""}.`];
       if (mine.length) recap.push(mine.join(". ") + ".");
       if (theirs.length) recap.push(`${oName}: ` + theirs.join(". ") + ".");
@@ -304,7 +323,7 @@ export async function buildTeam(t, ctx) {
   const recItem = ((info.team.record || {}).items || []).find(i => i.type === "total") || ((info.team.record || {}).items || [])[0] || {};
   const rstat = n => ((recItem.stats || []).find(s => s.name === n) || {}).value;
   const record = dash(recItem.summary || "0-0");
-  const division = (String(info.team.standingSummary || "").match(/in (.+)$/) || [])[1] || t.division || "";
+  const division = DIVISION[abbr] || "";
   const coach = (roster.coach || [])[0];
 
   // Next-game preview text, filled in once the opponent's record is known (see buildAll).
@@ -402,7 +421,7 @@ export async function buildAll({ only, skip = [], concurrency = 4, log = () => {
       const abbr = fixAbbr(t.abbreviation);
       const info = (await getJson(`${SITE}/teams/${t.id}`).catch(() => null)) || { team: {} };
       const rec = (((info.team.record || {}).items || [])[0] || {}).summary || "0-0";
-      const division = (String(info.team.standingSummary || "").match(/in (.+)$/) || [])[1] || "";
+      const division = DIVISION[abbr] || "";
       t.conference = division.slice(0, 3);
       index.teams.push({ abbr, name: t.displayName, short: t.shortDisplayName, location: t.location, division, record: dash(rec),
         standing: info.team.standingSummary || "", color: "#" + (t.color || "333333"), color2: "#" + (t.alternateColor || "999999"),
@@ -433,5 +452,7 @@ export async function buildAll({ only, skip = [], concurrency = 4, log = () => {
 
 function standFi(s) {
   const m = String(s).match(/^(\d+)(?:st|nd|rd|th) in (.+)$/);
-  return m ? `${m[1]}. sijalla, ${m[2]}` : s;
+  if (!m) return s;
+  const grp = { "American Football Conference": "AFC", "National Football Conference": "NFC" }[m[2]] || m[2];
+  return `${m[1]}. sijalla, ${grp}`;
 }
