@@ -8,19 +8,22 @@ const CORE = "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl";
 // ESPN uses WSH for Washington; the page and the files use WAS.
 export const fixAbbr = a => (a === "WSH" ? "WAS" : a);
 
-async function getJson(url, tries = 3) {
+async function getJson(url, tries = 4) {
+  // ESPN sometimes answers 404 or 5xx for a moment; a 404 only counts after the last try.
   for (let i = 1; ; i++) {
+    let status = 0;
     try {
       const r = await fetch(url, { headers: { accept: "application/json" } });
       if (r.ok) return await r.json();
-      if (r.status === 404) return null;
+      status = r.status;
       throw new Error(`HTTP ${r.status}`);
     } catch (e) {
-      if (i >= tries) throw new Error(`${url}: ${e.message}`);
-      await new Promise(ok => setTimeout(ok, 800 * i));
+      if (i >= tries) { if (status === 404) return null; throw new Error(`${url}: ${e.message}`); }
+      await new Promise(ok => setTimeout(ok, 1500 * i));
     }
   }
 }
+const must = (data, what) => { if (!data) throw new Error(`ESPN ei palauttanut: ${what}`); return data; };
 
 // ---------- Finnish formatting ----------
 const fiNum = (v, dec = 0) => {
@@ -110,10 +113,10 @@ function injuryText(a) {
 export async function buildTeam(t, ctx) {
   const id = t.id, yr = ctx.season;
   const [info, sched, post, roster, depth, leaders, stats] = await Promise.all([
-    getJson(`${SITE}/teams/${id}`),
-    getJson(`${SITE}/teams/${id}/schedule`),
+    getJson(`${SITE}/teams/${id}`).then(d => must(d, "joukkue")),
+    getJson(`${SITE}/teams/${id}/schedule`).then(d => must(d, "otteluohjelma")),
     getJson(`${SITE}/teams/${id}/schedule?seasontype=3`).catch(() => null),
-    getJson(`${SITE}/teams/${id}/roster`),
+    getJson(`${SITE}/teams/${id}/roster`).then(d => must(d, "pelaajalista")),
     getJson(`${CORE}/seasons/${yr}/teams/${id}/depthcharts`),
     getJson(`${CORE}/seasons/${yr}/types/2/teams/${id}/leaders`).catch(() => null),
     getJson(`${SITE}/teams/${id}/statistics`).catch(() => null),
@@ -397,7 +400,7 @@ export async function buildAll({ only, skip = [], concurrency = 4, log = () => {
   const work = async () => {
     for (let t; (t = queue.shift());) {
       const abbr = fixAbbr(t.abbreviation);
-      const info = await getJson(`${SITE}/teams/${t.id}`);
+      const info = (await getJson(`${SITE}/teams/${t.id}`).catch(() => null)) || { team: {} };
       const rec = (((info.team.record || {}).items || [])[0] || {}).summary || "0-0";
       const division = (String(info.team.standingSummary || "").match(/in (.+)$/) || [])[1] || "";
       t.conference = division.slice(0, 3);

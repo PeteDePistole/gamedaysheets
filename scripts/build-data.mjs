@@ -26,8 +26,14 @@ try {
   for (const [abbr, data] of Object.entries(teams)) write(path.join(DIR, `${abbr}.json`), data);
   write(path.join(ROOT, "data", "index.json"), index);
   console.log(`Kirjoitettu ${Object.keys(teams).length} joukkuetta, käsin ylläpidetyt: ${skip.join(", ") || "–"}.`);
-  errors.forEach(report);
-  if (errors.length) process.exit(1);
+  // A few teams failing (ESPN hiccups) only warns: their previous files stay, the rest is saved.
+  // The run fails if many teams failed or a team has no file at all.
+  const missing = index.teams.filter(t => !fs.existsSync(path.join(DIR, `${t.abbr}.json`))).map(t => t.abbr);
+  const fatal = errors.length > 4 || missing.length > 0;
+  const warn = msg => console.error(process.env.GITHUB_ACTIONS ? `::warning::${String(msg).replace(/\r?\n/g, " | ")}` : msg);
+  errors.forEach(fatal ? report : warn);
+  if (missing.length) report(`Joukkueilta puuttuu tiedosto: ${missing.join(", ")}`);
+  if (fatal) process.exit(1);
 } catch (e) {
   report(e && e.stack ? e.stack : e);
   process.exit(1);
