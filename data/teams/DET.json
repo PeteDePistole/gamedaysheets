@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T15:57:20+02:00",
+  "updated": "2026-12-15T18:52:33+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -336,7 +336,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Devin Cochran"
+   "bk": "Giovanni Manu"
   },
   {
    "u": "off",
@@ -391,21 +391,21 @@
   },
   {
    "u": "off",
-   "n": 77,
-   "name": "Devin Cochran",
-   "short": "Cochran",
+   "n": 76,
+   "name": "Blake Miller",
+   "short": "Miller",
    "pos": "RT",
    "role": "Oikea tackle",
-   "age": 28,
-   "ht": "6'7",
-   "wt": 322,
-   "exp": 3,
-   "col": "Georgia Tech",
+   "age": 22,
+   "ht": "6'6",
+   "wt": 320,
+   "exp": 0,
+   "col": "Clemson",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Pois",
    "x": 70,
    "y": 48,
-   "bk": "Blake Miller"
+   "bk": "Devin Cochran"
   },
   {
    "u": "off",
@@ -956,6 +956,22 @@
    },
    {
     "u": "off",
+    "n": 59,
+    "name": "Giovanni Manu",
+    "short": "Manu",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 25,
+    "ht": "6'7",
+    "wt": 345,
+    "exp": 3,
+    "col": "British Columbia",
+    "st": [],
+    "inj": "Pois",
+    "desc": "LT"
+   },
+   {
+    "u": "off",
     "n": 71,
     "name": "Miles Frazier",
     "short": "Frazier",
@@ -987,16 +1003,16 @@
    },
    {
     "u": "off",
-    "n": 76,
-    "name": "Blake Miller",
-    "short": "Miller",
+    "n": 77,
+    "name": "Devin Cochran",
+    "short": "Cochran",
     "pos": "RT",
     "role": "Oikea tackle",
-    "age": 22,
-    "ht": "6'6",
-    "wt": 320,
-    "exp": 0,
-    "col": "Clemson",
+    "age": 28,
+    "ht": "6'7",
+    "wt": 322,
+    "exp": 3,
+    "col": "Georgia Tech",
     "st": [],
     "inj": "Pois",
     "desc": "RT"
@@ -1024,22 +1040,6 @@
      ]
     ],
     "desc": "WR · 21 vastaanottojaardia"
-   },
-   {
-    "u": "off",
-    "n": 85,
-    "name": "Tom Kennedy",
-    "short": "Kennedy",
-    "pos": "WR",
-    "role": "Laitahyökkääjä",
-    "age": 30,
-    "ht": "5'10",
-    "wt": 195,
-    "exp": 4,
-    "col": "Bryant",
-    "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR"
    }
   ],
   "def": [

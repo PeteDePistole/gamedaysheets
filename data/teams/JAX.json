@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T15:57:20+02:00",
+  "updated": "2026-12-15T18:52:33+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -1173,6 +1173,7 @@
       "Taklaukset"
      ]
     ],
+    "inj": "Epävarma",
     "desc": "OLB · 15 taklausta"
    },
    {

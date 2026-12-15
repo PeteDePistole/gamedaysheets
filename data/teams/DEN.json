@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T15:57:20+02:00",
+  "updated": "2026-12-15T18:52:33+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -407,41 +407,11 @@
   },
   {
    "u": "off",
-   "n": 17,
-   "name": "Jaylen Waddle",
-   "short": "Waddle",
-   "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
-   "age": 28,
-   "ht": "5'10",
-   "wt": 185,
-   "exp": 6,
-   "col": "Alabama",
-   "st": [
-    [
-     "552",
-     "Vastaanottojaardit"
-    ],
-    [
-     "47",
-     "Kiinniotot"
-    ],
-    [
-     "2",
-     "Vastaanotto-TD"
-    ]
-   ],
-   "x": 7,
-   "y": 46,
-   "bk": "Troy Franklin"
-  },
-  {
-   "u": "off",
    "n": 13,
    "name": "Pat Bryant",
    "short": "Bryant",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Laitahyökkääjä (X)",
    "age": 24,
    "ht": "6'2",
    "wt": 204,
@@ -458,6 +428,36 @@
     ],
     [
      "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Troy Franklin"
+  },
+  {
+   "u": "off",
+   "n": 17,
+   "name": "Jaylen Waddle",
+   "short": "Waddle",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 28,
+   "ht": "5'10",
+   "wt": 185,
+   "exp": 6,
+   "col": "Alabama",
+   "st": [
+    [
+     "552",
+     "Vastaanottojaardit"
+    ],
+    [
+     "47",
+     "Kiinniotot"
+    ],
+    [
+     "2",
      "Vastaanotto-TD"
     ]
    ],
