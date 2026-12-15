@@ -1,10 +1,14 @@
-# Bills Gameday Sheet
+# NFL Gameday Sheets
 
-Peterin Buffalo Bills -otteluiltasivu: kenttä kokoonpanoineen, pelaajakortit, kauden otteluohjelma
-raportteineen, tilastojohtajat ja knoppitiedot. Sivu on julkaistu claude.ai-artifactina:
+Peterin NFL-otteluiltasivut kaikille 32 joukkueelle: etusivu, jolta valitaan joukkue (aakkosjärjestys)
+tai seuraavan kierroksen ottelu. Joukkueen sivulla on kenttä kokoonpanoineen, pelaajakortit, kauden
+otteluohjelma raportteineen, tilastojohtajat ja knoppitiedot. Ottelu avaa molempien joukkueiden sivut
+rinnakkain (jaettu näkymä).
 
-- Live-sivu: https://claude.ai/code/artifact/3224ce21-a17e-44d0-afc3-39da48c04a8e
-- Päivitystehtävä (Claude-ajastettu tehtävä, käynnistyy vain BUF-merkistä): `trig_01QfcVuca1KrkmR1QuKyRu49`
+- Repo: https://github.com/PeteDePistole/gamedaysheets
+- Sivu julkaistaan GitHub Pagesissa (main-haara, juurikansio).
+- Vanha Bills-sivu on yhä claude.ai-artifactina: https://claude.ai/code/artifact/3224ce21-a17e-44d0-afc3-39da48c04a8e
+  (Billsin päivitystehtävä `trig_01QfcVuca1KrkmR1QuKyRu49` päivittää sitä, ei tätä repoa).
 
 Kaikki käyttöliittymän tekstit ja kaikki vastaukset Peterille ovat suomeksi. Älä käytä sanaa "mun".
 
@@ -12,41 +16,37 @@ Kaikki käyttöliittymän tekstit ja kaikki vastaukset Peterille ovat suomeksi. 
 
 | Tiedosto | Sisältö |
 |---|---|
-| `index.html` | Koko sivu: rakenne, tyylit ja renderöinti. Ei sisältöä, vaan kaikki tulee datasta. |
-| `bills-data.json` | Kaikki sisältö. Rakenne: `docs/data-schema.md`. |
-| `docs/update-task.md` | BUF-päivitystehtävän ohje sanasta sanaan ja tehtävän ylläpito. |
+| `index.html` | Koko sivu: etusivu, joukkueen sivu ja ottelunäkymä. Ei sisältöä, vaan kaikki tulee datasta. |
+| `data/index.json` | Joukkueiden lista (nimi, divisioona, tilanne, värit) ja seuraava kierros. |
+| `data/teams/<LYHENNE>.json` | Yhden joukkueen sisältö. Rakenne: `docs/data-schema.md`. |
+| `data/teams/BUF.json` | Billsin käsin ylläpidetty data (`meta.curated: true`), generaattori ei koske siihen. |
+| `scripts/espn.mjs` | Tekee joukkueiden datan ESPN:n avoimesta rajapinnasta (toimii Nodessa ja selaimessa). |
+| `scripts/build-data.mjs` | Ajaa generaattorin ja kirjoittaa `data/`-tiedostot. |
 | `scripts/check_data.py` | Tarkistaa datan rakenteen. |
-| `tests/check-page.js` | Avaa sivun Chromiumissa ja tarkistaa asettelun säännöt alta. |
+| `tests/check-page.js` | Avaa sivut Chromiumissa ja tarkistaa asettelun säännöt alta. |
+| `.github/workflows/data.yml` | Hakee datan kolmen tunnin välein ja commitoi muutokset. |
+| `.github/workflows/test.yml` | `npm test` jokaisesta pushista ja datapäivityksestä. |
+| `docs/update-task.md` | Billsin päivitystehtävän ohje. |
 
-## Mistä data on tuoreinta
+## Data
 
-Artifact on totuus. BUF-tehtävä päivittää `bills-data.json`-tiedostoa suoraan artifactiin, ei tähän
-repoon. Ennen kuin muutat mitään, hae julkaistut tiedostot artifactista (`/synkronoi`), muuten
-julkaisu voi kirjoittaa uudemman datan yli.
-
-## Julkaisu artifactiin
-
-Julkaisu vaatii Artifact-työkalun, joka on Clauden pilvi-istunnoissa (claude.ai). Pelkässä Claude
-Code -päätteessä muokkaa, testaa ja commitoi, ja julkaise sitten claude.ai:n kautta.
-
-1. `npm test` ja korjaa virheet.
-2. Artifact `read` ilman `path`-kenttää (sivu lasketaan luetuksi).
-3. Artifact `publish`: `url` = live-sivu, `file_path` = `index.html`,
-   `files` = `{"bills-data.json": "bills-data.json"}` vain, jos data muuttui.
-4. Älä anna `capabilities`-, `icon`- tai `contract`-kenttää. Kun `capabilities` jätetään pois, sivun
-   `mcp`-oikeus (Claude Code Remote / `fire_trigger`) säilyy ja BUF-merkki toimii.
-5. Jos julkaisu hylätään uudemman version takia, yhdistä muutoksesi siihen ja julkaise uudelleen.
+- Muut joukkueet päivittyvät automaattisesti GitHub Actionsissa (`Päivitä data`). Käsin ajo: Actions →
+  Päivitä data → Run workflow, tai paikallisesti `npm run build:data` (vaatii Node 20+).
+- Hae ennen muutoksia uusin data: `git pull` (botti commitoi dataa kolmen tunnin välein).
+- Bills on käsin ylläpidetty. Kun tiedosto merkitään `meta.curated: true`, generaattori ohittaa sen.
+  Jos Billsin data halutaan automaattiseksi, poista tiedosto ja aja generaattori.
 
 ## Arkkitehtuuri (`index.html`)
 
-- `shell()` piirtää sivun rungon, `render()` kentän, varapelaajat ja pelaajakortin, `games()` ja
-  `gdetail()` ottelurivin ja raporttipaneelin, `leaders()` tilastojohtajat.
-- `layout(u, W)` laskee yhden yksikön (off/def/st) pystyasettelun pikseleinä. Kenttä rajataan
-  pelaajiin; yksi datan y-yksikkö on `S = W*0.0062` px.
+- Osoite valitsee näkymän: `#/` etusivu, `#/BUF` joukkue, `#/CHI-BUF` ottelu (vieras-koti).
+- `home()` piirtää etusivun kaksi näkymää, `teamPage()` yhden joukkueen, `gamePage()` kaksi rinnakkain
+  (alle 1180 px leveällä näytöllä joukkueet vaihdetaan valitsimella).
+- `class Sheet` on yhden joukkueen sivu. Kaikki haut on rajattu sen omaan juureen (`this.$`), joten
+  sivulla voi olla kaksi rinnakkain. `shell()` runko, `render()` kenttä, varapelaajat ja kortti,
+  `games()`/`gdetail()` ottelurivi ja raportti, `leaders()` tilastojohtajat.
+- `layout(u, W)` laskee yhden yksikön pystyasettelun pikseleinä; yksi datan y-yksikkö on `S = W*0.0062` px.
 - `sizeCard()` mittaa jokaisen pelaajan kortin piilossa ja antaa kortille korkeimman korkeuden.
-- `refresh()` käynnistää päivitystehtävän: `claude.use("mcp")` → `callTool("Claude Code Remote",
-  "fire_trigger", {trigger_id: REFRESH_TASK})`. Sivu kyselee sen jälkeen `bills-data.json`-tiedostoa
-  45 s välein 20 minuuttia ja piirtää uuden datan, kun `meta.updated` vaihtuu.
+- Joukkueen värit tulevat datasta (`team.color`, `team.color2`) CSS-muuttujiin `--tc` ja `--acc`.
 - Arvot datasta menevät HTML:ään aina `esc()`-funktion kautta.
 
 ## Peterin pyytämät säännöt (älä riko)
@@ -59,12 +59,12 @@ Code -päätteessä muokkaa, testaa ja commitoi, ja julkaise sitten claude.ai:n 
 - Kauden koko otteluohjelma näkyy yhdellä rivillä; kapealla näytöllä rivi vierii sivuttain.
 - Ottelukortti avaa raportin (pelattu), ennakon (seuraava) tai ajan ja kanavan (tuleva).
 - Varapelaajien laatat avaavat pelaajakortin.
-- BUF-merkki on päivityspainike.
+- Etusivulla kaksi näkymää: joukkueet aakkosjärjestyksessä ja seuraavan kierroksen ottelut.
+  Joukkue avaa yhden joukkueen, ottelu molemmat joukkueet rinnakkain.
 - Ei ohje- tai vihjetekstejä (Peter on poistanut mm. "palkki = pisteero", "paina ottelua",
   "Päivitä tiedot painamalla BUF-merkkiä" ja kentän väriselitteet).
 
 ## Kun datan rakenne muuttuu
 
-Päivitä samalla `docs/data-schema.md`, `scripts/check_data.py`, `docs/update-task.md` ja itse
-päivitystehtävän ohje (`update_trigger`, Claude Code Remote). Muuten seuraava BUF-päivitys voi
-pudottaa uudet kentät pois.
+Päivitä samalla `docs/data-schema.md`, `scripts/espn.mjs`, `scripts/check_data.py`,
+`docs/update-task.md` ja Billsin päivitystehtävän ohje.

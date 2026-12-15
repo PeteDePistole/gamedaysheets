@@ -1,34 +1,37 @@
-# Bills Gameday Sheet
+# NFL Gameday Sheets
 
-Buffalo Billsin otteluiltasivu suomeksi: kenttä kokoonpanoineen, pelaajakortit, koko kauden
-otteluohjelma raportteineen ja ennakkoineen, tilastojohtajat ja knoppitiedot.
+NFL-joukkueiden otteluiltasivut suomeksi. Etusivulta valitaan joukkue aakkosjärjestyksestä tai
+seuraavan kierroksen ottelu. Joukkueen sivulla on kenttä kokoonpanoineen, pelaajakortit, koko kauden
+otteluohjelma raportteineen ja ennakkoineen sekä tilastojohtajat. Ottelu avaa molemmat joukkueet
+rinnakkain.
 
-Sivu on julkaistu claude.ai-artifactina. Sivun BUF-merkki käynnistää Clauden ajastetun tehtävän,
-joka hakee verkosta tuoreet tiedot ja julkaisee ne sivulle.
+Muiden joukkueiden data haetaan automaattisesti ESPN:n avoimesta rajapinnasta GitHub Actionsissa
+kolmen tunnin välein. Buffalo Billsin data on käsin kirjoitettu (`data/teams/BUF.json`).
 
 ## Rakenne
 
 ```
-index.html          sivu (rakenne, tyylit, renderöinti)
-bills-data.json     kaikki sisältö
-docs/               datan rakenne ja päivitystehtävän ohje
-scripts/            datan tarkistus
-tests/              sivun asettelutesti (Playwright)
-.claude/commands/   Claude Coden komennot /synkronoi ja /julkaise
-CLAUDE.md           ohjeet Claude Codelle
+index.html              sivu (etusivu, joukkue, ottelu)
+data/index.json         joukkueet ja seuraava kierros
+data/teams/*.json       joukkueiden sisältö
+scripts/espn.mjs        datan generaattori (ESPN → muoto, docs/data-schema.md)
+scripts/build-data.mjs  generaattorin ajo, kirjoittaa data/
+scripts/check_data.py   datan tarkistus
+tests/check-page.js     sivun asettelutesti (Playwright)
+.github/workflows/      datan päivitys ja testit
 ```
 
-## Tarkistukset
+## Paikallisesti
 
 ```
 npm install
 npx playwright install chromium
+npm run build:data     # hakee tuoreen datan (Node 20+)
 npm test
+npm run serve          # http://localhost:8000/
 ```
 
-`npm test` tarkistaa datan rakenteen ja avaa sivun kahdella näytön leveydellä: kenttä on yhtä korkea
-joka välilehdellä, pelaajamerkit eivät mene päällekkäin, pelaajakortit ovat samankokoisia ja
-ottelurivi mahtuu leveällä näytöllä yhdelle riville.
-
-Sivua voi katsoa paikallisesti millä tahansa staattisella palvelimella, esim.
-`python3 -m http.server` ja selaimella `http://localhost:8000/`. BUF-päivitys toimii vain claude.ai:ssa.
+`npm test` tarkistaa datan ja avaa etusivun, Billsin, yhden automaattisen joukkueen ja yhden ottelun
+kahdella näytön leveydellä: kenttä on yhtä korkea joka välilehdellä, pelaajamerkit eivät mene
+päällekkäin, pelaajakortit ovat samankokoisia, ottelurivi mahtuu yhdelle riville ja ottelunäkymässä
+joukkueet ovat rinnakkain.

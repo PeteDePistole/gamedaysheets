@@ -1,17 +1,18 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Bills Gameday Sheet</title>
+<!doctype html><html lang="fi"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>NFL Gameday Sheets</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: broadcast-style header → interactive top-down field with player card beside it → season strip, leaders and trivia below.
-   All content comes from bills-data.json; this file only holds design and rendering. */
+/* Three views, chosen by the address (#/ , #/BUF , #/CHI-BUF):
+   front page (teams A–Ö or the next round) → one team's sheet → a game as two sheets side by side.
+   All content comes from data/; this file only holds design and rendering. */
 :root{
   --bg:#F2F4F9; --surface:#FFFFFF; --line:#DDE2EE; --ink:#0D1730; --muted:#5B6683;
   --blue:#00338D; --red:#C60C30; --amber:#C98A00; --win:#1F7A4C;
   --turf:#2F6B43; --turf2:#2A623D; --chalk:rgba(255,255,255,.82);
-  --token-off:#00338D;
+  --tc:#00338D; --acc:#C60C30; --accfg:#fff; --tcfg:#fff;
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --r:14px;
@@ -19,32 +20,43 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0A1020; --surface:#121A2E; --line:#22304D; --ink:#E9EEF9; --muted:#97A3C0;
   --blue:#4F7FE0; --red:#EE4B66; --amber:#E7AE2C; --win:#3FBF7F;
-  --turf:#1F4A2E; --turf2:#1B4229; --chalk:rgba(255,255,255,.7);
-  --token-off:#1F4FB8; color-scheme:dark}}
+  --turf:#1F4A2E; --turf2:#1B4229; --chalk:rgba(255,255,255,.7); color-scheme:dark}
+  :root:not([data-theme="light"]) .sheet,:root:not([data-theme="light"]) .tm,:root:not([data-theme="light"]) .mg{--blue:color-mix(in srgb,var(--tc) 55%,#fff)}}
 :root[data-theme="dark"]{
   --bg:#0A1020; --surface:#121A2E; --line:#22304D; --ink:#E9EEF9; --muted:#97A3C0;
   --blue:#4F7FE0; --red:#EE4B66; --amber:#E7AE2C; --win:#3FBF7F;
-  --turf:#1F4A2E; --turf2:#1B4229; --chalk:rgba(255,255,255,.7);
-  --token-off:#1F4FB8; color-scheme:dark}
+  --turf:#1F4A2E; --turf2:#1B4229; --chalk:rgba(255,255,255,.7); color-scheme:dark}
+:root[data-theme="dark"] .sheet{--blue:color-mix(in srgb,var(--tc) 55%,#fff)}
+/* Team colours: --tc is the team's main colour, --acc its second colour; set per sheet. */
+.sheet{--blue:var(--tc); --token-off:var(--tc)}
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
 .wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+.wrap.wide{max-width:1640px}
+.sheet{display:flex;flex-direction:column;gap:28px;min-width:0;container:sheet/inline-size}
 h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:.01em}
 .eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .num{font-variant-numeric:tabular-nums}
+a{color:inherit}
+
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:13px}
+.nav a.back{font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px}
+.nav a.back:hover{color:var(--ink);border-color:var(--muted)}
+.nav a.back:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 
 header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;border-bottom:3px solid var(--blue);padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:14px}
-.crest{width:52px;height:52px;flex:none;position:relative;border:0;padding:0;border-radius:12px;background:var(--blue);display:grid;place-items:center;color:#fff;font:800 24px/1 var(--display);box-shadow:inset 0 -5px 0 var(--red);cursor:pointer;transition:transform .15s}
-.crest:hover{transform:scale(1.05)}
+.crest{width:52px;height:52px;flex:none;position:relative;border:0;padding:0;border-radius:12px;background:var(--tc);display:grid;place-items:center;color:var(--tcfg);font:800 24px/1 var(--display);box-shadow:inset 0 -5px 0 var(--acc)}
+button.crest{cursor:pointer;transition:transform .15s}
+button.crest:hover{transform:scale(1.05)}
 .crest:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 .crest .rf{position:absolute;right:-7px;bottom:-7px;width:22px;height:22px;border-radius:50%;background:var(--surface);border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center}
 .crest .rf svg{width:12px;height:12px;display:block}
 .crest[aria-busy="true"] .rf svg{animation:spin 1.1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.crest{transition:none}.crest[aria-busy="true"] .rf svg{animation:none}}
+@media (prefers-reduced-motion:reduce){button.crest{transition:none}.crest[aria-busy="true"] .rf svg{animation:none}}
 .upd .rs{color:var(--muted)}
 .upd .rs.ok{color:var(--win);font-weight:600}
 .upd .rs.err{color:var(--red);font-weight:600}
@@ -66,10 +78,11 @@ header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:spac
 .tabs{display:flex;gap:6px;flex-wrap:wrap}
 .tab{font:600 13px var(--body);letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer}
 .tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.sheet .tab[aria-selected="true"]{background:var(--tc);border-color:var(--tc);color:var(--tcfg)}
 .tab:focus-visible,.p:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 
 .stage{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start;margin-top:12px}
-@media (max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}}
+@container sheet (max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}}
 /* Height is set by render(): the field is cropped to the players, and one stripe is 10 data units. */
 .field{position:relative;width:100%;height:240px;max-width:100%;border-radius:var(--r);overflow:hidden;
   background:repeating-linear-gradient(180deg,var(--turf) 0 var(--stripe,40px),var(--turf2) var(--stripe,40px) calc(var(--stripe,40px)*2))}
@@ -77,7 +90,6 @@ header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:spac
 .field svg.lines{position:absolute;inset:0;width:100%;height:100%}
 .los{position:absolute;background:#5BA3FF;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
 .ltg{position:absolute;background:#F5C518;opacity:.9}
-.flabel{position:absolute;left:10px;font:700 10px var(--body);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);background:rgba(0,0,0,.25);padding:2px 6px;border-radius:4px}
 .dir{position:absolute;right:10px;top:10px;font:700 10px var(--body);letter-spacing:.12em;color:#fff;text-transform:uppercase;background:rgba(0,0,0,.25);padding:3px 7px;border-radius:4px}
 
 /* Player medallion: the name curves along the top rim and the position along the bottom rim,
@@ -92,9 +104,9 @@ header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:spac
 .p .ps{fill:#F5C518;font:700 12.5px var(--body);letter-spacing:1.5px}
 .p .inj circle{fill:#E7AE2C;stroke:#fff;stroke-width:2}
 .p .inj text{fill:#111;font:800 12px var(--body);text-anchor:middle;dominant-baseline:central}
-.p.off{--tok:var(--token-off);--tokfg:#fff}
+.p.off{--tok:var(--tc);--tokfg:var(--tcfg)}
 .p.def{--tok:#fff;--tokfg:#0D1730}
-.p.st{--tok:#C60C30;--tokfg:#fff}
+.p.st{--tok:var(--acc);--tokfg:var(--accfg)}
 .p:hover,.p.active{transform:translate(-50%,-50%) scale(1.08);z-index:3}
 .p.active .halo{opacity:1}
 @media (prefers-reduced-motion:reduce){.p{transition:none}}
@@ -108,7 +120,8 @@ header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:spac
 .card-head .big{font:800 54px/0.9 var(--display);min-width:62px;text-align:center}
 .card-head h3{font-size:26px;line-height:1.05;font-weight:700}
 .card-head .role{font-size:12px;opacity:.85;letter-spacing:.05em;text-transform:uppercase;font-weight:600}
-.card-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--red)}
+.card-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--acc)}
+.card-head.st::after{background:var(--tc)}
 .card-body{padding:16px 18px;display:flex;flex-direction:column;gap:14px}
 .bio{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .bio div{display:flex;flex-direction:column}
@@ -136,7 +149,6 @@ header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:spac
 .career li.cur .ab{color:var(--blue)}
 .career .how{font-size:12.5px;color:var(--muted)}
 .career .how strong{color:var(--ink);font-weight:600}
-.hint{font-size:12.5px;color:var(--muted);margin:8px 2px 0}
 .bench{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .bench .b{font:600 12px var(--body);border:1px dashed var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:6px 10px;text-align:left;margin:0}
 .bench .b .d{color:var(--muted)}
@@ -147,7 +159,6 @@ header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:spac
 .bench b{font-family:var(--display);font-size:15px;margin-right:4px;color:var(--blue)}
 
 section h2{font-size:28px;font-weight:700;text-transform:uppercase;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-section h2 .eyebrow{font-family:var(--body)}
 /* One row for the whole season: columns share the width equally and never drop below 50 px;
    on a phone the row scrolls sideways inside its own box instead of wrapping. */
 .games{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(50px,1fr);gap:4px;margin-top:12px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
@@ -204,10 +215,54 @@ button.g[aria-expanded="true"]{border:1px solid var(--blue);background:color-mix
 .trivia span{font-size:13.5px}
 footer{font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
 .loading{padding:40px 0;text-align:center;color:var(--muted)}
+
+/* ---- Front page ---- */
+.hub{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:14px}
+.hub h1{font-size:clamp(32px,6vw,52px);font-weight:800;line-height:1;text-transform:uppercase}
+.hub p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.tm,.mg{text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);transition:border-color .15s,transform .15s}
+.tm:hover,.mg:hover{border-color:var(--tc,var(--muted))}
+.tm:focus-visible,.mg:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.tm{display:flex;align-items:center;gap:12px;padding:10px 12px;border-left:5px solid var(--tc)}
+.tm .crest{width:44px;height:44px;font-size:19px;border-radius:10px}
+.tm b{font:700 19px/1.05 var(--display);display:block;text-transform:uppercase}
+.tm small{color:var(--muted);font-size:12px}
+.tm .rec{margin-left:auto;font:700 22px/1 var(--display);font-variant-numeric:tabular-nums}
+.day{display:flex;flex-direction:column;gap:8px}
+.day h2{font-size:22px;text-transform:uppercase;color:var(--muted)}
+.mg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:12px 14px}
+.mg .side{display:flex;align-items:center;gap:10px;min-width:0}
+.mg .side.h{flex-direction:row-reverse;text-align:right}
+.mg .crest{width:42px;height:42px;font-size:18px;border-radius:10px;background:var(--tc);box-shadow:inset 0 -4px 0 var(--acc);color:var(--tcfg)}
+.mg .nm{min-width:0}
+.mg .nm b{font:700 19px/1.05 var(--display);text-transform:uppercase;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mg .nm small{color:var(--muted);font-size:12px}
+.mg .mid{text-align:center;display:flex;flex-direction:column;align-items:center;min-width:86px}
+.mg .mid b{font:700 24px/1 var(--display);font-variant-numeric:tabular-nums}
+.mg .mid small{color:var(--muted);font-size:11.5px;white-space:nowrap}
+.mg .mid .live{color:var(--red);font-weight:700}
+@media (max-width:560px){.mg{grid-template-columns:1fr;gap:6px}.mg .side.h{flex-direction:row;text-align:left}.mg .mid{flex-direction:row;gap:8px;min-width:0;justify-content:flex-start}}
+.byes{font-size:13px;color:var(--muted)}
+
+/* ---- Game view: two sheets side by side on a wide screen, a switch between them on a narrow one ---- */
+.mbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px}
+.mbar .mt{font:700 clamp(22px,3.4vw,32px)/1.05 var(--display);text-transform:uppercase}
+.mbar .mt span{color:var(--muted);font-weight:600;margin:0 .3em}
+.mbar small{color:var(--muted);font-size:13px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.split > .sheet + .sheet{border-left:1px solid var(--line);padding-left:28px}
+.pick{display:none}
+@media (max-width:1179px){
+  .split{grid-template-columns:minmax(0,1fr)}
+  .split > .sheet + .sheet{border-left:0;padding-left:0}
+  .split > .sheet:not(.on){display:none}
+  .pick{display:flex}
+}
 </style>
 
 <div class="wrap" id="app">
-  <p class="loading" id="loading">Ladataan joukkueen tietoja…</p>
+  <p class="loading">Ladataan…</p>
 </div>
 
 <script>
@@ -215,6 +270,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const cm = h => { const [f,i] = String(h).split("'").map(Number); return Math.round((f*12+(i||0))*2.54); };
 const kg = lb => Math.round(lb*0.4536);
 const fmtDate = iso => { try { return new Date(iso).toLocaleString("fi-FI",{day:"numeric",month:"numeric",year:"numeric",hour:"2-digit",minute:"2-digit"}); } catch(e){ return iso; } };
+const store = { get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } }, set(k,v){ try{ localStorage.setItem(k,v) }catch(e){} } };
 
 const TEAMS = {ARI:"Arizona Cardinals",ATL:"Atlanta Falcons",BAL:"Baltimore Ravens",BUF:"Buffalo Bills",CAR:"Carolina Panthers",CHI:"Chicago Bears",
   CIN:"Cincinnati Bengals",CLE:"Cleveland Browns",DAL:"Dallas Cowboys",DEN:"Denver Broncos",DET:"Detroit Lions",GB:"Green Bay Packers",
@@ -223,333 +279,413 @@ const TEAMS = {ARI:"Arizona Cardinals",ATL:"Atlanta Falcons",BAL:"Baltimore Rave
   NYJ:"New York Jets",PHI:"Philadelphia Eagles",PIT:"Pittsburgh Steelers",SF:"San Francisco 49ers",SEA:"Seattle Seahawks",TB:"Tampa Bay Buccaneers",
   TEN:"Tennessee Titans",WAS:"Washington Commanders"};
 
-function careerHtml(p){
-  const c = p.career || []; if(!c.length) return "";
-  const total = c.reduce((s,r)=>s+(+r.n||0),0);
-  const only = c.length===1 && c[0].t===D.team.abbr;
-  let items = c.map((r,i)=>({...r, cur: r.t===D.team.abbr && i===c.length-1}));
-  // A long path with several practice-squad or camp-only stops (0 seasons) shows them as one row,
-  // so a single journeyman doesn't make every player's card taller.
-  const zero = items.filter(r=>!(+r.n) && !r.cur);
-  if(items.length > 4 && zero.length > 1){
-    const yrs = zero.flatMap(r=>String(r.y).match(/\d{4}/g)||[]).map(Number);
-    const lo = Math.min(...yrs), hi = Math.max(...yrs), at = items.indexOf(zero[0]);
-    items = items.filter(r=>!zero.includes(r));
-    items.splice(at, 0, {grp:true, t:"–", y: yrs.length ? (lo===hi ? String(lo) : lo+"–"+hi) : "",
-      x: zero.map(r=>`${r.t} ${r.y}`).join(", ")});
-  }
-  const rows = items.map(r=>{
-    const cnt = +r.n ? `<b>${+r.n}</b> ${+r.n===1?"kausi":"kautta"}` : "";
-    return `<li class="${r.cur?"cur":""}"><span class="ab">${esc(r.t)}</span>
-      <span class="tm">${r.grp ? "Harjoitusryhmät ja leirit" : esc(TEAMS[r.t]||r.t)}${r.x?`<small>${esc(r.x)}</small>`:""}</span>
-      <span class="yr">${esc(r.y)}${cnt?" ·":""}${cnt}</span></li>`;
-  }).join("");
-  return `<div class="career"><h4><span>NFL-ura${only?" · vain Bills":""}</span><span>${total} ${total===1?"kausi":"kautta"}</span></h4>
-    <ol>${rows}</ol>${p.joined?`<div class="how">Tuli Billsiin: <strong>${esc(p.joined)}</strong></div>`:""}</div>`;
+// Text colour on a team colour: dark ink on light colours, white on dark ones.
+function lum(hex){ const m = String(hex).replace("#","").match(/^([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i); if(!m) return 0;
+  return [1,2,3].map(i=>{ const c = parseInt(m[i],16)/255; return c<=.03928 ? c/12.92 : Math.pow((c+.055)/1.055,2.4); }).reduce((s,c,i)=>s+c*[.2126,.7152,.0722][i],0); }
+const ink = hex => lum(hex) > .36 ? "#0D1730" : "#fff";
+// A near-white or near-black second colour gives no contrast as an accent stripe; fall back to the main colour.
+function colors(t){
+  const tc = t.color || "#00338D"; let acc = t.color2 || "#C60C30";
+  if(lum(acc) > .8 || Math.abs(lum(acc) - lum(tc)) < .02) acc = lum(tc) < .05 ? "#A5ACAF" : tc;
+  return `--tc:${tc};--tcfg:${ink(tc)};--acc:${acc};--accfg:${ink(acc)}`;
 }
+const teamInfo = abbr => (IDX && IDX.teams.find(t=>t.abbr===abbr)) || {abbr, name: TEAMS[abbr]||abbr};
 
-let D, unit = "off", sel = null;
+/* ---- Data ---- */
+let IDX = null; const CACHE = {};
+const teamUrl = abbr => `data/teams/${encodeURIComponent(abbr)}.json`;
+async function getJSON(url){ const r = await fetch(url, {cache:"no-store"}); if(!r.ok) throw new Error(r.status); return r.json(); }
+async function loadTeam(abbr){ return CACHE[abbr] || (CACHE[abbr] = await getJSON(teamUrl(abbr))); }
 
-function shell(){
-  const t = D.team, nx = D.next, m = D.meta || {};
-  document.getElementById("app").innerHTML = `
-  <header class="top">
-    <div class="brand">
-      <button type="button" class="crest" id="refresh" title="Päivitä tiedot" aria-label="Päivitä tiedot" aria-busy="${busy}">${esc(t.abbr)}<span class="rf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></span></button>
-      <div><h1>${esc(t.name)}</h1><p>${esc(t.division)} · Päävalmentaja ${esc(t.coach)} · Kausi ${esc(t.season)}</p></div>
-    </div>
-    <div class="record">
-      <div><span class="eyebrow">Tilanne</span><b class="wl num">${esc(t.record)}</b></div>
-      <div><span class="eyebrow">Pisteet / ott.</span><b class="num">${esc(t.ppg)}</b></div>
-      <div><span class="eyebrow">Päästetty</span><b class="num">${esc(t.papg)}</b></div>
-    </div>
-    ${nx ? `<div class="next"><span class="eyebrow">Seuraava · Viikko ${esc(nx.week)}</span><strong>${esc(nx.title)}</strong>${esc(nx.when)}</div>` : ""}
-  </header>
-  <div class="upd">
-    <span><span class="dotlive"></span>Päivitetty ${esc(fmtDate(m.updated))} · ${esc(m.status)}</span>
-    <span class="rs ${RS.cls}" id="rs" role="status">${esc(RS.text)}</span>
-    ${m.changes && m.changes.length ? `<details><summary>Mitä muuttui (${m.changes.length})</summary><ul>${m.changes.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></details>` : ""}
-  </div>
-
-  <div>
-    <div class="tabs" role="tablist" aria-label="Kokoonpano">
-      <button class="tab" role="tab" id="tab-off" data-unit="off" aria-selected="true">Hyökkäys</button>
-      <button class="tab" role="tab" id="tab-def" data-unit="def" aria-selected="false">Puolustus</button>
-      <button class="tab" role="tab" id="tab-st" data-unit="st" aria-selected="false">Erikoisjoukkueet</button>
-    </div>
-    <div class="stage">
-      <div style="min-width:0">
-        <div class="field" id="field" aria-label="Kenttä"></div>
-        
-        <div class="bench" id="bench"></div>
-      </div>
-      <aside class="card" id="card" aria-live="polite"></aside>
-    </div>
-  </div>
-
-  <section>
-    <h2>Kausi ${esc(t.season)}</h2>
-    <div class="games" id="games"></div>
-    <div class="gd" id="gd" role="region" aria-label="Otteluraportti" hidden></div>
-  </section>
-
-  <section>
-    <h2>Tilastojohtajat</h2>
-    <div class="grid2">
-      <div class="panel"><h3>Vastaanottojaardit</h3><div id="rec"></div></div>
-      <div class="panel"><h3>Juoksujaardit</h3><div id="rush"></div></div>
-      <div class="panel"><h3>Joukkue</h3><div class="kpis">${(D.kpis||[]).map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div></div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Knoppitietoa</h2>
-    <ul class="trivia">${(D.trivia||[]).map(([b,s])=>`<li><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
-  </section>
-
-  <footer>Tiedot: ${esc(D.sources)} Pituus ja paino muunnettu metrisiksi.</footer>`;
-
-  document.querySelectorAll(".tab").forEach(tb=>tb.addEventListener("click",()=>{
-    document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected", x===tb));
-    unit = tb.dataset.unit; sel = null; render();
-    try{ localStorage.setItem("bills-tab",unit) }catch(e){}
-  }));
-  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected", x.dataset.unit===unit));
-  document.getElementById("refresh").addEventListener("click", refresh);
-  games(); leaders();
-}
-
-// Field geometry. The field is never turned sideways: offense always attacks up the screen.
-// Medallions scale with the field width (linemen stand 10 % apart, so 9 % never overlaps); below
-// 48 px the curved name and position would be unreadable, so they switch to compact mode (a bigger
-// number only; the name is in aria-label and on the player card).
-// The field is cropped to the players: one data unit of y is S px, so 16 units (the tightest gap
-// between medallions in the same column) still clears a medallion, and only the room the lines,
-// the label and the medallions need is drawn above and below them.
-let RING = 60, COMPACT = false, FW = 0;
-function orient(){
-  const f = document.getElementById("field");
-  const w = f.clientWidth || f.parentElement.clientWidth || 800;
-  RING = Math.min(64, w*0.09);
-  f.style.setProperty("--ring", RING.toFixed(1)+"px");
-  const compact = RING < 48, changed = compact !== COMPACT || Math.abs(w - FW) > 1;
-  COMPACT = compact; FW = w; return changed;
-}
-
-function lines(W, H, S){
-  const ln = (x1,y1,x2,y2,sw) => `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="var(--chalk)" stroke-width="${sw}"/>`;
-  let s = `<svg class="lines" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">`;
-  for(let y=S*5; y<H; y+=S*10) s += ln(0,y,W,y,1.4);
-  for(let y=S; y<H; y+=S*2) s += ln(W*.38,y,W*.392,y,1) + ln(W*.608,y,W*.62,y,1);
-  return s + "</svg>";
-}
-
-function token(p, top){
-  const id = unit+"-"+(+p.n), name = String(p.short || p.name).toUpperCase();
-  const fit = name.length > 9 ? ' textLength="104" lengthAdjust="spacingAndGlyphs"' : "";
-  return `<button class="p ${unit}" style="left:${+p.x}%;top:${top.toFixed(1)}px" data-n="${+p.n}" aria-label="${esc(p.pos)} ${esc(p.name)}, numero ${+p.n}${p.inj?", "+esc(p.inj):""}">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <defs><path id="t-${id}" d="M15,50 A35,35 0 0 1 85,50"/><path id="b-${id}" d="M6,50 A44,44 0 0 0 94,50"/></defs>
-      <circle class="halo" cx="50" cy="50" r="50"/>
-      <circle class="disc" cx="50" cy="50" r="48"/>
-      <circle class="dot" cx="50" cy="50" r="${COMPACT?40:26}"/>
-      <text class="no" x="50" y="51"${COMPACT?' style="font-size:46px"':""}>${+p.n}</text>
-      ${COMPACT ? "" : `<text class="nm"><textPath href="#t-${id}" xlink:href="#t-${id}" startOffset="50%" text-anchor="middle"${fit}>${esc(name)}</textPath></text>
-      <text class="ps"><textPath href="#b-${id}" xlink:href="#b-${id}" startOffset="50%" text-anchor="middle">${esc(p.pos)}</textPath></text>`}
-      ${p.inj ? '<g class="inj"><circle cx="85" cy="76" r="9"/><text x="85" y="77">!</text></g>' : ""}
-    </svg></button>`;
-}
-
-// Vertical layout of one unit at field width W, in px from the front medallion's centre
-// (negative = towards the opponent). The line of scrimmage sits just in front of the closest
-// medallion, the 1st & 10 line 12 units beyond it, and the returner waits beyond the line, drawn
-// close so the field stays compact. `top` is the room above them, including the direction label
-// (special teams keep their label at the bottom); H is the height this unit needs on its own.
-function layout(u, W){
-  const R = RING, S = W*0.0062, st = u==="st";
-  const own = D.players.filter(p=>p.u===u && p.pos!=="KR/PR"); if(!own.length) return null;
-  const ys = own.map(p=>+p.y), front = Math.min(...ys), back = Math.max(...ys);
-  const los = -(R*0.54 + 6), ltg = los - 12*S, kr = los - Math.max(14*S, R*1.2);
-  const top = (st ? 10 : 32) - (u==="off" ? ltg : st ? kr - R/2 : los);
-  return {S, st, front, los, ltg, kr, top, H: top + (back-front)*S + R/2 + (st ? 40 : 12)};
-}
-
-function render(){
-  orient();
-  const field = document.getElementById("field"), W = FW, L = layout(unit, W);
-  if(!L) return;
-  const all = D.players.filter(p=>p.u===unit), {S, st, front, los, ltg, kr} = L;
-  // One height for all three units (the tallest one's), so the field keeps its size between tabs;
-  // a shorter formation is centred in it.
-  const H = Math.round(Math.max(...["off","def","st"].map(u=>(layout(u, W)||{H:0}).H)));
-  const off = L.top + (H - L.H)/2;
-  field.style.height = H + "px";
-  field.style.setProperty("--stripe", (S*10).toFixed(2) + "px");
-  const bar = (y, cls) => `<div class="${cls}" style="top:${(off+y).toFixed(1)}px;left:0;right:0;height:3px"></div>`;
-  let h = lines(W, H, S) + bar(los,"los");
-  if(unit==="off") h += bar(ltg,"ltg");
-  const dir = unit==="off" ? "Hyökkäyssuunta ↑" : unit==="def" ? "Vastustaja hyökkää ↓" : "Kenttämaaliyksikkö + palauttaja";
-  h += `<span class="dir${st?" bot":""}">${dir}</span>`;
-  all.forEach(p=>{ h += token(p, off + (p.pos==="KR/PR" ? kr : (+p.y-front)*S)); });
-  field.innerHTML = h;
-  field.querySelectorAll(".p").forEach(b=>{
-    const go = ()=>show(+b.dataset.n);
-    b.addEventListener("mouseenter",go); b.addEventListener("focus",go); b.addEventListener("click",go);
-  });
-  // Bench: a player with full details is a button that opens the same player card.
-  document.getElementById("bench").innerHTML = benchOf(unit).map(b=>{
-    const inner = `<b>${+b.n}</b>${esc(b.name)}${b.desc?` <span class="d">· ${esc(b.desc)}</span>`:""}`;
-    return (b.pos || b.age || b.st) ? `<button type="button" class="b" data-bn="${+b.n}" title="Avaa pelaajakortti">${inner}</button>` : `<span class="b">${inner}</span>`;
-  }).join("");
-  document.querySelectorAll("#bench button.b").forEach(b=>b.addEventListener("click",()=>show(+b.dataset.bn, true)));
-  const onBench = typeof sel==="string" && benchOf(unit).some(b=>"b"+b.n===sel);
-  if(onBench) show(+sel.slice(1), true);
-  else if(all.length) show(all.some(p=>p.n===sel) ? sel : all[0].n);
-  sizeCard();
-}
-
-// Bench entries: full player objects, or the older [number, name, description] triple.
-const benchOf = u => ((D.bench||{})[u]||[]).map(b => Array.isArray(b) ? {n:+b[0], name:b[1], desc:b[2]} : {...b, n:+b.n});
-
-function show(n, bench){
-  const p = bench ? benchOf(unit).find(b=>b.n===n) : D.players.find(q=>q.n===n && q.u===unit); if(!p) return;
-  sel = bench ? "b"+n : n;
-  document.querySelectorAll("#field .p").forEach(b=>b.classList.toggle("active", !bench && +b.dataset.n===n));
-  document.querySelectorAll("#bench button.b").forEach(b=>b.classList.toggle("active", !!bench && +b.dataset.bn===n));
-  document.getElementById("card").innerHTML = cardHtml(p, bench, unit);
-}
-
-// Measure every starter's and bench player's card at the card's current width and give the card
-// the tallest height. Re-measured when the width, the data or the loaded fonts change.
-let CARD_KEY = "", FONTS_OK = 0;
-function sizeCard(){
-  const card = document.getElementById("card"); if(!card || !D) return;
-  const w = card.getBoundingClientRect().width; if(!w) return;
-  const key = Math.round(w) + "|" + ((D.meta||{}).updated||"") + "|" + FONTS_OK;
-  if(key===CARD_KEY) return; CARD_KEY = key;
-  const probe = document.createElement("aside");
-  probe.className = "card"; probe.setAttribute("aria-hidden","true");
-  probe.style.cssText = `position:absolute;left:-10000px;top:0;visibility:hidden;width:${w}px;height:auto`;
-  document.body.appendChild(probe);
-  let max = 0;
-  for(const u of ["off","def","st"]){
-    D.players.filter(q=>q.u===u).forEach(p=>{ probe.innerHTML = cardHtml(p, false, u); max = Math.max(max, probe.offsetHeight); });
-    benchOf(u).filter(b=>b.pos||b.age||b.st).forEach(b=>{ probe.innerHTML = cardHtml(b, true, u); max = Math.max(max, probe.offsetHeight); });
-  }
-  probe.remove();
-  if(max) card.style.height = Math.ceil(max) + "px";
-}
-try{ document.fonts.ready.then(()=>{ FONTS_OK = 1; sizeCard(); }); }catch(e){}
-
-function cardHtml(p, bench, u){
-  const headBg = u==="def" ? "#0D1730" : u==="st" ? "#C60C30" : "#00338D";
-  const role = [bench ? "Varapelaaja" : "", p.pos, p.role].filter(Boolean).map(esc).join(" · ");
-  return `
-    <div class="card-head" style="background:${headBg}">
-      <div class="big">${+p.n}</div>
-      <div><div class="role">${role}</div><h3>${esc(p.name)}</h3></div>
-    </div>
-    <div class="card-body">
-      ${p.inj?`<span class="chip">● ${esc(p.inj)}</span>`:""}
-      ${p.age!=null ? `<div class="bio">
-        <div><b>${esc(p.age)}</b><small>Ikä</small></div>
-        <div><b>${p.ht?cm(p.ht):"–"}</b><small>cm</small></div>
-        <div><b>${p.wt?kg(p.wt):"–"}</b><small>kg</small></div>
-        <div><b>${p.exp===0?"R":esc(p.exp)}</b><small>${p.exp===0?"Tulokas":"Kautta"}</small></div>
-      </div>` : ""}
-      ${(p.st||[]).length ? `<div class="stats" style="grid-template-columns:repeat(${p.st.length===4?2:3},minmax(0,1fr))">${p.st.map(([v,l])=>`<div><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div>` : ""}
-      ${careerHtml(p)}
-      ${p.note?`<p class="note">${esc(p.note)}</p>`:(bench && p.desc?`<p class="note">${esc(p.desc)}</p>`:"")}
-      ${p.col || (!bench && p.bk && p.bk!=="–") ? `<div class="meta">${p.col?`<span>Yliopisto: <strong>${esc(p.col)}</strong></span>`:""}${!bench && p.bk && p.bk!=="–"?`<span>Varalla: <strong>${esc(p.bk)}</strong></span>`:""}</div>` : ""}
-    </div>`;
-}
-
-// Season strip: the whole known schedule. Played games open a recap, the next game a preview and
-// later games (future) their date, Finnish kick-off time and channel, all in #gd below the row;
-// pressing the open card again, or ×, closes it. Playoff games carry rd (e.g. "WC") instead of a week label.
-let openWk = null;
+/* ===================== One team's sheet ===================== */
+let SEQ = 0, UNIT = ["off","def","st"].includes(store.get("gds-tab")) ? store.get("gds-tab") : "off";
 const resOf = g => g.pf>g.pa ? "W" : g.pf<g.pa ? "L" : "T";
 const hasText = g => !!(g.recap || g.preview || (g.future && g.when));
 const wkTag = g => g.rd ? esc(g.rd) : "VK " + (+g.wk);
-function games(){
-  const el = document.getElementById("games");
-  el.innerHTML = (D.games||[]).map(g=>{
-    if(g.bye) return `<div class="g bye"><span class="wk">${wkTag(g)}</span><span class="opp" style="color:var(--muted)">Vapaa</span></div>`;
-    const has = hasText(g), tag = has ? "button" : "div";
-    const btn = has ? ` type="button" data-wk="${+g.wk}" aria-expanded="false" aria-controls="gd"` : "";
-    if(g.upcoming) return `<${tag} class="g nx"${btn}${has?' aria-label="Viikko '+(+g.wk)+', '+esc(g.opp)+', avaa ennakko"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc" style="color:var(--blue)">${esc(g.label||"")}</span><span class="res" style="color:var(--blue)">Seuraava</span></${tag}>`;
-    if(g.future || g.pf==null) return `<${tag} class="g fut"${btn}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${esc(g.label||"")}</span></${tag}>`;
-    const r = resOf(g), d = Math.abs(g.pf-g.pa), hgt = Math.max(3, Math.min(28, d/26*28));
-    const col = r==="W" ? "var(--win)" : r==="L" ? "var(--red)" : "var(--muted)";
-    return `<${tag} class="g ${r}"${btn}${g.ot?' title="Jatkoaika"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${+g.pf}–${+g.pa}</span>
-      <span class="bar"><i style="height:${hgt}px;background:${col}"></i></span><span class="res">${r==="W"?"V":r==="L"?"H":"T"}${g.ot?"<small>JA</small>":""}</span></${tag}>`;
-  }).join("");
-  el.querySelectorAll("button.g").forEach(b=>b.addEventListener("click",()=>{
-    const wk = +b.dataset.wk; openWk = openWk===wk ? null : wk; gdetail();
-  }));
-  // phone: scroll so the next game sits near the right edge, with the latest results before it
-  const nx = el.querySelector(".g.nx") || [...el.querySelectorAll(".g:not(.fut)")].pop();
-  el.scrollLeft = nx ? Math.max(0, nx.offsetLeft + nx.offsetWidth - el.clientWidth + 60) : el.scrollWidth;
-  gdetail();
-}
 
-function gdetail(){
-  const box = document.getElementById("gd");
-  const g = (D.games||[]).find(x=>+x.wk===openWk && hasText(x));
-  if(!g) openWk = null;
-  document.querySelectorAll("#games button.g").forEach(b=>b.setAttribute("aria-expanded", String(+b.dataset.wk===openWk)));
-  if(!g){ box.hidden = true; box.innerHTML = ""; return; }
-  const code = String(g.opp||"").replace(/^@/,""), away = String(g.opp||"").startsWith("@");
-  const vs = `${away ? "Vieraissa" : "Kotona"} · ${esc(TEAMS[code]||code)}`;
-  const paras = [].concat(g.upcoming ? g.preview : g.recap).filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join("");
-  let cls, top, when = "";
-  const wkName = g.rd ? "Pudotuspelit · " + esc(g.rd) : "Viikko " + (+g.wk);
-  if(g.future && !g.upcoming){
-    cls = "fut";
-    top = `<span class="eyebrow">Tuleva ottelu · ${wkName}</span><span class="score">${esc(g.label||"")}</span><span class="vs">${vs}</span>`;
-    when = `<p class="when">${esc(g.when||"")}</p><p>Ennakko julkaistaan, kun ottelu on seuraavana vuorossa.</p>`;
-  } else if(g.upcoming){
-    cls = "nx";
-    top = `<span class="eyebrow">Ennakko · ${wkName}</span><span class="score">${esc(g.label||"Seuraava")}</span><span class="vs">${vs}</span>`;
-    if(D.next && +D.next.week===+g.wk && D.next.when) when = `<p class="when">${esc(D.next.when)}</p>`;
-  } else {
-    cls = resOf(g);
-    const word = cls==="W" ? "Voitto" : cls==="L" ? "Tappio" : "Tasapeli";
-    top = `<span class="eyebrow">Otteluraportti · ${wkName}</span><span class="score"><span class="r">${word}</span>${+g.pf}–${+g.pa}${g.ot?" JA":""}</span><span class="vs">${vs}</span>`;
+class Sheet {
+  constructor(el, D, url){
+    this.el = el; this.D = D; this.url = url; this.id = "s" + (++SEQ);
+    this.unit = UNIT; this.sel = null; this.openWk = null;
+    this.RING = 60; this.COMPACT = false; this.FW = 0; this.CARD_KEY = "";
+    this.RS = {text:"", cls:""}; this.busy = false; this.pollT = null;
+    el.classList.add("sheet");
+    el.setAttribute("style", colors(D.team));
   }
-  box.className = "gd " + cls;
-  box.innerHTML = `<button type="button" class="x" aria-label="Sulje">×</button>
-    <div class="top">${top}</div>${g.head ? `<h3>${esc(g.head)}</h3>` : ""}${when}${paras}`;
-  box.hidden = false;
-  box.querySelector(".x").addEventListener("click",()=>{
-    const wk = openWk; openWk = null; gdetail();
-    const b = document.querySelector(`#games button.g[data-wk="${wk}"]`); if(b) b.focus();
-  });
+  $(s){ return this.el.querySelector(s); }
+  $$(s){ return [...this.el.querySelectorAll(s)]; }
+  get canRefresh(){ return !!(this.D.meta && this.D.meta.curated && this.D.team.abbr==="BUF" && REFRESH_TASK && window.claude); }
+
+  mount(){
+    this.shell(); this.render();
+    try{ if(this.RO) this.RO.disconnect(); this.RO = new ResizeObserver(()=>{ if(this.orient()) this.render(); }); this.RO.observe(this.$(".field")); }catch(e){}
+  }
+
+  shell(){
+    const D = this.D, t = D.team, nx = D.next, m = D.meta || {}, id = this.id;
+    const crest = this.canRefresh
+      ? `<button type="button" class="crest" data-refresh title="Päivitä tiedot" aria-label="Päivitä tiedot" aria-busy="${this.busy}">${esc(t.abbr)}<span class="rf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></span></button>`
+      : `<span class="crest" aria-hidden="true">${esc(t.abbr)}</span>`;
+    this.el.innerHTML = `
+    <header class="top">
+      <div class="brand">
+        ${crest}
+        <div><h1>${esc(t.name)}</h1><p>${esc(t.division)}${t.coach?` · Päävalmentaja ${esc(t.coach)}`:""} · Kausi ${esc(t.season)}</p></div>
+      </div>
+      <div class="record">
+        <div><span class="eyebrow">Tilanne</span><b class="wl num">${esc(t.record)}</b></div>
+        <div><span class="eyebrow">Pisteet / ott.</span><b class="num">${esc(t.ppg)}</b></div>
+        <div><span class="eyebrow">Päästetty</span><b class="num">${esc(t.papg)}</b></div>
+      </div>
+      ${nx ? `<div class="next"><span class="eyebrow">Seuraava · Viikko ${esc(nx.week)}</span><strong>${esc(nx.title)}</strong>${esc(nx.when)}</div>` : ""}
+    </header>
+    <div class="upd">
+      <span><span class="dotlive"></span>Päivitetty ${esc(fmtDate(m.updated))} · ${esc(m.status)}</span>
+      <span class="rs ${this.RS.cls}" data-rs role="status">${esc(this.RS.text)}</span>
+      ${m.changes && m.changes.length ? `<details><summary>Mitä muuttui (${m.changes.length})</summary><ul>${m.changes.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></details>` : ""}
+    </div>
+
+    <div>
+      <div class="tabs" role="tablist" aria-label="Kokoonpano">
+        <button class="tab" role="tab" data-unit="off">Hyökkäys</button>
+        <button class="tab" role="tab" data-unit="def">Puolustus</button>
+        <button class="tab" role="tab" data-unit="st">Erikoisjoukkueet</button>
+      </div>
+      <div class="stage">
+        <div style="min-width:0">
+          <div class="field" aria-label="Kenttä"></div>
+          <div class="bench"></div>
+        </div>
+        <aside class="card" aria-live="polite"></aside>
+      </div>
+    </div>
+
+    <section>
+      <h2>Kausi ${esc(t.season)}</h2>
+      <div class="games"></div>
+      <div class="gd" id="${id}-gd" role="region" aria-label="Otteluraportti" hidden></div>
+    </section>
+
+    <section>
+      <h2>Tilastojohtajat</h2>
+      <div class="grid2">
+        <div class="panel"><h3>Vastaanottojaardit</h3><div data-lead="receiving"></div></div>
+        <div class="panel"><h3>Juoksujaardit</h3><div data-lead="rushing"></div></div>
+        <div class="panel"><h3>Joukkue</h3><div class="kpis">${(D.kpis||[]).map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div></div>
+      </div>
+    </section>
+
+    ${(D.trivia||[]).length ? `<section>
+      <h2>Knoppitietoa</h2>
+      <ul class="trivia">${D.trivia.map(([b,s])=>`<li><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
+    </section>` : ""}
+
+    <footer>Tiedot: ${esc(D.sources)} Pituus ja paino muunnettu metrisiksi.</footer>`;
+
+    this.$$(".tab").forEach(tb=>tb.addEventListener("click",()=>{
+      this.unit = tb.dataset.unit; this.sel = null; UNIT = this.unit; store.set("gds-tab", UNIT);
+      this.syncTabs(); this.render();
+    }));
+    this.syncTabs();
+    const r = this.$("[data-refresh]"); if(r) r.addEventListener("click", ()=>this.refresh());
+    this.games(); this.leaders();
+  }
+  syncTabs(){ this.$$(".tab").forEach(x=>x.setAttribute("aria-selected", String(x.dataset.unit===this.unit))); }
+
+  careerHtml(p){
+    const D = this.D, c = p.career || []; if(!c.length) return "";
+    const total = c.reduce((s,r)=>s+(+r.n||0),0);
+    const only = c.length===1 && c[0].t===D.team.abbr;
+    let items = c.map((r,i)=>({...r, cur: r.t===D.team.abbr && i===c.length-1}));
+    // A long path with several practice-squad or camp-only stops (0 seasons) shows them as one row,
+    // so a single journeyman doesn't make every player's card taller.
+    const zero = items.filter(r=>!(+r.n) && !r.cur);
+    if(items.length > 4 && zero.length > 1){
+      const yrs = zero.flatMap(r=>String(r.y).match(/\d{4}/g)||[]).map(Number);
+      const lo = Math.min(...yrs), hi = Math.max(...yrs), at = items.indexOf(zero[0]);
+      items = items.filter(r=>!zero.includes(r));
+      items.splice(at, 0, {grp:true, t:"–", y: yrs.length ? (lo===hi ? String(lo) : lo+"–"+hi) : "",
+        x: zero.map(r=>`${r.t} ${r.y}`).join(", ")});
+    }
+    const rows = items.map(r=>{
+      const cnt = +r.n ? `<b>${+r.n}</b> ${+r.n===1?"kausi":"kautta"}` : "";
+      return `<li class="${r.cur?"cur":""}"><span class="ab">${esc(r.t)}</span>
+        <span class="tm">${r.grp ? "Harjoitusryhmät ja leirit" : esc(TEAMS[r.t]||r.t)}${r.x?`<small>${esc(r.x)}</small>`:""}</span>
+        <span class="yr">${esc(r.y)}${cnt?" ·":""}${cnt}</span></li>`;
+    }).join("");
+    const nick = String(D.team.name).split(" ").pop();
+    return `<div class="career"><h4><span>NFL-ura${only?" · vain "+esc(nick):""}</span><span>${total} ${total===1?"kausi":"kautta"}</span></h4>
+      <ol>${rows}</ol>${p.joined?`<div class="how">Tuli joukkueeseen: <strong>${esc(p.joined)}</strong></div>`:""}</div>`;
+  }
+
+  // Field geometry. The field is never turned sideways: offense always attacks up the screen.
+  // Medallions scale with the field width (linemen stand 10 % apart, so 9 % never overlaps); below
+  // 48 px the curved name and position would be unreadable, so they switch to compact mode (a bigger
+  // number only; the name is in aria-label and on the player card).
+  orient(){
+    const f = this.$(".field"); if(!f) return false;
+    const w = f.clientWidth || f.parentElement.clientWidth || 800;
+    this.RING = Math.min(64, w*0.09);
+    f.style.setProperty("--ring", this.RING.toFixed(1)+"px");
+    const compact = this.RING < 48, changed = compact !== this.COMPACT || Math.abs(w - this.FW) > 1;
+    this.COMPACT = compact; this.FW = w; return changed;
+  }
+
+  lines(W, H, S){
+    const ln = (x1,y1,x2,y2,sw) => `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="var(--chalk)" stroke-width="${sw}"/>`;
+    let s = `<svg class="lines" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">`;
+    for(let y=S*5; y<H; y+=S*10) s += ln(0,y,W,y,1.4);
+    for(let y=S; y<H; y+=S*2) s += ln(W*.38,y,W*.392,y,1) + ln(W*.608,y,W*.62,y,1);
+    return s + "</svg>";
+  }
+
+  token(p, top){
+    const u = this.unit, id = this.id+"-"+u+"-"+(+p.n), name = String(p.short || p.name).toUpperCase(), C = this.COMPACT;
+    const fit = name.length > 9 ? ' textLength="104" lengthAdjust="spacingAndGlyphs"' : "";
+    return `<button class="p ${u}" style="left:${+p.x}%;top:${top.toFixed(1)}px" data-n="${+p.n}" aria-label="${esc(p.pos)} ${esc(p.name)}, numero ${+p.n}${p.inj?", "+esc(p.inj):""}">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="t-${id}" d="M15,50 A35,35 0 0 1 85,50"/><path id="b-${id}" d="M6,50 A44,44 0 0 0 94,50"/></defs>
+        <circle class="halo" cx="50" cy="50" r="50"/>
+        <circle class="disc" cx="50" cy="50" r="48"/>
+        <circle class="dot" cx="50" cy="50" r="${C?40:26}"/>
+        <text class="no" x="50" y="51"${C?' style="font-size:46px"':""}>${+p.n}</text>
+        ${C ? "" : `<text class="nm"><textPath href="#t-${id}" xlink:href="#t-${id}" startOffset="50%" text-anchor="middle"${fit}>${esc(name)}</textPath></text>
+        <text class="ps"><textPath href="#b-${id}" xlink:href="#b-${id}" startOffset="50%" text-anchor="middle">${esc(p.pos)}</textPath></text>`}
+        ${p.inj ? '<g class="inj"><circle cx="85" cy="76" r="9"/><text x="85" y="77">!</text></g>' : ""}
+      </svg></button>`;
+  }
+
+  // Vertical layout of one unit at field width W, in px from the front medallion's centre
+  // (negative = towards the opponent). The line of scrimmage sits just in front of the closest
+  // medallion, the 1st & 10 line 12 units beyond it, and the returner waits beyond the line, drawn
+  // close so the field stays compact. `top` is the room above them, including the direction label
+  // (special teams keep their label at the bottom); H is the height this unit needs on its own.
+  layout(u, W){
+    const R = this.RING, S = W*0.0062, st = u==="st";
+    const own = this.D.players.filter(p=>p.u===u && p.pos!=="KR/PR"); if(!own.length) return null;
+    const ys = own.map(p=>+p.y), front = Math.min(...ys), back = Math.max(...ys);
+    const los = -(R*0.54 + 6), ltg = los - 12*S, kr = los - Math.max(14*S, R*1.2);
+    const top = (st ? 10 : 32) - (u==="off" ? ltg : st ? kr - R/2 : los);
+    return {S, st, front, los, ltg, kr, top, H: top + (back-front)*S + R/2 + (st ? 40 : 12)};
+  }
+
+  render(){
+    this.orient();
+    const D = this.D, unit = this.unit, field = this.$(".field"), W = this.FW, L = this.layout(unit, W);
+    const all = D.players.filter(p=>p.u===unit);
+    // One height for all three units (the tallest one's), so the field keeps its size between tabs;
+    // a shorter formation is centred in it.
+    const H = Math.round(Math.max(120, ...["off","def","st"].map(u=>(this.layout(u, W)||{H:0}).H)));
+    field.style.height = H + "px";
+    if(!L){ field.innerHTML = ""; }
+    else {
+      const {S, st, front, los, ltg, kr} = L, off = L.top + (H - L.H)/2;
+      field.style.setProperty("--stripe", (S*10).toFixed(2) + "px");
+      const bar = (y, cls) => `<div class="${cls}" style="top:${(off+y).toFixed(1)}px;left:0;right:0;height:3px"></div>`;
+      let h = this.lines(W, H, S) + bar(los,"los");
+      if(unit==="off") h += bar(ltg,"ltg");
+      const dir = unit==="off" ? "Hyökkäyssuunta ↑" : unit==="def" ? "Vastustaja hyökkää ↓" : "Kenttämaaliyksikkö + palauttaja";
+      h += `<span class="dir${st?" bot":""}">${dir}</span>`;
+      all.forEach(p=>{ h += this.token(p, off + (p.pos==="KR/PR" ? kr : (+p.y-front)*S)); });
+      field.innerHTML = h;
+    }
+    field.querySelectorAll(".p").forEach(b=>{
+      const go = ()=>this.show(+b.dataset.n);
+      b.addEventListener("mouseenter",go); b.addEventListener("focus",go); b.addEventListener("click",go);
+    });
+    // Bench: a player with full details is a button that opens the same player card.
+    this.$(".bench").innerHTML = this.benchOf(unit).map(b=>{
+      const inner = `<b>${+b.n}</b>${esc(b.name)}${b.desc?` <span class="d">· ${esc(b.desc)}</span>`:""}`;
+      return (b.pos || b.age || b.st) ? `<button type="button" class="b" data-bn="${+b.n}" title="Avaa pelaajakortti">${inner}</button>` : `<span class="b">${inner}</span>`;
+    }).join("");
+    this.$$(".bench button.b").forEach(b=>b.addEventListener("click",()=>this.show(+b.dataset.bn, true)));
+    const sel = this.sel, onBench = typeof sel==="string" && this.benchOf(unit).some(b=>"b"+b.n===sel);
+    if(onBench) this.show(+sel.slice(1), true);
+    else if(all.length) this.show(all.some(p=>p.n===sel) ? sel : all[0].n);
+    this.sizeCard();
+  }
+
+  // Bench entries: full player objects, or the older [number, name, description] triple.
+  benchOf(u){ return ((this.D.bench||{})[u]||[]).map(b => Array.isArray(b) ? {n:+b[0], name:b[1], desc:b[2]} : {...b, n:+b.n}); }
+
+  show(n, bench){
+    const unit = this.unit, p = bench ? this.benchOf(unit).find(b=>b.n===n) : this.D.players.find(q=>q.n===n && q.u===unit); if(!p) return;
+    this.sel = bench ? "b"+n : n;
+    this.$$(".field .p").forEach(b=>b.classList.toggle("active", !bench && +b.dataset.n===n));
+    this.$$(".bench button.b").forEach(b=>b.classList.toggle("active", !!bench && +b.dataset.bn===n));
+    this.$(".card").innerHTML = this.cardHtml(p, bench, unit);
+  }
+
+  // Measure every starter's and bench player's card at the card's current width and give the card
+  // the tallest height. Re-measured when the width, the data or the loaded fonts change.
+  sizeCard(){
+    const card = this.$(".card"); if(!card) return;
+    const w = card.getBoundingClientRect().width; if(!w) return;
+    const key = Math.round(w) + "|" + ((this.D.meta||{}).updated||"") + "|" + FONTS_OK;
+    if(key===this.CARD_KEY) return; this.CARD_KEY = key;
+    const probe = document.createElement("aside");
+    probe.className = "card"; probe.setAttribute("aria-hidden","true");
+    probe.style.cssText = `position:absolute;left:-10000px;top:0;visibility:hidden;width:${w}px;height:auto`;
+    this.el.appendChild(probe);
+    let max = 0;
+    for(const u of ["off","def","st"]){
+      this.D.players.filter(q=>q.u===u).forEach(p=>{ probe.innerHTML = this.cardHtml(p, false, u); max = Math.max(max, probe.offsetHeight); });
+      this.benchOf(u).filter(b=>b.pos||b.age||b.st).forEach(b=>{ probe.innerHTML = this.cardHtml(b, true, u); max = Math.max(max, probe.offsetHeight); });
+    }
+    probe.remove();
+    if(max) card.style.height = Math.ceil(max) + "px";
+  }
+
+  cardHtml(p, bench, u){
+    const head = u==="def" ? "background:#0D1730;color:#fff" : u==="st" ? "background:var(--acc);color:var(--accfg)" : "background:var(--tc);color:var(--tcfg)";
+    const role = [bench ? "Varapelaaja" : "", p.pos, p.role].filter(Boolean).map(esc).join(" · ");
+    const auto = (this.D.meta||{}).auto;
+    return `
+      <div class="card-head ${u}" style="${head}">
+        <div class="big">${+p.n}</div>
+        <div><div class="role">${role}</div><h3>${esc(p.name)}</h3></div>
+      </div>
+      <div class="card-body">
+        ${p.inj?`<span class="chip">● ${esc(p.inj)}</span>`:""}
+        ${p.age!=null ? `<div class="bio">
+          <div><b>${esc(p.age)}</b><small>Ikä</small></div>
+          <div><b>${p.ht?cm(p.ht):"–"}</b><small>cm</small></div>
+          <div><b>${p.wt?kg(p.wt):"–"}</b><small>kg</small></div>
+          <div><b>${p.exp===0?"R":esc(p.exp ?? "–")}</b><small>${p.exp===0?"Tulokas":"Kautta"}</small></div>
+        </div>` : ""}
+        ${(p.st||[]).length ? `<div class="stats" style="grid-template-columns:repeat(${p.st.length===4?2:3},minmax(0,1fr))">${p.st.map(([v,l])=>`<div><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div>` : ""}
+        ${this.careerHtml(p)}
+        ${p.note?`<p class="note">${esc(p.note)}</p>`:(bench && p.desc && !auto?`<p class="note">${esc(p.desc)}</p>`:"")}
+        ${p.col || (!bench && p.bk && p.bk!=="–") ? `<div class="meta">${p.col?`<span>Yliopisto: <strong>${esc(p.col)}</strong></span>`:""}${!bench && p.bk && p.bk!=="–"?`<span>Varalla: <strong>${esc(p.bk)}</strong></span>`:""}</div>` : ""}
+      </div>`;
+  }
+
+  // Season strip: the whole known schedule. Played games open a recap, the next game a preview and
+  // later games (future) their date, Finnish kick-off time and channel, all in .gd below the row;
+  // pressing the open card again, or ×, closes it. Playoff games carry rd (e.g. "WC") instead of a week label.
+  games(){
+    const el = this.$(".games"), gid = this.id + "-gd";
+    el.innerHTML = (this.D.games||[]).map(g=>{
+      if(g.bye) return `<div class="g bye"><span class="wk">${wkTag(g)}</span><span class="opp" style="color:var(--muted)">Vapaa</span></div>`;
+      const has = hasText(g), tag = has ? "button" : "div";
+      const btn = has ? ` type="button" data-wk="${+g.wk}" aria-expanded="false" aria-controls="${gid}"` : "";
+      if(g.upcoming) return `<${tag} class="g nx"${btn}${has?' aria-label="Viikko '+(+g.wk)+', '+esc(g.opp)+', avaa ennakko"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc" style="color:var(--blue)">${esc(g.label||"")}</span><span class="res" style="color:var(--blue)">Seuraava</span></${tag}>`;
+      if(g.future || g.pf==null) return `<${tag} class="g fut"${btn}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${esc(g.label||"")}</span></${tag}>`;
+      const r = resOf(g), d = Math.abs(g.pf-g.pa), hgt = Math.max(3, Math.min(28, d/26*28));
+      const col = r==="W" ? "var(--win)" : r==="L" ? "var(--red)" : "var(--muted)";
+      return `<${tag} class="g ${r}"${btn}${g.ot?' title="Jatkoaika"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${+g.pf}–${+g.pa}</span>
+        <span class="bar"><i style="height:${hgt}px;background:${col}"></i></span><span class="res">${r==="W"?"V":r==="L"?"H":"T"}${g.ot?"<small>JA</small>":""}</span></${tag}>`;
+    }).join("");
+    el.querySelectorAll("button.g").forEach(b=>b.addEventListener("click",()=>{
+      const wk = +b.dataset.wk; this.openWk = this.openWk===wk ? null : wk; this.gdetail();
+    }));
+    // phone: scroll so the next game sits near the right edge, with the latest results before it
+    const nx = el.querySelector(".g.nx") || [...el.querySelectorAll(".g:not(.fut)")].pop();
+    el.scrollLeft = nx ? Math.max(0, nx.offsetLeft + nx.offsetWidth - el.clientWidth + 60) : el.scrollWidth;
+    this.gdetail();
+  }
+
+  gdetail(){
+    const D = this.D, box = this.$(".gd");
+    const g = (D.games||[]).find(x=>+x.wk===this.openWk && hasText(x));
+    if(!g) this.openWk = null;
+    this.$$(".games button.g").forEach(b=>b.setAttribute("aria-expanded", String(+b.dataset.wk===this.openWk)));
+    if(!g){ box.hidden = true; box.innerHTML = ""; return; }
+    const code = String(g.opp||"").replace(/^@/,""), away = String(g.opp||"").startsWith("@");
+    const vs = `${away ? "Vieraissa" : "Kotona"} · ${esc(TEAMS[code]||code)}`;
+    const paras = [].concat(g.upcoming ? g.preview : g.recap).filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join("");
+    let cls, top, when = "";
+    const wkName = g.rd ? "Pudotuspelit · " + esc(g.rd) : "Viikko " + (+g.wk);
+    if(g.future && !g.upcoming){
+      cls = "fut";
+      top = `<span class="eyebrow">Tuleva ottelu · ${wkName}</span><span class="score">${esc(g.label||"")}</span><span class="vs">${vs}</span>`;
+      when = `<p class="when">${esc(g.when||"")}</p><p>Ennakko julkaistaan, kun ottelu on seuraavana vuorossa.</p>`;
+    } else if(g.upcoming){
+      cls = "nx";
+      top = `<span class="eyebrow">Ennakko · ${wkName}</span><span class="score">${esc(g.label||"Seuraava")}</span><span class="vs">${vs}</span>`;
+      if(D.next && +D.next.week===+g.wk && D.next.when && !D.meta.auto) when = `<p class="when">${esc(D.next.when)}</p>`;
+    } else {
+      cls = resOf(g);
+      const word = cls==="W" ? "Voitto" : cls==="L" ? "Tappio" : "Tasapeli";
+      top = `<span class="eyebrow">Otteluraportti · ${wkName}</span><span class="score"><span class="r">${word}</span>${+g.pf}–${+g.pa}${g.ot?" JA":""}</span><span class="vs">${vs}</span>`;
+    }
+    box.className = "gd " + cls;
+    box.innerHTML = `<button type="button" class="x" aria-label="Sulje">×</button>
+      <div class="top">${top}</div>${g.head ? `<h3>${esc(g.head)}</h3>` : ""}${when}${paras}`;
+    box.hidden = false;
+    box.querySelector(".x").addEventListener("click",()=>{
+      const wk = this.openWk; this.openWk = null; this.gdetail();
+      const b = this.$(`.games button.g[data-wk="${wk}"]`); if(b) b.focus();
+    });
+  }
+
+  leaders(){
+    const L = this.D.leaders || {};
+    this.$$("[data-lead]").forEach(el=>{
+      const rows = L[el.dataset.lead] || [], max = Math.max(...rows.map(r=>r[1]), 1) * 1.05;
+      el.innerHTML = rows.map(([n,v])=>`<div class="lead"><span>${esc(n)}</span><span class="track"><i style="width:${v/max*100}%"></i></span><b>${Number(v).toLocaleString("fi-FI")}</b></div>`).join("");
+    });
+  }
+
+  /* ---- Refresh (Bills only, inside Claude): the crest fires a Claude scheduled task that researches
+     fresh data and republishes it. The page then polls the file and redraws when it changes. ---- */
+  setStatus(text, cls){ this.RS = {text, cls:cls||""}; const el = this.$("[data-rs]"); if(el){ el.textContent = text; el.className = "rs " + this.RS.cls; } }
+  setBusy(b){ this.busy = b; const c = this.$("[data-refresh]"); if(c) c.setAttribute("aria-busy", String(b)); }
+  async refresh(){
+    if(this.busy) return;
+    const started = getStarted();
+    if(started && Date.now() - started < WINDOW_MS){
+      this.setStatus(`Päivitys käynnistettiin jo klo ${hhmm(started)}. Uudet tiedot tulevat sivulle muutaman minuutin kuluessa.`, "");
+      this.watch(started); return;
+    }
+    this.setBusy(true); this.setStatus("Käynnistetään päivitystä…");
+    let mcp = null;
+    try{ mcp = await window.claude.use("mcp"); }catch(e){}
+    if(!mcp){ this.setBusy(false); this.setStatus("Päivitys toimii, kun sivu on avattu claude.ai:ssa tai Claude-sovelluksessa.", "err"); return; }
+    try{
+      await mcp.callTool(REFRESH_SERVER, "fire_trigger", {trigger_id: REFRESH_TASK}, {cache:false});
+      const now = Date.now(); setStarted(now);
+      this.setStatus(`Päivitys käynnistetty klo ${hhmm(now)}. Claude hakee tuoreet tiedot ja julkaisee ne tälle sivulle, yleensä 5–10 minuutissa.`, "ok");
+      this.watch(now);
+    }catch(e){
+      const code = e && e.code;
+      if(code==="server_unavailable" || code==="upstream_error" || code==="cancelled"){
+        // Ambiguous: the task may still have started. Watch for new data, never re-fire on our own.
+        const now = Date.now(); setStarted(now);
+        this.setStatus("Yhteys ei vastannut ajoissa, mutta päivitys saattoi silti käynnistyä. Sivu odottaa uusia tietoja.", "");
+        this.watch(now); return;
+      }
+      this.setBusy(false); this.setStatus(errText(e), "err");
+    }
+  }
+  watch(since){
+    this.setBusy(true); clearTimeout(this.pollT);
+    const tick = async () => {
+      if(!this.el.isConnected) return;
+      try{
+        const data = await getJSON(this.url);
+        if(data && data.meta && data.meta.updated !== (this.D.meta||{}).updated){
+          this.D = CACHE[this.D.team.abbr] = data; setStarted(0); this.setBusy(false);
+          this.RS = {text:`Tiedot päivitetty klo ${hhmm(Date.now())}.`, cls:"ok"}; this.CARD_KEY = ""; this.mount(); return; }
+      }catch(e){}
+      if(Date.now() - since > WINDOW_MS){ setStarted(0); this.setBusy(false);
+        this.setStatus("Uudet tiedot eivät vielä näy tässä näkymässä. Lataa sivu uudelleen.", ""); return; }
+      this.pollT = setTimeout(tick, POLL_MS);
+    };
+    this.pollT = setTimeout(tick, POLL_MS);
+  }
 }
 
-function leaders(){
-  const bars = (el, rows) => { const max = Math.max(...rows.map(r=>r[1]), 1) * 1.05;
-    document.getElementById(el).innerHTML = rows.map(([n,v])=>`<div class="lead"><span>${esc(n)}</span><span class="track"><i style="width:${v/max*100}%"></i></span><b>${Number(v).toLocaleString("fi-FI")}</b></div>`).join(""); };
-  bars("rec", (D.leaders||{}).receiving||[]); bars("rush", (D.leaders||{}).rushing||[]);
-}
+let FONTS_OK = 0, SHEETS = [];
+try{ document.fonts.ready.then(()=>{ FONTS_OK = 1; SHEETS.forEach(s=>s.sizeCard()); }); }catch(e){}
 
-/* ---- Refresh: the BUF crest fires a Claude scheduled task that researches fresh data
-   and republishes bills-data.json. The page then polls the file and redraws when it changes. ---- */
-const REFRESH_TASK = "trig_01QfcVuca1KrkmR1QuKyRu49";  // scheduled task id
+const REFRESH_TASK = "trig_01QfcVuca1KrkmR1QuKyRu49";  // the Bills scheduled task
 const REFRESH_SERVER = "Claude Code Remote";
 const WINDOW_MS = 20*60*1000;               // how long one refresh is expected to take at most
 const POLL_MS = 45*1000;
-let RS = {text:"", cls:""}, busy = false, pollT = null, RO = null;
-
 const hhmm = ms => new Date(ms).toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"});
-const getStarted = () => { try{ return +localStorage.getItem("bills-refresh-at") || 0 }catch(e){ return 0 } };
+const getStarted = () => +store.get("bills-refresh-at") || 0;
 const setStarted = v => { try{ v ? localStorage.setItem("bills-refresh-at", String(v)) : localStorage.removeItem("bills-refresh-at") }catch(e){} };
-function setStatus(text, cls){
-  RS = {text, cls:cls||""};
-  const el = document.getElementById("rs"); if(el){ el.textContent = text; el.className = "rs " + RS.cls; }
-}
-function setBusy(b){ busy = b; const c = document.getElementById("refresh"); if(c) c.setAttribute("aria-busy", String(b)); }
-
 function errText(e){
   const code = e && e.code;
   switch(code){
@@ -559,82 +695,108 @@ function errText(e){
     case "approval_required": case "consent_required": return "Päivitys tarvitsee luvan. Paina BUF-merkkiä uudelleen ja salli yhteys, kun Claude kysyy.";
     case "not_in_manifest": return "Sivulla ei ole lupaa käynnistää päivitystä. Salli Claude Code Remote sivun lupavalikosta (Permissions) ja paina uudelleen.";
     case "blocked_by_policy": return "Organisaation asetukset estävät päivityksen käynnistämisen tältä sivulta.";
-    // Usually the scheduled task was deleted ("not found"); show the service's own reason.
     case "tool_error": return "Päivitystehtävä ei käynnistynyt" + (e && e.message ? ": " + String(e.message).slice(0, 200) : ".") + " Jos tehtävä on poistettu, pyydä Claudea luomaan se uudelleen.";
     case "not_granted": case "capability_disabled": case "capability_removed": return "Päivitys ei ole käytettävissä tässä näkymässä. Avaa sivu claude.ai:ssa tai Claude-sovelluksessa.";
     default: return "Päivitystä ei voitu käynnistää" + (code ? " (" + code + ")" : "") + ".";
   }
 }
 
-async function refresh(){
-  if(busy) return;
-  if(!REFRESH_TASK){ setStatus("Päivitystehtävää ei ole vielä kytketty sivuun.", "err"); return; }
-  const started = getStarted();
-  if(started && Date.now() - started < WINDOW_MS){
-    setStatus(`Päivitys käynnistettiin jo klo ${hhmm(started)}. Uudet tiedot tulevat sivulle muutaman minuutin kuluessa.`, "");
-    watch(started); return;
+/* ===================== Views ===================== */
+const app = document.getElementById("app");
+const crestOf = t => `<span class="crest" aria-hidden="true">${esc(t.abbr)}</span>`;
+
+function home(){
+  const view = store.get("gds-home")==="round" ? "round" : "teams", R = IDX.round || {games:[]};
+  app.className = "wrap";
+  app.innerHTML = `
+    <header class="hub"><div><h1>NFL Gameday</h1><p>Kausi ${esc(IDX.season)} · Päivitetty ${esc(fmtDate(IDX.updated))}</p></div></header>
+    <div class="tabs" role="tablist" aria-label="Näkymä">
+      <button class="tab" role="tab" data-view="teams" aria-selected="${view==="teams"}">Joukkueet A–Ö</button>
+      <button class="tab" role="tab" data-view="round" aria-selected="${view==="round"}">${esc(R.label || "Seuraava kierros")}</button>
+    </div>
+    <div id="view"></div>`;
+  app.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{ store.set("gds-home", b.dataset.view); home(); }));
+  const v = document.getElementById("view");
+  if(view==="teams"){
+    v.className = "teams";
+    v.innerHTML = IDX.teams.map(t=>`<a class="tm" href="#/${esc(t.abbr)}" style="${colors(t)}">${crestOf(t)}
+      <span><b>${esc(t.name)}</b><small>${esc(t.division)}</small></span><span class="rec">${esc(t.record)}</span></a>`).join("");
+  } else {
+    v.className = "day";
+    const days = {};
+    R.games.forEach(g=>{ (days[g.day] = days[g.day] || []).push(g); });
+    v.innerHTML = Object.entries(days).map(([day, gs])=>`<div class="day"><h2>${esc(day)}</h2>${gs.map(g=>{
+      const a = teamInfo(g.away), h = teamInfo(g.home), live = g.state==="in", done = g.state==="post";
+      const mid = done || live
+        ? `<b>${+g.as}–${+g.hs}</b><small class="${live?"live":""}">${esc(live ? (g.detail||"Käynnissä") : "Päättynyt")}</small>`
+        : `<b>${esc(g.time || "–")}</b><small>${esc(g.tv || "")}</small>`;
+      const side = (t, cls) => `<span class="side ${cls}" style="${colors(t)}">${crestOf(t)}<span class="nm"><b>${esc(t.name)}</b><small>${esc(t.record||"")}</small></span></span>`;
+      return `<a class="mg" href="#/${esc(g.away)}-${esc(g.home)}" aria-label="${esc(a.name)} vieraana, ${esc(h.name)} kotona">${side(a,"a")}<span class="mid">${mid}</span>${side(h,"h")}</a>`;
+    }).join("")}</div>`).join("") + (R.bye && R.bye.length ? `<p class="byes">Vapaalla: ${R.bye.map(b=>esc(teamInfo(b).name)).join(", ")}</p>` : "");
   }
-  setBusy(true); setStatus("Käynnistetään päivitystä…");
-  let mcp = null;
-  try{ mcp = await window.claude.use("mcp"); }catch(e){}
-  if(!mcp){ setBusy(false); setStatus("Päivitys toimii, kun sivu on avattu claude.ai:ssa tai Claude-sovelluksessa.", "err"); return; }
-  try{
-    await mcp.callTool(REFRESH_SERVER, "fire_trigger", {trigger_id: REFRESH_TASK}, {cache:false});
-    const now = Date.now(); setStarted(now);
-    setStatus(`Päivitys käynnistetty klo ${hhmm(now)}. Claude hakee tuoreet tiedot ja julkaisee ne tälle sivulle, yleensä 5–10 minuutissa.`, "ok");
-    watch(now);
-  }catch(e){
-    const code = e && e.code;
-    if(code==="server_unavailable" || code==="upstream_error" || code==="cancelled"){
-      // Ambiguous: the task may still have started. Watch for new data, never re-fire on our own.
-      const now = Date.now(); setStarted(now);
-      setStatus("Yhteys ei vastannut ajoissa, mutta päivitys saattoi silti käynnistyä. Sivu odottaa uusia tietoja.", "");
-      watch(now); return;
-    }
-    setBusy(false); setStatus(errText(e), "err");
-  }
+  document.title = "NFL Gameday Sheets";
 }
 
-function newer(data){ return data && data.meta && D && D.meta && data.meta.updated !== D.meta.updated; }
+const backLink = `<nav class="nav"><a class="back" href="#/">← Kaikki joukkueet</a></nav>`;
 
-function watch(since){
-  setBusy(true); clearTimeout(pollT);
-  const tick = async () => {
-    try{
-      const r = await fetch("bills-data.json", {cache:"no-store"});
-      if(r.ok){ const data = await r.json();
-        if(newer(data)){ D = data; setStarted(0); setBusy(false);
-          setStatus(`Tiedot päivitetty klo ${hhmm(Date.now())}.`, "ok"); mount(); return; } }
-    }catch(e){}
-    if(Date.now() - since > WINDOW_MS){ setStarted(0); setBusy(false);
-      setStatus("Uudet tiedot eivät vielä näy tässä näkymässä. Lataa sivu uudelleen.", ""); return; }
-    pollT = setTimeout(tick, POLL_MS);
-  };
-  pollT = setTimeout(tick, POLL_MS);
+async function teamPage(abbr){
+  app.className = "wrap";
+  app.innerHTML = backLink + `<div class="sheet-host"><p class="loading">Ladataan joukkueen tietoja…</p></div>`;
+  let D; try{ D = await loadTeam(abbr); }catch(e){ app.querySelector(".loading").textContent = "Joukkueen tietoja ei saatu ladattua. Lataa sivu uudelleen."; return; }
+  const host = app.querySelector(".sheet-host"); host.innerHTML = "";
+  const s = new Sheet(host, D, teamUrl(abbr)); SHEETS = [s]; s.mount(); resumeRefresh(s);
+  document.title = `${D.team.name} · Gameday Sheet`;
 }
 
-function mount(){
-  shell(); render();
-  try{ if(RO) RO.disconnect(); RO = new ResizeObserver(()=>{ if(orient()) render(); }); RO.observe(document.getElementById("field")); }catch(e){}
+async function gamePage(away, homeT){
+  const R = (IDX && IDX.round) || {games:[]}, g = R.games.find(x=>x.away===away && x.home===homeT);
+  const a = teamInfo(away), h = teamInfo(homeT);
+  const info = g ? (g.state==="pre" ? `${esc(R.label)} · ${esc(g.day)}${g.time?" klo "+esc(g.time):""} Suomen aikaa${g.tv?" · "+esc(g.tv):""}`
+                                    : `${esc(R.label)} · ${g.state==="in" ? "Käynnissä" : "Päättynyt"} ${+g.as}–${+g.hs}`) : "";
+  app.className = "wrap wide";
+  app.innerHTML = `${backLink}
+    <div class="mbar"><div class="mt">${esc(a.name)}<span>@</span>${esc(h.name)}</div><small>${info}</small></div>
+    <div class="tabs pick" role="tablist" aria-label="Joukkue">
+      <button class="tab" role="tab" data-pick="0" aria-selected="true">${esc(a.name)}</button>
+      <button class="tab" role="tab" data-pick="1" aria-selected="false">${esc(h.name)}</button>
+    </div>
+    <div class="split"><div class="on"><p class="loading">Ladataan…</p></div><div><p class="loading">Ladataan…</p></div></div>`;
+  const hosts = [...app.querySelectorAll(".split > div")];
+  app.querySelectorAll("[data-pick]").forEach(b=>b.addEventListener("click",()=>{
+    app.querySelectorAll("[data-pick]").forEach(x=>x.setAttribute("aria-selected", String(x===b)));
+    hosts.forEach((el,i)=>el.classList.toggle("on", i===+b.dataset.pick));
+    SHEETS.forEach(s=>{ s.orient(); s.render(); });
+  }));
+  SHEETS = [];
+  await Promise.all([away, homeT].map(async (abbr, i)=>{
+    let D; try{ D = await loadTeam(abbr); }catch(e){ hosts[i].innerHTML = `<p class="loading">${esc(teamInfo(abbr).name)}: tietoja ei saatu ladattua.</p>`; return; }
+    hosts[i].innerHTML = "";
+    const s = new Sheet(hosts[i], D, teamUrl(abbr)); SHEETS[i] = s; s.mount(); resumeRefresh(s);
+  }));
+  document.title = `${away} @ ${homeT} · Gameday Sheet`;
 }
 
-fetch("bills-data.json", {cache:"no-store"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(data=>{
-  D = data;
-  let saved = null; try{ saved = localStorage.getItem("bills-tab") }catch(e){}
-  if(["off","def","st"].includes(saved)) unit = saved;
-  // A refresh started before a reload: finished if the data is newer than the press, else keep waiting.
-  const started = getStarted();
-  if(started){
-    const upd = Date.parse((D.meta||{}).updated) || 0;
-    if(upd > started){ setStarted(0); RS = {text:`Tiedot päivitetty klo ${hhmm(upd)}.`, cls:"ok"}; }
-    else if(Date.now() - started < WINDOW_MS){ busy = true; RS = {text:`Päivitys käynnistetty klo ${hhmm(started)}. Odotetaan uusia tietoja…`, cls:""}; }
-    else setStarted(0);
-  }
-  mount();
-  if(busy) watch(started);
-}).catch(()=>{
-  document.getElementById("loading").textContent = "Joukkueen tietoja ei saatu ladattua. Lataa sivu uudelleen.";
-});
+// A Bills refresh started before a reload: finished if the data is newer than the press, else keep waiting.
+function resumeRefresh(s){
+  if(!s.canRefresh) return;
+  const started = getStarted(); if(!started) return;
+  const upd = Date.parse((s.D.meta||{}).updated) || 0;
+  if(upd > started){ setStarted(0); s.setStatus(`Tiedot päivitetty klo ${hhmm(upd)}.`, "ok"); }
+  else if(Date.now() - started < WINDOW_MS){ s.setStatus(`Päivitys käynnistetty klo ${hhmm(started)}. Odotetaan uusia tietoja…`, ""); s.watch(started); }
+  else setStarted(0);
+}
+
+function route(){
+  SHEETS.forEach(s=>{ clearTimeout(s.pollT); if(s.RO) s.RO.disconnect(); }); SHEETS = [];
+  const parts = decodeURIComponent(location.hash.replace(/^#\/?/, "")).toUpperCase().split("-").filter(Boolean);
+  window.scrollTo(0, 0);
+  if(parts.length===1) return teamPage(parts[0]);
+  if(parts.length===2) return gamePage(parts[0], parts[1]);
+  home();
+}
+
+getJSON("data/index.json").then(d=>{ IDX = d; window.addEventListener("hashchange", route); route(); })
+  .catch(()=>{ app.innerHTML = `<p class="loading">Tietoja ei saatu ladattua. Lataa sivu uudelleen.</p>`; });
 </script>
 
 </body></html>

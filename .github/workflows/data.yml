@@ -1,0 +1,44 @@
+# Fetches every team's data from ESPN (scripts/build-data.mjs) and commits it when it changed.
+# Runs every three hours, after a change to the generator, and by hand (Actions → Päivitä data → Run).
+name: Päivitä data
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/espn.mjs
+      - scripts/build-data.mjs
+      - .github/workflows/data.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Hae ESPN:n data
+        run: node scripts/build-data.mjs
+      - name: Tarkista data
+        run: python3 scripts/check_data.py
+      - name: Commitoi muutokset
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "Ei muutoksia."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Päivitä data ESPN:stä ($(TZ=Europe/Helsinki date '+%-d.%-m.%Y %H.%M'))"
+          git pull --rebase
+          git push

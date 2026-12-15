@@ -1,12 +1,10 @@
 ---
-description: Tarkista ja julkaise sivu artifactiin
+description: Tarkista ja julkaise sivu GitHub Pagesiin
 ---
-Julkaise Bills Gameday Sheet artifactiin CLAUDE.md:n "Julkaisu artifactiin" -ohjeen mukaan.
+Julkaise NFL Gameday Sheets GitHubiin (GitHub Pages julkaisee main-haaran automaattisesti).
 
-1. Aja `npm test`. Jos jokin tarkistus epäonnistuu, korjaa se ennen julkaisua.
-2. Artifact `read` ilman `path`-kenttää. Jos julkaistu `bills-data.json` on uudempi kuin repossa
-   (`meta.updated`), aja ensin `/synkronoi`.
-3. Artifact `publish`: url https://claude.ai/code/artifact/3224ce21-a17e-44d0-afc3-39da48c04a8e,
-   `file_path` index.html ja tarvittaessa `files` {"bills-data.json": "bills-data.json"}.
-   Ei `capabilities`-, `icon`- eikä `contract`-kenttää.
-4. Commitoi ja kerro Peterille yhdellä lauseella, mitä sivulla muuttui.
+1. `git pull --rebase`, koska datan päivitystyönkulku commitoi dataa kolmen tunnin välein.
+2. Aja `npm test`, jos Node ja Python ovat käytettävissä. Muuten testit ajetaan GitHub Actionsissa
+   pushin jälkeen (työnkulku Testit).
+3. Commitoi muutokset ja `git push`.
+4. Kerro Peterille yhdellä lauseella, mitä sivulla muuttui.
