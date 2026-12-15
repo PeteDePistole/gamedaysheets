@@ -1,0 +1,1292 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Kansas City Chiefs",
+  "abbr": "KC",
+  "division": "AFC West",
+  "coach": "Andy Reid",
+  "season": 2026,
+  "record": "9–4",
+  "ppg": "24,5",
+  "papg": "16,6",
+  "color": "#e31837",
+  "color2": "#ffb612"
+ },
+ "next": {
+  "week": 15,
+  "opp": "NE",
+  "title": "New England Patriots (7–6)",
+  "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
+  "short": "MA 21.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "DEN",
+   "pf": 31,
+   "pa": 10,
+   "head": "Patrick Mahomes syötti: 15/27, 184 jaardia, 2 TD, 1 sieppaus",
+   "recap": [
+    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 31–10 Denver Broncos.",
+    "Patrick Mahomes syötti: 15/27, 184 jaardia, 2 TD, 1 sieppausta. Kenneth Walker III juoksi: 23 yritystä, 173 jaardia, 1 TD. Travis Kelce nappasi: 3 koppia, 71 jaardia.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "IND",
+   "pf": 33,
+   "pa": 30,
+   "ot": true,
+   "head": "Patrick Mahomes syötti: 32/47, 382 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 33–30 Indianapolis Colts jatkoajalla.",
+    "Patrick Mahomes syötti: 32/47, 382 jaardia, 3 TD. Kenneth Walker III juoksi: 24 yritystä, 117 jaardia. Travis Kelce nappasi: 9 koppia, 101 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–0."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@MIA",
+   "pf": 24,
+   "pa": 10,
+   "head": "Patrick Mahomes syötti: 20/24, 246 jaardia, 2 TD, 1 sieppaus",
+   "recap": [
+    "Vierasottelu (Hard Rock Stadium): Kansas City Chiefs 24–10 Miami Dolphins.",
+    "Patrick Mahomes syötti: 20/24, 246 jaardia, 2 TD, 1 sieppausta. Kenneth Walker III juoksi: 18 yritystä, 70 jaardia, 1 TD. Rashee Rice nappasi: 7 koppia, 88 jaardia.",
+    "Ottelun jälkeen tilanne 3–0."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@LV",
+   "pf": 30,
+   "pa": 27,
+   "head": "Patrick Mahomes syötti: 15/30, 225 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Allegiant Stadium): Kansas City Chiefs 30–27 Las Vegas Raiders.",
+    "Patrick Mahomes syötti: 15/30, 225 jaardia, 2 TD. Kenneth Walker III juoksi: 22 yritystä, 177 jaardia, 2 TD. Tyquan Thornton nappasi: 5 koppia, 111 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 4–0."
+   ]
+  },
+  {
+   "wk": 5,
+   "bye": true
+  },
+  {
+   "wk": 6,
+   "opp": "LAC",
+   "pf": 22,
+   "pa": 6,
+   "head": "Patrick Mahomes syötti: 23/30, 272 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 22–6 Los Angeles Chargers.",
+    "Patrick Mahomes syötti: 23/30, 272 jaardia, 1 sieppausta. Kenneth Walker III juoksi: 19 yritystä, 128 jaardia, 2 TD. Xavier Worthy nappasi: 7 koppia, 73 jaardia.",
+    "Ottelun jälkeen tilanne 5–0."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@SEA",
+   "pf": 3,
+   "pa": 20,
+   "head": "Patrick Mahomes syötti: 19/33, 165 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Lumen Field): Kansas City Chiefs 3–20 Seattle Seahawks.",
+    "Patrick Mahomes syötti: 19/33, 165 jaardia, 1 sieppausta. Kenneth Walker III juoksi: 14 yritystä, 36 jaardia. Travis Kelce nappasi: 4 koppia, 44 jaardia.",
+    "Ottelun jälkeen tilanne 5–1."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@DEN",
+   "pf": 24,
+   "pa": 28,
+   "head": "Patrick Mahomes syötti: 30/41, 321 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (Empower Field at Mile High): Kansas City Chiefs 24–28 Denver Broncos.",
+    "Patrick Mahomes syötti: 30/41, 321 jaardia, 3 TD. Kenneth Walker III juoksi: 21 yritystä, 69 jaardia. Emmett Johnson nappasi: 5 koppia, 128 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–2."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "NYJ",
+   "pf": 35,
+   "pa": 12,
+   "head": "Patrick Mahomes syötti: 23/31, 242 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 35–12 New York Jets.",
+    "Patrick Mahomes syötti: 23/31, 242 jaardia, 2 TD. Kenneth Walker III juoksi: 18 yritystä, 102 jaardia, 1 TD. Travis Kelce nappasi: 4 koppia, 72 jaardia.",
+    "Ottelun jälkeen tilanne 6–2."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@ATL",
+   "pf": 35,
+   "pa": 13,
+   "head": "Patrick Mahomes syötti: 22/35, 348 jaardia, 5 TD",
+   "recap": [
+    "Vierasottelu (Mercedes-Benz Stadium): Kansas City Chiefs 35–13 Atlanta Falcons.",
+    "Patrick Mahomes syötti: 22/35, 348 jaardia, 5 TD. Emmett Johnson juoksi: 22 yritystä, 101 jaardia. Rashee Rice nappasi: 5 koppia, 82 jaardia.",
+    "Ottelun jälkeen tilanne 7–2."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "ARI",
+   "pf": 34,
+   "pa": 7,
+   "head": "Patrick Mahomes syötti: 27/39, 324 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 34–7 Arizona Cardinals.",
+    "Patrick Mahomes syötti: 27/39, 324 jaardia, 3 TD. Emmett Johnson juoksi: 23 yritystä, 105 jaardia, 1 TD. Travis Kelce nappasi: 6 koppia, 74 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 8–2."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@BUF",
+   "pf": 10,
+   "pa": 13,
+   "head": "Patrick Mahomes syötti: 16/29, 174 jaardia",
+   "recap": [
+    "Vierasottelu (Highmark Stadium): Kansas City Chiefs 10–13 Buffalo Bills.",
+    "Patrick Mahomes syötti: 16/29, 174 jaardia. Emmett Johnson juoksi: 17 yritystä, 72 jaardia, 1 TD. Travis Kelce nappasi: 4 koppia, 71 jaardia.",
+    "Ottelun jälkeen tilanne 8–3."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@LAR",
+   "pf": 17,
+   "pa": 10,
+   "head": "Patrick Mahomes syötti: 28/43, 315 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): Kansas City Chiefs 17–10 Los Angeles Rams.",
+    "Patrick Mahomes syötti: 28/43, 315 jaardia, 2 sieppausta. Kenneth Walker III juoksi: 20 yritystä, 60 jaardia, 1 TD. Josh Downs nappasi: 8 koppia, 86 jaardia.",
+    "Ottelun jälkeen tilanne 9–3."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@CIN",
+   "pf": 20,
+   "pa": 30,
+   "head": "Patrick Mahomes syötti: 19/34, 243 jaardia, 2 TD, 2 sieppaus",
+   "recap": [
+    "Vierasottelu (Paycor Stadium): Kansas City Chiefs 20–30 Cincinnati Bengals.",
+    "Patrick Mahomes syötti: 19/34, 243 jaardia, 2 TD, 2 sieppausta. Kenneth Walker III juoksi: 19 yritystä, 59 jaardia. Travis Kelce nappasi: 7 koppia, 100 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 9–4."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "NE",
+   "label": "MA 21.12.",
+   "upcoming": true,
+   "head": "Kotona New England Patriots (7–6)",
+   "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
+   "preview": [
+    "Kansas City Chiefs (9–4) isännöi New England Patriots -joukkueen (7–6), Arrowhead Stadium.",
+    "Kansas City Chiefs: 2. sijalla, AFC West. New England Patriots: 2. sijalla, AFC East.",
+    "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "SF",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 16.25 ET = 23.25 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 17,
+   "opp": "@LAC",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+  },
+  {
+   "wk": 18,
+   "opp": "LV",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 15,
+   "name": "Patrick Mahomes",
+   "short": "Mahomes",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 31,
+   "ht": "6'2",
+   "wt": 225,
+   "exp": 10,
+   "col": "Texas Tech",
+   "st": [
+    [
+     "3 441",
+     "Syöttöjaardit"
+    ],
+    [
+     "24",
+     "Syöttö-TD"
+    ],
+    [
+     "8",
+     "Sieppauksia"
+    ],
+    [
+     "150",
+     "Juoksujaardit"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 50,
+   "y": 70,
+   "bk": "Justin Fields"
+  },
+  {
+   "u": "off",
+   "n": 9,
+   "name": "Kenneth Walker III",
+   "short": "Walker III",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 26,
+   "ht": "5'9",
+   "wt": 211,
+   "exp": 5,
+   "col": "Michigan State",
+   "st": [
+    [
+     "991",
+     "Juoksujaardit"
+    ],
+    [
+     "8",
+     "Juoksu-TD"
+    ],
+    [
+     "32",
+     "Kiinniotot"
+    ],
+    [
+     "228",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Emmett Johnson"
+  },
+  {
+   "u": "off",
+   "n": 87,
+   "name": "Travis Kelce",
+   "short": "Kelce",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 37,
+   "ht": "6'5",
+   "wt": 250,
+   "exp": 14,
+   "col": "Cincinnati",
+   "st": [
+    [
+     "771",
+     "Vastaanottojaardit"
+    ],
+    [
+     "55",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Noah Gray"
+  },
+  {
+   "u": "off",
+   "n": 77,
+   "name": "Jaylon Moore",
+   "short": "Moore",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 28,
+   "ht": "6'4",
+   "wt": 311,
+   "exp": 6,
+   "col": "Western Michigan",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Kahlil Benson"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Kingsley Suamataia",
+   "short": "Suamataia",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 326,
+   "exp": 3,
+   "col": "BYU",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Mike Caliendo"
+  },
+  {
+   "u": "off",
+   "n": 52,
+   "name": "Creed Humphrey",
+   "short": "Humphrey",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 302,
+   "exp": 6,
+   "col": "Oklahoma",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Hunter Nourzad"
+  },
+  {
+   "u": "off",
+   "n": 65,
+   "name": "Trey Smith",
+   "short": "Smith",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 27,
+   "ht": "6'6",
+   "wt": 321,
+   "exp": 6,
+   "col": "Tennessee",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Hunter Nourzad"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Joshua Ezeudu",
+   "short": "Ezeudu",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 308,
+   "exp": 5,
+   "col": "North Carolina",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Fred Johnson"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "Rashee Rice",
+   "short": "Rice",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 204,
+   "exp": 4,
+   "col": "SMU",
+   "st": [
+    [
+     "523",
+     "Vastaanottojaardit"
+    ],
+    [
+     "45",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Cyrus Allen"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "Xavier Worthy",
+   "short": "Worthy",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 23,
+   "ht": "5'11",
+   "wt": 165,
+   "exp": 3,
+   "col": "Texas",
+   "st": [
+    [
+     "371",
+     "Vastaanottojaardit"
+    ],
+    [
+     "38",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Andrew Armstrong"
+  },
+  {
+   "u": "off",
+   "n": 12,
+   "name": "Josh Downs",
+   "short": "Downs",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 25,
+   "ht": "5'9",
+   "wt": 171,
+   "exp": 4,
+   "col": "North Carolina",
+   "st": [
+    [
+     "228",
+     "Vastaanottojaardit"
+    ],
+    [
+     "19",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Jalen Royals"
+  },
+  {
+   "u": "def",
+   "n": 56,
+   "name": "George Karlaftis",
+   "short": "Karlaftis",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 263,
+   "exp": 5,
+   "col": "Purdue",
+   "st": [
+    [
+     "49",
+     "Taklaukset"
+    ],
+    [
+     "9,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Ashton Gillotte"
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Chris Jones",
+   "short": "Jones",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 32,
+   "ht": "6'6",
+   "wt": 310,
+   "exp": 11,
+   "col": "Mississippi State",
+   "st": [
+    [
+     "27",
+     "Taklaukset"
+    ],
+    [
+     "5,5",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Peter Woods"
+  },
+  {
+   "u": "def",
+   "n": 92,
+   "name": "Khyiris Tonga",
+   "short": "Tonga",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 335,
+   "exp": 6,
+   "col": "BYU",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Bryson Eason"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Felix Anudike-Uzomah",
+   "short": "Anudike-Uzomah",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 255,
+   "exp": 4,
+   "col": "Kansas State",
+   "st": [
+    [
+     "22",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "R Mason Thomas"
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "Drue Tranquill",
+   "short": "Tranquill",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 31,
+   "ht": "6'2",
+   "wt": 234,
+   "exp": 8,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "113",
+     "Taklaukset"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 32,
+   "name": "Nick Bolton",
+   "short": "Bolton",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 237,
+   "exp": 6,
+   "col": "Missouri",
+   "st": [
+    [
+     "128",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Jack Cochrane"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Jeffrey Bassa",
+   "short": "Bassa",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 24,
+   "ht": "6'2",
+   "wt": 235,
+   "exp": 2,
+   "col": "Oregon",
+   "st": [
+    [
+     "21",
+     "Taklaukset"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "Cooper McDonald"
+  },
+  {
+   "u": "def",
+   "n": 20,
+   "name": "Nohl Williams",
+   "short": "Williams",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 200,
+   "exp": 2,
+   "col": "California",
+   "st": [
+    [
+     "51",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "Chris Roland-Wallace"
+  },
+  {
+   "u": "def",
+   "n": 27,
+   "name": "Chamarri Conner",
+   "short": "Conner",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 26,
+   "ht": "6'0",
+   "wt": 202,
+   "exp": 4,
+   "col": "Virginia Tech",
+   "st": [
+    [
+     "56",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "Jaden Hicks"
+  },
+  {
+   "u": "def",
+   "n": 17,
+   "name": "Alohi Gilman",
+   "short": "Gilman",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 29,
+   "ht": "5'10",
+   "wt": 201,
+   "exp": 7,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "51",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Xavier Nwankpa"
+  },
+  {
+   "u": "def",
+   "n": 5,
+   "name": "Mansoor Delane",
+   "short": "Delane",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 22,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 0,
+   "col": "LSU",
+   "st": [
+    [
+     "38",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Kristian Fulton"
+  },
+  {
+   "u": "st",
+   "n": 41,
+   "name": "James Winchester",
+   "short": "Winchester",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 37,
+   "ht": "6'3",
+   "wt": 240,
+   "exp": 12,
+   "col": "Oklahoma",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 14,
+   "name": "Matt Araiza",
+   "short": "Araiza",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 200,
+   "exp": 3,
+   "col": "San Diego State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 25,
+   "name": "Justin Tucker",
+   "short": "Tucker",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 37,
+   "ht": "6'1",
+   "wt": 191,
+   "exp": 14,
+   "col": "Texas",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "Harrison Butker"
+  },
+  {
+   "u": "st",
+   "n": 12,
+   "name": "Josh Downs",
+   "short": "Downs",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 25,
+   "ht": "5'9",
+   "wt": 171,
+   "exp": 4,
+   "col": "North Carolina",
+   "st": [
+    [
+     "228",
+     "Vastaanottojaardit"
+    ],
+    [
+     "19",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Cyrus Allen"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 6,
+    "name": "Justin Fields",
+    "short": "Fields",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 227,
+    "exp": 6,
+    "col": "Ohio State",
+    "st": [
+     [
+      "-3",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · -3 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 10,
+    "name": "Emmett Johnson",
+    "short": "Johnson",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 23,
+    "ht": "5'11",
+    "wt": 200,
+    "exp": 0,
+    "col": "Nebraska",
+    "st": [
+     [
+      "391",
+      "Juoksujaardit"
+     ],
+     [
+      "3",
+      "Juoksu-TD"
+     ],
+     [
+      "31",
+      "Kiinniotot"
+     ],
+     [
+      "401",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 391 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 83,
+    "name": "Noah Gray",
+    "short": "Gray",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 240,
+    "exp": 6,
+    "col": "Duke",
+    "st": [
+     [
+      "289",
+      "Vastaanottojaardit"
+     ],
+     [
+      "26",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 289 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 70,
+    "name": "Kahlil Benson",
+    "short": "Benson",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 319,
+    "exp": 0,
+    "col": "Indiana",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 66,
+    "name": "Mike Caliendo",
+    "short": "Caliendo",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 29,
+    "ht": "6'4",
+    "wt": 301,
+    "exp": 4,
+    "col": "Western Michigan",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 64,
+    "name": "Hunter Nourzad",
+    "short": "Nourzad",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 317,
+    "exp": 3,
+    "col": "Penn State",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 74,
+    "name": "Fred Johnson",
+    "short": "Johnson",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 29,
+    "ht": "6'7",
+    "wt": 326,
+    "exp": 8,
+    "col": "Florida",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 13,
+    "name": "Cyrus Allen",
+    "short": "Allen",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 23,
+    "ht": "5'11",
+    "wt": 180,
+    "exp": 0,
+    "col": "Cincinnati",
+    "st": [
+     [
+      "222",
+      "Vastaanottojaardit"
+     ],
+     [
+      "13",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 222 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Ashton Gillotte",
+    "short": "Gillotte",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 270,
+    "exp": 2,
+    "col": "Louisville",
+    "st": [
+     [
+      "44",
+      "Taklaukset"
+     ],
+     [
+      "3,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 44 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 99,
+    "name": "Peter Woods",
+    "short": "Woods",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 21,
+    "ht": "6'3",
+    "wt": 310,
+    "exp": 0,
+    "col": "Clemson",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ],
+     [
+      "0,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Bryson Eason",
+    "short": "Eason",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 315,
+    "exp": 0,
+    "col": "Tennessee",
+    "st": [],
+    "desc": "DT"
+   },
+   {
+    "u": "def",
+    "n": 51,
+    "name": "R Mason Thomas",
+    "short": "Thomas",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 22,
+    "ht": "6'2",
+    "wt": 249,
+    "exp": 0,
+    "col": "Oklahoma",
+    "st": [
+     [
+      "10",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 10 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 43,
+    "name": "Jack Cochrane",
+    "short": "Cochrane",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 236,
+    "exp": 5,
+    "col": "South Dakota",
+    "st": [
+     [
+      "36",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "MLB · 36 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 44,
+    "name": "Cooper McDonald",
+    "short": "McDonald",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 240,
+    "exp": 2,
+    "col": "TCU",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 30,
+    "name": "Chris Roland-Wallace",
+    "short": "Roland-Wallace",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "5'11",
+    "wt": 202,
+    "exp": 3,
+    "col": "USC",
+    "st": [
+     [
+      "42",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 42 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 21,
+    "name": "Jaden Hicks",
+    "short": "Hicks",
+    "pos": "SS",
+    "role": "Strong safety",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 215,
+    "exp": 3,
+    "col": "Washington State",
+    "st": [
+     [
+      "39",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "SS · 39 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Travis Kelce",
+    771
+   ],
+   [
+    "Rashee Rice",
+    523
+   ],
+   [
+    "Emmett Johnson",
+    401
+   ],
+   [
+    "Xavier Worthy",
+    371
+   ],
+   [
+    "Noah Gray",
+    289
+   ]
+  ],
+  "rushing": [
+   [
+    "Kenneth Walker III",
+    991
+   ],
+   [
+    "Emmett Johnson",
+    391
+   ],
+   [
+    "Patrick Mahomes",
+    150
+   ],
+   [
+    "Jaydn Ott",
+    31
+   ],
+   [
+    "Matt Araiza",
+    12
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "386,6",
+   "jaardia / ottelu"
+  ],
+  [
+   "121,9",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "27",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "16",
+   "riistoa (9 INT, 7 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+102",
+   "pisteero kaudella (318 tehty, 216 päästetty)"
+  ],
+  [
+   "5–0",
+   "kotiotteluissa"
+  ],
+  [
+   "4–4",
+   "vierasotteluissa"
+  ],
+  [
+   "69,0 %",
+   "kenttämaaleista onnistunut (20/29)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

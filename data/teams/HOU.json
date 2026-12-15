@@ -1,0 +1,1281 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Houston Texans",
+  "abbr": "HOU",
+  "division": "American Football Conference",
+  "coach": "DeMeco Ryans",
+  "season": 2026,
+  "record": "5–8",
+  "ppg": "24,2",
+  "papg": "21,5",
+  "color": "#021018",
+  "color2": "#eb0028"
+ },
+ "next": {
+  "week": 15,
+  "opp": "JAX",
+  "title": "Jacksonville Jaguars (9–4)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "BUF",
+   "pf": 31,
+   "pa": 36,
+   "head": "C.J. Stroud syötti: 26/38, 274 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Reliant Stadium): Houston Texans 31–36 Buffalo Bills.",
+    "C.J. Stroud syötti: 26/38, 274 jaardia, 2 TD. David Montgomery juoksi: 20 yritystä, 60 jaardia, 2 TD. Nico Collins nappasi: 7 koppia, 75 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "CIN",
+   "pf": 6,
+   "pa": 20,
+   "head": "C.J. Stroud syötti: 30/55, 353 jaardia",
+   "recap": [
+    "Kotiottelu (Reliant Stadium): Houston Texans 6–20 Cincinnati Bengals.",
+    "C.J. Stroud syötti: 30/55, 353 jaardia. C.J. Stroud juoksi: 3 yritystä, 29 jaardia. Dalton Schultz nappasi: 12 koppia, 140 jaardia.",
+    "Ottelun jälkeen tilanne 0–2."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@IND",
+   "pf": 17,
+   "pa": 19,
+   "head": "C.J. Stroud syötti: 16/27, 167 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Lucas Oil Stadium): Houston Texans 17–19 Indianapolis Colts.",
+    "C.J. Stroud syötti: 16/27, 167 jaardia, 1 TD. David Montgomery juoksi: 11 yritystä, 33 jaardia. Xavier Hutchinson nappasi: 3 koppia, 51 jaardia.",
+    "Ottelun jälkeen tilanne 0–3."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "DAL",
+   "pf": 30,
+   "pa": 34,
+   "head": "C.J. Stroud syötti: 21/31, 347 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Reliant Stadium): Houston Texans 30–34 Dallas Cowboys.",
+    "C.J. Stroud syötti: 21/31, 347 jaardia, 2 TD. David Montgomery juoksi: 10 yritystä, 24 jaardia. Nico Collins nappasi: 7 koppia, 118 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 0–4."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@TEN",
+   "pf": 26,
+   "pa": 3,
+   "head": "C.J. Stroud syötti: 26/34, 261 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Nissan Stadium): Houston Texans 26–3 Tennessee Titans.",
+    "C.J. Stroud syötti: 26/34, 261 jaardia, 1 TD. Woody Marks juoksi: 15 yritystä, 62 jaardia. Xavier Hutchinson nappasi: 4 koppia, 65 jaardia.",
+    "Ottelun jälkeen tilanne 1–4."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@JAX",
+   "pf": 34,
+   "pa": 31,
+   "head": "C.J. Stroud syötti: 24/34, 312 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Wembley Stadium): Houston Texans 34–31 Jacksonville Jaguars.",
+    "C.J. Stroud syötti: 24/34, 312 jaardia, 3 TD, 1 sieppausta. Woody Marks juoksi: 15 yritystä, 56 jaardia. Jaylin Noel nappasi: 4 koppia, 107 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–4."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "NYG",
+   "pf": 21,
+   "pa": 27,
+   "ot": true,
+   "head": "C.J. Stroud syötti: 17/28, 153 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Reliant Stadium): Houston Texans 21–27 New York Giants jatkoajalla.",
+    "C.J. Stroud syötti: 17/28, 153 jaardia, 2 TD. Woody Marks juoksi: 19 yritystä, 66 jaardia. Dalton Schultz nappasi: 5 koppia, 45 jaardia.",
+    "Ottelun jälkeen tilanne 2–5."
+   ]
+  },
+  {
+   "wk": 8,
+   "bye": true
+  },
+  {
+   "wk": 9,
+   "opp": "@LAC",
+   "pf": 44,
+   "pa": 22,
+   "head": "C.J. Stroud syötti: 21/35, 384 jaardia, 5 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): Houston Texans 44–22 Los Angeles Chargers.",
+    "C.J. Stroud syötti: 21/35, 384 jaardia, 5 TD, 1 sieppausta. Woody Marks juoksi: 18 yritystä, 70 jaardia. Kayshon Boutte nappasi: 4 koppia, 125 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 3–5."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@CLE",
+   "pf": 24,
+   "pa": 27,
+   "head": "C.J. Stroud syötti: 20/38, 211 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Huntington Bank Field): Houston Texans 24–27 Cleveland Browns.",
+    "C.J. Stroud syötti: 20/38, 211 jaardia, 3 TD, 1 sieppausta. Woody Marks juoksi: 12 yritystä, 50 jaardia. Nico Collins nappasi: 9 koppia, 94 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–6."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "IND",
+   "pf": 26,
+   "pa": 3,
+   "head": "C.J. Stroud syötti: 21/27, 194 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Reliant Stadium): Houston Texans 26–3 Indianapolis Colts.",
+    "C.J. Stroud syötti: 21/27, 194 jaardia, 3 TD, 1 sieppausta. David Montgomery juoksi: 26 yritystä, 107 jaardia. Nico Collins nappasi: 3 koppia, 58 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–6."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "BAL",
+   "pf": 26,
+   "pa": 23,
+   "ot": true,
+   "head": "C.J. Stroud syötti: 26/42, 346 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Reliant Stadium): Houston Texans 26–23 Baltimore Ravens jatkoajalla.",
+    "C.J. Stroud syötti: 26/42, 346 jaardia, 2 TD. David Montgomery juoksi: 13 yritystä, 35 jaardia. Nico Collins nappasi: 6 koppia, 102 jaardia.",
+    "Ottelun jälkeen tilanne 5–6."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@PIT",
+   "pf": 10,
+   "pa": 13,
+   "head": "C.J. Stroud syötti: 25/39, 238 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Acrisure Stadium): Houston Texans 10–13 Pittsburgh Steelers.",
+    "C.J. Stroud syötti: 25/39, 238 jaardia, 1 TD, 1 sieppausta. Woody Marks juoksi: 10 yritystä, 45 jaardia. Xavier Hutchinson nappasi: 4 koppia, 83 jaardia.",
+    "Ottelun jälkeen tilanne 5–7."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@WAS",
+   "pf": 19,
+   "pa": 22,
+   "ot": true,
+   "head": "C.J. Stroud syötti: 32/50, 254 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Northwest Stadium): Houston Texans 19–22 Washington Commanders jatkoajalla.",
+    "C.J. Stroud syötti: 32/50, 254 jaardia, 1 TD, 1 sieppausta. Woody Marks juoksi: 13 yritystä, 40 jaardia. Nico Collins nappasi: 7 koppia, 83 jaardia.",
+    "Ottelun jälkeen tilanne 5–8."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "JAX",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona Jacksonville Jaguars (9–4)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "preview": [
+    "Houston Texans (5–8) isännöi Jacksonville Jaguars -joukkueen (9–4), Reliant Stadium.",
+    "Houston Texans: 9. sijalla, American Football Conference. Jacksonville Jaguars: 3. sijalla, American Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@PHI",
+   "label": "TO 24.12.",
+   "future": true,
+   "when": "To 24.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video"
+  },
+  {
+   "wk": 17,
+   "opp": "@GB",
+   "label": "MA 4.1.",
+   "future": true,
+   "when": "Ma 4.1. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN"
+  },
+  {
+   "wk": 18,
+   "opp": "TEN",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 7,
+   "name": "C.J. Stroud",
+   "short": "Stroud",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 218,
+   "exp": 4,
+   "col": "Ohio State",
+   "st": [
+    [
+     "3 494",
+     "Syöttöjaardit"
+    ],
+    [
+     "26",
+     "Syöttö-TD"
+    ],
+    [
+     "6",
+     "Sieppauksia"
+    ],
+    [
+     "188",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Davis Mills"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "Woody Marks",
+   "short": "Marks",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 25,
+   "ht": "5'10",
+   "wt": 208,
+   "exp": 2,
+   "col": "USC",
+   "st": [
+    [
+     "489",
+     "Juoksujaardit"
+    ],
+    [
+     "2",
+     "Juoksu-TD"
+    ],
+    [
+     "25",
+     "Kiinniotot"
+    ],
+    [
+     "177",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Emari Demercado"
+  },
+  {
+   "u": "off",
+   "n": 86,
+   "name": "Dalton Schultz",
+   "short": "Schultz",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 30,
+   "ht": "6'5",
+   "wt": 242,
+   "exp": 9,
+   "col": "Stanford",
+   "st": [
+    [
+     "448",
+     "Vastaanottojaardit"
+    ],
+    [
+     "44",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Marlin Klein"
+  },
+  {
+   "u": "off",
+   "n": 79,
+   "name": "Aireontae Ersery",
+   "short": "Ersery",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 24,
+   "ht": "6'6",
+   "wt": 330,
+   "exp": 2,
+   "col": "Minnesota",
+   "st": [],
+   "inj": "Pois",
+   "x": 30,
+   "y": 48,
+   "bk": "Trent Brown"
+  },
+  {
+   "u": "off",
+   "n": 66,
+   "name": "Keylan Rutledge",
+   "short": "Rutledge",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 330,
+   "exp": 0,
+   "col": "Georgia Tech",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Febechi Nwaiwu"
+  },
+  {
+   "u": "off",
+   "n": 63,
+   "name": "Evan Brown",
+   "short": "Brown",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 30,
+   "ht": "6'3",
+   "wt": 320,
+   "exp": 8,
+   "col": "SMU",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Jake Andrews"
+  },
+  {
+   "u": "off",
+   "n": 69,
+   "name": "Ed Ingram",
+   "short": "Ingram",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 307,
+   "exp": 5,
+   "col": "LSU",
+   "st": [],
+   "inj": "Epävarma",
+   "x": 60,
+   "y": 48,
+   "bk": "Wyatt Teller"
+  },
+  {
+   "u": "off",
+   "n": 77,
+   "name": "Trent Brown",
+   "short": "Brown",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 33,
+   "ht": "6'8",
+   "wt": 380,
+   "exp": 12,
+   "col": "Florida",
+   "st": [],
+   "inj": "Pois",
+   "x": 70,
+   "y": 48,
+   "bk": "Braden Smith"
+  },
+  {
+   "u": "off",
+   "n": 12,
+   "name": "Nico Collins",
+   "short": "Collins",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 222,
+   "exp": 6,
+   "col": "Michigan",
+   "st": [
+    [
+     "736",
+     "Vastaanottojaardit"
+    ],
+    [
+     "56",
+     "Kiinniotot"
+    ],
+    [
+     "6",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Kayshon Boutte"
+  },
+  {
+   "u": "off",
+   "n": 19,
+   "name": "Xavier Hutchinson",
+   "short": "Hutchinson",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 26,
+   "ht": "6'3",
+   "wt": 210,
+   "exp": 4,
+   "col": "Iowa State",
+   "st": [
+    [
+     "499",
+     "Vastaanottojaardit"
+    ],
+    [
+     "41",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Tank Dell"
+  },
+  {
+   "u": "off",
+   "n": 18,
+   "name": "Marvin Harrison Jr.",
+   "short": "Harrison Jr.",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 220,
+   "exp": 3,
+   "col": "Ohio State",
+   "st": [
+    [
+     "209",
+     "Vastaanottojaardit"
+    ],
+    [
+     "19",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Nikko Remigio"
+  },
+  {
+   "u": "def",
+   "n": 51,
+   "name": "Will Anderson Jr.",
+   "short": "Anderson Jr.",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 243,
+   "exp": 4,
+   "col": "Alabama",
+   "st": [
+    [
+     "49",
+     "Taklaukset"
+    ],
+    [
+     "11,5",
+     "Säkit"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Dominique Robinson"
+  },
+  {
+   "u": "def",
+   "n": 72,
+   "name": "Tommy Togiai",
+   "short": "Togiai",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 296,
+   "exp": 5,
+   "col": "Ohio State",
+   "st": [
+    [
+     "65",
+     "Taklaukset"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Kayden McDonald"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Sheldon Rankins",
+   "short": "Rankins",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 32,
+   "ht": "6'2",
+   "wt": 305,
+   "exp": 11,
+   "col": "Louisville",
+   "st": [
+    [
+     "31",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Logan Hall"
+  },
+  {
+   "u": "def",
+   "n": 55,
+   "name": "Danielle Hunter",
+   "short": "Hunter",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 32,
+   "ht": "6'5",
+   "wt": 263,
+   "exp": 12,
+   "col": "LSU",
+   "st": [
+    [
+     "21",
+     "Taklaukset"
+    ],
+    [
+     "5,0",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Jadeveon Clowney"
+  },
+  {
+   "u": "def",
+   "n": 35,
+   "name": "Jake Hansen",
+   "short": "Hansen",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'1",
+   "wt": 230,
+   "exp": 5,
+   "col": "Illinois",
+   "st": [
+    [
+     "57",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 30,
+   "y": 58,
+   "bk": "Caleb Johnson"
+  },
+  {
+   "u": "def",
+   "n": 39,
+   "name": "Henry To'oTo'o",
+   "short": "To'oTo'o",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 228,
+   "exp": 4,
+   "col": "Alabama",
+   "st": [
+    [
+     "58",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Kenneth Murray Jr."
+  },
+  {
+   "u": "def",
+   "n": 30,
+   "name": "Wade Woodaz",
+   "short": "Woodaz",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 22,
+   "ht": "6'3",
+   "wt": 235,
+   "exp": 0,
+   "col": "Clemson",
+   "st": [
+    [
+     "16",
+     "Taklaukset"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "Chad Muma"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Derek Stingley Jr.",
+   "short": "Stingley Jr.",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 195,
+   "exp": 5,
+   "col": "LSU",
+   "st": [
+    [
+     "41",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "Jaylin Smith"
+  },
+  {
+   "u": "def",
+   "n": 6,
+   "name": "Reed Blankenship",
+   "short": "Blankenship",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 203,
+   "exp": 5,
+   "col": "Middle Tennessee",
+   "st": [
+    [
+     "78",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "M.J. Stewart"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Calen Bullock",
+   "short": "Bullock",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 190,
+   "exp": 3,
+   "col": "USC",
+   "st": [
+    [
+     "59",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Kamari Ramsey"
+  },
+  {
+   "u": "def",
+   "n": 3,
+   "name": "Kamari Lassiter",
+   "short": "Lassiter",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 180,
+   "exp": 3,
+   "col": "Georgia",
+   "st": [
+    [
+     "72",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Tremon Smith"
+  },
+  {
+   "u": "st",
+   "n": 40,
+   "name": "Austin Brinkman",
+   "short": "Brinkman",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 241,
+   "exp": 2,
+   "col": "West Virginia",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 38,
+   "name": "Kai Kroeger",
+   "short": "Kroeger",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 213,
+   "exp": 2,
+   "col": "South Carolina",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 15,
+   "name": "Ka'imi Fairbairn",
+   "short": "Fairbairn",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 32,
+   "ht": "6'0",
+   "wt": 183,
+   "exp": 11,
+   "col": "UCLA",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 88,
+   "name": "Nikko Remigio",
+   "short": "Remigio",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 27,
+   "ht": "5'9",
+   "wt": 187,
+   "exp": 2,
+   "col": "Fresno State",
+   "st": [
+    [
+     "2",
+     "Vastaanottojaardit"
+    ],
+    [
+     "1",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Tank Dell"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 10,
+    "name": "Davis Mills",
+    "short": "Mills",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 28,
+    "ht": "6'4",
+    "wt": 225,
+    "exp": 6,
+    "col": "Stanford",
+    "st": [
+     [
+      "7",
+      "Syöttöjaardit"
+     ]
+    ],
+    "desc": "QB · 7 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 21,
+    "name": "Emari Demercado",
+    "short": "Demercado",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 27,
+    "ht": "5'9",
+    "wt": 215,
+    "exp": 4,
+    "col": "TCU",
+    "st": [
+     [
+      "65",
+      "Juoksujaardit"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ],
+     [
+      "3",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 65 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 83,
+    "name": "Marlin Klein",
+    "short": "Klein",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 250,
+    "exp": 0,
+    "col": "Michigan",
+    "st": [
+     [
+      "84",
+      "Vastaanottojaardit"
+     ],
+     [
+      "10",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "inj": "Epävarma",
+    "desc": "TE · 84 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 64,
+    "name": "Febechi Nwaiwu",
+    "short": "Nwaiwu",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 319,
+    "exp": 0,
+    "col": "Oklahoma",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 60,
+    "name": "Jake Andrews",
+    "short": "Andrews",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 308,
+    "exp": 4,
+    "col": "Troy",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 75,
+    "name": "Wyatt Teller",
+    "short": "Teller",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 32,
+    "ht": "6'4",
+    "wt": 315,
+    "exp": 9,
+    "col": "Virginia Tech",
+    "st": [],
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 71,
+    "name": "Braden Smith",
+    "short": "Smith",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 30,
+    "ht": "6'6",
+    "wt": 312,
+    "exp": 9,
+    "col": "Auburn",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 14,
+    "name": "Kayshon Boutte",
+    "short": "Boutte",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "6'0",
+    "wt": 197,
+    "exp": 4,
+    "col": "LSU",
+    "st": [
+     [
+      "359",
+      "Vastaanottojaardit"
+     ],
+     [
+      "21",
+      "Kiinniotot"
+     ],
+     [
+      "3",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "WR · 359 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Dominique Robinson",
+    "short": "Robinson",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 275,
+    "exp": 5,
+    "col": "Miami (OH)",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DE · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 93,
+    "name": "Kayden McDonald",
+    "short": "McDonald",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 21,
+    "ht": "6'3",
+    "wt": 326,
+    "exp": 0,
+    "col": "Ohio State",
+    "st": [
+     [
+      "20",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DT · 20 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 96,
+    "name": "Logan Hall",
+    "short": "Hall",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 26,
+    "ht": "6'6",
+    "wt": 283,
+    "exp": 5,
+    "col": "Houston",
+    "st": [
+     [
+      "18",
+      "Taklaukset"
+     ],
+     [
+      "4,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 18 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Jadeveon Clowney",
+    "short": "Clowney",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 33,
+    "ht": "6'5",
+    "wt": 266,
+    "exp": 13,
+    "col": "South Carolina",
+    "st": [
+     [
+      "24",
+      "Taklaukset"
+     ],
+     [
+      "5,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 24 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 47,
+    "name": "Caleb Johnson",
+    "short": "Johnson",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 28,
+    "ht": "6'2",
+    "wt": 227,
+    "exp": 5,
+    "col": "Houston Christian",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 50,
+    "name": "Kenneth Murray Jr.",
+    "short": "Murray Jr.",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 28,
+    "ht": "6'2",
+    "wt": 241,
+    "exp": 7,
+    "col": "Oklahoma",
+    "st": [
+     [
+      "11",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "MLB · 11 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 49,
+    "name": "Chad Muma",
+    "short": "Muma",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 239,
+    "exp": 4,
+    "col": "Wyoming",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 22,
+    "name": "Jaylin Smith",
+    "short": "Smith",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 23,
+    "ht": "5'11",
+    "wt": 190,
+    "exp": 2,
+    "col": "USC",
+    "st": [],
+    "desc": "CB"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Nico Collins",
+    736
+   ],
+   [
+    "Xavier Hutchinson",
+    499
+   ],
+   [
+    "Dalton Schultz",
+    448
+   ],
+   [
+    "Kayshon Boutte",
+    359
+   ],
+   [
+    "Jaylin Noel",
+    331
+   ]
+  ],
+  "rushing": [
+   [
+    "Woody Marks",
+    489
+   ],
+   [
+    "David Montgomery",
+    290
+   ],
+   [
+    "C.J. Stroud",
+    188
+   ],
+   [
+    "Jawhar Jordan",
+    72
+   ],
+   [
+    "Emari Demercado",
+    65
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "359,7",
+   "jaardia / ottelu"
+  ],
+  [
+   "89,6",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "38",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "11",
+   "riistoa (7 INT, 4 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+34",
+   "pisteero kaudella (314 tehty, 280 päästetty)"
+  ],
+  [
+   "2–4",
+   "kotiotteluissa"
+  ],
+  [
+   "3–4",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "tappiota putkeen"
+  ],
+  [
+   "90,6 %",
+   "kenttämaaleista onnistunut (29/32)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

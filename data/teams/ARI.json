@@ -1,0 +1,1289 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Arizona Cardinals",
+  "abbr": "ARI",
+  "division": "NFC West",
+  "coach": "Mike LaFleur",
+  "season": 2026,
+  "record": "4–9",
+  "ppg": "19,0",
+  "papg": "29,8",
+  "color": "#a40227",
+  "color2": "#ffffff"
+ },
+ "next": {
+  "week": 15,
+  "opp": "NYJ",
+  "title": "New York Jets (4–9)",
+  "when": "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@LAC",
+   "pf": 26,
+   "pa": 14,
+   "head": "Jacoby Brissett syötti: 27/37, 277 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): Arizona Cardinals 26–14 Los Angeles Chargers.",
+    "Jacoby Brissett syötti: 27/37, 277 jaardia, 1 TD. Tyler Allgeier juoksi: 17 yritystä, 61 jaardia. Trey McBride nappasi: 9 koppia, 95 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "SEA",
+   "pf": 7,
+   "pa": 31,
+   "head": "Jacoby Brissett syötti: 17/28, 95 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (State Farm Stadium): Arizona Cardinals 7–31 Seattle Seahawks.",
+    "Jacoby Brissett syötti: 17/28, 95 jaardia, 1 TD, 1 sieppausta. Jeremiyah Love juoksi: 9 yritystä, 29 jaardia. Trey McBride nappasi: 8 koppia, 41 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@SF",
+   "pf": 30,
+   "pa": 36,
+   "head": "Jacoby Brissett syötti: 38/52, 280 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Levi's Stadium): Arizona Cardinals 30–36 San Francisco 49ers.",
+    "Jacoby Brissett syötti: 38/52, 280 jaardia, 2 TD. Jeremiyah Love juoksi: 21 yritystä, 90 jaardia. Michael Wilson nappasi: 11 koppia, 89 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–2."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@NYG",
+   "pf": 24,
+   "pa": 36,
+   "head": "Jacoby Brissett syötti: 21/35, 166 jaardia, 2 TD, 3 sieppaus",
+   "recap": [
+    "Vierasottelu (MetLife Stadium): Arizona Cardinals 24–36 New York Giants.",
+    "Jacoby Brissett syötti: 21/35, 166 jaardia, 2 TD, 3 sieppausta. Jeremiyah Love juoksi: 14 yritystä, 63 jaardia. Michael Wilson nappasi: 7 koppia, 95 jaardia.",
+    "Ottelun jälkeen tilanne 1–3."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "DET",
+   "pf": 21,
+   "pa": 45,
+   "head": "Jacoby Brissett syötti: 29/47, 292 jaardia, 3 TD, 1 sieppaus",
+   "recap": [
+    "Kotiottelu (State Farm Stadium): Arizona Cardinals 21–45 Detroit Lions.",
+    "Jacoby Brissett syötti: 29/47, 292 jaardia, 3 TD, 1 sieppausta. Jeremiyah Love juoksi: 12 yritystä, 22 jaardia. Kendrick Bourne nappasi: 5 koppia, 70 jaardia.",
+    "Ottelun jälkeen tilanne 1–4."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@LAR",
+   "pf": 18,
+   "pa": 16,
+   "head": "Jacoby Brissett syötti: 24/35, 218 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): Arizona Cardinals 18–16 Los Angeles Rams.",
+    "Jacoby Brissett syötti: 24/35, 218 jaardia, 1 sieppausta. Bam Knight juoksi: 15 yritystä, 80 jaardia. Trey McBride nappasi: 7 koppia, 53 jaardia.",
+    "Ottelun jälkeen tilanne 2–4."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "DEN",
+   "pf": 16,
+   "pa": 30,
+   "head": "Jacoby Brissett syötti: 27/48, 272 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (State Farm Stadium): Arizona Cardinals 16–30 Denver Broncos.",
+    "Jacoby Brissett syötti: 27/48, 272 jaardia, 1 TD. Bam Knight juoksi: 7 yritystä, 48 jaardia. Trey McBride nappasi: 10 koppia, 111 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–5."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@DAL",
+   "pf": 33,
+   "pa": 30,
+   "ot": true,
+   "head": "Gardner Minshew II syötti: 17/23, 188 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (AT&T Stadium): Arizona Cardinals 33–30 Dallas Cowboys jatkoajalla.",
+    "Gardner Minshew II syötti: 17/23, 188 jaardia, 3 TD. Tyler Allgeier juoksi: 11 yritystä, 147 jaardia, 1 TD. Michael Wilson nappasi: 8 koppia, 111 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–5."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@SEA",
+   "pf": 3,
+   "pa": 17,
+   "head": "Gardner Minshew II syötti: 21/30, 166 jaardia",
+   "recap": [
+    "Vierasottelu (Lumen Field): Arizona Cardinals 3–17 Seattle Seahawks.",
+    "Gardner Minshew II syötti: 21/30, 166 jaardia. Tyler Allgeier juoksi: 17 yritystä, 46 jaardia. Michael Wilson nappasi: 6 koppia, 60 jaardia.",
+    "Ottelun jälkeen tilanne 3–6."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "LAR",
+   "pf": 6,
+   "pa": 34,
+   "head": "Carson Beck syötti: 11/18, 108 jaardia, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (State Farm Stadium): Arizona Cardinals 6–34 Los Angeles Rams.",
+    "Carson Beck syötti: 11/18, 108 jaardia, 2 sieppausta. Bam Knight juoksi: 5 yritystä, 19 jaardia. Trey McBride nappasi: 5 koppia, 37 jaardia.",
+    "Ottelun jälkeen tilanne 3–7."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@KC",
+   "pf": 7,
+   "pa": 34,
+   "head": "Josh Johnson syötti: 18/31, 155 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Arrowhead Stadium): Arizona Cardinals 7–34 Kansas City Chiefs.",
+    "Josh Johnson syötti: 18/31, 155 jaardia, 1 TD. Bam Knight juoksi: 7 yritystä, 35 jaardia. Harrison Wallace III nappasi: 4 koppia, 57 jaardia.",
+    "Ottelun jälkeen tilanne 3–8."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "WAS",
+   "pf": 17,
+   "pa": 27,
+   "head": "Kedon Slovis syötti: 8/11, 98 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (State Farm Stadium): Arizona Cardinals 17–27 Washington Commanders.",
+    "Kedon Slovis syötti: 8/11, 98 jaardia, 1 TD, 1 sieppausta. Tyler Allgeier juoksi: 21 yritystä, 83 jaardia. Trey McBride nappasi: 6 koppia, 67 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–9."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "PHI",
+   "pf": 39,
+   "pa": 38,
+   "head": "Kedon Slovis syötti: 17/23, 309 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (State Farm Stadium): Arizona Cardinals 39–38 Philadelphia Eagles.",
+    "Kedon Slovis syötti: 17/23, 309 jaardia, 3 TD, 1 sieppausta. Tyler Allgeier juoksi: 29 yritystä, 141 jaardia, 1 TD. Reggie Virgil nappasi: 2 koppia, 114 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 4–9."
+   ]
+  },
+  {
+   "wk": 14,
+   "bye": true
+  },
+  {
+   "wk": 15,
+   "opp": "NYJ",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona New York Jets (4–9)",
+   "when": "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox",
+   "preview": [
+    "Arizona Cardinals (4–9) isännöi New York Jets -joukkueen (4–9), State Farm Stadium.",
+    "Arizona Cardinals: 4. sijalla, NFC West. New York Jets: 3. sijalla, AFC East.",
+    "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@NO",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "LV",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 16.05 ET = 23.05 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 18,
+   "opp": "SF",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 19,
+   "name": "Carson Beck",
+   "short": "Beck",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 220,
+   "exp": 0,
+   "col": "Miami",
+   "st": [
+    [
+     "108",
+     "Syöttöjaardit"
+    ],
+    [
+     "2",
+     "Sieppauksia"
+    ],
+    [
+     "1",
+     "Juoksujaardit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 50,
+   "y": 70,
+   "bk": "Kedon Slovis"
+  },
+  {
+   "u": "off",
+   "n": 22,
+   "name": "Tyler Allgeier",
+   "short": "Allgeier",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 26,
+   "ht": "5'10",
+   "wt": 220,
+   "exp": 5,
+   "col": "BYU",
+   "st": [
+    [
+     "630",
+     "Juoksujaardit"
+    ],
+    [
+     "3",
+     "Juoksu-TD"
+    ],
+    [
+     "25",
+     "Kiinniotot"
+    ],
+    [
+     "148",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Bam Knight"
+  },
+  {
+   "u": "off",
+   "n": 85,
+   "name": "Trey McBride",
+   "short": "McBride",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 246,
+   "exp": 5,
+   "col": "Colorado State",
+   "st": [
+    [
+     "820",
+     "Vastaanottojaardit"
+    ],
+    [
+     "96",
+     "Kiinniotot"
+    ],
+    [
+     "7",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Elijah Higgins"
+  },
+  {
+   "u": "off",
+   "n": 78,
+   "name": "Josh Fryar",
+   "short": "Fryar",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 320,
+   "exp": 2,
+   "col": "Ohio State",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Jayden Williams"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Isaac Seumalo",
+   "short": "Seumalo",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 33,
+   "ht": "6'4",
+   "wt": 310,
+   "exp": 11,
+   "col": "Oregon State",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Hayden Conner"
+  },
+  {
+   "u": "off",
+   "n": 72,
+   "name": "Hjalte Froholdt",
+   "short": "Froholdt",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 30,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 8,
+   "col": "Arkansas",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Jon Gaines II"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "Isaiah Adams",
+   "short": "Adams",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 315,
+   "exp": 3,
+   "col": "Illinois",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Jon Gaines II"
+  },
+  {
+   "u": "off",
+   "n": 66,
+   "name": "Jayden Williams",
+   "short": "Williams",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 307,
+   "exp": 0,
+   "col": "Ole Miss",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Elijah Wilkinson"
+  },
+  {
+   "u": "off",
+   "n": 83,
+   "name": "Harrison Wallace III",
+   "short": "Wallace III",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 192,
+   "exp": 0,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "209",
+     "Vastaanottojaardit"
+    ],
+    [
+     "18",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Ke'Shawn Williams"
+  },
+  {
+   "u": "off",
+   "n": 82,
+   "name": "Reggie Virgil",
+   "short": "Virgil",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 22,
+   "ht": "6'3",
+   "wt": 187,
+   "exp": 0,
+   "col": "Texas Tech",
+   "st": [
+    [
+     "168",
+     "Vastaanottojaardit"
+    ],
+    [
+     "5",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Michael Wilson"
+  },
+  {
+   "u": "off",
+   "n": 80,
+   "name": "Simi Fehoko",
+   "short": "Fehoko",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 225,
+   "exp": 6,
+   "col": "Stanford",
+   "st": [
+    [
+     "95",
+     "Vastaanottojaardit"
+    ],
+    [
+     "8",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Kendrick Bourne"
+  },
+  {
+   "u": "def",
+   "n": 10,
+   "name": "Josh Sweat",
+   "short": "Sweat",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 265,
+   "exp": 9,
+   "col": "Florida State",
+   "st": [
+    [
+     "33",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Eku Leota"
+  },
+  {
+   "u": "def",
+   "n": 51,
+   "name": "Roy Lopez",
+   "short": "Lopez",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 312,
+   "exp": 6,
+   "col": "Arizona",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Jared Harrison-Hunte"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Walter Nolen III",
+   "short": "Nolen III",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 300,
+   "exp": 2,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "33",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "L.J. Collier"
+  },
+  {
+   "u": "def",
+   "n": 55,
+   "name": "Dante Stills",
+   "short": "Stills",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 300,
+   "exp": 4,
+   "col": "West Virginia",
+   "st": [
+    [
+     "34",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Darius Robinson"
+  },
+  {
+   "u": "def",
+   "n": 50,
+   "name": "Jack Gibbens",
+   "short": "Gibbens",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'4",
+   "wt": 242,
+   "exp": 4,
+   "col": "Minnesota",
+   "st": [
+    [
+     "86",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "Baron Browning"
+  },
+  {
+   "u": "def",
+   "n": 1,
+   "name": "Mack Wilson Sr.",
+   "short": "Wilson Sr.",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 28,
+   "ht": "6'1",
+   "wt": 240,
+   "exp": 8,
+   "col": "Alabama",
+   "st": [
+    [
+     "92",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Cody Simon"
+  },
+  {
+   "u": "def",
+   "n": 25,
+   "name": "Zaven Collins",
+   "short": "Collins",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 270,
+   "exp": 6,
+   "col": "Tulsa",
+   "st": [
+    [
+     "35",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "Karson Sharar"
+  },
+  {
+   "u": "def",
+   "n": 35,
+   "name": "Kalen King",
+   "short": "King",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 23,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 1,
+   "col": "Penn State",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "Garrett Williams"
+  },
+  {
+   "u": "def",
+   "n": 3,
+   "name": "Budda Baker",
+   "short": "Baker",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 30,
+   "ht": "5'10",
+   "wt": 195,
+   "exp": 10,
+   "col": "Washington",
+   "st": [
+    [
+     "88",
+     "Taklaukset"
+    ],
+    [
+     "3,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "Dadrion Taylor-Demerson"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Wydett Williams Jr.",
+   "short": "Williams Jr.",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 23,
+   "ht": "6'2",
+   "wt": 205,
+   "exp": 0,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "28",
+     "Taklaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Kitan Crawford"
+  },
+  {
+   "u": "def",
+   "n": 29,
+   "name": "Denzel Burke",
+   "short": "Burke",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 24,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 2,
+   "col": "Ohio State",
+   "st": [
+    [
+     "44",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Starling Thomas V"
+  },
+  {
+   "u": "st",
+   "n": 59,
+   "name": "Casey Kreiter",
+   "short": "Kreiter",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 36,
+   "ht": "6'1",
+   "wt": 250,
+   "exp": 11,
+   "col": "Iowa",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 12,
+   "name": "Blake Gillikin",
+   "short": "Gillikin",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 28,
+   "ht": "6'2",
+   "wt": 196,
+   "exp": 7,
+   "col": "Penn State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 38,
+   "name": "Chad Ryland",
+   "short": "Ryland",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 195,
+   "exp": 4,
+   "col": "Maryland",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 81,
+   "name": "Ke'Shawn Williams",
+   "short": "Williams",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 24,
+   "ht": "5'9",
+   "wt": 186,
+   "exp": 2,
+   "col": "Indiana",
+   "st": [],
+   "x": 50,
+   "y": 14,
+   "bk": "Michael Wilson"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 0,
+    "name": "Kedon Slovis",
+    "short": "Slovis",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 223,
+    "exp": 2,
+    "col": "BYU",
+    "st": [
+     [
+      "407",
+      "Syöttöjaardit"
+     ],
+     [
+      "4",
+      "Syöttö-TD"
+     ],
+     [
+      "2",
+      "Sieppauksia"
+     ],
+     [
+      "19",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 407 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 20,
+    "name": "Bam Knight",
+    "short": "Knight",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 25,
+    "ht": "5'11",
+    "wt": 210,
+    "exp": 4,
+    "col": "NC State",
+    "st": [
+     [
+      "276",
+      "Juoksujaardit"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ],
+     [
+      "53",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "RB · 276 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 84,
+    "name": "Elijah Higgins",
+    "short": "Higgins",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 245,
+    "exp": 4,
+    "col": "Stanford",
+    "st": [
+     [
+      "166",
+      "Vastaanottojaardit"
+     ],
+     [
+      "19",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 166 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 58,
+    "name": "Hayden Conner",
+    "short": "Conner",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 315,
+    "exp": 2,
+    "col": "Texas",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 71,
+    "name": "Jon Gaines II",
+    "short": "Gaines II",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 320,
+    "exp": 4,
+    "col": "UCLA",
+    "st": [],
+    "inj": "Pois",
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 65,
+    "name": "Elijah Wilkinson",
+    "short": "Wilkinson",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 31,
+    "ht": "6'6",
+    "wt": 315,
+    "exp": 10,
+    "col": "Massachusetts",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 14,
+    "name": "Michael Wilson",
+    "short": "Wilson",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 26,
+    "ht": "6'2",
+    "wt": 213,
+    "exp": 4,
+    "col": "Stanford",
+    "st": [
+     [
+      "546",
+      "Vastaanottojaardit"
+     ],
+     [
+      "51",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "WR · 546 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Kendrick Bourne",
+    "short": "Bourne",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 31,
+    "ht": "6'1",
+    "wt": 205,
+    "exp": 10,
+    "col": "Eastern Washington",
+    "st": [
+     [
+      "263",
+      "Vastaanottojaardit"
+     ],
+     [
+      "26",
+      "Kiinniotot"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "WR · 263 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 54,
+    "name": "Eku Leota",
+    "short": "Leota",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 257,
+    "exp": 2,
+    "col": "Auburn",
+    "st": [],
+    "inj": "Pois",
+    "desc": "DE"
+   },
+   {
+    "u": "def",
+    "n": 98,
+    "name": "Jared Harrison-Hunte",
+    "short": "Harrison-Hunte",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 26,
+    "ht": "6'4",
+    "wt": 294,
+    "exp": 2,
+    "col": "SMU",
+    "st": [],
+    "desc": "DT"
+   },
+   {
+    "u": "def",
+    "n": 91,
+    "name": "L.J. Collier",
+    "short": "Collier",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 31,
+    "ht": "6'2",
+    "wt": 300,
+    "exp": 8,
+    "col": "TCU",
+    "st": [
+     [
+      "22",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 22 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 56,
+    "name": "Darius Robinson",
+    "short": "Robinson",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 290,
+    "exp": 3,
+    "col": "Missouri",
+    "st": [
+     [
+      "36",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 36 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 5,
+    "name": "Baron Browning",
+    "short": "Browning",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 255,
+    "exp": 6,
+    "col": "Ohio State",
+    "st": [
+     [
+      "25",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 25 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 0,
+    "name": "Cody Simon",
+    "short": "Simon",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 230,
+    "exp": 2,
+    "col": "Ohio State",
+    "st": [
+     [
+      "28",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "MLB · 28 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 43,
+    "name": "Karson Sharar",
+    "short": "Sharar",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 231,
+    "exp": 0,
+    "col": "Iowa",
+    "st": [
+     [
+      "10",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 10 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 21,
+    "name": "Garrett Williams",
+    "short": "Williams",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "5'10",
+    "wt": 192,
+    "exp": 4,
+    "col": "Syracuse",
+    "st": [
+     [
+      "14",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 14 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Trey McBride",
+    820
+   ],
+   [
+    "Michael Wilson",
+    546
+   ],
+   [
+    "Kendrick Bourne",
+    263
+   ],
+   [
+    "Harrison Wallace III",
+    209
+   ],
+   [
+    "Reggie Virgil",
+    168
+   ]
+  ],
+  "rushing": [
+   [
+    "Tyler Allgeier",
+    630
+   ],
+   [
+    "Bam Knight",
+    276
+   ],
+   [
+    "Jeremiyah Love",
+    268
+   ],
+   [
+    "Michael Wilson",
+    28
+   ],
+   [
+    "Kedon Slovis",
+    19
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "321,5",
+   "jaardia / ottelu"
+  ],
+  [
+   "104,5",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "24",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "13",
+   "riistoa (7 INT, 6 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-141",
+   "pisteero kaudella (247 tehty, 388 päästetty)"
+  ],
+  [
+   "1–5",
+   "kotiotteluissa"
+  ],
+  [
+   "3–4",
+   "vierasotteluissa"
+  ],
+  [
+   "93,1 %",
+   "kenttämaaleista onnistunut (27/29)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

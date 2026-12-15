@@ -1,0 +1,1315 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Tampa Bay Buccaneers",
+  "abbr": "TB",
+  "division": "National Football Conference",
+  "coach": "Todd Bowles",
+  "season": 2026,
+  "record": "5–8",
+  "ppg": "22,8",
+  "papg": "22,4",
+  "color": "#bd1c36",
+  "color2": "#3e3a35"
+ },
+ "next": {
+  "week": 15,
+  "opp": "NO",
+  "title": "New Orleans Saints (3–10)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@CIN",
+   "pf": 27,
+   "pa": 33,
+   "head": "Baker Mayfield syötti: 23/28, 216 jaardia",
+   "recap": [
+    "Vierasottelu (Paycor Stadium): Tampa Bay Buccaneers 27–33 Cincinnati Bengals.",
+    "Baker Mayfield syötti: 23/28, 216 jaardia. Bucky Irving juoksi: 8 yritystä, 45 jaardia, 1 TD. Emeka Egbuka nappasi: 5 koppia, 63 jaardia.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "CLE",
+   "pf": 19,
+   "pa": 23,
+   "head": "Baker Mayfield syötti: 21/34, 182 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 19–23 Cleveland Browns.",
+    "Baker Mayfield syötti: 21/34, 182 jaardia, 1 TD, 1 sieppausta. Bucky Irving juoksi: 17 yritystä, 89 jaardia. Tez Johnson nappasi: 1 koppia, 49 jaardia.",
+    "Ottelun jälkeen tilanne 0–2."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "MIN",
+   "pf": 16,
+   "pa": 23,
+   "head": "Baker Mayfield syötti: 17/34, 217 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 16–23 Minnesota Vikings.",
+    "Baker Mayfield syötti: 17/34, 217 jaardia, 1 TD, 1 sieppausta. Bucky Irving juoksi: 15 yritystä, 46 jaardia. Emeka Egbuka nappasi: 5 koppia, 62 jaardia.",
+    "Ottelun jälkeen tilanne 0–3."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "GB",
+   "pf": 14,
+   "pa": 17,
+   "head": "Jalon Daniels syötti: 19/27, 148 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 14–17 Green Bay Packers.",
+    "Jalon Daniels syötti: 19/27, 148 jaardia, 1 TD, 2 sieppausta. Bucky Irving juoksi: 16 yritystä, 61 jaardia. Cade Otton nappasi: 4 koppia, 37 jaardia.",
+    "Ottelun jälkeen tilanne 0–4."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@DAL",
+   "pf": 24,
+   "pa": 16,
+   "head": "Jalon Daniels syötti: 19/25, 189 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (AT&T Stadium): Tampa Bay Buccaneers 24–16 Dallas Cowboys.",
+    "Jalon Daniels syötti: 19/25, 189 jaardia, 1 TD. Bucky Irving juoksi: 21 yritystä, 165 jaardia, 1 TD. Tez Johnson nappasi: 1 koppia, 64 jaardia.",
+    "Ottelun jälkeen tilanne 1–4."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "PIT",
+   "pf": 19,
+   "pa": 26,
+   "ot": true,
+   "head": "Jalon Daniels syötti: 22/43, 164 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 19–26 Pittsburgh Steelers jatkoajalla.",
+    "Jalon Daniels syötti: 22/43, 164 jaardia, 1 TD, 2 sieppausta. Bucky Irving juoksi: 19 yritystä, 46 jaardia. Emeka Egbuka nappasi: 7 koppia, 48 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–5."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@CAR",
+   "pf": 43,
+   "pa": 13,
+   "head": "Baker Mayfield syötti: 7/11, 64 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Bank of America Stadium): Tampa Bay Buccaneers 43–13 Carolina Panthers.",
+    "Baker Mayfield syötti: 7/11, 64 jaardia, 1 TD. Bucky Irving juoksi: 24 yritystä, 106 jaardia, 2 TD. Tez Johnson nappasi: 2 koppia, 33 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–5."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "ATL",
+   "pf": 16,
+   "pa": 0,
+   "head": "Baker Mayfield syötti: 0/3, 0 jaardia",
+   "recap": [
+    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 16–0 Atlanta Falcons.",
+    "Baker Mayfield syötti: 0/3, 0 jaardia. Bucky Irving juoksi: 27 yritystä, 170 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–5."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@CHI",
+   "pf": 24,
+   "pa": 27,
+   "head": "Baker Mayfield syötti: 18/32, 243 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Soldier Field): Tampa Bay Buccaneers 24–27 Chicago Bears.",
+    "Baker Mayfield syötti: 18/32, 243 jaardia, 2 sieppausta. Bucky Irving juoksi: 20 yritystä, 97 jaardia, 2 TD. Tez Johnson nappasi: 2 koppia, 76 jaardia.",
+    "Ottelun jälkeen tilanne 3–6."
+   ]
+  },
+  {
+   "wk": 10,
+   "bye": true
+  },
+  {
+   "wk": 11,
+   "opp": "@DET",
+   "pf": 21,
+   "pa": 31,
+   "head": "Baker Mayfield syötti: 20/33, 187 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Ford Field): Tampa Bay Buccaneers 21–31 Detroit Lions.",
+    "Baker Mayfield syötti: 20/33, 187 jaardia, 2 TD. Bucky Irving juoksi: 18 yritystä, 68 jaardia, 1 TD. Ted Hurst III nappasi: 5 koppia, 56 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 3–7."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "CAR",
+   "pf": 20,
+   "pa": 38,
+   "head": "Baker Mayfield syötti: 31/46, 323 jaardia, 1 TD, 2 sieppaust",
+   "recap": [
+    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 20–38 Carolina Panthers.",
+    "Baker Mayfield syötti: 31/46, 323 jaardia, 1 TD, 2 sieppausta. Bucky Irving juoksi: 15 yritystä, 144 jaardia, 2 TD. Emeka Egbuka nappasi: 7 koppia, 74 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–8."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "LAC",
+   "pf": 20,
+   "pa": 12,
+   "head": "Baker Mayfield syötti: 19/27, 234 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 20–12 Los Angeles Chargers.",
+    "Baker Mayfield syötti: 19/27, 234 jaardia, 1 TD, 1 sieppausta. Bucky Irving juoksi: 30 yritystä, 85 jaardia. Cade Otton nappasi: 4 koppia, 58 jaardia.",
+    "Ottelun jälkeen tilanne 4–8."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@BAL",
+   "pf": 33,
+   "pa": 32,
+   "head": "Baker Mayfield syötti: 35/47, 306 jaardia, 4 TD",
+   "recap": [
+    "Vierasottelu (M&T Bank Stadium): Tampa Bay Buccaneers 33–32 Baltimore Ravens.",
+    "Baker Mayfield syötti: 35/47, 306 jaardia, 4 TD. Bucky Irving juoksi: 17 yritystä, 48 jaardia. Ted Hurst III nappasi: 6 koppia, 75 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 5–8."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "NO",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona New Orleans Saints (3–10)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "preview": [
+    "Tampa Bay Buccaneers (5–8) isännöi New Orleans Saints -joukkueen (3–10), Raymond James Stadium.",
+    "Tampa Bay Buccaneers: 11. sijalla, National Football Conference. New Orleans Saints: 15. sijalla, National Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@ATL",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 17,
+   "opp": "LAR",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+  },
+  {
+   "wk": 18,
+   "opp": "@NO",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 6,
+   "name": "Baker Mayfield",
+   "short": "Mayfield",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 31,
+   "ht": "6'1",
+   "wt": 215,
+   "exp": 9,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "1 972",
+     "Syöttöjaardit"
+    ],
+    [
+     "11",
+     "Syöttö-TD"
+    ],
+    [
+     "7",
+     "Sieppauksia"
+    ],
+    [
+     "156",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Jalon Daniels"
+  },
+  {
+   "u": "off",
+   "n": 7,
+   "name": "Bucky Irving",
+   "short": "Irving",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 24,
+   "ht": "5'10",
+   "wt": 195,
+   "exp": 3,
+   "col": "Oregon",
+   "st": [
+    [
+     "1 170",
+     "Juoksujaardit"
+    ],
+    [
+     "10",
+     "Juoksu-TD"
+    ],
+    [
+     "34",
+     "Kiinniotot"
+    ],
+    [
+     "194",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Josh Williams"
+  },
+  {
+   "u": "off",
+   "n": 88,
+   "name": "Cade Otton",
+   "short": "Otton",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 247,
+   "exp": 5,
+   "col": "Washington",
+   "st": [
+    [
+     "402",
+     "Vastaanottojaardit"
+    ],
+    [
+     "42",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Bauer Sharp"
+  },
+  {
+   "u": "off",
+   "n": 78,
+   "name": "Tristan Wirfs",
+   "short": "Wirfs",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 320,
+   "exp": 7,
+   "col": "Iowa",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Benjamin Chukwuma"
+  },
+  {
+   "u": "off",
+   "n": 68,
+   "name": "Ben Bredeson",
+   "short": "Bredeson",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 28,
+   "ht": "6'5",
+   "wt": 315,
+   "exp": 7,
+   "col": "Michigan",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Billy Schrauth"
+  },
+  {
+   "u": "off",
+   "n": 62,
+   "name": "Graham Barton",
+   "short": "Barton",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 314,
+   "exp": 3,
+   "col": "Duke",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Dan Feeney"
+  },
+  {
+   "u": "off",
+   "n": 69,
+   "name": "Cody Mauch",
+   "short": "Mauch",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 27,
+   "ht": "6'6",
+   "wt": 303,
+   "exp": 4,
+   "col": "North Dakota State",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Dan Feeney"
+  },
+  {
+   "u": "off",
+   "n": 67,
+   "name": "Luke Goedeke",
+   "short": "Goedeke",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 28,
+   "ht": "6'5",
+   "wt": 312,
+   "exp": 5,
+   "col": "Central Michigan",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Benjamin Chukwuma"
+  },
+  {
+   "u": "off",
+   "n": 2,
+   "name": "Emeka Egbuka",
+   "short": "Egbuka",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 205,
+   "exp": 2,
+   "col": "Ohio State",
+   "st": [
+    [
+     "466",
+     "Vastaanottojaardit"
+    ],
+    [
+     "50",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Jalen McMillan"
+  },
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Chris Godwin Jr.",
+   "short": "Godwin Jr.",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 30,
+   "ht": "6'1",
+   "wt": 209,
+   "exp": 10,
+   "col": "Penn State",
+   "st": [
+    [
+     "345",
+     "Vastaanottojaardit"
+    ],
+    [
+     "41",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 93,
+   "y": 46,
+   "bk": "Tez Johnson"
+  },
+  {
+   "u": "off",
+   "n": 17,
+   "name": "Ted Hurst III",
+   "short": "Hurst III",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 22,
+   "ht": "6'3",
+   "wt": 185,
+   "exp": 0,
+   "col": "Georgia State",
+   "st": [
+    [
+     "382",
+     "Vastaanottojaardit"
+    ],
+    [
+     "27",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Kameron Johnson"
+  },
+  {
+   "u": "def",
+   "n": 94,
+   "name": "Calijah Kancey",
+   "short": "Kancey",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'0",
+   "wt": 280,
+   "exp": 4,
+   "col": "Pittsburgh",
+   "st": [
+    [
+     "21",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Elijah Roberts"
+  },
+  {
+   "u": "def",
+   "n": 50,
+   "name": "Vita Vea",
+   "short": "Vea",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 31,
+   "ht": "6'4",
+   "wt": 347,
+   "exp": 9,
+   "col": "Washington",
+   "st": [
+    [
+     "23",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Elijah Simmons"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "A'Shawn Robinson",
+   "short": "Robinson",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 31,
+   "ht": "6'3",
+   "wt": 320,
+   "exp": 11,
+   "col": "Alabama",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 3,
+   "name": "Rueben Bain Jr.",
+   "short": "Bain Jr.",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 22,
+   "ht": "6'3",
+   "wt": 270,
+   "exp": 0,
+   "col": "Miami",
+   "st": [
+    [
+     "13",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Al-Quadin Muhammad"
+  },
+  {
+   "u": "def",
+   "n": 34,
+   "name": "Alex Anzalone",
+   "short": "Anzalone",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 32,
+   "ht": "6'3",
+   "wt": 234,
+   "exp": 10,
+   "col": "Florida",
+   "st": [
+    [
+     "66",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "5",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 40,
+   "y": 56,
+   "bk": "Christian Rozeboom"
+  },
+  {
+   "u": "def",
+   "n": 45,
+   "name": "Josiah Trotter",
+   "short": "Trotter",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 21,
+   "ht": "6'2",
+   "wt": 237,
+   "exp": 0,
+   "col": "Missouri",
+   "st": [
+    [
+     "116",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "SirVocea Dennis"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Yaya Diaby",
+   "short": "Diaby",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 270,
+   "exp": 4,
+   "col": "Louisville",
+   "st": [
+    [
+     "26",
+     "Taklaukset"
+    ],
+    [
+     "4,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "David Walker"
+  },
+  {
+   "u": "def",
+   "n": 27,
+   "name": "Zyon McCollum",
+   "short": "McCollum",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 199,
+   "exp": 5,
+   "col": "Sam Houston",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "4",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Kevin Knowles"
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "Tykee Smith",
+   "short": "Smith",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 25,
+   "ht": "5'10",
+   "wt": 202,
+   "exp": 3,
+   "col": "Georgia",
+   "st": [
+    [
+     "83",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Miles Killebrew"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Antoine Winfield Jr.",
+   "short": "Winfield Jr.",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 28,
+   "ht": "5'9",
+   "wt": 203,
+   "exp": 7,
+   "col": "Minnesota",
+   "st": [
+    [
+     "35",
+     "Taklaukset"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 36,
+   "y": 80,
+   "bk": "Ifeatu Melifonwu"
+  },
+  {
+   "u": "def",
+   "n": 25,
+   "name": "Jacob Parrish",
+   "short": "Parrish",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 22,
+   "ht": "5'10",
+   "wt": 198,
+   "exp": 2,
+   "col": "Kansas State",
+   "st": [
+    [
+     "55",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Ayden Garnes"
+  },
+  {
+   "u": "st",
+   "n": 86,
+   "name": "Evan Deckers",
+   "short": "Deckers",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 252,
+   "exp": 3,
+   "col": "Duke",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 9,
+   "name": "Riley Dixon",
+   "short": "Dixon",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 33,
+   "ht": "6'4",
+   "wt": 221,
+   "exp": 11,
+   "col": "Syracuse",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 4,
+   "name": "Chase McLaughlin",
+   "short": "McLaughlin",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 30,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 8,
+   "col": "Illinois",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 15,
+   "name": "Tez Johnson",
+   "short": "Johnson",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 24,
+   "ht": "5'10",
+   "wt": 165,
+   "exp": 2,
+   "col": "Oregon",
+   "st": [
+    [
+     "308",
+     "Vastaanottojaardit"
+    ],
+    [
+     "11",
+     "Juoksujaardit"
+    ],
+    [
+     "16",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Kameron Johnson"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 10,
+    "name": "Jalon Daniels",
+    "short": "Daniels",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 219,
+    "exp": 0,
+    "col": "Kansas",
+    "st": [
+     [
+      "501",
+      "Syöttöjaardit"
+     ],
+     [
+      "3",
+      "Syöttö-TD"
+     ],
+     [
+      "5",
+      "Sieppauksia"
+     ],
+     [
+      "123",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 501 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 18,
+    "name": "Josh Williams",
+    "short": "Williams",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 25,
+    "ht": "5'9",
+    "wt": 210,
+    "exp": 2,
+    "col": "LSU",
+    "st": [
+     [
+      "3",
+      "Kiinniotot"
+     ],
+     [
+      "47",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 3 kiinniotot"
+   },
+   {
+    "u": "off",
+    "n": 84,
+    "name": "Bauer Sharp",
+    "short": "Sharp",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 246,
+    "exp": 0,
+    "col": "LSU",
+    "st": [
+     [
+      "100",
+      "Vastaanottojaardit"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "TE · 100 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 70,
+    "name": "Benjamin Chukwuma",
+    "short": "Chukwuma",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 310,
+    "exp": 2,
+    "col": "Georgia State",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 75,
+    "name": "Billy Schrauth",
+    "short": "Schrauth",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 310,
+    "exp": 0,
+    "col": "Notre Dame",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 65,
+    "name": "Dan Feeney",
+    "short": "Feeney",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 32,
+    "ht": "6'4",
+    "wt": 310,
+    "exp": 10,
+    "col": "Indiana",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 11,
+    "name": "Jalen McMillan",
+    "short": "McMillan",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 192,
+    "exp": 3,
+    "col": "Washington",
+    "st": [
+     [
+      "22",
+      "Vastaanottojaardit"
+     ],
+     [
+      "3",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 22 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 19,
+    "name": "Kameron Johnson",
+    "short": "Johnson",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "5'10",
+    "wt": 170,
+    "exp": 3,
+    "col": "Barton",
+    "st": [
+     [
+      "3",
+      "Vastaanottojaardit"
+     ],
+     [
+      "1",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 3 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Elijah Roberts",
+    "short": "Roberts",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 295,
+    "exp": 2,
+    "col": "SMU",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DE · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 92,
+    "name": "Elijah Simmons",
+    "short": "Simmons",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 335,
+    "exp": 2,
+    "col": "Tennessee",
+    "st": [],
+    "desc": "NT"
+   },
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Al-Quadin Muhammad",
+    "short": "Muhammad",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 31,
+    "ht": "6'3",
+    "wt": 250,
+    "exp": 9,
+    "col": "Miami",
+    "st": [
+     [
+      "11",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "OLB · 11 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 52,
+    "name": "Christian Rozeboom",
+    "short": "Rozeboom",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 29,
+    "ht": "6'2",
+    "wt": 230,
+    "exp": 6,
+    "col": "South Dakota State",
+    "st": [
+     [
+      "20",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 20 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 8,
+    "name": "SirVocea Dennis",
+    "short": "Dennis",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 26,
+    "ht": "6'0",
+    "wt": 230,
+    "exp": 4,
+    "col": "Pittsburgh",
+    "st": [
+     [
+      "16",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 16 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 51,
+    "name": "David Walker",
+    "short": "Walker",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 26,
+    "ht": "6'2",
+    "wt": 260,
+    "exp": 2,
+    "col": "Central Arkansas",
+    "st": [
+     [
+      "32",
+      "Taklaukset"
+     ],
+     [
+      "5,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 32 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 38,
+    "name": "Kevin Knowles",
+    "short": "Knowles",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 23,
+    "ht": "5'11",
+    "wt": 190,
+    "exp": 3,
+    "col": "Florida State",
+    "st": [
+     [
+      "20",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 20 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 29,
+    "name": "Miles Killebrew",
+    "short": "Killebrew",
+    "pos": "SS",
+    "role": "Strong safety",
+    "age": 33,
+    "ht": "6'2",
+    "wt": 222,
+    "exp": 11,
+    "col": "Southern Utah",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "SS · 13 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Emeka Egbuka",
+    466
+   ],
+   [
+    "Cade Otton",
+    402
+   ],
+   [
+    "Ted Hurst III",
+    382
+   ],
+   [
+    "Chris Godwin Jr.",
+    345
+   ],
+   [
+    "Tez Johnson",
+    308
+   ]
+  ],
+  "rushing": [
+   [
+    "Bucky Irving",
+    1170
+   ],
+   [
+    "Kenny Gainwell",
+    321
+   ],
+   [
+    "Baker Mayfield",
+    156
+   ],
+   [
+    "Jalon Daniels",
+    123
+   ],
+   [
+    "Sean Tucker",
+    104
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "338,5",
+   "jaardia / ottelu"
+  ],
+  [
+   "148,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "23",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "27",
+   "riistoa (19 INT, 8 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+5",
+   "pisteero kaudella (296 tehty, 291 päästetty)"
+  ],
+  [
+   "2–5",
+   "kotiotteluissa"
+  ],
+  [
+   "3–3",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "voittoa putkeen"
+  ],
+  [
+   "92,3 %",
+   "kenttämaaleista onnistunut (24/26)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

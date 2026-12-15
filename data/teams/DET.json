@@ -1,0 +1,1276 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Detroit Lions",
+  "abbr": "DET",
+  "division": "National Football Conference",
+  "coach": "Dan Campbell",
+  "season": 2026,
+  "record": "10–3",
+  "ppg": "28,8",
+  "papg": "22,7",
+  "color": "#0076b6",
+  "color2": "#bbbbbb"
+ },
+ "next": {
+  "week": 15,
+  "opp": "MIN",
+  "title": "Minnesota Vikings (10–3)",
+  "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "NO",
+   "pf": 31,
+   "pa": 30,
+   "ot": true,
+   "head": "Jared Goff syötti: 26/39, 206 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Ford Field): Detroit Lions 31–30 New Orleans Saints jatkoajalla.",
+    "Jared Goff syötti: 26/39, 206 jaardia, 2 TD. Jahmyr Gibbs juoksi: 29 yritystä, 156 jaardia, 2 TD. Amon-Ra St. Brown nappasi: 10 koppia, 67 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@BUF",
+   "pf": 31,
+   "pa": 41,
+   "head": "Jared Goff syötti: 26/38, 327 jaardia, 4 TD",
+   "recap": [
+    "Vierasottelu (Highmark Stadium): Detroit Lions 31–41 Buffalo Bills.",
+    "Jared Goff syötti: 26/38, 327 jaardia, 4 TD. Jahmyr Gibbs juoksi: 16 yritystä, 52 jaardia. Amon-Ra St. Brown nappasi: 9 koppia, 142 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "NYJ",
+   "pf": 31,
+   "pa": 24,
+   "head": "Jared Goff syötti: 25/32, 269 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Ford Field): Detroit Lions 31–24 New York Jets.",
+    "Jared Goff syötti: 25/32, 269 jaardia, 2 TD. Jahmyr Gibbs juoksi: 20 yritystä, 99 jaardia, 2 TD. Isaac TeSlaa nappasi: 3 koppia, 66 jaardia.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@CAR",
+   "pf": 26,
+   "pa": 32,
+   "head": "Jared Goff syötti: 32/52, 412 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Bank of America Stadium): Detroit Lions 26–32 Carolina Panthers.",
+    "Jared Goff syötti: 32/52, 412 jaardia, 1 TD. Jahmyr Gibbs juoksi: 15 yritystä, 46 jaardia, 1 TD. Jameson Williams nappasi: 6 koppia, 102 jaardia.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@ARI",
+   "pf": 45,
+   "pa": 21,
+   "head": "Jared Goff syötti: 19/30, 271 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (State Farm Stadium): Detroit Lions 45–21 Arizona Cardinals.",
+    "Jared Goff syötti: 19/30, 271 jaardia, 3 TD. Jahmyr Gibbs juoksi: 25 yritystä, 151 jaardia, 2 TD. Sam LaPorta nappasi: 5 koppia, 88 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "bye": true
+  },
+  {
+   "wk": 7,
+   "opp": "GB",
+   "pf": 20,
+   "pa": 17,
+   "head": "Jared Goff syötti: 22/32, 303 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Ford Field): Detroit Lions 20–17 Green Bay Packers.",
+    "Jared Goff syötti: 22/32, 303 jaardia, 2 TD. Jahmyr Gibbs juoksi: 29 yritystä, 116 jaardia. Amon-Ra St. Brown nappasi: 9 koppia, 153 jaardia.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "MIN",
+   "pf": 19,
+   "pa": 15,
+   "head": "Jared Goff syötti: 18/25, 176 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Ford Field): Detroit Lions 19–15 Minnesota Vikings.",
+    "Jared Goff syötti: 18/25, 176 jaardia, 1 TD, 1 sieppausta. Jahmyr Gibbs juoksi: 23 yritystä, 153 jaardia, 1 TD. Jameson Williams nappasi: 4 koppia, 70 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–2."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@MIA",
+   "pf": 19,
+   "pa": 9,
+   "head": "Jared Goff syötti: 17/25, 170 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Hard Rock Stadium): Detroit Lions 19–9 Miami Dolphins.",
+    "Jared Goff syötti: 17/25, 170 jaardia, 1 sieppausta. Jahmyr Gibbs juoksi: 20 yritystä, 74 jaardia, 1 TD. Amon-Ra St. Brown nappasi: 8 koppia, 86 jaardia.",
+    "Ottelun jälkeen tilanne 6–2."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "NE",
+   "pf": 35,
+   "pa": 10,
+   "head": "Jared Goff syötti: 20/31, 303 jaardia, 3 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (FC Bayern Munich Stadium): Detroit Lions 35–10 New England Patriots.",
+    "Jared Goff syötti: 20/31, 303 jaardia, 3 TD, 2 sieppausta. Jahmyr Gibbs juoksi: 22 yritystä, 153 jaardia, 2 TD. Jahmyr Gibbs nappasi: 7 koppia, 99 jaardia.",
+    "Ottelun jälkeen tilanne 7–2."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "TB",
+   "pf": 31,
+   "pa": 21,
+   "head": "Jared Goff syötti: 20/28, 279 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Ford Field): Detroit Lions 31–21 Tampa Bay Buccaneers.",
+    "Jared Goff syötti: 20/28, 279 jaardia, 2 TD. Jahmyr Gibbs juoksi: 23 yritystä, 98 jaardia, 2 TD. Jameson Williams nappasi: 4 koppia, 93 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 8–2."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "CHI",
+   "pf": 35,
+   "pa": 39,
+   "head": "Jared Goff syötti: 25/36, 313 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Ford Field): Detroit Lions 35–39 Chicago Bears.",
+    "Jared Goff syötti: 25/36, 313 jaardia, 1 TD, 1 sieppausta. Jahmyr Gibbs juoksi: 21 yritystä, 205 jaardia, 3 TD. Amon-Ra St. Brown nappasi: 7 koppia, 146 jaardia.",
+    "Ottelun jälkeen tilanne 8–3."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@ATL",
+   "pf": 20,
+   "pa": 12,
+   "head": "Jared Goff syötti: 19/29, 258 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Mercedes-Benz Stadium): Detroit Lions 20–12 Atlanta Falcons.",
+    "Jared Goff syötti: 19/29, 258 jaardia, 1 TD. Sione Vaki juoksi: 9 yritystä, 50 jaardia. Jahmyr Gibbs nappasi: 5 koppia, 91 jaardia.",
+    "Ottelun jälkeen tilanne 9–3."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "TEN",
+   "pf": 31,
+   "pa": 24,
+   "head": "Jared Goff syötti: 24/33, 286 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Ford Field): Detroit Lions 31–24 Tennessee Titans.",
+    "Jared Goff syötti: 24/33, 286 jaardia, 2 TD. Isiah Pacheco juoksi: 15 yritystä, 57 jaardia. Jameson Williams nappasi: 6 koppia, 132 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 10–3."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@MIN",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Minnesota Vikings (10–3)",
+   "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
+   "preview": [
+    "Detroit Lions (10–3) kohtaa vieraissa Minnesota Vikings -joukkueen (10–3), U.S. Bank Stadium.",
+    "Detroit Lions: 5. sijalla, National Football Conference. Minnesota Vikings: 5. sijalla, National Football Conference.",
+    "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "NYG",
+   "label": "MA 28.12.",
+   "future": true,
+   "when": "Ma 28.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN"
+  },
+  {
+   "wk": 17,
+   "opp": "@CHI",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 16.25 ET = 23.25 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "@GB",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 16,
+   "name": "Jared Goff",
+   "short": "Goff",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 32,
+   "ht": "6'4",
+   "wt": 217,
+   "exp": 11,
+   "col": "California",
+   "st": [
+    [
+     "3 573",
+     "Syöttöjaardit"
+    ],
+    [
+     "24",
+     "Syöttö-TD"
+    ],
+    [
+     "5",
+     "Sieppauksia"
+    ],
+    [
+     "59",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Joshua Dobbs"
+  },
+  {
+   "u": "off",
+   "n": 0,
+   "name": "Jahmyr Gibbs",
+   "short": "Gibbs",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 24,
+   "ht": "5'9",
+   "wt": 202,
+   "exp": 4,
+   "col": "Alabama",
+   "st": [
+    [
+     "1 337",
+     "Juoksujaardit"
+    ],
+    [
+     "17",
+     "Juoksu-TD"
+    ],
+    [
+     "55",
+     "Kiinniotot"
+    ],
+    [
+     "542",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 62,
+   "y": 71,
+   "bk": "Sione Vaki"
+  },
+  {
+   "u": "off",
+   "n": 87,
+   "name": "Sam LaPorta",
+   "short": "LaPorta",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 245,
+   "exp": 4,
+   "col": "Iowa",
+   "st": [
+    [
+     "572",
+     "Vastaanottojaardit"
+    ],
+    [
+     "49",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Brock Wright"
+  },
+  {
+   "u": "off",
+   "n": 79,
+   "name": "Larry Borom",
+   "short": "Borom",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 325,
+   "exp": 6,
+   "col": "Missouri",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Devin Cochran"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Christian Mahogany",
+   "short": "Mahogany",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 26,
+   "ht": "6'3",
+   "wt": 330,
+   "exp": 3,
+   "col": "Boston College",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Miles Frazier"
+  },
+  {
+   "u": "off",
+   "n": 70,
+   "name": "Juice Scruggs",
+   "short": "Scruggs",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 26,
+   "ht": "6'3",
+   "wt": 320,
+   "exp": 4,
+   "col": "Penn State",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Seth McLaughlin"
+  },
+  {
+   "u": "off",
+   "n": 69,
+   "name": "Tate Ratledge",
+   "short": "Ratledge",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 25,
+   "ht": "6'6",
+   "wt": 322,
+   "exp": 2,
+   "col": "Georgia",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Miles Frazier"
+  },
+  {
+   "u": "off",
+   "n": 77,
+   "name": "Devin Cochran",
+   "short": "Cochran",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 28,
+   "ht": "6'7",
+   "wt": 322,
+   "exp": 3,
+   "col": "Georgia Tech",
+   "st": [],
+   "inj": "Epävarma",
+   "x": 70,
+   "y": 48,
+   "bk": "Blake Miller"
+  },
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Amon-Ra St. Brown",
+   "short": "St. Brown",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 202,
+   "exp": 6,
+   "col": "USC",
+   "st": [
+    [
+     "1 091",
+     "Vastaanottojaardit"
+    ],
+    [
+     "93",
+     "Kiinniotot"
+    ],
+    [
+     "9",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Tay Martin"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "Jameson Williams",
+   "short": "Williams",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 184,
+   "exp": 5,
+   "col": "Alabama",
+   "st": [
+    [
+     "839",
+     "Vastaanottojaardit"
+    ],
+    [
+     "49",
+     "Kiinniotot"
+    ],
+    [
+     "7",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "DeAndre Carter"
+  },
+  {
+   "u": "off",
+   "n": 18,
+   "name": "Isaac TeSlaa",
+   "short": "TeSlaa",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 214,
+   "exp": 2,
+   "col": "Arkansas",
+   "st": [
+    [
+     "265",
+     "Vastaanottojaardit"
+    ],
+    [
+     "15",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Tom Kennedy"
+  },
+  {
+   "u": "def",
+   "n": 8,
+   "name": "Derrick Moore",
+   "short": "Moore",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 260,
+   "exp": 0,
+   "col": "Michigan",
+   "st": [
+    [
+     "17",
+     "Taklaukset"
+    ],
+    [
+     "7,5",
+     "Säkit"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Ahmed Hassanein"
+  },
+  {
+   "u": "def",
+   "n": 54,
+   "name": "Alim McNeill",
+   "short": "McNeill",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 310,
+   "exp": 6,
+   "col": "NC State",
+   "st": [
+    [
+     "23",
+     "Taklaukset"
+    ],
+    [
+     "7,5",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Mekhi Wingo"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Tyleik Williams",
+   "short": "Williams",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 325,
+   "exp": 2,
+   "col": "Ohio State",
+   "st": [
+    [
+     "34",
+     "Taklaukset"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Levi Onwuzurike"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "DJ Wonnum",
+   "short": "Wonnum",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 262,
+   "exp": 7,
+   "col": "South Carolina",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ],
+    [
+     "9,0",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Tyler Lacy"
+  },
+  {
+   "u": "def",
+   "n": 55,
+   "name": "Derrick Barnes",
+   "short": "Barnes",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 240,
+   "exp": 6,
+   "col": "Purdue",
+   "st": [
+    [
+     "59",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "Amen Ogbongbemiga"
+  },
+  {
+   "u": "def",
+   "n": 45,
+   "name": "Devin White",
+   "short": "White",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 237,
+   "exp": 8,
+   "col": "LSU",
+   "st": [
+    [
+     "25",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Bobby Wagner"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "Trevor Nowaske",
+   "short": "Nowaske",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 237,
+   "exp": 4,
+   "col": "Saginaw Valley State",
+   "st": [
+    [
+     "40",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "K.J. Britt"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Roger McCreary",
+   "short": "McCreary",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 5,
+   "col": "Auburn",
+   "st": [
+    [
+     "62",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "D.J. Reed"
+  },
+  {
+   "u": "def",
+   "n": 36,
+   "name": "Chuck Clark",
+   "short": "Clark",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 31,
+   "ht": "6'0",
+   "wt": 210,
+   "exp": 10,
+   "col": "Virginia Tech",
+   "st": [
+    [
+     "68",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Pelikielto",
+   "x": 64,
+   "y": 76,
+   "bk": "Brian Branch"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Kerby Joseph",
+   "short": "Joseph",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 26,
+   "ht": "6'0",
+   "wt": 210,
+   "exp": 5,
+   "col": "Illinois",
+   "st": [
+    [
+     "21",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Andre Cisco"
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "Rock Ya-Sin",
+   "short": "Ya-Sin",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 30,
+   "ht": "5'11",
+   "wt": 195,
+   "exp": 8,
+   "col": "Temple",
+   "st": [
+    [
+     "39",
+     "Taklaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Ennis Rakestraw Jr."
+  },
+  {
+   "u": "st",
+   "n": 49,
+   "name": "Hogan Hatten",
+   "short": "Hatten",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 239,
+   "exp": 3,
+   "col": "Idaho",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 3,
+   "name": "Jack Fox",
+   "short": "Fox",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 218,
+   "exp": 7,
+   "col": "Rice",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 39,
+   "name": "Jake Bates",
+   "short": "Bates",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 27,
+   "ht": "5'10",
+   "wt": 205,
+   "exp": 3,
+   "col": "Arkansas",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 86,
+   "name": "DeAndre Carter",
+   "short": "Carter",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 33,
+   "ht": "5'8",
+   "wt": 188,
+   "exp": 9,
+   "col": "Sacramento State",
+   "st": [
+    [
+     "5",
+     "Vastaanottojaardit"
+    ],
+    [
+     "1",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 50,
+   "y": 14,
+   "bk": "Amon-Ra St. Brown"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 11,
+    "name": "Joshua Dobbs",
+    "short": "Dobbs",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 31,
+    "ht": "6'3",
+    "wt": 216,
+    "exp": 9,
+    "col": "Tennessee",
+    "st": [
+     [
+      "7",
+      "Syöttöjaardit"
+     ],
+     [
+      "-2",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 7 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 33,
+    "name": "Sione Vaki",
+    "short": "Vaki",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 25,
+    "ht": "5'11",
+    "wt": 216,
+    "exp": 3,
+    "col": "Utah",
+    "st": [
+     [
+      "267",
+      "Juoksujaardit"
+     ],
+     [
+      "14",
+      "Kiinniotot"
+     ],
+     [
+      "96",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "inj": "Epävarma",
+    "desc": "RB · 267 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 89,
+    "name": "Brock Wright",
+    "short": "Wright",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 254,
+    "exp": 6,
+    "col": "Notre Dame",
+    "st": [
+     [
+      "86",
+      "Vastaanottojaardit"
+     ],
+     [
+      "10",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "TE · 86 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 71,
+    "name": "Miles Frazier",
+    "short": "Frazier",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 325,
+    "exp": 2,
+    "col": "LSU",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 65,
+    "name": "Seth McLaughlin",
+    "short": "McLaughlin",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 304,
+    "exp": 1,
+    "col": "Ohio State",
+    "st": [],
+    "inj": "Pois",
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 76,
+    "name": "Blake Miller",
+    "short": "Miller",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 22,
+    "ht": "6'6",
+    "wt": 320,
+    "exp": 0,
+    "col": "Clemson",
+    "st": [],
+    "inj": "Pois",
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Tay Martin",
+    "short": "Martin",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 28,
+    "ht": "6'3",
+    "wt": 186,
+    "exp": 1,
+    "col": "Oklahoma State",
+    "st": [
+     [
+      "21",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 21 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 85,
+    "name": "Tom Kennedy",
+    "short": "Kennedy",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 30,
+    "ht": "5'10",
+    "wt": 195,
+    "exp": 4,
+    "col": "Bryant",
+    "st": [],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "WR"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 99,
+    "name": "Ahmed Hassanein",
+    "short": "Hassanein",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 275,
+    "exp": 1,
+    "col": "Boise State",
+    "st": [],
+    "desc": "DE"
+   },
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Mekhi Wingo",
+    "short": "Wingo",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 23,
+    "ht": "6'0",
+    "wt": 282,
+    "exp": 3,
+    "col": "LSU",
+    "st": [],
+    "desc": "DT"
+   },
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Levi Onwuzurike",
+    "short": "Onwuzurike",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 28,
+    "ht": "6'3",
+    "wt": 304,
+    "exp": 6,
+    "col": "Washington",
+    "st": [],
+    "desc": "DT"
+   },
+   {
+    "u": "def",
+    "n": 93,
+    "name": "Tyler Lacy",
+    "short": "Lacy",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 300,
+    "exp": 4,
+    "col": "Oklahoma State",
+    "st": [
+     [
+      "17",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "DE · 17 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 57,
+    "name": "Amen Ogbongbemiga",
+    "short": "Ogbongbemiga",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 28,
+    "ht": "6'0",
+    "wt": 231,
+    "exp": 6,
+    "col": "Oklahoma State",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 52,
+    "name": "Bobby Wagner",
+    "short": "Wagner",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 36,
+    "ht": "6'0",
+    "wt": 241,
+    "exp": 15,
+    "col": "Utah State",
+    "st": [],
+    "desc": "MLB"
+   },
+   {
+    "u": "def",
+    "n": 40,
+    "name": "K.J. Britt",
+    "short": "Britt",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 27,
+    "ht": "6'0",
+    "wt": 240,
+    "exp": 6,
+    "col": "Auburn",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 4,
+    "name": "D.J. Reed",
+    "short": "Reed",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 30,
+    "ht": "5'9",
+    "wt": 190,
+    "exp": 9,
+    "col": "Kansas State",
+    "st": [
+     [
+      "50",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "CB · 50 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Amon-Ra St. Brown",
+    1091
+   ],
+   [
+    "Jameson Williams",
+    839
+   ],
+   [
+    "Sam LaPorta",
+    572
+   ],
+   [
+    "Jahmyr Gibbs",
+    542
+   ],
+   [
+    "Isaac TeSlaa",
+    265
+   ]
+  ],
+  "rushing": [
+   [
+    "Jahmyr Gibbs",
+    1337
+   ],
+   [
+    "Sione Vaki",
+    267
+   ],
+   [
+    "Jared Goff",
+    59
+   ],
+   [
+    "Isiah Pacheco",
+    57
+   ],
+   [
+    "Jameson Williams",
+    20
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "412,3",
+   "jaardia / ottelu"
+  ],
+  [
+   "135,3",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "45",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "12",
+   "riistoa (9 INT, 3 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+79",
+   "pisteero kaudella (374 tehty, 295 päästetty)"
+  ],
+  [
+   "7–1",
+   "kotiotteluissa"
+  ],
+  [
+   "3–2",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "voittoa putkeen"
+  ],
+  [
+   "88,0 %",
+   "kenttämaaleista onnistunut (22/25)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

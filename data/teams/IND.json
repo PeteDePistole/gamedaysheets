@@ -1,0 +1,1271 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Indianapolis Colts",
+  "abbr": "IND",
+  "division": "American Football Conference",
+  "coach": "Shane Steichen",
+  "season": 2026,
+  "record": "4–9",
+  "ppg": "20,6",
+  "papg": "25,5",
+  "color": "#003b75",
+  "color2": "#ffffff"
+ },
+ "next": {
+  "week": 15,
+  "opp": "TEN",
+  "title": "Tennessee Titans (2–11)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "BAL",
+   "pf": 23,
+   "pa": 41,
+   "head": "Daniel Jones syötti: 19/31, 166 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 23–41 Baltimore Ravens.",
+    "Daniel Jones syötti: 19/31, 166 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 19 yritystä, 98 jaardia, 2 TD. Alec Pierce nappasi: 4 koppia, 61 jaardia.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@KC",
+   "pf": 30,
+   "pa": 33,
+   "ot": true,
+   "head": "Daniel Jones syötti: 22/31, 210 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Arrowhead Stadium): Indianapolis Colts 30–33 Kansas City Chiefs jatkoajalla.",
+    "Daniel Jones syötti: 22/31, 210 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 24 yritystä, 92 jaardia, 2 TD. Josh Downs nappasi: 7 koppia, 72 jaardia.",
+    "Ottelun jälkeen tilanne 0–2."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "HOU",
+   "pf": 19,
+   "pa": 17,
+   "head": "Daniel Jones syötti: 24/36, 235 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 19–17 Houston Texans.",
+    "Daniel Jones syötti: 24/36, 235 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 23 yritystä, 68 jaardia. Josh Downs nappasi: 5 koppia, 77 jaardia.",
+    "Ottelun jälkeen tilanne 1–2."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@WAS",
+   "pf": 30,
+   "pa": 13,
+   "head": "Daniel Jones syötti: 19/34, 143 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Tottenham Hotspur Stadium): Indianapolis Colts 30–13 Washington Commanders.",
+    "Daniel Jones syötti: 19/34, 143 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 20 yritystä, 95 jaardia, 2 TD. Laquon Treadwell nappasi: 5 koppia, 42 jaardia.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@PIT",
+   "pf": 22,
+   "pa": 34,
+   "head": "Daniel Jones syötti: 24/44, 267 jaardia",
+   "recap": [
+    "Vierasottelu (Acrisure Stadium): Indianapolis Colts 22–34 Pittsburgh Steelers.",
+    "Daniel Jones syötti: 24/44, 267 jaardia. Jonathan Taylor juoksi: 15 yritystä, 45 jaardia. Tyler Warren nappasi: 7 koppia, 83 jaardia.",
+    "Ottelun jälkeen tilanne 2–3."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "TEN",
+   "pf": 20,
+   "pa": 26,
+   "head": "Daniel Jones syötti: 22/42, 269 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 20–26 Tennessee Titans.",
+    "Daniel Jones syötti: 22/42, 269 jaardia, 1 TD, 2 sieppausta. Jonathan Taylor juoksi: 21 yritystä, 94 jaardia, 1 TD. Keenan Allen nappasi: 8 koppia, 82 jaardia.",
+    "Ottelun jälkeen tilanne 2–4."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@MIN",
+   "pf": 10,
+   "pa": 16,
+   "head": "Daniel Jones syötti: 13/22, 108 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (U.S. Bank Stadium): Indianapolis Colts 10–16 Minnesota Vikings.",
+    "Daniel Jones syötti: 13/22, 108 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 18 yritystä, 95 jaardia, 1 TD. Keenan Allen nappasi: 3 koppia, 31 jaardia.",
+    "Ottelun jälkeen tilanne 2–5."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@JAX",
+   "pf": 7,
+   "pa": 42,
+   "head": "Daniel Jones syötti: 19/28, 144 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (EverBank Stadium): Indianapolis Colts 7–42 Jacksonville Jaguars.",
+    "Daniel Jones syötti: 19/28, 144 jaardia, 1 TD, 2 sieppausta. DJ Giddens juoksi: 6 yritystä, 43 jaardia. Keenan Allen nappasi: 7 koppia, 67 jaardia.",
+    "Ottelun jälkeen tilanne 2–6."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "DAL",
+   "pf": 23,
+   "pa": 27,
+   "head": "Daniel Jones syötti: 20/34, 180 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 23–27 Dallas Cowboys.",
+    "Daniel Jones syötti: 20/34, 180 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 13 yritystä, 46 jaardia. Ashton Dulin nappasi: 1 koppia, 55 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–7."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "MIA",
+   "pf": 24,
+   "pa": 22,
+   "head": "Daniel Jones syötti: 11/22, 108 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 24–22 Miami Dolphins.",
+    "Daniel Jones syötti: 11/22, 108 jaardia, 1 TD, 2 sieppausta. Jonathan Taylor juoksi: 16 yritystä, 83 jaardia. Ashton Dulin nappasi: 1 koppia, 30 jaardia.",
+    "Ottelun jälkeen tilanne 3–7."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@HOU",
+   "pf": 3,
+   "pa": 26,
+   "head": "Daniel Jones syötti: 12/27, 144 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Reliant Stadium): Indianapolis Colts 3–26 Houston Texans.",
+    "Daniel Jones syötti: 12/27, 144 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 11 yritystä, 21 jaardia. Anthony Gould nappasi: 2 koppia, 48 jaardia.",
+    "Ottelun jälkeen tilanne 3–8."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "NYG",
+   "pf": 30,
+   "pa": 34,
+   "head": "Anthony Richardson Sr. syötti: 14/25, 198 jaardia, 1 sieppau",
+   "recap": [
+    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 30–34 New York Giants.",
+    "Anthony Richardson Sr. syötti: 14/25, 198 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 21 yritystä, 133 jaardia, 2 TD. Tyler Warren nappasi: 6 koppia, 63 jaardia.",
+    "Ottelun jälkeen tilanne 3–9."
+   ]
+  },
+  {
+   "wk": 13,
+   "bye": true
+  },
+  {
+   "wk": 14,
+   "opp": "@PHI",
+   "pf": 27,
+   "pa": 0,
+   "head": "Anthony Richardson Sr. syötti: 19/31, 210 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (Lincoln Financial Field): Indianapolis Colts 27–0 Philadelphia Eagles.",
+    "Anthony Richardson Sr. syötti: 19/31, 210 jaardia, 3 TD. Jonathan Taylor juoksi: 31 yritystä, 107 jaardia. Laquon Treadwell nappasi: 5 koppia, 56 jaardia.",
+    "Ottelun jälkeen tilanne 4–9."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@TEN",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Tennessee Titans (2–11)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "preview": [
+    "Indianapolis Colts (4–9) kohtaa vieraissa Tennessee Titans -joukkueen (2–11), Nissan Stadium.",
+    "Indianapolis Colts: 11. sijalla, American Football Conference. Tennessee Titans: 14. sijalla, American Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "CIN",
+   "label": "LA 26.12.",
+   "future": true,
+   "when": "La 26.12. · 16.30 ET = 23.30 Suomen aikaa · NFL Net"
+  },
+  {
+   "wk": 17,
+   "opp": "@CLE",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "JAX",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 5,
+   "name": "Anthony Richardson Sr.",
+   "short": "Richardson Sr.",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 244,
+   "exp": 4,
+   "col": "Florida",
+   "st": [
+    [
+     "416",
+     "Syöttöjaardit"
+    ],
+    [
+     "3",
+     "Syöttö-TD"
+    ],
+    [
+     "1",
+     "Sieppauksia"
+    ],
+    [
+     "120",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Riley Leonard"
+  },
+  {
+   "u": "off",
+   "n": 28,
+   "name": "Jonathan Taylor",
+   "short": "Taylor",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 27,
+   "ht": "5'10",
+   "wt": 226,
+   "exp": 7,
+   "col": "Wisconsin",
+   "st": [
+    [
+     "1 000",
+     "Juoksujaardit"
+    ],
+    [
+     "10",
+     "Juoksu-TD"
+    ],
+    [
+     "39",
+     "Kiinniotot"
+    ],
+    [
+     "320",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Seth McGowan"
+  },
+  {
+   "u": "off",
+   "n": 84,
+   "name": "Tyler Warren",
+   "short": "Warren",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 24,
+   "ht": "6'6",
+   "wt": 256,
+   "exp": 2,
+   "col": "Penn State",
+   "st": [
+    [
+     "395",
+     "Vastaanottojaardit"
+    ],
+    [
+     "50",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Will Mallory"
+  },
+  {
+   "u": "off",
+   "n": 79,
+   "name": "Bernhard Raimann",
+   "short": "Raimann",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 29,
+   "ht": "6'6",
+   "wt": 303,
+   "exp": 5,
+   "col": "Central Michigan",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Luke Tenuta"
+  },
+  {
+   "u": "off",
+   "n": 62,
+   "name": "Jalen Farmer",
+   "short": "Farmer",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 22,
+   "ht": "6'4",
+   "wt": 312,
+   "exp": 0,
+   "col": "Kentucky",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Dalton Tucker"
+  },
+  {
+   "u": "off",
+   "n": 60,
+   "name": "Tanor Bortolini",
+   "short": "Bortolini",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 303,
+   "exp": 3,
+   "col": "Wisconsin",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Sedrick Van Pran-Granger"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "Matt Goncalves",
+   "short": "Goncalves",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 25,
+   "ht": "6'6",
+   "wt": 317,
+   "exp": 3,
+   "col": "Pittsburgh",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Dalton Tucker"
+  },
+  {
+   "u": "off",
+   "n": 75,
+   "name": "Jalen Travis",
+   "short": "Travis",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 24,
+   "ht": "6'8",
+   "wt": 339,
+   "exp": 2,
+   "col": "Iowa State",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Luke Tenuta"
+  },
+  {
+   "u": "off",
+   "n": 13,
+   "name": "Laquon Treadwell",
+   "short": "Treadwell",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 31,
+   "ht": "6'2",
+   "wt": 215,
+   "exp": 10,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "307",
+     "Vastaanottojaardit"
+    ],
+    [
+     "25",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Ashton Dulin"
+  },
+  {
+   "u": "off",
+   "n": 6,
+   "name": "Anthony Gould",
+   "short": "Gould",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 25,
+   "ht": "5'8",
+   "wt": 174,
+   "exp": 3,
+   "col": "Oregon State",
+   "st": [
+    [
+     "177",
+     "Vastaanottojaardit"
+    ],
+    [
+     "9",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Quez Watkins"
+  },
+  {
+   "u": "off",
+   "n": 80,
+   "name": "Deion Burks",
+   "short": "Burks",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 23,
+   "ht": "5'9",
+   "wt": 180,
+   "exp": 0,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "90",
+     "Vastaanottojaardit"
+    ],
+    [
+     "8",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Alec Pierce"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Arden Key",
+   "short": "Key",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 30,
+   "ht": "6'5",
+   "wt": 240,
+   "exp": 9,
+   "col": "LSU",
+   "st": [
+    [
+     "15",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 26,
+   "y": 40,
+   "bk": "Jaylahn Tuimoloau"
+  },
+  {
+   "u": "def",
+   "n": 90,
+   "name": "Grover Stewart",
+   "short": "Stewart",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 33,
+   "ht": "6'4",
+   "wt": 314,
+   "exp": 10,
+   "col": "Albany State",
+   "st": [
+    [
+     "46",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Tim Smith"
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Adetomiwa Adebawore",
+   "short": "Adebawore",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 282,
+   "exp": 4,
+   "col": "Northwestern",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ],
+    [
+     "7,0",
+     "Säkit"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Jerry Tillery"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Laiatu Latu",
+   "short": "Latu",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 265,
+   "exp": 3,
+   "col": "UCLA",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ],
+    [
+     "5,0",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Carl Lawson"
+  },
+  {
+   "u": "def",
+   "n": 58,
+   "name": "Austin Ajiake",
+   "short": "Ajiake",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 223,
+   "exp": 2,
+   "col": "UNLV",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "Tahj Chambers"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "CJ Allen",
+   "short": "Allen",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 21,
+   "ht": "6'0",
+   "wt": 230,
+   "exp": 0,
+   "col": "Georgia",
+   "st": [
+    [
+     "62",
+     "Taklaukset"
+    ],
+    [
+     "3,5",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Jaylon Carlies"
+  },
+  {
+   "u": "def",
+   "n": 50,
+   "name": "Bryce Boettcher",
+   "short": "Boettcher",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 230,
+   "exp": 0,
+   "col": "Oregon",
+   "st": [
+    [
+     "70",
+     "Taklaukset"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "West Weeks"
+  },
+  {
+   "u": "def",
+   "n": 29,
+   "name": "Cam Taylor-Britt",
+   "short": "Taylor-Britt",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 27,
+   "ht": "5'11",
+   "wt": 200,
+   "exp": 5,
+   "col": "Nebraska",
+   "st": [
+    [
+     "18",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "Sauce Gardner"
+  },
+  {
+   "u": "def",
+   "n": 25,
+   "name": "A.J. Haulcy",
+   "short": "Haulcy",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 22,
+   "ht": "5'11",
+   "wt": 215,
+   "exp": 0,
+   "col": "LSU",
+   "st": [
+    [
+     "60",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "Hunter Wohler"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Cam Bynum",
+   "short": "Bynum",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 200,
+   "exp": 6,
+   "col": "California",
+   "st": [
+    [
+     "45",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Jonathan Owens"
+  },
+  {
+   "u": "def",
+   "n": 7,
+   "name": "Charvarius Ward",
+   "short": "Ward",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 30,
+   "ht": "6'1",
+   "wt": 196,
+   "exp": 9,
+   "col": "Middle Tennessee",
+   "st": [
+    [
+     "35",
+     "Taklaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Johnathan Edwards"
+  },
+  {
+   "u": "st",
+   "n": 46,
+   "name": "Luke Rhodes",
+   "short": "Rhodes",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 34,
+   "ht": "6'2",
+   "wt": 238,
+   "exp": 10,
+   "col": "William & Mary",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 8,
+   "name": "Rigoberto Sanchez",
+   "short": "Sanchez",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 32,
+   "ht": "6'0",
+   "wt": 195,
+   "exp": 10,
+   "col": "Hawai'i",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 3,
+   "name": "Spencer Shrader",
+   "short": "Shrader",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 201,
+   "exp": 3,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 6,
+   "name": "Anthony Gould",
+   "short": "Gould",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 25,
+   "ht": "5'8",
+   "wt": 174,
+   "exp": 3,
+   "col": "Oregon State",
+   "st": [
+    [
+     "177",
+     "Vastaanottojaardit"
+    ],
+    [
+     "9",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Ashton Dulin"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 15,
+    "name": "Riley Leonard",
+    "short": "Leonard",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 213,
+    "exp": 2,
+    "col": "Notre Dame",
+    "st": [],
+    "desc": "QB"
+   },
+   {
+    "u": "off",
+    "n": 20,
+    "name": "Seth McGowan",
+    "short": "McGowan",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 223,
+    "exp": 0,
+    "col": "Kentucky",
+    "st": [
+     [
+      "292",
+      "Juoksujaardit"
+     ],
+     [
+      "2",
+      "Juoksu-TD"
+     ],
+     [
+      "6",
+      "Kiinniotot"
+     ],
+     [
+      "10",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "RB · 292 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Will Mallory",
+    "short": "Mallory",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 239,
+    "exp": 4,
+    "col": "Miami",
+    "st": [
+     [
+      "20",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "TE · 20 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 67,
+    "name": "Luke Tenuta",
+    "short": "Tenuta",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 27,
+    "ht": "6'8",
+    "wt": 314,
+    "exp": 4,
+    "col": "Virginia Tech",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 68,
+    "name": "Dalton Tucker",
+    "short": "Tucker",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 26,
+    "ht": "6'6",
+    "wt": 307,
+    "exp": 3,
+    "col": "Marshall",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 63,
+    "name": "Sedrick Van Pran-Granger",
+    "short": "Van Pran-Granger",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 315,
+    "exp": 3,
+    "col": "Georgia",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 16,
+    "name": "Ashton Dulin",
+    "short": "Dulin",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 29,
+    "ht": "6'2",
+    "wt": 215,
+    "exp": 8,
+    "col": "Malone",
+    "st": [
+     [
+      "153",
+      "Vastaanottojaardit"
+     ],
+     [
+      "8",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "inj": "Epävarma",
+    "desc": "WR · 153 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 9,
+    "name": "Quez Watkins",
+    "short": "Watkins",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 28,
+    "ht": "6'0",
+    "wt": 193,
+    "exp": 5,
+    "col": "Southern Miss",
+    "st": [
+     [
+      "67",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 67 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 91,
+    "name": "Jaylahn Tuimoloau",
+    "short": "Tuimoloau",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 264,
+    "exp": 2,
+    "col": "Ohio State",
+    "st": [
+     [
+      "26",
+      "Taklaukset"
+     ],
+     [
+      "2,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 26 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 93,
+    "name": "Tim Smith",
+    "short": "Smith",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 306,
+    "exp": 1,
+    "col": "Alabama",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DT · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Jerry Tillery",
+    "short": "Tillery",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 30,
+    "ht": "6'6",
+    "wt": 295,
+    "exp": 8,
+    "col": "Notre Dame",
+    "st": [
+     [
+      "18",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 18 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 96,
+    "name": "Carl Lawson",
+    "short": "Lawson",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 31,
+    "ht": "6'2",
+    "wt": 260,
+    "exp": 9,
+    "col": "Auburn",
+    "st": [],
+    "desc": "DE"
+   },
+   {
+    "u": "def",
+    "n": 44,
+    "name": "Tahj Chambers",
+    "short": "Chambers",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 26,
+    "ht": "6'2",
+    "wt": 230,
+    "exp": 0,
+    "col": "Ole Miss",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 57,
+    "name": "Jaylon Carlies",
+    "short": "Carlies",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 227,
+    "exp": 3,
+    "col": "Missouri",
+    "st": [
+     [
+      "19",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "MLB · 19 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 47,
+    "name": "West Weeks",
+    "short": "Weeks",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 230,
+    "exp": 0,
+    "col": "LSU",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 1,
+    "name": "Sauce Gardner",
+    "short": "Gardner",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 190,
+    "exp": 5,
+    "col": "Cincinnati",
+    "st": [
+     [
+      "35",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "CB · 35 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Tyler Warren",
+    395
+   ],
+   [
+    "Jonathan Taylor",
+    320
+   ],
+   [
+    "Laquon Treadwell",
+    307
+   ],
+   [
+    "Anthony Gould",
+    177
+   ],
+   [
+    "Ashton Dulin",
+    153
+   ]
+  ],
+  "rushing": [
+   [
+    "Jonathan Taylor",
+    1000
+   ],
+   [
+    "Seth McGowan",
+    292
+   ],
+   [
+    "Anthony Richardson Sr.",
+    120
+   ],
+   [
+    "DJ Giddens",
+    53
+   ],
+   [
+    "Ashton Dulin",
+    25
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "308,8",
+   "jaardia / ottelu"
+  ],
+  [
+   "125,0",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "31",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "11",
+   "riistoa (5 INT, 6 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-63",
+   "pisteero kaudella (268 tehty, 331 päästetty)"
+  ],
+  [
+   "2–4",
+   "kotiotteluissa"
+  ],
+  [
+   "2–5",
+   "vierasotteluissa"
+  ],
+  [
+   "82,9 %",
+   "kenttämaaleista onnistunut (29/35)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

@@ -1,0 +1,1304 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Dallas Cowboys",
+  "abbr": "DAL",
+  "division": "NFC East",
+  "coach": "Brian Schottenheimer",
+  "season": 2026,
+  "record": "5–8",
+  "ppg": "29,6",
+  "papg": "29,8",
+  "color": "#002a5c",
+  "color2": "#b0b7bc"
+ },
+ "next": {
+  "week": 15,
+  "opp": "LAR",
+  "title": "Los Angeles Rams (7–6)",
+  "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@NYG",
+   "pf": 20,
+   "pa": 28,
+   "head": "Dak Prescott syötti: 22/34, 175 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (MetLife Stadium): Dallas Cowboys 20–28 New York Giants.",
+    "Dak Prescott syötti: 22/34, 175 jaardia, 2 TD, 1 sieppausta. Javonte Williams juoksi: 12 yritystä, 41 jaardia, 1 TD. CeeDee Lamb nappasi: 5 koppia, 44 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "WAS",
+   "pf": 37,
+   "pa": 20,
+   "head": "Dak Prescott syötti: 26/31, 279 jaardia, 4 TD",
+   "recap": [
+    "Kotiottelu (AT&T Stadium): Dallas Cowboys 37–20 Washington Commanders.",
+    "Dak Prescott syötti: 26/31, 279 jaardia, 4 TD. Javonte Williams juoksi: 12 yritystä, 30 jaardia. CeeDee Lamb nappasi: 8 koppia, 153 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "BAL",
+   "pf": 31,
+   "pa": 34,
+   "head": "Dak Prescott syötti: 25/40, 276 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Maracanã Stadium): Dallas Cowboys 31–34 Baltimore Ravens.",
+    "Dak Prescott syötti: 25/40, 276 jaardia, 1 TD. Javonte Williams juoksi: 19 yritystä, 98 jaardia, 1 TD. CeeDee Lamb nappasi: 7 koppia, 112 jaardia.",
+    "Ottelun jälkeen tilanne 1–2."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@HOU",
+   "pf": 34,
+   "pa": 30,
+   "head": "Dak Prescott syötti: 32/45, 335 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Reliant Stadium): Dallas Cowboys 34–30 Houston Texans.",
+    "Dak Prescott syötti: 32/45, 335 jaardia, 1 TD. Javonte Williams juoksi: 19 yritystä, 62 jaardia, 3 TD. CeeDee Lamb nappasi: 17 koppia, 189 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "TB",
+   "pf": 16,
+   "pa": 24,
+   "head": "Dak Prescott syötti: 24/42, 316 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (AT&T Stadium): Dallas Cowboys 16–24 Tampa Bay Buccaneers.",
+    "Dak Prescott syötti: 24/42, 316 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 12 yritystä, 45 jaardia, 1 TD. George Pickens nappasi: 9 koppia, 130 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–3."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@GB",
+   "pf": 13,
+   "pa": 23,
+   "head": "Dak Prescott syötti: 34/54, 258 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Lambeau Field): Dallas Cowboys 13–23 Green Bay Packers.",
+    "Dak Prescott syötti: 34/54, 258 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 11 yritystä, 41 jaardia, 1 TD. George Pickens nappasi: 6 koppia, 73 jaardia.",
+    "Ottelun jälkeen tilanne 2–4."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@PHI",
+   "pf": 38,
+   "pa": 21,
+   "head": "Dak Prescott syötti: 15/27, 212 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (Lincoln Financial Field): Dallas Cowboys 38–21 Philadelphia Eagles.",
+    "Dak Prescott syötti: 15/27, 212 jaardia, 3 TD. Javonte Williams juoksi: 25 yritystä, 155 jaardia, 1 TD. CeeDee Lamb nappasi: 5 koppia, 74 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 3–4."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "ARI",
+   "pf": 30,
+   "pa": 33,
+   "ot": true,
+   "head": "Dak Prescott syötti: 19/29, 195 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (AT&T Stadium): Dallas Cowboys 30–33 Arizona Cardinals jatkoajalla.",
+    "Dak Prescott syötti: 19/29, 195 jaardia, 1 TD. Javonte Williams juoksi: 24 yritystä, 56 jaardia. CeeDee Lamb nappasi: 7 koppia, 58 jaardia.",
+    "Ottelun jälkeen tilanne 3–5."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@IND",
+   "pf": 27,
+   "pa": 23,
+   "head": "Dak Prescott syötti: 21/34, 335 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Lucas Oil Stadium): Dallas Cowboys 27–23 Indianapolis Colts.",
+    "Dak Prescott syötti: 21/34, 335 jaardia, 2 TD. Javonte Williams juoksi: 20 yritystä, 101 jaardia, 1 TD. CeeDee Lamb nappasi: 10 koppia, 195 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–5."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "SF",
+   "pf": 40,
+   "pa": 46,
+   "head": "Dak Prescott syötti: 30/51, 343 jaardia, 5 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (AT&T Stadium): Dallas Cowboys 40–46 San Francisco 49ers.",
+    "Dak Prescott syötti: 30/51, 343 jaardia, 5 TD, 1 sieppausta. Javonte Williams juoksi: 16 yritystä, 63 jaardia. George Pickens nappasi: 11 koppia, 145 jaardia, 3 TD.",
+    "Ottelun jälkeen tilanne 4–6."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "TEN",
+   "pf": 51,
+   "pa": 30,
+   "head": "Dak Prescott syötti: 28/33, 325 jaardia, 4 TD",
+   "recap": [
+    "Kotiottelu (AT&T Stadium): Dallas Cowboys 51–30 Tennessee Titans.",
+    "Dak Prescott syötti: 28/33, 325 jaardia, 4 TD. Javonte Williams juoksi: 18 yritystä, 67 jaardia, 1 TD. CeeDee Lamb nappasi: 11 koppia, 132 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–6."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "PHI",
+   "pf": 38,
+   "pa": 39,
+   "head": "Dak Prescott syötti: 19/28, 291 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (AT&T Stadium): Dallas Cowboys 38–39 Philadelphia Eagles.",
+    "Dak Prescott syötti: 19/28, 291 jaardia, 2 TD, 1 sieppausta. Javonte Williams juoksi: 29 yritystä, 101 jaardia, 2 TD. CeeDee Lamb nappasi: 7 koppia, 134 jaardia.",
+    "Ottelun jälkeen tilanne 5–7."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@SEA",
+   "pf": 10,
+   "pa": 36,
+   "head": "Dak Prescott syötti: 16/24, 193 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Lumen Field): Dallas Cowboys 10–36 Seattle Seahawks.",
+    "Dak Prescott syötti: 16/24, 193 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 14 yritystä, 32 jaardia. CeeDee Lamb nappasi: 5 koppia, 99 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–8."
+   ]
+  },
+  {
+   "wk": 14,
+   "bye": true
+  },
+  {
+   "wk": 15,
+   "opp": "@LAR",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Los Angeles Rams (7–6)",
+   "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+   "preview": [
+    "Dallas Cowboys (5–8) kohtaa vieraissa Los Angeles Rams -joukkueen (7–6), SoFi Stadium.",
+    "Dallas Cowboys: 3. sijalla, NFC East. Los Angeles Rams: 3. sijalla, NFC West.",
+    "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "JAX",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC"
+  },
+  {
+   "wk": 17,
+   "opp": "NYG",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "@WAS",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 4,
+   "name": "Dak Prescott",
+   "short": "Prescott",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 33,
+   "ht": "6'2",
+   "wt": 230,
+   "exp": 11,
+   "col": "Mississippi State",
+   "st": [
+    [
+     "3 533",
+     "Syöttöjaardit"
+    ],
+    [
+     "28",
+     "Syöttö-TD"
+    ],
+    [
+     "9",
+     "Sieppauksia"
+    ],
+    [
+     "158",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Sam Howell"
+  },
+  {
+   "u": "off",
+   "n": 33,
+   "name": "Javonte Williams",
+   "short": "Williams",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 26,
+   "ht": "5'10",
+   "wt": 222,
+   "exp": 6,
+   "col": "North Carolina",
+   "st": [
+    [
+     "892",
+     "Juoksujaardit"
+    ],
+    [
+     "12",
+     "Juoksu-TD"
+    ],
+    [
+     "34",
+     "Kiinniotot"
+    ],
+    [
+     "191",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 62,
+   "y": 71,
+   "bk": "Tyler Goodson"
+  },
+  {
+   "u": "off",
+   "n": 87,
+   "name": "Jake Ferguson",
+   "short": "Ferguson",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 250,
+   "exp": 5,
+   "col": "Wisconsin",
+   "st": [
+    [
+     "136",
+     "Vastaanottojaardit"
+    ],
+    [
+     "19",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 80,
+   "y": 48,
+   "bk": "Brevyn Spann-Ford"
+  },
+  {
+   "u": "off",
+   "n": 60,
+   "name": "Tyler Guyton",
+   "short": "Guyton",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 25,
+   "ht": "6'7",
+   "wt": 325,
+   "exp": 3,
+   "col": "Oklahoma",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Drew Shelton"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Tyler Smith",
+   "short": "Smith",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 328,
+   "exp": 5,
+   "col": "Tulsa",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Elijah Klein"
+  },
+  {
+   "u": "off",
+   "n": 56,
+   "name": "Cooper Beebe",
+   "short": "Beebe",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 320,
+   "exp": 3,
+   "col": "Kansas State",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Nick Leverett"
+  },
+  {
+   "u": "off",
+   "n": 52,
+   "name": "Tyler Booker",
+   "short": "Booker",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 22,
+   "ht": "6'5",
+   "wt": 330,
+   "exp": 2,
+   "col": "Alabama",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Drew Shelton"
+  },
+  {
+   "u": "off",
+   "n": 78,
+   "name": "Terence Steele",
+   "short": "Steele",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 29,
+   "ht": "6'6",
+   "wt": 320,
+   "exp": 7,
+   "col": "Texas Tech",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Broderick Jones"
+  },
+  {
+   "u": "off",
+   "n": 88,
+   "name": "CeeDee Lamb",
+   "short": "Lamb",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 198,
+   "exp": 7,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "1 341",
+     "Vastaanottojaardit"
+    ],
+    [
+     "100",
+     "Kiinniotot"
+    ],
+    [
+     "10",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 7,
+   "y": 46,
+   "bk": "KaVontae Turpin"
+  },
+  {
+   "u": "off",
+   "n": 3,
+   "name": "George Pickens",
+   "short": "Pickens",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 200,
+   "exp": 5,
+   "col": "Georgia",
+   "st": [
+    [
+     "870",
+     "Vastaanottojaardit"
+    ],
+    [
+     "65",
+     "Kiinniotot"
+    ],
+    [
+     "6",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Jonathan Mingo"
+  },
+  {
+   "u": "off",
+   "n": 19,
+   "name": "Ryan Flournoy",
+   "short": "Flournoy",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 205,
+   "exp": 3,
+   "col": "Southeast Missouri State",
+   "st": [
+    [
+     "510",
+     "Vastaanottojaardit"
+    ],
+    [
+     "43",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Camden Brown"
+  },
+  {
+   "u": "def",
+   "n": 92,
+   "name": "Quinnen Williams",
+   "short": "Williams",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 303,
+   "exp": 8,
+   "col": "Alabama",
+   "st": [
+    [
+     "64",
+     "Taklaukset"
+    ],
+    [
+     "9,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "LT Overton"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Otito Ogbonnia",
+   "short": "Ogbonnia",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 320,
+   "exp": 5,
+   "col": "UCLA",
+   "st": [
+    [
+     "34",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 50,
+   "y": 40,
+   "bk": "Jonathan Bullard"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Kenny Clark",
+   "short": "Clark",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 31,
+   "ht": "6'3",
+   "wt": 314,
+   "exp": 11,
+   "col": "UCLA",
+   "st": [
+    [
+     "26",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Elijah Garcia"
+  },
+  {
+   "u": "def",
+   "n": 7,
+   "name": "Rashan Gary",
+   "short": "Gary",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 277,
+   "exp": 8,
+   "col": "Michigan",
+   "st": [
+    [
+     "36",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Malachi Lawrence"
+  },
+  {
+   "u": "def",
+   "n": 50,
+   "name": "Shemar James",
+   "short": "James",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 22,
+   "ht": "6'1",
+   "wt": 235,
+   "exp": 2,
+   "col": "Florida",
+   "st": [
+    [
+     "55",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "DeMarvion Overshown"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "Dee Winters",
+   "short": "Winters",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 227,
+   "exp": 4,
+   "col": "TCU",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Justin Barron"
+  },
+  {
+   "u": "def",
+   "n": 6,
+   "name": "Donovan Ezeiruaku",
+   "short": "Ezeiruaku",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 23,
+   "ht": "6'2",
+   "wt": 255,
+   "exp": 2,
+   "col": "Boston College",
+   "st": [
+    [
+     "40",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "James Houston"
+  },
+  {
+   "u": "def",
+   "n": 25,
+   "name": "Joey Porter Jr.",
+   "short": "Porter Jr.",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 194,
+   "exp": 4,
+   "col": "Penn State",
+   "st": [
+    [
+     "16",
+     "Taklaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Shavon Revel Jr."
+  },
+  {
+   "u": "def",
+   "n": 34,
+   "name": "Jalen Thompson",
+   "short": "Thompson",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 28,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 8,
+   "col": "Washington State",
+   "st": [
+    [
+     "26",
+     "Taklaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "P.J. Locke"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Malik Hooker",
+   "short": "Hooker",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 30,
+   "ht": "6'1",
+   "wt": 215,
+   "exp": 10,
+   "col": "Ohio State",
+   "st": [
+    [
+     "41",
+     "Taklaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Alijah Clark"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Cobie Durant",
+   "short": "Durant",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 28,
+   "ht": "5'11",
+   "wt": 181,
+   "exp": 5,
+   "col": "South Carolina State",
+   "st": [
+    [
+     "28",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Ameer Speed"
+  },
+  {
+   "u": "st",
+   "n": 44,
+   "name": "Trent Sieg",
+   "short": "Sieg",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 31,
+   "ht": "6'3",
+   "wt": 255,
+   "exp": 9,
+   "col": "Colorado State",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 5,
+   "name": "Bryan Anger",
+   "short": "Anger",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 38,
+   "ht": "6'3",
+   "wt": 214,
+   "exp": 15,
+   "col": "California",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 17,
+   "name": "Brandon Aubrey",
+   "short": "Aubrey",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 31,
+   "ht": "6'3",
+   "wt": 218,
+   "exp": 4,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 9,
+   "name": "KaVontae Turpin",
+   "short": "Turpin",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 30,
+   "ht": "5'7",
+   "wt": 158,
+   "exp": 5,
+   "col": "TCU",
+   "st": [
+    [
+     "80",
+     "Vastaanottojaardit"
+    ],
+    [
+     "70",
+     "Juoksujaardit"
+    ],
+    [
+     "6",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 50,
+   "y": 14,
+   "bk": "Jonathan Mingo"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 16,
+    "name": "Sam Howell",
+    "short": "Howell",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 26,
+    "ht": "6'1",
+    "wt": 225,
+    "exp": 5,
+    "col": "North Carolina",
+    "st": [
+     [
+      "20",
+      "Syöttöjaardit"
+     ]
+    ],
+    "desc": "QB · 20 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 32,
+    "name": "Tyler Goodson",
+    "short": "Goodson",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 26,
+    "ht": "5'9",
+    "wt": 197,
+    "exp": 4,
+    "col": "Iowa",
+    "st": [
+     [
+      "163",
+      "Juoksujaardit"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ],
+     [
+      "23",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "RB · 163 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 89,
+    "name": "Brevyn Spann-Ford",
+    "short": "Spann-Ford",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 26,
+    "ht": "6'6",
+    "wt": 265,
+    "exp": 3,
+    "col": "Minnesota",
+    "st": [
+     [
+      "201",
+      "Vastaanottojaardit"
+     ],
+     [
+      "21",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 201 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 67,
+    "name": "Drew Shelton",
+    "short": "Shelton",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 22,
+    "ht": "6'5",
+    "wt": 313,
+    "exp": 0,
+    "col": "Penn State",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 75,
+    "name": "Elijah Klein",
+    "short": "Klein",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 26,
+    "ht": "6'4",
+    "wt": 319,
+    "exp": 3,
+    "col": "UTEP",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 51,
+    "name": "Nick Leverett",
+    "short": "Leverett",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 29,
+    "ht": "6'3",
+    "wt": 310,
+    "exp": 5,
+    "col": "Rice",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 77,
+    "name": "Broderick Jones",
+    "short": "Jones",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 311,
+    "exp": 4,
+    "col": "Georgia",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 18,
+    "name": "Jonathan Mingo",
+    "short": "Mingo",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 225,
+    "exp": 4,
+    "col": "Ole Miss",
+    "st": [
+     [
+      "53",
+      "Vastaanottojaardit"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "WR · 53 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 99,
+    "name": "LT Overton",
+    "short": "Overton",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 22,
+    "ht": "6'5",
+    "wt": 274,
+    "exp": 0,
+    "col": "Alabama",
+    "st": [
+     [
+      "16",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "DE · 16 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Jonathan Bullard",
+    "short": "Bullard",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 33,
+    "ht": "6'3",
+    "wt": 290,
+    "exp": 11,
+    "col": "Florida",
+    "st": [
+     [
+      "1,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "NT · 1,5 säkit"
+   },
+   {
+    "u": "def",
+    "n": 93,
+    "name": "Elijah Garcia",
+    "short": "Garcia",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 302,
+    "exp": 3,
+    "col": "Rice",
+    "st": [
+     [
+      "23",
+      "Taklaukset"
+     ],
+     [
+      "3,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 23 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 57,
+    "name": "Malachi Lawrence",
+    "short": "Lawrence",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 253,
+    "exp": 0,
+    "col": "UCF",
+    "st": [
+     [
+      "16",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 16 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 0,
+    "name": "DeMarvion Overshown",
+    "short": "Overshown",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 230,
+    "exp": 4,
+    "col": "Texas",
+    "st": [
+     [
+      "41",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "ILB · 41 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 45,
+    "name": "Justin Barron",
+    "short": "Barron",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 235,
+    "exp": 1,
+    "col": "Syracuse",
+    "st": [
+     [
+      "18",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 18 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 41,
+    "name": "James Houston",
+    "short": "Houston",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 28,
+    "ht": "6'1",
+    "wt": 248,
+    "exp": 5,
+    "col": "Jackson State",
+    "st": [
+     [
+      "20",
+      "Taklaukset"
+     ],
+     [
+      "3,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 20 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 28,
+    "name": "Shavon Revel Jr.",
+    "short": "Revel Jr.",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 198,
+    "exp": 2,
+    "col": "East Carolina",
+    "st": [
+     [
+      "24",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 24 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "CeeDee Lamb",
+    1341
+   ],
+   [
+    "George Pickens",
+    870
+   ],
+   [
+    "Ryan Flournoy",
+    510
+   ],
+   [
+    "Brevyn Spann-Ford",
+    201
+   ],
+   [
+    "Javonte Williams",
+    191
+   ]
+  ],
+  "rushing": [
+   [
+    "Javonte Williams",
+    892
+   ],
+   [
+    "Tyler Goodson",
+    163
+   ],
+   [
+    "Dak Prescott",
+    158
+   ],
+   [
+    "KaVontae Turpin",
+    70
+   ],
+   [
+    "Jashaun Corbin",
+    53
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "381,8",
+   "jaardia / ottelu"
+  ],
+  [
+   "108,5",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "33",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "10",
+   "riistoa (5 INT, 5 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-2",
+   "pisteero kaudella (385 tehty, 387 päästetty)"
+  ],
+  [
+   "2–5",
+   "kotiotteluissa"
+  ],
+  [
+   "3–3",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "tappiota putkeen"
+  ],
+  [
+   "78,6 %",
+   "kenttämaaleista onnistunut (22/28)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

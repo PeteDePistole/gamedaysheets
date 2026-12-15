@@ -1,0 +1,1270 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Denver Broncos",
+  "abbr": "DEN",
+  "division": "AFC West",
+  "coach": "Sean Payton",
+  "season": 2026,
+  "record": "10–3",
+  "ppg": "23,5",
+  "papg": "20,7",
+  "color": "#0a2343",
+  "color2": "#fc4c02"
+ },
+ "next": {
+  "week": 15,
+  "opp": "LV",
+  "title": "Las Vegas Raiders (5–8)",
+  "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@KC",
+   "pf": 10,
+   "pa": 31,
+   "head": "Bo Nix syötti: 17/28, 131 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Arrowhead Stadium): Denver Broncos 10–31 Kansas City Chiefs.",
+    "Bo Nix syötti: 17/28, 131 jaardia, 1 TD, 1 sieppausta. J.K. Dobbins juoksi: 8 yritystä, 36 jaardia. Evan Engram nappasi: 4 koppia, 43 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "JAX",
+   "pf": 20,
+   "pa": 13,
+   "head": "Bo Nix syötti: 22/31, 288 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Empower Field at Mile High): Denver Broncos 20–13 Jacksonville Jaguars.",
+    "Bo Nix syötti: 22/31, 288 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 10 yritystä, 39 jaardia, 1 TD. Jaylen Waddle nappasi: 8 koppia, 138 jaardia.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "LAR",
+   "pf": 30,
+   "pa": 26,
+   "head": "Bo Nix syötti: 17/34, 186 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Empower Field at Mile High): Denver Broncos 30–26 Los Angeles Rams.",
+    "Bo Nix syötti: 17/34, 186 jaardia, 2 TD, 1 sieppausta. J.K. Dobbins juoksi: 17 yritystä, 49 jaardia. Courtland Sutton nappasi: 3 koppia, 46 jaardia.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@SF",
+   "pf": 14,
+   "pa": 24,
+   "head": "Bo Nix syötti: 25/42, 214 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Levi's Stadium): Denver Broncos 14–24 San Francisco 49ers.",
+    "Bo Nix syötti: 25/42, 214 jaardia, 1 TD. J.K. Dobbins juoksi: 11 yritystä, 40 jaardia. RJ Harvey nappasi: 10 koppia, 68 jaardia.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@LAC",
+   "pf": 23,
+   "pa": 17,
+   "head": "Bo Nix syötti: 16/27, 123 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): Denver Broncos 23–17 Los Angeles Chargers.",
+    "Bo Nix syötti: 16/27, 123 jaardia, 1 TD. J.K. Dobbins juoksi: 18 yritystä, 68 jaardia, 1 TD. Evan Engram nappasi: 4 koppia, 55 jaardia.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "SEA",
+   "pf": 17,
+   "pa": 14,
+   "ot": true,
+   "head": "Bo Nix syötti: 17/27, 107 jaardia",
+   "recap": [
+    "Kotiottelu (Empower Field at Mile High): Denver Broncos 17–14 Seattle Seahawks jatkoajalla.",
+    "Bo Nix syötti: 17/27, 107 jaardia. J.K. Dobbins juoksi: 17 yritystä, 41 jaardia, 1 TD. RJ Harvey nappasi: 3 koppia, 31 jaardia.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@ARI",
+   "pf": 30,
+   "pa": 16,
+   "head": "Bo Nix syötti: 15/29, 222 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (State Farm Stadium): Denver Broncos 30–16 Arizona Cardinals.",
+    "Bo Nix syötti: 15/29, 222 jaardia, 1 TD. Bo Nix juoksi: 7 yritystä, 73 jaardia, 1 TD. RJ Harvey nappasi: 2 koppia, 54 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–2."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "KC",
+   "pf": 28,
+   "pa": 24,
+   "head": "Bo Nix syötti: 20/32, 222 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Empower Field at Mile High): Denver Broncos 28–24 Kansas City Chiefs.",
+    "Bo Nix syötti: 20/32, 222 jaardia, 2 TD. Jonah Coleman juoksi: 11 yritystä, 41 jaardia, 1 TD. Jonah Coleman nappasi: 4 koppia, 63 jaardia.",
+    "Ottelun jälkeen tilanne 6–2."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@CAR",
+   "pf": 26,
+   "pa": 21,
+   "head": "Bo Nix syötti: 25/37, 237 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Bank of America Stadium): Denver Broncos 26–21 Carolina Panthers.",
+    "Bo Nix syötti: 25/37, 237 jaardia, 2 TD, 1 sieppausta. Jonah Coleman juoksi: 17 yritystä, 57 jaardia, 1 TD. Pat Bryant nappasi: 4 koppia, 56 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 7–2."
+   ]
+  },
+  {
+   "wk": 10,
+   "bye": true
+  },
+  {
+   "wk": 11,
+   "opp": "LV",
+   "pf": 38,
+   "pa": 24,
+   "head": "Bo Nix syötti: 19/35, 225 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Empower Field at Mile High): Denver Broncos 38–24 Las Vegas Raiders.",
+    "Bo Nix syötti: 19/35, 225 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 24 yritystä, 111 jaardia, 3 TD. Evan Engram nappasi: 6 koppia, 74 jaardia.",
+    "Ottelun jälkeen tilanne 8–2."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@PIT",
+   "pf": 5,
+   "pa": 27,
+   "head": "Bo Nix syötti: 22/40, 169 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Acrisure Stadium): Denver Broncos 5–27 Pittsburgh Steelers.",
+    "Bo Nix syötti: 22/40, 169 jaardia, 2 sieppausta. Cody Schrader juoksi: 7 yritystä, 27 jaardia. Jaylen Waddle nappasi: 5 koppia, 53 jaardia.",
+    "Ottelun jälkeen tilanne 8–3."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "MIA",
+   "pf": 41,
+   "pa": 10,
+   "head": "Bo Nix syötti: 23/27, 258 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Empower Field at Mile High): Denver Broncos 41–10 Miami Dolphins.",
+    "Bo Nix syötti: 23/27, 258 jaardia, 3 TD. Jonah Coleman juoksi: 18 yritystä, 90 jaardia, 1 TD. Pat Bryant nappasi: 8 koppia, 115 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 9–3."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@NYJ",
+   "pf": 24,
+   "pa": 22,
+   "head": "Bo Nix syötti: 24/37, 314 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (MetLife Stadium): Denver Broncos 24–22 New York Jets.",
+    "Bo Nix syötti: 24/37, 314 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 14 yritystä, 39 jaardia, 1 TD. Pat Bryant nappasi: 4 koppia, 79 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 10–3."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@LV",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Las Vegas Raiders (5–8)",
+   "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+   "preview": [
+    "Denver Broncos (10–3) kohtaa vieraissa Las Vegas Raiders -joukkueen (5–8), Allegiant Stadium.",
+    "Denver Broncos: 1. sijalla, AFC West. Las Vegas Raiders: 3. sijalla, AFC West.",
+    "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "BUF",
+   "label": "PE 25.12.",
+   "future": true,
+   "when": "Pe 25.12. · 16.30 ET = 23.30 Suomen aikaa · Netflix"
+  },
+  {
+   "wk": 17,
+   "opp": "@NE",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+  },
+  {
+   "wk": 18,
+   "opp": "LAC",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 10,
+   "name": "Bo Nix",
+   "short": "Nix",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 217,
+   "exp": 3,
+   "col": "Oregon",
+   "st": [
+    [
+     "2 696",
+     "Syöttöjaardit"
+    ],
+    [
+     "16",
+     "Syöttö-TD"
+    ],
+    [
+     "8",
+     "Sieppauksia"
+    ],
+    [
+     "135",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Jarrett Stidham"
+  },
+  {
+   "u": "off",
+   "n": 20,
+   "name": "Jonah Coleman",
+   "short": "Coleman",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 23,
+   "ht": "5'8",
+   "wt": 220,
+   "exp": 0,
+   "col": "Washington",
+   "st": [
+    [
+     "457",
+     "Juoksujaardit"
+    ],
+    [
+     "8",
+     "Juoksu-TD"
+    ],
+    [
+     "27",
+     "Kiinniotot"
+    ],
+    [
+     "195",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "RJ Harvey"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "Evan Engram",
+   "short": "Engram",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 32,
+   "ht": "6'3",
+   "wt": 240,
+   "exp": 10,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "270",
+     "Vastaanottojaardit"
+    ],
+    [
+     "24",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Adam Trautman"
+  },
+  {
+   "u": "off",
+   "n": 72,
+   "name": "Garett Bolles",
+   "short": "Bolles",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 34,
+   "ht": "6'5",
+   "wt": 300,
+   "exp": 10,
+   "col": "Utah",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Matt Peart"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "Ben Powers",
+   "short": "Powers",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 30,
+   "ht": "6'4",
+   "wt": 310,
+   "exp": 8,
+   "col": "Oklahoma",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Matt Peart"
+  },
+  {
+   "u": "off",
+   "n": 60,
+   "name": "Luke Wattenberg",
+   "short": "Wattenberg",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 300,
+   "exp": 5,
+   "col": "Washington",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Alex Forsyth"
+  },
+  {
+   "u": "off",
+   "n": 77,
+   "name": "Quinn Meinerz",
+   "short": "Meinerz",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 320,
+   "exp": 6,
+   "col": "Wisconsin Whitewater",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Matt Peart"
+  },
+  {
+   "u": "off",
+   "n": 69,
+   "name": "Mike McGlinchey",
+   "short": "McGlinchey",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 31,
+   "ht": "6'8",
+   "wt": 315,
+   "exp": 9,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Alex Palczewski"
+  },
+  {
+   "u": "off",
+   "n": 17,
+   "name": "Jaylen Waddle",
+   "short": "Waddle",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 28,
+   "ht": "5'10",
+   "wt": 185,
+   "exp": 6,
+   "col": "Alabama",
+   "st": [
+    [
+     "552",
+     "Vastaanottojaardit"
+    ],
+    [
+     "47",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Troy Franklin"
+  },
+  {
+   "u": "off",
+   "n": 13,
+   "name": "Pat Bryant",
+   "short": "Bryant",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 24,
+   "ht": "6'2",
+   "wt": 204,
+   "exp": 2,
+   "col": "Illinois",
+   "st": [
+    [
+     "457",
+     "Vastaanottojaardit"
+    ],
+    [
+     "32",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Marvin Mims Jr."
+  },
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Courtland Sutton",
+   "short": "Sutton",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 31,
+   "ht": "6'4",
+   "wt": 216,
+   "exp": 9,
+   "col": "SMU",
+   "st": [
+    [
+     "285",
+     "Vastaanottojaardit"
+    ],
+    [
+     "28",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 99,
+   "name": "Zach Allen",
+   "short": "Allen",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 285,
+   "exp": 8,
+   "col": "Boston College",
+   "st": [
+    [
+     "43",
+     "Taklaukset"
+    ],
+    [
+     "6,5",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Sai'vion Jones"
+  },
+  {
+   "u": "def",
+   "n": 93,
+   "name": "D.J. Jones",
+   "short": "Jones",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 31,
+   "ht": "6'0",
+   "wt": 305,
+   "exp": 10,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Jordan Jackson"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Tyler Onyedim",
+   "short": "Onyedim",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 292,
+   "exp": 0,
+   "col": "Texas A&M",
+   "st": [],
+   "x": 64,
+   "y": 40,
+   "bk": "Malcolm Roach"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Jonathon Cooper",
+   "short": "Cooper",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'4",
+   "wt": 257,
+   "exp": 6,
+   "col": "Ohio State",
+   "st": [
+    [
+     "23",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 20,
+   "y": 40,
+   "bk": "Dondrea Tillman"
+  },
+  {
+   "u": "def",
+   "n": 49,
+   "name": "Alex Singleton",
+   "short": "Singleton",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 33,
+   "ht": "6'2",
+   "wt": 240,
+   "exp": 8,
+   "col": "Montana State",
+   "st": [
+    [
+     "149",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Jordan Turner"
+  },
+  {
+   "u": "def",
+   "n": 40,
+   "name": "Justin Strnad",
+   "short": "Strnad",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 30,
+   "ht": "6'3",
+   "wt": 235,
+   "exp": 7,
+   "col": "Wake Forest",
+   "st": [
+    [
+     "61",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Levelle Bailey"
+  },
+  {
+   "u": "def",
+   "n": 15,
+   "name": "Nik Bonitto",
+   "short": "Bonitto",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 240,
+   "exp": 5,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "28",
+     "Taklaukset"
+    ],
+    [
+     "7,0",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Que Robinson"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Pat Surtain II",
+   "short": "Surtain II",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 202,
+   "exp": 6,
+   "col": "Alabama",
+   "st": [
+    [
+     "40",
+     "Taklaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Jahdae Barron"
+  },
+  {
+   "u": "def",
+   "n": 9,
+   "name": "Talanoa Hufanga",
+   "short": "Hufanga",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 26,
+   "ht": "6'0",
+   "wt": 200,
+   "exp": 6,
+   "col": "USC",
+   "st": [
+    [
+     "43",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Devon Key"
+  },
+  {
+   "u": "def",
+   "n": 22,
+   "name": "Brandon Jones",
+   "short": "Jones",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 191,
+   "exp": 7,
+   "col": "Texas",
+   "st": [
+    [
+     "74",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "JL Skinner"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Riley Moss",
+   "short": "Moss",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'0",
+   "wt": 193,
+   "exp": 4,
+   "col": "Iowa",
+   "st": [
+    [
+     "41",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Kris Abrams-Draine"
+  },
+  {
+   "u": "st",
+   "n": 48,
+   "name": "Mitchell Fraboni",
+   "short": "Fraboni",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 223,
+   "exp": 5,
+   "col": "Arizona State",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 16,
+   "name": "Jeremy Crawshaw",
+   "short": "Crawshaw",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 205,
+   "exp": 2,
+   "col": "Florida",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 3,
+   "name": "Wil Lutz",
+   "short": "Lutz",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 32,
+   "ht": "5'11",
+   "wt": 184,
+   "exp": 11,
+   "col": "Georgia State",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Marvin Mims Jr.",
+   "short": "Mims Jr.",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 24,
+   "ht": "5'11",
+   "wt": 182,
+   "exp": 4,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "169",
+     "Vastaanottojaardit"
+    ],
+    [
+     "26",
+     "Juoksujaardit"
+    ],
+    [
+     "14",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Kris Abrams-Draine"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 8,
+    "name": "Jarrett Stidham",
+    "short": "Stidham",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 30,
+    "ht": "6'3",
+    "wt": 215,
+    "exp": 7,
+    "col": "Auburn",
+    "st": [
+     [
+      "14",
+      "Syöttöjaardit"
+     ],
+     [
+      "-2",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 14 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 12,
+    "name": "RJ Harvey",
+    "short": "Harvey",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 25,
+    "ht": "5'8",
+    "wt": 205,
+    "exp": 2,
+    "col": "UCF",
+    "st": [
+     [
+      "119",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ],
+     [
+      "37",
+      "Kiinniotot"
+     ],
+     [
+      "332",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 119 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 82,
+    "name": "Adam Trautman",
+    "short": "Trautman",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 29,
+    "ht": "6'5",
+    "wt": 253,
+    "exp": 7,
+    "col": "Dayton",
+    "st": [
+     [
+      "102",
+      "Vastaanottojaardit"
+     ],
+     [
+      "12",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 102 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 79,
+    "name": "Matt Peart",
+    "short": "Peart",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 29,
+    "ht": "6'7",
+    "wt": 318,
+    "exp": 7,
+    "col": "UConn",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 54,
+    "name": "Alex Forsyth",
+    "short": "Forsyth",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 312,
+    "exp": 4,
+    "col": "Oregon",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 63,
+    "name": "Alex Palczewski",
+    "short": "Palczewski",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 27,
+    "ht": "6'6",
+    "wt": 314,
+    "exp": 4,
+    "col": "Illinois",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 11,
+    "name": "Troy Franklin",
+    "short": "Franklin",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 23,
+    "ht": "6'3",
+    "wt": 180,
+    "exp": 3,
+    "col": "Oregon",
+    "st": [
+     [
+      "152",
+      "Vastaanottojaardit"
+     ],
+     [
+      "12",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 152 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Sai'vion Jones",
+    "short": "Jones",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'5",
+    "wt": 289,
+    "exp": 2,
+    "col": "LSU",
+    "st": [
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "DE · 1,0 säkit"
+   },
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Jordan Jackson",
+    "short": "Jackson",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 28,
+    "ht": "6'4",
+    "wt": 294,
+    "exp": 3,
+    "col": "Air Force",
+    "st": [
+     [
+      "10",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "NT · 10 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Malcolm Roach",
+    "short": "Roach",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 28,
+    "ht": "6'3",
+    "wt": 290,
+    "exp": 7,
+    "col": "Texas",
+    "st": [
+     [
+      "33",
+      "Taklaukset"
+     ],
+     [
+      "5,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 33 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 92,
+    "name": "Dondrea Tillman",
+    "short": "Tillman",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 28,
+    "ht": "6'4",
+    "wt": 247,
+    "exp": 3,
+    "col": "IU Pennsylvania",
+    "st": [
+     [
+      "30",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 30 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 55,
+    "name": "Jordan Turner",
+    "short": "Turner",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 231,
+    "exp": 2,
+    "col": "Michigan State",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 56,
+    "name": "Levelle Bailey",
+    "short": "Bailey",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 26,
+    "ht": "6'2",
+    "wt": 225,
+    "exp": 2,
+    "col": "Fresno State",
+    "st": [],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "ILB"
+   },
+   {
+    "u": "def",
+    "n": 51,
+    "name": "Que Robinson",
+    "short": "Robinson",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 243,
+    "exp": 2,
+    "col": "Alabama",
+    "st": [
+     [
+      "36",
+      "Taklaukset"
+     ],
+     [
+      "3,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 36 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 23,
+    "name": "Jahdae Barron",
+    "short": "Barron",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "5'11",
+    "wt": 200,
+    "exp": 2,
+    "col": "Texas",
+    "st": [
+     [
+      "37",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 37 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Jaylen Waddle",
+    552
+   ],
+   [
+    "Pat Bryant",
+    457
+   ],
+   [
+    "RJ Harvey",
+    332
+   ],
+   [
+    "Courtland Sutton",
+    285
+   ],
+   [
+    "Evan Engram",
+    270
+   ]
+  ],
+  "rushing": [
+   [
+    "Jonah Coleman",
+    457
+   ],
+   [
+    "Bo Nix",
+    135
+   ],
+   [
+    "RJ Harvey",
+    119
+   ],
+   [
+    "Tyler Badie",
+    57
+   ],
+   [
+    "Jaylen Waddle",
+    35
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "302,5",
+   "jaardia / ottelu"
+  ],
+  [
+   "94,0",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "37",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "14",
+   "riistoa (9 INT, 5 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+37",
+   "pisteero kaudella (306 tehty, 269 päästetty)"
+  ],
+  [
+   "6–0",
+   "kotiotteluissa"
+  ],
+  [
+   "4–3",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "voittoa putkeen"
+  ],
+  [
+   "85,2 %",
+   "kenttämaaleista onnistunut (23/27)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

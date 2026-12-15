@@ -1,0 +1,1289 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Cleveland Browns",
+  "abbr": "CLE",
+  "division": "American Football Conference",
+  "coach": "Todd Monken",
+  "season": 2026,
+  "record": "8–5",
+  "ppg": "19,6",
+  "papg": "19,9",
+  "color": "#472a08",
+  "color2": "#ff3c00"
+ },
+ "next": {
+  "week": 15,
+  "opp": "NYG",
+  "title": "New York Giants (7–5–1)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@JAX",
+   "pf": 10,
+   "pa": 34,
+   "head": "Deshaun Watson syötti: 16/22, 205 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Vierasottelu (EverBank Stadium): Cleveland Browns 10–34 Jacksonville Jaguars.",
+    "Deshaun Watson syötti: 16/22, 205 jaardia, 1 TD, 1 sieppausta. Deshaun Watson juoksi: 6 yritystä, 38 jaardia. Denzel Boston nappasi: 2 koppia, 59 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@TB",
+   "pf": 23,
+   "pa": 19,
+   "head": "Deshaun Watson syötti: 24/30, 238 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Raymond James Stadium): Cleveland Browns 23–19 Tampa Bay Buccaneers.",
+    "Deshaun Watson syötti: 24/30, 238 jaardia, 2 TD. Deshaun Watson juoksi: 7 yritystä, 22 jaardia. Denzel Boston nappasi: 5 koppia, 95 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "CAR",
+   "pf": 21,
+   "pa": 18,
+   "head": "Deshaun Watson syötti: 16/30, 144 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Huntington Bank Field): Cleveland Browns 21–18 Carolina Panthers.",
+    "Deshaun Watson syötti: 16/30, 144 jaardia, 2 TD. Quinshon Judkins juoksi: 18 yritystä, 70 jaardia. Harold Fannin Jr. nappasi: 7 koppia, 51 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "PIT",
+   "pf": 27,
+   "pa": 24,
+   "head": "Deshaun Watson syötti: 24/33, 268 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–24 Pittsburgh Steelers.",
+    "Deshaun Watson syötti: 24/33, 268 jaardia, 1 TD, 1 sieppausta. Quinshon Judkins juoksi: 17 yritystä, 53 jaardia, 1 TD. Denzel Boston nappasi: 4 koppia, 89 jaardia.",
+    "Ottelun jälkeen tilanne 3–1."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@NYJ",
+   "pf": 12,
+   "pa": 17,
+   "head": "Deshaun Watson syötti: 15/33, 155 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (MetLife Stadium): Cleveland Browns 12–17 New York Jets.",
+    "Deshaun Watson syötti: 15/33, 155 jaardia, 1 TD. Quinshon Judkins juoksi: 14 yritystä, 44 jaardia. Isaiah Bond nappasi: 3 koppia, 74 jaardia.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "BAL",
+   "pf": 13,
+   "pa": 10,
+   "head": "Deshaun Watson syötti: 16/26, 164 jaardia",
+   "recap": [
+    "Kotiottelu (Huntington Bank Field): Cleveland Browns 13–10 Baltimore Ravens.",
+    "Deshaun Watson syötti: 16/26, 164 jaardia. Jaleel McLaughlin juoksi: 9 yritystä, 41 jaardia. Jerry Jeudy nappasi: 4 koppia, 69 jaardia.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@TEN",
+   "pf": 27,
+   "pa": 24,
+   "head": "Deshaun Watson syötti: 25/36, 308 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Nissan Stadium): Cleveland Browns 27–24 Tennessee Titans.",
+    "Deshaun Watson syötti: 25/36, 308 jaardia, 1 sieppausta. Quinshon Judkins juoksi: 17 yritystä, 96 jaardia, 2 TD. KC Concepcion nappasi: 8 koppia, 129 jaardia.",
+    "Ottelun jälkeen tilanne 5–2."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@PIT",
+   "pf": 6,
+   "pa": 27,
+   "head": "Deshaun Watson syötti: 27/39, 324 jaardia",
+   "recap": [
+    "Vierasottelu (Acrisure Stadium): Cleveland Browns 6–27 Pittsburgh Steelers.",
+    "Deshaun Watson syötti: 27/39, 324 jaardia. Quinshon Judkins juoksi: 11 yritystä, 25 jaardia. Harold Fannin Jr. nappasi: 10 koppia, 154 jaardia.",
+    "Ottelun jälkeen tilanne 5–3."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@NO",
+   "pf": 22,
+   "pa": 23,
+   "ot": true,
+   "head": "Shedeur Sanders syötti: 19/31, 297 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Caesars Superdome): Cleveland Browns 22–23 New Orleans Saints jatkoajalla.",
+    "Shedeur Sanders syötti: 19/31, 297 jaardia, 2 TD. Quinshon Judkins juoksi: 15 yritystä, 43 jaardia. Denzel Boston nappasi: 6 koppia, 98 jaardia.",
+    "Ottelun jälkeen tilanne 5–4."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "HOU",
+   "pf": 27,
+   "pa": 24,
+   "head": "Deshaun Watson syötti: 25/40, 312 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–24 Houston Texans.",
+    "Deshaun Watson syötti: 25/40, 312 jaardia, 1 sieppausta. Deshaun Watson juoksi: 8 yritystä, 49 jaardia, 1 TD. Harold Fannin Jr. nappasi: 7 koppia, 91 jaardia.",
+    "Ottelun jälkeen tilanne 6–4."
+   ]
+  },
+  {
+   "wk": 11,
+   "bye": true
+  },
+  {
+   "wk": 12,
+   "opp": "LV",
+   "pf": 13,
+   "pa": 16,
+   "head": "Deshaun Watson syötti: 24/37, 270 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Huntington Bank Field): Cleveland Browns 13–16 Las Vegas Raiders.",
+    "Deshaun Watson syötti: 24/37, 270 jaardia, 1 TD. Quinshon Judkins juoksi: 12 yritystä, 42 jaardia. Jerry Jeudy nappasi: 5 koppia, 70 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–5."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "CIN",
+   "pf": 27,
+   "pa": 10,
+   "head": "Shedeur Sanders syötti: 14/21, 209 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–10 Cincinnati Bengals.",
+    "Shedeur Sanders syötti: 14/21, 209 jaardia, 2 TD. Shedeur Sanders juoksi: 11 yritystä, 75 jaardia. KC Concepcion nappasi: 3 koppia, 84 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 7–5."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "ATL",
+   "pf": 27,
+   "pa": 13,
+   "head": "Shedeur Sanders syötti: 30/33, 235 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–13 Atlanta Falcons.",
+    "Shedeur Sanders syötti: 30/33, 235 jaardia, 1 TD. Raheim Sanders juoksi: 24 yritystä, 107 jaardia, 2 TD. KC Concepcion nappasi: 9 koppia, 79 jaardia.",
+    "Ottelun jälkeen tilanne 8–5."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@NYG",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa New York Giants (7–5–1)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "preview": [
+    "Cleveland Browns (8–5) kohtaa vieraissa New York Giants -joukkueen (7–5–1), MetLife Stadium.",
+    "Cleveland Browns: 6. sijalla, American Football Conference. New York Giants: 1. sijalla, NFC East.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@BAL",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 17,
+   "opp": "IND",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "@CIN",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 2,
+   "name": "Shedeur Sanders",
+   "short": "Sanders",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 24,
+   "ht": "6'2",
+   "wt": 212,
+   "exp": 2,
+   "col": "Colorado",
+   "st": [
+    [
+     "743",
+     "Syöttöjaardit"
+    ],
+    [
+     "5",
+     "Syöttö-TD"
+    ],
+    [
+     "126",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Dillon Gabriel"
+  },
+  {
+   "u": "off",
+   "n": 10,
+   "name": "Quinshon Judkins",
+   "short": "Judkins",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 221,
+   "exp": 2,
+   "col": "Ohio State",
+   "st": [
+    [
+     "522",
+     "Juoksujaardit"
+    ],
+    [
+     "4",
+     "Juoksu-TD"
+    ],
+    [
+     "29",
+     "Kiinniotot"
+    ],
+    [
+     "220",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 62,
+   "y": 71,
+   "bk": "Dylan Sampson"
+  },
+  {
+   "u": "off",
+   "n": 44,
+   "name": "Harold Fannin Jr.",
+   "short": "Fannin Jr.",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 22,
+   "ht": "6'4",
+   "wt": 241,
+   "exp": 2,
+   "col": "Bowling Green",
+   "st": [
+    [
+     "702",
+     "Vastaanottojaardit"
+    ],
+    [
+     "61",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Blake Whiteheart"
+  },
+  {
+   "u": "off",
+   "n": 55,
+   "name": "Spencer Fano",
+   "short": "Fano",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 22,
+   "ht": "6'6",
+   "wt": 315,
+   "exp": 0,
+   "col": "Utah",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Dawand Jones"
+  },
+  {
+   "u": "off",
+   "n": 77,
+   "name": "Zion Johnson",
+   "short": "Johnson",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 315,
+   "exp": 5,
+   "col": "Boston College",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Zak Zinter"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "Elgton Jenkins",
+   "short": "Jenkins",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 30,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 8,
+   "col": "Mississippi State",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Luke Wypler"
+  },
+  {
+   "u": "off",
+   "n": 58,
+   "name": "Austin Barber",
+   "short": "Barber",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 23,
+   "ht": "6'7",
+   "wt": 320,
+   "exp": 0,
+   "col": "Florida",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Zak Zinter"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "Tytus Howard",
+   "short": "Howard",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 30,
+   "ht": "6'5",
+   "wt": 320,
+   "exp": 8,
+   "col": "Alabama State",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Dawand Jones"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "KC Concepcion",
+   "short": "Concepcion",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 22,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 0,
+   "col": "Texas A&M",
+   "st": [
+    [
+     "683",
+     "Vastaanottojaardit"
+    ],
+    [
+     "57",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Tylan Wallace"
+  },
+  {
+   "u": "off",
+   "n": 12,
+   "name": "Denzel Boston",
+   "short": "Boston",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 215,
+   "exp": 0,
+   "col": "Washington",
+   "st": [
+    [
+     "554",
+     "Vastaanottojaardit"
+    ],
+    [
+     "36",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 93,
+   "y": 46,
+   "bk": "Malachi Corley"
+  },
+  {
+   "u": "off",
+   "n": 3,
+   "name": "Jerry Jeudy",
+   "short": "Jeudy",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 195,
+   "exp": 7,
+   "col": "Alabama",
+   "st": [
+    [
+     "379",
+     "Vastaanottojaardit"
+    ],
+    [
+     "31",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Isaiah Bond"
+  },
+  {
+   "u": "def",
+   "n": 57,
+   "name": "Isaiah McGuire",
+   "short": "McGuire",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 268,
+   "exp": 4,
+   "col": "Missouri",
+   "st": [
+    [
+     "33",
+     "Taklaukset"
+    ],
+    [
+     "5,0",
+     "Säkit"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Derek Barnett"
+  },
+  {
+   "u": "def",
+   "n": 94,
+   "name": "Mason Graham",
+   "short": "Graham",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 315,
+   "exp": 2,
+   "col": "Michigan",
+   "st": [
+    [
+     "33",
+     "Taklaukset"
+    ],
+    [
+     "4,5",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Adin Huntington"
+  },
+  {
+   "u": "def",
+   "n": 96,
+   "name": "Maliek Collins",
+   "short": "Collins",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 31,
+   "ht": "6'2",
+   "wt": 310,
+   "exp": 11,
+   "col": "Nebraska",
+   "st": [
+    [
+     "27",
+     "Taklaukset"
+    ],
+    [
+     "5,5",
+     "Säkit"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Mike Hall Jr."
+  },
+  {
+   "u": "def",
+   "n": 8,
+   "name": "Jared Verse",
+   "short": "Verse",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 260,
+   "exp": 3,
+   "col": "Florida State",
+   "st": [
+    [
+     "27",
+     "Taklaukset"
+    ],
+    [
+     "2,5",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Sam Williams"
+  },
+  {
+   "u": "def",
+   "n": 5,
+   "name": "Quincy Williams",
+   "short": "Williams",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 30,
+   "ht": "5'11",
+   "wt": 230,
+   "exp": 8,
+   "col": "Murray State",
+   "st": [
+    [
+     "89",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "Jeremiah Owusu-Koramoah"
+  },
+  {
+   "u": "def",
+   "n": 42,
+   "name": "Easton Mascarenas-Arnold",
+   "short": "Mascarenas-Arnold",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 24,
+   "ht": "5'11",
+   "wt": 227,
+   "exp": 2,
+   "col": "USC",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Carson Schwesinger"
+  },
+  {
+   "u": "def",
+   "n": 17,
+   "name": "Justin Jefferson",
+   "short": "Jefferson",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 223,
+   "exp": 0,
+   "col": "Alabama",
+   "st": [],
+   "x": 70,
+   "y": 58,
+   "bk": "Winston Reid"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Denzel Ward",
+   "short": "Ward",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 29,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 9,
+   "col": "Ohio State",
+   "st": [
+    [
+     "48",
+     "Taklaukset"
+    ],
+    [
+     "4",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "Toriano Pride Jr."
+  },
+  {
+   "u": "def",
+   "n": 9,
+   "name": "Grant Delpit",
+   "short": "Delpit",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 208,
+   "exp": 7,
+   "col": "LSU",
+   "st": [
+    [
+     "58",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "Emmanuel McNeil-Warren"
+  },
+  {
+   "u": "def",
+   "n": 33,
+   "name": "Ronnie Hickman",
+   "short": "Hickman",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 209,
+   "exp": 4,
+   "col": "Ohio State",
+   "st": [
+    [
+     "72",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Daniel Thomas"
+  },
+  {
+   "u": "def",
+   "n": 7,
+   "name": "Tyson Campbell",
+   "short": "Campbell",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 195,
+   "exp": 6,
+   "col": "Georgia",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Mekhi Blackmon"
+  },
+  {
+   "u": "st",
+   "n": 50,
+   "name": "Rex Sunahara",
+   "short": "Sunahara",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 30,
+   "ht": "6'6",
+   "wt": 242,
+   "exp": 3,
+   "col": "West Virginia",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 13,
+   "name": "Corey Bojorquez",
+   "short": "Bojorquez",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 30,
+   "ht": "6'0",
+   "wt": 217,
+   "exp": 9,
+   "col": "New Mexico",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 25,
+   "name": "Andre Szmyt",
+   "short": "Szmyt",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 200,
+   "exp": 2,
+   "col": "Syracuse",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 16,
+   "name": "Tylan Wallace",
+   "short": "Wallace",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 27,
+   "ht": "5'11",
+   "wt": 200,
+   "exp": 6,
+   "col": "Oklahoma State",
+   "st": [
+    [
+     "77",
+     "Vastaanottojaardit"
+    ],
+    [
+     "9",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "KC Concepcion"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 6,
+    "name": "Dillon Gabriel",
+    "short": "Gabriel",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 25,
+    "ht": "5'11",
+    "wt": 205,
+    "exp": 2,
+    "col": "Oregon",
+    "st": [],
+    "desc": "QB"
+   },
+   {
+    "u": "off",
+    "n": 22,
+    "name": "Dylan Sampson",
+    "short": "Sampson",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 22,
+    "ht": "5'8",
+    "wt": 200,
+    "exp": 2,
+    "col": "Tennessee",
+    "st": [
+     [
+      "160",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ],
+     [
+      "26",
+      "Kiinniotot"
+     ],
+     [
+      "234",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 160 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Blake Whiteheart",
+    "short": "Whiteheart",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 26,
+    "ht": "6'4",
+    "wt": 250,
+    "exp": 4,
+    "col": "Wake Forest",
+    "st": [
+     [
+      "48",
+      "Vastaanottojaardit"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 48 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 79,
+    "name": "Dawand Jones",
+    "short": "Jones",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 25,
+    "ht": "6'8",
+    "wt": 374,
+    "exp": 4,
+    "col": "Ohio State",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 70,
+    "name": "Zak Zinter",
+    "short": "Zinter",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 310,
+    "exp": 3,
+    "col": "Michigan",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 56,
+    "name": "Luke Wypler",
+    "short": "Wypler",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 303,
+    "exp": 4,
+    "col": "Ohio State",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 11,
+    "name": "Malachi Corley",
+    "short": "Corley",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "5'11",
+    "wt": 215,
+    "exp": 3,
+    "col": "Western Kentucky",
+    "st": [
+     [
+      "42",
+      "Vastaanottojaardit"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 42 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 0,
+    "name": "Isaiah Bond",
+    "short": "Bond",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 22,
+    "ht": "5'11",
+    "wt": 180,
+    "exp": 2,
+    "col": "Texas",
+    "st": [
+     [
+      "86",
+      "Vastaanottojaardit"
+     ],
+     [
+      "5",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 86 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Derek Barnett",
+    "short": "Barnett",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 30,
+    "ht": "6'3",
+    "wt": 260,
+    "exp": 10,
+    "col": "Tennessee",
+    "st": [
+     [
+      "7",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DE · 7 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 98,
+    "name": "Adin Huntington",
+    "short": "Huntington",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 281,
+    "exp": 2,
+    "col": "Tulane",
+    "st": [
+     [
+      "25",
+      "Taklaukset"
+     ],
+     [
+      "4,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 25 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 51,
+    "name": "Mike Hall Jr.",
+    "short": "Hall Jr.",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 23,
+    "ht": "6'3",
+    "wt": 300,
+    "exp": 3,
+    "col": "Ohio State",
+    "st": [
+     [
+      "10",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 10 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 54,
+    "name": "Sam Williams",
+    "short": "Williams",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 260,
+    "exp": 4,
+    "col": "Ole Miss",
+    "st": [
+     [
+      "26",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 26 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 6,
+    "name": "Jeremiah Owusu-Koramoah",
+    "short": "Owusu-Koramoah",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 27,
+    "ht": "6'2",
+    "wt": 221,
+    "exp": 6,
+    "col": "Notre Dame",
+    "st": [],
+    "inj": "Pois",
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 49,
+    "name": "Carson Schwesinger",
+    "short": "Schwesinger",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 23,
+    "ht": "6'3",
+    "wt": 242,
+    "exp": 2,
+    "col": "UCLA",
+    "st": [
+     [
+      "120",
+      "Taklaukset"
+     ],
+     [
+      "5,0",
+      "Säkit"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "MLB · 120 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 59,
+    "name": "Winston Reid",
+    "short": "Reid",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 27,
+    "ht": "6'0",
+    "wt": 225,
+    "exp": 3,
+    "col": "Weber State",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 35,
+    "name": "Toriano Pride Jr.",
+    "short": "Pride Jr.",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 22,
+    "ht": "5'10",
+    "wt": 185,
+    "exp": 0,
+    "col": "Missouri",
+    "st": [],
+    "desc": "CB"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Harold Fannin Jr.",
+    702
+   ],
+   [
+    "KC Concepcion",
+    683
+   ],
+   [
+    "Denzel Boston",
+    554
+   ],
+   [
+    "Jerry Jeudy",
+    379
+   ],
+   [
+    "Dylan Sampson",
+    234
+   ]
+  ],
+  "rushing": [
+   [
+    "Quinshon Judkins",
+    522
+   ],
+   [
+    "Deshaun Watson",
+    292
+   ],
+   [
+    "Raheim Sanders",
+    163
+   ],
+   [
+    "Dylan Sampson",
+    160
+   ],
+   [
+    "Shedeur Sanders",
+    126
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "348,3",
+   "jaardia / ottelu"
+  ],
+  [
+   "107,5",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "39",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "15",
+   "riistoa (8 INT, 7 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-4",
+   "pisteero kaudella (255 tehty, 259 päästetty)"
+  ],
+  [
+   "6–1",
+   "kotiotteluissa"
+  ],
+  [
+   "2–4",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "voittoa putkeen"
+  ],
+  [
+   "90,0 %",
+   "kenttämaaleista onnistunut (27/30)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

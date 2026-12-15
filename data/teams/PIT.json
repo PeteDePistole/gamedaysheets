@@ -1,0 +1,1303 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Pittsburgh Steelers",
+  "abbr": "PIT",
+  "division": "American Football Conference",
+  "coach": "Mike McCarthy",
+  "season": 2026,
+  "record": "8–5",
+  "ppg": "20,2",
+  "papg": "18,7",
+  "color": "#000000",
+  "color2": "#ffb612"
+ },
+ "next": {
+  "week": 15,
+  "opp": "BAL",
+  "title": "Baltimore Ravens (4–9)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "ATL",
+   "pf": 20,
+   "pa": 13,
+   "head": "Aaron Rodgers syötti: 24/40, 221 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 20–13 Atlanta Falcons.",
+    "Aaron Rodgers syötti: 24/40, 221 jaardia, 1 TD. Jaylen Warren juoksi: 10 yritystä, 46 jaardia. Michael Pittman Jr. nappasi: 3 koppia, 58 jaardia.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@NE",
+   "pf": 3,
+   "pa": 20,
+   "head": "Aaron Rodgers syötti: 23/39, 187 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Gillette Stadium): Pittsburgh Steelers 3–20 New England Patriots.",
+    "Aaron Rodgers syötti: 23/39, 187 jaardia, 1 sieppausta. Jaylen Warren juoksi: 11 yritystä, 43 jaardia. Germie Bernard nappasi: 4 koppia, 35 jaardia.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "CIN",
+   "pf": 30,
+   "pa": 27,
+   "head": "Aaron Rodgers syötti: 19/34, 292 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 30–27 Cincinnati Bengals.",
+    "Aaron Rodgers syötti: 19/34, 292 jaardia, 3 TD, 1 sieppausta. Jaylen Warren juoksi: 17 yritystä, 127 jaardia. Darnell Washington nappasi: 3 koppia, 67 jaardia.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@CLE",
+   "pf": 24,
+   "pa": 27,
+   "head": "Aaron Rodgers syötti: 22/40, 299 jaardia, 3 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Huntington Bank Field): Pittsburgh Steelers 24–27 Cleveland Browns.",
+    "Aaron Rodgers syötti: 22/40, 299 jaardia, 3 TD, 2 sieppausta. Jaylen Warren juoksi: 17 yritystä, 93 jaardia. DK Metcalf nappasi: 5 koppia, 115 jaardia.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "IND",
+   "pf": 34,
+   "pa": 22,
+   "head": "Aaron Rodgers syötti: 22/31, 235 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 34–22 Indianapolis Colts.",
+    "Aaron Rodgers syötti: 22/31, 235 jaardia, 3 TD. Jaylen Warren juoksi: 15 yritystä, 101 jaardia, 1 TD. Jaylen Warren nappasi: 6 koppia, 87 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@TB",
+   "pf": 26,
+   "pa": 19,
+   "ot": true,
+   "head": "Aaron Rodgers syötti: 33/49, 253 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Raymond James Stadium): Pittsburgh Steelers 26–19 Tampa Bay Buccaneers jatkoajalla.",
+    "Aaron Rodgers syötti: 33/49, 253 jaardia, 2 TD, 1 sieppausta. Jaylen Warren juoksi: 14 yritystä, 50 jaardia. DK Metcalf nappasi: 11 koppia, 93 jaardia.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@NO",
+   "pf": 16,
+   "pa": 10,
+   "head": "Aaron Rodgers syötti: 19/30, 212 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Stade de France): Pittsburgh Steelers 16–10 New Orleans Saints.",
+    "Aaron Rodgers syötti: 19/30, 212 jaardia, 1 TD. Jaylen Warren juoksi: 18 yritystä, 101 jaardia. DK Metcalf nappasi: 2 koppia, 56 jaardia.",
+    "Ottelun jälkeen tilanne 5–2."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "CLE",
+   "pf": 27,
+   "pa": 6,
+   "head": "Aaron Rodgers syötti: 13/25, 172 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 27–6 Cleveland Browns.",
+    "Aaron Rodgers syötti: 13/25, 172 jaardia, 1 sieppausta. Jaylen Warren juoksi: 17 yritystä, 143 jaardia, 1 TD. Darnell Washington nappasi: 3 koppia, 94 jaardia.",
+    "Ottelun jälkeen tilanne 6–2."
+   ]
+  },
+  {
+   "wk": 9,
+   "bye": true
+  },
+  {
+   "wk": 10,
+   "opp": "@CIN",
+   "pf": 18,
+   "pa": 38,
+   "head": "Aaron Rodgers syötti: 15/29, 143 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Paycor Stadium): Pittsburgh Steelers 18–38 Cincinnati Bengals.",
+    "Aaron Rodgers syötti: 15/29, 143 jaardia, 2 TD. Lew Nichols juoksi: 6 yritystä, 43 jaardia. DK Metcalf nappasi: 2 koppia, 54 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–3."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@PHI",
+   "pf": 16,
+   "pa": 19,
+   "head": "Aaron Rodgers syötti: 30/44, 227 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Lincoln Financial Field): Pittsburgh Steelers 16–19 Philadelphia Eagles.",
+    "Aaron Rodgers syötti: 30/44, 227 jaardia, 1 TD. Aaron Rodgers juoksi: 5 yritystä, 29 jaardia. Max Hurleman nappasi: 6 koppia, 61 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–4."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "DEN",
+   "pf": 27,
+   "pa": 5,
+   "head": "Mason Rudolph syötti: 9/15, 142 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 27–5 Denver Broncos.",
+    "Mason Rudolph syötti: 9/15, 142 jaardia, 1 TD. Rico Dowdle juoksi: 11 yritystä, 71 jaardia. Germie Bernard nappasi: 1 koppia, 58 jaardia.",
+    "Ottelun jälkeen tilanne 7–4."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "HOU",
+   "pf": 13,
+   "pa": 10,
+   "head": "Mason Rudolph syötti: 20/29, 286 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 13–10 Houston Texans.",
+    "Mason Rudolph syötti: 20/29, 286 jaardia, 1 TD, 1 sieppausta. Jaylen Warren juoksi: 18 yritystä, 63 jaardia. DK Metcalf nappasi: 4 koppia, 59 jaardia.",
+    "Ottelun jälkeen tilanne 8–4."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@JAX",
+   "pf": 9,
+   "pa": 27,
+   "head": "Mason Rudolph syötti: 19/30, 231 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (EverBank Stadium): Pittsburgh Steelers 9–27 Jacksonville Jaguars.",
+    "Mason Rudolph syötti: 19/30, 231 jaardia, 1 sieppausta. Jaylen Warren juoksi: 13 yritystä, 42 jaardia. DK Metcalf nappasi: 3 koppia, 91 jaardia.",
+    "Ottelun jälkeen tilanne 8–5."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "BAL",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona Baltimore Ravens (4–9)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "preview": [
+    "Pittsburgh Steelers (8–5) isännöi Baltimore Ravens -joukkueen (4–9), Acrisure Stadium.",
+    "Pittsburgh Steelers: 6. sijalla, American Football Conference. Baltimore Ravens: 11. sijalla, American Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "CAR",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "@TEN",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 18,
+   "opp": "@BAL",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 2,
+   "name": "Mason Rudolph",
+   "short": "Rudolph",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 31,
+   "ht": "6'5",
+   "wt": 235,
+   "exp": 9,
+   "col": "Oklahoma State",
+   "st": [
+    [
+     "661",
+     "Syöttöjaardit"
+    ],
+    [
+     "2",
+     "Syöttö-TD"
+    ],
+    [
+     "2",
+     "Sieppauksia"
+    ],
+    [
+     "18",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Will Howard"
+  },
+  {
+   "u": "off",
+   "n": 30,
+   "name": "Jaylen Warren",
+   "short": "Warren",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 28,
+   "ht": "5'8",
+   "wt": 215,
+   "exp": 5,
+   "col": "Oklahoma State",
+   "st": [
+    [
+     "898",
+     "Juoksujaardit"
+    ],
+    [
+     "2",
+     "Juoksu-TD"
+    ],
+    [
+     "39",
+     "Kiinniotot"
+    ],
+    [
+     "367",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Rico Dowdle"
+  },
+  {
+   "u": "off",
+   "n": 88,
+   "name": "Pat Freiermuth",
+   "short": "Freiermuth",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 28,
+   "ht": "6'5",
+   "wt": 258,
+   "exp": 6,
+   "col": "Penn State",
+   "st": [
+    [
+     "390",
+     "Vastaanottojaardit"
+    ],
+    [
+     "41",
+     "Kiinniotot"
+    ],
+    [
+     "6",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Darnell Washington"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Troy Fautanu",
+   "short": "Fautanu",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 317,
+   "exp": 3,
+   "col": "Washington",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Dylan Cook"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "Spencer Anderson",
+   "short": "Anderson",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 26,
+   "ht": "6'5",
+   "wt": 305,
+   "exp": 4,
+   "col": "Maryland",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Gennings Dunker"
+  },
+  {
+   "u": "off",
+   "n": 54,
+   "name": "Zach Frazier",
+   "short": "Frazier",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 310,
+   "exp": 3,
+   "col": "West Virginia",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Ryan McCollum"
+  },
+  {
+   "u": "off",
+   "n": 67,
+   "name": "Brock Hoffman",
+   "short": "Hoffman",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 302,
+   "exp": 5,
+   "col": "Virginia Tech",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "–"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "Max Iheanachor",
+   "short": "Iheanachor",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 23,
+   "ht": "6'6",
+   "wt": 321,
+   "exp": 0,
+   "col": "Arizona State",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Dylan Cook"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "DK Metcalf",
+   "short": "Metcalf",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 28,
+   "ht": "6'4",
+   "wt": 229,
+   "exp": 8,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "620",
+     "Vastaanottojaardit"
+    ],
+    [
+     "46",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Max Hurleman"
+  },
+  {
+   "u": "off",
+   "n": 17,
+   "name": "Germie Bernard",
+   "short": "Bernard",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 206,
+   "exp": 0,
+   "col": "Alabama",
+   "st": [
+    [
+     "415",
+     "Vastaanottojaardit"
+    ],
+    [
+     "43",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Roman Wilson"
+  },
+  {
+   "u": "off",
+   "n": 11,
+   "name": "Michael Pittman Jr.",
+   "short": "Pittman Jr.",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 223,
+   "exp": 7,
+   "col": "USC",
+   "st": [
+    [
+     "132",
+     "Vastaanottojaardit"
+    ],
+    [
+     "11",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Kaden Wetjen"
+  },
+  {
+   "u": "def",
+   "n": 94,
+   "name": "Yahya Black",
+   "short": "Black",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 336,
+   "exp": 2,
+   "col": "Iowa",
+   "st": [
+    [
+     "33",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Kevin Jobity Jr."
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Keeanu Benton",
+   "short": "Benton",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 309,
+   "exp": 4,
+   "col": "Wisconsin",
+   "st": [
+    [
+     "32",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Sebastian Joseph-Day"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Cameron Heyward",
+   "short": "Heyward",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 37,
+   "ht": "6'5",
+   "wt": 295,
+   "exp": 16,
+   "col": "Ohio State",
+   "st": [
+    [
+     "44",
+     "Taklaukset"
+    ],
+    [
+     "3,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Gabriel Rubio"
+  },
+  {
+   "u": "def",
+   "n": 90,
+   "name": "T.J. Watt",
+   "short": "Watt",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 32,
+   "ht": "6'4",
+   "wt": 252,
+   "exp": 10,
+   "col": "Wisconsin",
+   "st": [
+    [
+     "35",
+     "Taklaukset"
+    ],
+    [
+     "8,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Jack Sawyer"
+  },
+  {
+   "u": "def",
+   "n": 41,
+   "name": "Payton Wilson",
+   "short": "Wilson",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 242,
+   "exp": 3,
+   "col": "NC State",
+   "st": [
+    [
+     "118",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Cole Holcomb"
+  },
+  {
+   "u": "def",
+   "n": 6,
+   "name": "Patrick Queen",
+   "short": "Queen",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 232,
+   "exp": 7,
+   "col": "LSU",
+   "st": [
+    [
+     "96",
+     "Taklaukset"
+    ],
+    [
+     "3,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Carson Bruener"
+  },
+  {
+   "u": "def",
+   "n": 56,
+   "name": "Alex Highsmith",
+   "short": "Highsmith",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 242,
+   "exp": 7,
+   "col": "Charlotte",
+   "st": [
+    [
+     "24",
+     "Taklaukset"
+    ],
+    [
+     "5,5",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Nick Herbig"
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "Daylen Everette",
+   "short": "Everette",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 22,
+   "ht": "6'1",
+   "wt": 196,
+   "exp": 0,
+   "col": "Georgia",
+   "st": [
+    [
+     "43",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Asante Samuel Jr."
+  },
+  {
+   "u": "def",
+   "n": 28,
+   "name": "Robert Spears-Jennings",
+   "short": "Spears-Jennings",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 22,
+   "ht": "6'1",
+   "wt": 205,
+   "exp": 0,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "52",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "DeShon Elliott"
+  },
+  {
+   "u": "def",
+   "n": 3,
+   "name": "Jaquan Brisker",
+   "short": "Brisker",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 204,
+   "exp": 5,
+   "col": "Penn State",
+   "st": [
+    [
+     "81",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Sebastian Castro"
+  },
+  {
+   "u": "def",
+   "n": 35,
+   "name": "Jamel Dean",
+   "short": "Dean",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 30,
+   "ht": "6'1",
+   "wt": 206,
+   "exp": 8,
+   "col": "Auburn",
+   "st": [
+    [
+     "56",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Doneiko Slaughter"
+  },
+  {
+   "u": "st",
+   "n": 46,
+   "name": "Christian Kuntz",
+   "short": "Kuntz",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 32,
+   "ht": "6'1",
+   "wt": 228,
+   "exp": 6,
+   "col": "Duquesne",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Cameron Johnston",
+   "short": "Johnston",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 34,
+   "ht": "5'11",
+   "wt": 194,
+   "exp": 9,
+   "col": "Ohio State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 9,
+   "name": "Chris Boswell",
+   "short": "Boswell",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 35,
+   "ht": "6'2",
+   "wt": 185,
+   "exp": 12,
+   "col": "Rice",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 84,
+   "name": "Max Hurleman",
+   "short": "Hurleman",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 25,
+   "ht": "5'11",
+   "wt": 200,
+   "exp": 1,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "117",
+     "Vastaanottojaardit"
+    ],
+    [
+     "8",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Kaden Wetjen"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 18,
+    "name": "Will Howard",
+    "short": "Howard",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 236,
+    "exp": 2,
+    "col": "Ohio State",
+    "st": [],
+    "desc": "QB"
+   },
+   {
+    "u": "off",
+    "n": 13,
+    "name": "Rico Dowdle",
+    "short": "Dowdle",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 28,
+    "ht": "5'11",
+    "wt": 215,
+    "exp": 7,
+    "col": "South Carolina",
+    "st": [
+     [
+      "294",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ],
+     [
+      "24",
+      "Kiinniotot"
+     ],
+     [
+      "112",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 294 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 80,
+    "name": "Darnell Washington",
+    "short": "Washington",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 25,
+    "ht": "6'7",
+    "wt": 264,
+    "exp": 4,
+    "col": "Georgia",
+    "st": [
+     [
+      "341",
+      "Vastaanottojaardit"
+     ],
+     [
+      "25",
+      "Kiinniotot"
+     ],
+     [
+      "3",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 341 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 60,
+    "name": "Dylan Cook",
+    "short": "Cook",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 28,
+    "ht": "6'6",
+    "wt": 305,
+    "exp": 3,
+    "col": "Montana",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 73,
+    "name": "Gennings Dunker",
+    "short": "Dunker",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 23,
+    "ht": "6'5",
+    "wt": 319,
+    "exp": 0,
+    "col": "Iowa",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 62,
+    "name": "Ryan McCollum",
+    "short": "McCollum",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 300,
+    "exp": 4,
+    "col": "Texas A&M",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 14,
+    "name": "Roman Wilson",
+    "short": "Wilson",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 25,
+    "ht": "5'10",
+    "wt": 186,
+    "exp": 3,
+    "col": "Michigan",
+    "st": [
+     [
+      "319",
+      "Vastaanottojaardit"
+     ],
+     [
+      "20",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 319 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 10,
+    "name": "Kaden Wetjen",
+    "short": "Wetjen",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "5'9",
+    "wt": 196,
+    "exp": 0,
+    "col": "Iowa",
+    "st": [],
+    "inj": "Pois",
+    "desc": "WR"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 92,
+    "name": "Kevin Jobity Jr.",
+    "short": "Jobity Jr.",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 300,
+    "exp": 0,
+    "col": "Syracuse",
+    "st": [
+     [
+      "8",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 8 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 69,
+    "name": "Sebastian Joseph-Day",
+    "short": "Joseph-Day",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 31,
+    "ht": "6'4",
+    "wt": 310,
+    "exp": 8,
+    "col": "Rutgers",
+    "st": [
+     [
+      "10",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "NT · 10 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 96,
+    "name": "Gabriel Rubio",
+    "short": "Rubio",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'5",
+    "wt": 321,
+    "exp": 0,
+    "col": "Notre Dame",
+    "st": [
+     [
+      "7",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "DE · 7 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 33,
+    "name": "Jack Sawyer",
+    "short": "Sawyer",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 260,
+    "exp": 2,
+    "col": "Ohio State",
+    "st": [
+     [
+      "23",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "OLB · 23 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 55,
+    "name": "Cole Holcomb",
+    "short": "Holcomb",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 30,
+    "ht": "6'1",
+    "wt": 240,
+    "exp": 8,
+    "col": "North Carolina",
+    "st": [
+     [
+      "10",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 10 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 44,
+    "name": "Carson Bruener",
+    "short": "Bruener",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 227,
+    "exp": 2,
+    "col": "Washington",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 51,
+    "name": "Nick Herbig",
+    "short": "Herbig",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 240,
+    "exp": 4,
+    "col": "Wisconsin",
+    "st": [
+     [
+      "32",
+      "Taklaukset"
+     ],
+     [
+      "4,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 32 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 22,
+    "name": "Asante Samuel Jr.",
+    "short": "Samuel Jr.",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 27,
+    "ht": "5'10",
+    "wt": 180,
+    "exp": 6,
+    "col": "Florida State",
+    "st": [
+     [
+      "34",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 34 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "DK Metcalf",
+    620
+   ],
+   [
+    "Germie Bernard",
+    415
+   ],
+   [
+    "Pat Freiermuth",
+    390
+   ],
+   [
+    "Jaylen Warren",
+    367
+   ],
+   [
+    "Darnell Washington",
+    341
+   ]
+  ],
+  "rushing": [
+   [
+    "Jaylen Warren",
+    898
+   ],
+   [
+    "Rico Dowdle",
+    294
+   ],
+   [
+    "Lew Nichols",
+    52
+   ],
+   [
+    "Mason Rudolph",
+    18
+   ],
+   [
+    "Travis Homer",
+    15
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "327,5",
+   "jaardia / ottelu"
+  ],
+  [
+   "104,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "34",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "20",
+   "riistoa (11 INT, 9 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+20",
+   "pisteero kaudella (263 tehty, 243 päästetty)"
+  ],
+  [
+   "6–0",
+   "kotiotteluissa"
+  ],
+  [
+   "2–5",
+   "vierasotteluissa"
+  ],
+  [
+   "85,3 %",
+   "kenttämaaleista onnistunut (29/34)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

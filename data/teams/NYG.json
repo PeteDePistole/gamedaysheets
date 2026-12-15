@@ -1,0 +1,1282 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "New York Giants",
+  "abbr": "NYG",
+  "division": "NFC East",
+  "coach": "John Harbaugh",
+  "season": 2026,
+  "record": "7–5–1",
+  "ppg": "22,5",
+  "papg": "24,2",
+  "color": "#003c7f",
+  "color2": "#c9243f"
+ },
+ "next": {
+  "week": 15,
+  "opp": "CLE",
+  "title": "Cleveland Browns (8–5)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "DAL",
+   "pf": 28,
+   "pa": 20,
+   "head": "Jaxson Dart syötti: 23/29, 230 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (MetLife Stadium): New York Giants 28–20 Dallas Cowboys.",
+    "Jaxson Dart syötti: 23/29, 230 jaardia, 3 TD. Cam Skattebo juoksi: 18 yritystä, 81 jaardia, 1 TD. Isaiah Likely nappasi: 8 koppia, 78 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@LAR",
+   "pf": 6,
+   "pa": 28,
+   "head": "Jameis Winston syötti: 11/27, 111 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): New York Giants 6–28 Los Angeles Rams.",
+    "Jameis Winston syötti: 11/27, 111 jaardia, 1 sieppausta. Cam Skattebo juoksi: 12 yritystä, 36 jaardia. Darnell Mooney nappasi: 2 koppia, 48 jaardia.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "TEN",
+   "pf": 12,
+   "pa": 7,
+   "head": "Jameis Winston syötti: 14/22, 118 jaardia",
+   "recap": [
+    "Kotiottelu (MetLife Stadium): New York Giants 12–7 Tennessee Titans.",
+    "Jameis Winston syötti: 14/22, 118 jaardia. Cam Skattebo juoksi: 20 yritystä, 60 jaardia. Cam Skattebo nappasi: 3 koppia, 40 jaardia.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "ARI",
+   "pf": 36,
+   "pa": 24,
+   "head": "Jameis Winston syötti: 18/29, 250 jaardia, 3 TD, 2 sieppaust",
+   "recap": [
+    "Kotiottelu (MetLife Stadium): New York Giants 36–24 Arizona Cardinals.",
+    "Jameis Winston syötti: 18/29, 250 jaardia, 3 TD, 2 sieppausta. Cam Skattebo juoksi: 18 yritystä, 58 jaardia. Malik Nabers nappasi: 6 koppia, 112 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–1."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@WAS",
+   "pf": 27,
+   "pa": 27,
+   "ot": true,
+   "head": "Jameis Winston syötti: 33/54, 326 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (Northwest Stadium): New York Giants 27–27 Washington Commanders jatkoajalla.",
+    "Jameis Winston syötti: 33/54, 326 jaardia, 3 TD. Cam Skattebo juoksi: 13 yritystä, 59 jaardia. Malik Nabers nappasi: 11 koppia, 121 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–1–1."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "NO",
+   "pf": 27,
+   "pa": 34,
+   "head": "J.J. McCarthy syötti: 11/21, 243 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (MetLife Stadium): New York Giants 27–34 New Orleans Saints.",
+    "J.J. McCarthy syötti: 11/21, 243 jaardia, 1 TD, 1 sieppausta. J.J. McCarthy juoksi: 2 yritystä, 26 jaardia. Malik Nabers nappasi: 12 koppia, 165 jaardia.",
+    "Ottelun jälkeen tilanne 3–2–1."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@HOU",
+   "pf": 27,
+   "pa": 21,
+   "ot": true,
+   "head": "J.J. McCarthy syötti: 20/28, 252 jaardia",
+   "recap": [
+    "Vierasottelu (Reliant Stadium): New York Giants 27–21 Houston Texans jatkoajalla.",
+    "J.J. McCarthy syötti: 20/28, 252 jaardia. Cam Skattebo juoksi: 17 yritystä, 124 jaardia, 1 TD. Malik Nabers nappasi: 7 koppia, 111 jaardia.",
+    "Ottelun jälkeen tilanne 4–2–1."
+   ]
+  },
+  {
+   "wk": 8,
+   "bye": true
+  },
+  {
+   "wk": 9,
+   "opp": "@PHI",
+   "pf": 19,
+   "pa": 11,
+   "head": "J.J. McCarthy syötti: 12/19, 127 jaardia",
+   "recap": [
+    "Vierasottelu (Lincoln Financial Field): New York Giants 19–11 Philadelphia Eagles.",
+    "J.J. McCarthy syötti: 12/19, 127 jaardia. Devin Singletary juoksi: 21 yritystä, 31 jaardia. Darnell Mooney nappasi: 3 koppia, 54 jaardia.",
+    "Ottelun jälkeen tilanne 5–2–1."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "WAS",
+   "pf": 21,
+   "pa": 24,
+   "head": "J.J. McCarthy syötti: 23/36, 293 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (MetLife Stadium): New York Giants 21–24 Washington Commanders.",
+    "J.J. McCarthy syötti: 23/36, 293 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 18 yritystä, 78 jaardia, 2 TD. Isaiah Likely nappasi: 9 koppia, 127 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–3–1."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "JAX",
+   "pf": 23,
+   "pa": 18,
+   "head": "J.J. McCarthy syötti: 18/38, 173 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (MetLife Stadium): New York Giants 23–18 Jacksonville Jaguars.",
+    "J.J. McCarthy syötti: 18/38, 173 jaardia, 1 TD. Cam Skattebo juoksi: 14 yritystä, 34 jaardia. Malik Nabers nappasi: 7 koppia, 55 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–3–1."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@IND",
+   "pf": 34,
+   "pa": 30,
+   "head": "J.J. McCarthy syötti: 13/22, 268 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Lucas Oil Stadium): New York Giants 34–30 Indianapolis Colts.",
+    "J.J. McCarthy syötti: 13/22, 268 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 13 yritystä, 53 jaardia. Malachi Fields nappasi: 4 koppia, 140 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 7–3–1."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "SF",
+   "pf": 23,
+   "pa": 33,
+   "head": "J.J. McCarthy syötti: 19/34, 238 jaardia, 2 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (MetLife Stadium): New York Giants 23–33 San Francisco 49ers.",
+    "J.J. McCarthy syötti: 19/34, 238 jaardia, 2 TD, 2 sieppausta. Devin Singletary juoksi: 8 yritystä, 21 jaardia. Darnell Mooney nappasi: 3 koppia, 106 jaardia.",
+    "Ottelun jälkeen tilanne 7–4–1."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@SEA",
+   "pf": 10,
+   "pa": 38,
+   "head": "J.J. McCarthy syötti: 17/30, 166 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Lumen Field): New York Giants 10–38 Seattle Seahawks.",
+    "J.J. McCarthy syötti: 17/30, 166 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 11 yritystä, 45 jaardia. Isaiah Likely nappasi: 7 koppia, 66 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 7–5–1."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "CLE",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona Cleveland Browns (8–5)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "preview": [
+    "New York Giants (7–5–1) isännöi Cleveland Browns -joukkueen (8–5), MetLife Stadium.",
+    "New York Giants: 1. sijalla, NFC East. Cleveland Browns: 6. sijalla, American Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@DET",
+   "label": "MA 28.12.",
+   "future": true,
+   "when": "Ma 28.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN"
+  },
+  {
+   "wk": 17,
+   "opp": "@DAL",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "PHI",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 18,
+   "name": "J.J. McCarthy",
+   "short": "McCarthy",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 219,
+   "exp": 3,
+   "col": "Michigan",
+   "st": [
+    [
+     "1 760",
+     "Syöttöjaardit"
+    ],
+    [
+     "7",
+     "Syöttö-TD"
+    ],
+    [
+     "6",
+     "Sieppauksia"
+    ],
+    [
+     "157",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Jameis Winston"
+  },
+  {
+   "u": "off",
+   "n": 44,
+   "name": "Cam Skattebo",
+   "short": "Skattebo",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 24,
+   "ht": "5'11",
+   "wt": 215,
+   "exp": 2,
+   "col": "Arizona State",
+   "st": [
+    [
+     "628",
+     "Juoksujaardit"
+    ],
+    [
+     "4",
+     "Juoksu-TD"
+    ],
+    [
+     "19",
+     "Kiinniotot"
+    ],
+    [
+     "151",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Tyrone Tracy Jr."
+  },
+  {
+   "u": "off",
+   "n": 9,
+   "name": "Isaiah Likely",
+   "short": "Likely",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 241,
+   "exp": 5,
+   "col": "Coastal Carolina",
+   "st": [
+    [
+     "763",
+     "Vastaanottojaardit"
+    ],
+    [
+     "71",
+     "Kiinniotot"
+    ],
+    [
+     "9",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Thomas Fidone II"
+  },
+  {
+   "u": "off",
+   "n": 78,
+   "name": "Andrew Thomas",
+   "short": "Thomas",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 315,
+   "exp": 7,
+   "col": "Georgia",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "J.C. Davis"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Jon Runyan",
+   "short": "Runyan",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 307,
+   "exp": 7,
+   "col": "Michigan",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Aaron Stinnie"
+  },
+  {
+   "u": "off",
+   "n": 60,
+   "name": "Bryan Hudson",
+   "short": "Hudson",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 305,
+   "exp": 1,
+   "col": "Louisville",
+   "st": [],
+   "inj": "Epävarma",
+   "x": 50,
+   "y": 48,
+   "bk": "John Michael Schmitz Jr."
+  },
+  {
+   "u": "off",
+   "n": 65,
+   "name": "Francis Mauigoa",
+   "short": "Mauigoa",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 21,
+   "ht": "6'6",
+   "wt": 335,
+   "exp": 0,
+   "col": "Miami",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Josh Sills"
+  },
+  {
+   "u": "off",
+   "n": 72,
+   "name": "Jermaine Eluemunor",
+   "short": "Eluemunor",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 32,
+   "ht": "6'4",
+   "wt": 338,
+   "exp": 10,
+   "col": "Texas A&M",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Marcus Mbow"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "Malik Nabers",
+   "short": "Nabers",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 200,
+   "exp": 3,
+   "col": "LSU",
+   "st": [
+    [
+     "917",
+     "Vastaanottojaardit"
+    ],
+    [
+     "78",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Xavier Gipson"
+  },
+  {
+   "u": "off",
+   "n": 88,
+   "name": "Malachi Fields",
+   "short": "Fields",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 222,
+   "exp": 0,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "539",
+     "Vastaanottojaardit"
+    ],
+    [
+     "30",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Jalin Hyatt"
+  },
+  {
+   "u": "off",
+   "n": 17,
+   "name": "Darnell Mooney",
+   "short": "Mooney",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 29,
+   "ht": "5'11",
+   "wt": 177,
+   "exp": 7,
+   "col": "Tulane",
+   "st": [
+    [
+     "279",
+     "Vastaanottojaardit"
+    ],
+    [
+     "18",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 19,
+   "y": 54,
+   "bk": "Calvin Austin III"
+  },
+  {
+   "u": "def",
+   "n": 93,
+   "name": "Shelby Harris",
+   "short": "Harris",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 35,
+   "ht": "6'2",
+   "wt": 288,
+   "exp": 12,
+   "col": "Illinois State",
+   "st": [
+    [
+     "28",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Darius Alexander"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "DJ Reader",
+   "short": "Reader",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 32,
+   "ht": "6'3",
+   "wt": 335,
+   "exp": 11,
+   "col": "Clemson",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "CJ Okoye"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Bobby Jamison-Travis",
+   "short": "Jamison-Travis",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 328,
+   "exp": 0,
+   "col": "Auburn",
+   "st": [
+    [
+     "21",
+     "Taklaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Chauncey Golston"
+  },
+  {
+   "u": "def",
+   "n": 5,
+   "name": "Kayvon Thibodeaux",
+   "short": "Thibodeaux",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 258,
+   "exp": 5,
+   "col": "Oregon",
+   "st": [
+    [
+     "41",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Von Miller"
+  },
+  {
+   "u": "def",
+   "n": 52,
+   "name": "Arvell Reese",
+   "short": "Reese",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 21,
+   "ht": "6'4",
+   "wt": 243,
+   "exp": 0,
+   "col": "Ohio State",
+   "st": [
+    [
+     "113",
+     "Taklaukset"
+    ],
+    [
+     "4,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Jack Kelly"
+  },
+  {
+   "u": "def",
+   "n": 41,
+   "name": "Micah McFadden",
+   "short": "McFadden",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 232,
+   "exp": 5,
+   "col": "Indiana",
+   "st": [
+    [
+     "68",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Zaire Barnes"
+  },
+  {
+   "u": "def",
+   "n": 3,
+   "name": "Abdul Carter",
+   "short": "Carter",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 252,
+   "exp": 2,
+   "col": "Penn State",
+   "st": [
+    [
+     "33",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Dawuane Smoot"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Deonte Banks",
+   "short": "Banks",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 200,
+   "exp": 4,
+   "col": "Maryland",
+   "st": [
+    [
+     "44",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Korie Black"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Ar'Darius Washington",
+   "short": "Washington",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 27,
+   "ht": "5'8",
+   "wt": 180,
+   "exp": 5,
+   "col": "TCU",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Elijah Campbell"
+  },
+  {
+   "u": "def",
+   "n": 8,
+   "name": "Jevon Holland",
+   "short": "Holland",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 207,
+   "exp": 6,
+   "col": "Oregon",
+   "st": [
+    [
+     "63",
+     "Taklaukset"
+    ],
+    [
+     "5",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 36,
+   "y": 80,
+   "bk": "Tyler Nubin"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Paulson Adebo",
+   "short": "Adebo",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 192,
+   "exp": 6,
+   "col": "Stanford",
+   "st": [
+    [
+     "24",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Colton Hood"
+  },
+  {
+   "u": "st",
+   "n": 58,
+   "name": "Ben Mann",
+   "short": "Mann",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 232,
+   "exp": 0,
+   "col": "Boston College",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 15,
+   "name": "Jordan Stout",
+   "short": "Stout",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 214,
+   "exp": 5,
+   "col": "Penn State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 34,
+   "name": "Dominic Zvada",
+   "short": "Zvada",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 187,
+   "exp": 0,
+   "col": "Michigan",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 80,
+   "name": "Xavier Gipson",
+   "short": "Gipson",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 25,
+   "ht": "5'9",
+   "wt": 189,
+   "exp": 4,
+   "col": "Stephen F. Austin",
+   "st": [
+    [
+     "31",
+     "Vastaanottojaardit"
+    ],
+    [
+     "57",
+     "Juoksujaardit"
+    ],
+    [
+     "3",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Jevon Holland"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 19,
+    "name": "Jameis Winston",
+    "short": "Winston",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 32,
+    "ht": "6'4",
+    "wt": 231,
+    "exp": 12,
+    "col": "Florida State",
+    "st": [
+     [
+      "1 028",
+      "Syöttöjaardit"
+     ],
+     [
+      "8",
+      "Syöttö-TD"
+     ],
+     [
+      "6",
+      "Sieppauksia"
+     ],
+     [
+      "73",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 1 028 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 29,
+    "name": "Tyrone Tracy Jr.",
+    "short": "Tracy Jr.",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 27,
+    "ht": "5'11",
+    "wt": 210,
+    "exp": 3,
+    "col": "Purdue",
+    "st": [
+     [
+      "60",
+      "Juoksujaardit"
+     ],
+     [
+      "2",
+      "Juoksu-TD"
+     ],
+     [
+      "6",
+      "Kiinniotot"
+     ],
+     [
+      "61",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 60 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Thomas Fidone II",
+    "short": "Fidone II",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 255,
+    "exp": 2,
+    "col": "Nebraska",
+    "st": [
+     [
+      "37",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "TE · 37 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 74,
+    "name": "J.C. Davis",
+    "short": "Davis",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 322,
+    "exp": 0,
+    "col": "Illinois",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 64,
+    "name": "Aaron Stinnie",
+    "short": "Stinnie",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 32,
+    "ht": "6'3",
+    "wt": 312,
+    "exp": 9,
+    "col": "James Madison",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 61,
+    "name": "John Michael Schmitz Jr.",
+    "short": "Schmitz Jr.",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 320,
+    "exp": 4,
+    "col": "Minnesota",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 67,
+    "name": "Josh Sills",
+    "short": "Sills",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 27,
+    "ht": "6'6",
+    "wt": 325,
+    "exp": 3,
+    "col": "Oklahoma State",
+    "st": [],
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 71,
+    "name": "Marcus Mbow",
+    "short": "Mbow",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 23,
+    "ht": "6'5",
+    "wt": 300,
+    "exp": 2,
+    "col": "Purdue",
+    "st": [],
+    "desc": "RT"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 91,
+    "name": "Darius Alexander",
+    "short": "Alexander",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 26,
+    "ht": "6'4",
+    "wt": 310,
+    "exp": 2,
+    "col": "Toledo",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ],
+     [
+      "1,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 99,
+    "name": "CJ Okoye",
+    "short": "Okoye",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 370,
+    "exp": 2,
+    "st": [
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "NT · 1,0 säkit"
+   },
+   {
+    "u": "def",
+    "n": 57,
+    "name": "Chauncey Golston",
+    "short": "Golston",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 277,
+    "exp": 6,
+    "col": "Iowa",
+    "st": [
+     [
+      "12",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "DE · 12 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 38,
+    "name": "Von Miller",
+    "short": "Miller",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 37,
+    "ht": "6'3",
+    "wt": 245,
+    "exp": 16,
+    "col": "Texas A&M",
+    "st": [
+     [
+      "0,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 0,5 säkit"
+   },
+   {
+    "u": "def",
+    "n": 51,
+    "name": "Jack Kelly",
+    "short": "Kelly",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 23,
+    "ht": "6'1",
+    "wt": 240,
+    "exp": 0,
+    "col": "BYU",
+    "st": [],
+    "desc": "ILB"
+   },
+   {
+    "u": "def",
+    "n": 46,
+    "name": "Zaire Barnes",
+    "short": "Barnes",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 232,
+    "exp": 4,
+    "col": "Western Michigan",
+    "st": [
+     [
+      "20",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 20 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 96,
+    "name": "Dawuane Smoot",
+    "short": "Smoot",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 31,
+    "ht": "6'3",
+    "wt": 264,
+    "exp": 10,
+    "col": "Illinois",
+    "st": [
+     [
+      "7",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 7 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 23,
+    "name": "Korie Black",
+    "short": "Black",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 24,
+    "ht": "6'0",
+    "wt": 190,
+    "exp": 2,
+    "col": "Oklahoma State",
+    "st": [],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "CB"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Malik Nabers",
+    917
+   ],
+   [
+    "Isaiah Likely",
+    763
+   ],
+   [
+    "Malachi Fields",
+    539
+   ],
+   [
+    "Darnell Mooney",
+    279
+   ],
+   [
+    "Cam Skattebo",
+    151
+   ]
+  ],
+  "rushing": [
+   [
+    "Cam Skattebo",
+    628
+   ],
+   [
+    "J.J. McCarthy",
+    157
+   ],
+   [
+    "Jameis Winston",
+    73
+   ],
+   [
+    "Tyrone Tracy Jr.",
+    60
+   ],
+   [
+    "Xavier Gipson",
+    57
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "340,4",
+   "jaardia / ottelu"
+  ],
+  [
+   "106,7",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "25",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "16",
+   "riistoa (11 INT, 5 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-22",
+   "pisteero kaudella (293 tehty, 315 päästetty)"
+  ],
+  [
+   "4–3",
+   "kotiotteluissa"
+  ],
+  [
+   "3–2–1",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "tappiota putkeen"
+  ],
+  [
+   "75,0 %",
+   "kenttämaaleista onnistunut (24/32)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

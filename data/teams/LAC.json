@@ -1,0 +1,1307 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Los Angeles Chargers",
+  "abbr": "LAC",
+  "division": "AFC West",
+  "coach": "Jim Harbaugh",
+  "season": 2026,
+  "record": "2–11",
+  "ppg": "17,8",
+  "papg": "26,1",
+  "color": "#0080c6",
+  "color2": "#ffc20e"
+ },
+ "next": {
+  "week": 15,
+  "opp": "SF",
+  "title": "San Francisco 49ers (12–1)",
+  "when": "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video",
+  "short": "TO 17.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "ARI",
+   "pf": 14,
+   "pa": 26,
+   "head": "Justin Herbert syötti: 17/27, 209 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 14–26 Arizona Cardinals.",
+    "Justin Herbert syötti: 17/27, 209 jaardia, 1 TD, 1 sieppausta. Omarion Hampton juoksi: 12 yritystä, 43 jaardia, 1 TD. Ladd McConkey nappasi: 5 koppia, 82 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "LV",
+   "pf": 14,
+   "pa": 26,
+   "head": "Justin Herbert syötti: 15/27, 192 jaardia, 1 TD, 2 sieppaust",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 14–26 Las Vegas Raiders.",
+    "Justin Herbert syötti: 15/27, 192 jaardia, 1 TD, 2 sieppausta. Omarion Hampton juoksi: 23 yritystä, 94 jaardia, 1 TD. Tre' Harris nappasi: 1 koppia, 53 jaardia.",
+    "Ottelun jälkeen tilanne 0–2."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@BUF",
+   "pf": 16,
+   "pa": 24,
+   "head": "Justin Herbert syötti: 20/34, 226 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Vierasottelu (Highmark Stadium): Los Angeles Chargers 16–24 Buffalo Bills.",
+    "Justin Herbert syötti: 20/34, 226 jaardia, 1 TD, 1 sieppausta. Omarion Hampton juoksi: 15 yritystä, 56 jaardia. Tre' Harris nappasi: 6 koppia, 76 jaardia.",
+    "Ottelun jälkeen tilanne 0–3."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@SEA",
+   "pf": 23,
+   "pa": 30,
+   "head": "Justin Herbert syötti: 19/31, 189 jaardia, 1 TD, 2 sieppaust",
+   "recap": [
+    "Vierasottelu (Lumen Field): Los Angeles Chargers 23–30 Seattle Seahawks.",
+    "Justin Herbert syötti: 19/31, 189 jaardia, 1 TD, 2 sieppausta. Omarion Hampton juoksi: 9 yritystä, 45 jaardia, 1 TD. Tre' Harris nappasi: 3 koppia, 60 jaardia.",
+    "Ottelun jälkeen tilanne 0–4."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "DEN",
+   "pf": 17,
+   "pa": 23,
+   "head": "Justin Herbert syötti: 14/24, 121 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 17–23 Denver Broncos.",
+    "Justin Herbert syötti: 14/24, 121 jaardia, 1 TD, 1 sieppausta. Kimani Vidal juoksi: 8 yritystä, 57 jaardia, 1 TD. Charlie Kolar nappasi: 3 koppia, 37 jaardia.",
+    "Ottelun jälkeen tilanne 0–5."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@KC",
+   "pf": 6,
+   "pa": 22,
+   "head": "Justin Herbert syötti: 22/37, 204 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Arrowhead Stadium): Los Angeles Chargers 6–22 Kansas City Chiefs.",
+    "Justin Herbert syötti: 22/37, 204 jaardia, 1 sieppausta. Justin Herbert juoksi: 5 yritystä, 26 jaardia. Quentin Johnston nappasi: 1 koppia, 57 jaardia.",
+    "Ottelun jälkeen tilanne 0–6."
+   ]
+  },
+  {
+   "wk": 7,
+   "bye": true
+  },
+  {
+   "wk": 8,
+   "opp": "@LAR",
+   "pf": 9,
+   "pa": 24,
+   "head": "Justin Herbert syötti: 24/32, 257 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): Los Angeles Chargers 9–24 Los Angeles Rams.",
+    "Justin Herbert syötti: 24/32, 257 jaardia, 2 sieppausta. Kimani Vidal juoksi: 8 yritystä, 23 jaardia. Ladd McConkey nappasi: 4 koppia, 86 jaardia.",
+    "Ottelun jälkeen tilanne 0–7."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "HOU",
+   "pf": 22,
+   "pa": 44,
+   "head": "Justin Herbert syötti: 13/23, 193 jaardia, 1 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 22–44 Houston Texans.",
+    "Justin Herbert syötti: 13/23, 193 jaardia, 1 TD, 1 sieppausta. Omarion Hampton juoksi: 13 yritystä, 60 jaardia. Quentin Johnston nappasi: 1 koppia, 58 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–8."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@BAL",
+   "pf": 23,
+   "pa": 20,
+   "head": "Justin Herbert syötti: 12/18, 129 jaardia",
+   "recap": [
+    "Vierasottelu (M&T Bank Stadium): Los Angeles Chargers 23–20 Baltimore Ravens.",
+    "Justin Herbert syötti: 12/18, 129 jaardia. Omarion Hampton juoksi: 22 yritystä, 105 jaardia, 1 TD. Tre' Harris nappasi: 5 koppia, 86 jaardia.",
+    "Ottelun jälkeen tilanne 1–8."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "NYJ",
+   "pf": 24,
+   "pa": 27,
+   "head": "Justin Herbert syötti: 15/21, 131 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 24–27 New York Jets.",
+    "Justin Herbert syötti: 15/21, 131 jaardia, 2 TD. Omarion Hampton juoksi: 14 yritystä, 89 jaardia. Ladd McConkey nappasi: 5 koppia, 37 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–9."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "NE",
+   "pf": 10,
+   "pa": 35,
+   "head": "DJ Uiagalelei syötti: 15/34, 180 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 10–35 New England Patriots.",
+    "DJ Uiagalelei syötti: 15/34, 180 jaardia, 1 sieppausta. Omarion Hampton juoksi: 22 yritystä, 100 jaardia, 1 TD. Tre' Harris nappasi: 6 koppia, 57 jaardia.",
+    "Ottelun jälkeen tilanne 1–10."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@TB",
+   "pf": 12,
+   "pa": 20,
+   "head": "Justin Herbert syötti: 17/28, 189 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Raymond James Stadium): Los Angeles Chargers 12–20 Tampa Bay Buccaneers.",
+    "Justin Herbert syötti: 17/28, 189 jaardia, 2 sieppausta. Omarion Hampton juoksi: 16 yritystä, 49 jaardia. Ladd McConkey nappasi: 6 koppia, 112 jaardia.",
+    "Ottelun jälkeen tilanne 1–11."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@LV",
+   "pf": 41,
+   "pa": 18,
+   "head": "Justin Herbert syötti: 18/26, 272 jaardia, 3 TD, 1 sieppaust",
+   "recap": [
+    "Vierasottelu (Allegiant Stadium): Los Angeles Chargers 41–18 Las Vegas Raiders.",
+    "Justin Herbert syötti: 18/26, 272 jaardia, 3 TD, 1 sieppausta. Justin Herbert juoksi: 9 yritystä, 57 jaardia, 1 TD. Quentin Johnston nappasi: 5 koppia, 136 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–11."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "SF",
+   "label": "TO 17.12.",
+   "upcoming": true,
+   "head": "Kotona San Francisco 49ers (12–1)",
+   "when": "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video",
+   "preview": [
+    "Los Angeles Chargers (2–11) isännöi San Francisco 49ers -joukkueen (12–1), SoFi Stadium.",
+    "Los Angeles Chargers: 4. sijalla, AFC West. San Francisco 49ers: 1. sijalla, NFC West.",
+    "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@MIA",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "KC",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+  },
+  {
+   "wk": 18,
+   "opp": "@DEN",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 10,
+   "name": "Justin Herbert",
+   "short": "Herbert",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 28,
+   "ht": "6'6",
+   "wt": 236,
+   "exp": 7,
+   "col": "Oregon",
+   "st": [
+    [
+     "2 312",
+     "Syöttöjaardit"
+    ],
+    [
+     "11",
+     "Syöttö-TD"
+    ],
+    [
+     "14",
+     "Sieppauksia"
+    ],
+    [
+     "344",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "DJ Uiagalelei"
+  },
+  {
+   "u": "off",
+   "n": 8,
+   "name": "Omarion Hampton",
+   "short": "Hampton",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 220,
+   "exp": 2,
+   "col": "North Carolina",
+   "st": [
+    [
+     "764",
+     "Juoksujaardit"
+    ],
+    [
+     "6",
+     "Juoksu-TD"
+    ],
+    [
+     "16",
+     "Kiinniotot"
+    ],
+    [
+     "93",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Keaton Mitchell"
+  },
+  {
+   "u": "off",
+   "n": 83,
+   "name": "David Njoku",
+   "short": "Njoku",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 30,
+   "ht": "6'4",
+   "wt": 246,
+   "exp": 12,
+   "col": "Miami",
+   "st": [
+    [
+     "150",
+     "Vastaanottojaardit"
+    ],
+    [
+     "15",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 80,
+   "y": 48,
+   "bk": "Charlie Kolar"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Joe Alt",
+   "short": "Alt",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 23,
+   "ht": "6'8",
+   "wt": 322,
+   "exp": 3,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Trey Pipkins III"
+  },
+  {
+   "u": "off",
+   "n": 69,
+   "name": "Cole Strange",
+   "short": "Strange",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 28,
+   "ht": "6'5",
+   "wt": 305,
+   "exp": 5,
+   "col": "Chattanooga",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Logan Taylor"
+  },
+  {
+   "u": "off",
+   "n": 66,
+   "name": "Jake Slaughter",
+   "short": "Slaughter",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 308,
+   "exp": 0,
+   "col": "Florida",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Jacob Spomer"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "Kayode Awosika",
+   "short": "Awosika",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 312,
+   "exp": 5,
+   "col": "Buffalo",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Alex Harkey"
+  },
+  {
+   "u": "off",
+   "n": 79,
+   "name": "Trey Pipkins III",
+   "short": "Pipkins III",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 30,
+   "ht": "6'6",
+   "wt": 307,
+   "exp": 8,
+   "col": "Sioux Falls",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Travis Burke"
+  },
+  {
+   "u": "off",
+   "n": 15,
+   "name": "Ladd McConkey",
+   "short": "McConkey",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 25,
+   "ht": "6'0",
+   "wt": 185,
+   "exp": 3,
+   "col": "Georgia",
+   "st": [
+    [
+     "533",
+     "Vastaanottojaardit"
+    ],
+    [
+     "36",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Derius Davis"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "Quentin Johnston",
+   "short": "Johnston",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 208,
+   "exp": 4,
+   "col": "TCU",
+   "st": [
+    [
+     "452",
+     "Vastaanottojaardit"
+    ],
+    [
+     "23",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "KeAndre Lambert-Smith"
+  },
+  {
+   "u": "off",
+   "n": 9,
+   "name": "Tre' Harris",
+   "short": "Harris",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 210,
+   "exp": 2,
+   "col": "Ole Miss",
+   "st": [
+    [
+     "442",
+     "Vastaanottojaardit"
+    ],
+    [
+     "36",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 19,
+   "y": 54,
+   "bk": "Brenen Thompson"
+  },
+  {
+   "u": "def",
+   "n": 93,
+   "name": "Teair Tart",
+   "short": "Tart",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 315,
+   "exp": 7,
+   "col": "Florida International",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 99,
+   "name": "Jamaree Caldwell",
+   "short": "Caldwell",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 340,
+   "exp": 2,
+   "col": "Oregon",
+   "st": [
+    [
+     "31",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Dalvin Tomlinson"
+  },
+  {
+   "u": "def",
+   "n": 92,
+   "name": "Justin Eboigbe",
+   "short": "Eboigbe",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 292,
+   "exp": 3,
+   "col": "Alabama",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Nick Barrett"
+  },
+  {
+   "u": "def",
+   "n": 45,
+   "name": "Tuli Tuipulotu",
+   "short": "Tuipulotu",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 266,
+   "exp": 4,
+   "col": "USC",
+   "st": [
+    [
+     "44",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Daiyan Henley",
+   "short": "Henley",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 225,
+   "exp": 4,
+   "col": "Washington State",
+   "st": [
+    [
+     "62",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 40,
+   "y": 56,
+   "bk": "Troy Dye"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "Del'Shawn Phillips",
+   "short": "Phillips",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 230,
+   "exp": 7,
+   "col": "Illinois",
+   "st": [
+    [
+     "78",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Marlowe Wax"
+  },
+  {
+   "u": "def",
+   "n": 52,
+   "name": "Khalil Mack",
+   "short": "Mack",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 35,
+   "ht": "6'3",
+   "wt": 269,
+   "exp": 13,
+   "col": "Buffalo",
+   "st": [
+    [
+     "38",
+     "Taklaukset"
+    ],
+    [
+     "5,0",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Akheem Mesidor"
+  },
+  {
+   "u": "def",
+   "n": 20,
+   "name": "Cam Hart",
+   "short": "Hart",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 207,
+   "exp": 3,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Avery Smith"
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "Tony Jefferson",
+   "short": "Jefferson",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 34,
+   "ht": "5'11",
+   "wt": 212,
+   "exp": 12,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "65",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "RJ Mickens"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Elijah Molden",
+   "short": "Molden",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 27,
+   "ht": "5'10",
+   "wt": 192,
+   "exp": 6,
+   "col": "Washington",
+   "st": [
+    [
+     "61",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Genesis Smith"
+  },
+  {
+   "u": "def",
+   "n": 26,
+   "name": "Donte Jackson",
+   "short": "Jackson",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 31,
+   "ht": "5'10",
+   "wt": 180,
+   "exp": 8,
+   "col": "LSU",
+   "st": [
+    [
+     "19",
+     "Taklaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Isas Waxter"
+  },
+  {
+   "u": "st",
+   "n": 47,
+   "name": "Josh Harris",
+   "short": "Harris",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 37,
+   "ht": "6'1",
+   "wt": 224,
+   "exp": 15,
+   "col": "Auburn",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 16,
+   "name": "JK Scott",
+   "short": "Scott",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 31,
+   "ht": "6'5",
+   "wt": 208,
+   "exp": 8,
+   "col": "Alabama",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 11,
+   "name": "Cameron Dicker",
+   "short": "Dicker",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 216,
+   "exp": 5,
+   "col": "Texas",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 12,
+   "name": "Derius Davis",
+   "short": "Davis",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 26,
+   "ht": "5'8",
+   "wt": 165,
+   "exp": 4,
+   "col": "TCU",
+   "st": [
+    [
+     "35",
+     "Vastaanottojaardit"
+    ],
+    [
+     "1",
+     "Juoksujaardit"
+    ],
+    [
+     "3",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "KeAndre Lambert-Smith"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 7,
+    "name": "DJ Uiagalelei",
+    "short": "Uiagalelei",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 252,
+    "exp": 1,
+    "col": "Florida State",
+    "st": [
+     [
+      "204",
+      "Syöttöjaardit"
+     ],
+     [
+      "1",
+      "Syöttö-TD"
+     ],
+     [
+      "1",
+      "Sieppauksia"
+     ],
+     [
+      "25",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 204 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 34,
+    "name": "Keaton Mitchell",
+    "short": "Mitchell",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 24,
+    "ht": "5'8",
+    "wt": 191,
+    "exp": 4,
+    "col": "East Carolina",
+    "st": [
+     [
+      "185",
+      "Juoksujaardit"
+     ],
+     [
+      "20",
+      "Kiinniotot"
+     ],
+     [
+      "114",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 185 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 88,
+    "name": "Charlie Kolar",
+    "short": "Kolar",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 27,
+    "ht": "6'6",
+    "wt": 250,
+    "exp": 5,
+    "col": "Iowa State",
+    "st": [
+     [
+      "167",
+      "Vastaanottojaardit"
+     ],
+     [
+      "18",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "TE · 167 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 65,
+    "name": "Logan Taylor",
+    "short": "Taylor",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 24,
+    "ht": "6'7",
+    "wt": 312,
+    "exp": 0,
+    "col": "Boston College",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 60,
+    "name": "Jacob Spomer",
+    "short": "Spomer",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 290,
+    "exp": 0,
+    "col": "Fresno State",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 73,
+    "name": "Alex Harkey",
+    "short": "Harkey",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 327,
+    "exp": 0,
+    "col": "Oregon",
+    "st": [],
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 77,
+    "name": "Travis Burke",
+    "short": "Burke",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 23,
+    "ht": "6'9",
+    "wt": 315,
+    "exp": 0,
+    "col": "Memphis",
+    "st": [],
+    "inj": "Epävarma",
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 84,
+    "name": "KeAndre Lambert-Smith",
+    "short": "Lambert-Smith",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 182,
+    "exp": 2,
+    "col": "Auburn",
+    "st": [
+     [
+      "106",
+      "Vastaanottojaardit"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 106 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Dalvin Tomlinson",
+    "short": "Tomlinson",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 32,
+    "ht": "6'3",
+    "wt": 317,
+    "exp": 10,
+    "col": "Alabama",
+    "st": [
+     [
+      "23",
+      "Taklaukset"
+     ],
+     [
+      "2,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "NT · 23 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 91,
+    "name": "Nick Barrett",
+    "short": "Barrett",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'3",
+    "wt": 327,
+    "exp": 0,
+    "col": "South Carolina",
+    "st": [
+     [
+      "16",
+      "Taklaukset"
+     ],
+     [
+      "0,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 16 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 43,
+    "name": "Troy Dye",
+    "short": "Dye",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 30,
+    "ht": "6'3",
+    "wt": 225,
+    "exp": 7,
+    "col": "Oregon",
+    "st": [
+     [
+      "39",
+      "Taklaukset"
+     ],
+     [
+      "2,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "ILB · 39 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 58,
+    "name": "Marlowe Wax",
+    "short": "Wax",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 236,
+    "exp": 2,
+    "col": "Syracuse",
+    "st": [
+     [
+      "36",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 36 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Akheem Mesidor",
+    "short": "Mesidor",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 280,
+    "exp": 0,
+    "col": "Miami",
+    "st": [
+     [
+      "31",
+      "Taklaukset"
+     ],
+     [
+      "2,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 31 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 46,
+    "name": "Avery Smith",
+    "short": "Smith",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 22,
+    "ht": "5'10",
+    "wt": 185,
+    "exp": 0,
+    "col": "Toledo",
+    "st": [
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "CB · 1 sieppaukset"
+   },
+   {
+    "u": "def",
+    "n": 27,
+    "name": "RJ Mickens",
+    "short": "Mickens",
+    "pos": "SS",
+    "role": "Strong safety",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 210,
+    "exp": 2,
+    "col": "Clemson",
+    "st": [
+     [
+      "39",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "SS · 39 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 22,
+    "name": "Genesis Smith",
+    "short": "Smith",
+    "pos": "FS",
+    "role": "Free safety",
+    "age": 22,
+    "ht": "6'2",
+    "wt": 204,
+    "exp": 0,
+    "col": "Arizona",
+    "st": [
+     [
+      "31",
+      "Taklaukset"
+     ],
+     [
+      "2",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "FS · 31 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Ladd McConkey",
+    533
+   ],
+   [
+    "Quentin Johnston",
+    452
+   ],
+   [
+    "Tre' Harris",
+    442
+   ],
+   [
+    "Oronde Gadsden",
+    202
+   ],
+   [
+    "Charlie Kolar",
+    167
+   ]
+  ],
+  "rushing": [
+   [
+    "Omarion Hampton",
+    764
+   ],
+   [
+    "Justin Herbert",
+    344
+   ],
+   [
+    "Kimani Vidal",
+    217
+   ],
+   [
+    "Keaton Mitchell",
+    185
+   ],
+   [
+    "DJ Uiagalelei",
+    25
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "312,8",
+   "jaardia / ottelu"
+  ],
+  [
+   "119,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "25",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "17",
+   "riistoa (10 INT, 7 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-108",
+   "pisteero kaudella (231 tehty, 339 päästetty)"
+  ],
+  [
+   "0–6",
+   "kotiotteluissa"
+  ],
+  [
+   "2–5",
+   "vierasotteluissa"
+  ],
+  [
+   "92,3 %",
+   "kenttämaaleista onnistunut (24/26)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

@@ -1,0 +1,1287 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Las Vegas Raiders",
+  "abbr": "LV",
+  "division": "AFC West",
+  "coach": "Klint Kubiak",
+  "season": 2026,
+  "record": "5–8",
+  "ppg": "23,8",
+  "papg": "29,3",
+  "color": "#000000",
+  "color2": "#a5acaf"
+ },
+ "next": {
+  "week": 15,
+  "opp": "DEN",
+  "title": "Denver Broncos (10–3)",
+  "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "MIA",
+   "pf": 27,
+   "pa": 13,
+   "head": "Kirk Cousins syötti: 21/30, 160 jaardia, 3 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 27–13 Miami Dolphins.",
+    "Kirk Cousins syötti: 21/30, 160 jaardia, 3 TD, 2 sieppausta. Ashton Jeanty juoksi: 23 yritystä, 102 jaardia. Ashton Jeanty nappasi: 6 koppia, 45 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@LAC",
+   "pf": 26,
+   "pa": 14,
+   "head": "Kirk Cousins syötti: 19/29, 253 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): Las Vegas Raiders 26–14 Los Angeles Chargers.",
+    "Kirk Cousins syötti: 19/29, 253 jaardia, 3 TD, 1 sieppausta. Ashton Jeanty juoksi: 21 yritystä, 48 jaardia. Tre Tucker nappasi: 5 koppia, 119 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–0."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@NO",
+   "pf": 35,
+   "pa": 27,
+   "head": "Kirk Cousins syötti: 22/33, 248 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (Caesars Superdome): Las Vegas Raiders 35–27 New Orleans Saints.",
+    "Kirk Cousins syötti: 22/33, 248 jaardia, 3 TD. Ashton Jeanty juoksi: 19 yritystä, 56 jaardia. Brock Bowers nappasi: 10 koppia, 116 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–0."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "KC",
+   "pf": 27,
+   "pa": 30,
+   "head": "Kirk Cousins syötti: 31/52, 365 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 27–30 Kansas City Chiefs.",
+    "Kirk Cousins syötti: 31/52, 365 jaardia, 2 TD, 1 sieppausta. Ashton Jeanty juoksi: 15 yritystä, 58 jaardia. Brock Bowers nappasi: 6 koppia, 86 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–1."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@NE",
+   "pf": 17,
+   "pa": 45,
+   "head": "Kirk Cousins syötti: 19/28, 243 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Gillette Stadium): Las Vegas Raiders 17–45 New England Patriots.",
+    "Kirk Cousins syötti: 19/28, 243 jaardia, 1 TD. Ashton Jeanty juoksi: 10 yritystä, 27 jaardia. Brock Bowers nappasi: 8 koppia, 110 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "BUF",
+   "pf": 30,
+   "pa": 33,
+   "head": "Kirk Cousins syötti: 23/41, 313 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 30–33 Buffalo Bills.",
+    "Kirk Cousins syötti: 23/41, 313 jaardia, 2 TD, 1 sieppausta. Mike Washington Jr. juoksi: 9 yritystä, 43 jaardia. Tre Tucker nappasi: 5 koppia, 97 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 3–3."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "LAR",
+   "pf": 21,
+   "pa": 35,
+   "head": "Kirk Cousins syötti: 26/44, 295 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 21–35 Los Angeles Rams.",
+    "Kirk Cousins syötti: 26/44, 295 jaardia, 2 TD. Mike Washington Jr. juoksi: 6 yritystä, 27 jaardia. Tre Tucker nappasi: 5 koppia, 103 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–4."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@NYJ",
+   "pf": 38,
+   "pa": 33,
+   "head": "Kirk Cousins syötti: 19/26, 247 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (MetLife Stadium): Las Vegas Raiders 38–33 New York Jets.",
+    "Kirk Cousins syötti: 19/26, 247 jaardia, 3 TD. Mike Washington Jr. juoksi: 25 yritystä, 83 jaardia. Brock Bowers nappasi: 7 koppia, 92 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 4–4."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@SF",
+   "pf": 17,
+   "pa": 38,
+   "head": "Kirk Cousins syötti: 22/32, 216 jaardia, 1 TD, 3 sieppausta",
+   "recap": [
+    "Vierasottelu (Levi's Stadium): Las Vegas Raiders 17–38 San Francisco 49ers.",
+    "Kirk Cousins syötti: 22/32, 216 jaardia, 1 TD, 3 sieppausta. Ashton Jeanty juoksi: 6 yritystä, 25 jaardia. Brock Bowers nappasi: 7 koppia, 111 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–5."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "SEA",
+   "pf": 13,
+   "pa": 21,
+   "head": "Fernando Mendoza syötti: 17/29, 143 jaardia",
+   "recap": [
+    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 13–21 Seattle Seahawks.",
+    "Fernando Mendoza syötti: 17/29, 143 jaardia. Mike Washington Jr. juoksi: 8 yritystä, 23 jaardia. Ashton Jeanty nappasi: 4 koppia, 46 jaardia.",
+    "Ottelun jälkeen tilanne 4–6."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@DEN",
+   "pf": 24,
+   "pa": 38,
+   "head": "Fernando Mendoza syötti: 18/37, 267 jaardia, 3 TD, 1 sieppau",
+   "recap": [
+    "Vierasottelu (Empower Field at Mile High): Las Vegas Raiders 24–38 Denver Broncos.",
+    "Fernando Mendoza syötti: 18/37, 267 jaardia, 3 TD, 1 sieppausta. Ashton Jeanty juoksi: 11 yritystä, 79 jaardia. Ashton Jeanty nappasi: 5 koppia, 90 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–7."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@CLE",
+   "pf": 16,
+   "pa": 13,
+   "head": "Fernando Mendoza syötti: 11/15, 174 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Huntington Bank Field): Las Vegas Raiders 16–13 Cleveland Browns.",
+    "Fernando Mendoza syötti: 11/15, 174 jaardia, 1 TD. Ashton Jeanty juoksi: 15 yritystä, 42 jaardia. Michael Mayer nappasi: 5 koppia, 73 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–7."
+   ]
+  },
+  {
+   "wk": 13,
+   "bye": true
+  },
+  {
+   "wk": 14,
+   "opp": "LAC",
+   "pf": 18,
+   "pa": 41,
+   "head": "Fernando Mendoza syötti: 17/33, 211 jaardia",
+   "recap": [
+    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 18–41 Los Angeles Chargers.",
+    "Fernando Mendoza syötti: 17/33, 211 jaardia. Mike Washington Jr. juoksi: 8 yritystä, 58 jaardia. Tre Tucker nappasi: 5 koppia, 87 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–8."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "DEN",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona Denver Broncos (10–3)",
+   "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+   "preview": [
+    "Las Vegas Raiders (5–8) isännöi Denver Broncos -joukkueen (10–3), Allegiant Stadium.",
+    "Las Vegas Raiders: 3. sijalla, AFC West. Denver Broncos: 1. sijalla, AFC West.",
+    "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "TEN",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 16.05 ET = 23.05 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "@ARI",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 16.05 ET = 23.05 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 18,
+   "opp": "@KC",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 15,
+   "name": "Fernando Mendoza",
+   "short": "Mendoza",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 23,
+   "ht": "6'5",
+   "wt": 225,
+   "exp": 0,
+   "col": "Indiana",
+   "st": [
+    [
+     "843",
+     "Syöttöjaardit"
+    ],
+    [
+     "4",
+     "Syöttö-TD"
+    ],
+    [
+     "1",
+     "Sieppauksia"
+    ],
+    [
+     "76",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Aidan O'Connell"
+  },
+  {
+   "u": "off",
+   "n": 2,
+   "name": "Ashton Jeanty",
+   "short": "Jeanty",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 23,
+   "ht": "5'8",
+   "wt": 208,
+   "exp": 2,
+   "col": "Boise State",
+   "st": [
+    [
+     "555",
+     "Juoksujaardit"
+    ],
+    [
+     "1",
+     "Juoksu-TD"
+    ],
+    [
+     "58",
+     "Kiinniotot"
+    ],
+    [
+     "602",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Mike Washington Jr."
+  },
+  {
+   "u": "off",
+   "n": 89,
+   "name": "Brock Bowers",
+   "short": "Bowers",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 235,
+   "exp": 3,
+   "col": "Georgia",
+   "st": [
+    [
+     "731",
+     "Vastaanottojaardit"
+    ],
+    [
+     "53",
+     "Kiinniotot"
+    ],
+    [
+     "6",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Michael Mayer"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "Kolton Miller",
+   "short": "Miller",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 31,
+   "ht": "6'8",
+   "wt": 326,
+   "exp": 9,
+   "col": "UCLA",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Charles Grant"
+  },
+  {
+   "u": "off",
+   "n": 70,
+   "name": "Spencer Burford",
+   "short": "Burford",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 300,
+   "exp": 5,
+   "col": "UTSA",
+   "st": [],
+   "inj": "Epävarma",
+   "x": 40,
+   "y": 48,
+   "bk": "Bryce Cabeldue"
+  },
+  {
+   "u": "off",
+   "n": 65,
+   "name": "Tyler Linderbaum",
+   "short": "Linderbaum",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 305,
+   "exp": 5,
+   "col": "Iowa",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Trey Zuhn III"
+  },
+  {
+   "u": "off",
+   "n": 66,
+   "name": "Trey Zuhn III",
+   "short": "Zuhn III",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 24,
+   "ht": "6'7",
+   "wt": 319,
+   "exp": 0,
+   "col": "Texas A&M",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Caleb Rogers"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "DJ Glaze",
+   "short": "Glaze",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 331,
+   "exp": 3,
+   "col": "Maryland",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "–"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "Tre Tucker",
+   "short": "Tucker",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 25,
+   "ht": "5'8",
+   "wt": 182,
+   "exp": 4,
+   "col": "Cincinnati",
+   "st": [
+    [
+     "699",
+     "Vastaanottojaardit"
+    ],
+    [
+     "42",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Dareke Young"
+  },
+  {
+   "u": "off",
+   "n": 9,
+   "name": "Jalen Nailor",
+   "short": "Nailor",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 5,
+   "col": "Michigan State",
+   "st": [
+    [
+     "144",
+     "Vastaanottojaardit"
+    ],
+    [
+     "17",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Malik Benson"
+  },
+  {
+   "u": "off",
+   "n": 18,
+   "name": "Jack Bech",
+   "short": "Bech",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 214,
+   "exp": 2,
+   "col": "TCU",
+   "st": [
+    [
+     "212",
+     "Vastaanottojaardit"
+    ],
+    [
+     "19",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 19,
+   "y": 54,
+   "bk": "Dont'e Thornton Jr."
+  },
+  {
+   "u": "def",
+   "n": 94,
+   "name": "Folorunso Fatukasi",
+   "short": "Fatukasi",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 31,
+   "ht": "6'4",
+   "wt": 318,
+   "exp": 8,
+   "col": "UConn",
+   "st": [
+    [
+     "25",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 69,
+   "name": "Adam Butler",
+   "short": "Butler",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 32,
+   "ht": "6'4",
+   "wt": 301,
+   "exp": 9,
+   "col": "Vanderbilt",
+   "st": [
+    [
+     "24",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Chris Williams"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Tonka Hemingway",
+   "short": "Hemingway",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 284,
+   "exp": 2,
+   "col": "South Carolina",
+   "st": [
+    [
+     "20",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Thomas Booker IV"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Maxx Crosby",
+   "short": "Crosby",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 255,
+   "exp": 8,
+   "col": "Eastern Michigan",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ],
+    [
+     "5,5",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Malcolm Koonce"
+  },
+  {
+   "u": "def",
+   "n": 17,
+   "name": "Nakobe Dean",
+   "short": "Dean",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 230,
+   "exp": 5,
+   "col": "Georgia",
+   "st": [
+    [
+     "139",
+     "Taklaukset"
+    ],
+    [
+     "2,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Tommy Eichenberg"
+  },
+  {
+   "u": "def",
+   "n": 7,
+   "name": "Quay Walker",
+   "short": "Walker",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 240,
+   "exp": 5,
+   "col": "Georgia",
+   "st": [
+    [
+     "102",
+     "Taklaukset"
+    ],
+    [
+     "2,5",
+     "Säkit"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Cody Lindenberg"
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Kwity Paye",
+   "short": "Paye",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 265,
+   "exp": 6,
+   "col": "Michigan",
+   "st": [
+    [
+     "36",
+     "Taklaukset"
+    ],
+    [
+     "5,0",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Patrick Johnson"
+  },
+  {
+   "u": "def",
+   "n": 5,
+   "name": "Eric Stokes",
+   "short": "Stokes",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 193,
+   "exp": 6,
+   "col": "Georgia",
+   "st": [
+    [
+     "52",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Darien Porter"
+  },
+  {
+   "u": "def",
+   "n": 11,
+   "name": "Jeremy Chinn",
+   "short": "Chinn",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 220,
+   "exp": 7,
+   "col": "Southern Illinois",
+   "st": [
+    [
+     "90",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Dalton Johnson"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Treydan Stukes",
+   "short": "Stukes",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 200,
+   "exp": 0,
+   "col": "Arizona",
+   "st": [
+    [
+     "58",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Isaiah Pola-Mao"
+  },
+  {
+   "u": "def",
+   "n": 28,
+   "name": "Jermod McCoy",
+   "short": "McCoy",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 21,
+   "ht": "6'0",
+   "wt": 193,
+   "exp": 0,
+   "col": "Tennessee",
+   "st": [
+    [
+     "16",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Hezekiah Masses"
+  },
+  {
+   "u": "st",
+   "n": 47,
+   "name": "Alex Ward",
+   "short": "Ward",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 240,
+   "exp": 4,
+   "col": "UCF",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 6,
+   "name": "AJ Cole",
+   "short": "Cole",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 31,
+   "ht": "6'4",
+   "wt": 220,
+   "exp": 8,
+   "col": "NC State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 14,
+   "name": "Matt Gay",
+   "short": "Gay",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 32,
+   "ht": "6'0",
+   "wt": 232,
+   "exp": 7,
+   "col": "Utah",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Malik Benson",
+   "short": "Benson",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 195,
+   "exp": 0,
+   "col": "Oregon",
+   "st": [
+    [
+     "12",
+     "Vastaanottojaardit"
+    ],
+    [
+     "-8",
+     "Juoksujaardit"
+    ],
+    [
+     "2",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Deven Thompkins"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 12,
+    "name": "Aidan O'Connell",
+    "short": "O'Connell",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 28,
+    "ht": "6'3",
+    "wt": 206,
+    "exp": 4,
+    "col": "Purdue",
+    "st": [
+     [
+      "92",
+      "Syöttöjaardit"
+     ],
+     [
+      "1",
+      "Syöttö-TD"
+     ]
+    ],
+    "desc": "QB · 92 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 4,
+    "name": "Mike Washington Jr.",
+    "short": "Washington Jr.",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 228,
+    "exp": 0,
+    "col": "Arkansas",
+    "st": [
+     [
+      "417",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ],
+     [
+      "15",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 417 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 87,
+    "name": "Michael Mayer",
+    "short": "Mayer",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 256,
+    "exp": 4,
+    "col": "Notre Dame",
+    "st": [
+     [
+      "508",
+      "Vastaanottojaardit"
+     ],
+     [
+      "50",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 508 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 60,
+    "name": "Charles Grant",
+    "short": "Grant",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 304,
+    "exp": 2,
+    "col": "William & Mary",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 77,
+    "name": "Bryce Cabeldue",
+    "short": "Cabeldue",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 308,
+    "exp": 2,
+    "col": "Kansas",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 76,
+    "name": "Caleb Rogers",
+    "short": "Rogers",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 312,
+    "exp": 2,
+    "col": "Texas Tech",
+    "st": [],
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 81,
+    "name": "Dareke Young",
+    "short": "Young",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 27,
+    "ht": "6'2",
+    "wt": 224,
+    "exp": 5,
+    "col": "Lenoir Rhyne",
+    "st": [
+     [
+      "36",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 36 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 10,
+    "name": "Dont'e Thornton Jr.",
+    "short": "Thornton Jr.",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "6'5",
+    "wt": 205,
+    "exp": 2,
+    "col": "Tennessee",
+    "st": [],
+    "desc": "WR"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 72,
+    "name": "Chris Williams",
+    "short": "Williams",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 28,
+    "ht": "6'2",
+    "wt": 298,
+    "exp": 5,
+    "col": "Wagner",
+    "st": [
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "NT · 1,0 säkit"
+   },
+   {
+    "u": "def",
+    "n": 99,
+    "name": "Thomas Booker IV",
+    "short": "Booker IV",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 301,
+    "exp": 4,
+    "col": "Stanford",
+    "st": [
+     [
+      "14",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DE · 14 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 51,
+    "name": "Malcolm Koonce",
+    "short": "Koonce",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 28,
+    "ht": "6'3",
+    "wt": 243,
+    "exp": 6,
+    "col": "Buffalo",
+    "st": [
+     [
+      "14",
+      "Taklaukset"
+     ],
+     [
+      "3,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 14 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 44,
+    "name": "Tommy Eichenberg",
+    "short": "Eichenberg",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 234,
+    "exp": 3,
+    "col": "Ohio State",
+    "st": [
+     [
+      "29",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 29 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 55,
+    "name": "Cody Lindenberg",
+    "short": "Lindenberg",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 236,
+    "exp": 2,
+    "col": "Minnesota",
+    "st": [
+     [
+      "11",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 11 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 93,
+    "name": "Patrick Johnson",
+    "short": "Johnson",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 28,
+    "ht": "6'2",
+    "wt": 248,
+    "exp": 6,
+    "col": "Tulane",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 26,
+    "name": "Darien Porter",
+    "short": "Porter",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 195,
+    "exp": 2,
+    "col": "Iowa State",
+    "st": [
+     [
+      "27",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 27 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 43,
+    "name": "Dalton Johnson",
+    "short": "Johnson",
+    "pos": "SS",
+    "role": "Strong safety",
+    "age": 23,
+    "ht": "5'11",
+    "wt": 198,
+    "exp": 0,
+    "col": "Arizona",
+    "st": [],
+    "desc": "SS"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Brock Bowers",
+    731
+   ],
+   [
+    "Tre Tucker",
+    699
+   ],
+   [
+    "Ashton Jeanty",
+    602
+   ],
+   [
+    "Michael Mayer",
+    508
+   ],
+   [
+    "Jack Bech",
+    212
+   ]
+  ],
+  "rushing": [
+   [
+    "Ashton Jeanty",
+    555
+   ],
+   [
+    "Mike Washington Jr.",
+    417
+   ],
+   [
+    "Fernando Mendoza",
+    76
+   ],
+   [
+    "Dylan Laube",
+    11
+   ],
+   [
+    "Michael Mayer",
+    2
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "334,5",
+   "jaardia / ottelu"
+  ],
+  [
+   "81,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "29",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "19",
+   "riistoa (9 INT, 10 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-72",
+   "pisteero kaudella (309 tehty, 381 päästetty)"
+  ],
+  [
+   "1–5",
+   "kotiotteluissa"
+  ],
+  [
+   "4–3",
+   "vierasotteluissa"
+  ],
+  [
+   "90,6 %",
+   "kenttämaaleista onnistunut (29/32)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

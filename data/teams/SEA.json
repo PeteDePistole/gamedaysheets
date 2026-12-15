@@ -1,0 +1,1324 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Seattle Seahawks",
+  "abbr": "SEA",
+  "division": "NFC West",
+  "coach": "Mike Macdonald",
+  "season": 2026,
+  "record": "8–5",
+  "ppg": "24,2",
+  "papg": "16,5",
+  "color": "#002a5c",
+  "color2": "#69be28"
+ },
+ "next": {
+  "week": 15,
+  "opp": "PHI",
+  "title": "Philadelphia Eagles (4–9)",
+  "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
+  "short": "LA 19.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "NE",
+   "pf": 13,
+   "pa": 10,
+   "head": "Drew Lock syötti: 16/22, 187 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 13–10 New England Patriots.",
+    "Drew Lock syötti: 16/22, 187 jaardia, 1 TD. Jadarian Price juoksi: 10 yritystä, 52 jaardia. Jaxon Smith-Njigba nappasi: 8 koppia, 122 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@ARI",
+   "pf": 31,
+   "pa": 7,
+   "head": "Drew Lock syötti: 19/26, 235 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (State Farm Stadium): Seattle Seahawks 31–7 Arizona Cardinals.",
+    "Drew Lock syötti: 19/26, 235 jaardia, 3 TD. Emanuel Wilson juoksi: 21 yritystä, 92 jaardia. Jaxon Smith-Njigba nappasi: 9 koppia, 155 jaardia, 3 TD.",
+    "Ottelun jälkeen tilanne 2–0."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@WAS",
+   "pf": 31,
+   "pa": 33,
+   "head": "Sam Darnold syötti: 31/45, 379 jaardia, 4 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Northwest Stadium): Seattle Seahawks 31–33 Washington Commanders.",
+    "Sam Darnold syötti: 31/45, 379 jaardia, 4 TD, 2 sieppausta. Jadarian Price juoksi: 5 yritystä, 15 jaardia. Jaxon Smith-Njigba nappasi: 10 koppia, 128 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "LAC",
+   "pf": 30,
+   "pa": 23,
+   "head": "Sam Darnold syötti: 13/22, 168 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 30–23 Los Angeles Chargers.",
+    "Sam Darnold syötti: 13/22, 168 jaardia, 2 TD, 1 sieppausta. Emanuel Wilson juoksi: 21 yritystä, 81 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 5 koppia, 76 jaardia.",
+    "Ottelun jälkeen tilanne 3–1."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "SF",
+   "pf": 29,
+   "pa": 32,
+   "head": "Sam Darnold syötti: 18/29, 195 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 29–32 San Francisco 49ers.",
+    "Sam Darnold syötti: 18/29, 195 jaardia, 1 TD, 2 sieppausta. Emanuel Wilson juoksi: 20 yritystä, 61 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 5 koppia, 102 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@DEN",
+   "pf": 14,
+   "pa": 17,
+   "ot": true,
+   "head": "Sam Darnold syötti: 27/51, 278 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Empower Field at Mile High): Seattle Seahawks 14–17 Denver Broncos jatkoajalla.",
+    "Sam Darnold syötti: 27/51, 278 jaardia, 2 sieppausta. Emanuel Wilson juoksi: 14 yritystä, 52 jaardia. Jaxon Smith-Njigba nappasi: 12 koppia, 134 jaardia.",
+    "Ottelun jälkeen tilanne 3–3."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "KC",
+   "pf": 20,
+   "pa": 3,
+   "head": "Sam Darnold syötti: 20/28, 257 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 20–3 Kansas City Chiefs.",
+    "Sam Darnold syötti: 20/28, 257 jaardia, 1 TD, 1 sieppausta. Emanuel Wilson juoksi: 24 yritystä, 100 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 9 koppia, 150 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–3."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "CHI",
+   "pf": 17,
+   "pa": 34,
+   "head": "Sam Darnold syötti: 17/34, 188 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 17–34 Chicago Bears.",
+    "Sam Darnold syötti: 17/34, 188 jaardia, 2 TD, 1 sieppausta. Jadarian Price juoksi: 10 yritystä, 29 jaardia. Jaxon Smith-Njigba nappasi: 6 koppia, 118 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–4."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "ARI",
+   "pf": 17,
+   "pa": 3,
+   "head": "Drew Lock syötti: 19/28, 175 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 17–3 Arizona Cardinals.",
+    "Drew Lock syötti: 19/28, 175 jaardia, 1 TD. Zach Charbonnet juoksi: 16 yritystä, 77 jaardia. Jadarian Price nappasi: 4 koppia, 54 jaardia.",
+    "Ottelun jälkeen tilanne 5–4."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@LV",
+   "pf": 21,
+   "pa": 13,
+   "head": "Drew Lock syötti: 14/17, 240 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Allegiant Stadium): Seattle Seahawks 21–13 Las Vegas Raiders.",
+    "Drew Lock syötti: 14/17, 240 jaardia, 2 TD. Zach Charbonnet juoksi: 20 yritystä, 94 jaardia. Jaxon Smith-Njigba nappasi: 8 koppia, 171 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–4."
+   ]
+  },
+  {
+   "wk": 11,
+   "bye": true
+  },
+  {
+   "wk": 12,
+   "opp": "@SF",
+   "pf": 17,
+   "pa": 20,
+   "head": "Sam Darnold syötti: 19/27, 211 jaardia, 2 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Levi's Stadium): Seattle Seahawks 17–20 San Francisco 49ers.",
+    "Sam Darnold syötti: 19/27, 211 jaardia, 2 TD, 2 sieppausta. Zach Charbonnet juoksi: 15 yritystä, 58 jaardia. Jaxon Smith-Njigba nappasi: 7 koppia, 138 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–5."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "DAL",
+   "pf": 36,
+   "pa": 10,
+   "head": "Sam Darnold syötti: 10/14, 137 jaardia",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 36–10 Dallas Cowboys.",
+    "Sam Darnold syötti: 10/14, 137 jaardia. Zach Charbonnet juoksi: 23 yritystä, 111 jaardia, 2 TD. AJ Barner nappasi: 1 koppia, 34 jaardia.",
+    "Ottelun jälkeen tilanne 7–5."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "NYG",
+   "pf": 38,
+   "pa": 10,
+   "head": "Sam Darnold syötti: 14/18, 234 jaardia, 5 TD",
+   "recap": [
+    "Kotiottelu (Lumen Field): Seattle Seahawks 38–10 New York Giants.",
+    "Sam Darnold syötti: 14/18, 234 jaardia, 5 TD. Emanuel Wilson juoksi: 10 yritystä, 72 jaardia. Jaxon Smith-Njigba nappasi: 7 koppia, 171 jaardia, 3 TD.",
+    "Ottelun jälkeen tilanne 8–5."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@PHI",
+   "label": "LA 19.12.",
+   "upcoming": true,
+   "head": "Vieraissa Philadelphia Eagles (4–9)",
+   "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
+   "preview": [
+    "Seattle Seahawks (8–5) kohtaa vieraissa Philadelphia Eagles -joukkueen (4–9), Lincoln Financial Field.",
+    "Seattle Seahawks: 2. sijalla, NFC West. Philadelphia Eagles: 4. sijalla, NFC East.",
+    "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "LAR",
+   "label": "PE 25.12.",
+   "future": true,
+   "when": "Pe 25.12. · 20.15 ET = la 03.15 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "@CAR",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "@LAR",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Sam Darnold",
+   "short": "Darnold",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 29,
+   "ht": "6'3",
+   "wt": 225,
+   "exp": 9,
+   "col": "USC",
+   "st": [
+    [
+     "2 060",
+     "Syöttöjaardit"
+    ],
+    [
+     "17",
+     "Syöttö-TD"
+    ],
+    [
+     "11",
+     "Sieppauksia"
+    ],
+    [
+     "106",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Jalen Milroe"
+  },
+  {
+   "u": "off",
+   "n": 26,
+   "name": "Zach Charbonnet",
+   "short": "Charbonnet",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 220,
+   "exp": 4,
+   "col": "UCLA",
+   "st": [
+    [
+     "428",
+     "Juoksujaardit"
+    ],
+    [
+     "2",
+     "Juoksu-TD"
+    ],
+    [
+     "11",
+     "Kiinniotot"
+    ],
+    [
+     "65",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Emanuel Wilson"
+  },
+  {
+   "u": "off",
+   "n": 88,
+   "name": "AJ Barner",
+   "short": "Barner",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 24,
+   "ht": "6'6",
+   "wt": 251,
+   "exp": 3,
+   "col": "Michigan",
+   "st": [
+    [
+     "289",
+     "Vastaanottojaardit"
+    ],
+    [
+     "32",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Eric Saubert"
+  },
+  {
+   "u": "off",
+   "n": 67,
+   "name": "Charles Cross",
+   "short": "Cross",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 26,
+   "ht": "6'5",
+   "wt": 317,
+   "exp": 5,
+   "col": "Mississippi State",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Josh Jones"
+  },
+  {
+   "u": "off",
+   "n": 53,
+   "name": "Quenton Nelson",
+   "short": "Nelson",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 30,
+   "ht": "6'5",
+   "wt": 330,
+   "exp": 9,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Beau Stephens"
+  },
+  {
+   "u": "off",
+   "n": 61,
+   "name": "Jalen Sundell",
+   "short": "Sundell",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 301,
+   "exp": 3,
+   "col": "North Dakota State",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Olu Oluwatimi"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Grey Zabel",
+   "short": "Zabel",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 24,
+   "ht": "6'6",
+   "wt": 316,
+   "exp": 2,
+   "col": "North Dakota State",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Beau Stephens"
+  },
+  {
+   "u": "off",
+   "n": 72,
+   "name": "Abraham Lucas",
+   "short": "Lucas",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 28,
+   "ht": "6'6",
+   "wt": 322,
+   "exp": 5,
+   "col": "Washington State",
+   "st": [],
+   "inj": "Pois",
+   "x": 70,
+   "y": 48,
+   "bk": "Josh Jones"
+  },
+  {
+   "u": "off",
+   "n": 11,
+   "name": "Jaxon Smith-Njigba",
+   "short": "Smith-Njigba",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 24,
+   "ht": "6'0",
+   "wt": 197,
+   "exp": 4,
+   "col": "Ohio State",
+   "st": [
+    [
+     "1 548",
+     "Vastaanottojaardit"
+    ],
+    [
+     "95",
+     "Kiinniotot"
+    ],
+    [
+     "14",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Tory Horton"
+  },
+  {
+   "u": "off",
+   "n": 22,
+   "name": "Rashid Shaheed",
+   "short": "Shaheed",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 180,
+   "exp": 5,
+   "col": "Weber State",
+   "st": [
+    [
+     "210",
+     "Vastaanottojaardit"
+    ],
+    [
+     "21",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Irv Charles"
+  },
+  {
+   "u": "off",
+   "n": 10,
+   "name": "Cooper Kupp",
+   "short": "Kupp",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 33,
+   "ht": "6'1",
+   "wt": 205,
+   "exp": 10,
+   "col": "Eastern Washington",
+   "st": [
+    [
+     "324",
+     "Vastaanottojaardit"
+    ],
+    [
+     "29",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Jake Bobo"
+  },
+  {
+   "u": "def",
+   "n": 99,
+   "name": "Leonard Williams",
+   "short": "Williams",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 32,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 12,
+   "col": "USC",
+   "st": [
+    [
+     "34",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Mike Morris"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Byron Murphy II",
+   "short": "Murphy II",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 24,
+   "ht": "6'0",
+   "wt": 306,
+   "exp": 3,
+   "col": "Texas",
+   "st": [
+    [
+     "51",
+     "Taklaukset"
+    ],
+    [
+     "7,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Brandon Pili"
+  },
+  {
+   "u": "def",
+   "n": 90,
+   "name": "Jarran Reed",
+   "short": "Reed",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 33,
+   "ht": "6'3",
+   "wt": 315,
+   "exp": 11,
+   "col": "Alabama",
+   "st": [
+    [
+     "20",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 64,
+   "y": 40,
+   "bk": "Rylie Mills"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "DeMarcus Lawrence",
+   "short": "Lawrence",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 34,
+   "ht": "6'3",
+   "wt": 254,
+   "exp": 13,
+   "col": "Boise State",
+   "st": [
+    [
+     "31",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Dante Fowler Jr."
+  },
+  {
+   "u": "def",
+   "n": 32,
+   "name": "Drake Thomas",
+   "short": "Thomas",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 228,
+   "exp": 4,
+   "col": "NC State",
+   "st": [
+    [
+     "68",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Tyrice Knight"
+  },
+  {
+   "u": "def",
+   "n": 13,
+   "name": "Ernest Jones IV",
+   "short": "Jones IV",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 233,
+   "exp": 6,
+   "col": "South Carolina",
+   "st": [
+    [
+     "123",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Patrick O'Connell"
+  },
+  {
+   "u": "def",
+   "n": 7,
+   "name": "Uchenna Nwosu",
+   "short": "Nwosu",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 265,
+   "exp": 9,
+   "col": "USC",
+   "st": [
+    [
+     "18",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Derick Hall"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Devon Witherspoon",
+   "short": "Witherspoon",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'0",
+   "wt": 185,
+   "exp": 4,
+   "col": "Illinois",
+   "st": [
+    [
+     "72",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Nehemiah Pritchett"
+  },
+  {
+   "u": "def",
+   "n": 39,
+   "name": "Ty Okada",
+   "short": "Okada",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 27,
+   "ht": "5'11",
+   "wt": 200,
+   "exp": 2,
+   "col": "Montana State",
+   "st": [
+    [
+     "34",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Epätodennäköinen",
+   "x": 64,
+   "y": 74,
+   "bk": "Bud Clark"
+  },
+  {
+   "u": "def",
+   "n": 20,
+   "name": "Julian Love",
+   "short": "Love",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 28,
+   "ht": "5'11",
+   "wt": 195,
+   "exp": 8,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "60",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Rodney Thomas II"
+  },
+  {
+   "u": "def",
+   "n": 29,
+   "name": "Josh Jobe",
+   "short": "Jobe",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 28,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 5,
+   "col": "Alabama",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Trevon Diggs"
+  },
+  {
+   "u": "st",
+   "n": 46,
+   "name": "Jacob Bobenmoyer",
+   "short": "Bobenmoyer",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 240,
+   "exp": 7,
+   "col": "Northern Colorado",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "Chris Stoll"
+  },
+  {
+   "u": "st",
+   "n": 4,
+   "name": "Michael Dickson",
+   "short": "Dickson",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 208,
+   "exp": 9,
+   "col": "Texas",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 5,
+   "name": "Jason Myers",
+   "short": "Myers",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 35,
+   "ht": "5'10",
+   "wt": 190,
+   "exp": 12,
+   "col": "Marist",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 22,
+   "name": "Rashid Shaheed",
+   "short": "Shaheed",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 180,
+   "exp": 5,
+   "col": "Weber State",
+   "st": [
+    [
+     "210",
+     "Vastaanottojaardit"
+    ],
+    [
+     "39",
+     "Juoksujaardit"
+    ],
+    [
+     "21",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Tory Horton"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 6,
+    "name": "Jalen Milroe",
+    "short": "Milroe",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 216,
+    "exp": 2,
+    "col": "Alabama",
+    "st": [],
+    "desc": "QB"
+   },
+   {
+    "u": "off",
+    "n": 23,
+    "name": "Emanuel Wilson",
+    "short": "Wilson",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 27,
+    "ht": "5'10",
+    "wt": 226,
+    "exp": 4,
+    "col": "Fort Valley State",
+    "st": [
+     [
+      "562",
+      "Juoksujaardit"
+     ],
+     [
+      "3",
+      "Juoksu-TD"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ],
+     [
+      "80",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 562 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 81,
+    "name": "Eric Saubert",
+    "short": "Saubert",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 32,
+    "ht": "6'5",
+    "wt": 248,
+    "exp": 9,
+    "col": "Drake",
+    "st": [
+     [
+      "30",
+      "Vastaanottojaardit"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 30 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 74,
+    "name": "Josh Jones",
+    "short": "Jones",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 29,
+    "ht": "6'7",
+    "wt": 339,
+    "exp": 7,
+    "col": "Houston",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 70,
+    "name": "Beau Stephens",
+    "short": "Stephens",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 24,
+    "ht": "6'5",
+    "wt": 315,
+    "exp": 0,
+    "col": "Iowa",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 55,
+    "name": "Olu Oluwatimi",
+    "short": "Oluwatimi",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 309,
+    "exp": 4,
+    "col": "Michigan",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 15,
+    "name": "Tory Horton",
+    "short": "Horton",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 196,
+    "exp": 2,
+    "col": "Colorado State",
+    "st": [
+     [
+      "115",
+      "Vastaanottojaardit"
+     ],
+     [
+      "10",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 115 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 85,
+    "name": "Irv Charles",
+    "short": "Charles",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 29,
+    "ht": "6'4",
+    "wt": 219,
+    "exp": 4,
+    "col": "IU Pennsylvania",
+    "st": [],
+    "inj": "Epävarma",
+    "desc": "WR"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Mike Morris",
+    "short": "Morris",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 306,
+    "exp": 4,
+    "col": "Michigan",
+    "st": [
+     [
+      "17",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 17 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Brandon Pili",
+    "short": "Pili",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 334,
+    "exp": 4,
+    "col": "USC",
+    "st": [
+     [
+      "9",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "NT · 9 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 98,
+    "name": "Rylie Mills",
+    "short": "Mills",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 296,
+    "exp": 1,
+    "col": "Notre Dame",
+    "st": [
+     [
+      "16",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 16 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 56,
+    "name": "Dante Fowler Jr.",
+    "short": "Fowler Jr.",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 32,
+    "ht": "6'3",
+    "wt": 264,
+    "exp": 12,
+    "col": "Florida",
+    "st": [
+     [
+      "12",
+      "Taklaukset"
+     ],
+     [
+      "4,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 12 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 48,
+    "name": "Tyrice Knight",
+    "short": "Knight",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 233,
+    "exp": 3,
+    "col": "UTEP",
+    "st": [
+     [
+      "22",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 22 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 52,
+    "name": "Patrick O'Connell",
+    "short": "O'Connell",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 231,
+    "exp": 3,
+    "col": "Montana",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 58,
+    "name": "Derick Hall",
+    "short": "Hall",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 260,
+    "exp": 4,
+    "col": "Auburn",
+    "st": [
+     [
+      "33",
+      "Taklaukset"
+     ],
+     [
+      "5,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 33 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 28,
+    "name": "Nehemiah Pritchett",
+    "short": "Pritchett",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 190,
+    "exp": 3,
+    "col": "Auburn",
+    "st": [
+     [
+      "21",
+      "Taklaukset"
+     ],
+     [
+      "2",
+      "Sieppaukset"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "CB · 21 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Jaxon Smith-Njigba",
+    1548
+   ],
+   [
+    "Cooper Kupp",
+    324
+   ],
+   [
+    "AJ Barner",
+    289
+   ],
+   [
+    "Rashid Shaheed",
+    210
+   ],
+   [
+    "Tory Horton",
+    115
+   ]
+  ],
+  "rushing": [
+   [
+    "Emanuel Wilson",
+    562
+   ],
+   [
+    "Zach Charbonnet",
+    428
+   ],
+   [
+    "Jadarian Price",
+    235
+   ],
+   [
+    "George Holani",
+    117
+   ],
+   [
+    "Sam Darnold",
+    106
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "347,2",
+   "jaardia / ottelu"
+  ],
+  [
+   "123,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "36",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "19",
+   "riistoa (13 INT, 6 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+99",
+   "pisteero kaudella (314 tehty, 215 päästetty)"
+  ],
+  [
+   "6–2",
+   "kotiotteluissa"
+  ],
+  [
+   "2–3",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "voittoa putkeen"
+  ],
+  [
+   "87,5 %",
+   "kenttämaaleista onnistunut (21/24)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

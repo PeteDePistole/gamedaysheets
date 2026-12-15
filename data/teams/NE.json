@@ -1,0 +1,1289 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "New England Patriots",
+  "abbr": "NE",
+  "division": "AFC East",
+  "coach": "Mike Vrabel",
+  "season": 2026,
+  "record": "7–6",
+  "ppg": "22,4",
+  "papg": "22,0",
+  "color": "#002a5c",
+  "color2": "#c60c30"
+ },
+ "next": {
+  "week": 15,
+  "opp": "KC",
+  "title": "Kansas City Chiefs (9–4)",
+  "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
+  "short": "MA 21.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@SEA",
+   "pf": 10,
+   "pa": 13,
+   "head": "Drake Maye syötti: 23/33, 178 jaardia, 1 TD, 3 sieppausta",
+   "recap": [
+    "Vierasottelu (Lumen Field): New England Patriots 10–13 Seattle Seahawks.",
+    "Drake Maye syötti: 23/33, 178 jaardia, 1 TD, 3 sieppausta. Rhamondre Stevenson juoksi: 18 yritystä, 51 jaardia. Mack Hollins nappasi: 4 koppia, 51 jaardia.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "PIT",
+   "pf": 20,
+   "pa": 3,
+   "head": "Drake Maye syötti: 14/22, 208 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Gillette Stadium): New England Patriots 20–3 Pittsburgh Steelers.",
+    "Drake Maye syötti: 14/22, 208 jaardia, 1 sieppausta. TreVeyon Henderson juoksi: 16 yritystä, 76 jaardia, 1 TD. Romeo Doubs nappasi: 3 koppia, 96 jaardia.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@JAX",
+   "pf": 6,
+   "pa": 35,
+   "head": "Drake Maye syötti: 14/25, 199 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (EverBank Stadium): New England Patriots 6–35 Jacksonville Jaguars.",
+    "Drake Maye syötti: 14/25, 199 jaardia, 2 sieppausta. TreVeyon Henderson juoksi: 8 yritystä, 23 jaardia. Mack Hollins nappasi: 6 koppia, 87 jaardia.",
+    "Ottelun jälkeen tilanne 1–2."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@BUF",
+   "pf": 29,
+   "pa": 26,
+   "head": "Drake Maye syötti: 22/37, 269 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Highmark Stadium): New England Patriots 29–26 Buffalo Bills.",
+    "Drake Maye syötti: 22/37, 269 jaardia, 3 TD, 1 sieppausta. Drake Maye juoksi: 8 yritystä, 54 jaardia. Hunter Henry nappasi: 5 koppia, 62 jaardia.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "LV",
+   "pf": 45,
+   "pa": 17,
+   "head": "Drake Maye syötti: 26/34, 374 jaardia, 4 TD",
+   "recap": [
+    "Kotiottelu (Gillette Stadium): New England Patriots 45–17 Las Vegas Raiders.",
+    "Drake Maye syötti: 26/34, 374 jaardia, 4 TD. Rhamondre Stevenson juoksi: 13 yritystä, 64 jaardia, 1 TD. Kyle Williams nappasi: 3 koppia, 91 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "NYJ",
+   "pf": 26,
+   "pa": 19,
+   "head": "Drake Maye syötti: 18/32, 235 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Gillette Stadium): New England Patriots 26–19 New York Jets.",
+    "Drake Maye syötti: 18/32, 235 jaardia, 3 TD. Corey Kiner juoksi: 11 yritystä, 57 jaardia. DeMario Douglas nappasi: 7 koppia, 86 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@CHI",
+   "pf": 24,
+   "pa": 30,
+   "head": "Drake Maye syötti: 24/31, 321 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Soldier Field): New England Patriots 24–30 Chicago Bears.",
+    "Drake Maye syötti: 24/31, 321 jaardia, 2 TD, 1 sieppausta. Drake Maye juoksi: 4 yritystä, 26 jaardia, 1 TD. Rhamondre Stevenson nappasi: 5 koppia, 93 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–3."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@MIA",
+   "pf": 24,
+   "pa": 19,
+   "head": "Drake Maye syötti: 16/20, 199 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Hard Rock Stadium): New England Patriots 24–19 Miami Dolphins.",
+    "Drake Maye syötti: 16/20, 199 jaardia, 2 TD. Rhamondre Stevenson juoksi: 19 yritystä, 82 jaardia. DeMario Douglas nappasi: 3 koppia, 76 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–3."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "GB",
+   "pf": 27,
+   "pa": 45,
+   "head": "Drake Maye syötti: 21/38, 299 jaardia, 3 TD, 3 sieppausta",
+   "recap": [
+    "Kotiottelu (Gillette Stadium): New England Patriots 27–45 Green Bay Packers.",
+    "Drake Maye syötti: 21/38, 299 jaardia, 3 TD, 3 sieppausta. Corey Kiner juoksi: 8 yritystä, 55 jaardia, 1 TD. DeMario Douglas nappasi: 5 koppia, 102 jaardia.",
+    "Ottelun jälkeen tilanne 5–4."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@DET",
+   "pf": 10,
+   "pa": 35,
+   "head": "Tommy DeVito syötti: 12/24, 81 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (FC Bayern Munich Stadium): New England Patriots 10–35 Detroit Lions.",
+    "Tommy DeVito syötti: 12/24, 81 jaardia, 1 TD, 1 sieppausta. Corey Kiner juoksi: 10 yritystä, 25 jaardia. Mack Hollins nappasi: 5 koppia, 48 jaardia.",
+    "Ottelun jälkeen tilanne 5–5."
+   ]
+  },
+  {
+   "wk": 11,
+   "bye": true
+  },
+  {
+   "wk": 12,
+   "opp": "@LAC",
+   "pf": 35,
+   "pa": 10,
+   "head": "Tommy DeVito syötti: 17/22, 188 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (SoFi Stadium): New England Patriots 35–10 Los Angeles Chargers.",
+    "Tommy DeVito syötti: 17/22, 188 jaardia, 2 TD, 1 sieppausta. Rhamondre Stevenson juoksi: 18 yritystä, 109 jaardia, 3 TD. Eli Raridon nappasi: 3 koppia, 69 jaardia.",
+    "Ottelun jälkeen tilanne 6–5."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "BUF",
+   "pf": 26,
+   "pa": 24,
+   "head": "Tommy DeVito syötti: 19/25, 265 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Gillette Stadium): New England Patriots 26–24 Buffalo Bills.",
+    "Tommy DeVito syötti: 19/25, 265 jaardia, 2 TD. Rhamondre Stevenson juoksi: 17 yritystä, 92 jaardia. DeMario Douglas nappasi: 5 koppia, 76 jaardia.",
+    "Ottelun jälkeen tilanne 7–5."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "MIN",
+   "pf": 9,
+   "pa": 10,
+   "head": "Tommy DeVito syötti: 16/33, 163 jaardia, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Gillette Stadium): New England Patriots 9–10 Minnesota Vikings.",
+    "Tommy DeVito syötti: 16/33, 163 jaardia, 2 sieppausta. Rhamondre Stevenson juoksi: 13 yritystä, 34 jaardia. Romeo Doubs nappasi: 4 koppia, 54 jaardia.",
+    "Ottelun jälkeen tilanne 7–6."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@KC",
+   "label": "MA 21.12.",
+   "upcoming": true,
+   "head": "Vieraissa Kansas City Chiefs (9–4)",
+   "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
+   "preview": [
+    "New England Patriots (7–6) kohtaa vieraissa Kansas City Chiefs -joukkueen (9–4), Arrowhead Stadium.",
+    "New England Patriots: 2. sijalla, AFC East. Kansas City Chiefs: 2. sijalla, AFC West.",
+    "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@NYJ",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 17,
+   "opp": "DEN",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+  },
+  {
+   "wk": 18,
+   "opp": "MIA",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 16,
+   "name": "Tommy DeVito",
+   "short": "DeVito",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 28,
+   "ht": "6'2",
+   "wt": 210,
+   "exp": 4,
+   "col": "Illinois",
+   "st": [
+    [
+     "748",
+     "Syöttöjaardit"
+    ],
+    [
+     "5",
+     "Syöttö-TD"
+    ],
+    [
+     "4",
+     "Sieppauksia"
+    ],
+    [
+     "67",
+     "Juoksujaardit"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 50,
+   "y": 70,
+   "bk": "Behren Morton"
+  },
+  {
+   "u": "off",
+   "n": 38,
+   "name": "Rhamondre Stevenson",
+   "short": "Stevenson",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 227,
+   "exp": 6,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "638",
+     "Juoksujaardit"
+    ],
+    [
+     "5",
+     "Juoksu-TD"
+    ],
+    [
+     "39",
+     "Kiinniotot"
+    ],
+    [
+     "315",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Corey Kiner"
+  },
+  {
+   "u": "off",
+   "n": 85,
+   "name": "Hunter Henry",
+   "short": "Henry",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 32,
+   "ht": "6'5",
+   "wt": 249,
+   "exp": 11,
+   "col": "Arkansas",
+   "st": [
+    [
+     "497",
+     "Vastaanottojaardit"
+    ],
+    [
+     "44",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Eli Raridon"
+  },
+  {
+   "u": "off",
+   "n": 66,
+   "name": "Will Campbell",
+   "short": "Campbell",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 22,
+   "ht": "6'6",
+   "wt": 319,
+   "exp": 2,
+   "col": "LSU",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Caleb Lomu"
+  },
+  {
+   "u": "off",
+   "n": 75,
+   "name": "Alijah Vera-Tucker",
+   "short": "Vera-Tucker",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 308,
+   "exp": 6,
+   "col": "USC",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Walter Rouse"
+  },
+  {
+   "u": "off",
+   "n": 55,
+   "name": "Jared Wilson",
+   "short": "Wilson",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 310,
+   "exp": 2,
+   "col": "Georgia",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Ben Brown"
+  },
+  {
+   "u": "off",
+   "n": 65,
+   "name": "Matt Pryor",
+   "short": "Pryor",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 31,
+   "ht": "6'7",
+   "wt": 332,
+   "exp": 9,
+   "col": "TCU",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Ben Brown"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Morgan Moses",
+   "short": "Moses",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 35,
+   "ht": "6'6",
+   "wt": 320,
+   "exp": 13,
+   "col": "Virginia",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Caleb Lomu"
+  },
+  {
+   "u": "off",
+   "n": 87,
+   "name": "Romeo Doubs",
+   "short": "Doubs",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 210,
+   "exp": 5,
+   "col": "Nevada",
+   "st": [
+    [
+     "344",
+     "Vastaanottojaardit"
+    ],
+    [
+     "19",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Efton Chism III"
+  },
+  {
+   "u": "off",
+   "n": 13,
+   "name": "Mack Hollins",
+   "short": "Hollins",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 33,
+   "ht": "6'4",
+   "wt": 221,
+   "exp": 10,
+   "col": "North Carolina",
+   "st": [
+    [
+     "381",
+     "Vastaanottojaardit"
+    ],
+    [
+     "33",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Kyle Williams"
+  },
+  {
+   "u": "off",
+   "n": 3,
+   "name": "DeMario Douglas",
+   "short": "Douglas",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 26,
+   "ht": "5'8",
+   "wt": 185,
+   "exp": 4,
+   "col": "Liberty",
+   "st": [
+    [
+     "583",
+     "Vastaanottojaardit"
+    ],
+    [
+     "42",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "A.J. Brown"
+  },
+  {
+   "u": "def",
+   "n": 99,
+   "name": "DaQuan Jones",
+   "short": "Jones",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 34,
+   "ht": "6'4",
+   "wt": 320,
+   "exp": 12,
+   "col": "Penn State",
+   "st": [
+    [
+     "12",
+     "Taklaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Leonard Taylor III"
+  },
+  {
+   "u": "def",
+   "n": 94,
+   "name": "Cory Durden",
+   "short": "Durden",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 305,
+   "exp": 2,
+   "col": "NC State",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Eric Gregory"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Milton Williams",
+   "short": "Williams",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 290,
+   "exp": 6,
+   "col": "Louisiana Tech",
+   "st": [
+    [
+     "32",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Joshua Farmer"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Elijah Ponder",
+   "short": "Ponder",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 261,
+   "exp": 2,
+   "col": "Cal Poly",
+   "st": [
+    [
+     "39",
+     "Taklaukset"
+    ],
+    [
+     "8,5",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Harold Landry III"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "Christian Elliss",
+   "short": "Elliss",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 231,
+   "exp": 5,
+   "col": "Idaho",
+   "st": [
+    [
+     "103",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Darius Muasau"
+  },
+  {
+   "u": "def",
+   "n": 14,
+   "name": "Robert Spillane",
+   "short": "Spillane",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 31,
+   "ht": "6'1",
+   "wt": 234,
+   "exp": 8,
+   "col": "Western Michigan",
+   "st": [
+    [
+     "85",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Erick Hunter"
+  },
+  {
+   "u": "def",
+   "n": 5,
+   "name": "Dre'Mont Jones",
+   "short": "Jones",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 29,
+   "ht": "6'3",
+   "wt": 268,
+   "exp": 8,
+   "col": "Ohio State",
+   "st": [
+    [
+     "32",
+     "Taklaukset"
+    ],
+    [
+     "2,5",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Gabe Jacas"
+  },
+  {
+   "u": "def",
+   "n": 7,
+   "name": "Carlton Davis III",
+   "short": "Davis III",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 29,
+   "ht": "6'1",
+   "wt": 200,
+   "exp": 8,
+   "col": "Auburn",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Charles Woods"
+  },
+  {
+   "u": "def",
+   "n": 4,
+   "name": "Craig Woodson",
+   "short": "Woodson",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 25,
+   "ht": "6'0",
+   "wt": 200,
+   "exp": 2,
+   "col": "California",
+   "st": [
+    [
+     "57",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Jaylen Reed"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Kevin Byard",
+   "short": "Byard",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 33,
+   "ht": "5'11",
+   "wt": 212,
+   "exp": 11,
+   "col": "Middle Tennessee",
+   "st": [
+    [
+     "72",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Mike Brown"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Christian Gonzalez",
+   "short": "Gonzalez",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 205,
+   "exp": 4,
+   "col": "Oregon",
+   "st": [
+    [
+     "49",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Channing Canada"
+  },
+  {
+   "u": "st",
+   "n": 47,
+   "name": "Julian Ashby",
+   "short": "Ashby",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 231,
+   "exp": 2,
+   "col": "Vanderbilt",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Mitch Wishnowsky",
+   "short": "Wishnowsky",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 34,
+   "ht": "6'2",
+   "wt": 220,
+   "exp": 8,
+   "col": "Utah",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 8,
+   "name": "Andy Borregales",
+   "short": "Borregales",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 23,
+   "ht": "5'11",
+   "wt": 202,
+   "exp": 2,
+   "col": "Miami",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 25,
+   "name": "Marcus Jones",
+   "short": "Jones",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 28,
+   "ht": "5'8",
+   "wt": 188,
+   "exp": 5,
+   "col": "Houston",
+   "st": [],
+   "inj": "Epävarma",
+   "x": 50,
+   "y": 14,
+   "bk": "Efton Chism III"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 15,
+    "name": "Behren Morton",
+    "short": "Morton",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 218,
+    "exp": 0,
+    "col": "Texas Tech",
+    "st": [
+     [
+      "-3",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · -3 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 9,
+    "name": "Corey Kiner",
+    "short": "Kiner",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 24,
+    "ht": "5'9",
+    "wt": 209,
+    "exp": 2,
+    "col": "Cincinnati",
+    "st": [
+     [
+      "324",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ],
+     [
+      "16",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 324 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 82,
+    "name": "Eli Raridon",
+    "short": "Raridon",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 22,
+    "ht": "6'6",
+    "wt": 245,
+    "exp": 0,
+    "col": "Notre Dame",
+    "st": [
+     [
+      "361",
+      "Vastaanottojaardit"
+     ],
+     [
+      "22",
+      "Kiinniotot"
+     ],
+     [
+      "3",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 361 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 74,
+    "name": "Caleb Lomu",
+    "short": "Lomu",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 21,
+    "ht": "6'6",
+    "wt": 313,
+    "exp": 0,
+    "col": "Utah",
+    "st": [],
+    "inj": "Epätodennäköinen",
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 72,
+    "name": "Walter Rouse",
+    "short": "Rouse",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 330,
+    "exp": 3,
+    "col": "Oklahoma",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 77,
+    "name": "Ben Brown",
+    "short": "Brown",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 313,
+    "exp": 4,
+    "col": "Ole Miss",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Efton Chism III",
+    "short": "Chism III",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 25,
+    "ht": "5'10",
+    "wt": 198,
+    "exp": 2,
+    "col": "Eastern Washington",
+    "st": [
+     [
+      "200",
+      "Vastaanottojaardit"
+     ],
+     [
+      "20",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 200 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 18,
+    "name": "Kyle Williams",
+    "short": "Williams",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "5'11",
+    "wt": 190,
+    "exp": 2,
+    "col": "Washington State",
+    "st": [
+     [
+      "190",
+      "Vastaanottojaardit"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 190 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 93,
+    "name": "Leonard Taylor III",
+    "short": "Taylor III",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 305,
+    "exp": 3,
+    "col": "Miami",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Eric Gregory",
+    "short": "Gregory",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 319,
+    "exp": 2,
+    "col": "Arkansas",
+    "st": [],
+    "desc": "NT"
+   },
+   {
+    "u": "def",
+    "n": 92,
+    "name": "Joshua Farmer",
+    "short": "Farmer",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'3",
+    "wt": 312,
+    "exp": 2,
+    "col": "Florida State",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 2,
+    "name": "Harold Landry III",
+    "short": "Landry III",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 30,
+    "ht": "6'2",
+    "wt": 252,
+    "exp": 9,
+    "col": "Boston College",
+    "st": [],
+    "inj": "Pois",
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 54,
+    "name": "Darius Muasau",
+    "short": "Muasau",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 234,
+    "exp": 3,
+    "col": "UCLA",
+    "st": [
+     [
+      "26",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 26 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 49,
+    "name": "Erick Hunter",
+    "short": "Hunter",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 224,
+    "exp": 0,
+    "col": "Morgan State",
+    "st": [
+     [
+      "19",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 19 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 50,
+    "name": "Gabe Jacas",
+    "short": "Jacas",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 22,
+    "ht": "6'4",
+    "wt": 261,
+    "exp": 0,
+    "col": "Illinois",
+    "st": [
+     [
+      "37",
+      "Taklaukset"
+     ],
+     [
+      "4,5",
+      "Säkit"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "OLB · 37 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 22,
+    "name": "Charles Woods",
+    "short": "Woods",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 26,
+    "ht": "5'11",
+    "wt": 185,
+    "exp": 3,
+    "col": "SMU",
+    "st": [
+     [
+      "41",
+      "Taklaukset"
+     ],
+     [
+      "2",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "CB · 41 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "DeMario Douglas",
+    583
+   ],
+   [
+    "Hunter Henry",
+    497
+   ],
+   [
+    "Mack Hollins",
+    381
+   ],
+   [
+    "Eli Raridon",
+    361
+   ],
+   [
+    "Romeo Doubs",
+    344
+   ]
+  ],
+  "rushing": [
+   [
+    "Rhamondre Stevenson",
+    638
+   ],
+   [
+    "Corey Kiner",
+    324
+   ],
+   [
+    "Drake Maye",
+    230
+   ],
+   [
+    "TreVeyon Henderson",
+    203
+   ],
+   [
+    "Tommy DeVito",
+    67
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "352,2",
+   "jaardia / ottelu"
+  ],
+  [
+   "114,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "31",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "17",
+   "riistoa (11 INT, 6 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+5",
+   "pisteero kaudella (291 tehty, 286 päästetty)"
+  ],
+  [
+   "4–2",
+   "kotiotteluissa"
+  ],
+  [
+   "3–4",
+   "vierasotteluissa"
+  ],
+  [
+   "85,7 %",
+   "kenttämaaleista onnistunut (18/21)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

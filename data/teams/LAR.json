@@ -1,0 +1,1294 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Los Angeles Rams",
+  "abbr": "LAR",
+  "division": "NFC West",
+  "coach": "Sean McVay",
+  "season": 2026,
+  "record": "7–6",
+  "ppg": "22,8",
+  "papg": "18,8",
+  "color": "#003594",
+  "color2": "#ffd100"
+ },
+ "next": {
+  "week": 15,
+  "opp": "DAL",
+  "title": "Dallas Cowboys (5–8)",
+  "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "SF",
+   "pf": 7,
+   "pa": 27,
+   "head": "Matthew Stafford syötti: 15/25, 155 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Melbourne Cricket Ground): Los Angeles Rams 7–27 San Francisco 49ers.",
+    "Matthew Stafford syötti: 15/25, 155 jaardia, 1 sieppausta. Blake Corum juoksi: 10 yritystä, 54 jaardia. Puka Nacua nappasi: 5 koppia, 74 jaardia.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "NYG",
+   "pf": 28,
+   "pa": 6,
+   "head": "Matthew Stafford syötti: 22/31, 327 jaardia, 4 TD, 1 sieppau",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Rams 28–6 New York Giants.",
+    "Matthew Stafford syötti: 22/31, 327 jaardia, 4 TD, 1 sieppausta. Kyren Williams juoksi: 12 yritystä, 85 jaardia. Davante Adams nappasi: 8 koppia, 195 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@DEN",
+   "pf": 26,
+   "pa": 30,
+   "head": "Matthew Stafford syötti: 30/55, 390 jaardia, 2 TD, 2 sieppau",
+   "recap": [
+    "Vierasottelu (Empower Field at Mile High): Los Angeles Rams 26–30 Denver Broncos.",
+    "Matthew Stafford syötti: 30/55, 390 jaardia, 2 TD, 2 sieppausta. Kyren Williams juoksi: 15 yritystä, 88 jaardia. Davante Adams nappasi: 7 koppia, 137 jaardia.",
+    "Ottelun jälkeen tilanne 1–2."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@PHI",
+   "pf": 24,
+   "pa": 20,
+   "head": "Matthew Stafford syötti: 32/51, 317 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Lincoln Financial Field): Los Angeles Rams 24–20 Philadelphia Eagles.",
+    "Matthew Stafford syötti: 32/51, 317 jaardia, 2 sieppausta. Kyren Williams juoksi: 16 yritystä, 80 jaardia, 2 TD. Puka Nacua nappasi: 9 koppia, 125 jaardia.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "BUF",
+   "pf": 34,
+   "pa": 37,
+   "ot": true,
+   "head": "Matthew Stafford syötti: 40/54, 383 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Rams 34–37 Buffalo Bills jatkoajalla.",
+    "Matthew Stafford syötti: 40/54, 383 jaardia, 3 TD. Kyren Williams juoksi: 16 yritystä, 49 jaardia, 1 TD. Puka Nacua nappasi: 17 koppia, 138 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–3."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "ARI",
+   "pf": 16,
+   "pa": 18,
+   "head": "Matthew Stafford syötti: 25/33, 222 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Rams 16–18 Arizona Cardinals.",
+    "Matthew Stafford syötti: 25/33, 222 jaardia, 2 TD. Kyren Williams juoksi: 10 yritystä, 50 jaardia. Puka Nacua nappasi: 6 koppia, 80 jaardia.",
+    "Ottelun jälkeen tilanne 2–4."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "@LV",
+   "pf": 35,
+   "pa": 21,
+   "head": "Matthew Stafford syötti: 23/29, 195 jaardia, 3 TD, 1 sieppau",
+   "recap": [
+    "Vierasottelu (Allegiant Stadium): Los Angeles Rams 35–21 Las Vegas Raiders.",
+    "Matthew Stafford syötti: 23/29, 195 jaardia, 3 TD, 1 sieppausta. Kyren Williams juoksi: 16 yritystä, 99 jaardia, 1 TD. Puka Nacua nappasi: 8 koppia, 68 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–4."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "LAC",
+   "pf": 24,
+   "pa": 9,
+   "head": "Matthew Stafford syötti: 17/25, 157 jaardia, 1 TD, 1 sieppau",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Rams 24–9 Los Angeles Chargers.",
+    "Matthew Stafford syötti: 17/25, 157 jaardia, 1 TD, 1 sieppausta. Blake Corum juoksi: 11 yritystä, 73 jaardia, 1 TD. Puka Nacua nappasi: 11 koppia, 80 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–4."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@WAS",
+   "pf": 20,
+   "pa": 13,
+   "head": "Matthew Stafford syötti: 26/43, 228 jaardia, 1 TD, 1 sieppau",
+   "recap": [
+    "Vierasottelu (Northwest Stadium): Los Angeles Rams 20–13 Washington Commanders.",
+    "Matthew Stafford syötti: 26/43, 228 jaardia, 1 TD, 1 sieppausta. Blake Corum juoksi: 11 yritystä, 58 jaardia, 1 TD. Puka Nacua nappasi: 14 koppia, 150 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–4."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@ARI",
+   "pf": 34,
+   "pa": 6,
+   "head": "Matthew Stafford syötti: 18/26, 249 jaardia, 3 TD, 1 sieppau",
+   "recap": [
+    "Vierasottelu (State Farm Stadium): Los Angeles Rams 34–6 Arizona Cardinals.",
+    "Matthew Stafford syötti: 18/26, 249 jaardia, 3 TD, 1 sieppausta. Blake Corum juoksi: 17 yritystä, 100 jaardia, 1 TD. Konata Mumpfield nappasi: 3 koppia, 81 jaardia.",
+    "Ottelun jälkeen tilanne 6–4."
+   ]
+  },
+  {
+   "wk": 11,
+   "bye": true
+  },
+  {
+   "wk": 12,
+   "opp": "GB",
+   "pf": 26,
+   "pa": 13,
+   "head": "Matthew Stafford syötti: 16/23, 140 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Rams 26–13 Green Bay Packers.",
+    "Matthew Stafford syötti: 16/23, 140 jaardia, 1 sieppausta. Blake Corum juoksi: 32 yritystä, 184 jaardia, 1 TD. Konata Mumpfield nappasi: 4 koppia, 69 jaardia.",
+    "Ottelun jälkeen tilanne 7–4."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "KC",
+   "pf": 10,
+   "pa": 17,
+   "head": "Matthew Stafford syötti: 14/22, 126 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (SoFi Stadium): Los Angeles Rams 10–17 Kansas City Chiefs.",
+    "Matthew Stafford syötti: 14/22, 126 jaardia, 1 TD. Blake Corum juoksi: 19 yritystä, 107 jaardia. Tyler Higbee nappasi: 2 koppia, 33 jaardia.",
+    "Ottelun jälkeen tilanne 7–5."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@SF",
+   "pf": 12,
+   "pa": 27,
+   "head": "Matthew Stafford syötti: 20/34, 236 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Levi's Stadium): Los Angeles Rams 12–27 San Francisco 49ers.",
+    "Matthew Stafford syötti: 20/34, 236 jaardia, 2 sieppausta. Blake Corum juoksi: 11 yritystä, 93 jaardia. Tutu Atwell nappasi: 3 koppia, 48 jaardia.",
+    "Ottelun jälkeen tilanne 7–6."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "DAL",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona Dallas Cowboys (5–8)",
+   "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+   "preview": [
+    "Los Angeles Rams (7–6) isännöi Dallas Cowboys -joukkueen (5–8), SoFi Stadium.",
+    "Los Angeles Rams: 3. sijalla, NFC West. Dallas Cowboys: 3. sijalla, NFC East.",
+    "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@SEA",
+   "label": "PE 25.12.",
+   "future": true,
+   "when": "Pe 25.12. · 20.15 ET = la 03.15 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "@TB",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+  },
+  {
+   "wk": 18,
+   "opp": "SEA",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 9,
+   "name": "Matthew Stafford",
+   "short": "Stafford",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 38,
+   "ht": "6'3",
+   "wt": 214,
+   "exp": 18,
+   "col": "Georgia",
+   "st": [
+    [
+     "3 125",
+     "Syöttöjaardit"
+    ],
+    [
+     "20",
+     "Syöttö-TD"
+    ],
+    [
+     "13",
+     "Sieppauksia"
+    ],
+    [
+     "25",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Stetson Bennett IV"
+  },
+  {
+   "u": "off",
+   "n": 24,
+   "name": "Blake Corum",
+   "short": "Corum",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 26,
+   "ht": "5'8",
+   "wt": 202,
+   "exp": 3,
+   "col": "Michigan",
+   "st": [
+    [
+     "931",
+     "Juoksujaardit"
+    ],
+    [
+     "6",
+     "Juoksu-TD"
+    ],
+    [
+     "18",
+     "Kiinniotot"
+    ],
+    [
+     "160",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Kyren Williams"
+  },
+  {
+   "u": "off",
+   "n": 89,
+   "name": "Tyler Higbee",
+   "short": "Higbee",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 33,
+   "ht": "6'6",
+   "wt": 253,
+   "exp": 11,
+   "col": "Western Kentucky",
+   "st": [
+    [
+     "388",
+     "Vastaanottojaardit"
+    ],
+    [
+     "37",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Colby Parkinson"
+  },
+  {
+   "u": "off",
+   "n": 77,
+   "name": "Alaric Jackson",
+   "short": "Jackson",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 28,
+   "ht": "6'7",
+   "wt": 338,
+   "exp": 6,
+   "col": "Iowa",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "David Quessenberry"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Steve Avila",
+   "short": "Avila",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 332,
+   "exp": 4,
+   "col": "TCU",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Justin Dedich"
+  },
+  {
+   "u": "off",
+   "n": 65,
+   "name": "Coleman Shelton",
+   "short": "Shelton",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 31,
+   "ht": "6'5",
+   "wt": 292,
+   "exp": 8,
+   "col": "Washington",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Beaux Limmer"
+  },
+  {
+   "u": "off",
+   "n": 69,
+   "name": "Kevin Dotson",
+   "short": "Dotson",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 30,
+   "ht": "6'4",
+   "wt": 328,
+   "exp": 7,
+   "col": "Louisiana",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Beaux Limmer"
+  },
+  {
+   "u": "off",
+   "n": 68,
+   "name": "David Quessenberry",
+   "short": "Quessenberry",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 36,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 9,
+   "col": "San José State",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Keagen Trost"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "Konata Mumpfield",
+   "short": "Mumpfield",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 188,
+   "exp": 2,
+   "col": "Pittsburgh",
+   "st": [
+    [
+     "392",
+     "Vastaanottojaardit"
+    ],
+    [
+     "26",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "CJ Daniels"
+  },
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Xavier Smith",
+   "short": "Smith",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 29,
+   "ht": "5'9",
+   "wt": 180,
+   "exp": 3,
+   "col": "Florida A&M",
+   "st": [
+    [
+     "56",
+     "Vastaanottojaardit"
+    ],
+    [
+     "5",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Brennan Presley"
+  },
+  {
+   "u": "off",
+   "n": 8,
+   "name": "Tutu Atwell",
+   "short": "Atwell",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 27,
+   "ht": "5'9",
+   "wt": 165,
+   "exp": 6,
+   "col": "Louisville",
+   "st": [
+    [
+     "189",
+     "Vastaanottojaardit"
+    ],
+    [
+     "12",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Davante Adams"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Kobie Turner",
+   "short": "Turner",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 294,
+   "exp": 4,
+   "col": "Wake Forest",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Braden Fiske"
+  },
+  {
+   "u": "def",
+   "n": 57,
+   "name": "Ty Hamilton",
+   "short": "Hamilton",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 301,
+   "exp": 2,
+   "col": "Ohio State",
+   "st": [
+    [
+     "14",
+     "Taklaukset"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Poona Ford"
+  },
+  {
+   "u": "def",
+   "n": 99,
+   "name": "Aaron Donald",
+   "short": "Donald",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 35,
+   "ht": "6'1",
+   "wt": 280,
+   "exp": 10,
+   "col": "Pittsburgh",
+   "st": [
+    [
+     "23",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Tyler Davis"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Byron Young",
+   "short": "Young",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'2",
+   "wt": 260,
+   "exp": 4,
+   "col": "Tennessee",
+   "st": [
+    [
+     "48",
+     "Taklaukset"
+    ],
+    [
+     "6,5",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Josaiah Stewart"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "Nate Landman",
+   "short": "Landman",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 234,
+   "exp": 5,
+   "col": "Colorado",
+   "st": [
+    [
+     "87",
+     "Taklaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Grant Stuard"
+  },
+  {
+   "u": "def",
+   "n": 48,
+   "name": "Omar Speights",
+   "short": "Speights",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 234,
+   "exp": 3,
+   "col": "LSU",
+   "st": [
+    [
+     "53",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 60,
+   "y": 56,
+   "bk": "Shaun Dolac"
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Myles Garrett",
+   "short": "Garrett",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 30,
+   "ht": "6'4",
+   "wt": 272,
+   "exp": 10,
+   "col": "Texas A&M",
+   "st": [
+    [
+     "7",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Wesley Bailey"
+  },
+  {
+   "u": "def",
+   "n": 30,
+   "name": "Josh Wallace",
+   "short": "Wallace",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 3,
+   "col": "Michigan",
+   "st": [
+    [
+     "43",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 7,
+   "y": 44,
+   "bk": "Cam Lampkin"
+  },
+  {
+   "u": "def",
+   "n": 3,
+   "name": "Kam Curl",
+   "short": "Curl",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 207,
+   "exp": 7,
+   "col": "Arkansas",
+   "st": [
+    [
+     "67",
+     "Taklaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Jaylen McCollough"
+  },
+  {
+   "u": "def",
+   "n": 5,
+   "name": "Kamren Kinchens",
+   "short": "Kinchens",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 24,
+   "ht": "6'0",
+   "wt": 201,
+   "exp": 3,
+   "col": "Miami",
+   "st": [
+    [
+     "48",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Maximus Pulley"
+  },
+  {
+   "u": "def",
+   "n": 22,
+   "name": "Trent McDuffie",
+   "short": "McDuffie",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 193,
+   "exp": 5,
+   "col": "Washington",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Emmanuel Forbes Jr."
+  },
+  {
+   "u": "st",
+   "n": 49,
+   "name": "Joe Cardona",
+   "short": "Cardona",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 34,
+   "ht": "6'2",
+   "wt": 245,
+   "exp": 12,
+   "col": "Navy",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 38,
+   "name": "Bryce Baringer",
+   "short": "Baringer",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 215,
+   "exp": 4,
+   "col": "Michigan State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "Ethan Evans"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Brandon McManus",
+   "short": "McManus",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 35,
+   "ht": "6'3",
+   "wt": 201,
+   "exp": 13,
+   "col": "Temple",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "Joshua Karty"
+  },
+  {
+   "u": "st",
+   "n": 14,
+   "name": "Xavier Smith",
+   "short": "Smith",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 29,
+   "ht": "5'9",
+   "wt": 180,
+   "exp": 3,
+   "col": "Florida A&M",
+   "st": [
+    [
+     "56",
+     "Vastaanottojaardit"
+    ],
+    [
+     "14",
+     "Juoksujaardit"
+    ],
+    [
+     "5",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Brennan Presley"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 13,
+    "name": "Stetson Bennett IV",
+    "short": "Bennett IV",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 29,
+    "ht": "5'11",
+    "wt": 192,
+    "exp": 3,
+    "col": "Georgia",
+    "st": [
+     [
+      "13",
+      "Syöttöjaardit"
+     ],
+     [
+      "9",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 13 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 23,
+    "name": "Kyren Williams",
+    "short": "Williams",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 26,
+    "ht": "5'9",
+    "wt": 207,
+    "exp": 5,
+    "col": "Notre Dame",
+    "st": [
+     [
+      "711",
+      "Juoksujaardit"
+     ],
+     [
+      "7",
+      "Juoksu-TD"
+     ],
+     [
+      "43",
+      "Kiinniotot"
+     ],
+     [
+      "287",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 711 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 84,
+    "name": "Colby Parkinson",
+    "short": "Parkinson",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 27,
+    "ht": "6'7",
+    "wt": 266,
+    "exp": 7,
+    "col": "Stanford",
+    "st": [
+     [
+      "198",
+      "Vastaanottojaardit"
+     ],
+     [
+      "30",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 198 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 67,
+    "name": "Justin Dedich",
+    "short": "Dedich",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 26,
+    "ht": "6'2",
+    "wt": 296,
+    "exp": 3,
+    "col": "USC",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 50,
+    "name": "Beaux Limmer",
+    "short": "Limmer",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 318,
+    "exp": 3,
+    "col": "Arkansas",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 79,
+    "name": "Keagen Trost",
+    "short": "Trost",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 311,
+    "exp": 0,
+    "col": "Missouri",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 6,
+    "name": "CJ Daniels",
+    "short": "Daniels",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 202,
+    "exp": 0,
+    "col": "Miami",
+    "st": [
+     [
+      "42",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 42 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 81,
+    "name": "Brennan Presley",
+    "short": "Presley",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "5'8",
+    "wt": 174,
+    "exp": 1,
+    "col": "Oklahoma State",
+    "st": [],
+    "desc": "WR"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 55,
+    "name": "Braden Fiske",
+    "short": "Fiske",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 26,
+    "ht": "6'5",
+    "wt": 294,
+    "exp": 3,
+    "col": "Florida State",
+    "st": [
+     [
+      "32",
+      "Taklaukset"
+     ],
+     [
+      "2,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 32 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Poona Ford",
+    "short": "Ford",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 31,
+    "ht": "5'11",
+    "wt": 314,
+    "exp": 9,
+    "col": "Texas",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "NT · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Tyler Davis",
+    "short": "Davis",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 26,
+    "ht": "6'2",
+    "wt": 306,
+    "exp": 3,
+    "col": "Clemson",
+    "st": [
+     [
+      "33",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 33 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 10,
+    "name": "Josaiah Stewart",
+    "short": "Stewart",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 23,
+    "ht": "6'1",
+    "wt": 251,
+    "exp": 2,
+    "col": "Michigan",
+    "st": [
+     [
+      "31",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 31 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 44,
+    "name": "Grant Stuard",
+    "short": "Stuard",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 28,
+    "ht": "5'11",
+    "wt": 230,
+    "exp": 6,
+    "col": "Houston",
+    "st": [
+     [
+      "6",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 6 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 56,
+    "name": "Shaun Dolac",
+    "short": "Dolac",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 222,
+    "exp": 2,
+    "col": "Buffalo",
+    "st": [
+     [
+      "26",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "ILB · 26 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 47,
+    "name": "Wesley Bailey",
+    "short": "Bailey",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 265,
+    "exp": 0,
+    "col": "Louisville",
+    "st": [
+     [
+      "19",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "OLB · 19 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 21,
+    "name": "Cam Lampkin",
+    "short": "Lampkin",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 25,
+    "ht": "5'11",
+    "wt": 174,
+    "exp": 1,
+    "col": "Washington State",
+    "st": [],
+    "desc": "CB"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Puka Nacua",
+    715
+   ],
+   [
+    "Davante Adams",
+    480
+   ],
+   [
+    "Konata Mumpfield",
+    392
+   ],
+   [
+    "Tyler Higbee",
+    388
+   ],
+   [
+    "Kyren Williams",
+    287
+   ]
+  ],
+  "rushing": [
+   [
+    "Blake Corum",
+    931
+   ],
+   [
+    "Kyren Williams",
+    711
+   ],
+   [
+    "Ronnie Rivers",
+    100
+   ],
+   [
+    "Puka Nacua",
+    41
+   ],
+   [
+    "Matthew Stafford",
+    25
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "382,2",
+   "jaardia / ottelu"
+  ],
+  [
+   "140,8",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "23",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "17",
+   "riistoa (13 INT, 4 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+52",
+   "pisteero kaudella (296 tehty, 244 päästetty)"
+  ],
+  [
+   "3–4",
+   "kotiotteluissa"
+  ],
+  [
+   "4–2",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "tappiota putkeen"
+  ],
+  [
+   "80,0 %",
+   "kenttämaaleista onnistunut (20/25)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

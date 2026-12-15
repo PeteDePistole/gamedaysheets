@@ -1,0 +1,511 @@
+{
+ "updated": "2026-12-15T13:02:17+02:00",
+ "season": 2026,
+ "teams": [
+  {
+   "abbr": "ARI",
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "location": "Arizona",
+   "division": "NFC West",
+   "record": "4–9",
+   "standing": "4th in NFC West",
+   "color": "#a40227",
+   "color2": "#ffffff"
+  },
+  {
+   "abbr": "ATL",
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "location": "Atlanta",
+   "division": "National Football Conference",
+   "record": "3–10",
+   "standing": "15th in National Football Conference",
+   "color": "#a71930",
+   "color2": "#000000"
+  },
+  {
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "location": "Baltimore",
+   "division": "American Football Conference",
+   "record": "4–9",
+   "standing": "11th in American Football Conference",
+   "color": "#29126f",
+   "color2": "#000000"
+  },
+  {
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "location": "Buffalo",
+   "division": "AFC East",
+   "record": "11–2",
+   "standing": "1st in AFC East",
+   "color": "#00338d",
+   "color2": "#d50a0a",
+   "curated": true
+  },
+  {
+   "abbr": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "location": "Carolina",
+   "division": "National Football Conference",
+   "record": "7–6",
+   "standing": "4th in National Football Conference",
+   "color": "#0085ca",
+   "color2": "#000000"
+  },
+  {
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "location": "Chicago",
+   "division": "National Football Conference",
+   "record": "11–2",
+   "standing": "2nd in National Football Conference",
+   "color": "#0b1c3a",
+   "color2": "#e64100"
+  },
+  {
+   "abbr": "CIN",
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "location": "Cincinnati",
+   "division": "American Football Conference",
+   "record": "9–4",
+   "standing": "3rd in American Football Conference",
+   "color": "#fb4f14",
+   "color2": "#000000"
+  },
+  {
+   "abbr": "CLE",
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "location": "Cleveland",
+   "division": "American Football Conference",
+   "record": "8–5",
+   "standing": "6th in American Football Conference",
+   "color": "#472a08",
+   "color2": "#ff3c00"
+  },
+  {
+   "abbr": "DAL",
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "location": "Dallas",
+   "division": "NFC East",
+   "record": "5–8",
+   "standing": "3rd in NFC East",
+   "color": "#002a5c",
+   "color2": "#b0b7bc"
+  },
+  {
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "location": "Denver",
+   "division": "AFC West",
+   "record": "10–3",
+   "standing": "1st in AFC West",
+   "color": "#0a2343",
+   "color2": "#fc4c02"
+  },
+  {
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "location": "Detroit",
+   "division": "National Football Conference",
+   "record": "10–3",
+   "standing": "5th in National Football Conference",
+   "color": "#0076b6",
+   "color2": "#bbbbbb"
+  },
+  {
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "location": "Green Bay",
+   "division": "National Football Conference",
+   "record": "7–6",
+   "standing": "8th in National Football Conference",
+   "color": "#204e32",
+   "color2": "#ffb612"
+  },
+  {
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "location": "Houston",
+   "division": "American Football Conference",
+   "record": "5–8",
+   "standing": "9th in American Football Conference",
+   "color": "#021018",
+   "color2": "#eb0028"
+  },
+  {
+   "abbr": "IND",
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "location": "Indianapolis",
+   "division": "American Football Conference",
+   "record": "4–9",
+   "standing": "11th in American Football Conference",
+   "color": "#003b75",
+   "color2": "#ffffff"
+  },
+  {
+   "abbr": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "location": "Jacksonville",
+   "division": "American Football Conference",
+   "record": "9–4",
+   "standing": "3rd in American Football Conference",
+   "color": "#007487",
+   "color2": "#d7a22a"
+  },
+  {
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "location": "Kansas City",
+   "division": "AFC West",
+   "record": "9–4",
+   "standing": "2nd in AFC West",
+   "color": "#e31837",
+   "color2": "#ffb612"
+  },
+  {
+   "abbr": "LV",
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "location": "Las Vegas",
+   "division": "AFC West",
+   "record": "5–8",
+   "standing": "3rd in AFC West",
+   "color": "#000000",
+   "color2": "#a5acaf"
+  },
+  {
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "location": "Los Angeles",
+   "division": "AFC West",
+   "record": "2–11",
+   "standing": "4th in AFC West",
+   "color": "#0080c6",
+   "color2": "#ffc20e"
+  },
+  {
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "location": "Los Angeles",
+   "division": "NFC West",
+   "record": "7–6",
+   "standing": "3rd in NFC West",
+   "color": "#003594",
+   "color2": "#ffd100"
+  },
+  {
+   "abbr": "MIA",
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "location": "Miami",
+   "division": "AFC East",
+   "record": "1–12",
+   "standing": "4th in AFC East",
+   "color": "#008e97",
+   "color2": "#fc4c02"
+  },
+  {
+   "abbr": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "location": "Minnesota",
+   "division": "National Football Conference",
+   "record": "10–3",
+   "standing": "5th in National Football Conference",
+   "color": "#4f2683",
+   "color2": "#ffc62f"
+  },
+  {
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "location": "New England",
+   "division": "AFC East",
+   "record": "7–6",
+   "standing": "2nd in AFC East",
+   "color": "#002a5c",
+   "color2": "#c60c30"
+  },
+  {
+   "abbr": "NO",
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "location": "New Orleans",
+   "division": "National Football Conference",
+   "record": "3–10",
+   "standing": "15th in National Football Conference",
+   "color": "#d3bc8d",
+   "color2": "#000000"
+  },
+  {
+   "abbr": "NYG",
+   "name": "New York Giants",
+   "short": "Giants",
+   "location": "New York",
+   "division": "NFC East",
+   "record": "7–5–1",
+   "standing": "1st in NFC East",
+   "color": "#003c7f",
+   "color2": "#c9243f"
+  },
+  {
+   "abbr": "NYJ",
+   "name": "New York Jets",
+   "short": "Jets",
+   "location": "New York",
+   "division": "AFC East",
+   "record": "4–9",
+   "standing": "3rd in AFC East",
+   "color": "#115740",
+   "color2": "#ffffff"
+  },
+  {
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "location": "Philadelphia",
+   "division": "NFC East",
+   "record": "4–9",
+   "standing": "4th in NFC East",
+   "color": "#06424d",
+   "color2": "#000000"
+  },
+  {
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "location": "Pittsburgh",
+   "division": "American Football Conference",
+   "record": "8–5",
+   "standing": "6th in American Football Conference",
+   "color": "#000000",
+   "color2": "#ffb612"
+  },
+  {
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "location": "San Francisco",
+   "division": "NFC West",
+   "record": "12–1",
+   "standing": "1st in NFC West",
+   "color": "#aa0000",
+   "color2": "#b3995d"
+  },
+  {
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "location": "Seattle",
+   "division": "NFC West",
+   "record": "8–5",
+   "standing": "2nd in NFC West",
+   "color": "#002a5c",
+   "color2": "#69be28"
+  },
+  {
+   "abbr": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "location": "Tampa Bay",
+   "division": "National Football Conference",
+   "record": "5–8",
+   "standing": "11th in National Football Conference",
+   "color": "#bd1c36",
+   "color2": "#3e3a35"
+  },
+  {
+   "abbr": "TEN",
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "location": "Tennessee",
+   "division": "American Football Conference",
+   "record": "2–11",
+   "standing": "14th in American Football Conference",
+   "color": "#4495d2",
+   "color2": "#001532"
+  },
+  {
+   "abbr": "WAS",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "location": "Washington",
+   "division": "NFC East",
+   "record": "6–6–1",
+   "standing": "2nd in NFC East",
+   "color": "#5a1414",
+   "color2": "#ffb612"
+  }
+ ],
+ "round": {
+  "type": 2,
+  "week": 15,
+  "label": "Viikko 15",
+  "games": [
+   {
+    "date": "2026-12-18T01:15Z",
+    "day": "Pe 18.12.",
+    "time": "03.15",
+    "home": "LAC",
+    "away": "SF",
+    "tv": "Prime Video",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-19T22:00Z",
+    "day": "Su 20.12.",
+    "time": "00.00",
+    "home": "PHI",
+    "away": "SEA",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T01:20Z",
+    "day": "Su 20.12.",
+    "time": "03.20",
+    "home": "BUF",
+    "away": "CHI",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "GB",
+    "away": "MIA",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "TEN",
+    "away": "IND",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "NYG",
+    "away": "CLE",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "PIT",
+    "away": "BAL",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "TB",
+    "away": "NO",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "WAS",
+    "away": "ATL",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "CAR",
+    "away": "CIN",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T18:00Z",
+    "day": "Su 20.12.",
+    "time": "20.00",
+    "home": "HOU",
+    "away": "JAX",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T21:05Z",
+    "day": "Su 20.12.",
+    "time": "23.05",
+    "home": "ARI",
+    "away": "NYJ",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T21:25Z",
+    "day": "Su 20.12.",
+    "time": "23.25",
+    "home": "LV",
+    "away": "DEN",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-20T21:25Z",
+    "day": "Su 20.12.",
+    "time": "23.25",
+    "home": "LAR",
+    "away": "DAL",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-21T01:20Z",
+    "day": "Ma 21.12.",
+    "time": "03.20",
+    "home": "MIN",
+    "away": "DET",
+    "tv": "NBC",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-22T01:15Z",
+    "day": "Ti 22.12.",
+    "time": "03.15",
+    "home": "KC",
+    "away": "NE",
+    "tv": "ESPN",
+    "state": "pre"
+   }
+  ],
+  "bye": []
+ }
+}

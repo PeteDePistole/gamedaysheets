@@ -1,0 +1,1273 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Atlanta Falcons",
+  "abbr": "ATL",
+  "division": "National Football Conference",
+  "coach": "Kevin Stefanski",
+  "season": 2026,
+  "record": "3–10",
+  "ppg": "18,5",
+  "papg": "25,6",
+  "color": "#a71930",
+  "color2": "#000000"
+ },
+ "next": {
+  "week": 15,
+  "opp": "WAS",
+  "title": "Washington Commanders (6–6–1)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@PIT",
+   "pf": 13,
+   "pa": 20,
+   "head": "Cooper Rush syötti: 12/22, 143 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Acrisure Stadium): Atlanta Falcons 13–20 Pittsburgh Steelers.",
+    "Cooper Rush syötti: 12/22, 143 jaardia, 1 TD, 2 sieppausta. Bijan Robinson juoksi: 21 yritystä, 83 jaardia. Bijan Robinson nappasi: 8 koppia, 90 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "CAR",
+   "pf": 3,
+   "pa": 34,
+   "head": "Cooper Rush syötti: 10/17, 86 jaardia, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 3–34 Carolina Panthers.",
+    "Cooper Rush syötti: 10/17, 86 jaardia, 2 sieppausta. Bijan Robinson juoksi: 16 yritystä, 72 jaardia. Drake London nappasi: 4 koppia, 51 jaardia.",
+    "Ottelun jälkeen tilanne 0–2."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@GB",
+   "pf": 35,
+   "pa": 14,
+   "head": "Michael Penix Jr. syötti: 18/25, 256 jaardia, 1 TD, 1 sieppa",
+   "recap": [
+    "Vierasottelu (Lambeau Field): Atlanta Falcons 35–14 Green Bay Packers.",
+    "Michael Penix Jr. syötti: 18/25, 256 jaardia, 1 TD, 1 sieppausta. Bijan Robinson juoksi: 29 yritystä, 194 jaardia, 2 TD. Drake London nappasi: 9 koppia, 194 jaardia.",
+    "Ottelun jälkeen tilanne 1–2."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@NO",
+   "pf": 45,
+   "pa": 24,
+   "head": "Michael Penix Jr. syötti: 15/20, 223 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Caesars Superdome): Atlanta Falcons 45–24 New Orleans Saints.",
+    "Michael Penix Jr. syötti: 15/20, 223 jaardia, 1 TD. Bijan Robinson juoksi: 19 yritystä, 145 jaardia, 2 TD. Drake London nappasi: 5 koppia, 96 jaardia.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "BAL",
+   "pf": 23,
+   "pa": 30,
+   "ot": true,
+   "head": "Michael Penix Jr. syötti: 19/32, 240 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 23–30 Baltimore Ravens jatkoajalla.",
+    "Michael Penix Jr. syötti: 19/32, 240 jaardia, 1 TD. Bijan Robinson juoksi: 17 yritystä, 86 jaardia. Drake London nappasi: 7 koppia, 118 jaardia.",
+    "Ottelun jälkeen tilanne 2–3."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "CHI",
+   "pf": 23,
+   "pa": 31,
+   "head": "Michael Penix Jr. syötti: 19/33, 225 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 23–31 Chicago Bears.",
+    "Michael Penix Jr. syötti: 19/33, 225 jaardia, 3 TD. Bijan Robinson juoksi: 9 yritystä, 61 jaardia. Jahan Dotson nappasi: 3 koppia, 87 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–4."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "SF",
+   "pf": 29,
+   "pa": 20,
+   "head": "Michael Penix Jr. syötti: 25/34, 213 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 29–20 San Francisco 49ers.",
+    "Michael Penix Jr. syötti: 25/34, 213 jaardia, 3 TD. Bijan Robinson juoksi: 20 yritystä, 63 jaardia. Drake London nappasi: 7 koppia, 66 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–4."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@TB",
+   "pf": 0,
+   "pa": 16,
+   "head": "Michael Penix Jr. syötti: 8/24, 125 jaardia, 4 sieppausta",
+   "recap": [
+    "Vierasottelu (Raymond James Stadium): Atlanta Falcons 0–16 Tampa Bay Buccaneers.",
+    "Michael Penix Jr. syötti: 8/24, 125 jaardia, 4 sieppausta. Bijan Robinson juoksi: 19 yritystä, 76 jaardia. Jahan Dotson nappasi: 2 koppia, 95 jaardia.",
+    "Ottelun jälkeen tilanne 3–5."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "CIN",
+   "pf": 17,
+   "pa": 34,
+   "head": "Michael Penix Jr. syötti: 20/31, 162 jaardia, 1 TD, 1 sieppa",
+   "recap": [
+    "Kotiottelu (Santiago Bernabéu): Atlanta Falcons 17–34 Cincinnati Bengals.",
+    "Michael Penix Jr. syötti: 20/31, 162 jaardia, 1 TD, 1 sieppausta. Bijan Robinson juoksi: 19 yritystä, 100 jaardia, 1 TD. Drake London nappasi: 5 koppia, 68 jaardia.",
+    "Ottelun jälkeen tilanne 3–6."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "KC",
+   "pf": 13,
+   "pa": 35,
+   "head": "Michael Penix Jr. syötti: 23/43, 286 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 13–35 Kansas City Chiefs.",
+    "Michael Penix Jr. syötti: 23/43, 286 jaardia, 1 sieppausta. Bijan Robinson juoksi: 16 yritystä, 71 jaardia, 1 TD. Drake London nappasi: 6 koppia, 109 jaardia.",
+    "Ottelun jälkeen tilanne 3–7."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@MIN",
+   "pf": 14,
+   "pa": 28,
+   "head": "Michael Penix Jr. syötti: 14/21, 175 jaardia, 3 sieppausta",
+   "recap": [
+    "Vierasottelu (U.S. Bank Stadium): Atlanta Falcons 14–28 Minnesota Vikings.",
+    "Michael Penix Jr. syötti: 14/21, 175 jaardia, 3 sieppausta. Bijan Robinson juoksi: 27 yritystä, 151 jaardia, 1 TD. Drake London nappasi: 6 koppia, 108 jaardia.",
+    "Ottelun jälkeen tilanne 3–8."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "DET",
+   "pf": 12,
+   "pa": 20,
+   "head": "Andy Dalton syötti: 23/40, 253 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 12–20 Detroit Lions.",
+    "Andy Dalton syötti: 23/40, 253 jaardia, 1 TD, 2 sieppausta. Bijan Robinson juoksi: 15 yritystä, 18 jaardia. Drake London nappasi: 8 koppia, 88 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–9."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@CLE",
+   "pf": 13,
+   "pa": 27,
+   "head": "Andy Dalton syötti: 23/41, 250 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Huntington Bank Field): Atlanta Falcons 13–27 Cleveland Browns.",
+    "Andy Dalton syötti: 23/41, 250 jaardia, 2 TD. Bijan Robinson juoksi: 8 yritystä, 31 jaardia. Drake London nappasi: 8 koppia, 126 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–10."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@WAS",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Washington Commanders (6–6–1)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "preview": [
+    "Atlanta Falcons (3–10) kohtaa vieraissa Washington Commanders -joukkueen (6–6–1), Northwest Stadium.",
+    "Atlanta Falcons: 15. sijalla, National Football Conference. Washington Commanders: 2. sijalla, NFC East.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "TB",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 17,
+   "opp": "NO",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "@CAR",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 13,
+   "name": "Andy Dalton",
+   "short": "Dalton",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 39,
+   "ht": "6'2",
+   "wt": 220,
+   "exp": 16,
+   "col": "TCU",
+   "st": [
+    [
+     "503",
+     "Syöttöjaardit"
+    ],
+    [
+     "3",
+     "Syöttö-TD"
+    ],
+    [
+     "2",
+     "Sieppauksia"
+    ],
+    [
+     "3",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Jack Strand"
+  },
+  {
+   "u": "off",
+   "n": 7,
+   "name": "Bijan Robinson",
+   "short": "Robinson",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 24,
+   "ht": "5'11",
+   "wt": 215,
+   "exp": 4,
+   "col": "Texas",
+   "st": [
+    [
+     "1 151",
+     "Juoksujaardit"
+    ],
+    [
+     "7",
+     "Juoksu-TD"
+    ],
+    [
+     "46",
+     "Kiinniotot"
+    ],
+    [
+     "385",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Khalil Herbert"
+  },
+  {
+   "u": "off",
+   "n": 8,
+   "name": "Kyle Pitts Sr.",
+   "short": "Pitts Sr.",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 26,
+   "ht": "6'6",
+   "wt": 250,
+   "exp": 5,
+   "col": "Florida",
+   "st": [
+    [
+     "361",
+     "Vastaanottojaardit"
+    ],
+    [
+     "39",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Charlie Woerner"
+  },
+  {
+   "u": "off",
+   "n": 70,
+   "name": "Jake Matthews",
+   "short": "Matthews",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 34,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 13,
+   "col": "Texas A&M",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Cameron Williams"
+  },
+  {
+   "u": "off",
+   "n": 65,
+   "name": "Matthew Bergeron",
+   "short": "Bergeron",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 26,
+   "ht": "6'5",
+   "wt": 315,
+   "exp": 4,
+   "col": "Syracuse",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Kyle Hinton"
+  },
+  {
+   "u": "off",
+   "n": 62,
+   "name": "Corey Levin",
+   "short": "Levin",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 32,
+   "ht": "6'4",
+   "wt": 307,
+   "exp": 8,
+   "col": "Chattanooga",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "–"
+  },
+  {
+   "u": "off",
+   "n": 63,
+   "name": "Chris Lindstrom",
+   "short": "Lindstrom",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 310,
+   "exp": 8,
+   "col": "Boston College",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Andrew Vorhees"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "Jawaan Taylor",
+   "short": "Taylor",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 312,
+   "exp": 8,
+   "col": "Florida",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Ethan Onianwa"
+  },
+  {
+   "u": "off",
+   "n": 5,
+   "name": "Drake London",
+   "short": "London",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 215,
+   "exp": 5,
+   "col": "USC",
+   "st": [
+    [
+     "1 123",
+     "Vastaanottojaardit"
+    ],
+    [
+     "72",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Chris Blair"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "Jahan Dotson",
+   "short": "Dotson",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 184,
+   "exp": 5,
+   "col": "Penn State",
+   "st": [
+    [
+     "423",
+     "Vastaanottojaardit"
+    ],
+    [
+     "20",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Olamide Zaccheaus"
+  },
+  {
+   "u": "off",
+   "n": 17,
+   "name": "Zachariah Branch",
+   "short": "Branch",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 22,
+   "ht": "5'10",
+   "wt": 180,
+   "exp": 0,
+   "col": "Georgia",
+   "st": [
+    [
+     "100",
+     "Vastaanottojaardit"
+    ],
+    [
+     "15",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Beaux Collins"
+  },
+  {
+   "u": "def",
+   "n": 92,
+   "name": "Maason Smith",
+   "short": "Smith",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 306,
+   "exp": 3,
+   "col": "LSU",
+   "st": [
+    [
+     "31",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "LaCale London"
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Gervon Dexter Sr.",
+   "short": "Dexter Sr.",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 26,
+   "ht": "6'6",
+   "wt": 326,
+   "exp": 4,
+   "col": "Florida",
+   "st": [
+    [
+     "36",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Anterio Thompson"
+  },
+  {
+   "u": "def",
+   "n": 54,
+   "name": "Brandon Dorlus",
+   "short": "Dorlus",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 295,
+   "exp": 3,
+   "col": "Oregon",
+   "st": [
+    [
+     "24",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Zach Harrison"
+  },
+  {
+   "u": "def",
+   "n": 99,
+   "name": "Cameron Thomas",
+   "short": "Thomas",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 265,
+   "exp": 5,
+   "col": "San Diego State",
+   "st": [
+    [
+     "40",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Za'Darius Smith"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "Kendal Daniels",
+   "short": "Daniels",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 23,
+   "ht": "6'5",
+   "wt": 242,
+   "exp": 0,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "92",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Josh Woods"
+  },
+  {
+   "u": "def",
+   "n": 56,
+   "name": "Harold Perkins Jr.",
+   "short": "Perkins Jr.",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 22,
+   "ht": "6'0",
+   "wt": 223,
+   "exp": 0,
+   "col": "LSU",
+   "st": [
+    [
+     "56",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Brian Asamoah II"
+  },
+  {
+   "u": "def",
+   "n": 27,
+   "name": "James Pearce Jr.",
+   "short": "Pearce Jr.",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 23,
+   "ht": "6'5",
+   "wt": 243,
+   "exp": 2,
+   "col": "Tennessee",
+   "st": [
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Yasir Abdullah"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "A.J. Terrell Jr.",
+   "short": "Terrell Jr.",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 28,
+   "ht": "6'1",
+   "wt": 200,
+   "exp": 7,
+   "col": "Clemson",
+   "st": [
+    [
+     "39",
+     "Taklaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Mike Ford Jr."
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "DeMarcco Hellams",
+   "short": "Hellams",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 203,
+   "exp": 4,
+   "col": "Alabama",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Jammie Robinson"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Xavier Watts",
+   "short": "Watts",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 25,
+   "ht": "6'0",
+   "wt": 203,
+   "exp": 2,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "85",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Delarrin Turner-Yell"
+  },
+  {
+   "u": "def",
+   "n": 26,
+   "name": "C.J. Henderson",
+   "short": "Henderson",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 28,
+   "ht": "6'1",
+   "wt": 205,
+   "exp": 6,
+   "col": "Florida",
+   "st": [
+    [
+     "50",
+     "Taklaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Mike Hughes"
+  },
+  {
+   "u": "st",
+   "n": 49,
+   "name": "Liam McCullough",
+   "short": "McCullough",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 245,
+   "exp": 5,
+   "col": "Ohio State",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 16,
+   "name": "Jake Bailey",
+   "short": "Bailey",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 212,
+   "exp": 8,
+   "col": "Stanford",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 39,
+   "name": "Jake Moody",
+   "short": "Moody",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 210,
+   "exp": 4,
+   "col": "Michigan",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 14,
+   "name": "Olamide Zaccheaus",
+   "short": "Zaccheaus",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 29,
+   "ht": "5'8",
+   "wt": 194,
+   "exp": 8,
+   "col": "Virginia",
+   "st": [
+    [
+     "43",
+     "Vastaanottojaardit"
+    ],
+    [
+     "8",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Zachariah Branch"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 18,
+    "name": "Jack Strand",
+    "short": "Strand",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 22,
+    "ht": "6'5",
+    "wt": 240,
+    "exp": 0,
+    "col": "Minnesota St Moorhead",
+    "st": [
+     [
+      "59",
+      "Syöttöjaardit"
+     ],
+     [
+      "1",
+      "Sieppauksia"
+     ],
+     [
+      "16",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 59 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 25,
+    "name": "Khalil Herbert",
+    "short": "Herbert",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 28,
+    "ht": "5'9",
+    "wt": 212,
+    "exp": 6,
+    "col": "Virginia Tech",
+    "st": [
+     [
+      "28",
+      "Juoksujaardit"
+     ],
+     [
+      "9",
+      "Kiinniotot"
+     ],
+     [
+      "60",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 28 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 89,
+    "name": "Charlie Woerner",
+    "short": "Woerner",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 29,
+    "ht": "6'5",
+    "wt": 250,
+    "exp": 7,
+    "col": "Georgia",
+    "st": [
+     [
+      "48",
+      "Vastaanottojaardit"
+     ],
+     [
+      "6",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 48 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 73,
+    "name": "Cameron Williams",
+    "short": "Williams",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 23,
+    "ht": "6'6",
+    "wt": 317,
+    "exp": 2,
+    "col": "Texas",
+    "st": [],
+    "inj": "Pois",
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 68,
+    "name": "Kyle Hinton",
+    "short": "Hinton",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 28,
+    "ht": "6'2",
+    "wt": 315,
+    "exp": 4,
+    "col": "Washburn",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 74,
+    "name": "Andrew Vorhees",
+    "short": "Vorhees",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 27,
+    "ht": "6'6",
+    "wt": 320,
+    "exp": 3,
+    "col": "USC",
+    "st": [],
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 75,
+    "name": "Ethan Onianwa",
+    "short": "Onianwa",
+    "pos": "RT",
+    "role": "Oikea tackle",
+    "age": 23,
+    "ht": "6'7",
+    "wt": 331,
+    "exp": 0,
+    "col": "Ohio State",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 19,
+    "name": "Chris Blair",
+    "short": "Blair",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 29,
+    "ht": "6'2",
+    "wt": 215,
+    "exp": 2,
+    "col": "Alcorn State",
+    "st": [
+     [
+      "51",
+      "Vastaanottojaardit"
+     ],
+     [
+      "4",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 51 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 94,
+    "name": "LaCale London",
+    "short": "London",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 29,
+    "ht": "6'3",
+    "wt": 297,
+    "exp": 3,
+    "col": "Western Illinois",
+    "st": [
+     [
+      "41",
+      "Taklaukset"
+     ],
+     [
+      "2,0",
+      "Säkit"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "DE · 41 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 98,
+    "name": "Anterio Thompson",
+    "short": "Thompson",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 310,
+    "exp": 0,
+    "col": "Washington",
+    "st": [],
+    "inj": "Pois",
+    "desc": "NT"
+   },
+   {
+    "u": "def",
+    "n": 96,
+    "name": "Zach Harrison",
+    "short": "Harrison",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 270,
+    "exp": 4,
+    "col": "Ohio State",
+    "st": [
+     [
+      "30",
+      "Taklaukset"
+     ],
+     [
+      "1,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 30 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 55,
+    "name": "Za'Darius Smith",
+    "short": "Smith",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 34,
+    "ht": "6'4",
+    "wt": 270,
+    "exp": 11,
+    "col": "Kentucky",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ],
+     [
+      "5,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 42,
+    "name": "Josh Woods",
+    "short": "Woods",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 30,
+    "ht": "6'1",
+    "wt": 235,
+    "exp": 7,
+    "col": "Maryland",
+    "st": [
+     [
+      "22",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 22 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 41,
+    "name": "Brian Asamoah II",
+    "short": "Asamoah II",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 26,
+    "ht": "6'1",
+    "wt": 230,
+    "exp": 4,
+    "col": "Oklahoma",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 22,
+    "name": "Yasir Abdullah",
+    "short": "Abdullah",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 26,
+    "ht": "6'1",
+    "wt": 240,
+    "exp": 4,
+    "col": "Louisville",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 28,
+    "name": "Mike Ford Jr.",
+    "short": "Ford Jr.",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 31,
+    "ht": "6'0",
+    "wt": 199,
+    "exp": 9,
+    "col": "Southeast Missouri State",
+    "st": [
+     [
+      "12",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 12 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Drake London",
+    1123
+   ],
+   [
+    "Jahan Dotson",
+    423
+   ],
+   [
+    "Bijan Robinson",
+    385
+   ],
+   [
+    "Kyle Pitts Sr.",
+    361
+   ],
+   [
+    "Zachariah Branch",
+    100
+   ]
+  ],
+  "rushing": [
+   [
+    "Bijan Robinson",
+    1151
+   ],
+   [
+    "Brian Robinson Jr.",
+    211
+   ],
+   [
+    "Michael Penix Jr.",
+    111
+   ],
+   [
+    "Khalil Herbert",
+    28
+   ],
+   [
+    "Jam Miller",
+    18
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "332,5",
+   "jaardia / ottelu"
+  ],
+  [
+   "122,5",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "25",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "11",
+   "riistoa (4 INT, 7 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-93",
+   "pisteero kaudella (240 tehty, 333 päästetty)"
+  ],
+  [
+   "1–6",
+   "kotiotteluissa"
+  ],
+  [
+   "2–4",
+   "vierasotteluissa"
+  ],
+  [
+   "6",
+   "tappiota putkeen"
+  ],
+  [
+   "72,7 %",
+   "kenttämaaleista onnistunut (16/22)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

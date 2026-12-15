@@ -1,0 +1,1296 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Minnesota Vikings",
+  "abbr": "MIN",
+  "division": "National Football Conference",
+  "coach": "Kevin O'Connell",
+  "season": 2026,
+  "record": "10–3",
+  "ppg": "19,5",
+  "papg": "15,5",
+  "color": "#4f2683",
+  "color2": "#ffc62f"
+ },
+ "next": {
+  "week": 15,
+  "opp": "DET",
+  "title": "Detroit Lions (10–3)",
+  "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "GB",
+   "pf": 39,
+   "pa": 22,
+   "head": "Carson Wentz syötti: 12/19, 133 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 39–22 Green Bay Packers.",
+    "Carson Wentz syötti: 12/19, 133 jaardia, 3 TD. Jordan Mason juoksi: 15 yritystä, 59 jaardia, 1 TD. Justin Jefferson nappasi: 8 koppia, 92 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@CHI",
+   "pf": 9,
+   "pa": 3,
+   "head": "Carson Wentz syötti: 11/20, 143 jaardia",
+   "recap": [
+    "Vierasottelu (Soldier Field): Minnesota Vikings 9–3 Chicago Bears.",
+    "Carson Wentz syötti: 11/20, 143 jaardia. Aaron Jones Sr. juoksi: 23 yritystä, 105 jaardia. Justin Jefferson nappasi: 3 koppia, 55 jaardia.",
+    "Ottelun jälkeen tilanne 2–0."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@TB",
+   "pf": 23,
+   "pa": 16,
+   "head": "Kyler Murray syötti: 15/29, 168 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Raymond James Stadium): Minnesota Vikings 23–16 Tampa Bay Buccaneers.",
+    "Kyler Murray syötti: 15/29, 168 jaardia, 1 TD, 1 sieppausta. Aaron Jones Sr. juoksi: 17 yritystä, 58 jaardia. Jordan Addison nappasi: 5 koppia, 90 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–0."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "MIA",
+   "pf": 15,
+   "pa": 10,
+   "head": "Kyler Murray syötti: 27/37, 247 jaardia",
+   "recap": [
+    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 15–10 Miami Dolphins.",
+    "Kyler Murray syötti: 27/37, 247 jaardia. Aaron Jones Sr. juoksi: 20 yritystä, 94 jaardia. T.J. Hockenson nappasi: 13 koppia, 119 jaardia.",
+    "Ottelun jälkeen tilanne 4–0."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@NO",
+   "pf": 23,
+   "pa": 13,
+   "head": "Kyler Murray syötti: 24/30, 229 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Caesars Superdome): Minnesota Vikings 23–13 New Orleans Saints.",
+    "Kyler Murray syötti: 24/30, 229 jaardia, 1 TD. Aaron Jones Sr. juoksi: 25 yritystä, 113 jaardia, 1 TD. Justin Jefferson nappasi: 6 koppia, 79 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–0."
+   ]
+  },
+  {
+   "wk": 6,
+   "bye": true
+  },
+  {
+   "wk": 7,
+   "opp": "IND",
+   "pf": 16,
+   "pa": 10,
+   "head": "Kyler Murray syötti: 14/24, 150 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 16–10 Indianapolis Colts.",
+    "Kyler Murray syötti: 14/24, 150 jaardia, 1 TD. Jordan Mason juoksi: 15 yritystä, 68 jaardia. Justin Jefferson nappasi: 4 koppia, 44 jaardia.",
+    "Ottelun jälkeen tilanne 6–0."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@DET",
+   "pf": 15,
+   "pa": 19,
+   "head": "Kyler Murray syötti: 17/29, 210 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Ford Field): Minnesota Vikings 15–19 Detroit Lions.",
+    "Kyler Murray syötti: 17/29, 210 jaardia, 2 TD, 1 sieppausta. Kyler Murray juoksi: 4 yritystä, 35 jaardia. Jordan Addison nappasi: 3 koppia, 66 jaardia.",
+    "Ottelun jälkeen tilanne 6–1."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "BUF",
+   "pf": 6,
+   "pa": 23,
+   "head": "Carson Wentz syötti: 8/25, 81 jaardia, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 6–23 Buffalo Bills.",
+    "Carson Wentz syötti: 8/25, 81 jaardia, 2 sieppausta. Jordan Mason juoksi: 6 yritystä, 35 jaardia. Justin Jefferson nappasi: 3 koppia, 58 jaardia.",
+    "Ottelun jälkeen tilanne 6–2."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@GB",
+   "pf": 30,
+   "pa": 10,
+   "head": "Kirk Cousins syötti: 21/31, 207 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Lambeau Field): Minnesota Vikings 30–10 Green Bay Packers.",
+    "Kirk Cousins syötti: 21/31, 207 jaardia, 2 TD, 1 sieppausta. Jordan Mason juoksi: 16 yritystä, 59 jaardia. Justin Jefferson nappasi: 9 koppia, 74 jaardia.",
+    "Ottelun jälkeen tilanne 7–2."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@SF",
+   "pf": 10,
+   "pa": 35,
+   "head": "Kirk Cousins syötti: 26/38, 235 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Estadio Banorte): Minnesota Vikings 10–35 San Francisco 49ers.",
+    "Kirk Cousins syötti: 26/38, 235 jaardia, 1 sieppausta. Jordan Mason juoksi: 11 yritystä, 38 jaardia. Justin Jefferson nappasi: 7 koppia, 86 jaardia.",
+    "Ottelun jälkeen tilanne 7–3."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "ATL",
+   "pf": 28,
+   "pa": 14,
+   "head": "Kirk Cousins syötti: 19/29, 186 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 28–14 Atlanta Falcons.",
+    "Kirk Cousins syötti: 19/29, 186 jaardia, 1 TD, 1 sieppausta. Jordan Mason juoksi: 12 yritystä, 58 jaardia, 1 TD. Justin Jefferson nappasi: 8 koppia, 74 jaardia.",
+    "Ottelun jälkeen tilanne 8–3."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "CAR",
+   "pf": 30,
+   "pa": 17,
+   "head": "Kirk Cousins syötti: 28/42, 382 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 30–17 Carolina Panthers.",
+    "Kirk Cousins syötti: 28/42, 382 jaardia, 2 TD, 1 sieppausta. Aaron Jones Sr. juoksi: 11 yritystä, 56 jaardia. Justin Jefferson nappasi: 13 koppia, 219 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 9–3."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@NE",
+   "pf": 10,
+   "pa": 9,
+   "head": "Kirk Cousins syötti: 24/38, 266 jaardia, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Gillette Stadium): Minnesota Vikings 10–9 New England Patriots.",
+    "Kirk Cousins syötti: 24/38, 266 jaardia, 2 sieppausta. Jordan Mason juoksi: 12 yritystä, 38 jaardia, 1 TD. Justin Jefferson nappasi: 7 koppia, 83 jaardia.",
+    "Ottelun jälkeen tilanne 10–3."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "DET",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona Detroit Lions (10–3)",
+   "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
+   "preview": [
+    "Minnesota Vikings (10–3) isännöi Detroit Lions -joukkueen (10–3), U.S. Bank Stadium.",
+    "Minnesota Vikings: 5. sijalla, National Football Conference. Detroit Lions: 5. sijalla, National Football Conference.",
+    "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "WAS",
+   "label": "LA 26.12.",
+   "future": true,
+   "when": "La 26.12. · 20.00 ET = su 03.00 Suomen aikaa · NFL Net"
+  },
+  {
+   "wk": 17,
+   "opp": "@NYJ",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 18,
+   "opp": "CHI",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 8,
+   "name": "Kirk Cousins",
+   "short": "Cousins",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 38,
+   "ht": "6'3",
+   "wt": 209,
+   "exp": 15,
+   "col": "Michigan State",
+   "st": [
+    [
+     "1 276",
+     "Syöttöjaardit"
+    ],
+    [
+     "5",
+     "Syöttö-TD"
+    ],
+    [
+     "6",
+     "Sieppauksia"
+    ],
+    [
+     "12",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Kyler Murray"
+  },
+  {
+   "u": "off",
+   "n": 27,
+   "name": "Jordan Mason",
+   "short": "Mason",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 27,
+   "ht": "5'11",
+   "wt": 230,
+   "exp": 5,
+   "col": "Georgia Tech",
+   "st": [
+    [
+     "430",
+     "Juoksujaardit"
+    ],
+    [
+     "4",
+     "Juoksu-TD"
+    ],
+    [
+     "5",
+     "Kiinniotot"
+    ],
+    [
+     "15",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Aaron Jones Sr."
+  },
+  {
+   "u": "off",
+   "n": 87,
+   "name": "T.J. Hockenson",
+   "short": "Hockenson",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 248,
+   "exp": 8,
+   "col": "Iowa",
+   "st": [
+    [
+     "572",
+     "Vastaanottojaardit"
+    ],
+    [
+     "55",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Ben Yurosek"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "Christian Darrisaw",
+   "short": "Darrisaw",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 315,
+   "exp": 6,
+   "col": "Virginia Tech",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Ryan Van Demark"
+  },
+  {
+   "u": "off",
+   "n": 60,
+   "name": "Joe Huber",
+   "short": "Huber",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 2,
+   "col": "Wisconsin",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Caleb Tiernan"
+  },
+  {
+   "u": "off",
+   "n": 64,
+   "name": "Blake Brandel",
+   "short": "Brandel",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 29,
+   "ht": "6'6",
+   "wt": 315,
+   "exp": 6,
+   "col": "Oregon State",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Michael Jurgens"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Will Fries",
+   "short": "Fries",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 28,
+   "ht": "6'6",
+   "wt": 321,
+   "exp": 6,
+   "col": "Penn State",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Caleb Tiernan"
+  },
+  {
+   "u": "off",
+   "n": 75,
+   "name": "Brian O'Neill",
+   "short": "O'Neill",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 31,
+   "ht": "6'7",
+   "wt": 310,
+   "exp": 9,
+   "col": "Pittsburgh",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Caleb Tiernan"
+  },
+  {
+   "u": "off",
+   "n": 18,
+   "name": "Justin Jefferson",
+   "short": "Jefferson",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 195,
+   "exp": 7,
+   "col": "LSU",
+   "st": [
+    [
+     "929",
+     "Vastaanottojaardit"
+    ],
+    [
+     "75",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Myles Price"
+  },
+  {
+   "u": "off",
+   "n": 3,
+   "name": "Jordan Addison",
+   "short": "Addison",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 24,
+   "ht": "5'11",
+   "wt": 179,
+   "exp": 4,
+   "col": "USC",
+   "st": [
+    [
+     "358",
+     "Vastaanottojaardit"
+    ],
+    [
+     "26",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Cody White"
+  },
+  {
+   "u": "off",
+   "n": 13,
+   "name": "Tai Felton",
+   "short": "Felton",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 186,
+   "exp": 2,
+   "col": "Maryland",
+   "st": [
+    [
+     "149",
+     "Vastaanottojaardit"
+    ],
+    [
+     "15",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Jeshaun Jones"
+  },
+  {
+   "u": "def",
+   "n": 50,
+   "name": "Levi Drake Rodriguez",
+   "short": "Rodriguez",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 307,
+   "exp": 3,
+   "col": "East Texas A&M",
+   "st": [
+    [
+     "32",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Elijah Williams"
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Caleb Banks",
+   "short": "Banks",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 23,
+   "ht": "6'6",
+   "wt": 327,
+   "exp": 0,
+   "col": "Florida",
+   "st": [
+    [
+     "14",
+     "Taklaukset"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Domonique Orange"
+  },
+  {
+   "u": "def",
+   "n": 61,
+   "name": "Jalen Redmond",
+   "short": "Redmond",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 305,
+   "exp": 3,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "48",
+     "Taklaukset"
+    ],
+    [
+     "5,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Tyrion Ingram-Dawkins"
+  },
+  {
+   "u": "def",
+   "n": 17,
+   "name": "Kyle Van Noy",
+   "short": "Van Noy",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 35,
+   "ht": "6'3",
+   "wt": 255,
+   "exp": 13,
+   "col": "BYU",
+   "st": [
+    [
+     "22",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Jake Golday"
+  },
+  {
+   "u": "def",
+   "n": 55,
+   "name": "Eric Wilson",
+   "short": "Wilson",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 32,
+   "ht": "6'1",
+   "wt": 231,
+   "exp": 10,
+   "col": "Cincinnati",
+   "st": [
+    [
+     "74",
+     "Taklaukset"
+    ],
+    [
+     "6,0",
+     "Säkit"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Ivan Pace Jr."
+  },
+  {
+   "u": "def",
+   "n": 51,
+   "name": "Blake Cashman",
+   "short": "Cashman",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 30,
+   "ht": "6'1",
+   "wt": 235,
+   "exp": 8,
+   "col": "Minnesota",
+   "st": [
+    [
+     "93",
+     "Taklaukset"
+    ],
+    [
+     "5,5",
+     "Säkit"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Jamal Adams"
+  },
+  {
+   "u": "def",
+   "n": 15,
+   "name": "Dallas Turner",
+   "short": "Turner",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 247,
+   "exp": 3,
+   "col": "Alabama",
+   "st": [
+    [
+     "35",
+     "Taklaukset"
+    ],
+    [
+     "8,5",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Chaz Chambliss"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Isaiah Rodgers",
+   "short": "Rodgers",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 28,
+   "ht": "5'10",
+   "wt": 180,
+   "exp": 6,
+   "col": "Massachusetts",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 7,
+   "y": 44,
+   "bk": "Charles Demmings"
+  },
+  {
+   "u": "def",
+   "n": 44,
+   "name": "Joshua Metellus",
+   "short": "Metellus",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 28,
+   "ht": "5'11",
+   "wt": 208,
+   "exp": 7,
+   "col": "Michigan",
+   "st": [
+    [
+     "81",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Jay Ward"
+  },
+  {
+   "u": "def",
+   "n": 22,
+   "name": "Harrison Smith",
+   "short": "Smith",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 37,
+   "ht": "6'2",
+   "wt": 211,
+   "exp": 14,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "26",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Jacob Thomas"
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "James Pierre",
+   "short": "Pierre",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 185,
+   "exp": 7,
+   "col": "Florida Atlantic",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Zemaiah Vaughn"
+  },
+  {
+   "u": "st",
+   "n": 42,
+   "name": "Andrew DePaola",
+   "short": "DePaola",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 39,
+   "ht": "6'1",
+   "wt": 227,
+   "exp": 12,
+   "col": "Rutgers",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Brett Thorson",
+   "short": "Thorson",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 26,
+   "ht": "6'1",
+   "wt": 237,
+   "exp": 0,
+   "col": "Georgia",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 16,
+   "name": "Will Reichard",
+   "short": "Reichard",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 190,
+   "exp": 3,
+   "col": "Alabama",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 4,
+   "name": "Myles Price",
+   "short": "Price",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 24,
+   "ht": "5'9",
+   "wt": 183,
+   "exp": 2,
+   "col": "Indiana",
+   "st": [
+    [
+     "107",
+     "Vastaanottojaardit"
+    ],
+    [
+     "14",
+     "Juoksujaardit"
+    ],
+    [
+     "12",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 50,
+   "y": 14,
+   "bk": "Tai Felton"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 1,
+    "name": "Kyler Murray",
+    "short": "Murray",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 29,
+    "ht": "5'10",
+    "wt": 207,
+    "exp": 8,
+    "col": "Oklahoma",
+    "st": [
+     [
+      "1 022",
+      "Syöttöjaardit"
+     ],
+     [
+      "5",
+      "Syöttö-TD"
+     ],
+     [
+      "3",
+      "Sieppauksia"
+     ],
+     [
+      "167",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 1 022 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 33,
+    "name": "Aaron Jones Sr.",
+    "short": "Jones Sr.",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 32,
+    "ht": "5'10",
+    "wt": 208,
+    "exp": 10,
+    "col": "UTEP",
+    "st": [
+     [
+      "681",
+      "Juoksujaardit"
+     ],
+     [
+      "5",
+      "Juoksu-TD"
+     ],
+     [
+      "26",
+      "Kiinniotot"
+     ],
+     [
+      "191",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 681 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 85,
+    "name": "Ben Yurosek",
+    "short": "Yurosek",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 251,
+    "exp": 2,
+    "col": "Georgia",
+    "st": [
+     [
+      "81",
+      "Vastaanottojaardit"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "TE · 81 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 72,
+    "name": "Ryan Van Demark",
+    "short": "Van Demark",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 28,
+    "ht": "6'7",
+    "wt": 307,
+    "exp": 4,
+    "col": "UConn",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 78,
+    "name": "Caleb Tiernan",
+    "short": "Tiernan",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 23,
+    "ht": "6'7",
+    "wt": 323,
+    "exp": 0,
+    "col": "Northwestern",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 65,
+    "name": "Michael Jurgens",
+    "short": "Jurgens",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 26,
+    "ht": "6'5",
+    "wt": 311,
+    "exp": 3,
+    "col": "Wake Forest",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 0,
+    "name": "Cody White",
+    "short": "White",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 28,
+    "ht": "6'3",
+    "wt": 227,
+    "col": "Michigan State",
+    "st": [],
+    "desc": "WR"
+   },
+   {
+    "u": "off",
+    "n": 82,
+    "name": "Jeshaun Jones",
+    "short": "Jones",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 26,
+    "ht": "6'1",
+    "wt": 188,
+    "exp": 1,
+    "col": "Maryland",
+    "st": [
+     [
+      "40",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 40 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 99,
+    "name": "Elijah Williams",
+    "short": "Williams",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 298,
+    "exp": 2,
+    "col": "Morgan State",
+    "st": [
+     [
+      "17",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 17 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Domonique Orange",
+    "short": "Orange",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 22,
+    "ht": "6'2",
+    "wt": 322,
+    "exp": 0,
+    "col": "Iowa State",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "NT · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Tyrion Ingram-Dawkins",
+    "short": "Ingram-Dawkins",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'5",
+    "wt": 290,
+    "exp": 2,
+    "col": "Georgia",
+    "st": [
+     [
+      "29",
+      "Taklaukset"
+     ],
+     [
+      "1,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 29 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 41,
+    "name": "Jake Golday",
+    "short": "Golday",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 240,
+    "exp": 0,
+    "col": "Cincinnati",
+    "st": [
+     [
+      "26",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 26 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 0,
+    "name": "Ivan Pace Jr.",
+    "short": "Pace Jr.",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 25,
+    "ht": "5'10",
+    "wt": 236,
+    "exp": 4,
+    "col": "Cincinnati",
+    "st": [
+     [
+      "53",
+      "Taklaukset"
+     ],
+     [
+      "1,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "ILB · 53 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 32,
+    "name": "Jamal Adams",
+    "short": "Adams",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 31,
+    "ht": "6'1",
+    "wt": 213,
+    "exp": 10,
+    "col": "LSU",
+    "st": [],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "ILB"
+   },
+   {
+    "u": "def",
+    "n": 32,
+    "name": "Chaz Chambliss",
+    "short": "Chambliss",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 244,
+    "exp": 2,
+    "col": "Georgia",
+    "st": [
+     [
+      "12",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 12 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 20,
+    "name": "Charles Demmings",
+    "short": "Demmings",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 23,
+    "ht": "6'1",
+    "wt": 193,
+    "exp": 0,
+    "col": "Stephen F. Austin",
+    "st": [
+     [
+      "2",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "CB · 2 sieppaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Justin Jefferson",
+    929
+   ],
+   [
+    "T.J. Hockenson",
+    572
+   ],
+   [
+    "Jordan Addison",
+    358
+   ],
+   [
+    "Aaron Jones Sr.",
+    191
+   ],
+   [
+    "Tai Felton",
+    149
+   ]
+  ],
+  "rushing": [
+   [
+    "Aaron Jones Sr.",
+    681
+   ],
+   [
+    "Jordan Mason",
+    430
+   ],
+   [
+    "Kyler Murray",
+    167
+   ],
+   [
+    "Tai Felton",
+    33
+   ],
+   [
+    "DeeJay Dallas",
+    14
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "315,6",
+   "jaardia / ottelu"
+  ],
+  [
+   "104,7",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "47",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "23",
+   "riistoa (15 INT, 8 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+53",
+   "pisteero kaudella (254 tehty, 201 päästetty)"
+  ],
+  [
+   "5–1",
+   "kotiotteluissa"
+  ],
+  [
+   "5–2",
+   "vierasotteluissa"
+  ],
+  [
+   "3",
+   "voittoa putkeen"
+  ],
+  [
+   "84,8 %",
+   "kenttämaaleista onnistunut (28/33)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

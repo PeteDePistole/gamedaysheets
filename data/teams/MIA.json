@@ -1,0 +1,1274 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Miami Dolphins",
+  "abbr": "MIA",
+  "division": "AFC East",
+  "coach": "Jeff Hafley",
+  "season": 2026,
+  "record": "1–12",
+  "ppg": "15,5",
+  "papg": "26,4",
+  "color": "#008e97",
+  "color2": "#fc4c02"
+ },
+ "next": {
+  "week": 15,
+  "opp": "GB",
+  "title": "Green Bay Packers (7–6)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@LV",
+   "pf": 13,
+   "pa": 27,
+   "head": "Malik Willis syötti: 15/27, 220 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Allegiant Stadium): Miami Dolphins 13–27 Las Vegas Raiders.",
+    "Malik Willis syötti: 15/27, 220 jaardia, 1 sieppausta. Malik Willis juoksi: 6 yritystä, 39 jaardia, 1 TD. Caleb Douglas nappasi: 5 koppia, 94 jaardia.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@SF",
+   "pf": 13,
+   "pa": 35,
+   "head": "Malik Willis syötti: 14/23, 197 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Levi's Stadium): Miami Dolphins 13–35 San Francisco 49ers.",
+    "Malik Willis syötti: 14/23, 197 jaardia, 1 TD. De'Von Achane juoksi: 20 yritystä, 74 jaardia. Ryan Miller nappasi: 1 koppia, 77 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 0–2."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "KC",
+   "pf": 10,
+   "pa": 24,
+   "head": "Malik Willis syötti: 20/36, 210 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 10–24 Kansas City Chiefs.",
+    "Malik Willis syötti: 20/36, 210 jaardia, 1 sieppausta. Malik Willis juoksi: 9 yritystä, 56 jaardia. Chris Bell nappasi: 4 koppia, 67 jaardia.",
+    "Ottelun jälkeen tilanne 0–3."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@MIN",
+   "pf": 10,
+   "pa": 15,
+   "head": "Malik Willis syötti: 9/17, 85 jaardia",
+   "recap": [
+    "Vierasottelu (U.S. Bank Stadium): Miami Dolphins 10–15 Minnesota Vikings.",
+    "Malik Willis syötti: 9/17, 85 jaardia. Ollie Gordon II juoksi: 9 yritystä, 100 jaardia, 1 TD. Malik Washington nappasi: 5 koppia, 67 jaardia.",
+    "Ottelun jälkeen tilanne 0–4."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "CIN",
+   "pf": 24,
+   "pa": 31,
+   "head": "Malik Willis syötti: 15/27, 137 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 24–31 Cincinnati Bengals.",
+    "Malik Willis syötti: 15/27, 137 jaardia, 1 TD, 2 sieppausta. Ollie Gordon II juoksi: 18 yritystä, 88 jaardia, 1 TD. Malik Washington nappasi: 6 koppia, 43 jaardia.",
+    "Ottelun jälkeen tilanne 0–5."
+   ]
+  },
+  {
+   "wk": 6,
+   "bye": true
+  },
+  {
+   "wk": 7,
+   "opp": "@NYJ",
+   "pf": 28,
+   "pa": 25,
+   "head": "Malik Willis syötti: 14/21, 208 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (MetLife Stadium): Miami Dolphins 28–25 New York Jets.",
+    "Malik Willis syötti: 14/21, 208 jaardia, 2 TD. Ollie Gordon II juoksi: 25 yritystä, 103 jaardia, 1 TD. Greg Dulcich nappasi: 5 koppia, 86 jaardia.",
+    "Ottelun jälkeen tilanne 1–5."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "NE",
+   "pf": 19,
+   "pa": 24,
+   "head": "Malik Willis syötti: 21/32, 211 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 19–24 New England Patriots.",
+    "Malik Willis syötti: 21/32, 211 jaardia, 2 TD, 1 sieppausta. Ollie Gordon II juoksi: 19 yritystä, 69 jaardia. Kevin Coleman Jr. nappasi: 3 koppia, 46 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–6."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "DET",
+   "pf": 9,
+   "pa": 19,
+   "head": "Malik Willis syötti: 13/25, 128 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 9–19 Detroit Lions.",
+    "Malik Willis syötti: 13/25, 128 jaardia, 1 sieppausta. Ollie Gordon II juoksi: 16 yritystä, 55 jaardia. Caleb Douglas nappasi: 6 koppia, 70 jaardia.",
+    "Ottelun jälkeen tilanne 1–7."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@IND",
+   "pf": 22,
+   "pa": 24,
+   "head": "Kyle McCord syötti: 17/32, 209 jaardia",
+   "recap": [
+    "Vierasottelu (Lucas Oil Stadium): Miami Dolphins 22–24 Indianapolis Colts.",
+    "Kyle McCord syötti: 17/32, 209 jaardia. Ollie Gordon II juoksi: 20 yritystä, 76 jaardia. Caleb Douglas nappasi: 3 koppia, 71 jaardia.",
+    "Ottelun jälkeen tilanne 1–8."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@BUF",
+   "pf": 9,
+   "pa": 26,
+   "head": "Kyle McCord syötti: 12/33, 102 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Highmark Stadium): Miami Dolphins 9–26 Buffalo Bills.",
+    "Kyle McCord syötti: 12/33, 102 jaardia, 1 sieppausta. Ollie Gordon II juoksi: 11 yritystä, 69 jaardia. Malik Washington nappasi: 3 koppia, 30 jaardia.",
+    "Ottelun jälkeen tilanne 1–9."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "NYJ",
+   "pf": 12,
+   "pa": 23,
+   "head": "Kyle McCord syötti: 27/40, 218 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 12–23 New York Jets.",
+    "Kyle McCord syötti: 27/40, 218 jaardia, 1 TD, 2 sieppausta. Ollie Gordon II juoksi: 16 yritystä, 65 jaardia. Caleb Douglas nappasi: 3 koppia, 49 jaardia.",
+    "Ottelun jälkeen tilanne 1–10."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@DEN",
+   "pf": 10,
+   "pa": 41,
+   "head": "Kyle McCord syötti: 15/25, 162 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Empower Field at Mile High): Miami Dolphins 10–41 Denver Broncos.",
+    "Kyle McCord syötti: 15/25, 162 jaardia, 1 TD. Ollie Gordon II juoksi: 7 yritystä, 32 jaardia. Caleb Douglas nappasi: 4 koppia, 70 jaardia.",
+    "Ottelun jälkeen tilanne 1–11."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "CHI",
+   "pf": 23,
+   "pa": 29,
+   "head": "Kyle McCord syötti: 24/44, 315 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 23–29 Chicago Bears.",
+    "Kyle McCord syötti: 24/44, 315 jaardia, 1 TD. Kaytron Allen juoksi: 15 yritystä, 55 jaardia. Kevin Coleman Jr. nappasi: 3 koppia, 70 jaardia.",
+    "Ottelun jälkeen tilanne 1–12."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@GB",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Green Bay Packers (7–6)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "preview": [
+    "Miami Dolphins (1–12) kohtaa vieraissa Green Bay Packers -joukkueen (7–6), Lambeau Field.",
+    "Miami Dolphins: 4. sijalla, AFC East. Green Bay Packers: 8. sijalla, National Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "LAC",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "BUF",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 18,
+   "opp": "@NE",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Kyle McCord",
+   "short": "McCord",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 218,
+   "exp": 1,
+   "col": "Syracuse",
+   "st": [
+    [
+     "1 006",
+     "Syöttöjaardit"
+    ],
+    [
+     "3",
+     "Syöttö-TD"
+    ],
+    [
+     "3",
+     "Sieppauksia"
+    ],
+    [
+     "42",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Brady Cook"
+  },
+  {
+   "u": "off",
+   "n": 0,
+   "name": "Ollie Gordon II",
+   "short": "Gordon II",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 22,
+   "ht": "6'2",
+   "wt": 225,
+   "exp": 2,
+   "col": "Oklahoma State",
+   "st": [
+    [
+     "705",
+     "Juoksujaardit"
+    ],
+    [
+     "4",
+     "Juoksu-TD"
+    ],
+    [
+     "22",
+     "Kiinniotot"
+    ],
+    [
+     "112",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 62,
+   "y": 71,
+   "bk": "Jaylen Wright"
+  },
+  {
+   "u": "off",
+   "n": 85,
+   "name": "Greg Dulcich",
+   "short": "Dulcich",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 245,
+   "exp": 5,
+   "col": "UCLA",
+   "st": [
+    [
+     "384",
+     "Vastaanottojaardit"
+    ],
+    [
+     "39",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Will Kacmarek"
+  },
+  {
+   "u": "off",
+   "n": 52,
+   "name": "Patrick Paul",
+   "short": "Paul",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 25,
+   "ht": "6'7",
+   "wt": 326,
+   "exp": 3,
+   "col": "Houston",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Caedan Wallace"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "Kadyn Proctor",
+   "short": "Proctor",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 21,
+   "ht": "6'7",
+   "wt": 352,
+   "exp": 0,
+   "col": "Alabama",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Jarrett Kingston"
+  },
+  {
+   "u": "off",
+   "n": 55,
+   "name": "Aaron Brewer",
+   "short": "Brewer",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 29,
+   "ht": "6'1",
+   "wt": 295,
+   "exp": 7,
+   "col": "Texas State",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Andrew Meyer"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "Jonah Savaiinaea",
+   "short": "Savaiinaea",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 22,
+   "ht": "6'5",
+   "wt": 326,
+   "exp": 2,
+   "col": "Arizona",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Jarrett Kingston"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Austin Jackson",
+   "short": "Jackson",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 7,
+   "col": "USC",
+   "st": [],
+   "inj": "Pois",
+   "x": 70,
+   "y": 48,
+   "bk": "Caedan Wallace"
+  },
+  {
+   "u": "off",
+   "n": 7,
+   "name": "Caleb Douglas",
+   "short": "Douglas",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 205,
+   "exp": 0,
+   "col": "Texas Tech",
+   "st": [
+    [
+     "550",
+     "Vastaanottojaardit"
+    ],
+    [
+     "34",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 7,
+   "y": 46,
+   "bk": "Jalen Tolbert"
+  },
+  {
+   "u": "off",
+   "n": 18,
+   "name": "Chris Bell",
+   "short": "Bell",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 22,
+   "ht": "6'2",
+   "wt": 220,
+   "exp": 0,
+   "col": "Louisville",
+   "st": [
+    [
+     "249",
+     "Vastaanottojaardit"
+    ],
+    [
+     "20",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Jared Wayne"
+  },
+  {
+   "u": "off",
+   "n": 21,
+   "name": "Kevin Coleman Jr.",
+   "short": "Coleman Jr.",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 23,
+   "ht": "5'10",
+   "wt": 180,
+   "exp": 0,
+   "col": "Missouri",
+   "st": [
+    [
+     "177",
+     "Vastaanottojaardit"
+    ],
+    [
+     "15",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Jalen Reagor"
+  },
+  {
+   "u": "def",
+   "n": 44,
+   "name": "Chop Robinson",
+   "short": "Robinson",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 254,
+   "exp": 3,
+   "col": "Penn State",
+   "st": [
+    [
+     "36",
+     "Taklaukset"
+    ],
+    [
+     "7,0",
+     "Säkit"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Malik Herring"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Keith Cooper Jr.",
+   "short": "Cooper Jr.",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 23,
+   "ht": "6'5",
+   "wt": 280,
+   "exp": 1,
+   "col": "Houston",
+   "st": [
+    [
+     "17",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Jordan Phillips"
+  },
+  {
+   "u": "def",
+   "n": 78,
+   "name": "Kenneth Grant",
+   "short": "Grant",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 335,
+   "exp": 2,
+   "col": "Michigan",
+   "st": [
+    [
+     "16",
+     "Taklaukset"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Jordan Jefferson"
+  },
+  {
+   "u": "def",
+   "n": 9,
+   "name": "Josh Uche",
+   "short": "Uche",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 226,
+   "exp": 7,
+   "col": "Michigan",
+   "st": [
+    [
+     "54",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Eric Watts"
+  },
+  {
+   "u": "def",
+   "n": 20,
+   "name": "Jordyn Brooks",
+   "short": "Brooks",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 29,
+   "ht": "6'0",
+   "wt": 240,
+   "exp": 7,
+   "col": "Texas Tech",
+   "st": [
+    [
+     "115",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "Trey Moore"
+  },
+  {
+   "u": "def",
+   "n": 10,
+   "name": "Jacob Rodriguez",
+   "short": "Rodriguez",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 235,
+   "exp": 0,
+   "col": "Texas Tech",
+   "st": [
+    [
+     "122",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 40,
+   "name": "Willie Gay Jr.",
+   "short": "Gay Jr.",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'1",
+   "wt": 246,
+   "exp": 7,
+   "col": "Mississippi State",
+   "st": [
+    [
+     "26",
+     "Taklaukset"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "Jackson Woodard"
+  },
+  {
+   "u": "def",
+   "n": 4,
+   "name": "Jason Marshall Jr.",
+   "short": "Marshall Jr.",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 24,
+   "ht": "6'0",
+   "wt": 204,
+   "exp": 2,
+   "col": "Florida",
+   "st": [
+    [
+     "42",
+     "Taklaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "Darrell Baker Jr."
+  },
+  {
+   "u": "def",
+   "n": 11,
+   "name": "Dante Trader Jr.",
+   "short": "Trader Jr.",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 23,
+   "ht": "5'11",
+   "wt": 202,
+   "exp": 2,
+   "col": "Maryland",
+   "st": [
+    [
+     "53",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "Zayne Anderson"
+  },
+  {
+   "u": "def",
+   "n": 16,
+   "name": "Michael Taaffe",
+   "short": "Taaffe",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 0,
+   "col": "Texas",
+   "st": [
+    [
+     "72",
+     "Taklaukset"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Kyle Louis"
+  },
+  {
+   "u": "def",
+   "n": 8,
+   "name": "JuJu Brents",
+   "short": "Brents",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 26,
+   "ht": "6'3",
+   "wt": 198,
+   "exp": 4,
+   "col": "Kansas State",
+   "st": [
+    [
+     "40",
+     "Taklaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Marcellas Dial Jr."
+  },
+  {
+   "u": "st",
+   "n": 46,
+   "name": "Tucker Addington",
+   "short": "Addington",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 230,
+   "exp": 2,
+   "col": "Sam Houston",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 31,
+   "name": "Jack Browning",
+   "short": "Browning",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 25,
+   "ht": "5'11",
+   "wt": 190,
+   "exp": 1,
+   "col": "San Diego State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "Bradley Pinion"
+  },
+  {
+   "u": "st",
+   "n": 38,
+   "name": "Daniel Carlson",
+   "short": "Carlson",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 31,
+   "ht": "6'5",
+   "wt": 213,
+   "exp": 9,
+   "col": "Auburn",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 21,
+   "name": "Kevin Coleman Jr.",
+   "short": "Coleman Jr.",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 23,
+   "ht": "5'10",
+   "wt": 180,
+   "exp": 0,
+   "col": "Missouri",
+   "st": [
+    [
+     "177",
+     "Vastaanottojaardit"
+    ],
+    [
+     "28",
+     "Juoksujaardit"
+    ],
+    [
+     "15",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Malik Washington"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 15,
+    "name": "Brady Cook",
+    "short": "Cook",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 215,
+    "exp": 2,
+    "col": "Missouri",
+    "st": [],
+    "desc": "QB"
+   },
+   {
+    "u": "off",
+    "n": 5,
+    "name": "Jaylen Wright",
+    "short": "Wright",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 23,
+    "ht": "5'10",
+    "wt": 208,
+    "exp": 3,
+    "col": "Tennessee",
+    "st": [
+     [
+      "71",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ],
+     [
+      "8",
+      "Kiinniotot"
+     ],
+     [
+      "57",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 71 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 89,
+    "name": "Will Kacmarek",
+    "short": "Kacmarek",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 23,
+    "ht": "6'6",
+    "wt": 258,
+    "exp": 0,
+    "col": "Ohio State",
+    "st": [
+     [
+      "68",
+      "Vastaanottojaardit"
+     ],
+     [
+      "8",
+      "Kiinniotot"
+     ]
+    ],
+    "inj": "Epävarma",
+    "desc": "TE · 68 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 77,
+    "name": "Caedan Wallace",
+    "short": "Wallace",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 26,
+    "ht": "6'5",
+    "wt": 314,
+    "exp": 3,
+    "col": "Penn State",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 62,
+    "name": "Jarrett Kingston",
+    "short": "Kingston",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 308,
+    "exp": 3,
+    "col": "USC",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 60,
+    "name": "Andrew Meyer",
+    "short": "Meyer",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 295,
+    "exp": 3,
+    "col": "UTEP",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 1,
+    "name": "Jalen Tolbert",
+    "short": "Tolbert",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 195,
+    "exp": 5,
+    "col": "South Alabama",
+    "st": [
+     [
+      "174",
+      "Vastaanottojaardit"
+     ],
+     [
+      "9",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 174 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Jared Wayne",
+    "short": "Wayne",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 210,
+    "exp": 1,
+    "col": "Pittsburgh",
+    "st": [],
+    "inj": "Pois",
+    "desc": "WR"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Malik Herring",
+    "short": "Herring",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 29,
+    "ht": "6'3",
+    "wt": 280,
+    "exp": 6,
+    "col": "Georgia",
+    "st": [
+     [
+      "14",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 14 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Jordan Phillips",
+    "short": "Phillips",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 22,
+    "ht": "6'3",
+    "wt": 305,
+    "exp": 2,
+    "col": "Maryland",
+    "st": [
+     [
+      "28",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "DT · 28 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 98,
+    "name": "Jordan Jefferson",
+    "short": "Jefferson",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 316,
+    "col": "LSU",
+    "st": [
+     [
+      "4",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DT · 4 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Eric Watts",
+    "short": "Watts",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 26,
+    "ht": "6'5",
+    "wt": 277,
+    "exp": 2,
+    "col": "UConn",
+    "st": [],
+    "desc": "DE"
+   },
+   {
+    "u": "def",
+    "n": 17,
+    "name": "Trey Moore",
+    "short": "Moore",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 243,
+    "exp": 0,
+    "col": "Texas",
+    "st": [],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 42,
+    "name": "Jackson Woodard",
+    "short": "Woodard",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 230,
+    "exp": 1,
+    "col": "UNLV",
+    "st": [
+     [
+      "18",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 18 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 22,
+    "name": "Darrell Baker Jr.",
+    "short": "Baker Jr.",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 28,
+    "ht": "6'1",
+    "wt": 190,
+    "exp": 4,
+    "col": "Georgia Southern",
+    "st": [
+     [
+      "5",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 5 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 23,
+    "name": "Zayne Anderson",
+    "short": "Anderson",
+    "pos": "SS",
+    "role": "Strong safety",
+    "age": 29,
+    "ht": "6'2",
+    "wt": 206,
+    "exp": 4,
+    "col": "BYU",
+    "st": [
+     [
+      "33",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "SS · 33 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Caleb Douglas",
+    550
+   ],
+   [
+    "Malik Washington",
+    443
+   ],
+   [
+    "Greg Dulcich",
+    384
+   ],
+   [
+    "Chris Bell",
+    249
+   ],
+   [
+    "Kevin Coleman Jr.",
+    177
+   ]
+  ],
+  "rushing": [
+   [
+    "Ollie Gordon II",
+    705
+   ],
+   [
+    "Malik Willis",
+    232
+   ],
+   [
+    "De'Von Achane",
+    127
+   ],
+   [
+    "Kaytron Allen",
+    74
+   ],
+   [
+    "Jaylen Wright",
+    71
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "294,2",
+   "jaardia / ottelu"
+  ],
+  [
+   "103,3",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "20",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "13",
+   "riistoa (10 INT, 3 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-141",
+   "pisteero kaudella (202 tehty, 343 päästetty)"
+  ],
+  [
+   "0–6",
+   "kotiotteluissa"
+  ],
+  [
+   "1–6",
+   "vierasotteluissa"
+  ],
+  [
+   "7",
+   "tappiota putkeen"
+  ],
+  [
+   "78,6 %",
+   "kenttämaaleista onnistunut (22/28)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

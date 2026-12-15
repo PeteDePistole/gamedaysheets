@@ -1,0 +1,1289 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Baltimore Ravens",
+  "abbr": "BAL",
+  "division": "American Football Conference",
+  "coach": "Jesse Minter",
+  "season": 2026,
+  "record": "4–9",
+  "ppg": "22,8",
+  "papg": "27,2",
+  "color": "#29126f",
+  "color2": "#000000"
+ },
+ "next": {
+  "week": 15,
+  "opp": "PIT",
+  "title": "Pittsburgh Steelers (8–5)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@IND",
+   "pf": 41,
+   "pa": 23,
+   "head": "Lamar Jackson syötti: 17/25, 324 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Lucas Oil Stadium): Baltimore Ravens 41–23 Indianapolis Colts.",
+    "Lamar Jackson syötti: 17/25, 324 jaardia, 1 TD. Derrick Henry juoksi: 24 yritystä, 144 jaardia, 3 TD. Zay Flowers nappasi: 5 koppia, 150 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "NO",
+   "pf": 17,
+   "pa": 24,
+   "head": "Lamar Jackson syötti: 21/31, 235 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 17–24 New Orleans Saints.",
+    "Lamar Jackson syötti: 21/31, 235 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 16 yritystä, 68 jaardia, 1 TD. Rashod Bateman nappasi: 7 koppia, 88 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@DAL",
+   "pf": 34,
+   "pa": 31,
+   "head": "Lamar Jackson syötti: 15/20, 186 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Maracanã Stadium): Baltimore Ravens 34–31 Dallas Cowboys.",
+    "Lamar Jackson syötti: 15/20, 186 jaardia, 2 TD. Derrick Henry juoksi: 26 yritystä, 89 jaardia, 2 TD. Zay Flowers nappasi: 5 koppia, 84 jaardia.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "TEN",
+   "pf": 24,
+   "pa": 18,
+   "head": "Lamar Jackson syötti: 15/20, 222 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 24–18 Tennessee Titans.",
+    "Lamar Jackson syötti: 15/20, 222 jaardia, 2 TD. Derrick Henry juoksi: 23 yritystä, 73 jaardia, 1 TD. Zay Flowers nappasi: 8 koppia, 118 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–1."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@ATL",
+   "pf": 30,
+   "pa": 23,
+   "ot": true,
+   "head": "Tyler Huntley syötti: 24/32, 201 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Mercedes-Benz Stadium): Baltimore Ravens 30–23 Atlanta Falcons jatkoajalla.",
+    "Tyler Huntley syötti: 24/32, 201 jaardia, 2 TD. Derrick Henry juoksi: 24 yritystä, 102 jaardia. Rashod Bateman nappasi: 5 koppia, 62 jaardia.",
+    "Ottelun jälkeen tilanne 4–1."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@CLE",
+   "pf": 10,
+   "pa": 13,
+   "head": "Tyler Huntley syötti: 19/31, 165 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Huntington Bank Field): Baltimore Ravens 10–13 Cleveland Browns.",
+    "Tyler Huntley syötti: 19/31, 165 jaardia, 1 TD. Derrick Henry juoksi: 17 yritystä, 58 jaardia. Zay Flowers nappasi: 6 koppia, 66 jaardia.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "CIN",
+   "pf": 13,
+   "pa": 35,
+   "head": "Tyler Huntley syötti: 23/34, 298 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 13–35 Cincinnati Bengals.",
+    "Tyler Huntley syötti: 23/34, 298 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 17 yritystä, 45 jaardia. Zay Flowers nappasi: 8 koppia, 137 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–3."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@BUF",
+   "pf": 10,
+   "pa": 36,
+   "head": "Joe Fagnano syötti: 10/21, 91 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Highmark Stadium): Baltimore Ravens 10–36 Buffalo Bills.",
+    "Joe Fagnano syötti: 10/21, 91 jaardia, 1 sieppausta. Derrick Henry juoksi: 11 yritystä, 53 jaardia, 1 TD. Rashod Bateman nappasi: 1 koppia, 22 jaardia.",
+    "Ottelun jälkeen tilanne 4–4."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "JAX",
+   "pf": 10,
+   "pa": 33,
+   "head": "Joe Fagnano syötti: 10/18, 60 jaardia, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 10–33 Jacksonville Jaguars.",
+    "Joe Fagnano syötti: 10/18, 60 jaardia, 2 sieppausta. Justice Hill juoksi: 9 yritystä, 85 jaardia, 1 TD. Mark Andrews nappasi: 2 koppia, 19 jaardia.",
+    "Ottelun jälkeen tilanne 4–5."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "LAC",
+   "pf": 20,
+   "pa": 23,
+   "head": "Jacoby Brissett syötti: 33/49, 340 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 20–23 Los Angeles Chargers.",
+    "Jacoby Brissett syötti: 33/49, 340 jaardia, 1 sieppausta. Derrick Henry juoksi: 10 yritystä, 10 jaardia, 2 TD. Mark Andrews nappasi: 8 koppia, 82 jaardia.",
+    "Ottelun jälkeen tilanne 4–6."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@CAR",
+   "pf": 33,
+   "pa": 35,
+   "head": "Jacoby Brissett syötti: 24/37, 276 jaardia, 1 TD, 1 sieppaus",
+   "recap": [
+    "Vierasottelu (Bank of America Stadium): Baltimore Ravens 33–35 Carolina Panthers.",
+    "Jacoby Brissett syötti: 24/37, 276 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 13 yritystä, 94 jaardia, 1 TD. Zay Flowers nappasi: 8 koppia, 97 jaardia.",
+    "Ottelun jälkeen tilanne 4–7."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@HOU",
+   "pf": 23,
+   "pa": 26,
+   "ot": true,
+   "head": "Jacoby Brissett syötti: 13/27, 251 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Reliant Stadium): Baltimore Ravens 23–26 Houston Texans jatkoajalla.",
+    "Jacoby Brissett syötti: 13/27, 251 jaardia, 1 TD. Derrick Henry juoksi: 20 yritystä, 83 jaardia. Zay Flowers nappasi: 5 koppia, 110 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–8."
+   ]
+  },
+  {
+   "wk": 13,
+   "bye": true
+  },
+  {
+   "wk": 14,
+   "opp": "TB",
+   "pf": 32,
+   "pa": 33,
+   "head": "Jacoby Brissett syötti: 19/28, 303 jaardia, 3 TD, 1 sieppaus",
+   "recap": [
+    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 32–33 Tampa Bay Buccaneers.",
+    "Jacoby Brissett syötti: 19/28, 303 jaardia, 3 TD, 1 sieppausta. Justice Hill juoksi: 4 yritystä, 84 jaardia. Zay Flowers nappasi: 4 koppia, 104 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–9."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@PIT",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Pittsburgh Steelers (8–5)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "preview": [
+    "Baltimore Ravens (4–9) kohtaa vieraissa Pittsburgh Steelers -joukkueen (8–5), Acrisure Stadium.",
+    "Baltimore Ravens: 11. sijalla, American Football Conference. Pittsburgh Steelers: 6. sijalla, American Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "CLE",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+  },
+  {
+   "wk": 17,
+   "opp": "@CIN",
+   "label": "TO 31.12.",
+   "future": true,
+   "when": "To 31.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video"
+  },
+  {
+   "wk": 18,
+   "opp": "PIT",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 11,
+   "name": "Jacoby Brissett",
+   "short": "Brissett",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 34,
+   "ht": "6'4",
+   "wt": 235,
+   "exp": 11,
+   "col": "NC State",
+   "st": [
+    [
+     "1 170",
+     "Syöttöjaardit"
+    ],
+    [
+     "5",
+     "Syöttö-TD"
+    ],
+    [
+     "3",
+     "Sieppauksia"
+    ],
+    [
+     "7",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Joe Fagnano"
+  },
+  {
+   "u": "off",
+   "n": 22,
+   "name": "Derrick Henry",
+   "short": "Henry",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 32,
+   "ht": "6'2",
+   "wt": 252,
+   "exp": 11,
+   "col": "Alabama",
+   "st": [
+    [
+     "902",
+     "Juoksujaardit"
+    ],
+    [
+     "12",
+     "Juoksu-TD"
+    ],
+    [
+     "22",
+     "Kiinniotot"
+    ],
+    [
+     "105",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Justice Hill"
+  },
+  {
+   "u": "off",
+   "n": 89,
+   "name": "Mark Andrews",
+   "short": "Andrews",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 31,
+   "ht": "6'5",
+   "wt": 250,
+   "exp": 9,
+   "col": "Oklahoma",
+   "st": [
+    [
+     "372",
+     "Vastaanottojaardit"
+    ],
+    [
+     "45",
+     "Kiinniotot"
+    ],
+    [
+     "1",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Matt Hibner"
+  },
+  {
+   "u": "off",
+   "n": 79,
+   "name": "Ronnie Stanley",
+   "short": "Stanley",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 32,
+   "ht": "6'6",
+   "wt": 310,
+   "exp": 11,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Carson Vinson"
+  },
+  {
+   "u": "off",
+   "n": 74,
+   "name": "John Simpson",
+   "short": "Simpson",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 330,
+   "exp": 7,
+   "col": "Clemson",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Emery Jones Jr."
+  },
+  {
+   "u": "off",
+   "n": 64,
+   "name": "Cam Jurgens",
+   "short": "Jurgens",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 303,
+   "exp": 5,
+   "col": "Nebraska",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Ryan Neuzil"
+  },
+  {
+   "u": "off",
+   "n": 71,
+   "name": "Olaivavega Ioane",
+   "short": "Ioane",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 22,
+   "ht": "6'4",
+   "wt": 320,
+   "exp": 0,
+   "col": "Penn State",
+   "st": [],
+   "inj": "Pois",
+   "x": 60,
+   "y": 48,
+   "bk": "Chuma Edoga"
+  },
+  {
+   "u": "off",
+   "n": 70,
+   "name": "Roger Rosengarten",
+   "short": "Rosengarten",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 316,
+   "exp": 3,
+   "col": "Washington",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Carson Vinson"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "Zay Flowers",
+   "short": "Flowers",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 26,
+   "ht": "5'9",
+   "wt": 183,
+   "exp": 4,
+   "col": "Boston College",
+   "st": [
+    [
+     "999",
+     "Vastaanottojaardit"
+    ],
+    [
+     "66",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Devontez Walker"
+  },
+  {
+   "u": "off",
+   "n": 7,
+   "name": "Rashod Bateman",
+   "short": "Bateman",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 193,
+   "exp": 6,
+   "col": "Minnesota",
+   "st": [
+    [
+     "403",
+     "Vastaanottojaardit"
+    ],
+    [
+     "25",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 93,
+   "y": 46,
+   "bk": "Elijah Sarratt"
+  },
+  {
+   "u": "off",
+   "n": 6,
+   "name": "Ja'Kobi Lane",
+   "short": "Lane",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 22,
+   "ht": "6'4",
+   "wt": 200,
+   "exp": 0,
+   "col": "USC",
+   "st": [
+    [
+     "230",
+     "Vastaanottojaardit"
+    ],
+    [
+     "15",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Gage Larvadain"
+  },
+  {
+   "u": "def",
+   "n": 92,
+   "name": "Nnamdi Madubuike",
+   "short": "Madubuike",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 29,
+   "ht": "6'3",
+   "wt": 305,
+   "exp": 7,
+   "col": "Texas A&M",
+   "st": [
+    [
+     "26",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Broderick Washington Jr."
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Travis Jones",
+   "short": "Jones",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 341,
+   "exp": 5,
+   "col": "UConn",
+   "st": [
+    [
+     "42",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "John Jenkins"
+  },
+  {
+   "u": "def",
+   "n": 93,
+   "name": "Calais Campbell",
+   "short": "Campbell",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 40,
+   "ht": "6'8",
+   "wt": 307,
+   "exp": 19,
+   "col": "Miami",
+   "st": [
+    [
+     "19",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "David Olajiga"
+  },
+  {
+   "u": "def",
+   "n": 15,
+   "name": "Mike Green",
+   "short": "Green",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 250,
+   "exp": 2,
+   "col": "Marshall",
+   "st": [
+    [
+     "46",
+     "Taklaukset"
+    ],
+    [
+     "10,0",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Ethan Burke"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Roquan Smith",
+   "short": "Smith",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 29,
+   "ht": "6'1",
+   "wt": 235,
+   "exp": 9,
+   "col": "Georgia",
+   "st": [
+    [
+     "104",
+     "Taklaukset"
+    ],
+    [
+     "2,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 40,
+   "y": 56,
+   "bk": "Jay Higgins IV"
+  },
+  {
+   "u": "def",
+   "n": 32,
+   "name": "Trenton Simpson",
+   "short": "Simpson",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 235,
+   "exp": 4,
+   "col": "Clemson",
+   "st": [
+    [
+     "89",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Teddye Buchanan"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Trey Hendrickson",
+   "short": "Hendrickson",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 32,
+   "ht": "6'4",
+   "wt": 270,
+   "exp": 10,
+   "col": "Florida Atlantic",
+   "st": [
+    [
+     "14",
+     "Taklaukset"
+    ],
+    [
+     "3,0",
+     "Säkit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 80,
+   "y": 40,
+   "bk": "Zion Young"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Nate Wiggins",
+   "short": "Wiggins",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 182,
+   "exp": 3,
+   "col": "Clemson",
+   "st": [
+    [
+     "31",
+     "Taklaukset"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 7,
+   "y": 44,
+   "bk": "Chidobe Awuzie"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Jaylinn Hawkins",
+   "short": "Hawkins",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 29,
+   "ht": "6'1",
+   "wt": 208,
+   "exp": 7,
+   "col": "California",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Keondre Jackson"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Malaki Starks",
+   "short": "Starks",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 203,
+   "exp": 2,
+   "col": "Georgia",
+   "st": [
+    [
+     "81",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 44,
+   "name": "Marlon Humphrey",
+   "short": "Humphrey",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 30,
+   "ht": "6'0",
+   "wt": 210,
+   "exp": 10,
+   "col": "Alabama",
+   "st": [
+    [
+     "46",
+     "Taklaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "T.J. Tampa"
+  },
+  {
+   "u": "st",
+   "n": 46,
+   "name": "Nick Moore",
+   "short": "Moore",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 34,
+   "ht": "6'2",
+   "wt": 260,
+   "exp": 5,
+   "col": "Georgia",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 30,
+   "name": "Ryan Eckley",
+   "short": "Eckley",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 22,
+   "ht": "6'0",
+   "wt": 200,
+   "exp": 0,
+   "col": "Michigan State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 35,
+   "name": "Riley Patterson",
+   "short": "Patterson",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 6,
+   "col": "Memphis",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "Tyler Loop"
+  },
+  {
+   "u": "st",
+   "n": 82,
+   "name": "Gage Larvadain",
+   "short": "Larvadain",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 23,
+   "ht": "5'8",
+   "wt": 171,
+   "exp": 2,
+   "col": "South Carolina",
+   "st": [],
+   "x": 50,
+   "y": 14,
+   "bk": "Elijah Sarratt"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 12,
+    "name": "Joe Fagnano",
+    "short": "Fagnano",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 226,
+    "exp": 0,
+    "col": "UConn",
+    "st": [
+     [
+      "151",
+      "Syöttöjaardit"
+     ],
+     [
+      "3",
+      "Sieppauksia"
+     ],
+     [
+      "16",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 151 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 43,
+    "name": "Justice Hill",
+    "short": "Hill",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 29,
+    "ht": "5'10",
+    "wt": 205,
+    "exp": 8,
+    "col": "Oklahoma State",
+    "st": [
+     [
+      "438",
+      "Juoksujaardit"
+     ],
+     [
+      "3",
+      "Juoksu-TD"
+     ],
+     [
+      "34",
+      "Kiinniotot"
+     ],
+     [
+      "211",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 438 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 88,
+    "name": "Matt Hibner",
+    "short": "Hibner",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 251,
+    "exp": 0,
+    "col": "SMU",
+    "st": [
+     [
+      "171",
+      "Vastaanottojaardit"
+     ],
+     [
+      "12",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 171 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 76,
+    "name": "Carson Vinson",
+    "short": "Vinson",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 25,
+    "ht": "6'7",
+    "wt": 320,
+    "exp": 2,
+    "col": "Alabama A&M",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 51,
+    "name": "Emery Jones Jr.",
+    "short": "Jones Jr.",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 22,
+    "ht": "6'5",
+    "wt": 320,
+    "exp": 2,
+    "col": "LSU",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 58,
+    "name": "Ryan Neuzil",
+    "short": "Neuzil",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 29,
+    "ht": "6'3",
+    "wt": 305,
+    "exp": 5,
+    "col": "App State",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 62,
+    "name": "Chuma Edoga",
+    "short": "Edoga",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 29,
+    "ht": "6'3",
+    "wt": 308,
+    "exp": 8,
+    "col": "USC",
+    "st": [],
+    "inj": "Epävarma",
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 81,
+    "name": "Devontez Walker",
+    "short": "Walker",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 198,
+    "exp": 3,
+    "col": "North Carolina",
+    "st": [
+     [
+      "179",
+      "Vastaanottojaardit"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "inj": "Epävarma",
+    "desc": "WR · 179 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 96,
+    "name": "Broderick Washington Jr.",
+    "short": "Washington Jr.",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 30,
+    "ht": "6'2",
+    "wt": 315,
+    "exp": 7,
+    "col": "Texas Tech",
+    "st": [
+     [
+      "19",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "DE · 19 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 94,
+    "name": "John Jenkins",
+    "short": "Jenkins",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 37,
+    "ht": "6'3",
+    "wt": 360,
+    "exp": 14,
+    "col": "Georgia",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "NT · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 65,
+    "name": "David Olajiga",
+    "short": "Olajiga",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 29,
+    "ht": "6'3",
+    "wt": 315,
+    "exp": 1,
+    "col": "Central Missouri",
+    "st": [],
+    "desc": "DE"
+   },
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Ethan Burke",
+    "short": "Burke",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 23,
+    "ht": "6'6",
+    "wt": 267,
+    "exp": 0,
+    "col": "Texas",
+    "st": [
+     [
+      "23",
+      "Taklaukset"
+     ],
+     [
+      "3,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 23 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 49,
+    "name": "Jay Higgins IV",
+    "short": "Higgins IV",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 24,
+    "ht": "6'0",
+    "wt": 230,
+    "exp": 2,
+    "col": "Iowa",
+    "st": [
+     [
+      "10",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 10 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 40,
+    "name": "Teddye Buchanan",
+    "short": "Buchanan",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 240,
+    "exp": 2,
+    "col": "California",
+    "st": [
+     [
+      "21",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 21 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 9,
+    "name": "Zion Young",
+    "short": "Young",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 22,
+    "ht": "6'5",
+    "wt": 262,
+    "exp": 0,
+    "col": "Missouri",
+    "st": [
+     [
+      "26",
+      "Taklaukset"
+     ],
+     [
+      "1,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 26 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 3,
+    "name": "Chidobe Awuzie",
+    "short": "Awuzie",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 31,
+    "ht": "5'11",
+    "wt": 202,
+    "exp": 10,
+    "col": "Colorado",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 15 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Zay Flowers",
+    999
+   ],
+   [
+    "Rashod Bateman",
+    403
+   ],
+   [
+    "Mark Andrews",
+    372
+   ],
+   [
+    "Ja'Kobi Lane",
+    230
+   ],
+   [
+    "Justice Hill",
+    211
+   ]
+  ],
+  "rushing": [
+   [
+    "Derrick Henry",
+    902
+   ],
+   [
+    "Justice Hill",
+    438
+   ],
+   [
+    "Lamar Jackson",
+    144
+   ],
+   [
+    "Tyler Huntley",
+    76
+   ],
+   [
+    "Zay Flowers",
+    42
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "358,6",
+   "jaardia / ottelu"
+  ],
+  [
+   "126,9",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "36",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "11",
+   "riistoa (5 INT, 6 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-56",
+   "pisteero kaudella (297 tehty, 353 päästetty)"
+  ],
+  [
+   "1–5",
+   "kotiotteluissa"
+  ],
+  [
+   "3–4",
+   "vierasotteluissa"
+  ],
+  [
+   "8",
+   "tappiota putkeen"
+  ],
+  [
+   "80,8 %",
+   "kenttämaaleista onnistunut (21/26)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

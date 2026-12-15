@@ -1,0 +1,1287 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Jacksonville Jaguars",
+  "abbr": "JAX",
+  "division": "American Football Conference",
+  "coach": "Liam Coen",
+  "season": 2026,
+  "record": "9–4",
+  "ppg": "27,7",
+  "papg": "17,2",
+  "color": "#007487",
+  "color2": "#d7a22a"
+ },
+ "next": {
+  "week": 15,
+  "opp": "HOU",
+  "title": "Houston Texans (5–8)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "CLE",
+   "pf": 34,
+   "pa": 10,
+   "head": "Trevor Lawrence syötti: 18/23, 245 jaardia, 4 TD",
+   "recap": [
+    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 34–10 Cleveland Browns.",
+    "Trevor Lawrence syötti: 18/23, 245 jaardia, 4 TD. Bhayshul Tuten juoksi: 15 yritystä, 66 jaardia. Parker Washington nappasi: 5 koppia, 83 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@DEN",
+   "pf": 13,
+   "pa": 20,
+   "head": "Trevor Lawrence syötti: 17/29, 189 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Empower Field at Mile High): Jacksonville Jaguars 13–20 Denver Broncos.",
+    "Trevor Lawrence syötti: 17/29, 189 jaardia, 1 sieppausta. Bhayshul Tuten juoksi: 13 yritystä, 65 jaardia, 1 TD. Parker Washington nappasi: 7 koppia, 98 jaardia.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "NE",
+   "pf": 35,
+   "pa": 6,
+   "head": "Trevor Lawrence syötti: 19/29, 182 jaardia, 3 TD, 1 sieppaus",
+   "recap": [
+    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 35–6 New England Patriots.",
+    "Trevor Lawrence syötti: 19/29, 182 jaardia, 3 TD, 1 sieppausta. Bhayshul Tuten juoksi: 15 yritystä, 73 jaardia, 1 TD. Jakobi Meyers nappasi: 7 koppia, 64 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "@CIN",
+   "pf": 22,
+   "pa": 17,
+   "head": "Trevor Lawrence syötti: 18/23, 227 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Paycor Stadium): Jacksonville Jaguars 22–17 Cincinnati Bengals.",
+    "Trevor Lawrence syötti: 18/23, 227 jaardia, 1 TD. Bhayshul Tuten juoksi: 17 yritystä, 73 jaardia. Brenton Strange nappasi: 7 koppia, 95 jaardia.",
+    "Ottelun jälkeen tilanne 3–1."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "PHI",
+   "pf": 19,
+   "pa": 17,
+   "head": "Trevor Lawrence syötti: 24/39, 331 jaardia, 2 TD, 1 sieppaus",
+   "recap": [
+    "Kotiottelu (Tottenham Hotspur Stadium): Jacksonville Jaguars 19–17 Philadelphia Eagles.",
+    "Trevor Lawrence syötti: 24/39, 331 jaardia, 2 TD, 1 sieppausta. Bhayshul Tuten juoksi: 22 yritystä, 72 jaardia. Parker Washington nappasi: 6 koppia, 124 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 4–1."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "HOU",
+   "pf": 31,
+   "pa": 34,
+   "head": "Trevor Lawrence syötti: 24/41, 306 jaardia, 4 TD, 1 sieppaus",
+   "recap": [
+    "Kotiottelu (Wembley Stadium): Jacksonville Jaguars 31–34 Houston Texans.",
+    "Trevor Lawrence syötti: 24/41, 306 jaardia, 4 TD, 1 sieppausta. Chris Rodriguez Jr. juoksi: 11 yritystä, 55 jaardia. Jakobi Meyers nappasi: 5 koppia, 83 jaardia.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "bye": true
+  },
+  {
+   "wk": 8,
+   "opp": "IND",
+   "pf": 42,
+   "pa": 7,
+   "head": "Trevor Lawrence syötti: 10/14, 210 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 42–7 Indianapolis Colts.",
+    "Trevor Lawrence syötti: 10/14, 210 jaardia, 3 TD. Bhayshul Tuten juoksi: 16 yritystä, 104 jaardia, 1 TD. Bhayshul Tuten nappasi: 2 koppia, 55 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–2."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "@BAL",
+   "pf": 33,
+   "pa": 10,
+   "head": "Trevor Lawrence syötti: 16/26, 242 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (M&T Bank Stadium): Jacksonville Jaguars 33–10 Baltimore Ravens.",
+    "Trevor Lawrence syötti: 16/26, 242 jaardia, 1 TD. Ameer Abdullah juoksi: 7 yritystä, 30 jaardia. Jakobi Meyers nappasi: 4 koppia, 65 jaardia.",
+    "Ottelun jälkeen tilanne 6–2."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@TEN",
+   "pf": 40,
+   "pa": 23,
+   "head": "Trevor Lawrence syötti: 25/35, 352 jaardia, 3 TD, 1 sieppaus",
+   "recap": [
+    "Vierasottelu (Nissan Stadium): Jacksonville Jaguars 40–23 Tennessee Titans.",
+    "Trevor Lawrence syötti: 25/35, 352 jaardia, 3 TD, 1 sieppausta. Bhayshul Tuten juoksi: 26 yritystä, 88 jaardia, 1 TD. Parker Washington nappasi: 7 koppia, 152 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 7–2."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "@NYG",
+   "pf": 18,
+   "pa": 23,
+   "head": "Trevor Lawrence syötti: 25/47, 301 jaardia, 1 TD, 2 sieppaus",
+   "recap": [
+    "Vierasottelu (MetLife Stadium): Jacksonville Jaguars 18–23 New York Giants.",
+    "Trevor Lawrence syötti: 25/47, 301 jaardia, 1 TD, 2 sieppausta. Bhayshul Tuten juoksi: 10 yritystä, 33 jaardia. Parker Washington nappasi: 8 koppia, 103 jaardia.",
+    "Ottelun jälkeen tilanne 7–3."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "TEN",
+   "pf": 37,
+   "pa": 20,
+   "head": "Trevor Lawrence syötti: 25/31, 258 jaardia",
+   "recap": [
+    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 37–20 Tennessee Titans.",
+    "Trevor Lawrence syötti: 25/31, 258 jaardia. Ameer Abdullah juoksi: 8 yritystä, 43 jaardia. Jakobi Meyers nappasi: 6 koppia, 60 jaardia.",
+    "Ottelun jälkeen tilanne 8–3."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@CHI",
+   "pf": 9,
+   "pa": 27,
+   "head": "Trevor Lawrence syötti: 18/38, 149 jaardia, 3 sieppausta",
+   "recap": [
+    "Vierasottelu (Soldier Field): Jacksonville Jaguars 9–27 Chicago Bears.",
+    "Trevor Lawrence syötti: 18/38, 149 jaardia, 3 sieppausta. Ameer Abdullah juoksi: 12 yritystä, 51 jaardia. Jakobi Meyers nappasi: 9 koppia, 83 jaardia.",
+    "Ottelun jälkeen tilanne 8–4."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "PIT",
+   "pf": 27,
+   "pa": 9,
+   "head": "Trevor Lawrence syötti: 17/28, 175 jaardia, 1 TD, 1 sieppaus",
+   "recap": [
+    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 27–9 Pittsburgh Steelers.",
+    "Trevor Lawrence syötti: 17/28, 175 jaardia, 1 TD, 1 sieppausta. Bhayshul Tuten juoksi: 20 yritystä, 79 jaardia, 1 TD. Jakobi Meyers nappasi: 9 koppia, 88 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 9–4."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@HOU",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Vieraissa Houston Texans (5–8)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "preview": [
+    "Jacksonville Jaguars (9–4) kohtaa vieraissa Houston Texans -joukkueen (5–8), Reliant Stadium.",
+    "Jacksonville Jaguars: 3. sijalla, American Football Conference. Houston Texans: 9. sijalla, American Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@DAL",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC"
+  },
+  {
+   "wk": 17,
+   "opp": "WAS",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+  },
+  {
+   "wk": 18,
+   "opp": "@IND",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 16,
+   "name": "Trevor Lawrence",
+   "short": "Lawrence",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 27,
+   "ht": "6'6",
+   "wt": 220,
+   "exp": 6,
+   "col": "Clemson",
+   "st": [
+    [
+     "3 167",
+     "Syöttöjaardit"
+    ],
+    [
+     "23",
+     "Syöttö-TD"
+    ],
+    [
+     "11",
+     "Sieppauksia"
+    ],
+    [
+     "162",
+     "Juoksujaardit"
+    ]
+   ],
+   "inj": "Epävarma",
+   "x": 50,
+   "y": 70,
+   "bk": "Quinn Ewers"
+  },
+  {
+   "u": "off",
+   "n": 33,
+   "name": "Bhayshul Tuten",
+   "short": "Tuten",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 23,
+   "ht": "5'9",
+   "wt": 209,
+   "exp": 2,
+   "col": "Virginia Tech",
+   "st": [
+    [
+     "721",
+     "Juoksujaardit"
+    ],
+    [
+     "6",
+     "Juoksu-TD"
+    ],
+    [
+     "21",
+     "Kiinniotot"
+    ],
+    [
+     "226",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "J.K. Dobbins"
+  },
+  {
+   "u": "off",
+   "n": 85,
+   "name": "Brenton Strange",
+   "short": "Strange",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 253,
+   "exp": 4,
+   "col": "Penn State",
+   "st": [
+    [
+     "439",
+     "Vastaanottojaardit"
+    ],
+    [
+     "40",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Nate Boerkircher"
+  },
+  {
+   "u": "off",
+   "n": 70,
+   "name": "Cole Van Lanen",
+   "short": "Van Lanen",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 28,
+   "ht": "6'5",
+   "wt": 312,
+   "exp": 6,
+   "col": "Wisconsin",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Wyatt Milum"
+  },
+  {
+   "u": "off",
+   "n": 75,
+   "name": "Emmanuel Pregnon",
+   "short": "Pregnon",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 314,
+   "exp": 0,
+   "col": "Oregon",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Daniel Faalele"
+  },
+  {
+   "u": "off",
+   "n": 60,
+   "name": "Jonah Monheim",
+   "short": "Monheim",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 24,
+   "ht": "6'5",
+   "wt": 310,
+   "exp": 2,
+   "col": "USC",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Robert Hainsey"
+  },
+  {
+   "u": "off",
+   "n": 76,
+   "name": "Ezra Cleveland",
+   "short": "Cleveland",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 28,
+   "ht": "6'6",
+   "wt": 312,
+   "exp": 7,
+   "col": "Boise State",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Wyatt Milum"
+  },
+  {
+   "u": "off",
+   "n": 68,
+   "name": "Daniel Faalele",
+   "short": "Faalele",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 27,
+   "ht": "6'8",
+   "wt": 380,
+   "exp": 5,
+   "col": "Minnesota",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Wyatt Milum"
+  },
+  {
+   "u": "off",
+   "n": 11,
+   "name": "Parker Washington",
+   "short": "Washington",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 24,
+   "ht": "5'10",
+   "wt": 204,
+   "exp": 4,
+   "col": "Penn State",
+   "st": [
+    [
+     "748",
+     "Vastaanottojaardit"
+    ],
+    [
+     "44",
+     "Kiinniotot"
+    ],
+    [
+     "6",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 7,
+   "y": 46,
+   "bk": "Brian Thomas Jr."
+  },
+  {
+   "u": "off",
+   "n": 3,
+   "name": "Jakobi Meyers",
+   "short": "Meyers",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 200,
+   "exp": 8,
+   "col": "NC State",
+   "st": [
+    [
+     "724",
+     "Vastaanottojaardit"
+    ],
+    [
+     "57",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Travis Hunter"
+  },
+  {
+   "u": "off",
+   "n": 19,
+   "name": "Josh Cameron",
+   "short": "Cameron",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 224,
+   "exp": 0,
+   "col": "Baylor",
+   "st": [
+    [
+     "356",
+     "Vastaanottojaardit"
+    ],
+    [
+     "27",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "CJ Williams"
+  },
+  {
+   "u": "def",
+   "n": 44,
+   "name": "Travon Walker",
+   "short": "Walker",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 272,
+   "exp": 5,
+   "col": "Georgia",
+   "st": [
+    [
+     "37",
+     "Taklaukset"
+    ],
+    [
+     "5,0",
+     "Säkit"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Danny Striggow"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Arik Armstead",
+   "short": "Armstead",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 33,
+   "ht": "6'7",
+   "wt": 290,
+   "exp": 12,
+   "col": "Oregon",
+   "st": [
+    [
+     "20",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Ruke Orhorhoro"
+  },
+  {
+   "u": "def",
+   "n": 90,
+   "name": "Jordan Davis",
+   "short": "Davis",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 26,
+   "ht": "6'6",
+   "wt": 336,
+   "exp": 5,
+   "col": "Georgia",
+   "st": [
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Davon Godchaux"
+  },
+  {
+   "u": "def",
+   "n": 41,
+   "name": "Josh Hines-Allen",
+   "short": "Hines-Allen",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 29,
+   "ht": "6'5",
+   "wt": 255,
+   "exp": 8,
+   "col": "Kentucky",
+   "st": [
+    [
+     "49",
+     "Taklaukset"
+    ],
+    [
+     "5,5",
+     "Säkit"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Bryan Thomas Jr."
+  },
+  {
+   "u": "def",
+   "n": 23,
+   "name": "Foyesade Oluokun",
+   "short": "Oluokun",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 31,
+   "ht": "6'2",
+   "wt": 230,
+   "exp": 9,
+   "col": "Yale",
+   "st": [
+    [
+     "99",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "Jahlani Tavai"
+  },
+  {
+   "u": "def",
+   "n": 51,
+   "name": "Ventrell Miller",
+   "short": "Miller",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 232,
+   "exp": 4,
+   "col": "Florida",
+   "st": [
+    [
+     "77",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Branson Combs"
+  },
+  {
+   "u": "def",
+   "n": 47,
+   "name": "Dennis Gardeck",
+   "short": "Gardeck",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 32,
+   "ht": "6'0",
+   "wt": 232,
+   "exp": 9,
+   "col": "Sioux Falls",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "Jalen McLeod"
+  },
+  {
+   "u": "def",
+   "n": 12,
+   "name": "Travis Hunter",
+   "short": "Hunter",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 185,
+   "exp": 2,
+   "col": "Colorado",
+   "st": [
+    [
+     "59",
+     "Taklaukset"
+    ],
+    [
+     "4",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 0,
+   "name": "Jessie Bates III",
+   "short": "Bates III",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 29,
+   "ht": "6'1",
+   "wt": 210,
+   "exp": 9,
+   "col": "Wake Forest",
+   "st": [
+    [
+     "23",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "Kaevon Merriweather"
+  },
+  {
+   "u": "def",
+   "n": 6,
+   "name": "Antonio Johnson",
+   "short": "Johnson",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 198,
+   "exp": 4,
+   "col": "Texas A&M",
+   "st": [
+    [
+     "61",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Rayuan Lane III"
+  },
+  {
+   "u": "def",
+   "n": 1,
+   "name": "Montaric Brown",
+   "short": "Brown",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 190,
+   "exp": 5,
+   "col": "Arkansas",
+   "st": [
+    [
+     "35",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Alijah Huzzie"
+  },
+  {
+   "u": "st",
+   "n": 46,
+   "name": "Ross Matiscik",
+   "short": "Matiscik",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 30,
+   "ht": "6'0",
+   "wt": 240,
+   "exp": 7,
+   "col": "Baylor",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 9,
+   "name": "Logan Cooke",
+   "short": "Cooke",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 31,
+   "ht": "6'5",
+   "wt": 230,
+   "exp": 9,
+   "col": "Mississippi State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 39,
+   "name": "Cam Little",
+   "short": "Little",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 172,
+   "exp": 3,
+   "col": "Arkansas",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 11,
+   "name": "Parker Washington",
+   "short": "Washington",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 24,
+   "ht": "5'10",
+   "wt": 204,
+   "exp": 4,
+   "col": "Penn State",
+   "st": [
+    [
+     "748",
+     "Vastaanottojaardit"
+    ],
+    [
+     "13",
+     "Juoksujaardit"
+    ],
+    [
+     "44",
+     "Kiinniotot"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 50,
+   "y": 14,
+   "bk": "Alijah Huzzie"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 10,
+    "name": "Quinn Ewers",
+    "short": "Ewers",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 209,
+    "exp": 2,
+    "col": "Texas",
+    "st": [
+     [
+      "8",
+      "Syöttöjaardit"
+     ]
+    ],
+    "desc": "QB · 8 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 27,
+    "name": "J.K. Dobbins",
+    "short": "Dobbins",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 27,
+    "ht": "5'10",
+    "wt": 212,
+    "exp": 7,
+    "col": "Ohio State",
+    "st": [
+     [
+      "47",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ]
+    ],
+    "desc": "RB · 47 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 87,
+    "name": "Nate Boerkircher",
+    "short": "Boerkircher",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 245,
+    "exp": 0,
+    "col": "Texas A&M",
+    "st": [
+     [
+      "186",
+      "Vastaanottojaardit"
+     ],
+     [
+      "14",
+      "Kiinniotot"
+     ],
+     [
+      "2",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "TE · 186 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 64,
+    "name": "Wyatt Milum",
+    "short": "Milum",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 317,
+    "exp": 2,
+    "col": "West Virginia",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 73,
+    "name": "Robert Hainsey",
+    "short": "Hainsey",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 28,
+    "ht": "6'4",
+    "wt": 306,
+    "exp": 6,
+    "col": "Notre Dame",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 7,
+    "name": "Brian Thomas Jr.",
+    "short": "Thomas Jr.",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 209,
+    "exp": 3,
+    "col": "LSU",
+    "st": [
+     [
+      "181",
+      "Vastaanottojaardit"
+     ],
+     [
+      "16",
+      "Kiinniotot"
+     ],
+     [
+      "3",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 181 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 18,
+    "name": "CJ Williams",
+    "short": "Williams",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 205,
+    "exp": 0,
+    "col": "Stanford",
+    "st": [
+     [
+      "11",
+      "Vastaanottojaardit"
+     ],
+     [
+      "1",
+      "Kiinniotot"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "WR · 11 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 92,
+    "name": "Danny Striggow",
+    "short": "Striggow",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 24,
+    "ht": "6'5",
+    "wt": 255,
+    "exp": 2,
+    "col": "Minnesota",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 99,
+    "name": "Ruke Orhorhoro",
+    "short": "Orhorhoro",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 294,
+    "exp": 3,
+    "col": "Clemson",
+    "st": [
+     [
+      "19",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 19 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Davon Godchaux",
+    "short": "Godchaux",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 32,
+    "ht": "6'3",
+    "wt": 330,
+    "exp": 10,
+    "col": "LSU",
+    "st": [
+     [
+      "12",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DT · 12 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 57,
+    "name": "Bryan Thomas Jr.",
+    "short": "Thomas Jr.",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 22,
+    "ht": "6'2",
+    "wt": 250,
+    "exp": 0,
+    "col": "South Carolina",
+    "st": [
+     [
+      "0,5",
+      "Säkit"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "DE · 0,5 säkit"
+   },
+   {
+    "u": "def",
+    "n": 31,
+    "name": "Jahlani Tavai",
+    "short": "Tavai",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 30,
+    "ht": "6'2",
+    "wt": 255,
+    "exp": 9,
+    "col": "Hawai'i",
+    "st": [
+     [
+      "22",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 22 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 50,
+    "name": "Branson Combs",
+    "short": "Combs",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 228,
+    "exp": 2,
+    "col": "Wake Forest",
+    "st": [
+     [
+      "30",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "MLB · 30 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 35,
+    "name": "Jalen McLeod",
+    "short": "McLeod",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 236,
+    "exp": 2,
+    "col": "Auburn",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 26,
+    "name": "Kaevon Merriweather",
+    "short": "Merriweather",
+    "pos": "SS",
+    "role": "Strong safety",
+    "age": 26,
+    "ht": "6'0",
+    "wt": 212,
+    "exp": 4,
+    "col": "Iowa",
+    "st": [
+     [
+      "16",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "SS · 16 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Parker Washington",
+    748
+   ],
+   [
+    "Jakobi Meyers",
+    724
+   ],
+   [
+    "Brenton Strange",
+    439
+   ],
+   [
+    "Josh Cameron",
+    356
+   ],
+   [
+    "Bhayshul Tuten",
+    226
+   ]
+  ],
+  "rushing": [
+   [
+    "Bhayshul Tuten",
+    721
+   ],
+   [
+    "Chris Rodriguez Jr.",
+    316
+   ],
+   [
+    "Ameer Abdullah",
+    182
+   ],
+   [
+    "Trevor Lawrence",
+    162
+   ],
+   [
+    "J.K. Dobbins",
+    47
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "357,4",
+   "jaardia / ottelu"
+  ],
+  [
+   "113,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "25",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "18",
+   "riistoa (13 INT, 5 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+137",
+   "pisteero kaudella (360 tehty, 223 päästetty)"
+  ],
+  [
+   "6–1",
+   "kotiotteluissa"
+  ],
+  [
+   "3–3",
+   "vierasotteluissa"
+  ],
+  [
+   "93,3 %",
+   "kenttämaaleista onnistunut (28/30)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

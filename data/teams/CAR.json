@@ -1,0 +1,1306 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Carolina Panthers",
+  "abbr": "CAR",
+  "division": "National Football Conference",
+  "coach": "Dave Canales",
+  "season": 2026,
+  "record": "7–6",
+  "ppg": "27,8",
+  "papg": "27,2",
+  "color": "#0085ca",
+  "color2": "#000000"
+ },
+ "next": {
+  "week": 15,
+  "opp": "CIN",
+  "title": "Cincinnati Bengals (9–4)",
+  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+  "short": "SU 20.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "CHI",
+   "pf": 37,
+   "pa": 59,
+   "head": "Bryce Young syötti: 23/37, 361 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Bank of America Stadium): Carolina Panthers 37–59 Chicago Bears.",
+    "Bryce Young syötti: 23/37, 361 jaardia, 3 TD, 1 sieppausta. Chuba Hubbard juoksi: 10 yritystä, 49 jaardia, 1 TD. Jalen Coker nappasi: 8 koppia, 138 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 0–1."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@ATL",
+   "pf": 34,
+   "pa": 3,
+   "head": "Bryce Young syötti: 23/36, 287 jaardia, 3 TD",
+   "recap": [
+    "Vierasottelu (Mercedes-Benz Stadium): Carolina Panthers 34–3 Atlanta Falcons.",
+    "Bryce Young syötti: 23/36, 287 jaardia, 3 TD. Chuba Hubbard juoksi: 12 yritystä, 53 jaardia. Tetairoa McMillan nappasi: 5 koppia, 101 jaardia.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@CLE",
+   "pf": 18,
+   "pa": 21,
+   "head": "Bryce Young syötti: 26/48, 291 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Huntington Bank Field): Carolina Panthers 18–21 Cleveland Browns.",
+    "Bryce Young syötti: 26/48, 291 jaardia, 1 TD, 1 sieppausta. Chuba Hubbard juoksi: 19 yritystä, 82 jaardia. Brycen Tremayne nappasi: 4 koppia, 83 jaardia.",
+    "Ottelun jälkeen tilanne 1–2."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "DET",
+   "pf": 32,
+   "pa": 26,
+   "head": "Bryce Young syötti: 29/41, 329 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Bank of America Stadium): Carolina Panthers 32–26 Detroit Lions.",
+    "Bryce Young syötti: 29/41, 329 jaardia, 2 TD. Chuba Hubbard juoksi: 20 yritystä, 122 jaardia, 2 TD. Tetairoa McMillan nappasi: 14 koppia, 192 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "bye": true
+  },
+  {
+   "wk": 6,
+   "opp": "@PHI",
+   "pf": 25,
+   "pa": 14,
+   "head": "Bryce Young syötti: 20/39, 281 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Lincoln Financial Field): Carolina Panthers 25–14 Philadelphia Eagles.",
+    "Bryce Young syötti: 20/39, 281 jaardia, 2 TD. Chuba Hubbard juoksi: 28 yritystä, 120 jaardia, 1 TD. Jalen Coker nappasi: 6 koppia, 97 jaardia.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "TB",
+   "pf": 13,
+   "pa": 43,
+   "head": "Bryce Young syötti: 14/27, 163 jaardia, 1 TD, 2 sieppausta",
+   "recap": [
+    "Kotiottelu (Bank of America Stadium): Carolina Panthers 13–43 Tampa Bay Buccaneers.",
+    "Bryce Young syötti: 14/27, 163 jaardia, 1 TD, 2 sieppausta. Chuba Hubbard juoksi: 7 yritystä, 33 jaardia. Darren Waller nappasi: 1 koppia, 50 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–3."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@GB",
+   "pf": 19,
+   "pa": 27,
+   "head": "Bryce Young syötti: 23/41, 209 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Lambeau Field): Carolina Panthers 19–27 Green Bay Packers.",
+    "Bryce Young syötti: 23/41, 209 jaardia, 1 TD, 1 sieppausta. Chuba Hubbard juoksi: 22 yritystä, 81 jaardia, 1 TD. Tetairoa McMillan nappasi: 6 koppia, 58 jaardia.",
+    "Ottelun jälkeen tilanne 3–4."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "DEN",
+   "pf": 21,
+   "pa": 26,
+   "head": "Bryce Young syötti: 28/39, 276 jaardia, 3 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Bank of America Stadium): Carolina Panthers 21–26 Denver Broncos.",
+    "Bryce Young syötti: 28/39, 276 jaardia, 3 TD, 1 sieppausta. Chuba Hubbard juoksi: 16 yritystä, 79 jaardia. Darren Waller nappasi: 8 koppia, 90 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 3–5."
+   ]
+  },
+  {
+   "wk": 10,
+   "opp": "@NO",
+   "pf": 20,
+   "pa": 17,
+   "head": "Bryce Young syötti: 17/30, 200 jaardia",
+   "recap": [
+    "Vierasottelu (Caesars Superdome): Carolina Panthers 20–17 New Orleans Saints.",
+    "Bryce Young syötti: 17/30, 200 jaardia. Chuba Hubbard juoksi: 27 yritystä, 92 jaardia, 2 TD. Chuba Hubbard nappasi: 5 koppia, 80 jaardia.",
+    "Ottelun jälkeen tilanne 4–5."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "BAL",
+   "pf": 35,
+   "pa": 33,
+   "head": "Bryce Young syötti: 22/30, 254 jaardia, 2 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Bank of America Stadium): Carolina Panthers 35–33 Baltimore Ravens.",
+    "Bryce Young syötti: 22/30, 254 jaardia, 2 TD, 1 sieppausta. Chuba Hubbard juoksi: 27 yritystä, 120 jaardia, 2 TD. Tetairoa McMillan nappasi: 6 koppia, 71 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–5."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@TB",
+   "pf": 38,
+   "pa": 20,
+   "head": "Bryce Young syötti: 22/29, 304 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Raymond James Stadium): Carolina Panthers 38–20 Tampa Bay Buccaneers.",
+    "Bryce Young syötti: 22/29, 304 jaardia, 2 TD. Chuba Hubbard juoksi: 25 yritystä, 198 jaardia, 3 TD. Jalen Coker nappasi: 6 koppia, 162 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–5."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@MIN",
+   "pf": 17,
+   "pa": 30,
+   "head": "Bryce Young syötti: 23/38, 255 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (U.S. Bank Stadium): Carolina Panthers 17–30 Minnesota Vikings.",
+    "Bryce Young syötti: 23/38, 255 jaardia, 2 TD. Chuba Hubbard juoksi: 11 yritystä, 51 jaardia. Tetairoa McMillan nappasi: 5 koppia, 94 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 6–6."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "NO",
+   "pf": 52,
+   "pa": 35,
+   "head": "Bryce Young syötti: 23/30, 312 jaardia, 4 TD",
+   "recap": [
+    "Kotiottelu (Bank of America Stadium): Carolina Panthers 52–35 New Orleans Saints.",
+    "Bryce Young syötti: 23/30, 312 jaardia, 4 TD. Chuba Hubbard juoksi: 31 yritystä, 174 jaardia, 3 TD. Jalen Coker nappasi: 8 koppia, 90 jaardia.",
+    "Ottelun jälkeen tilanne 7–6."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "CIN",
+   "label": "SU 20.12.",
+   "upcoming": true,
+   "head": "Kotona Cincinnati Bengals (9–4)",
+   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "preview": [
+    "Carolina Panthers (7–6) isännöi Cincinnati Bengals -joukkueen (9–4), Bank of America Stadium.",
+    "Carolina Panthers: 4. sijalla, National Football Conference. Cincinnati Bengals: 3. sijalla, American Football Conference.",
+    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "@PIT",
+   "label": "SU 27.12.",
+   "future": true,
+   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 17,
+   "opp": "SEA",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "ATL",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 9,
+   "name": "Bryce Young",
+   "short": "Young",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 25,
+   "ht": "5'10",
+   "wt": 204,
+   "exp": 4,
+   "col": "Alabama",
+   "st": [
+    [
+     "3 522",
+     "Syöttöjaardit"
+    ],
+    [
+     "26",
+     "Syöttö-TD"
+    ],
+    [
+     "7",
+     "Sieppauksia"
+    ],
+    [
+     "43",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Kenny Pickett"
+  },
+  {
+   "u": "off",
+   "n": 30,
+   "name": "Chuba Hubbard",
+   "short": "Hubbard",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 210,
+   "exp": 6,
+   "col": "Oklahoma State",
+   "st": [
+    [
+     "1 254",
+     "Juoksujaardit"
+    ],
+    [
+     "15",
+     "Juoksu-TD"
+    ],
+    [
+     "41",
+     "Kiinniotot"
+    ],
+    [
+     "331",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Jonathon Brooks"
+  },
+  {
+   "u": "off",
+   "n": 82,
+   "name": "Tommy Tremble",
+   "short": "Tremble",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 26,
+   "ht": "6'4",
+   "wt": 250,
+   "exp": 6,
+   "col": "Notre Dame",
+   "st": [
+    [
+     "377",
+     "Vastaanottojaardit"
+    ],
+    [
+     "36",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 80,
+   "y": 48,
+   "bk": "Darren Waller"
+  },
+  {
+   "u": "off",
+   "n": 63,
+   "name": "Rasheed Walker",
+   "short": "Walker",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 26,
+   "ht": "6'6",
+   "wt": 325,
+   "exp": 5,
+   "col": "Penn State",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Stone Forsythe"
+  },
+  {
+   "u": "off",
+   "n": 68,
+   "name": "Damien Lewis",
+   "short": "Lewis",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 327,
+   "exp": 7,
+   "col": "LSU",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Torricelli Simpkins III"
+  },
+  {
+   "u": "off",
+   "n": 77,
+   "name": "Luke Fortner",
+   "short": "Fortner",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 28,
+   "ht": "6'6",
+   "wt": 300,
+   "exp": 5,
+   "col": "Kentucky",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Sam Hecht"
+  },
+  {
+   "u": "off",
+   "n": 50,
+   "name": "Robert Hunt",
+   "short": "Hunt",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 30,
+   "ht": "6'6",
+   "wt": 323,
+   "exp": 7,
+   "col": "Louisiana",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Torricelli Simpkins III"
+  },
+  {
+   "u": "off",
+   "n": 57,
+   "name": "Monroe Freeling",
+   "short": "Freeling",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 22,
+   "ht": "6'7",
+   "wt": 315,
+   "exp": 0,
+   "col": "Georgia",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "Stone Forsythe"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "Tetairoa McMillan",
+   "short": "McMillan",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 23,
+   "ht": "6'5",
+   "wt": 212,
+   "exp": 2,
+   "col": "Arizona",
+   "st": [
+    [
+     "973",
+     "Vastaanottojaardit"
+    ],
+    [
+     "71",
+     "Kiinniotot"
+    ],
+    [
+     "6",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "John Metchie III"
+  },
+  {
+   "u": "off",
+   "n": 18,
+   "name": "Jalen Coker",
+   "short": "Coker",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 215,
+   "exp": 3,
+   "col": "Holy Cross",
+   "st": [
+    [
+     "702",
+     "Vastaanottojaardit"
+    ],
+    [
+     "50",
+     "Kiinniotot"
+    ],
+    [
+     "4",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Xavier Legette"
+  },
+  {
+   "u": "off",
+   "n": 87,
+   "name": "Brycen Tremayne",
+   "short": "Tremayne",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 212,
+   "exp": 2,
+   "col": "Stanford",
+   "st": [
+    [
+     "132",
+     "Vastaanottojaardit"
+    ],
+    [
+     "8",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Chris Brazzell II"
+  },
+  {
+   "u": "def",
+   "n": 95,
+   "name": "Derrick Brown",
+   "short": "Brown",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 28,
+   "ht": "6'5",
+   "wt": 320,
+   "exp": 7,
+   "col": "Auburn",
+   "st": [
+    [
+     "44",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Aaron Hall"
+  },
+  {
+   "u": "def",
+   "n": 92,
+   "name": "Lee Hunter",
+   "short": "Hunter",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 318,
+   "exp": 0,
+   "col": "Texas Tech",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "Bobby Brown III"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Tershawn Wharton",
+   "short": "Wharton",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 28,
+   "ht": "6'1",
+   "wt": 280,
+   "exp": 7,
+   "col": "Missouri S&T",
+   "st": [
+    [
+     "22",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "TeRah Edwards"
+  },
+  {
+   "u": "def",
+   "n": 91,
+   "name": "Patrick Jones II",
+   "short": "Jones II",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'4",
+   "wt": 264,
+   "exp": 6,
+   "col": "Pittsburgh",
+   "st": [
+    [
+     "21",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 20,
+   "y": 40,
+   "bk": "Trevis Gipson"
+  },
+  {
+   "u": "def",
+   "n": 55,
+   "name": "Devin Lloyd",
+   "short": "Lloyd",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 28,
+   "ht": "6'3",
+   "wt": 235,
+   "exp": 5,
+   "col": "Utah",
+   "st": [
+    [
+     "84",
+     "Taklaukset"
+    ],
+    [
+     "2,5",
+     "Säkit"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 40,
+   "y": 56,
+   "bk": "Jackson Kuwatch"
+  },
+  {
+   "u": "def",
+   "n": 58,
+   "name": "Bobby Okereke",
+   "short": "Okereke",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 235,
+   "exp": 7,
+   "col": "Stanford",
+   "st": [
+    [
+     "56",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Tyrel Dodson"
+  },
+  {
+   "u": "def",
+   "n": 5,
+   "name": "Jaelan Phillips",
+   "short": "Phillips",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 266,
+   "exp": 6,
+   "col": "Miami",
+   "st": [
+    [
+     "26",
+     "Taklaukset"
+    ],
+    [
+     "4,5",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Princely Umanmielen"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Will Lee III",
+   "short": "Lee III",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 189,
+   "exp": 0,
+   "col": "Texas A&M",
+   "st": [
+    [
+     "61",
+     "Taklaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 44,
+   "bk": "Marco Wilson"
+  },
+  {
+   "u": "def",
+   "n": 7,
+   "name": "Tre'von Moehrig",
+   "short": "Moehrig",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 27,
+   "ht": "6'2",
+   "wt": 202,
+   "exp": 6,
+   "col": "TCU",
+   "st": [
+    [
+     "58",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Lathan Ransom"
+  },
+  {
+   "u": "def",
+   "n": 20,
+   "name": "Zakee Wheatley",
+   "short": "Wheatley",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 203,
+   "exp": 0,
+   "col": "Penn State",
+   "st": [
+    [
+     "60",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Nick Scott"
+  },
+  {
+   "u": "def",
+   "n": 2,
+   "name": "Mike Jackson",
+   "short": "Jackson",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 29,
+   "ht": "6'1",
+   "wt": 210,
+   "exp": 6,
+   "col": "Miami",
+   "st": [
+    [
+     "21",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Malcolm DeWalt IV"
+  },
+  {
+   "u": "st",
+   "n": 44,
+   "name": "JJ Jansen",
+   "short": "Jansen",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 40,
+   "ht": "6'2",
+   "wt": 235,
+   "exp": 19,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 6,
+   "name": "Sam Martin",
+   "short": "Martin",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 36,
+   "ht": "6'1",
+   "wt": 205,
+   "exp": 14,
+   "col": "App State",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 10,
+   "name": "Ryan Fitzgerald",
+   "short": "Fitzgerald",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 193,
+   "exp": 2,
+   "col": "Florida State",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 23,
+   "name": "Trevor Etienne",
+   "short": "Etienne",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 22,
+   "ht": "5'8",
+   "wt": 198,
+   "exp": 2,
+   "col": "Georgia",
+   "st": [
+    [
+     "33",
+     "Vastaanottojaardit"
+    ],
+    [
+     "42",
+     "Juoksujaardit"
+    ],
+    [
+     "5",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Jalen Coker"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 12,
+    "name": "Kenny Pickett",
+    "short": "Pickett",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 28,
+    "ht": "6'3",
+    "wt": 220,
+    "exp": 5,
+    "col": "Pittsburgh",
+    "st": [
+     [
+      "47",
+      "Syöttöjaardit"
+     ],
+     [
+      "35",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 47 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 25,
+    "name": "Jonathon Brooks",
+    "short": "Brooks",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 23,
+    "ht": "6'0",
+    "wt": 207,
+    "exp": 3,
+    "col": "Texas",
+    "st": [
+     [
+      "69",
+      "Juoksujaardit"
+     ],
+     [
+      "6",
+      "Kiinniotot"
+     ],
+     [
+      "81",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 69 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 88,
+    "name": "Darren Waller",
+    "short": "Waller",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 34,
+    "ht": "6'6",
+    "wt": 245,
+    "exp": 9,
+    "col": "Georgia Tech",
+    "st": [
+     [
+      "410",
+      "Vastaanottojaardit"
+     ],
+     [
+      "32",
+      "Kiinniotot"
+     ],
+     [
+      "5",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "TE · 410 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 73,
+    "name": "Stone Forsythe",
+    "short": "Forsythe",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 28,
+    "ht": "6'8",
+    "wt": 307,
+    "exp": 6,
+    "col": "Florida",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 65,
+    "name": "Torricelli Simpkins III",
+    "short": "Simpkins III",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 24,
+    "ht": "6'5",
+    "wt": 312,
+    "exp": 2,
+    "col": "South Carolina",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 75,
+    "name": "Sam Hecht",
+    "short": "Hecht",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 303,
+    "exp": 0,
+    "col": "Kansas State",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 13,
+    "name": "John Metchie III",
+    "short": "Metchie III",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 26,
+    "ht": "5'11",
+    "wt": 187,
+    "exp": 4,
+    "col": "Alabama",
+    "st": [
+     [
+      "190",
+      "Vastaanottojaardit"
+     ],
+     [
+      "19",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 190 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Xavier Legette",
+    "short": "Legette",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 227,
+    "exp": 3,
+    "col": "South Carolina",
+    "st": [
+     [
+      "64",
+      "Vastaanottojaardit"
+     ],
+     [
+      "2",
+      "Kiinniotot"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "WR · 64 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Aaron Hall",
+    "short": "Hall",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 297,
+    "exp": 0,
+    "col": "Duke",
+    "st": [
+     [
+      "21",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DE · 21 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 97,
+    "name": "Bobby Brown III",
+    "short": "Brown III",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 26,
+    "ht": "6'4",
+    "wt": 332,
+    "exp": 6,
+    "col": "Texas A&M",
+    "st": [
+     [
+      "11",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "NT · 11 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 93,
+    "name": "TeRah Edwards",
+    "short": "Edwards",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 305,
+    "exp": 1,
+    "col": "Illinois",
+    "st": [],
+    "desc": "DE"
+   },
+   {
+    "u": "def",
+    "n": 52,
+    "name": "Trevis Gipson",
+    "short": "Gipson",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 29,
+    "ht": "6'4",
+    "wt": 255,
+    "exp": 7,
+    "col": "Tulsa",
+    "st": [
+     [
+      "22",
+      "Taklaukset"
+     ],
+     [
+      "3,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 22 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 46,
+    "name": "Jackson Kuwatch",
+    "short": "Kuwatch",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 232,
+    "exp": 0,
+    "col": "Miami (OH)",
+    "st": [
+     [
+      "20",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 20 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 33,
+    "name": "Tyrel Dodson",
+    "short": "Dodson",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 28,
+    "ht": "6'0",
+    "wt": 237,
+    "col": "Texas A&M",
+    "st": [
+     [
+      "51",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ],
+     [
+      "2",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "ILB · 51 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 3,
+    "name": "Princely Umanmielen",
+    "short": "Umanmielen",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 244,
+    "exp": 2,
+    "col": "Ole Miss",
+    "st": [
+     [
+      "28",
+      "Taklaukset"
+     ],
+     [
+      "6,5",
+      "Säkit"
+     ]
+    ],
+    "desc": "OLB · 28 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 35,
+    "name": "Marco Wilson",
+    "short": "Wilson",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 27,
+    "ht": "5'11",
+    "wt": 191,
+    "exp": 6,
+    "col": "Florida",
+    "st": [
+     [
+      "16",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "CB · 16 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Tetairoa McMillan",
+    973
+   ],
+   [
+    "Jalen Coker",
+    702
+   ],
+   [
+    "Darren Waller",
+    410
+   ],
+   [
+    "Tommy Tremble",
+    377
+   ],
+   [
+    "Chuba Hubbard",
+    331
+   ]
+  ],
+  "rushing": [
+   [
+    "Chuba Hubbard",
+    1254
+   ],
+   [
+    "Jonathon Brooks",
+    69
+   ],
+   [
+    "Bryce Young",
+    43
+   ],
+   [
+    "Trevor Etienne",
+    42
+   ],
+   [
+    "Kenny Pickett",
+    35
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "390,7",
+   "jaardia / ottelu"
+  ],
+  [
+   "116,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "28",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "21",
+   "riistoa (12 INT, 9 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+7",
+   "pisteero kaudella (361 tehty, 354 päästetty)"
+  ],
+  [
+   "3–3",
+   "kotiotteluissa"
+  ],
+  [
+   "4–3",
+   "vierasotteluissa"
+  ],
+  [
+   "90,9 %",
+   "kenttämaaleista onnistunut (20/22)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

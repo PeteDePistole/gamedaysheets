@@ -1,0 +1,1292 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Philadelphia Eagles",
+  "abbr": "PHI",
+  "division": "NFC East",
+  "coach": "Nick Sirianni",
+  "season": 2026,
+  "record": "4–9",
+  "ppg": "18,8",
+  "papg": "26,2",
+  "color": "#06424d",
+  "color2": "#000000"
+ },
+ "next": {
+  "week": 15,
+  "opp": "SEA",
+  "title": "Seattle Seahawks (8–5)",
+  "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
+  "short": "LA 19.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "WAS",
+   "pf": 24,
+   "pa": 22,
+   "head": "Jalen Hurts syötti: 14/25, 203 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 24–22 Washington Commanders.",
+    "Jalen Hurts syötti: 14/25, 203 jaardia, 3 TD. Saquon Barkley juoksi: 15 yritystä, 83 jaardia. Dallas Goedert nappasi: 4 koppia, 77 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "@TEN",
+   "pf": 24,
+   "pa": 20,
+   "head": "Jalen Hurts syötti: 26/37, 264 jaardia, 2 TD, 2 sieppausta",
+   "recap": [
+    "Vierasottelu (Nissan Stadium): Philadelphia Eagles 24–20 Tennessee Titans.",
+    "Jalen Hurts syötti: 26/37, 264 jaardia, 2 TD, 2 sieppausta. Tank Bigsby juoksi: 13 yritystä, 33 jaardia, 1 TD. DeVonta Smith nappasi: 10 koppia, 117 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–0."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "@CHI",
+   "pf": 7,
+   "pa": 27,
+   "head": "Jalen Hurts syötti: 16/25, 153 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Soldier Field): Philadelphia Eagles 7–27 Chicago Bears.",
+    "Jalen Hurts syötti: 16/25, 153 jaardia, 1 sieppausta. Saquon Barkley juoksi: 15 yritystä, 82 jaardia. DeVonta Smith nappasi: 6 koppia, 65 jaardia.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "LAR",
+   "pf": 20,
+   "pa": 24,
+   "head": "Jalen Hurts syötti: 12/27, 93 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 20–24 Los Angeles Rams.",
+    "Jalen Hurts syötti: 12/27, 93 jaardia, 2 TD. Tank Bigsby juoksi: 14 yritystä, 55 jaardia. Darius Cooper nappasi: 3 koppia, 33 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 2–2."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@JAX",
+   "pf": 17,
+   "pa": 19,
+   "head": "Jalen Hurts syötti: 21/40, 220 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Tottenham Hotspur Stadium): Philadelphia Eagles 17–19 Jacksonville Jaguars.",
+    "Jalen Hurts syötti: 21/40, 220 jaardia, 1 TD. Dameon Pierce juoksi: 11 yritystä, 14 jaardia. Darius Cooper nappasi: 2 koppia, 71 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–3."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "CAR",
+   "pf": 14,
+   "pa": 25,
+   "head": "Tanner McKee syötti: 26/45, 215 jaardia, 1 TD",
+   "recap": [
+    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 14–25 Carolina Panthers.",
+    "Tanner McKee syötti: 26/45, 215 jaardia, 1 TD. Dameon Pierce juoksi: 12 yritystä, 35 jaardia, 1 TD. DeVonta Smith nappasi: 7 koppia, 75 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–4."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "DAL",
+   "pf": 21,
+   "pa": 38,
+   "head": "Tanner McKee syötti: 23/35, 211 jaardia, 1 TD, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 21–38 Dallas Cowboys.",
+    "Tanner McKee syötti: 23/35, 211 jaardia, 1 TD, 1 sieppausta. Saquon Barkley juoksi: 7 yritystä, 62 jaardia, 1 TD. Makai Lemon nappasi: 7 koppia, 67 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–5."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@WAS",
+   "pf": 10,
+   "pa": 27,
+   "head": "Tanner McKee syötti: 23/34, 212 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Northwest Stadium): Philadelphia Eagles 10–27 Washington Commanders.",
+    "Tanner McKee syötti: 23/34, 212 jaardia, 1 sieppausta. Elijah Mitchell juoksi: 11 yritystä, 34 jaardia. Makai Lemon nappasi: 6 koppia, 57 jaardia.",
+    "Ottelun jälkeen tilanne 2–6."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "NYG",
+   "pf": 11,
+   "pa": 19,
+   "head": "Joe Milton III syötti: 18/34, 169 jaardia",
+   "recap": [
+    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 11–19 New York Giants.",
+    "Joe Milton III syötti: 18/34, 169 jaardia. Joe Milton III juoksi: 9 yritystä, 64 jaardia. Makai Lemon nappasi: 6 koppia, 61 jaardia.",
+    "Ottelun jälkeen tilanne 2–7."
+   ]
+  },
+  {
+   "wk": 10,
+   "bye": true
+  },
+  {
+   "wk": 11,
+   "opp": "PIT",
+   "pf": 19,
+   "pa": 16,
+   "head": "Joe Milton III syötti: 11/21, 141 jaardia",
+   "recap": [
+    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 19–16 Pittsburgh Steelers.",
+    "Joe Milton III syötti: 11/21, 141 jaardia. Saquon Barkley juoksi: 17 yritystä, 75 jaardia, 1 TD. Darius Cooper nappasi: 4 koppia, 59 jaardia.",
+    "Ottelun jälkeen tilanne 3–7."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@DAL",
+   "pf": 39,
+   "pa": 38,
+   "head": "Joe Milton III syötti: 21/31, 331 jaardia, 3 TD, 1 sieppaust",
+   "recap": [
+    "Vierasottelu (AT&T Stadium): Philadelphia Eagles 39–38 Dallas Cowboys.",
+    "Joe Milton III syötti: 21/31, 331 jaardia, 3 TD, 1 sieppausta. Will Shipley juoksi: 10 yritystä, 46 jaardia. DeVonta Smith nappasi: 11 koppia, 200 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 4–7."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "@ARI",
+   "pf": 38,
+   "pa": 39,
+   "head": "Joe Milton III syötti: 15/28, 155 jaardia, 2 TD, 2 sieppaust",
+   "recap": [
+    "Vierasottelu (State Farm Stadium): Philadelphia Eagles 38–39 Arizona Cardinals.",
+    "Joe Milton III syötti: 15/28, 155 jaardia, 2 TD, 2 sieppausta. Saquon Barkley juoksi: 13 yritystä, 100 jaardia, 2 TD. DeVonta Smith nappasi: 4 koppia, 60 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 4–8."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "IND",
+   "pf": 0,
+   "pa": 27,
+   "head": "Joe Milton III syötti: 10/18, 69 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 0–27 Indianapolis Colts.",
+    "Joe Milton III syötti: 10/18, 69 jaardia, 1 sieppausta. Saquon Barkley juoksi: 10 yritystä, 43 jaardia. Makai Lemon nappasi: 4 koppia, 47 jaardia.",
+    "Ottelun jälkeen tilanne 4–9."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "SEA",
+   "label": "LA 19.12.",
+   "upcoming": true,
+   "head": "Kotona Seattle Seahawks (8–5)",
+   "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
+   "preview": [
+    "Philadelphia Eagles (4–9) isännöi Seattle Seahawks -joukkueen (8–5), Lincoln Financial Field.",
+    "Philadelphia Eagles: 4. sijalla, NFC East. Seattle Seahawks: 2. sijalla, NFC West.",
+    "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "HOU",
+   "label": "TO 24.12.",
+   "future": true,
+   "when": "To 24.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video"
+  },
+  {
+   "wk": 17,
+   "opp": "@SF",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 20.20 ET = ma 03.20 Suomen aikaa · NBC"
+  },
+  {
+   "wk": 18,
+   "opp": "@NYG",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Joe Milton III",
+   "short": "Milton III",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 26,
+   "ht": "6'5",
+   "wt": 236,
+   "exp": 3,
+   "col": "Tennessee",
+   "st": [
+    [
+     "865",
+     "Syöttöjaardit"
+    ],
+    [
+     "5",
+     "Syöttö-TD"
+    ],
+    [
+     "4",
+     "Sieppauksia"
+    ],
+    [
+     "94",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Tanner McKee"
+  },
+  {
+   "u": "off",
+   "n": 26,
+   "name": "Saquon Barkley",
+   "short": "Barkley",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 29,
+   "ht": "6'0",
+   "wt": 233,
+   "exp": 9,
+   "col": "Penn State",
+   "st": [
+    [
+     "521",
+     "Juoksujaardit"
+    ],
+    [
+     "6",
+     "Juoksu-TD"
+    ],
+    [
+     "9",
+     "Kiinniotot"
+    ],
+    [
+     "57",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "x": 62,
+   "y": 71,
+   "bk": "Tank Bigsby"
+  },
+  {
+   "u": "off",
+   "n": 88,
+   "name": "Dallas Goedert",
+   "short": "Goedert",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 31,
+   "ht": "6'5",
+   "wt": 256,
+   "exp": 9,
+   "col": "South Dakota State",
+   "st": [
+    [
+     "355",
+     "Vastaanottojaardit"
+    ],
+    [
+     "33",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 80,
+   "y": 48,
+   "bk": "Zach Ertz"
+  },
+  {
+   "u": "off",
+   "n": 68,
+   "name": "Jordan Mailata",
+   "short": "Mailata",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 29,
+   "ht": "6'8",
+   "wt": 365,
+   "exp": 9,
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "John Ojukwu"
+  },
+  {
+   "u": "off",
+   "n": 69,
+   "name": "Landon Dickerson",
+   "short": "Dickerson",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 28,
+   "ht": "6'6",
+   "wt": 332,
+   "exp": 6,
+   "col": "Alabama",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Willie Lampkin"
+  },
+  {
+   "u": "off",
+   "n": 66,
+   "name": "Drew Kendall",
+   "short": "Kendall",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 308,
+   "exp": 2,
+   "col": "Boston College",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Willie Lampkin"
+  },
+  {
+   "u": "off",
+   "n": 56,
+   "name": "Tyler Steen",
+   "short": "Steen",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 26,
+   "ht": "6'6",
+   "wt": 321,
+   "exp": 4,
+   "col": "Alabama",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Micah Morris"
+  },
+  {
+   "u": "off",
+   "n": 72,
+   "name": "Markel Bell",
+   "short": "Bell",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 22,
+   "ht": "6'9",
+   "wt": 346,
+   "exp": 0,
+   "col": "Miami",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "John Ojukwu"
+  },
+  {
+   "u": "off",
+   "n": 6,
+   "name": "DeVonta Smith",
+   "short": "Smith",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 28,
+   "ht": "6'0",
+   "wt": 170,
+   "exp": 6,
+   "col": "Alabama",
+   "st": [
+    [
+     "611",
+     "Vastaanottojaardit"
+    ],
+    [
+     "46",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Elijah Moore"
+  },
+  {
+   "u": "off",
+   "n": 9,
+   "name": "Makai Lemon",
+   "short": "Lemon",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 22,
+   "ht": "5'11",
+   "wt": 192,
+   "exp": 0,
+   "col": "USC",
+   "st": [
+    [
+     "434",
+     "Vastaanottojaardit"
+    ],
+    [
+     "50",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Britain Covey"
+  },
+  {
+   "u": "off",
+   "n": 80,
+   "name": "Darius Cooper",
+   "short": "Cooper",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 25,
+   "ht": "5'11",
+   "wt": 210,
+   "exp": 2,
+   "col": "Tarleton State",
+   "st": [
+    [
+     "305",
+     "Vastaanottojaardit"
+    ],
+    [
+     "22",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "Dontayvion Wicks"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Jalen Carter",
+   "short": "Carter",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 314,
+   "exp": 4,
+   "col": "Georgia",
+   "st": [
+    [
+     "38",
+     "Taklaukset"
+    ],
+    [
+     "8,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 94,
+   "name": "Byron Young",
+   "short": "Young",
+   "pos": "NT",
+   "role": "Nose tackle",
+   "age": 26,
+   "ht": "6'3",
+   "wt": 292,
+   "exp": 4,
+   "col": "Alabama",
+   "st": [
+    [
+     "40",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 50,
+   "y": 40,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "Moro Ojomo",
+   "short": "Ojomo",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 25,
+   "ht": "6'3",
+   "wt": 292,
+   "exp": 4,
+   "col": "Texas",
+   "st": [
+    [
+     "33",
+     "Taklaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 40,
+   "bk": "Ty Robinson"
+  },
+  {
+   "u": "def",
+   "n": 3,
+   "name": "Nolan Smith Jr.",
+   "short": "Smith Jr.",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 238,
+   "exp": 4,
+   "col": "Georgia",
+   "st": [
+    [
+     "34",
+     "Taklaukset"
+    ],
+    [
+     "8,0",
+     "Säkit"
+    ]
+   ],
+   "x": 20,
+   "y": 40,
+   "bk": "Arnold Ebiketie"
+  },
+  {
+   "u": "def",
+   "n": 54,
+   "name": "Jeremiah Trotter Jr.",
+   "short": "Trotter Jr.",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 225,
+   "exp": 3,
+   "col": "Clemson",
+   "st": [
+    [
+     "79",
+     "Taklaukset"
+    ],
+    [
+     "1,5",
+     "Säkit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 40,
+   "y": 56,
+   "bk": "Smael Mondon Jr."
+  },
+  {
+   "u": "def",
+   "n": 11,
+   "name": "Jihaad Campbell",
+   "short": "Campbell",
+   "pos": "ILB",
+   "role": "Linebacker",
+   "age": 22,
+   "ht": "6'3",
+   "wt": 235,
+   "exp": 2,
+   "col": "Alabama",
+   "st": [
+    [
+     "89",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 60,
+   "y": 56,
+   "bk": "Chance Campbell"
+  },
+  {
+   "u": "def",
+   "n": 52,
+   "name": "Jonathan Greenard",
+   "short": "Greenard",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 29,
+   "ht": "6'3",
+   "wt": 263,
+   "exp": 7,
+   "col": "Florida",
+   "st": [
+    [
+     "12",
+     "Taklaukset"
+    ],
+    [
+     "2,0",
+     "Säkit"
+    ]
+   ],
+   "x": 80,
+   "y": 40,
+   "bk": "Jalyx Hunt"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Jonathan Jones",
+   "short": "Jones",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 33,
+   "ht": "5'10",
+   "wt": 190,
+   "exp": 11,
+   "col": "Auburn",
+   "st": [
+    [
+     "11",
+     "Taklaukset"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 7,
+   "y": 44,
+   "bk": "Riq Woolen"
+  },
+  {
+   "u": "def",
+   "n": 29,
+   "name": "Marcus Epps",
+   "short": "Epps",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 30,
+   "ht": "6'0",
+   "wt": 198,
+   "exp": 8,
+   "col": "Wyoming",
+   "st": [
+    [
+     "38",
+     "Taklaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 74,
+   "bk": "Cole Wisniewski"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Andrew Mukuba",
+   "short": "Mukuba",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 24,
+   "ht": "5'11",
+   "wt": 186,
+   "exp": 2,
+   "col": "Texas",
+   "st": [
+    [
+     "70",
+     "Taklaukset"
+    ],
+    [
+     "2",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 36,
+   "y": 80,
+   "bk": "Andre' Sam"
+  },
+  {
+   "u": "def",
+   "n": 27,
+   "name": "Quinyon Mitchell",
+   "short": "Mitchell",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 25,
+   "ht": "6'0",
+   "wt": 193,
+   "exp": 3,
+   "col": "Toledo",
+   "st": [
+    [
+     "52",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 44,
+   "bk": "Kelee Ringo"
+  },
+  {
+   "u": "st",
+   "n": 41,
+   "name": "Rocco Underwood",
+   "short": "Underwood",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 231,
+   "exp": 0,
+   "col": "Florida",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 10,
+   "name": "Braden Mann",
+   "short": "Mann",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 29,
+   "ht": "5'11",
+   "wt": 198,
+   "exp": 7,
+   "col": "Texas A&M",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 4,
+   "name": "Jake Elliott",
+   "short": "Elliott",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 31,
+   "ht": "5'9",
+   "wt": 167,
+   "exp": 10,
+   "col": "Memphis",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 85,
+   "name": "Britain Covey",
+   "short": "Covey",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 29,
+   "ht": "5'8",
+   "wt": 173,
+   "exp": 5,
+   "col": "Utah",
+   "st": [
+    [
+     "15",
+     "Vastaanottojaardit"
+    ],
+    [
+     "3",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Makai Lemon"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 16,
+    "name": "Tanner McKee",
+    "short": "McKee",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 26,
+    "ht": "6'6",
+    "wt": 231,
+    "exp": 4,
+    "col": "Stanford",
+    "st": [
+     [
+      "685",
+      "Syöttöjaardit"
+     ],
+     [
+      "2",
+      "Syöttö-TD"
+     ],
+     [
+      "2",
+      "Sieppauksia"
+     ],
+     [
+      "26",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 685 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 8,
+    "name": "Tank Bigsby",
+    "short": "Bigsby",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 24,
+    "ht": "5'11",
+    "wt": 215,
+    "exp": 4,
+    "col": "Auburn",
+    "st": [
+     [
+      "96",
+      "Juoksujaardit"
+     ],
+     [
+      "1",
+      "Juoksu-TD"
+     ],
+     [
+      "3",
+      "Kiinniotot"
+     ],
+     [
+      "10",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 96 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Zach Ertz",
+    "short": "Ertz",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 36,
+    "ht": "6'5",
+    "wt": 250,
+    "exp": 14,
+    "col": "Stanford",
+    "st": [
+     [
+      "52",
+      "Vastaanottojaardit"
+     ],
+     [
+      "8",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "TE · 52 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 67,
+    "name": "John Ojukwu",
+    "short": "Ojukwu",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 27,
+    "ht": "6'5",
+    "wt": 309,
+    "exp": 2,
+    "col": "Boise State",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 61,
+    "name": "Willie Lampkin",
+    "short": "Lampkin",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 24,
+    "ht": "5'11",
+    "wt": 290,
+    "exp": 2,
+    "col": "North Carolina",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 76,
+    "name": "Micah Morris",
+    "short": "Morris",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 23,
+    "ht": "6'5",
+    "wt": 334,
+    "exp": 0,
+    "col": "Georgia",
+    "st": [],
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 19,
+    "name": "Elijah Moore",
+    "short": "Moore",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 26,
+    "ht": "5'10",
+    "wt": 178,
+    "exp": 6,
+    "col": "Ole Miss",
+    "st": [
+     [
+      "74",
+      "Vastaanottojaardit"
+     ],
+     [
+      "7",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "WR · 74 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 13,
+    "name": "Dontayvion Wicks",
+    "short": "Wicks",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 206,
+    "exp": 4,
+    "col": "Virginia",
+    "st": [
+     [
+      "284",
+      "Vastaanottojaardit"
+     ],
+     [
+      "19",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "WR · 284 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Ty Robinson",
+    "short": "Robinson",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 288,
+    "exp": 2,
+    "col": "Nebraska",
+    "st": [
+     [
+      "13",
+      "Taklaukset"
+     ],
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DE · 13 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 17,
+    "name": "Arnold Ebiketie",
+    "short": "Ebiketie",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 256,
+    "exp": 5,
+    "col": "Penn State",
+    "st": [
+     [
+      "35",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "OLB · 35 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 42,
+    "name": "Smael Mondon Jr.",
+    "short": "Mondon Jr.",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 224,
+    "exp": 2,
+    "col": "Georgia",
+    "st": [
+     [
+      "41",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "ILB · 41 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 59,
+    "name": "Chance Campbell",
+    "short": "Campbell",
+    "pos": "ILB",
+    "role": "Linebacker",
+    "age": 27,
+    "ht": "6'2",
+    "wt": 232,
+    "exp": 4,
+    "col": "Ole Miss",
+    "st": [],
+    "desc": "ILB"
+   },
+   {
+    "u": "def",
+    "n": 58,
+    "name": "Jalyx Hunt",
+    "short": "Hunt",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 252,
+    "exp": 3,
+    "col": "Houston Christian",
+    "st": [
+     [
+      "27",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Epävarma",
+    "desc": "OLB · 27 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 2,
+    "name": "Riq Woolen",
+    "short": "Woolen",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 210,
+    "exp": 5,
+    "col": "UTSA",
+    "st": [
+     [
+      "41",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Pois",
+    "desc": "CB · 41 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 38,
+    "name": "Cole Wisniewski",
+    "short": "Wisniewski",
+    "pos": "SS",
+    "role": "Strong safety",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 219,
+    "exp": 0,
+    "col": "Texas Tech",
+    "st": [
+     [
+      "15",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "SS · 15 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 32,
+    "name": "Andre' Sam",
+    "short": "Sam",
+    "pos": "FS",
+    "role": "Free safety",
+    "age": 27,
+    "ht": "5'10",
+    "wt": 194,
+    "exp": 1,
+    "col": "LSU",
+    "st": [],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "FS"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "DeVonta Smith",
+    611
+   ],
+   [
+    "Makai Lemon",
+    434
+   ],
+   [
+    "Dallas Goedert",
+    355
+   ],
+   [
+    "Darius Cooper",
+    305
+   ],
+   [
+    "Dontayvion Wicks",
+    284
+   ]
+  ],
+  "rushing": [
+   [
+    "Saquon Barkley",
+    521
+   ],
+   [
+    "Will Shipley",
+    143
+   ],
+   [
+    "Jalen Hurts",
+    107
+   ],
+   [
+    "Tank Bigsby",
+    96
+   ],
+   [
+    "Joe Milton III",
+    94
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "280,2",
+   "jaardia / ottelu"
+  ],
+  [
+   "89,2",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "30",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "10",
+   "riistoa (5 INT, 5 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "-97",
+   "pisteero kaudella (244 tehty, 341 päästetty)"
+  ],
+  [
+   "2–5",
+   "kotiotteluissa"
+  ],
+  [
+   "2–4",
+   "vierasotteluissa"
+  ],
+  [
+   "2",
+   "tappiota putkeen"
+  ],
+  [
+   "93,3 %",
+   "kenttämaaleista onnistunut (14/15)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}

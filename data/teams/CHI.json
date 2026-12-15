@@ -1,0 +1,1303 @@
+{
+ "meta": {
+  "updated": "2026-12-15T13:02:17+02:00",
+  "status": "Ennen viikon 15 ottelua",
+  "changes": [],
+  "auto": true
+ },
+ "team": {
+  "name": "Chicago Bears",
+  "abbr": "CHI",
+  "division": "National Football Conference",
+  "coach": "Ben Johnson",
+  "season": 2026,
+  "record": "11–2",
+  "ppg": "27,5",
+  "papg": "20,3",
+  "color": "#0b1c3a",
+  "color2": "#e64100"
+ },
+ "next": {
+  "week": 15,
+  "opp": "BUF",
+  "title": "Buffalo Bills (11–2)",
+  "when": "La 19.12. · 20.20 ET = su 03.20 Suomen aikaa · CBS",
+  "short": "LA 19.12."
+ },
+ "games": [
+  {
+   "wk": 1,
+   "opp": "@CAR",
+   "pf": 59,
+   "pa": 37,
+   "head": "Caleb Williams syötti: 21/29, 269 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Bank of America Stadium): Chicago Bears 59–37 Carolina Panthers.",
+    "Caleb Williams syötti: 21/29, 269 jaardia, 2 TD. D'Andre Swift juoksi: 18 yritystä, 124 jaardia, 3 TD. Kalif Raymond nappasi: 8 koppia, 84 jaardia.",
+    "Ottelun jälkeen tilanne 1–0."
+   ]
+  },
+  {
+   "wk": 2,
+   "opp": "MIN",
+   "pf": 3,
+   "pa": 9,
+   "head": "Caleb Williams syötti: 15/26, 138 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Soldier Field): Chicago Bears 3–9 Minnesota Vikings.",
+    "Caleb Williams syötti: 15/26, 138 jaardia, 1 sieppausta. Kyle Monangai juoksi: 10 yritystä, 47 jaardia. D'Andre Swift nappasi: 5 koppia, 54 jaardia.",
+    "Ottelun jälkeen tilanne 1–1."
+   ]
+  },
+  {
+   "wk": 3,
+   "opp": "PHI",
+   "pf": 27,
+   "pa": 7,
+   "head": "Case Keenum syötti: 24/34, 247 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Soldier Field): Chicago Bears 27–7 Philadelphia Eagles.",
+    "Case Keenum syötti: 24/34, 247 jaardia, 2 TD. D'Andre Swift juoksi: 20 yritystä, 84 jaardia. Kalif Raymond nappasi: 6 koppia, 90 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 2–1."
+   ]
+  },
+  {
+   "wk": 4,
+   "opp": "NYJ",
+   "pf": 23,
+   "pa": 12,
+   "head": "Tyson Bagent syötti: 25/34, 268 jaardia, 1 sieppausta",
+   "recap": [
+    "Kotiottelu (Soldier Field): Chicago Bears 23–12 New York Jets.",
+    "Tyson Bagent syötti: 25/34, 268 jaardia, 1 sieppausta. Kyle Monangai juoksi: 30 yritystä, 146 jaardia, 2 TD. Rome Odunze nappasi: 6 koppia, 94 jaardia.",
+    "Ottelun jälkeen tilanne 3–1."
+   ]
+  },
+  {
+   "wk": 5,
+   "opp": "@GB",
+   "pf": 7,
+   "pa": 31,
+   "head": "Case Keenum syötti: 11/19, 108 jaardia, 1 sieppausta",
+   "recap": [
+    "Vierasottelu (Lambeau Field): Chicago Bears 7–31 Green Bay Packers.",
+    "Case Keenum syötti: 11/19, 108 jaardia, 1 sieppausta. D'Andre Swift juoksi: 9 yritystä, 43 jaardia, 1 TD. Luther Burden III nappasi: 4 koppia, 47 jaardia.",
+    "Ottelun jälkeen tilanne 3–2."
+   ]
+  },
+  {
+   "wk": 6,
+   "opp": "@ATL",
+   "pf": 31,
+   "pa": 23,
+   "head": "Caleb Williams syötti: 30/36, 305 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Mercedes-Benz Stadium): Chicago Bears 31–23 Atlanta Falcons.",
+    "Caleb Williams syötti: 30/36, 305 jaardia, 1 TD. Roschon Johnson juoksi: 13 yritystä, 51 jaardia, 1 TD. Luther Burden III nappasi: 8 koppia, 95 jaardia.",
+    "Ottelun jälkeen tilanne 4–2."
+   ]
+  },
+  {
+   "wk": 7,
+   "opp": "NE",
+   "pf": 30,
+   "pa": 24,
+   "head": "Caleb Williams syötti: 22/33, 308 jaardia, 2 TD",
+   "recap": [
+    "Kotiottelu (Soldier Field): Chicago Bears 30–24 New England Patriots.",
+    "Caleb Williams syötti: 22/33, 308 jaardia, 2 TD. D'Andre Swift juoksi: 22 yritystä, 78 jaardia, 1 TD. Luther Burden III nappasi: 4 koppia, 130 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 5–2."
+   ]
+  },
+  {
+   "wk": 8,
+   "opp": "@SEA",
+   "pf": 34,
+   "pa": 17,
+   "head": "Caleb Williams syötti: 24/34, 247 jaardia, 1 TD",
+   "recap": [
+    "Vierasottelu (Lumen Field): Chicago Bears 34–17 Seattle Seahawks.",
+    "Caleb Williams syötti: 24/34, 247 jaardia, 1 TD. D'Andre Swift juoksi: 27 yritystä, 69 jaardia, 3 TD. Rome Odunze nappasi: 4 koppia, 87 jaardia.",
+    "Ottelun jälkeen tilanne 6–2."
+   ]
+  },
+  {
+   "wk": 9,
+   "opp": "TB",
+   "pf": 27,
+   "pa": 24,
+   "head": "Caleb Williams syötti: 22/37, 279 jaardia, 2 TD, 4 sieppaust",
+   "recap": [
+    "Kotiottelu (Soldier Field): Chicago Bears 27–24 Tampa Bay Buccaneers.",
+    "Caleb Williams syötti: 22/37, 279 jaardia, 2 TD, 4 sieppausta. D'Andre Swift juoksi: 12 yritystä, 31 jaardia. Luther Burden III nappasi: 7 koppia, 97 jaardia, 1 TD.",
+    "Ottelun jälkeen tilanne 7–2."
+   ]
+  },
+  {
+   "wk": 11,
+   "opp": "NO",
+   "pf": 21,
+   "pa": 13,
+   "head": "Caleb Williams syötti: 15/23, 181 jaardia, 2 TD, 1 sieppaust",
+   "recap": [
+    "Kotiottelu (Soldier Field): Chicago Bears 21–13 New Orleans Saints.",
+    "Caleb Williams syötti: 15/23, 181 jaardia, 2 TD, 1 sieppausta. D'Andre Swift juoksi: 13 yritystä, 51 jaardia. Zavion Thomas nappasi: 2 koppia, 56 jaardia.",
+    "Ottelun jälkeen tilanne 8–2."
+   ]
+  },
+  {
+   "wk": 12,
+   "opp": "@DET",
+   "pf": 39,
+   "pa": 35,
+   "head": "Caleb Williams syötti: 30/44, 345 jaardia, 2 TD",
+   "recap": [
+    "Vierasottelu (Ford Field): Chicago Bears 39–35 Detroit Lions.",
+    "Caleb Williams syötti: 30/44, 345 jaardia, 2 TD. D'Andre Swift juoksi: 9 yritystä, 65 jaardia, 1 TD. D'Andre Swift nappasi: 7 koppia, 97 jaardia.",
+    "Ottelun jälkeen tilanne 9–2."
+   ]
+  },
+  {
+   "wk": 13,
+   "opp": "JAX",
+   "pf": 27,
+   "pa": 9,
+   "head": "Caleb Williams syötti: 17/34, 234 jaardia, 3 TD",
+   "recap": [
+    "Kotiottelu (Soldier Field): Chicago Bears 27–9 Jacksonville Jaguars.",
+    "Caleb Williams syötti: 17/34, 234 jaardia, 3 TD. Kyle Monangai juoksi: 12 yritystä, 55 jaardia. Rome Odunze nappasi: 5 koppia, 129 jaardia, 2 TD.",
+    "Ottelun jälkeen tilanne 10–2."
+   ]
+  },
+  {
+   "wk": 14,
+   "opp": "@MIA",
+   "pf": 29,
+   "pa": 23,
+   "head": "Caleb Williams syötti: 13/25, 222 jaardia, 2 TD, 1 sieppaust",
+   "recap": [
+    "Vierasottelu (Hard Rock Stadium): Chicago Bears 29–23 Miami Dolphins.",
+    "Caleb Williams syötti: 13/25, 222 jaardia, 2 TD, 1 sieppausta. Kyle Monangai juoksi: 21 yritystä, 82 jaardia, 1 TD. Rome Odunze nappasi: 4 koppia, 63 jaardia.",
+    "Ottelun jälkeen tilanne 11–2."
+   ]
+  },
+  {
+   "wk": 15,
+   "opp": "@BUF",
+   "label": "LA 19.12.",
+   "upcoming": true,
+   "head": "Vieraissa Buffalo Bills (11–2)",
+   "when": "La 19.12. · 20.20 ET = su 03.20 Suomen aikaa · CBS",
+   "preview": [
+    "Chicago Bears (11–2) kohtaa vieraissa Buffalo Bills -joukkueen (11–2), Highmark Stadium.",
+    "Chicago Bears: 2. sijalla, National Football Conference. Buffalo Bills: 1. sijalla, AFC East.",
+    "La 19.12. · 20.20 ET = su 03.20 Suomen aikaa · CBS."
+   ]
+  },
+  {
+   "wk": 16,
+   "opp": "GB",
+   "label": "PE 25.12.",
+   "future": true,
+   "when": "Pe 25.12. · 13.00 ET = 20.00 Suomen aikaa · Netflix"
+  },
+  {
+   "wk": 17,
+   "opp": "DET",
+   "label": "SU 3.1.",
+   "future": true,
+   "when": "Su 3.1. · 16.25 ET = 23.25 Suomen aikaa · Fox"
+  },
+  {
+   "wk": 18,
+   "opp": "@MIN",
+   "label": "SU 10.1.",
+   "future": true,
+   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+  }
+ ],
+ "players": [
+  {
+   "u": "off",
+   "n": 18,
+   "name": "Caleb Williams",
+   "short": "Williams",
+   "pos": "QB",
+   "role": "Pelinrakentaja",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 226,
+   "exp": 3,
+   "col": "USC",
+   "st": [
+    [
+     "2 528",
+     "Syöttöjaardit"
+    ],
+    [
+     "17",
+     "Syöttö-TD"
+    ],
+    [
+     "7",
+     "Sieppauksia"
+    ],
+    [
+     "189",
+     "Juoksujaardit"
+    ]
+   ],
+   "x": 50,
+   "y": 70,
+   "bk": "Tyson Bagent"
+  },
+  {
+   "u": "off",
+   "n": 4,
+   "name": "D'Andre Swift",
+   "short": "Swift",
+   "pos": "RB",
+   "role": "Juoksija",
+   "age": 27,
+   "ht": "5'8",
+   "wt": 204,
+   "exp": 7,
+   "col": "Georgia",
+   "st": [
+    [
+     "727",
+     "Juoksujaardit"
+    ],
+    [
+     "11",
+     "Juoksu-TD"
+    ],
+    [
+     "33",
+     "Kiinniotot"
+    ],
+    [
+     "267",
+     "Vastaanottojaardit"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 62,
+   "y": 71,
+   "bk": "Kyle Monangai"
+  },
+  {
+   "u": "off",
+   "n": 84,
+   "name": "Colston Loveland",
+   "short": "Loveland",
+   "pos": "TE",
+   "role": "Tight end",
+   "age": 22,
+   "ht": "6'6",
+   "wt": 241,
+   "exp": 2,
+   "col": "Michigan",
+   "st": [
+    [
+     "397",
+     "Vastaanottojaardit"
+    ],
+    [
+     "41",
+     "Kiinniotot"
+    ],
+    [
+     "3",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "inj": "Pois",
+   "x": 80,
+   "y": 48,
+   "bk": "Sam Roush"
+  },
+  {
+   "u": "off",
+   "n": 79,
+   "name": "Theo Benedet",
+   "short": "Benedet",
+   "pos": "LT",
+   "role": "Vasen tackle",
+   "age": 25,
+   "ht": "6'7",
+   "wt": 304,
+   "exp": 2,
+   "col": "British Columbia",
+   "st": [],
+   "x": 30,
+   "y": 48,
+   "bk": "Ozzy Trapilo"
+  },
+  {
+   "u": "off",
+   "n": 62,
+   "name": "Joe Thuney",
+   "short": "Thuney",
+   "pos": "LG",
+   "role": "Vasen guard",
+   "age": 34,
+   "ht": "6'5",
+   "wt": 301,
+   "exp": 11,
+   "col": "NC State",
+   "st": [],
+   "x": 40,
+   "y": 48,
+   "bk": "Jordan McFadden"
+  },
+  {
+   "u": "off",
+   "n": 67,
+   "name": "Garrett Bradbury",
+   "short": "Bradbury",
+   "pos": "C",
+   "role": "Sentteri",
+   "age": 31,
+   "ht": "6'3",
+   "wt": 305,
+   "exp": 8,
+   "col": "NC State",
+   "st": [],
+   "x": 50,
+   "y": 48,
+   "bk": "Logan Jones"
+  },
+  {
+   "u": "off",
+   "n": 73,
+   "name": "Jonah Jackson",
+   "short": "Jackson",
+   "pos": "RG",
+   "role": "Oikea guard",
+   "age": 29,
+   "ht": "6'3",
+   "wt": 319,
+   "exp": 7,
+   "col": "Ohio State",
+   "st": [],
+   "x": 60,
+   "y": 48,
+   "bk": "Luke Newman"
+  },
+  {
+   "u": "off",
+   "n": 58,
+   "name": "Darnell Wright",
+   "short": "Wright",
+   "pos": "RT",
+   "role": "Oikea tackle",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 325,
+   "exp": 4,
+   "col": "Tennessee",
+   "st": [],
+   "x": 70,
+   "y": 48,
+   "bk": "–"
+  },
+  {
+   "u": "off",
+   "n": 15,
+   "name": "Rome Odunze",
+   "short": "Odunze",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (X)",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 214,
+   "exp": 3,
+   "col": "Washington",
+   "st": [
+    [
+     "852",
+     "Vastaanottojaardit"
+    ],
+    [
+     "51",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 7,
+   "y": 46,
+   "bk": "Zavion Thomas"
+  },
+  {
+   "u": "off",
+   "n": 10,
+   "name": "Luther Burden III",
+   "short": "Burden III",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (Z)",
+   "age": 23,
+   "ht": "6'0",
+   "wt": 210,
+   "exp": 2,
+   "col": "Missouri",
+   "st": [
+    [
+     "794",
+     "Vastaanottojaardit"
+    ],
+    [
+     "61",
+     "Kiinniotot"
+    ],
+    [
+     "5",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Jahdae Walker"
+  },
+  {
+   "u": "off",
+   "n": 14,
+   "name": "Kalif Raymond",
+   "short": "Raymond",
+   "pos": "WR",
+   "role": "Laitahyökkääjä (slot)",
+   "age": 32,
+   "ht": "5'9",
+   "wt": 160,
+   "exp": 10,
+   "col": "Holy Cross",
+   "st": [
+    [
+     "387",
+     "Vastaanottojaardit"
+    ],
+    [
+     "42",
+     "Kiinniotot"
+    ],
+    [
+     "2",
+     "Vastaanotto-TD"
+    ]
+   ],
+   "x": 19,
+   "y": 54,
+   "bk": "–"
+  },
+  {
+   "u": "def",
+   "n": 98,
+   "name": "Montez Sweat",
+   "short": "Sweat",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 30,
+   "ht": "6'6",
+   "wt": 270,
+   "exp": 8,
+   "col": "Mississippi State",
+   "st": [
+    [
+     "24",
+     "Taklaukset"
+    ],
+    [
+     "4,0",
+     "Säkit"
+    ]
+   ],
+   "x": 26,
+   "y": 40,
+   "bk": "Austin Booker"
+  },
+  {
+   "u": "def",
+   "n": 50,
+   "name": "Grady Jarrett",
+   "short": "Jarrett",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 33,
+   "ht": "6'1",
+   "wt": 294,
+   "exp": 12,
+   "col": "Clemson",
+   "st": [
+    [
+     "30",
+     "Taklaukset"
+    ],
+    [
+     "0,5",
+     "Säkit"
+    ]
+   ],
+   "x": 42,
+   "y": 40,
+   "bk": "Neville Gallimore"
+  },
+  {
+   "u": "def",
+   "n": 99,
+   "name": "Jeffery Simmons",
+   "short": "Simmons",
+   "pos": "DT",
+   "role": "Puolustustackle",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 305,
+   "exp": 8,
+   "col": "Mississippi State",
+   "st": [
+    [
+     "23",
+     "Taklaukset"
+    ],
+    [
+     "6,0",
+     "Säkit"
+    ]
+   ],
+   "x": 58,
+   "y": 40,
+   "bk": "Shemar Turner"
+  },
+  {
+   "u": "def",
+   "n": 97,
+   "name": "James Lynch",
+   "short": "Lynch",
+   "pos": "DE",
+   "role": "Puolustuspääty",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 295,
+   "exp": 7,
+   "col": "Baylor",
+   "st": [
+    [
+     "28",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 74,
+   "y": 40,
+   "bk": "Dayo Odeyingbo"
+  },
+  {
+   "u": "def",
+   "n": 48,
+   "name": "D'Marco Jackson",
+   "short": "Jackson",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 28,
+   "ht": "6'1",
+   "wt": 233,
+   "exp": 5,
+   "col": "App State",
+   "st": [
+    [
+     "29",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 30,
+   "y": 58,
+   "bk": "Jack Sanborn"
+  },
+  {
+   "u": "def",
+   "n": 53,
+   "name": "T.J. Edwards",
+   "short": "Edwards",
+   "pos": "MLB",
+   "role": "Keskilinebacker",
+   "age": 30,
+   "ht": "6'0",
+   "wt": 228,
+   "exp": 8,
+   "col": "Wisconsin",
+   "st": [
+    [
+     "48",
+     "Taklaukset"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 50,
+   "y": 58,
+   "bk": "Keyshaun Elliott"
+  },
+  {
+   "u": "def",
+   "n": 44,
+   "name": "Noah Sewell",
+   "short": "Sewell",
+   "pos": "OLB",
+   "role": "Ulkolinebacker / edge",
+   "age": 24,
+   "ht": "6'1",
+   "wt": 246,
+   "exp": 4,
+   "col": "Oregon",
+   "st": [
+    [
+     "32",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ]
+   ],
+   "x": 70,
+   "y": 58,
+   "bk": "Tony Fields II"
+  },
+  {
+   "u": "def",
+   "n": 1,
+   "name": "Jaylon Johnson",
+   "short": "Johnson",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 195,
+   "exp": 7,
+   "col": "Utah",
+   "st": [
+    [
+     "45",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 7,
+   "y": 40,
+   "bk": "Josh Blackwell"
+  },
+  {
+   "u": "def",
+   "n": 31,
+   "name": "Dillon Thieneman",
+   "short": "Thieneman",
+   "pos": "SS",
+   "role": "Strong safety",
+   "age": 22,
+   "ht": "6'0",
+   "wt": 201,
+   "exp": 0,
+   "col": "Oregon",
+   "st": [
+    [
+     "92",
+     "Taklaukset"
+    ],
+    [
+     "2,5",
+     "Säkit"
+    ],
+    [
+     "3",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 64,
+   "y": 76,
+   "bk": "Skyler Thomas"
+  },
+  {
+   "u": "def",
+   "n": 21,
+   "name": "Cam Lewis",
+   "short": "Lewis",
+   "pos": "FS",
+   "role": "Free safety",
+   "age": 29,
+   "ht": "5'9",
+   "wt": 183,
+   "exp": 7,
+   "col": "Buffalo",
+   "st": [
+    [
+     "58",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "inj": "Epätodennäköinen",
+   "x": 36,
+   "y": 80,
+   "bk": "Elijah Hicks"
+  },
+  {
+   "u": "def",
+   "n": 24,
+   "name": "Malik Muhammad II",
+   "short": "Muhammad II",
+   "pos": "CB",
+   "role": "Kulmapuolustaja",
+   "age": 22,
+   "ht": "6'0",
+   "wt": 182,
+   "exp": 0,
+   "col": "Texas",
+   "st": [
+    [
+     "36",
+     "Taklaukset"
+    ],
+    [
+     "1,0",
+     "Säkit"
+    ],
+    [
+     "1",
+     "Sieppaukset"
+    ]
+   ],
+   "x": 93,
+   "y": 40,
+   "bk": "Isaac Yiadom"
+  },
+  {
+   "u": "st",
+   "n": 46,
+   "name": "Scott Daly",
+   "short": "Daly",
+   "pos": "LS",
+   "role": "Long snapper",
+   "age": 32,
+   "ht": "6'2",
+   "wt": 245,
+   "exp": 6,
+   "col": "Notre Dame",
+   "st": [],
+   "x": 50,
+   "y": 58,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 19,
+   "name": "Tory Taylor",
+   "short": "Taylor",
+   "pos": "P",
+   "role": "Punttaaja",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 225,
+   "exp": 3,
+   "col": "Iowa",
+   "st": [],
+   "x": 50,
+   "y": 76,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 8,
+   "name": "Cairo Santos",
+   "short": "Santos",
+   "pos": "K",
+   "role": "Potkaisija",
+   "age": 35,
+   "ht": "5'8",
+   "wt": 173,
+   "exp": 13,
+   "col": "Tulane",
+   "st": [],
+   "x": 40,
+   "y": 86,
+   "bk": "–"
+  },
+  {
+   "u": "st",
+   "n": 14,
+   "name": "Kalif Raymond",
+   "short": "Raymond",
+   "pos": "KR/PR",
+   "role": "Potkun- ja puntinpalauttaja",
+   "age": 32,
+   "ht": "5'9",
+   "wt": 160,
+   "exp": 10,
+   "col": "Holy Cross",
+   "st": [
+    [
+     "387",
+     "Vastaanottojaardit"
+    ],
+    [
+     "37",
+     "Juoksujaardit"
+    ],
+    [
+     "42",
+     "Kiinniotot"
+    ]
+   ],
+   "x": 50,
+   "y": 14,
+   "bk": "Zavion Thomas"
+  }
+ ],
+ "bench": {
+  "off": [
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Tyson Bagent",
+    "short": "Bagent",
+    "pos": "QB",
+    "role": "Pelinrakentaja",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 212,
+    "exp": 4,
+    "col": "Shepherd",
+    "st": [
+     [
+      "409",
+      "Syöttöjaardit"
+     ],
+     [
+      "3",
+      "Sieppauksia"
+     ],
+     [
+      "18",
+      "Juoksujaardit"
+     ]
+    ],
+    "desc": "QB · 409 syöttöjaardit"
+   },
+   {
+    "u": "off",
+    "n": 25,
+    "name": "Kyle Monangai",
+    "short": "Monangai",
+    "pos": "RB",
+    "role": "Juoksija",
+    "age": 24,
+    "ht": "5'8",
+    "wt": 207,
+    "exp": 2,
+    "col": "Rutgers",
+    "st": [
+     [
+      "494",
+      "Juoksujaardit"
+     ],
+     [
+      "6",
+      "Juoksu-TD"
+     ],
+     [
+      "8",
+      "Kiinniotot"
+     ],
+     [
+      "76",
+      "Vastaanottojaardit"
+     ]
+    ],
+    "desc": "RB · 494 juoksujaardit"
+   },
+   {
+    "u": "off",
+    "n": 87,
+    "name": "Sam Roush",
+    "short": "Roush",
+    "pos": "TE",
+    "role": "Tight end",
+    "age": 23,
+    "ht": "6'5",
+    "wt": 267,
+    "exp": 0,
+    "col": "Stanford",
+    "st": [
+     [
+      "134",
+      "Vastaanottojaardit"
+     ],
+     [
+      "12",
+      "Kiinniotot"
+     ]
+    ],
+    "desc": "TE · 134 vastaanottojaardit"
+   },
+   {
+    "u": "off",
+    "n": 75,
+    "name": "Ozzy Trapilo",
+    "short": "Trapilo",
+    "pos": "LT",
+    "role": "Vasen tackle",
+    "age": 25,
+    "ht": "6'8",
+    "wt": 312,
+    "exp": 2,
+    "col": "Boston College",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
+    "n": 74,
+    "name": "Jordan McFadden",
+    "short": "McFadden",
+    "pos": "LG",
+    "role": "Vasen guard",
+    "age": 27,
+    "ht": "6'2",
+    "wt": 306,
+    "exp": 4,
+    "col": "Clemson",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 54,
+    "name": "Logan Jones",
+    "short": "Jones",
+    "pos": "C",
+    "role": "Sentteri",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 299,
+    "exp": 0,
+    "col": "Iowa",
+    "st": [],
+    "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 65,
+    "name": "Luke Newman",
+    "short": "Newman",
+    "pos": "RG",
+    "role": "Oikea guard",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 308,
+    "exp": 2,
+    "col": "Michigan State",
+    "st": [],
+    "desc": "RG"
+   },
+   {
+    "u": "off",
+    "n": 13,
+    "name": "Zavion Thomas",
+    "short": "Thomas",
+    "pos": "WR",
+    "role": "Laitahyökkääjä",
+    "age": 22,
+    "ht": "5'10",
+    "wt": 190,
+    "exp": 0,
+    "col": "LSU",
+    "st": [
+     [
+      "149",
+      "Vastaanottojaardit"
+     ],
+     [
+      "11",
+      "Kiinniotot"
+     ],
+     [
+      "1",
+      "Vastaanotto-TD"
+     ]
+    ],
+    "desc": "WR · 149 vastaanottojaardit"
+   }
+  ],
+  "def": [
+   {
+    "u": "def",
+    "n": 94,
+    "name": "Austin Booker",
+    "short": "Booker",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 245,
+    "exp": 3,
+    "col": "Kansas",
+    "st": [
+     [
+      "40",
+      "Taklaukset"
+     ],
+     [
+      "5,0",
+      "Säkit"
+     ]
+    ],
+    "inj": "Epävarma",
+    "desc": "DE · 40 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Neville Gallimore",
+    "short": "Gallimore",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 29,
+    "ht": "6'2",
+    "wt": 307,
+    "exp": 7,
+    "col": "Oklahoma",
+    "st": [
+     [
+      "11",
+      "Taklaukset"
+     ]
+    ],
+    "desc": "DT · 11 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 95,
+    "name": "Shemar Turner",
+    "short": "Turner",
+    "pos": "DT",
+    "role": "Puolustustackle",
+    "age": 23,
+    "ht": "6'3",
+    "wt": 293,
+    "exp": 2,
+    "col": "Texas A&M",
+    "st": [
+     [
+      "1,0",
+      "Säkit"
+     ]
+    ],
+    "desc": "DT · 1,0 säkit"
+   },
+   {
+    "u": "def",
+    "n": 55,
+    "name": "Dayo Odeyingbo",
+    "short": "Odeyingbo",
+    "pos": "DE",
+    "role": "Puolustuspääty",
+    "age": 27,
+    "ht": "6'5",
+    "wt": 282,
+    "exp": 6,
+    "col": "Vanderbilt",
+    "st": [
+     [
+      "9",
+      "Taklaukset"
+     ],
+     [
+      "3,0",
+      "Säkit"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "DE · 9 taklaukset"
+   },
+   {
+    "u": "def",
+    "n": 57,
+    "name": "Jack Sanborn",
+    "short": "Sanborn",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 26,
+    "ht": "6'2",
+    "wt": 234,
+    "exp": 5,
+    "col": "Wisconsin",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 49,
+    "name": "Keyshaun Elliott",
+    "short": "Elliott",
+    "pos": "MLB",
+    "role": "Keskilinebacker",
+    "age": 23,
+    "ht": "6'1",
+    "wt": 233,
+    "exp": 0,
+    "col": "Arizona State",
+    "st": [],
+    "desc": "MLB"
+   },
+   {
+    "u": "def",
+    "n": 43,
+    "name": "Tony Fields II",
+    "short": "Fields II",
+    "pos": "OLB",
+    "role": "Ulkolinebacker / edge",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 220,
+    "exp": 6,
+    "col": "West Virginia",
+    "st": [],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 39,
+    "name": "Josh Blackwell",
+    "short": "Blackwell",
+    "pos": "CB",
+    "role": "Kulmapuolustaja",
+    "age": 27,
+    "ht": "5'11",
+    "wt": 179,
+    "exp": 5,
+    "col": "Duke",
+    "st": [
+     [
+      "8",
+      "Taklaukset"
+     ]
+    ],
+    "inj": "Loukkaantuneiden lista (IR)",
+    "desc": "CB · 8 taklaukset"
+   }
+  ],
+  "st": []
+ },
+ "leaders": {
+  "receiving": [
+   [
+    "Rome Odunze",
+    852
+   ],
+   [
+    "Luther Burden III",
+    794
+   ],
+   [
+    "Colston Loveland",
+    397
+   ],
+   [
+    "Kalif Raymond",
+    387
+   ],
+   [
+    "D'Andre Swift",
+    267
+   ]
+  ],
+  "rushing": [
+   [
+    "D'Andre Swift",
+    727
+   ],
+   [
+    "Kyle Monangai",
+    494
+   ],
+   [
+    "Caleb Williams",
+    189
+   ],
+   [
+    "Salvon Ahmed",
+    123
+   ],
+   [
+    "Roschon Johnson",
+    103
+   ]
+  ]
+ },
+ "kpis": [
+  [
+   "389,8",
+   "jaardia / ottelu"
+  ],
+  [
+   "136,5",
+   "juoksujaardia / ottelu"
+  ],
+  [
+   "37",
+   "säkkiä puolustukselta"
+  ],
+  [
+   "20",
+   "riistoa (12 INT, 8 kaatunutta palloa)"
+  ]
+ ],
+ "trivia": [
+  [
+   "+93",
+   "pisteero kaudella (357 tehty, 264 päästetty)"
+  ],
+  [
+   "6–1",
+   "kotiotteluissa"
+  ],
+  [
+   "5–1",
+   "vierasotteluissa"
+  ],
+  [
+   "8",
+   "voittoa putkeen"
+  ],
+  [
+   "82,1 %",
+   "kenttämaaleista onnistunut (23/28)"
+  ]
+ ],
+ "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+}
