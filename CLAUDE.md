@@ -27,6 +27,7 @@ Kaikki käyttöliittymän tekstit ja kaikki vastaukset Peterille ovat suomeksi. 
 | `.github/workflows/data.yml` | Hakee datan kolmen tunnin välein ja commitoi muutokset. |
 | `.github/workflows/test.yml` | `npm test` jokaisesta pushista ja datapäivityksestä. |
 | `docs/update-task.md` | Billsin päivitystehtävän ohje. |
+| `favicon.ico`, `icons/`, `manifest.webmanifest` | Biisoni-ikonit: välilehti (läpinäkyvä biisoni), iOS-kotivalikko (`apple-touch-icon.png`, täysi neliö), asennettava sovellus (`icon-192/512.png` pyöristetyin kulmin, `icon-maskable-512.png`) ja etusivun logo (`bison-160.png`). |
 
 ## Data
 
