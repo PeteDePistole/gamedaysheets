@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T17:53:42+02:00",
+  "updated": "2026-12-16T20:57:58+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -1179,7 +1179,7 @@
       "Taklaukset"
      ]
     ],
-    "inj": "Pois",
+    "inj": "Loukkaantuneiden lista (IR)",
     "desc": "CB · 35 taklausta"
    }
   ],

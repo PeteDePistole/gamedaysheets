@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T17:53:42+02:00",
+  "updated": "2026-12-16T20:57:58+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -687,7 +687,7 @@
    "inj": "Epävarma",
    "x": 7,
    "y": 44,
-   "bk": "Cam Lampkin"
+   "bk": "Emmanuel Forbes Jr."
   },
   {
    "u": "def",
@@ -765,7 +765,7 @@
    ],
    "x": 93,
    "y": 44,
-   "bk": "Emmanuel Forbes Jr."
+   "bk": "Cam Lampkin"
   },
   {
    "u": "st",
@@ -1188,18 +1188,27 @@
    },
    {
     "u": "def",
-    "n": 21,
-    "name": "Cam Lampkin",
-    "short": "Lampkin",
+    "n": 1,
+    "name": "Emmanuel Forbes Jr.",
+    "short": "Forbes Jr.",
     "pos": "CB",
     "role": "Kulmapuolustaja",
     "age": 25,
-    "ht": "5'11",
-    "wt": 174,
-    "exp": 1,
-    "col": "Washington State",
-    "st": [],
-    "desc": "CB"
+    "ht": "6'0",
+    "wt": 173,
+    "exp": 4,
+    "col": "Mississippi State",
+    "st": [
+     [
+      "26",
+      "Taklaukset"
+     ],
+     [
+      "1",
+      "Sieppaukset"
+     ]
+    ],
+    "desc": "CB · 26 taklausta"
    }
   ],
   "st": []

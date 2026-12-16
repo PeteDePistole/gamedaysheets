@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T17:53:42+02:00",
+  "updated": "2026-12-16T20:57:58+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -364,6 +364,7 @@
    "exp": 8,
    "col": "Mississippi State",
    "st": [],
+   "inj": "Epävarma",
    "x": 50,
    "y": 48,
    "bk": "Luke Wypler"
@@ -398,6 +399,7 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
+   "inj": "Epävarma",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones"
@@ -567,6 +569,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 58,
    "y": 40,
    "bk": "Mike Hall Jr."
@@ -593,6 +596,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 74,
    "y": 40,
    "bk": "Sam Williams"
