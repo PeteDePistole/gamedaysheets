@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T03:27:05+02:00",
+  "updated": "2026-12-16T05:55:51+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -350,6 +350,7 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
+   "inj": "Epävarma",
    "x": 40,
    "y": 48,
    "bk": "Beau Stephens"
@@ -458,6 +459,7 @@
      "Kiinniotot"
     ]
    ],
+   "inj": "Epävarma",
    "x": 93,
    "y": 46,
    "bk": "Irv Charles"
@@ -593,6 +595,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr."
@@ -877,6 +880,7 @@
      "Kiinniotot"
     ]
    ],
+   "inj": "Epävarma",
    "x": 50,
    "y": 14,
    "bk": "Tory Horton"
