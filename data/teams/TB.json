@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T05:55:51+02:00",
+  "updated": "2026-12-16T09:15:48+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -288,7 +288,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Josh Williams"
+   "bk": "Sean Tucker"
   },
   {
    "u": "off",
@@ -910,27 +910,35 @@
    },
    {
     "u": "off",
-    "n": 18,
-    "name": "Josh Williams",
-    "short": "Williams",
+    "n": 44,
+    "name": "Sean Tucker",
+    "short": "Tucker",
     "pos": "RB",
     "role": "Juoksija",
     "age": 25,
-    "ht": "5'9",
-    "wt": 210,
-    "exp": 2,
-    "col": "LSU",
+    "ht": "5'10",
+    "wt": 205,
+    "exp": 4,
+    "col": "Syracuse",
     "st": [
      [
-      "3",
+      "104",
+      "Juoksujaardit"
+     ],
+     [
+      "2",
+      "Juoksu-TD"
+     ],
+     [
+      "1",
       "Kiinniotot"
      ],
      [
-      "47",
+      "9",
       "Vastaanottojaardit"
      ]
     ],
-    "desc": "RB · 3 koppia"
+    "desc": "RB · 104 juoksujaardia"
    },
    {
     "u": "off",

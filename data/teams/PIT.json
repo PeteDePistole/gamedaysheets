@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T05:55:51+02:00",
+  "updated": "2026-12-16T09:15:48+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -412,7 +412,7 @@
    "short": "Metcalf",
    "pos": "WR",
    "role": "Laitahyökkääjä (X)",
-   "age": 28,
+   "age": 29,
    "ht": "6'4",
    "wt": 229,
    "exp": 8,

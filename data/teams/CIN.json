@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T05:55:51+02:00",
+  "updated": "2026-12-16T09:15:48+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -706,7 +706,7 @@
    "short": "Battle",
    "pos": "SS",
    "role": "Strong safety",
-   "age": 25,
+   "age": 26,
    "ht": "6'1",
    "wt": 215,
    "exp": 4,
