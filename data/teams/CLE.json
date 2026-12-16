@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T20:57:58+02:00",
+  "updated": "2026-12-16T23:52:52+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -313,6 +313,7 @@
      "Vastaanotto-TD"
     ]
    ],
+   "inj": "Epävarma",
    "x": 80,
    "y": 48,
    "bk": "Blake Whiteheart"
@@ -517,6 +518,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 26,
    "y": 40,
    "bk": "Derek Barnett"

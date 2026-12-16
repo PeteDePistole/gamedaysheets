@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T20:57:58+02:00",
+  "updated": "2026-12-16T23:52:52+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -368,7 +368,7 @@
    "exp": 1,
    "col": "Louisville",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Epätodennäköinen",
    "x": 50,
    "y": 48,
    "bk": "John Michael Schmitz Jr."
@@ -817,20 +817,20 @@
   },
   {
    "u": "st",
-   "n": 34,
-   "name": "Dominic Zvada",
-   "short": "Zvada",
+   "n": 30,
+   "name": "Ben Sauls",
+   "short": "Sauls",
    "pos": "K",
    "role": "Potkaisija",
-   "age": 23,
-   "ht": "6'3",
-   "wt": 187,
-   "exp": 0,
-   "col": "Michigan",
+   "age": 25,
+   "ht": "5'10",
+   "wt": 185,
+   "exp": 1,
+   "col": "Pittsburgh",
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "Dominic Zvada"
   },
   {
    "u": "st",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T20:57:58+02:00",
+  "updated": "2026-12-16T23:52:52+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -349,6 +349,7 @@
    "exp": 7,
    "col": "LSU",
    "st": [],
+   "inj": "Epävarma",
    "x": 40,
    "y": 48,
    "bk": "Torricelli Simpkins III"
@@ -512,6 +513,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 36,
    "y": 40,
    "bk": "Aaron Hall"

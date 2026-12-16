@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T20:57:58+02:00",
+  "updated": "2026-12-16T23:52:52+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -311,7 +311,6 @@
      "Kiinniotot"
     ]
    ],
-   "inj": "Epävarma",
    "x": 80,
    "y": 48,
    "bk": "Charlie Kolar"
@@ -622,7 +621,7 @@
      "Sieppaukset"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Pois",
    "x": 40,
    "y": 56,
    "bk": "Troy Dye"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T20:57:58+02:00",
+  "updated": "2026-12-16T23:52:52+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -312,6 +312,7 @@
      "Vastaanotto-TD"
     ]
    ],
+   "inj": "Epävarma",
    "x": 80,
    "y": 48,
    "bk": "Charlie Woerner"
@@ -535,6 +536,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 50,
    "y": 40,
    "bk": "Anterio Thompson"
@@ -561,6 +563,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 64,
    "y": 40,
    "bk": "Zach Harrison"
@@ -761,6 +764,7 @@
      "Taklaukset"
     ]
    ],
+   "inj": "Epävarma",
    "x": 93,
    "y": 44,
    "bk": "Mike Hughes"
@@ -942,7 +946,6 @@
     "exp": 2,
     "col": "Texas",
     "st": [],
-    "inj": "Epävarma",
     "desc": "LT"
    },
    {

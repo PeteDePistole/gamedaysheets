@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T20:57:58+02:00",
+  "updated": "2026-12-16T23:52:52+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -224,34 +224,37 @@
  "players": [
   {
    "u": "off",
-   "n": 19,
-   "name": "Carson Beck",
-   "short": "Beck",
+   "n": 0,
+   "name": "Kedon Slovis",
+   "short": "Slovis",
    "pos": "QB",
    "role": "Pelinrakentaja",
-   "age": 24,
-   "ht": "6'4",
-   "wt": 220,
-   "exp": 0,
-   "col": "Miami",
+   "age": 25,
+   "ht": "6'2",
+   "wt": 223,
+   "exp": 2,
+   "col": "BYU",
    "st": [
     [
-     "108",
+     "407",
      "Syöttöjaardit"
+    ],
+    [
+     "4",
+     "Syöttö-TD"
     ],
     [
      "2",
      "Sieppauksia"
     ],
     [
-     "1",
+     "19",
      "Juoksujaardit"
     ]
    ],
-   "inj": "Epävarma",
    "x": 50,
    "y": 70,
-   "bk": "Kedon Slovis"
+   "bk": "Carson Beck"
   },
   {
    "u": "off",
@@ -843,35 +846,32 @@
   "off": [
    {
     "u": "off",
-    "n": 0,
-    "name": "Kedon Slovis",
-    "short": "Slovis",
+    "n": 19,
+    "name": "Carson Beck",
+    "short": "Beck",
     "pos": "QB",
     "role": "Pelinrakentaja",
-    "age": 25,
-    "ht": "6'2",
-    "wt": 223,
-    "exp": 2,
-    "col": "BYU",
+    "age": 24,
+    "ht": "6'4",
+    "wt": 220,
+    "exp": 0,
+    "col": "Miami",
     "st": [
      [
-      "407",
+      "108",
       "Syöttöjaardit"
-     ],
-     [
-      "4",
-      "Syöttö-TD"
      ],
      [
       "2",
       "Sieppauksia"
      ],
      [
-      "19",
+      "1",
       "Juoksujaardit"
      ]
     ],
-    "desc": "QB · 407 syöttöjaardia"
+    "inj": "Epävarma",
+    "desc": "QB · 108 syöttöjaardia"
    },
    {
     "u": "off",
