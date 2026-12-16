@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T00:33:42+02:00",
+  "updated": "2026-12-16T03:27:05+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -550,29 +550,20 @@
   },
   {
    "u": "def",
-   "n": 98,
-   "name": "Sheldon Rankins",
-   "short": "Rankins",
+   "n": 0,
+   "name": "Christian Barmore",
+   "short": "Barmore",
    "pos": "DT",
    "role": "Puolustustackle",
-   "age": 32,
-   "ht": "6'2",
-   "wt": 305,
-   "exp": 11,
-   "col": "Louisville",
-   "st": [
-    [
-     "31",
-     "Taklaukset"
-    ],
-    [
-     "4,0",
-     "Säkit"
-    ]
-   ],
+   "age": 27,
+   "ht": "6'5",
+   "wt": 315,
+   "exp": 6,
+   "col": "Alabama",
+   "st": [],
    "x": 58,
    "y": 40,
-   "bk": "Logan Hall"
+   "bk": "Sheldon Rankins"
   },
   {
    "u": "def",
@@ -1063,19 +1054,19 @@
    },
    {
     "u": "def",
-    "n": 96,
-    "name": "Logan Hall",
-    "short": "Hall",
+    "n": 98,
+    "name": "Sheldon Rankins",
+    "short": "Rankins",
     "pos": "DT",
     "role": "Puolustustackle",
-    "age": 26,
-    "ht": "6'6",
-    "wt": 283,
-    "exp": 5,
-    "col": "Houston",
+    "age": 32,
+    "ht": "6'2",
+    "wt": 305,
+    "exp": 11,
+    "col": "Louisville",
     "st": [
      [
-      "18",
+      "31",
       "Taklaukset"
      ],
      [
@@ -1083,7 +1074,7 @@
       "Säkit"
      ]
     ],
-    "desc": "DT · 18 taklausta"
+    "desc": "DT · 31 taklausta"
    },
    {
     "u": "def",

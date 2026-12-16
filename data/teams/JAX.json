@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T00:33:42+02:00",
+  "updated": "2026-12-16T03:27:05+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -776,7 +776,7 @@
    ],
    "x": 93,
    "y": 40,
-   "bk": "Alijah Huzzie"
+   "bk": "Jarrian Jones"
   },
   {
    "u": "st",
@@ -858,7 +858,7 @@
    "inj": "Epävarma",
    "x": 50,
    "y": 14,
-   "bk": "Alijah Huzzie"
+   "bk": "Ameer Abdullah"
   }
  ],
  "bench": {

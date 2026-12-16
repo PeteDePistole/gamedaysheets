@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T00:33:42+02:00",
+  "updated": "2026-12-16T03:27:05+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -315,7 +315,7 @@
      "Vastaanotto-TD"
     ]
    ],
-   "inj": "Epätodennäköinen",
+   "inj": "Epävarma",
    "x": 80,
    "y": 48,
    "bk": "Zach Ertz"
@@ -366,6 +366,7 @@
    "exp": 2,
    "col": "Boston College",
    "st": [],
+   "inj": "Epävarma",
    "x": 50,
    "y": 48,
    "bk": "Willie Lampkin"
@@ -490,6 +491,7 @@
      "Vastaanotto-TD"
     ]
    ],
+   "inj": "Epävarma",
    "x": 19,
    "y": 54,
    "bk": "Dontayvion Wicks"
@@ -520,6 +522,7 @@
      "Sieppaukset"
     ]
    ],
+   "inj": "Epävarma",
    "x": 36,
    "y": 40,
    "bk": "–"
@@ -647,6 +650,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 60,
    "y": 56,
    "bk": "Chance Campbell"
@@ -671,7 +675,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Jalyx Hunt"
+   "bk": "A.J. Epenesa"
   },
   {
    "u": "def",
@@ -1114,24 +1118,23 @@
    },
    {
     "u": "def",
-    "n": 58,
-    "name": "Jalyx Hunt",
-    "short": "Hunt",
+    "n": 57,
+    "name": "A.J. Epenesa",
+    "short": "Epenesa",
     "pos": "OLB",
     "role": "Ulkolinebacker / edge",
-    "age": 25,
-    "ht": "6'3",
-    "wt": 252,
-    "exp": 3,
-    "col": "Houston Christian",
+    "age": 28,
+    "ht": "6'6",
+    "wt": 280,
+    "exp": 7,
+    "col": "Iowa",
     "st": [
      [
-      "27",
+      "7",
       "Taklaukset"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "OLB · 27 taklausta"
+    "desc": "OLB · 7 taklausta"
    },
    {
     "u": "def",

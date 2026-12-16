@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T00:33:42+02:00",
+  "updated": "2026-12-16T03:27:05+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -640,7 +640,7 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Jamal Adams"
+   "bk": "Josh Ross"
   },
   {
    "u": "def",
@@ -1149,18 +1149,17 @@
    },
    {
     "u": "def",
-    "n": 32,
-    "name": "Jamal Adams",
-    "short": "Adams",
+    "n": 52,
+    "name": "Josh Ross",
+    "short": "Ross",
     "pos": "ILB",
     "role": "Linebacker",
-    "age": 31,
-    "ht": "6'1",
-    "wt": 213,
-    "exp": 10,
-    "col": "LSU",
+    "age": 27,
+    "ht": "6'0",
+    "wt": 229,
+    "exp": 3,
+    "col": "Michigan",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
     "desc": "ILB"
    },
    {
