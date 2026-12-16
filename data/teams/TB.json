@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T15:13:25+02:00",
+  "updated": "2026-12-16T17:53:42+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -286,6 +286,7 @@
      "Vastaanottojaardit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 62,
    "y": 71,
    "bk": "Sean Tucker"
