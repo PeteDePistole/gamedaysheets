@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Aaron Glenn",
   "season": 2026,
   "record": "4–9",
-  "ppg": "20,5",
-  "papg": "24,2",
+  "ppg": "20.5",
+  "papg": "24.2",
   "color": "#115740",
   "color2": "#ffffff"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "ARI",
   "title": "Arizona Cardinals (4–9)",
-  "when": "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T21:05Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@TEN",
    "pf": 23,
    "pa": 10,
-   "head": "Geno Smith syötti 215 jaardia",
+   "head": "Geno Smith throws for 215 yards",
    "recap": [
-    "Vierasottelu (Nissan Stadium): New York Jets 23–10 Tennessee Titans.",
-    "Geno Smith syötti: 19/24, 215 jaardia. Breece Hall juoksi: 22 yritystä, 102 jaardia, 1 TD. Garrett Wilson nappasi: 6 koppia, 79 jaardia.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The New York Jets beat the Tennessee Titans 23–10 at Nissan Stadium.",
+    "Jets: Geno Smith 19/24, 215 yds; Breece Hall 22 car, 102 yds, 1 TD; Garrett Wilson 6 rec, 79 yds.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -43,11 +44,11 @@
    "pf": 17,
    "pa": 20,
    "ot": true,
-   "head": "Geno Smith syötti 247 jaardia ja 1 TD:n",
+   "head": "Geno Smith throws for 247 yards, 1 TD",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Jets 17–20 Green Bay Packers jatkoajalla.",
-    "Geno Smith syötti: 27/41, 247 jaardia, 1 TD. Breece Hall juoksi: 16 yritystä, 29 jaardia. Breece Hall nappasi: 5 koppia, 63 jaardia.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The New York Jets fell to the Green Bay Packers 20–17 in overtime at MetLife Stadium.",
+    "Jets: Geno Smith 27/41, 247 yds, 1 TD; Breece Hall 16 car, 29 yds; Breece Hall 5 rec, 63 yds.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -55,11 +56,11 @@
    "opp": "@DET",
    "pf": 24,
    "pa": 31,
-   "head": "Geno Smith syötti 321 jaardia ja 3 TD:tä",
+   "head": "Geno Smith throws for 321 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Ford Field): New York Jets 24–31 Detroit Lions.",
-    "Geno Smith syötti: 31/37, 321 jaardia, 3 TD. Breece Hall juoksi: 13 yritystä, 32 jaardia. Garrett Wilson nappasi: 10 koppia, 107 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The New York Jets fell to the Detroit Lions 31–24 at Ford Field.",
+    "Jets: Geno Smith 31/37, 321 yds, 3 TD; Breece Hall 13 car, 32 yds; Garrett Wilson 10 rec, 107 yds, 1 TD.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -67,11 +68,11 @@
    "opp": "@CHI",
    "pf": 12,
    "pa": 23,
-   "head": "Geno Smith syötti 119 jaardia ja 1 TD:n",
+   "head": "Geno Smith throws for 119 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Soldier Field): New York Jets 12–23 Chicago Bears.",
-    "Geno Smith syötti: 8/15, 119 jaardia, 1 TD. Braelon Allen juoksi: 14 yritystä, 59 jaardia. Isaiah Williams nappasi: 2 koppia, 73 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–3."
+    "The New York Jets fell to the Chicago Bears 23–12 at Soldier Field.",
+    "Jets: Geno Smith 8/15, 119 yds, 1 TD; Braelon Allen 14 car, 59 yds; Isaiah Williams 2 rec, 73 yds, 1 TD.",
+    "Record after the game: 1–3."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "opp": "CLE",
    "pf": 17,
    "pa": 12,
-   "head": "Geno Smith syötti 182 jaardia ja 1 TD:n",
+   "head": "Geno Smith throws for 182 yards, 1 TD",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Jets 17–12 Cleveland Browns.",
-    "Geno Smith syötti: 17/30, 182 jaardia, 1 TD. Braelon Allen juoksi: 24 yritystä, 116 jaardia, 1 TD. Garrett Wilson nappasi: 7 koppia, 104 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–3."
+    "The New York Jets beat the Cleveland Browns 17–12 at MetLife Stadium.",
+    "Jets: Geno Smith 17/30, 182 yds, 1 TD; Braelon Allen 24 car, 116 yds, 1 TD; Garrett Wilson 7 rec, 104 yds, 1 TD.",
+    "Record after the game: 2–3."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "@NE",
    "pf": 19,
    "pa": 26,
-   "head": "Geno Smith syötti 252 jaardia ja 1 TD:n",
+   "head": "Geno Smith throws for 252 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Gillette Stadium): New York Jets 19–26 New England Patriots.",
-    "Geno Smith syötti: 20/30, 252 jaardia, 1 TD, 1 sieppausta. Braelon Allen juoksi: 17 yritystä, 78 jaardia. Omar Cooper Jr. nappasi: 6 koppia, 103 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The New York Jets fell to the New England Patriots 26–19 at Gillette Stadium.",
+    "Jets: Geno Smith 20/30, 252 yds, 1 TD, 1 INT; Braelon Allen 17 car, 78 yds; Omar Cooper Jr. 6 rec, 103 yds, 1 TD.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "MIA",
    "pf": 25,
    "pa": 28,
-   "head": "Geno Smith syötti 287 jaardia ja 3 TD:tä",
+   "head": "Geno Smith throws for 287 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Jets 25–28 Miami Dolphins.",
-    "Geno Smith syötti: 23/30, 287 jaardia, 3 TD, 1 sieppausta. Braelon Allen juoksi: 17 yritystä, 104 jaardia. Omar Cooper Jr. nappasi: 5 koppia, 115 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–5."
+    "The New York Jets fell to the Miami Dolphins 28–25 at MetLife Stadium.",
+    "Jets: Geno Smith 23/30, 287 yds, 3 TD, 1 INT; Braelon Allen 17 car, 104 yds; Omar Cooper Jr. 5 rec, 115 yds, 1 TD.",
+    "Record after the game: 2–5."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "LV",
    "pf": 33,
    "pa": 38,
-   "head": "Geno Smith syötti 290 jaardia ja 2 TD:tä",
+   "head": "Geno Smith throws for 290 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Jets 33–38 Las Vegas Raiders.",
-    "Geno Smith syötti: 20/32, 290 jaardia, 2 TD, 1 sieppausta. Braelon Allen juoksi: 21 yritystä, 147 jaardia, 1 TD. Adonai Mitchell nappasi: 7 koppia, 142 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–6."
+    "The New York Jets fell to the Las Vegas Raiders 38–33 at MetLife Stadium.",
+    "Jets: Geno Smith 20/32, 290 yds, 2 TD, 1 INT; Braelon Allen 21 car, 147 yds, 1 TD; Adonai Mitchell 7 rec, 142 yds, 1 TD.",
+    "Record after the game: 2–6."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "@KC",
    "pf": 12,
    "pa": 35,
-   "head": "Geno Smith syötti 165 jaardia",
+   "head": "Geno Smith throws for 165 yards",
    "recap": [
-    "Vierasottelu (Arrowhead Stadium): New York Jets 12–35 Kansas City Chiefs.",
-    "Geno Smith syötti: 18/32, 165 jaardia. Breece Hall juoksi: 15 yritystä, 61 jaardia. Omar Cooper Jr. nappasi: 8 koppia, 58 jaardia.",
-    "Ottelun jälkeen tilanne 2–7."
+    "The New York Jets fell to the Kansas City Chiefs 35–12 at Arrowhead Stadium.",
+    "Jets: Geno Smith 18/32, 165 yds; Breece Hall 15 car, 61 yds; Omar Cooper Jr. 8 rec, 58 yds.",
+    "Record after the game: 2–7."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "BUF",
    "pf": 12,
    "pa": 31,
-   "head": "Geno Smith syötti 148 jaardia",
+   "head": "Geno Smith throws for 148 yards",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Jets 12–31 Buffalo Bills.",
-    "Geno Smith syötti: 13/21, 148 jaardia. Breece Hall juoksi: 11 yritystä, 41 jaardia. Garrett Wilson nappasi: 7 koppia, 106 jaardia.",
-    "Ottelun jälkeen tilanne 2–8."
+    "The New York Jets fell to the Buffalo Bills 31–12 at MetLife Stadium.",
+    "Jets: Geno Smith 13/21, 148 yds; Breece Hall 11 car, 41 yds; Garrett Wilson 7 rec, 106 yds.",
+    "Record after the game: 2–8."
    ]
   },
   {
@@ -151,11 +152,11 @@
    "opp": "@LAC",
    "pf": 27,
    "pa": 24,
-   "head": "Geno Smith syötti 176 jaardia ja 3 TD:tä",
+   "head": "Geno Smith throws for 176 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (SoFi Stadium): New York Jets 27–24 Los Angeles Chargers.",
-    "Geno Smith syötti: 17/21, 176 jaardia, 3 TD. Breece Hall juoksi: 20 yritystä, 86 jaardia. Garrett Wilson nappasi: 3 koppia, 39 jaardia.",
-    "Ottelun jälkeen tilanne 3–8."
+    "The New York Jets beat the Los Angeles Chargers 27–24 at SoFi Stadium.",
+    "Jets: Geno Smith 17/21, 176 yds, 3 TD; Breece Hall 20 car, 86 yds; Garrett Wilson 3 rec, 39 yds.",
+    "Record after the game: 3–8."
    ]
   },
   {
@@ -163,11 +164,11 @@
    "opp": "@MIA",
    "pf": 23,
    "pa": 12,
-   "head": "Geno Smith syötti 243 jaardia ja 1 TD:n",
+   "head": "Geno Smith throws for 243 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Hard Rock Stadium): New York Jets 23–12 Miami Dolphins.",
-    "Geno Smith syötti: 14/22, 243 jaardia, 1 TD. Braelon Allen juoksi: 13 yritystä, 54 jaardia. Garrett Wilson nappasi: 4 koppia, 94 jaardia.",
-    "Ottelun jälkeen tilanne 4–8."
+    "The New York Jets beat the Miami Dolphins 23–12 at Hard Rock Stadium.",
+    "Jets: Geno Smith 14/22, 243 yds, 1 TD; Braelon Allen 13 car, 54 yds; Garrett Wilson 4 rec, 94 yds.",
+    "Record after the game: 4–8."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "DEN",
    "pf": 22,
    "pa": 24,
-   "head": "Geno Smith syötti 171 jaardia ja 1 TD:n",
+   "head": "Geno Smith throws for 171 yards, 1 TD",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Jets 22–24 Denver Broncos.",
-    "Geno Smith syötti: 20/39, 171 jaardia, 1 TD. Braelon Allen juoksi: 16 yritystä, 62 jaardia. Mason Taylor nappasi: 4 koppia, 54 jaardia.",
-    "Ottelun jälkeen tilanne 4–9."
+    "The New York Jets fell to the Denver Broncos 24–22 at MetLife Stadium.",
+    "Jets: Geno Smith 20/39, 171 yds, 1 TD; Braelon Allen 16 car, 62 yds; Mason Taylor 4 rec, 54 yds.",
+    "Record after the game: 4–9."
    ]
   },
   {
    "wk": 15,
    "opp": "@ARI",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T21:05Z",
    "upcoming": true,
-   "head": "Vieraissa Arizona Cardinals (4–9)",
-   "when": "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox",
+   "head": "at Arizona Cardinals (4–9)",
+   "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
    "preview": [
-    "New York Jets (4–9) kohtaa vieraissa Arizona Cardinals -joukkueen (4–9), State Farm Stadium.",
-    "New York Jets: 3. sijalla, AFC East. Arizona Cardinals: 4. sijalla, NFC West.",
-    "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox."
+    "The New York Jets (4–9) visit the Arizona Cardinals (4–9) at State Farm Stadium.",
+    "New York Jets: 3rd in AFC East. Arizona Cardinals: 4th in NFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "NE",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "MIN",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
   },
   {
    "wk": 18,
    "opp": "@BUF",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Geno Smith",
    "short": "Smith",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 36,
    "ht": "6'2",
    "wt": 221,
@@ -236,20 +239,20 @@
    "col": "West Virginia",
    "st": [
     [
-     "2 816",
-     "Syöttöjaardit"
+     "2,816",
+     "Passing yards"
     ],
     [
      "17",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "3",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "82",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Breece Hall",
    "short": "Hall",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 25,
    "ht": "5'11",
    "wt": 217,
@@ -271,19 +274,19 @@
    "st": [
     [
      "415",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "1",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "23",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "224",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +308,15 @@
    "st": [
     [
      "296",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "31",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +329,7 @@
    "name": "Olu Fashanu",
    "short": "Fashanu",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 24,
    "ht": "6'6",
    "wt": 312,
@@ -343,7 +346,7 @@
    "name": "Dylan Parham",
    "short": "Parham",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 27,
    "ht": "6'3",
    "wt": 311,
@@ -360,7 +363,7 @@
    "name": "Josh Myers",
    "short": "Myers",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 28,
    "ht": "6'5",
    "wt": 310,
@@ -377,7 +380,7 @@
    "name": "Joe Tippmann",
    "short": "Tippmann",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 25,
    "ht": "6'6",
    "wt": 313,
@@ -394,7 +397,7 @@
    "name": "Armand Membou",
    "short": "Membou",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 22,
    "ht": "6'4",
    "wt": 332,
@@ -411,7 +414,7 @@
    "name": "Garrett Wilson",
    "short": "Wilson",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 26,
    "ht": "6'0",
    "wt": 183,
@@ -420,15 +423,15 @@
    "st": [
     [
      "812",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "62",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +444,7 @@
    "name": "Adonai Mitchell",
    "short": "Mitchell",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 24,
    "ht": "6'2",
    "wt": 205,
@@ -450,18 +453,18 @@
    "st": [
     [
      "420",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "25",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Tim Patrick"
@@ -472,7 +475,7 @@
    "name": "Omar Cooper Jr.",
    "short": "Cooper Jr.",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 23,
    "ht": "6'0",
    "wt": 199,
@@ -481,15 +484,15 @@
    "st": [
     [
      "325",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "23",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -502,7 +505,7 @@
    "name": "David Bailey",
    "short": "Bailey",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 23,
    "ht": "6'3",
    "wt": 251,
@@ -511,11 +514,11 @@
    "st": [
     [
      "60",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "12,5",
-     "Säkit"
+     "12.5",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -528,7 +531,7 @@
    "name": "T'Vondre Sweat",
    "short": "Sweat",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 25,
    "ht": "6'4",
    "wt": 366,
@@ -537,7 +540,7 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 42,
@@ -550,7 +553,7 @@
    "name": "David Onyemata",
    "short": "Onyemata",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 34,
    "ht": "6'3",
    "wt": 300,
@@ -567,7 +570,7 @@
    "name": "Kingsley Enagbare",
    "short": "Enagbare",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 26,
    "ht": "6'4",
    "wt": 258,
@@ -576,11 +579,11 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,5",
-     "Säkit"
+     "4.5",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -593,7 +596,7 @@
    "name": "Demario Davis",
    "short": "Davis",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 37,
    "ht": "6'2",
    "wt": 239,
@@ -602,11 +605,11 @@
    "st": [
     [
      "86",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
    "x": 30,
@@ -619,7 +622,7 @@
    "name": "Jamien Sherwood",
    "short": "Sherwood",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 26,
    "ht": "6'2",
    "wt": 216,
@@ -628,7 +631,7 @@
    "st": [
     [
      "107",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 50,
@@ -641,7 +644,7 @@
    "name": "Trevin Wallace",
    "short": "Wallace",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 23,
    "ht": "6'1",
    "wt": 244,
@@ -658,7 +661,7 @@
    "name": "Azareye'h Thomas",
    "short": "Thomas",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 22,
    "ht": "6'1",
    "wt": 197,
@@ -667,11 +670,11 @@
    "st": [
     [
      "60",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -693,11 +696,11 @@
    "st": [
     [
      "102",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -719,15 +722,15 @@
    "st": [
     [
      "71",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -740,7 +743,7 @@
    "name": "Brandon Stephens",
    "short": "Stephens",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 28,
    "ht": "6'1",
    "wt": 215,
@@ -749,11 +752,11 @@
    "st": [
     [
      "43",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -783,7 +786,7 @@
    "name": "Austin McNamara",
    "short": "McNamara",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 25,
    "ht": "6'4",
    "wt": 204,
@@ -800,7 +803,7 @@
    "name": "Jason Sanders",
    "short": "Sanders",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 31,
    "ht": "5'11",
    "wt": 186,
@@ -817,7 +820,7 @@
    "name": "Isaiah Davis",
    "short": "Davis",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "6'1",
    "wt": 220,
@@ -826,15 +829,15 @@
    "st": [
     [
      "68",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "44",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "5",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -850,7 +853,7 @@
     "name": "Cade Klubnik",
     "short": "Klubnik",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 23,
     "ht": "6'2",
     "wt": 207,
@@ -859,18 +862,18 @@
     "st": [
      [
       "137",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "1",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "26",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 137 syöttöjaardia"
+    "desc": "QB · 137 pass yds"
    },
    {
     "u": "off",
@@ -878,7 +881,7 @@
     "name": "Braelon Allen",
     "short": "Allen",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 22,
     "ht": "6'1",
     "wt": 235,
@@ -887,22 +890,22 @@
     "st": [
      [
       "829",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "3",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "23",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "148",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 829 juoksujaardia"
+    "desc": "RB · 829 rush yds"
    },
    {
     "u": "off",
@@ -919,18 +922,18 @@
     "st": [
      [
       "301",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "29",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 301 vastaanottojaardia"
+    "desc": "TE · 301 rec yds"
    },
    {
     "u": "off",
@@ -938,14 +941,14 @@
     "name": "Max Mitchell",
     "short": "Mitchell",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 27,
     "ht": "6'6",
     "wt": 307,
     "exp": 5,
     "col": "Louisiana",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "LT"
    },
    {
@@ -954,7 +957,7 @@
     "name": "Jordan Meredith",
     "short": "Meredith",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 28,
     "ht": "6'2",
     "wt": 301,
@@ -969,7 +972,7 @@
     "name": "Chukwuma Okorafor",
     "short": "Okorafor",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 29,
     "ht": "6'6",
     "wt": 320,
@@ -984,7 +987,7 @@
     "name": "Isaiah Williams",
     "short": "Williams",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "5'10",
     "wt": 185,
@@ -993,18 +996,18 @@
     "st": [
      [
       "198",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "17",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 198 vastaanottojaardia"
+    "desc": "WR · 198 rec yds"
    },
    {
     "u": "off",
@@ -1012,7 +1015,7 @@
     "name": "Tim Patrick",
     "short": "Patrick",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 33,
     "ht": "6'5",
     "wt": 210,
@@ -1021,14 +1024,14 @@
     "st": [
      [
       "46",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 46 vastaanottojaardia"
+    "desc": "WR · 46 rec yds"
    }
   ],
   "def": [
@@ -1038,7 +1041,7 @@
     "name": "Joseph Ossai",
     "short": "Ossai",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 26,
     "ht": "6'4",
     "wt": 253,
@@ -1047,10 +1050,10 @@
     "st": [
      [
       "12",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DE · 12 taklausta"
+    "desc": "DE · 12 tackles"
    },
    {
     "u": "def",
@@ -1058,7 +1061,7 @@
     "name": "Darrell Jackson Jr.",
     "short": "Jackson Jr.",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 23,
     "ht": "6'5",
     "wt": 315,
@@ -1067,14 +1070,14 @@
     "st": [
      [
       "41",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 41 taklausta"
+    "desc": "DT · 41 tackles"
    },
    {
     "u": "def",
@@ -1082,7 +1085,7 @@
     "name": "Jowon Briggs",
     "short": "Briggs",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 25,
     "ht": "6'1",
     "wt": 313,
@@ -1091,14 +1094,14 @@
     "st": [
      [
       "35",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "5,0",
-      "Säkit"
+      "5.0",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 35 taklausta"
+    "desc": "DT · 35 tackles"
    },
    {
     "u": "def",
@@ -1106,7 +1109,7 @@
     "name": "Will McDonald IV",
     "short": "McDonald IV",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 27,
     "ht": "6'4",
     "wt": 245,
@@ -1115,14 +1118,14 @@
     "st": [
      [
       "21",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "4,0",
-      "Säkit"
+      "4.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 21 taklausta"
+    "desc": "DE · 21 tackles"
    },
    {
     "u": "def",
@@ -1130,7 +1133,7 @@
     "name": "Troy Reeder",
     "short": "Reeder",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 32,
     "ht": "6'3",
     "wt": 245,
@@ -1139,10 +1142,10 @@
     "st": [
      [
       "7",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 7 taklausta"
+    "desc": "OLB · 7 tackles"
    },
    {
     "u": "def",
@@ -1150,7 +1153,7 @@
     "name": "Jaden Keller",
     "short": "Keller",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 23,
     "ht": "6'3",
     "wt": 235,
@@ -1159,10 +1162,10 @@
     "st": [
      [
       "9",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "MLB · 9 taklausta"
+    "desc": "MLB · 9 tackles"
    },
    {
     "u": "def",
@@ -1170,14 +1173,14 @@
     "name": "Kiko Mauigoa",
     "short": "Mauigoa",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'2",
     "wt": 233,
     "exp": 2,
     "col": "Miami",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "OLB"
    },
    {
@@ -1186,7 +1189,7 @@
     "name": "Nahshon Wright",
     "short": "Wright",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 28,
     "ht": "6'4",
     "wt": 190,
@@ -1246,39 +1249,39 @@
  },
  "kpis": [
   [
-   "336,8",
-   "jaardia / ottelu"
+   "336.8",
+   "passing yards per game"
   ],
   [
-   "109,6",
-   "juoksujaardia / ottelu"
+   "109.6",
+   "rushing yards per game"
   ],
   [
    "37",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "15",
-   "riistoa (5 INT, 10 kaatunutta palloa)"
+   "takeaways (5 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-48",
-   "pisteero kaudella (266 tehty, 314 päästetty)"
+   "point differential (266 scored, 314 allowed)"
   ],
   [
    "1–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "87,5 %",
-   "kenttämaaleista onnistunut (35/40)"
+   "87.5%",
+   "field goals made (35 of 40)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Dan Quinn",
   "season": 2026,
   "record": "6–6–1",
-  "ppg": "22,1",
-  "papg": "23,5",
+  "ppg": "22.1",
+  "papg": "23.5",
   "color": "#5a1414",
   "color2": "#ffb612"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "ATL",
   "title": "Atlanta Falcons (3–10)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@PHI",
    "pf": 22,
    "pa": 24,
-   "head": "Jayden Daniels syötti 164 jaardia ja 2 TD:tä",
+   "head": "Jayden Daniels throws for 164 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Lincoln Financial Field): Washington Commanders 22–24 Philadelphia Eagles.",
-    "Jayden Daniels syötti: 18/34, 164 jaardia, 2 TD. Jacory Croskey-Merritt juoksi: 16 yritystä, 63 jaardia, 1 TD. Antonio Williams nappasi: 4 koppia, 64 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Washington Commanders fell to the Philadelphia Eagles 24–22 at Lincoln Financial Field.",
+    "Commanders: Jayden Daniels 18/34, 164 yds, 2 TD; Jacory Croskey-Merritt 16 car, 63 yds, 1 TD; Antonio Williams 4 rec, 64 yds, 1 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@DAL",
    "pf": 20,
    "pa": 37,
-   "head": "Marcus Mariota syötti 111 jaardia ja 1 TD:n",
+   "head": "Marcus Mariota throws for 111 yards, 1 TD",
    "recap": [
-    "Vierasottelu (AT&T Stadium): Washington Commanders 20–37 Dallas Cowboys.",
-    "Marcus Mariota syötti: 11/16, 111 jaardia, 1 TD. Jayden Daniels juoksi: 7 yritystä, 69 jaardia. Terry McLaurin nappasi: 2 koppia, 50 jaardia.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Washington Commanders fell to the Dallas Cowboys 37–20 at AT&T Stadium.",
+    "Commanders: Marcus Mariota 11/16, 111 yds, 1 TD; Jayden Daniels 7 car, 69 yds; Terry McLaurin 2 rec, 50 yds.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "SEA",
    "pf": 33,
    "pa": 31,
-   "head": "Marcus Mariota syötti 183 jaardia ja 3 TD:tä",
+   "head": "Marcus Mariota throws for 183 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Northwest Stadium): Washington Commanders 33–31 Seattle Seahawks.",
-    "Marcus Mariota syötti: 19/31, 183 jaardia, 3 TD. Jacory Croskey-Merritt juoksi: 19 yritystä, 36 jaardia. Terry McLaurin nappasi: 6 koppia, 77 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The Washington Commanders beat the Seattle Seahawks 33–31 at Northwest Stadium.",
+    "Commanders: Marcus Mariota 19/31, 183 yds, 3 TD; Jacory Croskey-Merritt 19 car, 36 yds; Terry McLaurin 6 rec, 77 yds, 1 TD.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "IND",
    "pf": 13,
    "pa": 30,
-   "head": "Athan Kaliakmanis syötti 186 jaardia ja 1 TD:n",
+   "head": "Athan Kaliakmanis throws for 186 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Tottenham Hotspur Stadium): Washington Commanders 13–30 Indianapolis Colts.",
-    "Athan Kaliakmanis syötti: 15/33, 186 jaardia, 1 TD, 1 sieppausta. Marcus Mariota juoksi: 1 yritys, 35 jaardia. Dyami Brown nappasi: 3 koppia, 65 jaardia.",
-    "Ottelun jälkeen tilanne 1–3."
+    "The Washington Commanders fell to the Indianapolis Colts 30–13 at Tottenham Hotspur Stadium.",
+    "Commanders: Athan Kaliakmanis 15/33, 186 yds, 1 TD, 1 INT; Marcus Mariota 1 car, 35 yds; Dyami Brown 3 rec, 65 yds.",
+    "Record after the game: 1–3."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "pf": 27,
    "pa": 27,
    "ot": true,
-   "head": "Jayden Daniels syötti 199 jaardia",
+   "head": "Jayden Daniels throws for 199 yards",
    "recap": [
-    "Kotiottelu (Northwest Stadium): Washington Commanders 27–27 New York Giants jatkoajalla.",
-    "Jayden Daniels syötti: 17/25, 199 jaardia. Jayden Daniels juoksi: 9 yritystä, 103 jaardia, 2 TD. Terry McLaurin nappasi: 4 koppia, 62 jaardia.",
-    "Ottelun jälkeen tilanne 1–3–1."
+    "The Washington Commanders tied the New York Giants 27–27 in overtime at Northwest Stadium.",
+    "Commanders: Jayden Daniels 17/25, 199 yds; Jayden Daniels 9 car, 103 yds, 2 TD; Terry McLaurin 4 rec, 62 yds.",
+    "Record after the game: 1–3–1."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "@SF",
    "pf": 17,
    "pa": 23,
-   "head": "Jayden Daniels syötti 300 jaardia ja 2 TD:tä",
+   "head": "Jayden Daniels throws for 300 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Levi's Stadium): Washington Commanders 17–23 San Francisco 49ers.",
-    "Jayden Daniels syötti: 29/40, 300 jaardia, 2 TD. Rachaad White juoksi: 7 yritystä, 27 jaardia. Chig Okonkwo nappasi: 7 koppia, 69 jaardia.",
-    "Ottelun jälkeen tilanne 1–4–1."
+    "The Washington Commanders fell to the San Francisco 49ers 23–17 at Levi's Stadium.",
+    "Commanders: Jayden Daniels 29/40, 300 yds, 2 TD; Rachaad White 7 car, 27 yds; Chig Okonkwo 7 rec, 69 yds.",
+    "Record after the game: 1–4–1."
    ]
   },
   {
@@ -107,11 +108,11 @@
    "opp": "PHI",
    "pf": 27,
    "pa": 10,
-   "head": "Jayden Daniels syötti 217 jaardia ja 1 TD:n",
+   "head": "Jayden Daniels throws for 217 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Northwest Stadium): Washington Commanders 27–10 Philadelphia Eagles.",
-    "Jayden Daniels syötti: 16/29, 217 jaardia, 1 TD. Rachaad White juoksi: 11 yritystä, 55 jaardia, 1 TD. Treylon Burks nappasi: 3 koppia, 81 jaardia.",
-    "Ottelun jälkeen tilanne 2–4–1."
+    "The Washington Commanders beat the Philadelphia Eagles 27–10 at Northwest Stadium.",
+    "Commanders: Jayden Daniels 16/29, 217 yds, 1 TD; Rachaad White 11 car, 55 yds, 1 TD; Treylon Burks 3 rec, 81 yds.",
+    "Record after the game: 2–4–1."
    ]
   },
   {
@@ -119,11 +120,11 @@
    "opp": "LAR",
    "pf": 13,
    "pa": 20,
-   "head": "Jayden Daniels syötti 274 jaardia ja 1 TD:n",
+   "head": "Jayden Daniels throws for 274 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Northwest Stadium): Washington Commanders 13–20 Los Angeles Rams.",
-    "Jayden Daniels syötti: 24/35, 274 jaardia, 1 TD. Rachaad White juoksi: 7 yritystä, 28 jaardia. Van Jefferson nappasi: 5 koppia, 58 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–5–1."
+    "The Washington Commanders fell to the Los Angeles Rams 20–13 at Northwest Stadium.",
+    "Commanders: Jayden Daniels 24/35, 274 yds, 1 TD; Rachaad White 7 car, 28 yds; Van Jefferson 5 rec, 58 yds, 1 TD.",
+    "Record after the game: 2–5–1."
    ]
   },
   {
@@ -131,11 +132,11 @@
    "opp": "@NYG",
    "pf": 24,
    "pa": 21,
-   "head": "Jayden Daniels syötti 249 jaardia ja 3 TD:tä",
+   "head": "Jayden Daniels throws for 249 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Washington Commanders 24–21 New York Giants.",
-    "Jayden Daniels syötti: 23/33, 249 jaardia, 3 TD, 2 sieppausta. Rachaad White juoksi: 11 yritystä, 47 jaardia. Stefon Diggs nappasi: 6 koppia, 83 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–5–1."
+    "The Washington Commanders beat the New York Giants 24–21 at MetLife Stadium.",
+    "Commanders: Jayden Daniels 23/33, 249 yds, 3 TD, 2 INT; Rachaad White 11 car, 47 yds; Stefon Diggs 6 rec, 83 yds, 1 TD.",
+    "Record after the game: 3–5–1."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "CIN",
    "pf": 22,
    "pa": 20,
-   "head": "Jayden Daniels syötti 289 jaardia",
+   "head": "Jayden Daniels throws for 289 yards",
    "recap": [
-    "Kotiottelu (Northwest Stadium): Washington Commanders 22–20 Cincinnati Bengals.",
-    "Jayden Daniels syötti: 23/35, 289 jaardia. Jayden Daniels juoksi: 6 yritystä, 55 jaardia. Antonio Williams nappasi: 9 koppia, 122 jaardia.",
-    "Ottelun jälkeen tilanne 4–5–1."
+    "The Washington Commanders beat the Cincinnati Bengals 22–20 at Northwest Stadium.",
+    "Commanders: Jayden Daniels 23/35, 289 yds; Jayden Daniels 6 car, 55 yds; Antonio Williams 9 rec, 122 yds.",
+    "Record after the game: 4–5–1."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "@ARI",
    "pf": 27,
    "pa": 17,
-   "head": "Jayden Daniels syötti 160 jaardia",
+   "head": "Jayden Daniels throws for 160 yards",
    "recap": [
-    "Vierasottelu (State Farm Stadium): Washington Commanders 27–17 Arizona Cardinals.",
-    "Jayden Daniels syötti: 21/30, 160 jaardia, 1 sieppausta. Austin Ekeler juoksi: 6 yritystä, 30 jaardia. Stefon Diggs nappasi: 7 koppia, 66 jaardia.",
-    "Ottelun jälkeen tilanne 5–5–1."
+    "The Washington Commanders beat the Arizona Cardinals 27–17 at State Farm Stadium.",
+    "Commanders: Jayden Daniels 21/30, 160 yds, 1 INT; Austin Ekeler 6 car, 30 yds; Stefon Diggs 7 rec, 66 yds.",
+    "Record after the game: 5–5–1."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "@TEN",
    "pf": 20,
    "pa": 27,
-   "head": "Marcus Mariota syötti 240 jaardia",
+   "head": "Marcus Mariota throws for 240 yards",
    "recap": [
-    "Vierasottelu (Nissan Stadium): Washington Commanders 20–27 Tennessee Titans.",
-    "Marcus Mariota syötti: 14/24, 240 jaardia. Marcus Mariota juoksi: 5 yritystä, 59 jaardia, 1 TD. Treylon Burks nappasi: 2 koppia, 76 jaardia.",
-    "Ottelun jälkeen tilanne 5–6–1."
+    "The Washington Commanders fell to the Tennessee Titans 27–20 at Nissan Stadium.",
+    "Commanders: Marcus Mariota 14/24, 240 yds; Marcus Mariota 5 car, 59 yds, 1 TD; Treylon Burks 2 rec, 76 yds.",
+    "Record after the game: 5–6–1."
    ]
   },
   {
@@ -180,46 +181,47 @@
    "pf": 22,
    "pa": 19,
    "ot": true,
-   "head": "Jacory Croskey-Merritt juoksi 130 jaardia",
+   "head": "Jacory Croskey-Merritt runs for 130 yards",
    "recap": [
-    "Kotiottelu (Northwest Stadium): Washington Commanders 22–19 Houston Texans jatkoajalla.",
-    "Jayden Daniels syötti: 12/17, 79 jaardia, 1 TD. Jacory Croskey-Merritt juoksi: 17 yritystä, 130 jaardia. Stefon Diggs nappasi: 4 koppia, 48 jaardia.",
-    "Ottelun jälkeen tilanne 6–6–1."
+    "The Washington Commanders beat the Houston Texans 22–19 in overtime at Northwest Stadium.",
+    "Commanders: Jayden Daniels 12/17, 79 yds, 1 TD; Jacory Croskey-Merritt 17 car, 130 yds; Stefon Diggs 4 rec, 48 yds.",
+    "Record after the game: 6–6–1."
    ]
   },
   {
    "wk": 15,
    "opp": "ATL",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Kotona Atlanta Falcons (3–10)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "head": "vs. Atlanta Falcons (3–10)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "Washington Commanders (6–6–1) isännöi Atlanta Falcons -joukkueen (3–10), Northwest Stadium.",
-    "Washington Commanders: 2. sijalla, NFC East. Atlanta Falcons: 15. sijalla, NFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+    "The Washington Commanders (6–6–1) host the Atlanta Falcons (3–10) at Northwest Stadium.",
+    "Washington Commanders: 2nd in NFC East. Atlanta Falcons: 15th in the NFC."
    ]
   },
   {
    "wk": 16,
    "opp": "@MIN",
-   "label": "LA 26.12.",
+   "label": "SAT 12/26",
+   "kick": "2026-12-27T01:00Z",
    "future": true,
-   "when": "La 26.12. · 20.00 ET = su 03.00 Suomen aikaa · NFL Net"
+   "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net"
   },
   {
    "wk": 17,
    "opp": "@JAX",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
    "future": true,
-   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 3 · Time TBD"
   },
   {
    "wk": 18,
    "opp": "DAL",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -229,7 +231,7 @@
    "name": "Jayden Daniels",
    "short": "Daniels",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 25,
    "ht": "6'4",
    "wt": 210,
@@ -237,20 +239,20 @@
    "col": "LSU",
    "st": [
     [
-     "2 027",
-     "Syöttöjaardit"
+     "2,027",
+     "Passing yards"
     ],
     [
      "11",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "3",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "441",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -263,7 +265,7 @@
    "name": "Jacory Croskey-Merritt",
    "short": "Croskey-Merritt",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 25,
    "ht": "5'11",
    "wt": 208,
@@ -272,19 +274,19 @@
    "st": [
     [
      "482",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "6",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "11",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "74",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -306,11 +308,11 @@
    "st": [
     [
      "381",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "40",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 80,
@@ -323,7 +325,7 @@
    "name": "Brandon Coleman",
    "short": "Coleman",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 26,
    "ht": "6'6",
    "wt": 320,
@@ -340,7 +342,7 @@
    "name": "Chris Paul",
    "short": "Paul",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 28,
    "ht": "6'4",
    "wt": 324,
@@ -357,14 +359,14 @@
    "name": "Lucas Patrick",
    "short": "Patrick",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 33,
    "ht": "6'3",
    "wt": 313,
    "exp": 10,
    "col": "Duke",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -375,14 +377,14 @@
    "name": "Sam Cosmi",
    "short": "Cosmi",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 27,
    "ht": "6'7",
    "wt": 309,
    "exp": 6,
    "col": "Texas",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -393,7 +395,7 @@
    "name": "Josh Conerly Jr.",
    "short": "Conerly Jr.",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 23,
    "ht": "6'4",
    "wt": 315,
@@ -410,7 +412,7 @@
    "name": "Stefon Diggs",
    "short": "Diggs",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 33,
    "ht": "6'0",
    "wt": 191,
@@ -419,15 +421,15 @@
    "st": [
     [
      "575",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "54",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "6",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -440,7 +442,7 @@
    "name": "Antonio Williams",
    "short": "Williams",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 22,
    "ht": "5'11",
    "wt": 195,
@@ -449,18 +451,18 @@
    "st": [
     [
      "480",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "41",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Dyami Brown"
@@ -471,7 +473,7 @@
    "name": "Treylon Burks",
    "short": "Burks",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 26,
    "ht": "6'2",
    "wt": 225,
@@ -480,15 +482,15 @@
    "st": [
     [
      "384",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -501,7 +503,7 @@
    "name": "Charles Omenihu",
    "short": "Omenihu",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'5",
    "wt": 280,
@@ -510,14 +512,14 @@
    "st": [
     [
      "18",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 36,
    "y": 40,
    "bk": "Jer'Zhan Newton"
@@ -537,11 +539,11 @@
    "st": [
     [
      "25",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -554,7 +556,7 @@
    "name": "Shy Tuttle",
    "short": "Tuttle",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 31,
    "ht": "6'3",
    "wt": 300,
@@ -563,11 +565,11 @@
    "st": [
     [
      "38",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -580,7 +582,7 @@
    "name": "Odafe Oweh",
    "short": "Oweh",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'5",
    "wt": 251,
@@ -589,11 +591,11 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "6,0",
-     "Säkit"
+     "6.0",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -606,7 +608,7 @@
    "name": "Frankie Luvu",
    "short": "Luvu",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 30,
    "ht": "6'3",
    "wt": 235,
@@ -615,11 +617,11 @@
    "st": [
     [
      "84",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 40,
@@ -632,7 +634,7 @@
    "name": "Sonny Styles",
    "short": "Styles",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 22,
    "ht": "6'5",
    "wt": 243,
@@ -641,15 +643,15 @@
    "st": [
     [
      "110",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 60,
@@ -662,7 +664,7 @@
    "name": "Dorance Armstrong",
    "short": "Armstrong",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'4",
    "wt": 255,
@@ -671,11 +673,11 @@
    "st": [
     [
      "24",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -688,7 +690,7 @@
    "name": "Rasul Douglas",
    "short": "Douglas",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 31,
    "ht": "6'2",
    "wt": 209,
@@ -697,11 +699,11 @@
    "st": [
     [
      "43",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "4",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -723,15 +725,15 @@
    "st": [
     [
      "57",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -753,11 +755,11 @@
    "st": [
     [
      "100",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -770,7 +772,7 @@
    "name": "Trey Amos",
    "short": "Amos",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 24,
    "ht": "6'1",
    "wt": 190,
@@ -779,7 +781,7 @@
    "st": [
     [
      "36",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 93,
@@ -809,7 +811,7 @@
    "name": "Tress Way",
    "short": "Way",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 36,
    "ht": "6'1",
    "wt": 220,
@@ -826,7 +828,7 @@
    "name": "Drew Stevens",
    "short": "Stevens",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 23,
    "ht": "6'1",
    "wt": 213,
@@ -843,7 +845,7 @@
    "name": "Antonio Williams",
    "short": "Williams",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 22,
    "ht": "5'11",
    "wt": 195,
@@ -852,14 +854,14 @@
    "st": [
     [
      "480",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "41",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Treylon Burks"
@@ -873,7 +875,7 @@
     "name": "Marcus Mariota",
     "short": "Mariota",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 33,
     "ht": "6'4",
     "wt": 222,
@@ -882,18 +884,18 @@
     "st": [
      [
       "580",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "4",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "105",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 580 syöttöjaardia"
+    "desc": "QB · 580 pass yds"
    },
    {
     "u": "off",
@@ -901,7 +903,7 @@
     "name": "Austin Ekeler",
     "short": "Ekeler",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 31,
     "ht": "5'10",
     "wt": 200,
@@ -910,22 +912,22 @@
     "st": [
      [
       "211",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "17",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "115",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 211 juoksujaardia"
+    "desc": "RB · 211 rush yds"
    },
    {
     "u": "off",
@@ -942,18 +944,18 @@
     "st": [
      [
       "77",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 77 vastaanottojaardia"
+    "desc": "TE · 77 rec yds"
    },
    {
     "u": "off",
@@ -961,7 +963,7 @@
     "name": "Andrew Wylie",
     "short": "Wylie",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 32,
     "ht": "6'5",
     "wt": 304,
@@ -976,7 +978,7 @@
     "name": "Nick Allegretti",
     "short": "Allegretti",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 30,
     "ht": "6'4",
     "wt": 310,
@@ -991,7 +993,7 @@
     "name": "Van Jefferson",
     "short": "Jefferson",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 30,
     "ht": "6'1",
     "wt": 200,
@@ -1000,18 +1002,18 @@
     "st": [
      [
       "89",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 89 vastaanottojaardia"
+    "desc": "WR · 89 rec yds"
    },
    {
     "u": "off",
@@ -1019,7 +1021,7 @@
     "name": "Dyami Brown",
     "short": "Brown",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 27,
     "ht": "6'0",
     "wt": 195,
@@ -1028,15 +1030,15 @@
     "st": [
      [
       "129",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "10",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "inj": "Pois",
-    "desc": "WR · 129 vastaanottojaardia"
+    "inj": "Out",
+    "desc": "WR · 129 rec yds"
    },
    {
     "u": "off",
@@ -1044,7 +1046,7 @@
     "name": "Luke McCaffrey",
     "short": "McCaffrey",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "6'2",
     "wt": 195,
@@ -1053,15 +1055,15 @@
     "st": [
      [
       "6",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "1",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 6 vastaanottojaardia"
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 6 rec yds"
    }
   ],
   "def": [
@@ -1071,7 +1073,7 @@
     "name": "Jer'Zhan Newton",
     "short": "Newton",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'2",
     "wt": 295,
@@ -1080,14 +1082,14 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 13 taklausta"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1104,15 +1106,15 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "NT · 14 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "NT · 14 tackles"
    },
    {
     "u": "def",
@@ -1120,7 +1122,7 @@
     "name": "Javon Kinlaw",
     "short": "Kinlaw",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 29,
     "ht": "6'5",
     "wt": 319,
@@ -1129,15 +1131,15 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 13 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1145,7 +1147,7 @@
     "name": "Joshua Josephs",
     "short": "Josephs",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'3",
     "wt": 240,
@@ -1154,10 +1156,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 15 taklausta"
+    "desc": "OLB · 15 tackles"
    },
    {
     "u": "def",
@@ -1165,14 +1167,14 @@
     "name": "Jordan Magee",
     "short": "Magee",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'3",
     "wt": 225,
     "exp": 3,
     "col": "Temple",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "ILB"
    },
    {
@@ -1181,7 +1183,7 @@
     "name": "Kain Medrano",
     "short": "Medrano",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'3",
     "wt": 230,
@@ -1190,18 +1192,18 @@
     "st": [
      [
       "17",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "0,5",
-      "Säkit"
+      "0.5",
+      "Sacks"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "ILB · 17 taklausta"
+    "desc": "ILB · 17 tackles"
    },
    {
     "u": "def",
@@ -1209,7 +1211,7 @@
     "name": "K'Lavon Chaisson",
     "short": "Chaisson",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 27,
     "ht": "6'3",
     "wt": 255,
@@ -1218,15 +1220,15 @@
     "st": [
      [
       "32",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "4,0",
-      "Säkit"
+      "4.0",
+      "Sacks"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "OLB · 32 taklausta"
+    "inj": "Questionable",
+    "desc": "OLB · 32 tackles"
    },
    {
     "u": "def",
@@ -1234,7 +1236,7 @@
     "name": "Mike Sainristil",
     "short": "Sainristil",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 26,
     "ht": "5'10",
     "wt": 182,
@@ -1243,10 +1245,10 @@
     "st": [
      [
       "23",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 23 taklausta"
+    "desc": "CB · 23 tackles"
    }
   ],
   "st": []
@@ -1299,39 +1301,39 @@
  },
  "kpis": [
   [
-   "341,5",
-   "jaardia / ottelu"
+   "341.5",
+   "passing yards per game"
   ],
   [
-   "126,6",
-   "juoksujaardia / ottelu"
+   "126.6",
+   "rushing yards per game"
   ],
   [
    "24",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "21",
-   "riistoa (11 INT, 10 kaatunutta palloa)"
+   "takeaways (11 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-19",
-   "pisteero kaudella (287 tehty, 306 päästetty)"
+   "point differential (287 scored, 306 allowed)"
   ],
   [
    "4–2–1",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "87,9 %",
-   "kenttämaaleista onnistunut (29/33)"
+   "87.9%",
+   "field goals made (29 of 33)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

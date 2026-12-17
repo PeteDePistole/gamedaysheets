@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Matt LaFleur",
   "season": 2026,
   "record": "7–6",
-  "ppg": "23,8",
-  "papg": "23,6",
+  "ppg": "23.8",
+  "papg": "23.6",
   "color": "#204e32",
   "color2": "#ffb612"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "MIA",
   "title": "Miami Dolphins (1–12)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@MIN",
    "pf": 22,
    "pa": 39,
-   "head": "Jordan Love syötti 387 jaardia ja 2 TD:tä",
+   "head": "Jordan Love throws for 387 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (U.S. Bank Stadium): Green Bay Packers 22–39 Minnesota Vikings.",
-    "Jordan Love syötti: 21/42, 387 jaardia, 2 TD, 1 sieppausta. MarShawn Lloyd juoksi: 13 yritystä, 37 jaardia. Christian Watson nappasi: 6 koppia, 147 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Green Bay Packers fell to the Minnesota Vikings 39–22 at U.S. Bank Stadium.",
+    "Packers: Jordan Love 21/42, 387 yds, 2 TD, 1 INT; MarShawn Lloyd 13 car, 37 yds; Christian Watson 6 rec, 147 yds, 2 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -43,11 +44,11 @@
    "pf": 20,
    "pa": 17,
    "ot": true,
-   "head": "Jordan Love syötti 145 jaardia ja 2 TD:tä",
+   "head": "Jordan Love throws for 145 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Green Bay Packers 20–17 New York Jets jatkoajalla.",
-    "Jordan Love syötti: 16/29, 145 jaardia, 2 TD. Kaleb Johnson juoksi: 8 yritystä, 32 jaardia. Matthew Golden nappasi: 4 koppia, 58 jaardia.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Green Bay Packers beat the New York Jets 20–17 in overtime at MetLife Stadium.",
+    "Packers: Jordan Love 16/29, 145 yds, 2 TD; Kaleb Johnson 8 car, 32 yds; Matthew Golden 4 rec, 58 yds.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -55,11 +56,11 @@
    "opp": "ATL",
    "pf": 14,
    "pa": 35,
-   "head": "Jordan Love syötti 312 jaardia ja 2 TD:tä",
+   "head": "Jordan Love throws for 312 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Lambeau Field): Green Bay Packers 14–35 Atlanta Falcons.",
-    "Jordan Love syötti: 28/53, 312 jaardia, 2 TD, 1 sieppausta. MarShawn Lloyd juoksi: 4 yritystä, 11 jaardia. Matthew Golden nappasi: 5 koppia, 100 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The Green Bay Packers fell to the Atlanta Falcons 35–14 at Lambeau Field.",
+    "Packers: Jordan Love 28/53, 312 yds, 2 TD, 1 INT; MarShawn Lloyd 4 car, 11 yds; Matthew Golden 5 rec, 100 yds, 1 TD.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -67,11 +68,11 @@
    "opp": "@TB",
    "pf": 17,
    "pa": 14,
-   "head": "Jordan Love syötti 197 jaardia ja 2 TD:tä",
+   "head": "Jordan Love throws for 197 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Raymond James Stadium): Green Bay Packers 17–14 Tampa Bay Buccaneers.",
-    "Jordan Love syötti: 22/30, 197 jaardia, 2 TD, 1 sieppausta. Kaleb Johnson juoksi: 8 yritystä, 42 jaardia. Christian Watson nappasi: 3 koppia, 47 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Green Bay Packers beat the Tampa Bay Buccaneers 17–14 at Raymond James Stadium.",
+    "Packers: Jordan Love 22/30, 197 yds, 2 TD, 1 INT; Kaleb Johnson 8 car, 42 yds; Christian Watson 3 rec, 47 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "opp": "CHI",
    "pf": 31,
    "pa": 7,
-   "head": "Jordan Love syötti 367 jaardia ja 2 TD:tä",
+   "head": "Jordan Love throws for 367 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Lambeau Field): Green Bay Packers 31–7 Chicago Bears.",
-    "Jordan Love syötti: 25/31, 367 jaardia, 2 TD. MarShawn Lloyd juoksi: 10 yritystä, 31 jaardia, 2 TD. Christian Watson nappasi: 6 koppia, 143 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Green Bay Packers beat the Chicago Bears 31–7 at Lambeau Field.",
+    "Packers: Jordan Love 25/31, 367 yds, 2 TD; MarShawn Lloyd 10 car, 31 yds, 2 TD; Christian Watson 6 rec, 143 yds, 2 TD.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "DAL",
    "pf": 23,
    "pa": 13,
-   "head": "Jordan Love syötti 276 jaardia ja 1 TD:n",
+   "head": "Jordan Love throws for 276 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lambeau Field): Green Bay Packers 23–13 Dallas Cowboys.",
-    "Jordan Love syötti: 23/41, 276 jaardia, 1 TD, 1 sieppausta. Pierre Strong Jr. juoksi: 11 yritystä, 28 jaardia. Matthew Golden nappasi: 6 koppia, 104 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Green Bay Packers beat the Dallas Cowboys 23–13 at Lambeau Field.",
+    "Packers: Jordan Love 23/41, 276 yds, 1 TD, 1 INT; Pierre Strong Jr. 11 car, 28 yds; Matthew Golden 6 rec, 104 yds, 1 TD.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "@DET",
    "pf": 17,
    "pa": 20,
-   "head": "Jordan Love syötti 274 jaardia ja 2 TD:tä",
+   "head": "Jordan Love throws for 274 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Ford Field): Green Bay Packers 17–20 Detroit Lions.",
-    "Jordan Love syötti: 27/45, 274 jaardia, 2 TD, 1 sieppausta. Josh Jacobs juoksi: 11 yritystä, 36 jaardia. Christian Watson nappasi: 5 koppia, 57 jaardia.",
-    "Ottelun jälkeen tilanne 4–3."
+    "The Green Bay Packers fell to the Detroit Lions 20–17 at Ford Field.",
+    "Packers: Jordan Love 27/45, 274 yds, 2 TD, 1 INT; Josh Jacobs 11 car, 36 yds; Christian Watson 5 rec, 57 yds.",
+    "Record after the game: 4–3."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "CAR",
    "pf": 27,
    "pa": 19,
-   "head": "Jordan Love syötti 288 jaardia ja 3 TD:tä",
+   "head": "Jordan Love throws for 288 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Lambeau Field): Green Bay Packers 27–19 Carolina Panthers.",
-    "Jordan Love syötti: 30/41, 288 jaardia, 3 TD, 1 sieppausta. Josh Jacobs juoksi: 21 yritystä, 39 jaardia, 1 TD. Christian Watson nappasi: 8 koppia, 113 jaardia.",
-    "Ottelun jälkeen tilanne 5–3."
+    "The Green Bay Packers beat the Carolina Panthers 27–19 at Lambeau Field.",
+    "Packers: Jordan Love 30/41, 288 yds, 3 TD, 1 INT; Josh Jacobs 21 car, 39 yds, 1 TD; Christian Watson 8 rec, 113 yds.",
+    "Record after the game: 5–3."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "@NE",
    "pf": 45,
    "pa": 27,
-   "head": "Jordan Love syötti 372 jaardia ja 3 TD:tä",
+   "head": "Jordan Love throws for 372 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Gillette Stadium): Green Bay Packers 45–27 New England Patriots.",
-    "Jordan Love syötti: 23/29, 372 jaardia, 3 TD. Kaleb Johnson juoksi: 14 yritystä, 68 jaardia, 1 TD. Christian Watson nappasi: 7 koppia, 171 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–3."
+    "The Green Bay Packers beat the New England Patriots 45–27 at Gillette Stadium.",
+    "Packers: Jordan Love 23/29, 372 yds, 3 TD; Kaleb Johnson 14 car, 68 yds, 1 TD; Christian Watson 7 rec, 171 yds, 1 TD.",
+    "Record after the game: 6–3."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "MIN",
    "pf": 10,
    "pa": 30,
-   "head": "Jordan Love syötti 220 jaardia ja 1 TD:n",
+   "head": "Jordan Love throws for 220 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lambeau Field): Green Bay Packers 10–30 Minnesota Vikings.",
-    "Jordan Love syötti: 17/27, 220 jaardia, 1 TD, 1 sieppausta. Kaleb Johnson juoksi: 10 yritystä, 42 jaardia. Matthew Golden nappasi: 5 koppia, 70 jaardia.",
-    "Ottelun jälkeen tilanne 6–4."
+    "The Green Bay Packers fell to the Minnesota Vikings 30–10 at Lambeau Field.",
+    "Packers: Jordan Love 17/27, 220 yds, 1 TD, 1 INT; Kaleb Johnson 10 car, 42 yds; Matthew Golden 5 rec, 70 yds.",
+    "Record after the game: 6–4."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "@LAR",
    "pf": 13,
    "pa": 26,
-   "head": "Jordan Love syötti 198 jaardia ja 1 TD:n",
+   "head": "Jordan Love throws for 198 yards, 1 TD",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Green Bay Packers 13–26 Los Angeles Rams.",
-    "Jordan Love syötti: 17/29, 198 jaardia, 1 TD, 2 sieppausta. Savion Williams juoksi: 2 yritystä, 18 jaardia. Christian Watson nappasi: 4 koppia, 65 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–5."
+    "The Green Bay Packers fell to the Los Angeles Rams 26–13 at SoFi Stadium.",
+    "Packers: Jordan Love 17/29, 198 yds, 1 TD, 2 INT; Savion Williams 2 car, 18 yds; Christian Watson 4 rec, 65 yds, 1 TD.",
+    "Record after the game: 6–5."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "@NO",
    "pf": 33,
    "pa": 20,
-   "head": "Jordan Love syötti 344 jaardia ja 3 TD:tä",
+   "head": "Jordan Love throws for 344 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Caesars Superdome): Green Bay Packers 33–20 New Orleans Saints.",
-    "Jordan Love syötti: 19/31, 344 jaardia, 3 TD, 1 sieppausta. Josh Jacobs juoksi: 18 yritystä, 69 jaardia. Matthew Golden nappasi: 6 koppia, 136 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 7–5."
+    "The Green Bay Packers beat the New Orleans Saints 33–20 at Caesars Superdome.",
+    "Packers: Jordan Love 19/31, 344 yds, 3 TD, 1 INT; Josh Jacobs 18 car, 69 yds; Matthew Golden 6 rec, 136 yds, 1 TD.",
+    "Record after the game: 7–5."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "BUF",
    "pf": 37,
    "pa": 40,
-   "head": "Jordan Love syötti 282 jaardia ja 3 TD:tä",
+   "head": "Jordan Love throws for 282 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Lambeau Field): Green Bay Packers 37–40 Buffalo Bills.",
-    "Jordan Love syötti: 25/35, 282 jaardia, 3 TD. Josh Jacobs juoksi: 19 yritystä, 76 jaardia, 1 TD. Matthew Golden nappasi: 4 koppia, 94 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 7–6."
+    "The Green Bay Packers fell to the Buffalo Bills 40–37 at Lambeau Field.",
+    "Packers: Jordan Love 25/35, 282 yds, 3 TD; Josh Jacobs 19 car, 76 yds, 1 TD; Matthew Golden 4 rec, 94 yds, 2 TD.",
+    "Record after the game: 7–6."
    ]
   },
   {
    "wk": 15,
    "opp": "MIA",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Kotona Miami Dolphins (1–12)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "head": "vs. Miami Dolphins (1–12)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "Green Bay Packers (7–6) isännöi Miami Dolphins -joukkueen (1–12), Lambeau Field.",
-    "Green Bay Packers: 8. sijalla, NFC. Miami Dolphins: 4. sijalla, AFC East.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+    "The Green Bay Packers (7–6) host the Miami Dolphins (1–12) at Lambeau Field.",
+    "Green Bay Packers: 8th in the NFC. Miami Dolphins: 4th in AFC East."
    ]
   },
   {
    "wk": 16,
    "opp": "@CHI",
-   "label": "PE 25.12.",
+   "label": "FRI 12/25",
+   "kick": "2026-12-25T18:00Z",
    "future": true,
-   "when": "Pe 25.12. · 13.00 ET = 20.00 Suomen aikaa · Netflix"
+   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix"
   },
   {
    "wk": 17,
    "opp": "HOU",
-   "label": "MA 4.1.",
+   "label": "MON 1/4",
+   "kick": "2027-01-05T01:15Z",
    "future": true,
-   "when": "Ma 4.1. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN"
+   "when": "Mon, Jan 4 · 8:15 PM ET · ESPN"
   },
   {
    "wk": 18,
    "opp": "DET",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Jordan Love",
    "short": "Love",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 28,
    "ht": "6'4",
    "wt": 219,
@@ -236,20 +239,20 @@
    "col": "Utah State",
    "st": [
     [
-     "3 662",
-     "Syöttöjaardit"
+     "3,662",
+     "Passing yards"
     ],
     [
      "27",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "10",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "30",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Josh Jacobs",
    "short": "Jacobs",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 28,
    "ht": "5'10",
    "wt": 223,
@@ -271,22 +274,22 @@
    "st": [
     [
      "225",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "2",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "17",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "91",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Chris Brooks"
@@ -306,11 +309,11 @@
    "st": [
     [
      "94",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "6",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 80,
@@ -323,7 +326,7 @@
    "name": "Jordan Morgan",
    "short": "Morgan",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 25,
    "ht": "6'5",
    "wt": 311,
@@ -340,7 +343,7 @@
    "name": "Laken Tomlinson",
    "short": "Tomlinson",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 34,
    "ht": "6'3",
    "wt": 316,
@@ -357,7 +360,7 @@
    "name": "Sean Rhyan",
    "short": "Rhyan",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 26,
    "ht": "6'5",
    "wt": 321,
@@ -374,7 +377,7 @@
    "name": "Kevin Zeitler",
    "short": "Zeitler",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 36,
    "ht": "6'4",
    "wt": 314,
@@ -391,7 +394,7 @@
    "name": "Anthony Belton",
    "short": "Belton",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 25,
    "ht": "6'6",
    "wt": 336,
@@ -408,7 +411,7 @@
    "name": "Christian Watson",
    "short": "Watson",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 27,
    "ht": "6'4",
    "wt": 215,
@@ -416,16 +419,16 @@
    "col": "North Dakota State",
    "st": [
     [
-     "1 132",
-     "Vastaanottojaardit"
+     "1,132",
+     "Receiving yards"
     ],
     [
      "66",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "10",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -438,7 +441,7 @@
    "name": "Matthew Golden",
    "short": "Golden",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 23,
    "ht": "5'11",
    "wt": 191,
@@ -446,16 +449,16 @@
    "col": "Texas",
    "st": [
     [
-     "1 122",
-     "Vastaanottojaardit"
+     "1,122",
+     "Receiving yards"
     ],
     [
      "69",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "8",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -468,7 +471,7 @@
    "name": "Savion Williams",
    "short": "Williams",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 25,
    "ht": "6'4",
    "wt": 222,
@@ -477,15 +480,15 @@
    "st": [
     [
      "192",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "18",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -498,7 +501,7 @@
    "name": "Karl Brooks",
    "short": "Brooks",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 26,
    "ht": "6'3",
    "wt": 296,
@@ -507,14 +510,14 @@
    "st": [
     [
      "28",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epätodennäköinen",
+   "inj": "Doubtful",
    "x": 36,
    "y": 40,
    "bk": "Warren Brinson"
@@ -534,7 +537,7 @@
    "st": [
     [
      "32",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 50,
@@ -547,7 +550,7 @@
    "name": "Devonte Wyatt",
    "short": "Wyatt",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 28,
    "ht": "6'3",
    "wt": 304,
@@ -556,11 +559,11 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -573,7 +576,7 @@
    "name": "Lukas Van Ness",
    "short": "Van Ness",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 25,
    "ht": "6'5",
    "wt": 272,
@@ -582,14 +585,14 @@
    "st": [
     [
      "50",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "6,0",
-     "Säkit"
+     "6.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Brenton Cox Jr."
@@ -600,7 +603,7 @@
    "name": "Zaire Franklin",
    "short": "Franklin",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 30,
    "ht": "6'0",
    "wt": 235,
@@ -609,7 +612,7 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 40,
@@ -622,7 +625,7 @@
    "name": "Isaiah McDuffie",
    "short": "McDuffie",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 27,
    "ht": "6'1",
    "wt": 227,
@@ -631,11 +634,11 @@
    "st": [
     [
      "76",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 60,
@@ -648,7 +651,7 @@
    "name": "Micah Parsons",
    "short": "Parsons",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 27,
    "ht": "6'3",
    "wt": 250,
@@ -656,11 +659,11 @@
    "col": "Penn State",
    "st": [
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 40,
    "bk": "Barryn Sorrell"
@@ -671,7 +674,7 @@
    "name": "Keisean Nixon",
    "short": "Nixon",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 29,
    "ht": "5'10",
    "wt": 200,
@@ -680,15 +683,15 @@
    "st": [
     [
      "76",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -710,15 +713,15 @@
    "st": [
     [
      "109",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -740,15 +743,15 @@
    "st": [
     [
      "62",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "8",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -761,7 +764,7 @@
    "name": "Brandon Cisse",
    "short": "Cisse",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 21,
    "ht": "6'0",
    "wt": 189,
@@ -770,18 +773,18 @@
    "st": [
     [
      "43",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Out",
    "x": 93,
    "y": 44,
    "bk": "Carrington Valentine"
@@ -809,7 +812,7 @@
    "name": "Daniel Whelan",
    "short": "Whelan",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 27,
    "ht": "6'5",
    "wt": 216,
@@ -826,7 +829,7 @@
    "name": "Trey Smack",
    "short": "Smack",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 23,
    "ht": "6'1",
    "wt": 188,
@@ -843,7 +846,7 @@
    "name": "Skyy Moore",
    "short": "Moore",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 26,
    "ht": "5'10",
    "wt": 195,
@@ -852,14 +855,14 @@
    "st": [
     [
      "52",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "8",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Matthew Golden"
@@ -873,7 +876,7 @@
     "name": "Tyrod Taylor",
     "short": "Taylor",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 37,
     "ht": "6'1",
     "wt": 217,
@@ -882,14 +885,14 @@
     "st": [
      [
       "3",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "-2",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 3 syöttöjaardia"
+    "desc": "QB · 3 pass yds"
    },
    {
     "u": "off",
@@ -897,7 +900,7 @@
     "name": "Chris Brooks",
     "short": "Brooks",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 26,
     "ht": "6'1",
     "wt": 219,
@@ -906,18 +909,18 @@
     "st": [
      [
       "91",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "12",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "86",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 91 juoksujaardia"
+    "desc": "RB · 91 rush yds"
    },
    {
     "u": "off",
@@ -934,14 +937,14 @@
     "st": [
      [
       "46",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "TE · 46 vastaanottojaardia"
+    "desc": "TE · 46 rec yds"
    },
    {
     "u": "off",
@@ -949,7 +952,7 @@
     "name": "John Williams",
     "short": "Williams",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 24,
     "ht": "6'5",
     "wt": 280,
@@ -964,14 +967,14 @@
     "name": "Aaron Banks",
     "short": "Banks",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 29,
     "ht": "6'5",
     "wt": 325,
     "exp": 6,
     "col": "Notre Dame",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "LG"
    },
    {
@@ -980,7 +983,7 @@
     "name": "Travis Glover",
     "short": "Glover",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 26,
     "ht": "6'6",
     "wt": 317,
@@ -995,7 +998,7 @@
     "name": "Bo Melton",
     "short": "Melton",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 27,
     "ht": "5'11",
     "wt": 189,
@@ -1004,18 +1007,18 @@
     "st": [
      [
       "69",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "8",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 69 vastaanottojaardia"
+    "desc": "WR · 69 rec yds"
    },
    {
     "u": "off",
@@ -1023,7 +1026,7 @@
     "name": "J. Michael Sturdivant",
     "short": "Sturdivant",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "6'3",
     "wt": 207,
@@ -1032,18 +1035,18 @@
     "st": [
      [
       "75",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "6",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 75 vastaanottojaardia"
+    "desc": "WR · 75 rec yds"
    }
   ],
   "def": [
@@ -1053,14 +1056,14 @@
     "name": "Warren Brinson",
     "short": "Brinson",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'5",
     "wt": 315,
     "exp": 2,
     "col": "Georgia",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "DE"
    },
    {
@@ -1077,11 +1080,11 @@
     "col": "Miami",
     "st": [
      [
-      "0,5",
-      "Säkit"
+      "0.5",
+      "Sacks"
      ]
     ],
-    "desc": "NT · 0,5 säkkiä"
+    "desc": "NT · 0.5 sacks"
    },
    {
     "u": "def",
@@ -1089,7 +1092,7 @@
     "name": "Anthony Campbell",
     "short": "Campbell",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 26,
     "ht": "6'6",
     "wt": 307,
@@ -1098,14 +1101,14 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 13 taklausta"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1113,7 +1116,7 @@
     "name": "Brenton Cox Jr.",
     "short": "Cox Jr.",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 26,
     "ht": "6'4",
     "wt": 250,
@@ -1122,14 +1125,14 @@
     "st": [
      [
       "32",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 32 taklausta"
+    "desc": "OLB · 32 tackles"
    },
    {
     "u": "def",
@@ -1137,7 +1140,7 @@
     "name": "Nick Niemann",
     "short": "Niemann",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 29,
     "ht": "6'3",
     "wt": 234,
@@ -1146,10 +1149,10 @@
     "st": [
      [
       "19",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 19 taklausta"
+    "desc": "ILB · 19 tackles"
    },
    {
     "u": "def",
@@ -1157,7 +1160,7 @@
     "name": "Ty'Ron Hopper",
     "short": "Hopper",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'2",
     "wt": 228,
@@ -1166,18 +1169,18 @@
     "st": [
      [
       "54",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ],
      [
       "3",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "ILB · 54 taklausta"
+    "desc": "ILB · 54 tackles"
    },
    {
     "u": "def",
@@ -1185,7 +1188,7 @@
     "name": "Barryn Sorrell",
     "short": "Sorrell",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'3",
     "wt": 256,
@@ -1194,14 +1197,14 @@
     "st": [
      [
       "40",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 40 taklausta"
+    "desc": "OLB · 40 tackles"
    },
    {
     "u": "def",
@@ -1209,7 +1212,7 @@
     "name": "Benjamin St-Juste",
     "short": "St-Juste",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 29,
     "ht": "6'3",
     "wt": 200,
@@ -1269,39 +1272,39 @@
  },
  "kpis": [
   [
-   "355,2",
-   "jaardia / ottelu"
+   "355.2",
+   "passing yards per game"
   ],
   [
-   "73,3",
-   "juoksujaardia / ottelu"
+   "73.3",
+   "rushing yards per game"
   ],
   [
    "34",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "26",
-   "riistoa (17 INT, 9 kaatunutta palloa)"
+   "takeaways (17 INT, 9 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+2",
-   "pisteero kaudella (309 tehty, 307 päästetty)"
+   "point differential (309 scored, 307 allowed)"
   ],
   [
    "3–3",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "4–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "75,9 %",
-   "kenttämaaleista onnistunut (22/29)"
+   "75.9%",
+   "field goals made (22 of 29)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

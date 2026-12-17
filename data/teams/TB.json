@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Todd Bowles",
   "season": 2026,
   "record": "5–8",
-  "ppg": "22,8",
-  "papg": "22,4",
+  "ppg": "22.8",
+  "papg": "22.4",
   "color": "#bd1c36",
   "color2": "#3e3a35"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "NO",
   "title": "New Orleans Saints (3–10)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@CIN",
    "pf": 27,
    "pa": 33,
-   "head": "Baker Mayfield syötti 216 jaardia",
+   "head": "Baker Mayfield throws for 216 yards",
    "recap": [
-    "Vierasottelu (Paycor Stadium): Tampa Bay Buccaneers 27–33 Cincinnati Bengals.",
-    "Baker Mayfield syötti: 23/28, 216 jaardia. Bucky Irving juoksi: 8 yritystä, 45 jaardia, 1 TD. Emeka Egbuka nappasi: 5 koppia, 63 jaardia.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Tampa Bay Buccaneers fell to the Cincinnati Bengals 33–27 at Paycor Stadium.",
+    "Buccaneers: Baker Mayfield 23/28, 216 yds; Bucky Irving 8 car, 45 yds, 1 TD; Emeka Egbuka 5 rec, 63 yds.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "CLE",
    "pf": 19,
    "pa": 23,
-   "head": "Baker Mayfield syötti 182 jaardia ja 1 TD:n",
+   "head": "Baker Mayfield throws for 182 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 19–23 Cleveland Browns.",
-    "Baker Mayfield syötti: 21/34, 182 jaardia, 1 TD, 1 sieppausta. Bucky Irving juoksi: 17 yritystä, 89 jaardia. Tez Johnson nappasi: 1 koppi, 49 jaardia.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Tampa Bay Buccaneers fell to the Cleveland Browns 23–19 at Raymond James Stadium.",
+    "Buccaneers: Baker Mayfield 21/34, 182 yds, 1 TD, 1 INT; Bucky Irving 17 car, 89 yds; Tez Johnson 1 rec, 49 yds.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "MIN",
    "pf": 16,
    "pa": 23,
-   "head": "Baker Mayfield syötti 217 jaardia ja 1 TD:n",
+   "head": "Baker Mayfield throws for 217 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 16–23 Minnesota Vikings.",
-    "Baker Mayfield syötti: 17/34, 217 jaardia, 1 TD, 1 sieppausta. Bucky Irving juoksi: 15 yritystä, 46 jaardia. Emeka Egbuka nappasi: 5 koppia, 62 jaardia.",
-    "Ottelun jälkeen tilanne 0–3."
+    "The Tampa Bay Buccaneers fell to the Minnesota Vikings 23–16 at Raymond James Stadium.",
+    "Buccaneers: Baker Mayfield 17/34, 217 yds, 1 TD, 1 INT; Bucky Irving 15 car, 46 yds; Emeka Egbuka 5 rec, 62 yds.",
+    "Record after the game: 0–3."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "GB",
    "pf": 14,
    "pa": 17,
-   "head": "Jalon Daniels syötti 148 jaardia ja 1 TD:n",
+   "head": "Jalon Daniels throws for 148 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 14–17 Green Bay Packers.",
-    "Jalon Daniels syötti: 19/27, 148 jaardia, 1 TD, 2 sieppausta. Bucky Irving juoksi: 16 yritystä, 61 jaardia. Cade Otton nappasi: 4 koppia, 37 jaardia.",
-    "Ottelun jälkeen tilanne 0–4."
+    "The Tampa Bay Buccaneers fell to the Green Bay Packers 17–14 at Raymond James Stadium.",
+    "Buccaneers: Jalon Daniels 19/27, 148 yds, 1 TD, 2 INT; Bucky Irving 16 car, 61 yds; Cade Otton 4 rec, 37 yds.",
+    "Record after the game: 0–4."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@DAL",
    "pf": 24,
    "pa": 16,
-   "head": "Jalon Daniels syötti 189 jaardia ja 1 TD:n",
+   "head": "Jalon Daniels throws for 189 yards, 1 TD",
    "recap": [
-    "Vierasottelu (AT&T Stadium): Tampa Bay Buccaneers 24–16 Dallas Cowboys.",
-    "Jalon Daniels syötti: 19/25, 189 jaardia, 1 TD. Bucky Irving juoksi: 21 yritystä, 165 jaardia, 1 TD. Tez Johnson nappasi: 1 koppi, 64 jaardia.",
-    "Ottelun jälkeen tilanne 1–4."
+    "The Tampa Bay Buccaneers beat the Dallas Cowboys 24–16 at AT&T Stadium.",
+    "Buccaneers: Jalon Daniels 19/25, 189 yds, 1 TD; Bucky Irving 21 car, 165 yds, 1 TD; Tez Johnson 1 rec, 64 yds.",
+    "Record after the game: 1–4."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "pf": 19,
    "pa": 26,
    "ot": true,
-   "head": "Jalon Daniels syötti 164 jaardia ja 1 TD:n",
+   "head": "Jalon Daniels throws for 164 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 19–26 Pittsburgh Steelers jatkoajalla.",
-    "Jalon Daniels syötti: 22/43, 164 jaardia, 1 TD, 2 sieppausta. Bucky Irving juoksi: 19 yritystä, 46 jaardia. Emeka Egbuka nappasi: 7 koppia, 48 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–5."
+    "The Tampa Bay Buccaneers fell to the Pittsburgh Steelers 26–19 in overtime at Raymond James Stadium.",
+    "Buccaneers: Jalon Daniels 22/43, 164 yds, 1 TD, 2 INT; Bucky Irving 19 car, 46 yds; Emeka Egbuka 7 rec, 48 yds, 1 TD.",
+    "Record after the game: 1–5."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "@CAR",
    "pf": 43,
    "pa": 13,
-   "head": "Bucky Irving juoksi 106 jaardia ja 2 TD:tä",
+   "head": "Bucky Irving runs for 106 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Bank of America Stadium): Tampa Bay Buccaneers 43–13 Carolina Panthers.",
-    "Baker Mayfield syötti: 7/11, 64 jaardia, 1 TD. Bucky Irving juoksi: 24 yritystä, 106 jaardia, 2 TD. Tez Johnson nappasi: 2 koppia, 33 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–5."
+    "The Tampa Bay Buccaneers beat the Carolina Panthers 43–13 at Bank of America Stadium.",
+    "Buccaneers: Baker Mayfield 7/11, 64 yds, 1 TD; Bucky Irving 24 car, 106 yds, 2 TD; Tez Johnson 2 rec, 33 yds, 1 TD.",
+    "Record after the game: 2–5."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "ATL",
    "pf": 16,
    "pa": 0,
-   "head": "Bucky Irving juoksi 170 jaardia ja 1 TD:n",
+   "head": "Bucky Irving runs for 170 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 16–0 Atlanta Falcons.",
-    "Baker Mayfield syötti: 0/3, 0 jaardia. Bucky Irving juoksi: 27 yritystä, 170 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–5."
+    "The Tampa Bay Buccaneers beat the Atlanta Falcons 16–0 at Raymond James Stadium.",
+    "Buccaneers: Baker Mayfield 0/3, 0 yds; Bucky Irving 27 car, 170 yds, 1 TD.",
+    "Record after the game: 3–5."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "@CHI",
    "pf": 24,
    "pa": 27,
-   "head": "Baker Mayfield syötti 243 jaardia",
+   "head": "Baker Mayfield throws for 243 yards",
    "recap": [
-    "Vierasottelu (Soldier Field): Tampa Bay Buccaneers 24–27 Chicago Bears.",
-    "Baker Mayfield syötti: 18/32, 243 jaardia, 2 sieppausta. Bucky Irving juoksi: 20 yritystä, 97 jaardia, 2 TD. Tez Johnson nappasi: 2 koppia, 76 jaardia.",
-    "Ottelun jälkeen tilanne 3–6."
+    "The Tampa Bay Buccaneers fell to the Chicago Bears 27–24 at Soldier Field.",
+    "Buccaneers: Baker Mayfield 18/32, 243 yds, 2 INT; Bucky Irving 20 car, 97 yds, 2 TD; Tez Johnson 2 rec, 76 yds.",
+    "Record after the game: 3–6."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "@DET",
    "pf": 21,
    "pa": 31,
-   "head": "Baker Mayfield syötti 187 jaardia ja 2 TD:tä",
+   "head": "Baker Mayfield throws for 187 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Ford Field): Tampa Bay Buccaneers 21–31 Detroit Lions.",
-    "Baker Mayfield syötti: 20/33, 187 jaardia, 2 TD. Bucky Irving juoksi: 18 yritystä, 68 jaardia, 1 TD. Ted Hurst III nappasi: 5 koppia, 56 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 3–7."
+    "The Tampa Bay Buccaneers fell to the Detroit Lions 31–21 at Ford Field.",
+    "Buccaneers: Baker Mayfield 20/33, 187 yds, 2 TD; Bucky Irving 18 car, 68 yds, 1 TD; Ted Hurst III 5 rec, 56 yds, 2 TD.",
+    "Record after the game: 3–7."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "CAR",
    "pf": 20,
    "pa": 38,
-   "head": "Baker Mayfield syötti 323 jaardia ja 1 TD:n",
+   "head": "Baker Mayfield throws for 323 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 20–38 Carolina Panthers.",
-    "Baker Mayfield syötti: 31/46, 323 jaardia, 1 TD, 2 sieppausta. Bucky Irving juoksi: 15 yritystä, 144 jaardia, 2 TD. Emeka Egbuka nappasi: 7 koppia, 74 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–8."
+    "The Tampa Bay Buccaneers fell to the Carolina Panthers 38–20 at Raymond James Stadium.",
+    "Buccaneers: Baker Mayfield 31/46, 323 yds, 1 TD, 2 INT; Bucky Irving 15 car, 144 yds, 2 TD; Emeka Egbuka 7 rec, 74 yds, 1 TD.",
+    "Record after the game: 3–8."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "LAC",
    "pf": 20,
    "pa": 12,
-   "head": "Baker Mayfield syötti 234 jaardia ja 1 TD:n",
+   "head": "Baker Mayfield throws for 234 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Raymond James Stadium): Tampa Bay Buccaneers 20–12 Los Angeles Chargers.",
-    "Baker Mayfield syötti: 19/27, 234 jaardia, 1 TD, 1 sieppausta. Bucky Irving juoksi: 30 yritystä, 85 jaardia. Cade Otton nappasi: 4 koppia, 58 jaardia.",
-    "Ottelun jälkeen tilanne 4–8."
+    "The Tampa Bay Buccaneers beat the Los Angeles Chargers 20–12 at Raymond James Stadium.",
+    "Buccaneers: Baker Mayfield 19/27, 234 yds, 1 TD, 1 INT; Bucky Irving 30 car, 85 yds; Cade Otton 4 rec, 58 yds.",
+    "Record after the game: 4–8."
    ]
   },
   {
@@ -179,46 +180,47 @@
    "opp": "@BAL",
    "pf": 33,
    "pa": 32,
-   "head": "Baker Mayfield syötti 306 jaardia ja 4 TD:tä",
+   "head": "Baker Mayfield throws for 306 yards, 4 TDs",
    "recap": [
-    "Vierasottelu (M&T Bank Stadium): Tampa Bay Buccaneers 33–32 Baltimore Ravens.",
-    "Baker Mayfield syötti: 35/47, 306 jaardia, 4 TD. Bucky Irving juoksi: 17 yritystä, 48 jaardia. Ted Hurst III nappasi: 6 koppia, 75 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 5–8."
+    "The Tampa Bay Buccaneers beat the Baltimore Ravens 33–32 at M&T Bank Stadium.",
+    "Buccaneers: Baker Mayfield 35/47, 306 yds, 4 TD; Bucky Irving 17 car, 48 yds; Ted Hurst III 6 rec, 75 yds, 2 TD.",
+    "Record after the game: 5–8."
    ]
   },
   {
    "wk": 15,
    "opp": "NO",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Kotona New Orleans Saints (3–10)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "head": "vs. New Orleans Saints (3–10)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "Tampa Bay Buccaneers (5–8) isännöi New Orleans Saints -joukkueen (3–10), Raymond James Stadium.",
-    "Tampa Bay Buccaneers: 11. sijalla, NFC. New Orleans Saints: 15. sijalla, NFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+    "The Tampa Bay Buccaneers (5–8) host the New Orleans Saints (3–10) at Raymond James Stadium.",
+    "Tampa Bay Buccaneers: 11th in the NFC. New Orleans Saints: 15th in the NFC."
    ]
   },
   {
    "wk": 16,
    "opp": "@ATL",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "LAR",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
    "future": true,
-   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 3 · Time TBD"
   },
   {
    "wk": 18,
    "opp": "@NO",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +230,7 @@
    "name": "Baker Mayfield",
    "short": "Mayfield",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 31,
    "ht": "6'1",
    "wt": 215,
@@ -236,20 +238,20 @@
    "col": "Oklahoma",
    "st": [
     [
-     "1 972",
-     "Syöttöjaardit"
+     "1,972",
+     "Passing yards"
     ],
     [
      "11",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "7",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "156",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +264,7 @@
    "name": "Bucky Irving",
    "short": "Irving",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 24,
    "ht": "5'10",
    "wt": 195,
@@ -270,23 +272,23 @@
    "col": "Oregon",
    "st": [
     [
-     "1 170",
-     "Juoksujaardit"
+     "1,170",
+     "Rushing yards"
     ],
     [
      "10",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "34",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "194",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Sean Tucker"
@@ -306,15 +308,15 @@
    "st": [
     [
      "402",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "42",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -327,7 +329,7 @@
    "name": "Tristan Wirfs",
    "short": "Wirfs",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 27,
    "ht": "6'5",
    "wt": 320,
@@ -344,7 +346,7 @@
    "name": "Ben Bredeson",
    "short": "Bredeson",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 28,
    "ht": "6'5",
    "wt": 315,
@@ -361,7 +363,7 @@
    "name": "Graham Barton",
    "short": "Barton",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 24,
    "ht": "6'5",
    "wt": 314,
@@ -378,7 +380,7 @@
    "name": "Cody Mauch",
    "short": "Mauch",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 27,
    "ht": "6'6",
    "wt": 303,
@@ -395,7 +397,7 @@
    "name": "Luke Goedeke",
    "short": "Goedeke",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 28,
    "ht": "6'5",
    "wt": 312,
@@ -412,7 +414,7 @@
    "name": "Emeka Egbuka",
    "short": "Egbuka",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 24,
    "ht": "6'1",
    "wt": 205,
@@ -421,15 +423,15 @@
    "st": [
     [
      "466",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "50",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -442,7 +444,7 @@
    "name": "Chris Godwin Jr.",
    "short": "Godwin Jr.",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 30,
    "ht": "6'1",
    "wt": 209,
@@ -451,11 +453,11 @@
    "st": [
     [
      "345",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "41",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 93,
@@ -468,7 +470,7 @@
    "name": "Ted Hurst III",
    "short": "Hurst III",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 22,
    "ht": "6'3",
    "wt": 185,
@@ -477,15 +479,15 @@
    "st": [
     [
      "382",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "27",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -498,7 +500,7 @@
    "name": "Calijah Kancey",
    "short": "Kancey",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'0",
    "wt": 280,
@@ -507,11 +509,11 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -533,11 +535,11 @@
    "st": [
     [
      "23",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -550,7 +552,7 @@
    "name": "A'Shawn Robinson",
    "short": "Robinson",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 31,
    "ht": "6'3",
    "wt": 320,
@@ -559,15 +561,15 @@
    "st": [
     [
      "29",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -580,7 +582,7 @@
    "name": "Rueben Bain Jr.",
    "short": "Bain Jr.",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 22,
    "ht": "6'3",
    "wt": 270,
@@ -589,11 +591,11 @@
    "st": [
     [
      "13",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -606,7 +608,7 @@
    "name": "Alex Anzalone",
    "short": "Anzalone",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 32,
    "ht": "6'3",
    "wt": 234,
@@ -615,18 +617,18 @@
    "st": [
     [
      "66",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "5",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 40,
    "y": 56,
    "bk": "Christian Rozeboom"
@@ -637,7 +639,7 @@
    "name": "Josiah Trotter",
    "short": "Trotter",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 21,
    "ht": "6'2",
    "wt": 237,
@@ -646,15 +648,15 @@
    "st": [
     [
      "116",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 60,
@@ -667,7 +669,7 @@
    "name": "Yaya Diaby",
    "short": "Diaby",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 27,
    "ht": "6'4",
    "wt": 270,
@@ -676,15 +678,15 @@
    "st": [
     [
      "26",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,5",
-     "Säkit"
+     "4.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 80,
@@ -697,7 +699,7 @@
    "name": "Zyon McCollum",
    "short": "McCollum",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 27,
    "ht": "6'2",
    "wt": 199,
@@ -706,11 +708,11 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "4",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -732,11 +734,11 @@
    "st": [
     [
      "83",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -758,10 +760,10 @@
    "st": [
     [
      "35",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Ifeatu Melifonwu"
@@ -772,7 +774,7 @@
    "name": "Jacob Parrish",
    "short": "Parrish",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 22,
    "ht": "5'10",
    "wt": 198,
@@ -781,11 +783,11 @@
    "st": [
     [
      "55",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -815,7 +817,7 @@
    "name": "Riley Dixon",
    "short": "Dixon",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 33,
    "ht": "6'4",
    "wt": 221,
@@ -832,7 +834,7 @@
    "name": "Chase McLaughlin",
    "short": "McLaughlin",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 30,
    "ht": "6'0",
    "wt": 190,
@@ -849,7 +851,7 @@
    "name": "Tez Johnson",
    "short": "Johnson",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "5'10",
    "wt": 165,
@@ -858,15 +860,15 @@
    "st": [
     [
      "308",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "11",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "16",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -882,7 +884,7 @@
     "name": "Jalon Daniels",
     "short": "Daniels",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 24,
     "ht": "6'1",
     "wt": 219,
@@ -891,22 +893,22 @@
     "st": [
      [
       "501",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "3",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "5",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "123",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 501 syöttöjaardia"
+    "desc": "QB · 501 pass yds"
    },
    {
     "u": "off",
@@ -914,7 +916,7 @@
     "name": "Sean Tucker",
     "short": "Tucker",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 25,
     "ht": "5'10",
     "wt": 205,
@@ -923,22 +925,22 @@
     "st": [
      [
       "104",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "2",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "1",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "9",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 104 juoksujaardia"
+    "desc": "RB · 104 rush yds"
    },
    {
     "u": "off",
@@ -955,14 +957,14 @@
     "st": [
      [
       "100",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "TE · 100 vastaanottojaardia"
+    "desc": "TE · 100 rec yds"
    },
    {
     "u": "off",
@@ -970,7 +972,7 @@
     "name": "Benjamin Chukwuma",
     "short": "Chukwuma",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 25,
     "ht": "6'6",
     "wt": 310,
@@ -985,7 +987,7 @@
     "name": "Billy Schrauth",
     "short": "Schrauth",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 23,
     "ht": "6'4",
     "wt": 310,
@@ -1000,7 +1002,7 @@
     "name": "Dan Feeney",
     "short": "Feeney",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 32,
     "ht": "6'4",
     "wt": 310,
@@ -1015,7 +1017,7 @@
     "name": "Jalen McMillan",
     "short": "McMillan",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "6'1",
     "wt": 192,
@@ -1024,18 +1026,18 @@
     "st": [
      [
       "22",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "3",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 22 vastaanottojaardia"
+    "desc": "WR · 22 rec yds"
    },
    {
     "u": "off",
@@ -1043,7 +1045,7 @@
     "name": "Kameron Johnson",
     "short": "Johnson",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "5'10",
     "wt": 170,
@@ -1052,14 +1054,14 @@
     "st": [
      [
       "3",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "1",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 3 vastaanottojaardia"
+    "desc": "WR · 3 rec yds"
    }
   ],
   "def": [
@@ -1069,7 +1071,7 @@
     "name": "Elijah Roberts",
     "short": "Roberts",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'4",
     "wt": 295,
@@ -1078,10 +1080,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DE · 15 taklausta"
+    "desc": "DE · 15 tackles"
    },
    {
     "u": "def",
@@ -1104,7 +1106,7 @@
     "name": "Al-Quadin Muhammad",
     "short": "Muhammad",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 31,
     "ht": "6'3",
     "wt": 250,
@@ -1113,18 +1115,18 @@
     "st": [
      [
       "11",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "OLB · 11 taklausta"
+    "desc": "OLB · 11 tackles"
    },
    {
     "u": "def",
@@ -1132,7 +1134,7 @@
     "name": "Christian Rozeboom",
     "short": "Rozeboom",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 29,
     "ht": "6'2",
     "wt": 230,
@@ -1141,10 +1143,10 @@
     "st": [
      [
       "20",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 20 taklausta"
+    "desc": "ILB · 20 tackles"
    },
    {
     "u": "def",
@@ -1152,7 +1154,7 @@
     "name": "SirVocea Dennis",
     "short": "Dennis",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 26,
     "ht": "6'0",
     "wt": 230,
@@ -1161,10 +1163,10 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 16 taklausta"
+    "desc": "ILB · 16 tackles"
    },
    {
     "u": "def",
@@ -1172,7 +1174,7 @@
     "name": "David Walker",
     "short": "Walker",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 26,
     "ht": "6'2",
     "wt": 260,
@@ -1181,14 +1183,14 @@
     "st": [
      [
       "32",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "5,0",
-      "Säkit"
+      "5.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 32 taklausta"
+    "desc": "OLB · 32 tackles"
    },
    {
     "u": "def",
@@ -1196,7 +1198,7 @@
     "name": "Kevin Knowles",
     "short": "Knowles",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 23,
     "ht": "5'11",
     "wt": 190,
@@ -1205,10 +1207,10 @@
     "st": [
      [
       "20",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 20 taklausta"
+    "desc": "CB · 20 tackles"
    },
    {
     "u": "def",
@@ -1225,10 +1227,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "SS · 13 taklausta"
+    "desc": "SS · 13 tackles"
    }
   ],
   "st": []
@@ -1281,43 +1283,43 @@
  },
  "kpis": [
   [
-   "338,5",
-   "jaardia / ottelu"
+   "338.5",
+   "passing yards per game"
   ],
   [
-   "148,2",
-   "juoksujaardia / ottelu"
+   "148.2",
+   "rushing yards per game"
   ],
   [
    "23",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "27",
-   "riistoa (19 INT, 8 kaatunutta palloa)"
+   "takeaways (19 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+5",
-   "pisteero kaudella (296 tehty, 291 päästetty)"
+   "point differential (296 scored, 291 allowed)"
   ],
   [
    "2–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "voittoa putkeen"
+   "straight wins"
   ],
   [
-   "92,3 %",
-   "kenttämaaleista onnistunut (24/26)"
+   "92.3%",
+   "field goals made (24 of 26)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

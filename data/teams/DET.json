@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Dan Campbell",
   "season": 2026,
   "record": "10–3",
-  "ppg": "28,8",
-  "papg": "22,7",
+  "ppg": "28.8",
+  "papg": "22.7",
   "color": "#0076b6",
   "color2": "#bbbbbb"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "MIN",
   "title": "Minnesota Vikings (10–3)",
-  "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
+  "short": "SUN 12/20",
+  "kick": "2026-12-21T01:20Z"
  },
  "games": [
   {
@@ -31,11 +32,11 @@
    "pf": 31,
    "pa": 30,
    "ot": true,
-   "head": "Jared Goff syötti 206 jaardia ja 2 TD:tä",
+   "head": "Jared Goff throws for 206 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Ford Field): Detroit Lions 31–30 New Orleans Saints jatkoajalla.",
-    "Jared Goff syötti: 26/39, 206 jaardia, 2 TD. Jahmyr Gibbs juoksi: 29 yritystä, 156 jaardia, 2 TD. Amon-Ra St. Brown nappasi: 10 koppia, 67 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Detroit Lions beat the New Orleans Saints 31–30 in overtime at Ford Field.",
+    "Lions: Jared Goff 26/39, 206 yds, 2 TD; Jahmyr Gibbs 29 car, 156 yds, 2 TD; Amon-Ra St. Brown 10 rec, 67 yds, 2 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -43,11 +44,11 @@
    "opp": "@BUF",
    "pf": 31,
    "pa": 41,
-   "head": "Jared Goff syötti 327 jaardia ja 4 TD:tä",
+   "head": "Jared Goff throws for 327 yards, 4 TDs",
    "recap": [
-    "Vierasottelu (Highmark Stadium): Detroit Lions 31–41 Buffalo Bills.",
-    "Jared Goff syötti: 26/38, 327 jaardia, 4 TD. Jahmyr Gibbs juoksi: 16 yritystä, 52 jaardia. Amon-Ra St. Brown nappasi: 9 koppia, 142 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Detroit Lions fell to the Buffalo Bills 41–31 at Highmark Stadium.",
+    "Lions: Jared Goff 26/38, 327 yds, 4 TD; Jahmyr Gibbs 16 car, 52 yds; Amon-Ra St. Brown 9 rec, 142 yds, 2 TD.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -55,11 +56,11 @@
    "opp": "NYJ",
    "pf": 31,
    "pa": 24,
-   "head": "Jared Goff syötti 269 jaardia ja 2 TD:tä",
+   "head": "Jared Goff throws for 269 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Ford Field): Detroit Lions 31–24 New York Jets.",
-    "Jared Goff syötti: 25/32, 269 jaardia, 2 TD. Jahmyr Gibbs juoksi: 20 yritystä, 99 jaardia, 2 TD. Isaac TeSlaa nappasi: 3 koppia, 66 jaardia.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Detroit Lions beat the New York Jets 31–24 at Ford Field.",
+    "Lions: Jared Goff 25/32, 269 yds, 2 TD; Jahmyr Gibbs 20 car, 99 yds, 2 TD; Isaac TeSlaa 3 rec, 66 yds.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -67,11 +68,11 @@
    "opp": "@CAR",
    "pf": 26,
    "pa": 32,
-   "head": "Jared Goff syötti 412 jaardia ja 1 TD:n",
+   "head": "Jared Goff throws for 412 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Bank of America Stadium): Detroit Lions 26–32 Carolina Panthers.",
-    "Jared Goff syötti: 32/52, 412 jaardia, 1 TD. Jahmyr Gibbs juoksi: 15 yritystä, 46 jaardia, 1 TD. Jameson Williams nappasi: 6 koppia, 102 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Detroit Lions fell to the Carolina Panthers 32–26 at Bank of America Stadium.",
+    "Lions: Jared Goff 32/52, 412 yds, 1 TD; Jahmyr Gibbs 15 car, 46 yds, 1 TD; Jameson Williams 6 rec, 102 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "opp": "@ARI",
    "pf": 45,
    "pa": 21,
-   "head": "Jared Goff syötti 271 jaardia ja 3 TD:tä",
+   "head": "Jared Goff throws for 271 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (State Farm Stadium): Detroit Lions 45–21 Arizona Cardinals.",
-    "Jared Goff syötti: 19/30, 271 jaardia, 3 TD. Jahmyr Gibbs juoksi: 25 yritystä, 151 jaardia, 2 TD. Sam LaPorta nappasi: 5 koppia, 88 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Detroit Lions beat the Arizona Cardinals 45–21 at State Farm Stadium.",
+    "Lions: Jared Goff 19/30, 271 yds, 3 TD; Jahmyr Gibbs 25 car, 151 yds, 2 TD; Sam LaPorta 5 rec, 88 yds, 1 TD.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -95,11 +96,11 @@
    "opp": "GB",
    "pf": 20,
    "pa": 17,
-   "head": "Jared Goff syötti 303 jaardia ja 2 TD:tä",
+   "head": "Jared Goff throws for 303 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Ford Field): Detroit Lions 20–17 Green Bay Packers.",
-    "Jared Goff syötti: 22/32, 303 jaardia, 2 TD. Jahmyr Gibbs juoksi: 29 yritystä, 116 jaardia. Amon-Ra St. Brown nappasi: 9 koppia, 153 jaardia.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Detroit Lions beat the Green Bay Packers 20–17 at Ford Field.",
+    "Lions: Jared Goff 22/32, 303 yds, 2 TD; Jahmyr Gibbs 29 car, 116 yds; Amon-Ra St. Brown 9 rec, 153 yds.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -107,11 +108,11 @@
    "opp": "MIN",
    "pf": 19,
    "pa": 15,
-   "head": "Jared Goff syötti 176 jaardia ja 1 TD:n",
+   "head": "Jared Goff throws for 176 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Ford Field): Detroit Lions 19–15 Minnesota Vikings.",
-    "Jared Goff syötti: 18/25, 176 jaardia, 1 TD, 1 sieppausta. Jahmyr Gibbs juoksi: 23 yritystä, 153 jaardia, 1 TD. Jameson Williams nappasi: 4 koppia, 70 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–2."
+    "The Detroit Lions beat the Minnesota Vikings 19–15 at Ford Field.",
+    "Lions: Jared Goff 18/25, 176 yds, 1 TD, 1 INT; Jahmyr Gibbs 23 car, 153 yds, 1 TD; Jameson Williams 4 rec, 70 yds, 1 TD.",
+    "Record after the game: 5–2."
    ]
   },
   {
@@ -119,11 +120,11 @@
    "opp": "@MIA",
    "pf": 19,
    "pa": 9,
-   "head": "Jared Goff syötti 170 jaardia",
+   "head": "Jared Goff throws for 170 yards",
    "recap": [
-    "Vierasottelu (Hard Rock Stadium): Detroit Lions 19–9 Miami Dolphins.",
-    "Jared Goff syötti: 17/25, 170 jaardia, 1 sieppausta. Jahmyr Gibbs juoksi: 20 yritystä, 74 jaardia, 1 TD. Amon-Ra St. Brown nappasi: 8 koppia, 86 jaardia.",
-    "Ottelun jälkeen tilanne 6–2."
+    "The Detroit Lions beat the Miami Dolphins 19–9 at Hard Rock Stadium.",
+    "Lions: Jared Goff 17/25, 170 yds, 1 INT; Jahmyr Gibbs 20 car, 74 yds, 1 TD; Amon-Ra St. Brown 8 rec, 86 yds.",
+    "Record after the game: 6–2."
    ]
   },
   {
@@ -131,11 +132,11 @@
    "opp": "NE",
    "pf": 35,
    "pa": 10,
-   "head": "Jared Goff syötti 303 jaardia ja 3 TD:tä",
+   "head": "Jared Goff throws for 303 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (FC Bayern Munich Stadium): Detroit Lions 35–10 New England Patriots.",
-    "Jared Goff syötti: 20/31, 303 jaardia, 3 TD, 2 sieppausta. Jahmyr Gibbs juoksi: 22 yritystä, 153 jaardia, 2 TD. Jahmyr Gibbs nappasi: 7 koppia, 99 jaardia.",
-    "Ottelun jälkeen tilanne 7–2."
+    "The Detroit Lions beat the New England Patriots 35–10 at FC Bayern Munich Stadium.",
+    "Lions: Jared Goff 20/31, 303 yds, 3 TD, 2 INT; Jahmyr Gibbs 22 car, 153 yds, 2 TD; Jahmyr Gibbs 7 rec, 99 yds.",
+    "Record after the game: 7–2."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "TB",
    "pf": 31,
    "pa": 21,
-   "head": "Jared Goff syötti 279 jaardia ja 2 TD:tä",
+   "head": "Jared Goff throws for 279 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Ford Field): Detroit Lions 31–21 Tampa Bay Buccaneers.",
-    "Jared Goff syötti: 20/28, 279 jaardia, 2 TD. Jahmyr Gibbs juoksi: 23 yritystä, 98 jaardia, 2 TD. Jameson Williams nappasi: 4 koppia, 93 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 8–2."
+    "The Detroit Lions beat the Tampa Bay Buccaneers 31–21 at Ford Field.",
+    "Lions: Jared Goff 20/28, 279 yds, 2 TD; Jahmyr Gibbs 23 car, 98 yds, 2 TD; Jameson Williams 4 rec, 93 yds, 1 TD.",
+    "Record after the game: 8–2."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "CHI",
    "pf": 35,
    "pa": 39,
-   "head": "Jared Goff syötti 313 jaardia ja 1 TD:n",
+   "head": "Jared Goff throws for 313 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Ford Field): Detroit Lions 35–39 Chicago Bears.",
-    "Jared Goff syötti: 25/36, 313 jaardia, 1 TD, 1 sieppausta. Jahmyr Gibbs juoksi: 21 yritystä, 205 jaardia, 3 TD. Amon-Ra St. Brown nappasi: 7 koppia, 146 jaardia.",
-    "Ottelun jälkeen tilanne 8–3."
+    "The Detroit Lions fell to the Chicago Bears 39–35 at Ford Field.",
+    "Lions: Jared Goff 25/36, 313 yds, 1 TD, 1 INT; Jahmyr Gibbs 21 car, 205 yds, 3 TD; Amon-Ra St. Brown 7 rec, 146 yds.",
+    "Record after the game: 8–3."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "@ATL",
    "pf": 20,
    "pa": 12,
-   "head": "Jared Goff syötti 258 jaardia ja 1 TD:n",
+   "head": "Jared Goff throws for 258 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Mercedes-Benz Stadium): Detroit Lions 20–12 Atlanta Falcons.",
-    "Jared Goff syötti: 19/29, 258 jaardia, 1 TD. Sione Vaki juoksi: 9 yritystä, 50 jaardia. Jahmyr Gibbs nappasi: 5 koppia, 91 jaardia.",
-    "Ottelun jälkeen tilanne 9–3."
+    "The Detroit Lions beat the Atlanta Falcons 20–12 at Mercedes-Benz Stadium.",
+    "Lions: Jared Goff 19/29, 258 yds, 1 TD; Sione Vaki 9 car, 50 yds; Jahmyr Gibbs 5 rec, 91 yds.",
+    "Record after the game: 9–3."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "TEN",
    "pf": 31,
    "pa": 24,
-   "head": "Jared Goff syötti 286 jaardia ja 2 TD:tä",
+   "head": "Jared Goff throws for 286 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Ford Field): Detroit Lions 31–24 Tennessee Titans.",
-    "Jared Goff syötti: 24/33, 286 jaardia, 2 TD. Isiah Pacheco juoksi: 15 yritystä, 57 jaardia. Jameson Williams nappasi: 6 koppia, 132 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 10–3."
+    "The Detroit Lions beat the Tennessee Titans 31–24 at Ford Field.",
+    "Lions: Jared Goff 24/33, 286 yds, 2 TD; Isiah Pacheco 15 car, 57 yds; Jameson Williams 6 rec, 132 yds, 1 TD.",
+    "Record after the game: 10–3."
    ]
   },
   {
    "wk": 15,
    "opp": "@MIN",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-21T01:20Z",
    "upcoming": true,
-   "head": "Vieraissa Minnesota Vikings (10–3)",
-   "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
+   "head": "at Minnesota Vikings (10–3)",
+   "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
    "preview": [
-    "Detroit Lions (10–3) kohtaa vieraissa Minnesota Vikings -joukkueen (10–3), U.S. Bank Stadium.",
-    "Detroit Lions: 5. sijalla, NFC. Minnesota Vikings: 5. sijalla, NFC.",
-    "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC."
+    "The Detroit Lions (10–3) visit the Minnesota Vikings (10–3) at U.S. Bank Stadium.",
+    "Detroit Lions: 5th in the NFC. Minnesota Vikings: 5th in the NFC."
    ]
   },
   {
    "wk": 16,
    "opp": "NYG",
-   "label": "MA 28.12.",
+   "label": "MON 12/28",
+   "kick": "2026-12-29T01:15Z",
    "future": true,
-   "when": "Ma 28.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN"
+   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN"
   },
   {
    "wk": 17,
    "opp": "@CHI",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T21:25Z",
    "future": true,
-   "when": "Su 3.1. · 16.25 ET = 23.25 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 4:25 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "@GB",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Jared Goff",
    "short": "Goff",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 32,
    "ht": "6'4",
    "wt": 217,
@@ -236,20 +239,20 @@
    "col": "California",
    "st": [
     [
-     "3 573",
-     "Syöttöjaardit"
+     "3,573",
+     "Passing yards"
     ],
     [
      "24",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "5",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "59",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Jahmyr Gibbs",
    "short": "Gibbs",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 24,
    "ht": "5'9",
    "wt": 202,
@@ -270,23 +273,23 @@
    "col": "Alabama",
    "st": [
     [
-     "1 337",
-     "Juoksujaardit"
+     "1,337",
+     "Rushing yards"
     ],
     [
      "17",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "55",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "542",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Sione Vaki"
@@ -306,15 +309,15 @@
    "st": [
     [
      "572",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "49",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -327,7 +330,7 @@
    "name": "Larry Borom",
    "short": "Borom",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 27,
    "ht": "6'5",
    "wt": 325,
@@ -344,7 +347,7 @@
    "name": "Christian Mahogany",
    "short": "Mahogany",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 26,
    "ht": "6'3",
    "wt": 330,
@@ -361,7 +364,7 @@
    "name": "Juice Scruggs",
    "short": "Scruggs",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 26,
    "ht": "6'3",
    "wt": 320,
@@ -378,7 +381,7 @@
    "name": "Tate Ratledge",
    "short": "Ratledge",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 25,
    "ht": "6'6",
    "wt": 322,
@@ -395,7 +398,7 @@
    "name": "Chris Hubbard",
    "short": "Hubbard",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 35,
    "ht": "6'4",
    "wt": 285,
@@ -412,7 +415,7 @@
    "name": "Amon-Ra St. Brown",
    "short": "St. Brown",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 27,
    "ht": "6'0",
    "wt": 202,
@@ -420,16 +423,16 @@
    "col": "USC",
    "st": [
     [
-     "1 091",
-     "Vastaanottojaardit"
+     "1,091",
+     "Receiving yards"
     ],
     [
      "93",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "9",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -442,7 +445,7 @@
    "name": "Jameson Williams",
    "short": "Williams",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 25,
    "ht": "6'1",
    "wt": 184,
@@ -451,15 +454,15 @@
    "st": [
     [
      "839",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "49",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "7",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -472,7 +475,7 @@
    "name": "Isaac TeSlaa",
    "short": "TeSlaa",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 24,
    "ht": "6'4",
    "wt": 214,
@@ -481,15 +484,15 @@
    "st": [
     [
      "265",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "15",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -502,7 +505,7 @@
    "name": "Derrick Moore",
    "short": "Moore",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 24,
    "ht": "6'3",
    "wt": 260,
@@ -511,11 +514,11 @@
    "st": [
     [
      "17",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "7,5",
-     "Säkit"
+     "7.5",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -528,7 +531,7 @@
    "name": "Alim McNeill",
    "short": "McNeill",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 26,
    "ht": "6'2",
    "wt": 310,
@@ -537,11 +540,11 @@
    "st": [
     [
      "23",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "7,5",
-     "Säkit"
+     "7.5",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -554,7 +557,7 @@
    "name": "Tyleik Williams",
    "short": "Williams",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 23,
    "ht": "6'3",
    "wt": 325,
@@ -563,7 +566,7 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 58,
@@ -576,7 +579,7 @@
    "name": "DJ Wonnum",
    "short": "Wonnum",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'5",
    "wt": 262,
@@ -585,11 +588,11 @@
    "st": [
     [
      "29",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "9,0",
-     "Säkit"
+     "9.0",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -602,7 +605,7 @@
    "name": "Derrick Barnes",
    "short": "Barnes",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 27,
    "ht": "6'0",
    "wt": 240,
@@ -611,15 +614,15 @@
    "st": [
     [
      "59",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 30,
@@ -632,7 +635,7 @@
    "name": "Devin White",
    "short": "White",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 28,
    "ht": "6'0",
    "wt": 237,
@@ -641,15 +644,15 @@
    "st": [
     [
      "25",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 50,
@@ -662,7 +665,7 @@
    "name": "Trevor Nowaske",
    "short": "Nowaske",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'3",
    "wt": 237,
@@ -671,11 +674,11 @@
    "st": [
     [
      "40",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 70,
@@ -688,7 +691,7 @@
    "name": "Roger McCreary",
    "short": "McCreary",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "5'11",
    "wt": 190,
@@ -697,15 +700,15 @@
    "st": [
     [
      "62",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -727,18 +730,18 @@
    "st": [
     [
      "68",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Pelikielto",
+   "inj": "Suspended",
    "x": 64,
    "y": 76,
    "bk": "Brian Branch"
@@ -758,15 +761,15 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -779,7 +782,7 @@
    "name": "Rock Ya-Sin",
    "short": "Ya-Sin",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 30,
    "ht": "5'11",
    "wt": 195,
@@ -788,7 +791,7 @@
    "st": [
     [
      "39",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 93,
@@ -818,7 +821,7 @@
    "name": "Jack Fox",
    "short": "Fox",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 30,
    "ht": "6'2",
    "wt": 218,
@@ -835,7 +838,7 @@
    "name": "Jake Bates",
    "short": "Bates",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 27,
    "ht": "5'10",
    "wt": 205,
@@ -852,7 +855,7 @@
    "name": "DeAndre Carter",
    "short": "Carter",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 33,
    "ht": "5'8",
    "wt": 188,
@@ -861,11 +864,11 @@
    "st": [
     [
      "5",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "1",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -881,7 +884,7 @@
     "name": "Joshua Dobbs",
     "short": "Dobbs",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 31,
     "ht": "6'3",
     "wt": 216,
@@ -890,14 +893,14 @@
     "st": [
      [
       "7",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "-2",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 7 syöttöjaardia"
+    "desc": "QB · 7 pass yds"
    },
    {
     "u": "off",
@@ -905,7 +908,7 @@
     "name": "Sione Vaki",
     "short": "Vaki",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 25,
     "ht": "5'11",
     "wt": 216,
@@ -914,19 +917,19 @@
     "st": [
      [
       "267",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "14",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "96",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "RB · 267 juoksujaardia"
+    "inj": "Questionable",
+    "desc": "RB · 267 rush yds"
    },
    {
     "u": "off",
@@ -943,14 +946,14 @@
     "st": [
      [
       "86",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "10",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "TE · 86 vastaanottojaardia"
+    "desc": "TE · 86 rec yds"
    },
    {
     "u": "off",
@@ -958,7 +961,7 @@
     "name": "Kelvin Beachum",
     "short": "Beachum",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 37,
     "ht": "6'3",
     "wt": 308,
@@ -973,7 +976,7 @@
     "name": "Miles Frazier",
     "short": "Frazier",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 25,
     "ht": "6'6",
     "wt": 325,
@@ -988,14 +991,14 @@
     "name": "Seth McLaughlin",
     "short": "McLaughlin",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 25,
     "ht": "6'4",
     "wt": 304,
     "exp": 1,
     "col": "Ohio State",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "C"
    },
    {
@@ -1004,14 +1007,14 @@
     "name": "Blake Miller",
     "short": "Miller",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 22,
     "ht": "6'6",
     "wt": 320,
     "exp": 0,
     "col": "Clemson",
     "st": [],
-    "inj": "Pois",
+    "inj": "Out",
     "desc": "RT"
    },
    {
@@ -1020,7 +1023,7 @@
     "name": "Tay Martin",
     "short": "Martin",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 29,
     "ht": "6'3",
     "wt": 186,
@@ -1029,14 +1032,14 @@
     "st": [
      [
       "21",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 21 vastaanottojaardia"
+    "desc": "WR · 21 rec yds"
    }
   ],
   "def": [
@@ -1046,7 +1049,7 @@
     "name": "Ahmed Hassanein",
     "short": "Hassanein",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'2",
     "wt": 275,
@@ -1061,7 +1064,7 @@
     "name": "Mekhi Wingo",
     "short": "Wingo",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 23,
     "ht": "6'0",
     "wt": 282,
@@ -1076,7 +1079,7 @@
     "name": "Levi Onwuzurike",
     "short": "Onwuzurike",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 28,
     "ht": "6'3",
     "wt": 304,
@@ -1091,7 +1094,7 @@
     "name": "Tyler Lacy",
     "short": "Lacy",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 27,
     "ht": "6'4",
     "wt": 300,
@@ -1100,11 +1103,11 @@
     "st": [
      [
       "17",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "DE · 17 taklausta"
+    "inj": "Questionable",
+    "desc": "DE · 17 tackles"
    },
    {
     "u": "def",
@@ -1112,7 +1115,7 @@
     "name": "Amen Ogbongbemiga",
     "short": "Ogbongbemiga",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 28,
     "ht": "6'0",
     "wt": 231,
@@ -1127,7 +1130,7 @@
     "name": "Bobby Wagner",
     "short": "Wagner",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 36,
     "ht": "6'0",
     "wt": 241,
@@ -1142,7 +1145,7 @@
     "name": "K.J. Britt",
     "short": "Britt",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 27,
     "ht": "6'0",
     "wt": 240,
@@ -1151,10 +1154,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 15 taklausta"
+    "desc": "OLB · 15 tackles"
    },
    {
     "u": "def",
@@ -1162,7 +1165,7 @@
     "name": "D.J. Reed",
     "short": "Reed",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 30,
     "ht": "5'9",
     "wt": 190,
@@ -1171,14 +1174,14 @@
     "st": [
      [
       "50",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "CB · 50 taklausta"
+    "desc": "CB · 50 tackles"
    }
   ],
   "st": []
@@ -1231,43 +1234,43 @@
  },
  "kpis": [
   [
-   "412,3",
-   "jaardia / ottelu"
+   "412.3",
+   "passing yards per game"
   ],
   [
-   "135,3",
-   "juoksujaardia / ottelu"
+   "135.3",
+   "rushing yards per game"
   ],
   [
    "45",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "12",
-   "riistoa (9 INT, 3 kaatunutta palloa)"
+   "takeaways (9 INT, 3 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+79",
-   "pisteero kaudella (374 tehty, 295 päästetty)"
+   "point differential (374 scored, 295 allowed)"
   ],
   [
    "7–1",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–2",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "voittoa putkeen"
+   "straight wins"
   ],
   [
-   "88,0 %",
-   "kenttämaaleista onnistunut (22/25)"
+   "88.0%",
+   "field goals made (22 of 25)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

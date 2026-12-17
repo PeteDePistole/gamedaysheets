@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "John Harbaugh",
   "season": 2026,
   "record": "7–5–1",
-  "ppg": "22,5",
-  "papg": "24,2",
+  "ppg": "22.5",
+  "papg": "24.2",
   "color": "#003c7f",
   "color2": "#c9243f"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "CLE",
   "title": "Cleveland Browns (8–5)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "DAL",
    "pf": 28,
    "pa": 20,
-   "head": "Jaxson Dart syötti 230 jaardia ja 3 TD:tä",
+   "head": "Jaxson Dart throws for 230 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Giants 28–20 Dallas Cowboys.",
-    "Jaxson Dart syötti: 23/29, 230 jaardia, 3 TD. Cam Skattebo juoksi: 18 yritystä, 81 jaardia, 1 TD. Isaiah Likely nappasi: 8 koppia, 78 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The New York Giants beat the Dallas Cowboys 28–20 at MetLife Stadium.",
+    "Giants: Jaxson Dart 23/29, 230 yds, 3 TD; Cam Skattebo 18 car, 81 yds, 1 TD; Isaiah Likely 8 rec, 78 yds, 2 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@LAR",
    "pf": 6,
    "pa": 28,
-   "head": "Jameis Winston syötti 111 jaardia",
+   "head": "Jameis Winston throws for 111 yards",
    "recap": [
-    "Vierasottelu (SoFi Stadium): New York Giants 6–28 Los Angeles Rams.",
-    "Jameis Winston syötti: 11/27, 111 jaardia, 1 sieppausta. Cam Skattebo juoksi: 12 yritystä, 36 jaardia. Darnell Mooney nappasi: 2 koppia, 48 jaardia.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The New York Giants fell to the Los Angeles Rams 28–6 at SoFi Stadium.",
+    "Giants: Jameis Winston 11/27, 111 yds, 1 INT; Cam Skattebo 12 car, 36 yds; Darnell Mooney 2 rec, 48 yds.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "TEN",
    "pf": 12,
    "pa": 7,
-   "head": "Jameis Winston syötti 118 jaardia",
+   "head": "Jameis Winston throws for 118 yards",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Giants 12–7 Tennessee Titans.",
-    "Jameis Winston syötti: 14/22, 118 jaardia. Cam Skattebo juoksi: 20 yritystä, 60 jaardia. Cam Skattebo nappasi: 3 koppia, 40 jaardia.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The New York Giants beat the Tennessee Titans 12–7 at MetLife Stadium.",
+    "Giants: Jameis Winston 14/22, 118 yds; Cam Skattebo 20 car, 60 yds; Cam Skattebo 3 rec, 40 yds.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "ARI",
    "pf": 36,
    "pa": 24,
-   "head": "Jameis Winston syötti 250 jaardia ja 3 TD:tä",
+   "head": "Jameis Winston throws for 250 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Giants 36–24 Arizona Cardinals.",
-    "Jameis Winston syötti: 18/29, 250 jaardia, 3 TD, 2 sieppausta. Cam Skattebo juoksi: 18 yritystä, 58 jaardia. Malik Nabers nappasi: 6 koppia, 112 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–1."
+    "The New York Giants beat the Arizona Cardinals 36–24 at MetLife Stadium.",
+    "Giants: Jameis Winston 18/29, 250 yds, 3 TD, 2 INT; Cam Skattebo 18 car, 58 yds; Malik Nabers 6 rec, 112 yds, 1 TD.",
+    "Record after the game: 3–1."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "pf": 27,
    "pa": 27,
    "ot": true,
-   "head": "Jameis Winston syötti 326 jaardia ja 3 TD:tä",
+   "head": "Jameis Winston throws for 326 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Northwest Stadium): New York Giants 27–27 Washington Commanders jatkoajalla.",
-    "Jameis Winston syötti: 33/54, 326 jaardia, 3 TD. Cam Skattebo juoksi: 13 yritystä, 59 jaardia. Malik Nabers nappasi: 11 koppia, 121 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–1–1."
+    "The New York Giants tied the Washington Commanders 27–27 in overtime at Northwest Stadium.",
+    "Giants: Jameis Winston 33/54, 326 yds, 3 TD; Cam Skattebo 13 car, 59 yds; Malik Nabers 11 rec, 121 yds, 1 TD.",
+    "Record after the game: 3–1–1."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "NO",
    "pf": 27,
    "pa": 34,
-   "head": "J.J. McCarthy syötti 243 jaardia ja 1 TD:n",
+   "head": "J.J. McCarthy throws for 243 yards, 1 TD",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Giants 27–34 New Orleans Saints.",
-    "J.J. McCarthy syötti: 11/21, 243 jaardia, 1 TD, 1 sieppausta. J.J. McCarthy juoksi: 2 yritystä, 26 jaardia. Malik Nabers nappasi: 12 koppia, 165 jaardia.",
-    "Ottelun jälkeen tilanne 3–2–1."
+    "The New York Giants fell to the New Orleans Saints 34–27 at MetLife Stadium.",
+    "Giants: J.J. McCarthy 11/21, 243 yds, 1 TD, 1 INT; J.J. McCarthy 2 car, 26 yds; Malik Nabers 12 rec, 165 yds.",
+    "Record after the game: 3–2–1."
    ]
   },
   {
@@ -104,11 +105,11 @@
    "pf": 27,
    "pa": 21,
    "ot": true,
-   "head": "J.J. McCarthy syötti 252 jaardia",
+   "head": "J.J. McCarthy throws for 252 yards",
    "recap": [
-    "Vierasottelu (Reliant Stadium): New York Giants 27–21 Houston Texans jatkoajalla.",
-    "J.J. McCarthy syötti: 20/28, 252 jaardia. Cam Skattebo juoksi: 17 yritystä, 124 jaardia, 1 TD. Malik Nabers nappasi: 7 koppia, 111 jaardia.",
-    "Ottelun jälkeen tilanne 4–2–1."
+    "The New York Giants beat the Houston Texans 27–21 in overtime at Reliant Stadium.",
+    "Giants: J.J. McCarthy 20/28, 252 yds; Cam Skattebo 17 car, 124 yds, 1 TD; Malik Nabers 7 rec, 111 yds.",
+    "Record after the game: 4–2–1."
    ]
   },
   {
@@ -120,11 +121,11 @@
    "opp": "@PHI",
    "pf": 19,
    "pa": 11,
-   "head": "J.J. McCarthy syötti 127 jaardia",
+   "head": "J.J. McCarthy throws for 127 yards",
    "recap": [
-    "Vierasottelu (Lincoln Financial Field): New York Giants 19–11 Philadelphia Eagles.",
-    "J.J. McCarthy syötti: 12/19, 127 jaardia. Devin Singletary juoksi: 21 yritystä, 31 jaardia. Darnell Mooney nappasi: 3 koppia, 54 jaardia.",
-    "Ottelun jälkeen tilanne 5–2–1."
+    "The New York Giants beat the Philadelphia Eagles 19–11 at Lincoln Financial Field.",
+    "Giants: J.J. McCarthy 12/19, 127 yds; Devin Singletary 21 car, 31 yds; Darnell Mooney 3 rec, 54 yds.",
+    "Record after the game: 5–2–1."
    ]
   },
   {
@@ -132,11 +133,11 @@
    "opp": "WAS",
    "pf": 21,
    "pa": 24,
-   "head": "J.J. McCarthy syötti 293 jaardia ja 1 TD:n",
+   "head": "J.J. McCarthy throws for 293 yards, 1 TD",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Giants 21–24 Washington Commanders.",
-    "J.J. McCarthy syötti: 23/36, 293 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 18 yritystä, 78 jaardia, 2 TD. Isaiah Likely nappasi: 9 koppia, 127 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–3–1."
+    "The New York Giants fell to the Washington Commanders 24–21 at MetLife Stadium.",
+    "Giants: J.J. McCarthy 23/36, 293 yds, 1 TD, 1 INT; Cam Skattebo 18 car, 78 yds, 2 TD; Isaiah Likely 9 rec, 127 yds, 1 TD.",
+    "Record after the game: 5–3–1."
    ]
   },
   {
@@ -144,11 +145,11 @@
    "opp": "JAX",
    "pf": 23,
    "pa": 18,
-   "head": "J.J. McCarthy syötti 173 jaardia ja 1 TD:n",
+   "head": "J.J. McCarthy throws for 173 yards, 1 TD",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Giants 23–18 Jacksonville Jaguars.",
-    "J.J. McCarthy syötti: 18/38, 173 jaardia, 1 TD. Cam Skattebo juoksi: 14 yritystä, 34 jaardia. Malik Nabers nappasi: 7 koppia, 55 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–3–1."
+    "The New York Giants beat the Jacksonville Jaguars 23–18 at MetLife Stadium.",
+    "Giants: J.J. McCarthy 18/38, 173 yds, 1 TD; Cam Skattebo 14 car, 34 yds; Malik Nabers 7 rec, 55 yds, 1 TD.",
+    "Record after the game: 6–3–1."
    ]
   },
   {
@@ -156,11 +157,11 @@
    "opp": "@IND",
    "pf": 34,
    "pa": 30,
-   "head": "J.J. McCarthy syötti 268 jaardia ja 1 TD:n",
+   "head": "J.J. McCarthy throws for 268 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lucas Oil Stadium): New York Giants 34–30 Indianapolis Colts.",
-    "J.J. McCarthy syötti: 13/22, 268 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 13 yritystä, 53 jaardia. Malachi Fields nappasi: 4 koppia, 140 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 7–3–1."
+    "The New York Giants beat the Indianapolis Colts 34–30 at Lucas Oil Stadium.",
+    "Giants: J.J. McCarthy 13/22, 268 yds, 1 TD, 1 INT; Cam Skattebo 13 car, 53 yds; Malachi Fields 4 rec, 140 yds, 1 TD.",
+    "Record after the game: 7–3–1."
    ]
   },
   {
@@ -168,11 +169,11 @@
    "opp": "SF",
    "pf": 23,
    "pa": 33,
-   "head": "J.J. McCarthy syötti 238 jaardia ja 2 TD:tä",
+   "head": "J.J. McCarthy throws for 238 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (MetLife Stadium): New York Giants 23–33 San Francisco 49ers.",
-    "J.J. McCarthy syötti: 19/34, 238 jaardia, 2 TD, 2 sieppausta. Devin Singletary juoksi: 8 yritystä, 21 jaardia. Darnell Mooney nappasi: 3 koppia, 106 jaardia.",
-    "Ottelun jälkeen tilanne 7–4–1."
+    "The New York Giants fell to the San Francisco 49ers 33–23 at MetLife Stadium.",
+    "Giants: J.J. McCarthy 19/34, 238 yds, 2 TD, 2 INT; Devin Singletary 8 car, 21 yds; Darnell Mooney 3 rec, 106 yds.",
+    "Record after the game: 7–4–1."
    ]
   },
   {
@@ -180,46 +181,48 @@
    "opp": "@SEA",
    "pf": 10,
    "pa": 38,
-   "head": "J.J. McCarthy syötti 166 jaardia ja 1 TD:n",
+   "head": "J.J. McCarthy throws for 166 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lumen Field): New York Giants 10–38 Seattle Seahawks.",
-    "J.J. McCarthy syötti: 17/30, 166 jaardia, 1 TD, 1 sieppausta. Cam Skattebo juoksi: 11 yritystä, 45 jaardia. Isaiah Likely nappasi: 7 koppia, 66 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 7–5–1."
+    "The New York Giants fell to the Seattle Seahawks 38–10 at Lumen Field.",
+    "Giants: J.J. McCarthy 17/30, 166 yds, 1 TD, 1 INT; Cam Skattebo 11 car, 45 yds; Isaiah Likely 7 rec, 66 yds, 1 TD.",
+    "Record after the game: 7–5–1."
    ]
   },
   {
    "wk": 15,
    "opp": "CLE",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Kotona Cleveland Browns (8–5)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "vs. Cleveland Browns (8–5)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "New York Giants (7–5–1) isännöi Cleveland Browns -joukkueen (8–5), MetLife Stadium.",
-    "New York Giants: 1. sijalla, NFC East. Cleveland Browns: 6. sijalla, AFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The New York Giants (7–5–1) host the Cleveland Browns (8–5) at MetLife Stadium.",
+    "New York Giants: 1st in NFC East. Cleveland Browns: 6th in the AFC."
    ]
   },
   {
    "wk": 16,
    "opp": "@DET",
-   "label": "MA 28.12.",
+   "label": "MON 12/28",
+   "kick": "2026-12-29T01:15Z",
    "future": true,
-   "when": "Ma 28.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN"
+   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN"
   },
   {
    "wk": 17,
    "opp": "@DAL",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "PHI",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -229,7 +232,7 @@
    "name": "J.J. McCarthy",
    "short": "McCarthy",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 23,
    "ht": "6'3",
    "wt": 219,
@@ -237,20 +240,20 @@
    "col": "Michigan",
    "st": [
     [
-     "1 760",
-     "Syöttöjaardit"
+     "1,760",
+     "Passing yards"
     ],
     [
      "7",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "6",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "157",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -263,7 +266,7 @@
    "name": "Cam Skattebo",
    "short": "Skattebo",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 24,
    "ht": "5'11",
    "wt": 215,
@@ -272,19 +275,19 @@
    "st": [
     [
      "628",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "4",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "151",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -306,15 +309,15 @@
    "st": [
     [
      "763",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "71",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "9",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -327,7 +330,7 @@
    "name": "Andrew Thomas",
    "short": "Thomas",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 27,
    "ht": "6'5",
    "wt": 315,
@@ -344,7 +347,7 @@
    "name": "Jon Runyan",
    "short": "Runyan",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 29,
    "ht": "6'4",
    "wt": 307,
@@ -361,7 +364,7 @@
    "name": "John Michael Schmitz Jr.",
    "short": "Schmitz Jr.",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 27,
    "ht": "6'4",
    "wt": 320,
@@ -378,14 +381,14 @@
    "name": "Francis Mauigoa",
    "short": "Mauigoa",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 21,
    "ht": "6'6",
    "wt": 335,
    "exp": 0,
    "col": "Miami",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Josh Sills"
@@ -396,7 +399,7 @@
    "name": "Jermaine Eluemunor",
    "short": "Eluemunor",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 32,
    "ht": "6'4",
    "wt": 338,
@@ -413,7 +416,7 @@
    "name": "Malik Nabers",
    "short": "Nabers",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 23,
    "ht": "6'0",
    "wt": 200,
@@ -422,15 +425,15 @@
    "st": [
     [
      "917",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "78",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -443,7 +446,7 @@
    "name": "Malachi Fields",
    "short": "Fields",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 23,
    "ht": "6'4",
    "wt": 222,
@@ -452,15 +455,15 @@
    "st": [
     [
      "539",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "30",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -473,7 +476,7 @@
    "name": "Darnell Mooney",
    "short": "Mooney",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 29,
    "ht": "5'11",
    "wt": 177,
@@ -482,14 +485,14 @@
    "st": [
     [
      "279",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "18",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -500,7 +503,7 @@
    "name": "Shelby Harris",
    "short": "Harris",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 35,
    "ht": "6'2",
    "wt": 288,
@@ -509,11 +512,11 @@
    "st": [
     [
      "28",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -535,11 +538,11 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -552,7 +555,7 @@
    "name": "Bobby Jamison-Travis",
    "short": "Jamison-Travis",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'3",
    "wt": 328,
@@ -561,7 +564,7 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 64,
@@ -574,7 +577,7 @@
    "name": "Kayvon Thibodeaux",
    "short": "Thibodeaux",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 26,
    "ht": "6'5",
    "wt": 258,
@@ -583,11 +586,11 @@
    "st": [
     [
      "41",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -600,7 +603,7 @@
    "name": "Arvell Reese",
    "short": "Reese",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 21,
    "ht": "6'4",
    "wt": 243,
@@ -609,15 +612,15 @@
    "st": [
     [
      "113",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,5",
-     "Säkit"
+     "4.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -630,7 +633,7 @@
    "name": "Micah McFadden",
    "short": "McFadden",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 26,
    "ht": "6'2",
    "wt": 232,
@@ -639,11 +642,11 @@
    "st": [
     [
      "68",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 60,
@@ -656,7 +659,7 @@
    "name": "Abdul Carter",
    "short": "Carter",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 23,
    "ht": "6'3",
    "wt": 252,
@@ -665,11 +668,11 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -682,7 +685,7 @@
    "name": "Deonte Banks",
    "short": "Banks",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 25,
    "ht": "6'2",
    "wt": 200,
@@ -691,11 +694,11 @@
    "st": [
     [
      "44",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -717,11 +720,11 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -743,14 +746,14 @@
    "st": [
     [
      "63",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "5",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Tyler Nubin"
@@ -761,7 +764,7 @@
    "name": "Paulson Adebo",
    "short": "Adebo",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 27,
    "ht": "6'1",
    "wt": 192,
@@ -770,11 +773,11 @@
    "st": [
     [
      "24",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -804,7 +807,7 @@
    "name": "Jordan Stout",
    "short": "Stout",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 28,
    "ht": "6'3",
    "wt": 214,
@@ -821,7 +824,7 @@
    "name": "Ben Sauls",
    "short": "Sauls",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 25,
    "ht": "5'10",
    "wt": 185,
@@ -838,7 +841,7 @@
    "name": "Xavier Gipson",
    "short": "Gipson",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 25,
    "ht": "5'9",
    "wt": 189,
@@ -847,18 +850,18 @@
    "st": [
     [
      "31",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "57",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "3",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Jevon Holland"
@@ -872,7 +875,7 @@
     "name": "Jameis Winston",
     "short": "Winston",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 32,
     "ht": "6'4",
     "wt": 231,
@@ -880,23 +883,23 @@
     "col": "Florida State",
     "st": [
      [
-      "1 028",
-      "Syöttöjaardit"
+      "1,028",
+      "Passing yards"
      ],
      [
       "8",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "6",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "73",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 1 028 syöttöjaardia"
+    "desc": "QB · 1,028 pass yds"
    },
    {
     "u": "off",
@@ -904,7 +907,7 @@
     "name": "Tyrone Tracy Jr.",
     "short": "Tracy Jr.",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 27,
     "ht": "5'11",
     "wt": 210,
@@ -913,22 +916,22 @@
     "st": [
      [
       "60",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "2",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "6",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "61",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 60 juoksujaardia"
+    "desc": "RB · 60 rush yds"
    },
    {
     "u": "off",
@@ -945,14 +948,14 @@
     "st": [
      [
       "37",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "TE · 37 vastaanottojaardia"
+    "desc": "TE · 37 rec yds"
    },
    {
     "u": "off",
@@ -960,7 +963,7 @@
     "name": "J.C. Davis",
     "short": "Davis",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 23,
     "ht": "6'4",
     "wt": 322,
@@ -975,7 +978,7 @@
     "name": "Aaron Stinnie",
     "short": "Stinnie",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 32,
     "ht": "6'3",
     "wt": 312,
@@ -990,14 +993,14 @@
     "name": "Bryan Hudson",
     "short": "Hudson",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 25,
     "ht": "6'5",
     "wt": 305,
     "exp": 1,
     "col": "Louisville",
     "st": [],
-    "inj": "Epätodennäköinen",
+    "inj": "Doubtful",
     "desc": "C"
    },
    {
@@ -1006,7 +1009,7 @@
     "name": "Josh Sills",
     "short": "Sills",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 27,
     "ht": "6'6",
     "wt": 325,
@@ -1021,7 +1024,7 @@
     "name": "Marcus Mbow",
     "short": "Mbow",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 23,
     "ht": "6'5",
     "wt": 300,
@@ -1038,7 +1041,7 @@
     "name": "Darius Alexander",
     "short": "Alexander",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 26,
     "ht": "6'4",
     "wt": 310,
@@ -1047,14 +1050,14 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 13 taklausta"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1069,11 +1072,11 @@
     "exp": 2,
     "st": [
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "NT · 1,0 säkkiä"
+    "desc": "NT · 1.0 sacks"
    },
    {
     "u": "def",
@@ -1081,7 +1084,7 @@
     "name": "Chauncey Golston",
     "short": "Golston",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 28,
     "ht": "6'5",
     "wt": 277,
@@ -1090,11 +1093,11 @@
     "st": [
      [
       "12",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 12 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "DE · 12 tackles"
    },
    {
     "u": "def",
@@ -1102,7 +1105,7 @@
     "name": "Von Miller",
     "short": "Miller",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 37,
     "ht": "6'3",
     "wt": 245,
@@ -1110,11 +1113,11 @@
     "col": "Texas A&M",
     "st": [
      [
-      "0,5",
-      "Säkit"
+      "0.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 0,5 säkkiä"
+    "desc": "OLB · 0.5 sacks"
    },
    {
     "u": "def",
@@ -1122,7 +1125,7 @@
     "name": "Jack Kelly",
     "short": "Kelly",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 23,
     "ht": "6'1",
     "wt": 240,
@@ -1137,7 +1140,7 @@
     "name": "Zaire Barnes",
     "short": "Barnes",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 27,
     "ht": "6'1",
     "wt": 232,
@@ -1146,10 +1149,10 @@
     "st": [
      [
       "20",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 20 taklausta"
+    "desc": "ILB · 20 tackles"
    },
    {
     "u": "def",
@@ -1157,7 +1160,7 @@
     "name": "Dawuane Smoot",
     "short": "Smoot",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 31,
     "ht": "6'3",
     "wt": 264,
@@ -1166,14 +1169,14 @@
     "st": [
      [
       "7",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 7 taklausta"
+    "desc": "OLB · 7 tackles"
    },
    {
     "u": "def",
@@ -1181,14 +1184,14 @@
     "name": "Korie Black",
     "short": "Black",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 24,
     "ht": "6'0",
     "wt": 190,
     "exp": 2,
     "col": "Oklahoma State",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "CB"
    }
   ],
@@ -1242,43 +1245,43 @@
  },
  "kpis": [
   [
-   "340,4",
-   "jaardia / ottelu"
+   "340.4",
+   "passing yards per game"
   ],
   [
-   "106,7",
-   "juoksujaardia / ottelu"
+   "106.7",
+   "rushing yards per game"
   ],
   [
    "25",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "16",
-   "riistoa (11 INT, 5 kaatunutta palloa)"
+   "takeaways (11 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-22",
-   "pisteero kaudella (293 tehty, 315 päästetty)"
+   "point differential (293 scored, 315 allowed)"
   ],
   [
    "4–3",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–2–1",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "75,0 %",
-   "kenttämaaleista onnistunut (24/32)"
+   "75.0%",
+   "field goals made (24 of 32)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Mike McCarthy",
   "season": 2026,
   "record": "8–5",
-  "ppg": "20,2",
-  "papg": "18,7",
+  "ppg": "20.2",
+  "papg": "18.7",
   "color": "#000000",
   "color2": "#ffb612"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "BAL",
   "title": "Baltimore Ravens (4–9)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "ATL",
    "pf": 20,
    "pa": 13,
-   "head": "Aaron Rodgers syötti 221 jaardia ja 1 TD:n",
+   "head": "Aaron Rodgers throws for 221 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 20–13 Atlanta Falcons.",
-    "Aaron Rodgers syötti: 24/40, 221 jaardia, 1 TD. Jaylen Warren juoksi: 10 yritystä, 46 jaardia. Michael Pittman Jr. nappasi: 3 koppia, 58 jaardia.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Pittsburgh Steelers beat the Atlanta Falcons 20–13 at Acrisure Stadium.",
+    "Steelers: Aaron Rodgers 24/40, 221 yds, 1 TD; Jaylen Warren 10 car, 46 yds; Michael Pittman Jr. 3 rec, 58 yds.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@NE",
    "pf": 3,
    "pa": 20,
-   "head": "Aaron Rodgers syötti 187 jaardia",
+   "head": "Aaron Rodgers throws for 187 yards",
    "recap": [
-    "Vierasottelu (Gillette Stadium): Pittsburgh Steelers 3–20 New England Patriots.",
-    "Aaron Rodgers syötti: 23/39, 187 jaardia, 1 sieppausta. Jaylen Warren juoksi: 11 yritystä, 43 jaardia. Germie Bernard nappasi: 4 koppia, 35 jaardia.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Pittsburgh Steelers fell to the New England Patriots 20–3 at Gillette Stadium.",
+    "Steelers: Aaron Rodgers 23/39, 187 yds, 1 INT; Jaylen Warren 11 car, 43 yds; Germie Bernard 4 rec, 35 yds.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "CIN",
    "pf": 30,
    "pa": 27,
-   "head": "Aaron Rodgers syötti 292 jaardia ja 3 TD:tä",
+   "head": "Aaron Rodgers throws for 292 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 30–27 Cincinnati Bengals.",
-    "Aaron Rodgers syötti: 19/34, 292 jaardia, 3 TD, 1 sieppausta. Jaylen Warren juoksi: 17 yritystä, 127 jaardia. Darnell Washington nappasi: 3 koppia, 67 jaardia.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Pittsburgh Steelers beat the Cincinnati Bengals 30–27 at Acrisure Stadium.",
+    "Steelers: Aaron Rodgers 19/34, 292 yds, 3 TD, 1 INT; Jaylen Warren 17 car, 127 yds; Darnell Washington 3 rec, 67 yds.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@CLE",
    "pf": 24,
    "pa": 27,
-   "head": "Aaron Rodgers syötti 299 jaardia ja 3 TD:tä",
+   "head": "Aaron Rodgers throws for 299 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Huntington Bank Field): Pittsburgh Steelers 24–27 Cleveland Browns.",
-    "Aaron Rodgers syötti: 22/40, 299 jaardia, 3 TD, 2 sieppausta. Jaylen Warren juoksi: 17 yritystä, 93 jaardia. DK Metcalf nappasi: 5 koppia, 115 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Pittsburgh Steelers fell to the Cleveland Browns 27–24 at Huntington Bank Field.",
+    "Steelers: Aaron Rodgers 22/40, 299 yds, 3 TD, 2 INT; Jaylen Warren 17 car, 93 yds; DK Metcalf 5 rec, 115 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "IND",
    "pf": 34,
    "pa": 22,
-   "head": "Aaron Rodgers syötti 235 jaardia ja 3 TD:tä",
+   "head": "Aaron Rodgers throws for 235 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 34–22 Indianapolis Colts.",
-    "Aaron Rodgers syötti: 22/31, 235 jaardia, 3 TD. Jaylen Warren juoksi: 15 yritystä, 101 jaardia, 1 TD. Jaylen Warren nappasi: 6 koppia, 87 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Pittsburgh Steelers beat the Indianapolis Colts 34–22 at Acrisure Stadium.",
+    "Steelers: Aaron Rodgers 22/31, 235 yds, 3 TD; Jaylen Warren 15 car, 101 yds, 1 TD; Jaylen Warren 6 rec, 87 yds, 1 TD.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "pf": 26,
    "pa": 19,
    "ot": true,
-   "head": "Aaron Rodgers syötti 253 jaardia ja 2 TD:tä",
+   "head": "Aaron Rodgers throws for 253 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Raymond James Stadium): Pittsburgh Steelers 26–19 Tampa Bay Buccaneers jatkoajalla.",
-    "Aaron Rodgers syötti: 33/49, 253 jaardia, 2 TD, 1 sieppausta. Jaylen Warren juoksi: 14 yritystä, 50 jaardia. DK Metcalf nappasi: 11 koppia, 93 jaardia.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Pittsburgh Steelers beat the Tampa Bay Buccaneers 26–19 in overtime at Raymond James Stadium.",
+    "Steelers: Aaron Rodgers 33/49, 253 yds, 2 TD, 1 INT; Jaylen Warren 14 car, 50 yds; DK Metcalf 11 rec, 93 yds.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "@NO",
    "pf": 16,
    "pa": 10,
-   "head": "Aaron Rodgers syötti 212 jaardia ja 1 TD:n",
+   "head": "Aaron Rodgers throws for 212 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Stade de France): Pittsburgh Steelers 16–10 New Orleans Saints.",
-    "Aaron Rodgers syötti: 19/30, 212 jaardia, 1 TD. Jaylen Warren juoksi: 18 yritystä, 101 jaardia. DK Metcalf nappasi: 2 koppia, 56 jaardia.",
-    "Ottelun jälkeen tilanne 5–2."
+    "The Pittsburgh Steelers beat the New Orleans Saints 16–10 at Stade de France.",
+    "Steelers: Aaron Rodgers 19/30, 212 yds, 1 TD; Jaylen Warren 18 car, 101 yds; DK Metcalf 2 rec, 56 yds.",
+    "Record after the game: 5–2."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "CLE",
    "pf": 27,
    "pa": 6,
-   "head": "Aaron Rodgers syötti 172 jaardia",
+   "head": "Aaron Rodgers throws for 172 yards",
    "recap": [
-    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 27–6 Cleveland Browns.",
-    "Aaron Rodgers syötti: 13/25, 172 jaardia, 1 sieppausta. Jaylen Warren juoksi: 17 yritystä, 143 jaardia, 1 TD. Darnell Washington nappasi: 3 koppia, 94 jaardia.",
-    "Ottelun jälkeen tilanne 6–2."
+    "The Pittsburgh Steelers beat the Cleveland Browns 27–6 at Acrisure Stadium.",
+    "Steelers: Aaron Rodgers 13/25, 172 yds, 1 INT; Jaylen Warren 17 car, 143 yds, 1 TD; Darnell Washington 3 rec, 94 yds.",
+    "Record after the game: 6–2."
    ]
   },
   {
@@ -131,11 +132,11 @@
    "opp": "@CIN",
    "pf": 18,
    "pa": 38,
-   "head": "Aaron Rodgers syötti 143 jaardia ja 2 TD:tä",
+   "head": "Aaron Rodgers throws for 143 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Paycor Stadium): Pittsburgh Steelers 18–38 Cincinnati Bengals.",
-    "Aaron Rodgers syötti: 15/29, 143 jaardia, 2 TD. Lew Nichols juoksi: 6 yritystä, 43 jaardia. DK Metcalf nappasi: 2 koppia, 54 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–3."
+    "The Pittsburgh Steelers fell to the Cincinnati Bengals 38–18 at Paycor Stadium.",
+    "Steelers: Aaron Rodgers 15/29, 143 yds, 2 TD; Lew Nichols 6 car, 43 yds; DK Metcalf 2 rec, 54 yds, 1 TD.",
+    "Record after the game: 6–3."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "@PHI",
    "pf": 16,
    "pa": 19,
-   "head": "Aaron Rodgers syötti 227 jaardia ja 1 TD:n",
+   "head": "Aaron Rodgers throws for 227 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lincoln Financial Field): Pittsburgh Steelers 16–19 Philadelphia Eagles.",
-    "Aaron Rodgers syötti: 30/44, 227 jaardia, 1 TD. Aaron Rodgers juoksi: 5 yritystä, 29 jaardia. Max Hurleman nappasi: 6 koppia, 61 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–4."
+    "The Pittsburgh Steelers fell to the Philadelphia Eagles 19–16 at Lincoln Financial Field.",
+    "Steelers: Aaron Rodgers 30/44, 227 yds, 1 TD; Aaron Rodgers 5 car, 29 yds; Max Hurleman 6 rec, 61 yds, 1 TD.",
+    "Record after the game: 6–4."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "DEN",
    "pf": 27,
    "pa": 5,
-   "head": "Mason Rudolph syötti 142 jaardia ja 1 TD:n",
+   "head": "Mason Rudolph throws for 142 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 27–5 Denver Broncos.",
-    "Mason Rudolph syötti: 9/15, 142 jaardia, 1 TD. Rico Dowdle juoksi: 11 yritystä, 71 jaardia. Germie Bernard nappasi: 1 koppi, 58 jaardia.",
-    "Ottelun jälkeen tilanne 7–4."
+    "The Pittsburgh Steelers beat the Denver Broncos 27–5 at Acrisure Stadium.",
+    "Steelers: Mason Rudolph 9/15, 142 yds, 1 TD; Rico Dowdle 11 car, 71 yds; Germie Bernard 1 rec, 58 yds.",
+    "Record after the game: 7–4."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "HOU",
    "pf": 13,
    "pa": 10,
-   "head": "Mason Rudolph syötti 286 jaardia ja 1 TD:n",
+   "head": "Mason Rudolph throws for 286 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Acrisure Stadium): Pittsburgh Steelers 13–10 Houston Texans.",
-    "Mason Rudolph syötti: 20/29, 286 jaardia, 1 TD, 1 sieppausta. Jaylen Warren juoksi: 18 yritystä, 63 jaardia. DK Metcalf nappasi: 4 koppia, 59 jaardia.",
-    "Ottelun jälkeen tilanne 8–4."
+    "The Pittsburgh Steelers beat the Houston Texans 13–10 at Acrisure Stadium.",
+    "Steelers: Mason Rudolph 20/29, 286 yds, 1 TD, 1 INT; Jaylen Warren 18 car, 63 yds; DK Metcalf 4 rec, 59 yds.",
+    "Record after the game: 8–4."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "@JAX",
    "pf": 9,
    "pa": 27,
-   "head": "Mason Rudolph syötti 231 jaardia",
+   "head": "Mason Rudolph throws for 231 yards",
    "recap": [
-    "Vierasottelu (EverBank Stadium): Pittsburgh Steelers 9–27 Jacksonville Jaguars.",
-    "Mason Rudolph syötti: 19/30, 231 jaardia, 1 sieppausta. Jaylen Warren juoksi: 13 yritystä, 42 jaardia. DK Metcalf nappasi: 3 koppia, 91 jaardia.",
-    "Ottelun jälkeen tilanne 8–5."
+    "The Pittsburgh Steelers fell to the Jacksonville Jaguars 27–9 at EverBank Stadium.",
+    "Steelers: Mason Rudolph 19/30, 231 yds, 1 INT; Jaylen Warren 13 car, 42 yds; DK Metcalf 3 rec, 91 yds.",
+    "Record after the game: 8–5."
    ]
   },
   {
    "wk": 15,
    "opp": "BAL",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Kotona Baltimore Ravens (4–9)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "vs. Baltimore Ravens (4–9)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "Pittsburgh Steelers (8–5) isännöi Baltimore Ravens -joukkueen (4–9), Acrisure Stadium.",
-    "Pittsburgh Steelers: 6. sijalla, AFC. Baltimore Ravens: 11. sijalla, AFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The Pittsburgh Steelers (8–5) host the Baltimore Ravens (4–9) at Acrisure Stadium.",
+    "Pittsburgh Steelers: 6th in the AFC. Baltimore Ravens: 11th in the AFC."
    ]
   },
   {
    "wk": 16,
    "opp": "CAR",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "@TEN",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
   },
   {
    "wk": 18,
    "opp": "@BAL",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Mason Rudolph",
    "short": "Rudolph",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 31,
    "ht": "6'5",
    "wt": 235,
@@ -237,19 +240,19 @@
    "st": [
     [
      "661",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "2",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "2",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "18",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Jaylen Warren",
    "short": "Warren",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 28,
    "ht": "5'8",
    "wt": 215,
@@ -271,19 +274,19 @@
    "st": [
     [
      "898",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "2",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "39",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "367",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +308,15 @@
    "st": [
     [
      "390",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "41",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "6",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +329,7 @@
    "name": "Troy Fautanu",
    "short": "Fautanu",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 26,
    "ht": "6'4",
    "wt": 317,
@@ -343,7 +346,7 @@
    "name": "Spencer Anderson",
    "short": "Anderson",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 26,
    "ht": "6'5",
    "wt": 305,
@@ -360,14 +363,14 @@
    "name": "Zach Frazier",
    "short": "Frazier",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 25,
    "ht": "6'3",
    "wt": 310,
    "exp": 3,
    "col": "West Virginia",
    "st": [],
-   "inj": "Epätodennäköinen",
+   "inj": "Doubtful",
    "x": 50,
    "y": 48,
    "bk": "Ryan McCollum"
@@ -378,7 +381,7 @@
    "name": "Brock Hoffman",
    "short": "Hoffman",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 27,
    "ht": "6'4",
    "wt": 302,
@@ -395,7 +398,7 @@
    "name": "Max Iheanachor",
    "short": "Iheanachor",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 23,
    "ht": "6'6",
    "wt": 321,
@@ -412,7 +415,7 @@
    "name": "DK Metcalf",
    "short": "Metcalf",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 29,
    "ht": "6'4",
    "wt": 229,
@@ -421,15 +424,15 @@
    "st": [
     [
      "620",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "46",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -442,7 +445,7 @@
    "name": "Germie Bernard",
    "short": "Bernard",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 23,
    "ht": "6'1",
    "wt": 206,
@@ -451,15 +454,15 @@
    "st": [
     [
      "415",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "43",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -472,7 +475,7 @@
    "name": "Michael Pittman Jr.",
    "short": "Pittman Jr.",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 29,
    "ht": "6'4",
    "wt": 223,
@@ -481,11 +484,11 @@
    "st": [
     [
      "132",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "11",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 19,
@@ -498,7 +501,7 @@
    "name": "Yahya Black",
    "short": "Black",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 24,
    "ht": "6'5",
    "wt": 336,
@@ -507,11 +510,11 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -533,11 +536,11 @@
    "st": [
     [
      "32",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -550,7 +553,7 @@
    "name": "Cameron Heyward",
    "short": "Heyward",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 37,
    "ht": "6'5",
    "wt": 295,
@@ -559,15 +562,15 @@
    "st": [
     [
      "44",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,5",
-     "Säkit"
+     "3.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -580,7 +583,7 @@
    "name": "T.J. Watt",
    "short": "Watt",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 32,
    "ht": "6'4",
    "wt": 252,
@@ -589,15 +592,15 @@
    "st": [
     [
      "35",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "8,5",
-     "Säkit"
+     "8.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 20,
@@ -610,7 +613,7 @@
    "name": "Payton Wilson",
    "short": "Wilson",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 26,
    "ht": "6'4",
    "wt": 242,
@@ -619,15 +622,15 @@
    "st": [
     [
      "118",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -640,7 +643,7 @@
    "name": "Patrick Queen",
    "short": "Queen",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 27,
    "ht": "6'0",
    "wt": 232,
@@ -649,15 +652,15 @@
    "st": [
     [
      "96",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,5",
-     "Säkit"
+     "3.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 60,
@@ -670,7 +673,7 @@
    "name": "Alex Highsmith",
    "short": "Highsmith",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'4",
    "wt": 242,
@@ -679,11 +682,11 @@
    "st": [
     [
      "24",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,5",
-     "Säkit"
+     "5.5",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -696,7 +699,7 @@
    "name": "Daylen Everette",
    "short": "Everette",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 22,
    "ht": "6'1",
    "wt": 196,
@@ -705,11 +708,11 @@
    "st": [
     [
      "43",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -731,11 +734,11 @@
    "st": [
     [
      "52",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -757,11 +760,11 @@
    "st": [
     [
      "81",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -774,7 +777,7 @@
    "name": "Jamel Dean",
    "short": "Dean",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 30,
    "ht": "6'1",
    "wt": 206,
@@ -783,11 +786,11 @@
    "st": [
     [
      "56",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -817,7 +820,7 @@
    "name": "Cameron Johnston",
    "short": "Johnston",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 34,
    "ht": "5'11",
    "wt": 194,
@@ -834,14 +837,14 @@
    "name": "Chris Boswell",
    "short": "Boswell",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 35,
    "ht": "6'2",
    "wt": 185,
    "exp": 12,
    "col": "Rice",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -852,7 +855,7 @@
    "name": "Max Hurleman",
    "short": "Hurleman",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 25,
    "ht": "5'11",
    "wt": 200,
@@ -861,11 +864,11 @@
    "st": [
     [
      "117",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "8",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -881,7 +884,7 @@
     "name": "Will Howard",
     "short": "Howard",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 25,
     "ht": "6'4",
     "wt": 236,
@@ -896,7 +899,7 @@
     "name": "Rico Dowdle",
     "short": "Dowdle",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 28,
     "ht": "5'11",
     "wt": 215,
@@ -905,22 +908,22 @@
     "st": [
      [
       "294",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "24",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "112",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 294 juoksujaardia"
+    "desc": "RB · 294 rush yds"
    },
    {
     "u": "off",
@@ -937,18 +940,18 @@
     "st": [
      [
       "341",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "25",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "3",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 341 vastaanottojaardia"
+    "desc": "TE · 341 rec yds"
    },
    {
     "u": "off",
@@ -956,7 +959,7 @@
     "name": "Dylan Cook",
     "short": "Cook",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 28,
     "ht": "6'6",
     "wt": 305,
@@ -971,7 +974,7 @@
     "name": "Gennings Dunker",
     "short": "Dunker",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 23,
     "ht": "6'5",
     "wt": 319,
@@ -986,7 +989,7 @@
     "name": "Ryan McCollum",
     "short": "McCollum",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 28,
     "ht": "6'5",
     "wt": 300,
@@ -1001,7 +1004,7 @@
     "name": "Roman Wilson",
     "short": "Wilson",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "5'10",
     "wt": 186,
@@ -1010,18 +1013,18 @@
     "st": [
      [
       "319",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "20",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 319 vastaanottojaardia"
+    "desc": "WR · 319 rec yds"
    },
    {
     "u": "off",
@@ -1029,7 +1032,7 @@
     "name": "Kaden Wetjen",
     "short": "Wetjen",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "5'9",
     "wt": 196,
@@ -1046,7 +1049,7 @@
     "name": "Kevin Jobity Jr.",
     "short": "Jobity Jr.",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'4",
     "wt": 300,
@@ -1055,14 +1058,14 @@
     "st": [
      [
       "8",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 8 taklausta"
+    "desc": "DE · 8 tackles"
    },
    {
     "u": "def",
@@ -1079,11 +1082,11 @@
     "st": [
      [
       "10",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "NT · 10 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "NT · 10 tackles"
    },
    {
     "u": "def",
@@ -1091,7 +1094,7 @@
     "name": "Gabriel Rubio",
     "short": "Rubio",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'5",
     "wt": 321,
@@ -1100,10 +1103,10 @@
     "st": [
      [
       "7",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DE · 7 taklausta"
+    "desc": "DE · 7 tackles"
    },
    {
     "u": "def",
@@ -1111,7 +1114,7 @@
     "name": "Jack Sawyer",
     "short": "Sawyer",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 24,
     "ht": "6'4",
     "wt": 260,
@@ -1120,15 +1123,15 @@
     "st": [
      [
       "23",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "OLB · 23 taklausta"
+    "inj": "Questionable",
+    "desc": "OLB · 23 tackles"
    },
    {
     "u": "def",
@@ -1136,7 +1139,7 @@
     "name": "Cole Holcomb",
     "short": "Holcomb",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 30,
     "ht": "6'1",
     "wt": 240,
@@ -1145,11 +1148,11 @@
     "st": [
      [
       "10",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "ILB · 10 taklausta"
+    "inj": "Questionable",
+    "desc": "ILB · 10 tackles"
    },
    {
     "u": "def",
@@ -1157,7 +1160,7 @@
     "name": "Carson Bruener",
     "short": "Bruener",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'1",
     "wt": 227,
@@ -1166,10 +1169,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 13 taklausta"
+    "desc": "ILB · 13 tackles"
    },
    {
     "u": "def",
@@ -1177,7 +1180,7 @@
     "name": "Nick Herbig",
     "short": "Herbig",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 25,
     "ht": "6'2",
     "wt": 240,
@@ -1186,14 +1189,14 @@
     "st": [
      [
       "32",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "4,0",
-      "Säkit"
+      "4.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 32 taklausta"
+    "desc": "OLB · 32 tackles"
    },
    {
     "u": "def",
@@ -1201,7 +1204,7 @@
     "name": "Asante Samuel Jr.",
     "short": "Samuel Jr.",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 27,
     "ht": "5'10",
     "wt": 180,
@@ -1210,10 +1213,10 @@
     "st": [
      [
       "34",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 34 taklausta"
+    "desc": "CB · 34 tackles"
    }
   ],
   "st": []
@@ -1266,39 +1269,39 @@
  },
  "kpis": [
   [
-   "327,5",
-   "jaardia / ottelu"
+   "327.5",
+   "passing yards per game"
   ],
   [
-   "104,2",
-   "juoksujaardia / ottelu"
+   "104.2",
+   "rushing yards per game"
   ],
   [
    "34",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "20",
-   "riistoa (11 INT, 9 kaatunutta palloa)"
+   "takeaways (11 INT, 9 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+20",
-   "pisteero kaudella (263 tehty, 243 päästetty)"
+   "point differential (263 scored, 243 allowed)"
   ],
   [
    "6–0",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–5",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "85,3 %",
-   "kenttämaaleista onnistunut (29/34)"
+   "85.3%",
+   "field goals made (29 of 34)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

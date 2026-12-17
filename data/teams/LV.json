@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Klint Kubiak",
   "season": 2026,
   "record": "5–8",
-  "ppg": "23,8",
-  "papg": "29,3",
+  "ppg": "23.8",
+  "papg": "29.3",
   "color": "#000000",
   "color2": "#a5acaf"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "DEN",
   "title": "Denver Broncos (10–3)",
-  "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T21:25Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "MIA",
    "pf": 27,
    "pa": 13,
-   "head": "Kirk Cousins syötti 160 jaardia ja 3 TD:tä",
+   "head": "Kirk Cousins throws for 160 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 27–13 Miami Dolphins.",
-    "Kirk Cousins syötti: 21/30, 160 jaardia, 3 TD, 2 sieppausta. Ashton Jeanty juoksi: 23 yritystä, 102 jaardia. Ashton Jeanty nappasi: 6 koppia, 45 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Las Vegas Raiders beat the Miami Dolphins 27–13 at Allegiant Stadium.",
+    "Raiders: Kirk Cousins 21/30, 160 yds, 3 TD, 2 INT; Ashton Jeanty 23 car, 102 yds; Ashton Jeanty 6 rec, 45 yds, 2 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@LAC",
    "pf": 26,
    "pa": 14,
-   "head": "Kirk Cousins syötti 253 jaardia ja 3 TD:tä",
+   "head": "Kirk Cousins throws for 253 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Las Vegas Raiders 26–14 Los Angeles Chargers.",
-    "Kirk Cousins syötti: 19/29, 253 jaardia, 3 TD, 1 sieppausta. Ashton Jeanty juoksi: 21 yritystä, 48 jaardia. Tre Tucker nappasi: 5 koppia, 119 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–0."
+    "The Las Vegas Raiders beat the Los Angeles Chargers 26–14 at SoFi Stadium.",
+    "Raiders: Kirk Cousins 19/29, 253 yds, 3 TD, 1 INT; Ashton Jeanty 21 car, 48 yds; Tre Tucker 5 rec, 119 yds, 1 TD.",
+    "Record after the game: 2–0."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@NO",
    "pf": 35,
    "pa": 27,
-   "head": "Kirk Cousins syötti 248 jaardia ja 3 TD:tä",
+   "head": "Kirk Cousins throws for 248 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Caesars Superdome): Las Vegas Raiders 35–27 New Orleans Saints.",
-    "Kirk Cousins syötti: 22/33, 248 jaardia, 3 TD. Ashton Jeanty juoksi: 19 yritystä, 56 jaardia. Brock Bowers nappasi: 10 koppia, 116 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–0."
+    "The Las Vegas Raiders beat the New Orleans Saints 35–27 at Caesars Superdome.",
+    "Raiders: Kirk Cousins 22/33, 248 yds, 3 TD; Ashton Jeanty 19 car, 56 yds; Brock Bowers 10 rec, 116 yds, 1 TD.",
+    "Record after the game: 3–0."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "KC",
    "pf": 27,
    "pa": 30,
-   "head": "Kirk Cousins syötti 365 jaardia ja 2 TD:tä",
+   "head": "Kirk Cousins throws for 365 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 27–30 Kansas City Chiefs.",
-    "Kirk Cousins syötti: 31/52, 365 jaardia, 2 TD, 1 sieppausta. Ashton Jeanty juoksi: 15 yritystä, 58 jaardia. Brock Bowers nappasi: 6 koppia, 86 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–1."
+    "The Las Vegas Raiders fell to the Kansas City Chiefs 30–27 at Allegiant Stadium.",
+    "Raiders: Kirk Cousins 31/52, 365 yds, 2 TD, 1 INT; Ashton Jeanty 15 car, 58 yds; Brock Bowers 6 rec, 86 yds, 1 TD.",
+    "Record after the game: 3–1."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@NE",
    "pf": 17,
    "pa": 45,
-   "head": "Kirk Cousins syötti 243 jaardia ja 1 TD:n",
+   "head": "Kirk Cousins throws for 243 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Gillette Stadium): Las Vegas Raiders 17–45 New England Patriots.",
-    "Kirk Cousins syötti: 19/28, 243 jaardia, 1 TD. Ashton Jeanty juoksi: 10 yritystä, 27 jaardia. Brock Bowers nappasi: 8 koppia, 110 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Las Vegas Raiders fell to the New England Patriots 45–17 at Gillette Stadium.",
+    "Raiders: Kirk Cousins 19/28, 243 yds, 1 TD; Ashton Jeanty 10 car, 27 yds; Brock Bowers 8 rec, 110 yds, 1 TD.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "BUF",
    "pf": 30,
    "pa": 33,
-   "head": "Kirk Cousins syötti 313 jaardia ja 2 TD:tä",
+   "head": "Kirk Cousins throws for 313 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 30–33 Buffalo Bills.",
-    "Kirk Cousins syötti: 23/41, 313 jaardia, 2 TD, 1 sieppausta. Mike Washington Jr. juoksi: 9 yritystä, 43 jaardia. Tre Tucker nappasi: 5 koppia, 97 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 3–3."
+    "The Las Vegas Raiders fell to the Buffalo Bills 33–30 at Allegiant Stadium.",
+    "Raiders: Kirk Cousins 23/41, 313 yds, 2 TD, 1 INT; Mike Washington Jr. 9 car, 43 yds; Tre Tucker 5 rec, 97 yds, 2 TD.",
+    "Record after the game: 3–3."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "LAR",
    "pf": 21,
    "pa": 35,
-   "head": "Kirk Cousins syötti 295 jaardia ja 2 TD:tä",
+   "head": "Kirk Cousins throws for 295 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 21–35 Los Angeles Rams.",
-    "Kirk Cousins syötti: 26/44, 295 jaardia, 2 TD. Mike Washington Jr. juoksi: 6 yritystä, 27 jaardia. Tre Tucker nappasi: 5 koppia, 103 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–4."
+    "The Las Vegas Raiders fell to the Los Angeles Rams 35–21 at Allegiant Stadium.",
+    "Raiders: Kirk Cousins 26/44, 295 yds, 2 TD; Mike Washington Jr. 6 car, 27 yds; Tre Tucker 5 rec, 103 yds, 1 TD.",
+    "Record after the game: 3–4."
    ]
   },
   {
@@ -114,11 +115,11 @@
    "opp": "@NYJ",
    "pf": 38,
    "pa": 33,
-   "head": "Kirk Cousins syötti 247 jaardia ja 3 TD:tä",
+   "head": "Kirk Cousins throws for 247 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Las Vegas Raiders 38–33 New York Jets.",
-    "Kirk Cousins syötti: 19/26, 247 jaardia, 3 TD. Mike Washington Jr. juoksi: 25 yritystä, 83 jaardia. Brock Bowers nappasi: 7 koppia, 92 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 4–4."
+    "The Las Vegas Raiders beat the New York Jets 38–33 at MetLife Stadium.",
+    "Raiders: Kirk Cousins 19/26, 247 yds, 3 TD; Mike Washington Jr. 25 car, 83 yds; Brock Bowers 7 rec, 92 yds, 2 TD.",
+    "Record after the game: 4–4."
    ]
   },
   {
@@ -126,11 +127,11 @@
    "opp": "@SF",
    "pf": 17,
    "pa": 38,
-   "head": "Kirk Cousins syötti 216 jaardia ja 1 TD:n",
+   "head": "Kirk Cousins throws for 216 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Levi's Stadium): Las Vegas Raiders 17–38 San Francisco 49ers.",
-    "Kirk Cousins syötti: 22/32, 216 jaardia, 1 TD, 3 sieppausta. Ashton Jeanty juoksi: 6 yritystä, 25 jaardia. Brock Bowers nappasi: 7 koppia, 111 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–5."
+    "The Las Vegas Raiders fell to the San Francisco 49ers 38–17 at Levi's Stadium.",
+    "Raiders: Kirk Cousins 22/32, 216 yds, 1 TD, 3 INT; Ashton Jeanty 6 car, 25 yds; Brock Bowers 7 rec, 111 yds, 1 TD.",
+    "Record after the game: 4–5."
    ]
   },
   {
@@ -138,11 +139,11 @@
    "opp": "SEA",
    "pf": 13,
    "pa": 21,
-   "head": "Fernando Mendoza syötti 143 jaardia",
+   "head": "Fernando Mendoza throws for 143 yards",
    "recap": [
-    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 13–21 Seattle Seahawks.",
-    "Fernando Mendoza syötti: 17/29, 143 jaardia. Mike Washington Jr. juoksi: 8 yritystä, 23 jaardia. Ashton Jeanty nappasi: 4 koppia, 46 jaardia.",
-    "Ottelun jälkeen tilanne 4–6."
+    "The Las Vegas Raiders fell to the Seattle Seahawks 21–13 at Allegiant Stadium.",
+    "Raiders: Fernando Mendoza 17/29, 143 yds; Mike Washington Jr. 8 car, 23 yds; Ashton Jeanty 4 rec, 46 yds.",
+    "Record after the game: 4–6."
    ]
   },
   {
@@ -150,11 +151,11 @@
    "opp": "@DEN",
    "pf": 24,
    "pa": 38,
-   "head": "Fernando Mendoza syötti 267 jaardia ja 3 TD:tä",
+   "head": "Fernando Mendoza throws for 267 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Empower Field at Mile High): Las Vegas Raiders 24–38 Denver Broncos.",
-    "Fernando Mendoza syötti: 18/37, 267 jaardia, 3 TD, 1 sieppausta. Ashton Jeanty juoksi: 11 yritystä, 79 jaardia. Ashton Jeanty nappasi: 5 koppia, 90 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–7."
+    "The Las Vegas Raiders fell to the Denver Broncos 38–24 at Empower Field at Mile High.",
+    "Raiders: Fernando Mendoza 18/37, 267 yds, 3 TD, 1 INT; Ashton Jeanty 11 car, 79 yds; Ashton Jeanty 5 rec, 90 yds, 1 TD.",
+    "Record after the game: 4–7."
    ]
   },
   {
@@ -162,11 +163,11 @@
    "opp": "@CLE",
    "pf": 16,
    "pa": 13,
-   "head": "Fernando Mendoza syötti 174 jaardia ja 1 TD:n",
+   "head": "Fernando Mendoza throws for 174 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Huntington Bank Field): Las Vegas Raiders 16–13 Cleveland Browns.",
-    "Fernando Mendoza syötti: 11/15, 174 jaardia, 1 TD. Ashton Jeanty juoksi: 15 yritystä, 42 jaardia. Michael Mayer nappasi: 5 koppia, 73 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–7."
+    "The Las Vegas Raiders beat the Cleveland Browns 16–13 at Huntington Bank Field.",
+    "Raiders: Fernando Mendoza 11/15, 174 yds, 1 TD; Ashton Jeanty 15 car, 42 yds; Michael Mayer 5 rec, 73 yds, 1 TD.",
+    "Record after the game: 5–7."
    ]
   },
   {
@@ -178,46 +179,48 @@
    "opp": "LAC",
    "pf": 18,
    "pa": 41,
-   "head": "Fernando Mendoza syötti 211 jaardia",
+   "head": "Fernando Mendoza throws for 211 yards",
    "recap": [
-    "Kotiottelu (Allegiant Stadium): Las Vegas Raiders 18–41 Los Angeles Chargers.",
-    "Fernando Mendoza syötti: 17/33, 211 jaardia. Mike Washington Jr. juoksi: 8 yritystä, 58 jaardia. Tre Tucker nappasi: 5 koppia, 87 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–8."
+    "The Las Vegas Raiders fell to the Los Angeles Chargers 41–18 at Allegiant Stadium.",
+    "Raiders: Fernando Mendoza 17/33, 211 yds; Mike Washington Jr. 8 car, 58 yds; Tre Tucker 5 rec, 87 yds, 1 TD.",
+    "Record after the game: 5–8."
    ]
   },
   {
    "wk": 15,
    "opp": "DEN",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T21:25Z",
    "upcoming": true,
-   "head": "Kotona Denver Broncos (10–3)",
-   "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+   "head": "vs. Denver Broncos (10–3)",
+   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
    "preview": [
-    "Las Vegas Raiders (5–8) isännöi Denver Broncos -joukkueen (10–3), Allegiant Stadium.",
-    "Las Vegas Raiders: 3. sijalla, AFC West. Denver Broncos: 1. sijalla, AFC West.",
-    "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS."
+    "The Las Vegas Raiders (5–8) host the Denver Broncos (10–3) at Allegiant Stadium.",
+    "Las Vegas Raiders: 3rd in AFC West. Denver Broncos: 1st in AFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "TEN",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T21:05Z",
    "future": true,
-   "when": "Su 27.12. · 16.05 ET = 23.05 Suomen aikaa · Fox"
+   "when": "Sun, Dec 27 · 4:05 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "@ARI",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T21:05Z",
    "future": true,
-   "when": "Su 3.1. · 16.05 ET = 23.05 Suomen aikaa · CBS"
+   "when": "Sun, Jan 3 · 4:05 PM ET · CBS"
   },
   {
    "wk": 18,
    "opp": "@KC",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +230,7 @@
    "name": "Fernando Mendoza",
    "short": "Mendoza",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 23,
    "ht": "6'5",
    "wt": 225,
@@ -236,19 +239,19 @@
    "st": [
     [
      "843",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "4",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "1",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "76",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -261,7 +264,7 @@
    "name": "Ashton Jeanty",
    "short": "Jeanty",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 23,
    "ht": "5'8",
    "wt": 208,
@@ -270,19 +273,19 @@
    "st": [
     [
      "555",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "1",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "58",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "602",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -304,18 +307,18 @@
    "st": [
     [
      "731",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "53",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "6",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Michael Mayer"
@@ -326,7 +329,7 @@
    "name": "Kolton Miller",
    "short": "Miller",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 31,
    "ht": "6'8",
    "wt": 326,
@@ -343,14 +346,14 @@
    "name": "Spencer Burford",
    "short": "Burford",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 26,
    "ht": "6'4",
    "wt": 300,
    "exp": 5,
    "col": "UTSA",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 40,
    "y": 48,
    "bk": "Bryce Cabeldue"
@@ -361,7 +364,7 @@
    "name": "Tyler Linderbaum",
    "short": "Linderbaum",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 26,
    "ht": "6'2",
    "wt": 305,
@@ -378,7 +381,7 @@
    "name": "Trey Zuhn III",
    "short": "Zuhn III",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 24,
    "ht": "6'7",
    "wt": 319,
@@ -395,7 +398,7 @@
    "name": "DJ Glaze",
    "short": "Glaze",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 24,
    "ht": "6'4",
    "wt": 331,
@@ -412,7 +415,7 @@
    "name": "Tre Tucker",
    "short": "Tucker",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 25,
    "ht": "5'8",
    "wt": 182,
@@ -421,15 +424,15 @@
    "st": [
     [
      "699",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "42",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -442,7 +445,7 @@
    "name": "Jalen Nailor",
    "short": "Nailor",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 27,
    "ht": "6'0",
    "wt": 190,
@@ -451,18 +454,18 @@
    "st": [
     [
      "144",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "17",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Malik Benson"
@@ -473,7 +476,7 @@
    "name": "Jack Bech",
    "short": "Bech",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 23,
    "ht": "6'1",
    "wt": 214,
@@ -482,18 +485,18 @@
    "st": [
     [
      "212",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 19,
    "y": 54,
    "bk": "Dont'e Thornton Jr."
@@ -504,7 +507,7 @@
    "name": "Folorunso Fatukasi",
    "short": "Fatukasi",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 31,
    "ht": "6'4",
    "wt": 318,
@@ -513,11 +516,11 @@
    "st": [
     [
      "25",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -539,11 +542,11 @@
    "st": [
     [
      "24",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -556,7 +559,7 @@
    "name": "Tonka Hemingway",
    "short": "Hemingway",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'2",
    "wt": 284,
@@ -565,11 +568,11 @@
    "st": [
     [
      "20",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -582,7 +585,7 @@
    "name": "Maxx Crosby",
    "short": "Crosby",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'5",
    "wt": 255,
@@ -591,11 +594,11 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,5",
-     "Säkit"
+     "5.5",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -608,7 +611,7 @@
    "name": "Nakobe Dean",
    "short": "Dean",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 26,
    "ht": "5'11",
    "wt": 230,
@@ -617,15 +620,15 @@
    "st": [
     [
      "139",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,5",
-     "Säkit"
+     "2.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -638,7 +641,7 @@
    "name": "Quay Walker",
    "short": "Walker",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 26,
    "ht": "6'4",
    "wt": 240,
@@ -647,11 +650,11 @@
    "st": [
     [
      "102",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,5",
-     "Säkit"
+     "2.5",
+     "Sacks"
     ]
    ],
    "x": 60,
@@ -664,7 +667,7 @@
    "name": "Kwity Paye",
    "short": "Paye",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'3",
    "wt": 265,
@@ -673,11 +676,11 @@
    "st": [
     [
      "36",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,0",
-     "Säkit"
+     "5.0",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -690,7 +693,7 @@
    "name": "Eric Stokes",
    "short": "Stokes",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 27,
    "ht": "6'1",
    "wt": 193,
@@ -699,11 +702,11 @@
    "st": [
     [
      "52",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 7,
@@ -725,15 +728,15 @@
    "st": [
     [
      "90",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -755,11 +758,11 @@
    "st": [
     [
      "58",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -772,7 +775,7 @@
    "name": "Jermod McCoy",
    "short": "McCoy",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 21,
    "ht": "6'0",
    "wt": 193,
@@ -781,11 +784,11 @@
    "st": [
     [
      "16",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -815,7 +818,7 @@
    "name": "AJ Cole",
    "short": "Cole",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 31,
    "ht": "6'4",
    "wt": 220,
@@ -832,7 +835,7 @@
    "name": "Matt Gay",
    "short": "Gay",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 32,
    "ht": "6'0",
    "wt": 232,
@@ -849,7 +852,7 @@
    "name": "Malik Benson",
    "short": "Benson",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "6'1",
    "wt": 195,
@@ -858,15 +861,15 @@
    "st": [
     [
      "12",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "-8",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "2",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -882,7 +885,7 @@
     "name": "Aidan O'Connell",
     "short": "O'Connell",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 28,
     "ht": "6'3",
     "wt": 206,
@@ -891,14 +894,14 @@
     "st": [
      [
       "92",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "1",
-      "Syöttö-TD"
+      "Passing TDs"
      ]
     ],
-    "desc": "QB · 92 syöttöjaardia"
+    "desc": "QB · 92 pass yds"
    },
    {
     "u": "off",
@@ -906,7 +909,7 @@
     "name": "Mike Washington Jr.",
     "short": "Washington Jr.",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 23,
     "ht": "6'2",
     "wt": 228,
@@ -915,22 +918,22 @@
     "st": [
      [
       "417",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "15",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 417 juoksujaardia"
+    "desc": "RB · 417 rush yds"
    },
    {
     "u": "off",
@@ -947,18 +950,18 @@
     "st": [
      [
       "508",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "50",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 508 vastaanottojaardia"
+    "desc": "TE · 508 rec yds"
    },
    {
     "u": "off",
@@ -966,7 +969,7 @@
     "name": "Charles Grant",
     "short": "Grant",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 24,
     "ht": "6'4",
     "wt": 304,
@@ -981,7 +984,7 @@
     "name": "Bryce Cabeldue",
     "short": "Cabeldue",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 25,
     "ht": "6'4",
     "wt": 308,
@@ -996,7 +999,7 @@
     "name": "Caleb Rogers",
     "short": "Rogers",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 25,
     "ht": "6'4",
     "wt": 312,
@@ -1011,7 +1014,7 @@
     "name": "Dareke Young",
     "short": "Young",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 27,
     "ht": "6'2",
     "wt": 224,
@@ -1020,14 +1023,14 @@
     "st": [
      [
       "36",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 36 vastaanottojaardia"
+    "desc": "WR · 36 rec yds"
    },
    {
     "u": "off",
@@ -1035,7 +1038,7 @@
     "name": "Dont'e Thornton Jr.",
     "short": "Thornton Jr.",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "6'5",
     "wt": 205,
@@ -1060,11 +1063,11 @@
     "col": "Wagner",
     "st": [
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "NT · 1,0 säkkiä"
+    "desc": "NT · 1.0 sacks"
    },
    {
     "u": "def",
@@ -1072,7 +1075,7 @@
     "name": "Thomas Booker IV",
     "short": "Booker IV",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 27,
     "ht": "6'3",
     "wt": 301,
@@ -1081,10 +1084,10 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DE · 14 taklausta"
+    "desc": "DE · 14 tackles"
    },
    {
     "u": "def",
@@ -1092,7 +1095,7 @@
     "name": "Malcolm Koonce",
     "short": "Koonce",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 28,
     "ht": "6'3",
     "wt": 243,
@@ -1101,14 +1104,14 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "3,5",
-      "Säkit"
+      "3.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 14 taklausta"
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",
@@ -1116,7 +1119,7 @@
     "name": "Tommy Eichenberg",
     "short": "Eichenberg",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'2",
     "wt": 234,
@@ -1125,10 +1128,10 @@
     "st": [
      [
       "29",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 29 taklausta"
+    "desc": "ILB · 29 tackles"
    },
    {
     "u": "def",
@@ -1136,7 +1139,7 @@
     "name": "Cody Lindenberg",
     "short": "Lindenberg",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 24,
     "ht": "6'2",
     "wt": 236,
@@ -1145,10 +1148,10 @@
     "st": [
      [
       "11",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 11 taklausta"
+    "desc": "ILB · 11 tackles"
    },
    {
     "u": "def",
@@ -1156,7 +1159,7 @@
     "name": "Patrick Johnson",
     "short": "Johnson",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 28,
     "ht": "6'2",
     "wt": 248,
@@ -1171,7 +1174,7 @@
     "name": "Darien Porter",
     "short": "Porter",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "6'2",
     "wt": 195,
@@ -1180,10 +1183,10 @@
     "st": [
      [
       "27",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 27 taklausta"
+    "desc": "CB · 27 tackles"
    },
    {
     "u": "def",
@@ -1251,39 +1254,39 @@
  },
  "kpis": [
   [
-   "334,5",
-   "jaardia / ottelu"
+   "334.5",
+   "passing yards per game"
   ],
   [
-   "81,2",
-   "juoksujaardia / ottelu"
+   "81.2",
+   "rushing yards per game"
   ],
   [
    "29",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "19",
-   "riistoa (9 INT, 10 kaatunutta palloa)"
+   "takeaways (9 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-72",
-   "pisteero kaudella (309 tehty, 381 päästetty)"
+   "point differential (309 scored, 381 allowed)"
   ],
   [
    "1–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "4–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "90,6 %",
-   "kenttämaaleista onnistunut (29/32)"
+   "90.6%",
+   "field goals made (29 of 32)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

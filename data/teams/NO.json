@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Kellen Moore",
   "season": 2026,
   "record": "3–10",
-  "ppg": "21,5",
-  "papg": "27,8",
+  "ppg": "21.5",
+  "papg": "27.8",
   "color": "#d3bc8d",
   "color2": "#000000"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "TB",
   "title": "Tampa Bay Buccaneers (5–8)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -31,11 +32,11 @@
    "pf": 30,
    "pa": 31,
    "ot": true,
-   "head": "Tyler Shough syötti 410 jaardia ja 3 TD:tä",
+   "head": "Tyler Shough throws for 410 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Ford Field): New Orleans Saints 30–31 Detroit Lions jatkoajalla.",
-    "Tyler Shough syötti: 35/56, 410 jaardia, 3 TD, 2 sieppausta. Travis Etienne Jr. juoksi: 9 yritystä, 46 jaardia. Chris Olave nappasi: 10 koppia, 182 jaardia.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The New Orleans Saints fell to the Detroit Lions 31–30 in overtime at Ford Field.",
+    "Saints: Tyler Shough 35/56, 410 yds, 3 TD, 2 INT; Travis Etienne Jr. 9 car, 46 yds; Chris Olave 10 rec, 182 yds.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -43,11 +44,11 @@
    "opp": "@BAL",
    "pf": 24,
    "pa": 17,
-   "head": "Tyler Shough syötti 252 jaardia ja 1 TD:n",
+   "head": "Tyler Shough throws for 252 yards, 1 TD",
    "recap": [
-    "Vierasottelu (M&T Bank Stadium): New Orleans Saints 24–17 Baltimore Ravens.",
-    "Tyler Shough syötti: 27/34, 252 jaardia, 1 TD. Travis Etienne Jr. juoksi: 8 yritystä, 25 jaardia. Chris Olave nappasi: 8 koppia, 86 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The New Orleans Saints beat the Baltimore Ravens 24–17 at M&T Bank Stadium.",
+    "Saints: Tyler Shough 27/34, 252 yds, 1 TD; Travis Etienne Jr. 8 car, 25 yds; Chris Olave 8 rec, 86 yds, 1 TD.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -55,11 +56,11 @@
    "opp": "LV",
    "pf": 27,
    "pa": 35,
-   "head": "Tyler Shough syötti 255 jaardia ja 4 TD:tä",
+   "head": "Tyler Shough throws for 255 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (Caesars Superdome): New Orleans Saints 27–35 Las Vegas Raiders.",
-    "Tyler Shough syötti: 29/42, 255 jaardia, 4 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 13 yritystä, 57 jaardia. Chris Olave nappasi: 9 koppia, 107 jaardia.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The New Orleans Saints fell to the Las Vegas Raiders 35–27 at Caesars Superdome.",
+    "Saints: Tyler Shough 29/42, 255 yds, 4 TD, 1 INT; Travis Etienne Jr. 13 car, 57 yds; Chris Olave 9 rec, 107 yds.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -67,11 +68,11 @@
    "opp": "ATL",
    "pf": 24,
    "pa": 45,
-   "head": "Tyler Shough syötti 286 jaardia ja 1 TD:n",
+   "head": "Tyler Shough throws for 286 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Caesars Superdome): New Orleans Saints 24–45 Atlanta Falcons.",
-    "Tyler Shough syötti: 30/48, 286 jaardia, 1 TD. Alvin Kamara juoksi: 7 yritystä, 23 jaardia, 2 TD. Chris Olave nappasi: 8 koppia, 116 jaardia.",
-    "Ottelun jälkeen tilanne 1–3."
+    "The New Orleans Saints fell to the Atlanta Falcons 45–24 at Caesars Superdome.",
+    "Saints: Tyler Shough 30/48, 286 yds, 1 TD; Alvin Kamara 7 car, 23 yds, 2 TD; Chris Olave 8 rec, 116 yds.",
+    "Record after the game: 1–3."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "opp": "MIN",
    "pf": 13,
    "pa": 23,
-   "head": "Tyler Shough syötti 96 jaardia",
+   "head": "Tyler Shough throws for 96 yards",
    "recap": [
-    "Kotiottelu (Caesars Superdome): New Orleans Saints 13–23 Minnesota Vikings.",
-    "Tyler Shough syötti: 16/25, 96 jaardia, 2 sieppausta. Kendre Miller juoksi: 10 yritystä, 30 jaardia, 1 TD. Chris Olave nappasi: 4 koppia, 46 jaardia.",
-    "Ottelun jälkeen tilanne 1–4."
+    "The New Orleans Saints fell to the Minnesota Vikings 23–13 at Caesars Superdome.",
+    "Saints: Tyler Shough 16/25, 96 yds, 2 INT; Kendre Miller 10 car, 30 yds, 1 TD; Chris Olave 4 rec, 46 yds.",
+    "Record after the game: 1–4."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "@NYG",
    "pf": 34,
    "pa": 27,
-   "head": "Tyler Shough syötti 144 jaardia ja 3 TD:tä",
+   "head": "Tyler Shough throws for 144 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): New Orleans Saints 34–27 New York Giants.",
-    "Tyler Shough syötti: 16/30, 144 jaardia, 3 TD. Kendre Miller juoksi: 20 yritystä, 70 jaardia. Chris Olave nappasi: 4 koppia, 43 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The New Orleans Saints beat the New York Giants 34–27 at MetLife Stadium.",
+    "Saints: Tyler Shough 16/30, 144 yds, 3 TD; Kendre Miller 20 car, 70 yds; Chris Olave 4 rec, 43 yds, 1 TD.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "PIT",
    "pf": 10,
    "pa": 16,
-   "head": "Tyler Shough syötti 278 jaardia ja 1 TD:n",
+   "head": "Tyler Shough throws for 278 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Stade de France): New Orleans Saints 10–16 Pittsburgh Steelers.",
-    "Tyler Shough syötti: 30/38, 278 jaardia, 1 TD, 1 sieppausta. Tyler Shough juoksi: 3 yritystä, 7 jaardia. Alvin Kamara nappasi: 7 koppia, 57 jaardia.",
-    "Ottelun jälkeen tilanne 2–5."
+    "The New Orleans Saints fell to the Pittsburgh Steelers 16–10 at Stade de France.",
+    "Saints: Tyler Shough 30/38, 278 yds, 1 TD, 1 INT; Tyler Shough 3 car, 7 yds; Alvin Kamara 7 rec, 57 yds.",
+    "Record after the game: 2–5."
    ]
   },
   {
@@ -120,11 +121,11 @@
    "pf": 23,
    "pa": 22,
    "ot": true,
-   "head": "Tyler Shough syötti 265 jaardia ja 1 TD:n",
+   "head": "Tyler Shough throws for 265 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Caesars Superdome): New Orleans Saints 23–22 Cleveland Browns jatkoajalla.",
-    "Tyler Shough syötti: 21/35, 265 jaardia, 1 TD. Audric Estime juoksi: 15 yritystä, 72 jaardia, 1 TD. Chris Olave nappasi: 7 koppia, 98 jaardia.",
-    "Ottelun jälkeen tilanne 3–5."
+    "The New Orleans Saints beat the Cleveland Browns 23–22 in overtime at Caesars Superdome.",
+    "Saints: Tyler Shough 21/35, 265 yds, 1 TD; Audric Estime 15 car, 72 yds, 1 TD; Chris Olave 7 rec, 98 yds.",
+    "Record after the game: 3–5."
    ]
   },
   {
@@ -132,11 +133,11 @@
    "opp": "CAR",
    "pf": 17,
    "pa": 20,
-   "head": "Tyler Shough syötti 187 jaardia ja 1 TD:n",
+   "head": "Tyler Shough throws for 187 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Caesars Superdome): New Orleans Saints 17–20 Carolina Panthers.",
-    "Tyler Shough syötti: 25/35, 187 jaardia, 1 TD, 1 sieppausta. Tyler Shough juoksi: 6 yritystä, 25 jaardia. Jordyn Tyson nappasi: 11 koppia, 80 jaardia.",
-    "Ottelun jälkeen tilanne 3–6."
+    "The New Orleans Saints fell to the Carolina Panthers 20–17 at Caesars Superdome.",
+    "Saints: Tyler Shough 25/35, 187 yds, 1 TD, 1 INT; Tyler Shough 6 car, 25 yds; Jordyn Tyson 11 rec, 80 yds.",
+    "Record after the game: 3–6."
    ]
   },
   {
@@ -144,11 +145,11 @@
    "opp": "@CHI",
    "pf": 13,
    "pa": 21,
-   "head": "Tyler Shough syötti 222 jaardia ja 1 TD:n",
+   "head": "Tyler Shough throws for 222 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Soldier Field): New Orleans Saints 13–21 Chicago Bears.",
-    "Tyler Shough syötti: 25/42, 222 jaardia, 1 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 14 yritystä, 76 jaardia. Chris Olave nappasi: 9 koppia, 102 jaardia.",
-    "Ottelun jälkeen tilanne 3–7."
+    "The New Orleans Saints fell to the Chicago Bears 21–13 at Soldier Field.",
+    "Saints: Tyler Shough 25/42, 222 yds, 1 TD, 1 INT; Travis Etienne Jr. 14 car, 76 yds; Chris Olave 9 rec, 102 yds.",
+    "Record after the game: 3–7."
    ]
   },
   {
@@ -156,11 +157,11 @@
    "opp": "@CIN",
    "pf": 9,
    "pa": 19,
-   "head": "Tyler Shough syötti 238 jaardia ja 1 TD:n",
+   "head": "Tyler Shough throws for 238 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Paycor Stadium): New Orleans Saints 9–19 Cincinnati Bengals.",
-    "Tyler Shough syötti: 20/38, 238 jaardia, 1 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 15 yritystä, 47 jaardia. Chris Olave nappasi: 7 koppia, 129 jaardia.",
-    "Ottelun jälkeen tilanne 3–8."
+    "The New Orleans Saints fell to the Cincinnati Bengals 19–9 at Paycor Stadium.",
+    "Saints: Tyler Shough 20/38, 238 yds, 1 TD, 1 INT; Travis Etienne Jr. 15 car, 47 yds; Chris Olave 7 rec, 129 yds.",
+    "Record after the game: 3–8."
    ]
   },
   {
@@ -168,11 +169,11 @@
    "opp": "GB",
    "pf": 20,
    "pa": 33,
-   "head": "Travis Etienne Jr. juoksi 118 jaardia",
+   "head": "Travis Etienne Jr. runs for 118 yards",
    "recap": [
-    "Kotiottelu (Caesars Superdome): New Orleans Saints 20–33 Green Bay Packers.",
-    "Spencer Rattler syötti: 12/24, 114 jaardia, 2 TD, 1 sieppausta. Travis Etienne Jr. juoksi: 17 yritystä, 118 jaardia. Jordyn Tyson nappasi: 2 koppia, 38 jaardia.",
-    "Ottelun jälkeen tilanne 3–9."
+    "The New Orleans Saints fell to the Green Bay Packers 33–20 at Caesars Superdome.",
+    "Saints: Spencer Rattler 12/24, 114 yds, 2 TD, 1 INT; Travis Etienne Jr. 17 car, 118 yds; Jordyn Tyson 2 rec, 38 yds.",
+    "Record after the game: 3–9."
    ]
   },
   {
@@ -180,46 +181,48 @@
    "opp": "@CAR",
    "pf": 35,
    "pa": 52,
-   "head": "Spencer Rattler syötti 327 jaardia ja 2 TD:tä",
+   "head": "Spencer Rattler throws for 327 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Bank of America Stadium): New Orleans Saints 35–52 Carolina Panthers.",
-    "Spencer Rattler syötti: 24/35, 327 jaardia, 2 TD, 2 sieppausta. Travis Etienne Jr. juoksi: 10 yritystä, 22 jaardia, 1 TD. Chris Olave nappasi: 7 koppia, 146 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–10."
+    "The New Orleans Saints fell to the Carolina Panthers 52–35 at Bank of America Stadium.",
+    "Saints: Spencer Rattler 24/35, 327 yds, 2 TD, 2 INT; Travis Etienne Jr. 10 car, 22 yds, 1 TD; Chris Olave 7 rec, 146 yds, 1 TD.",
+    "Record after the game: 3–10."
    ]
   },
   {
    "wk": 15,
    "opp": "@TB",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa Tampa Bay Buccaneers (5–8)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "head": "at Tampa Bay Buccaneers (5–8)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "New Orleans Saints (3–10) kohtaa vieraissa Tampa Bay Buccaneers -joukkueen (5–8), Raymond James Stadium.",
-    "New Orleans Saints: 15. sijalla, NFC. Tampa Bay Buccaneers: 11. sijalla, NFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+    "The New Orleans Saints (3–10) visit the Tampa Bay Buccaneers (5–8) at Raymond James Stadium.",
+    "New Orleans Saints: 15th in the NFC. Tampa Bay Buccaneers: 11th in the NFC."
    ]
   },
   {
    "wk": 16,
    "opp": "ARI",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "@ATL",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "TB",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -229,7 +232,7 @@
    "name": "Tyler Shough",
    "short": "Shough",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 27,
    "ht": "6'5",
    "wt": 219,
@@ -237,23 +240,23 @@
    "col": "Louisville",
    "st": [
     [
-     "2 633",
-     "Syöttöjaardit"
+     "2,633",
+     "Passing yards"
     ],
     [
      "17",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "9",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "238",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Out",
    "x": 50,
    "y": 70,
    "bk": "Spencer Rattler"
@@ -264,7 +267,7 @@
    "name": "Travis Etienne Jr.",
    "short": "Etienne Jr.",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 27,
    "ht": "5'10",
    "wt": 215,
@@ -273,19 +276,19 @@
    "st": [
     [
      "405",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "1",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "23",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "136",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -307,15 +310,15 @@
    "st": [
     [
      "390",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "37",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -328,14 +331,14 @@
    "name": "Kelvin Banks Jr.",
    "short": "Banks Jr.",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 22,
    "ht": "6'5",
    "wt": 315,
    "exp": 2,
    "col": "Texas",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Asim Richards"
@@ -346,7 +349,7 @@
    "name": "David Edwards",
    "short": "Edwards",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 29,
    "ht": "6'6",
    "wt": 308,
@@ -363,7 +366,7 @@
    "name": "Erik McCoy",
    "short": "McCoy",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 29,
    "ht": "6'4",
    "wt": 303,
@@ -380,7 +383,7 @@
    "name": "Cesar Ruiz",
    "short": "Ruiz",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 27,
    "ht": "6'4",
    "wt": 316,
@@ -397,7 +400,7 @@
    "name": "Taliese Fuaga",
    "short": "Fuaga",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 24,
    "ht": "6'6",
    "wt": 324,
@@ -414,7 +417,7 @@
    "name": "Chris Olave",
    "short": "Olave",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 26,
    "ht": "6'0",
    "wt": 187,
@@ -422,16 +425,16 @@
    "col": "Ohio State",
    "st": [
     [
-     "1 150",
-     "Vastaanottojaardit"
+     "1,150",
+     "Receiving yards"
     ],
     [
      "83",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -444,7 +447,7 @@
    "name": "Jordyn Tyson",
    "short": "Tyson",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 22,
    "ht": "6'2",
    "wt": 203,
@@ -453,15 +456,15 @@
    "st": [
     [
      "218",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "24",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -474,7 +477,7 @@
    "name": "Devaughn Vele",
    "short": "Vele",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 29,
    "ht": "6'5",
    "wt": 210,
@@ -483,15 +486,15 @@
    "st": [
     [
      "543",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "53",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -504,7 +507,7 @@
    "name": "Colby Wooden",
    "short": "Wooden",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'4",
    "wt": 273,
@@ -513,11 +516,11 @@
    "st": [
     [
      "38",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -539,11 +542,11 @@
    "st": [
     [
      "20",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -556,7 +559,7 @@
    "name": "Vernon Broughton",
    "short": "Broughton",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'5",
    "wt": 311,
@@ -565,11 +568,11 @@
    "st": [
     [
      "27",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -582,7 +585,7 @@
    "name": "Carl Granderson",
    "short": "Granderson",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'5",
    "wt": 261,
@@ -591,11 +594,11 @@
    "st": [
     [
      "48",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "10,5",
-     "Säkit"
+     "10.5",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -608,7 +611,7 @@
    "name": "Kaden Elliss",
    "short": "Elliss",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 31,
    "ht": "6'2",
    "wt": 238,
@@ -617,14 +620,14 @@
    "st": [
     [
      "77",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 40,
    "y": 56,
    "bk": "Isaiah Stalbird"
@@ -635,7 +638,7 @@
    "name": "Pete Werner",
    "short": "Werner",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 27,
    "ht": "6'3",
    "wt": 242,
@@ -644,14 +647,14 @@
    "st": [
     [
      "86",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 60,
    "y": 56,
    "bk": "Danny Stutsman"
@@ -662,7 +665,7 @@
    "name": "Chase Young",
    "short": "Young",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 27,
    "ht": "6'5",
    "wt": 265,
@@ -671,11 +674,11 @@
    "st": [
     [
      "26",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "9,0",
-     "Säkit"
+     "9.0",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -688,7 +691,7 @@
    "name": "Kool-Aid McKinstry",
    "short": "McKinstry",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 24,
    "ht": "5'11",
    "wt": 199,
@@ -697,7 +700,7 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -719,7 +722,7 @@
    "st": [
     [
      "42",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 64,
@@ -741,11 +744,11 @@
    "st": [
     [
      "58",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -758,7 +761,7 @@
    "name": "Martin Emerson Jr.",
    "short": "Emerson Jr.",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'2",
    "wt": 201,
@@ -767,14 +770,14 @@
    "st": [
     [
      "24",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 44,
    "bk": "Quincy Riley"
@@ -802,7 +805,7 @@
    "name": "Ryan Wright",
    "short": "Wright",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 26,
    "ht": "6'3",
    "wt": 245,
@@ -819,13 +822,13 @@
    "name": "Charlie Smyth",
    "short": "Smyth",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 25,
    "ht": "6'4",
    "wt": 210,
    "exp": 2,
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -836,7 +839,7 @@
    "name": "Barion Brown",
    "short": "Brown",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 23,
    "ht": "5'11",
    "wt": 177,
@@ -845,14 +848,14 @@
    "st": [
     [
      "114",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "5",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Out",
    "x": 50,
    "y": 14,
    "bk": "Mason Tipton"
@@ -866,7 +869,7 @@
     "name": "Spencer Rattler",
     "short": "Rattler",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 26,
     "ht": "6'0",
     "wt": 211,
@@ -875,22 +878,22 @@
     "st": [
      [
       "441",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "4",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "3",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "43",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 441 syöttöjaardia"
+    "desc": "QB · 441 pass yds"
    },
    {
     "u": "off",
@@ -898,7 +901,7 @@
     "name": "Audric Estime",
     "short": "Estime",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 23,
     "ht": "5'11",
     "wt": 227,
@@ -907,22 +910,22 @@
     "st": [
      [
       "213",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "10",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 213 juoksujaardia"
+    "desc": "RB · 213 rush yds"
    },
    {
     "u": "off",
@@ -939,18 +942,18 @@
     "st": [
      [
       "144",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "18",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "4",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 144 vastaanottojaardia"
+    "desc": "TE · 144 rec yds"
    },
    {
     "u": "off",
@@ -958,7 +961,7 @@
     "name": "Asim Richards",
     "short": "Richards",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 26,
     "ht": "6'4",
     "wt": 307,
@@ -973,7 +976,7 @@
     "name": "Jeremiah Wright",
     "short": "Wright",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 25,
     "ht": "6'5",
     "wt": 331,
@@ -988,7 +991,7 @@
     "name": "William Sherman",
     "short": "Sherman",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 27,
     "ht": "6'4",
     "wt": 300,
@@ -1003,7 +1006,7 @@
     "name": "Mason Murphy",
     "short": "Murphy",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 24,
     "ht": "6'5",
     "wt": 315,
@@ -1018,7 +1021,7 @@
     "name": "Cedric Tillman",
     "short": "Tillman",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 26,
     "ht": "6'3",
     "wt": 215,
@@ -1035,7 +1038,7 @@
     "name": "Cameron Jordan",
     "short": "Jordan",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 37,
     "ht": "6'4",
     "wt": 287,
@@ -1044,10 +1047,10 @@
     "st": [
      [
       "20",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DE · 20 taklausta"
+    "desc": "DE · 20 tackles"
    },
    {
     "u": "def",
@@ -1064,14 +1067,14 @@
     "st": [
      [
       "31",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "NT · 31 taklausta"
+    "desc": "NT · 31 tackles"
    },
    {
     "u": "def",
@@ -1079,7 +1082,7 @@
     "name": "Tyree Wilson",
     "short": "Wilson",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 26,
     "ht": "6'5",
     "wt": 263,
@@ -1088,14 +1091,14 @@
     "st": [
      [
       "23",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 23 taklausta"
+    "desc": "DE · 23 tackles"
    },
    {
     "u": "def",
@@ -1103,7 +1106,7 @@
     "name": "Anfernee Jennings",
     "short": "Jennings",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 29,
     "ht": "6'2",
     "wt": 255,
@@ -1112,10 +1115,10 @@
     "st": [
      [
       "30",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 30 taklausta"
+    "desc": "OLB · 30 tackles"
    },
    {
     "u": "def",
@@ -1123,7 +1126,7 @@
     "name": "Isaiah Stalbird",
     "short": "Stalbird",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 26,
     "ht": "6'1",
     "wt": 215,
@@ -1132,11 +1135,11 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "ILB · 16 taklausta"
+    "inj": "Questionable",
+    "desc": "ILB · 16 tackles"
    },
    {
     "u": "def",
@@ -1144,7 +1147,7 @@
     "name": "Danny Stutsman",
     "short": "Stutsman",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 23,
     "ht": "6'3",
     "wt": 233,
@@ -1153,14 +1156,14 @@
     "st": [
      [
       "68",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "ILB · 68 taklausta"
+    "desc": "ILB · 68 tackles"
    },
    {
     "u": "def",
@@ -1168,7 +1171,7 @@
     "name": "Christian Braswell",
     "short": "Braswell",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 27,
     "ht": "5'11",
     "wt": 185,
@@ -1243,43 +1246,43 @@
  },
  "kpis": [
   [
-   "337,4",
-   "jaardia / ottelu"
+   "337.4",
+   "passing yards per game"
   ],
   [
-   "100,9",
-   "juoksujaardia / ottelu"
+   "100.9",
+   "rushing yards per game"
   ],
   [
    "34",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "12",
-   "riistoa (6 INT, 6 kaatunutta palloa)"
+   "takeaways (6 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-82",
-   "pisteero kaudella (279 tehty, 361 päästetty)"
+   "point differential (279 scored, 361 allowed)"
   ],
   [
    "1–6",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "5",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "73,9 %",
-   "kenttämaaleista onnistunut (17/23)"
+   "73.9%",
+   "field goals made (17 of 23)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

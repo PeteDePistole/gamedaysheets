@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Kevin Stefanski",
   "season": 2026,
   "record": "3–10",
-  "ppg": "18,5",
-  "papg": "25,6",
+  "ppg": "18.5",
+  "papg": "25.6",
   "color": "#a71930",
   "color2": "#000000"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "WAS",
   "title": "Washington Commanders (6–6–1)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@PIT",
    "pf": 13,
    "pa": 20,
-   "head": "Cooper Rush syötti 143 jaardia ja 1 TD:n",
+   "head": "Cooper Rush throws for 143 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Acrisure Stadium): Atlanta Falcons 13–20 Pittsburgh Steelers.",
-    "Cooper Rush syötti: 12/22, 143 jaardia, 1 TD, 2 sieppausta. Bijan Robinson juoksi: 21 yritystä, 83 jaardia. Bijan Robinson nappasi: 8 koppia, 90 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Atlanta Falcons fell to the Pittsburgh Steelers 20–13 at Acrisure Stadium.",
+    "Falcons: Cooper Rush 12/22, 143 yds, 1 TD, 2 INT; Bijan Robinson 21 car, 83 yds; Bijan Robinson 8 rec, 90 yds, 1 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "CAR",
    "pf": 3,
    "pa": 34,
-   "head": "Cooper Rush syötti 86 jaardia",
+   "head": "Cooper Rush throws for 86 yards",
    "recap": [
-    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 3–34 Carolina Panthers.",
-    "Cooper Rush syötti: 10/17, 86 jaardia, 2 sieppausta. Bijan Robinson juoksi: 16 yritystä, 72 jaardia. Drake London nappasi: 4 koppia, 51 jaardia.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Atlanta Falcons fell to the Carolina Panthers 34–3 at Mercedes-Benz Stadium.",
+    "Falcons: Cooper Rush 10/17, 86 yds, 2 INT; Bijan Robinson 16 car, 72 yds; Drake London 4 rec, 51 yds.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@GB",
    "pf": 35,
    "pa": 14,
-   "head": "Michael Penix Jr. syötti 256 jaardia ja 1 TD:n",
+   "head": "Michael Penix Jr. throws for 256 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lambeau Field): Atlanta Falcons 35–14 Green Bay Packers.",
-    "Michael Penix Jr. syötti: 18/25, 256 jaardia, 1 TD, 1 sieppausta. Bijan Robinson juoksi: 29 yritystä, 194 jaardia, 2 TD. Drake London nappasi: 9 koppia, 194 jaardia.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The Atlanta Falcons beat the Green Bay Packers 35–14 at Lambeau Field.",
+    "Falcons: Michael Penix Jr. 18/25, 256 yds, 1 TD, 1 INT; Bijan Robinson 29 car, 194 yds, 2 TD; Drake London 9 rec, 194 yds.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@NO",
    "pf": 45,
    "pa": 24,
-   "head": "Michael Penix Jr. syötti 223 jaardia ja 1 TD:n",
+   "head": "Michael Penix Jr. throws for 223 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Caesars Superdome): Atlanta Falcons 45–24 New Orleans Saints.",
-    "Michael Penix Jr. syötti: 15/20, 223 jaardia, 1 TD. Bijan Robinson juoksi: 19 yritystä, 145 jaardia, 2 TD. Drake London nappasi: 5 koppia, 96 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Atlanta Falcons beat the New Orleans Saints 45–24 at Caesars Superdome.",
+    "Falcons: Michael Penix Jr. 15/20, 223 yds, 1 TD; Bijan Robinson 19 car, 145 yds, 2 TD; Drake London 5 rec, 96 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "pf": 23,
    "pa": 30,
    "ot": true,
-   "head": "Michael Penix Jr. syötti 240 jaardia ja 1 TD:n",
+   "head": "Michael Penix Jr. throws for 240 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 23–30 Baltimore Ravens jatkoajalla.",
-    "Michael Penix Jr. syötti: 19/32, 240 jaardia, 1 TD. Bijan Robinson juoksi: 17 yritystä, 86 jaardia. Drake London nappasi: 7 koppia, 118 jaardia.",
-    "Ottelun jälkeen tilanne 2–3."
+    "The Atlanta Falcons fell to the Baltimore Ravens 30–23 in overtime at Mercedes-Benz Stadium.",
+    "Falcons: Michael Penix Jr. 19/32, 240 yds, 1 TD; Bijan Robinson 17 car, 86 yds; Drake London 7 rec, 118 yds.",
+    "Record after the game: 2–3."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "CHI",
    "pf": 23,
    "pa": 31,
-   "head": "Michael Penix Jr. syötti 225 jaardia ja 3 TD:tä",
+   "head": "Michael Penix Jr. throws for 225 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 23–31 Chicago Bears.",
-    "Michael Penix Jr. syötti: 19/33, 225 jaardia, 3 TD. Bijan Robinson juoksi: 9 yritystä, 61 jaardia. Jahan Dotson nappasi: 3 koppia, 87 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The Atlanta Falcons fell to the Chicago Bears 31–23 at Mercedes-Benz Stadium.",
+    "Falcons: Michael Penix Jr. 19/33, 225 yds, 3 TD; Bijan Robinson 9 car, 61 yds; Jahan Dotson 3 rec, 87 yds, 1 TD.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "SF",
    "pf": 29,
    "pa": 20,
-   "head": "Michael Penix Jr. syötti 213 jaardia ja 3 TD:tä",
+   "head": "Michael Penix Jr. throws for 213 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 29–20 San Francisco 49ers.",
-    "Michael Penix Jr. syötti: 25/34, 213 jaardia, 3 TD. Bijan Robinson juoksi: 20 yritystä, 63 jaardia. Drake London nappasi: 7 koppia, 66 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–4."
+    "The Atlanta Falcons beat the San Francisco 49ers 29–20 at Mercedes-Benz Stadium.",
+    "Falcons: Michael Penix Jr. 25/34, 213 yds, 3 TD; Bijan Robinson 20 car, 63 yds; Drake London 7 rec, 66 yds, 1 TD.",
+    "Record after the game: 3–4."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "@TB",
    "pf": 0,
    "pa": 16,
-   "head": "Michael Penix Jr. syötti 125 jaardia",
+   "head": "Michael Penix Jr. throws for 125 yards",
    "recap": [
-    "Vierasottelu (Raymond James Stadium): Atlanta Falcons 0–16 Tampa Bay Buccaneers.",
-    "Michael Penix Jr. syötti: 8/24, 125 jaardia, 4 sieppausta. Bijan Robinson juoksi: 19 yritystä, 76 jaardia. Jahan Dotson nappasi: 2 koppia, 95 jaardia.",
-    "Ottelun jälkeen tilanne 3–5."
+    "The Atlanta Falcons fell to the Tampa Bay Buccaneers 16–0 at Raymond James Stadium.",
+    "Falcons: Michael Penix Jr. 8/24, 125 yds, 4 INT; Bijan Robinson 19 car, 76 yds; Jahan Dotson 2 rec, 95 yds.",
+    "Record after the game: 3–5."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "CIN",
    "pf": 17,
    "pa": 34,
-   "head": "Michael Penix Jr. syötti 162 jaardia ja 1 TD:n",
+   "head": "Michael Penix Jr. throws for 162 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Santiago Bernabéu): Atlanta Falcons 17–34 Cincinnati Bengals.",
-    "Michael Penix Jr. syötti: 20/31, 162 jaardia, 1 TD, 1 sieppausta. Bijan Robinson juoksi: 19 yritystä, 100 jaardia, 1 TD. Drake London nappasi: 5 koppia, 68 jaardia.",
-    "Ottelun jälkeen tilanne 3–6."
+    "The Atlanta Falcons fell to the Cincinnati Bengals 34–17 at Santiago Bernabéu.",
+    "Falcons: Michael Penix Jr. 20/31, 162 yds, 1 TD, 1 INT; Bijan Robinson 19 car, 100 yds, 1 TD; Drake London 5 rec, 68 yds.",
+    "Record after the game: 3–6."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "KC",
    "pf": 13,
    "pa": 35,
-   "head": "Michael Penix Jr. syötti 286 jaardia",
+   "head": "Michael Penix Jr. throws for 286 yards",
    "recap": [
-    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 13–35 Kansas City Chiefs.",
-    "Michael Penix Jr. syötti: 23/43, 286 jaardia, 1 sieppausta. Bijan Robinson juoksi: 16 yritystä, 71 jaardia, 1 TD. Drake London nappasi: 6 koppia, 109 jaardia.",
-    "Ottelun jälkeen tilanne 3–7."
+    "The Atlanta Falcons fell to the Kansas City Chiefs 35–13 at Mercedes-Benz Stadium.",
+    "Falcons: Michael Penix Jr. 23/43, 286 yds, 1 INT; Bijan Robinson 16 car, 71 yds, 1 TD; Drake London 6 rec, 109 yds.",
+    "Record after the game: 3–7."
    ]
   },
   {
@@ -151,11 +152,11 @@
    "opp": "@MIN",
    "pf": 14,
    "pa": 28,
-   "head": "Michael Penix Jr. syötti 175 jaardia",
+   "head": "Michael Penix Jr. throws for 175 yards",
    "recap": [
-    "Vierasottelu (U.S. Bank Stadium): Atlanta Falcons 14–28 Minnesota Vikings.",
-    "Michael Penix Jr. syötti: 14/21, 175 jaardia, 3 sieppausta. Bijan Robinson juoksi: 27 yritystä, 151 jaardia, 1 TD. Drake London nappasi: 6 koppia, 108 jaardia.",
-    "Ottelun jälkeen tilanne 3–8."
+    "The Atlanta Falcons fell to the Minnesota Vikings 28–14 at U.S. Bank Stadium.",
+    "Falcons: Michael Penix Jr. 14/21, 175 yds, 3 INT; Bijan Robinson 27 car, 151 yds, 1 TD; Drake London 6 rec, 108 yds.",
+    "Record after the game: 3–8."
    ]
   },
   {
@@ -163,11 +164,11 @@
    "opp": "DET",
    "pf": 12,
    "pa": 20,
-   "head": "Andy Dalton syötti 253 jaardia ja 1 TD:n",
+   "head": "Andy Dalton throws for 253 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Mercedes-Benz Stadium): Atlanta Falcons 12–20 Detroit Lions.",
-    "Andy Dalton syötti: 23/40, 253 jaardia, 1 TD, 2 sieppausta. Bijan Robinson juoksi: 15 yritystä, 18 jaardia. Drake London nappasi: 8 koppia, 88 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–9."
+    "The Atlanta Falcons fell to the Detroit Lions 20–12 at Mercedes-Benz Stadium.",
+    "Falcons: Andy Dalton 23/40, 253 yds, 1 TD, 2 INT; Bijan Robinson 15 car, 18 yds; Drake London 8 rec, 88 yds, 1 TD.",
+    "Record after the game: 3–9."
    ]
   },
   {
@@ -175,46 +176,48 @@
    "opp": "@CLE",
    "pf": 13,
    "pa": 27,
-   "head": "Andy Dalton syötti 250 jaardia ja 2 TD:tä",
+   "head": "Andy Dalton throws for 250 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Huntington Bank Field): Atlanta Falcons 13–27 Cleveland Browns.",
-    "Andy Dalton syötti: 23/41, 250 jaardia, 2 TD. Bijan Robinson juoksi: 8 yritystä, 31 jaardia. Drake London nappasi: 8 koppia, 126 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–10."
+    "The Atlanta Falcons fell to the Cleveland Browns 27–13 at Huntington Bank Field.",
+    "Falcons: Andy Dalton 23/41, 250 yds, 2 TD; Bijan Robinson 8 car, 31 yds; Drake London 8 rec, 126 yds, 1 TD.",
+    "Record after the game: 3–10."
    ]
   },
   {
    "wk": 15,
    "opp": "@WAS",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa Washington Commanders (6–6–1)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "head": "at Washington Commanders (6–6–1)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "Atlanta Falcons (3–10) kohtaa vieraissa Washington Commanders -joukkueen (6–6–1), Northwest Stadium.",
-    "Atlanta Falcons: 15. sijalla, NFC. Washington Commanders: 2. sijalla, NFC East.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+    "The Atlanta Falcons (3–10) visit the Washington Commanders (6–6–1) at Northwest Stadium.",
+    "Atlanta Falcons: 15th in the NFC. Washington Commanders: 2nd in NFC East."
    ]
   },
   {
    "wk": 16,
    "opp": "TB",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "NO",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "@CAR",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -224,7 +227,7 @@
    "name": "Andy Dalton",
    "short": "Dalton",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 39,
    "ht": "6'2",
    "wt": 220,
@@ -233,19 +236,19 @@
    "st": [
     [
      "503",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "3",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "2",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "3",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -258,7 +261,7 @@
    "name": "Bijan Robinson",
    "short": "Robinson",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 24,
    "ht": "5'11",
    "wt": 215,
@@ -266,20 +269,20 @@
    "col": "Texas",
    "st": [
     [
-     "1 151",
-     "Juoksujaardit"
+     "1,151",
+     "Rushing yards"
     ],
     [
      "7",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "46",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "385",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -301,18 +304,18 @@
    "st": [
     [
      "361",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "39",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Charlie Woerner"
@@ -323,7 +326,7 @@
    "name": "Jake Matthews",
    "short": "Matthews",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 34,
    "ht": "6'5",
    "wt": 310,
@@ -340,7 +343,7 @@
    "name": "Matthew Bergeron",
    "short": "Bergeron",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 26,
    "ht": "6'5",
    "wt": 315,
@@ -357,7 +360,7 @@
    "name": "Corey Levin",
    "short": "Levin",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 32,
    "ht": "6'4",
    "wt": 307,
@@ -374,7 +377,7 @@
    "name": "Chris Lindstrom",
    "short": "Lindstrom",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 29,
    "ht": "6'4",
    "wt": 310,
@@ -391,7 +394,7 @@
    "name": "Jawaan Taylor",
    "short": "Taylor",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 29,
    "ht": "6'5",
    "wt": 312,
@@ -408,7 +411,7 @@
    "name": "Drake London",
    "short": "London",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 25,
    "ht": "6'4",
    "wt": 215,
@@ -416,16 +419,16 @@
    "col": "USC",
    "st": [
     [
-     "1 123",
-     "Vastaanottojaardit"
+     "1,123",
+     "Receiving yards"
     ],
     [
      "72",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -438,7 +441,7 @@
    "name": "Jahan Dotson",
    "short": "Dotson",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 26,
    "ht": "5'11",
    "wt": 184,
@@ -447,15 +450,15 @@
    "st": [
     [
      "423",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "20",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -468,7 +471,7 @@
    "name": "Zachariah Branch",
    "short": "Branch",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 22,
    "ht": "5'10",
    "wt": 180,
@@ -477,11 +480,11 @@
    "st": [
     [
      "100",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "15",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 19,
@@ -494,7 +497,7 @@
    "name": "Maason Smith",
    "short": "Smith",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 24,
    "ht": "6'5",
    "wt": 306,
@@ -503,11 +506,11 @@
    "st": [
     [
      "31",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -529,14 +532,14 @@
    "st": [
     [
      "36",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 40,
    "bk": "Anterio Thompson"
@@ -547,7 +550,7 @@
    "name": "Brandon Dorlus",
    "short": "Dorlus",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'3",
    "wt": 295,
@@ -556,14 +559,14 @@
    "st": [
     [
      "24",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "Zach Harrison"
@@ -574,7 +577,7 @@
    "name": "Cameron Thomas",
    "short": "Thomas",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 26,
    "ht": "6'4",
    "wt": 265,
@@ -583,11 +586,11 @@
    "st": [
     [
      "40",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -600,7 +603,7 @@
    "name": "Kendal Daniels",
    "short": "Daniels",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 24,
    "ht": "6'5",
    "wt": 242,
@@ -609,15 +612,15 @@
    "st": [
     [
      "92",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -630,7 +633,7 @@
    "name": "Harold Perkins Jr.",
    "short": "Perkins Jr.",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 22,
    "ht": "6'0",
    "wt": 223,
@@ -639,11 +642,11 @@
    "st": [
     [
      "56",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 60,
@@ -656,7 +659,7 @@
    "name": "James Pearce Jr.",
    "short": "Pearce Jr.",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 23,
    "ht": "6'5",
    "wt": 243,
@@ -664,8 +667,8 @@
    "col": "Tennessee",
    "st": [
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -678,7 +681,7 @@
    "name": "A.J. Terrell Jr.",
    "short": "Terrell Jr.",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 28,
    "ht": "6'1",
    "wt": 200,
@@ -687,7 +690,7 @@
    "st": [
     [
      "39",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -709,7 +712,7 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 64,
@@ -731,15 +734,15 @@
    "st": [
     [
      "85",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -752,7 +755,7 @@
    "name": "C.J. Henderson",
    "short": "Henderson",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 28,
    "ht": "6'1",
    "wt": 205,
@@ -761,10 +764,10 @@
    "st": [
     [
      "50",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 44,
    "bk": "Mike Hughes"
@@ -792,7 +795,7 @@
    "name": "Jake Bailey",
    "short": "Bailey",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 29,
    "ht": "6'2",
    "wt": 212,
@@ -809,7 +812,7 @@
    "name": "Jake Moody",
    "short": "Moody",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 27,
    "ht": "6'1",
    "wt": 210,
@@ -826,7 +829,7 @@
    "name": "Olamide Zaccheaus",
    "short": "Zaccheaus",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 29,
    "ht": "5'8",
    "wt": 194,
@@ -835,11 +838,11 @@
    "st": [
     [
      "43",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "8",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -855,7 +858,7 @@
     "name": "Jack Strand",
     "short": "Strand",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 22,
     "ht": "6'5",
     "wt": 240,
@@ -864,18 +867,18 @@
     "st": [
      [
       "59",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "1",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "16",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 59 syöttöjaardia"
+    "desc": "QB · 59 pass yds"
    },
    {
     "u": "off",
@@ -883,7 +886,7 @@
     "name": "Khalil Herbert",
     "short": "Herbert",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 28,
     "ht": "5'9",
     "wt": 212,
@@ -892,18 +895,18 @@
     "st": [
      [
       "28",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "9",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "60",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 28 juoksujaardia"
+    "desc": "RB · 28 rush yds"
    },
    {
     "u": "off",
@@ -920,18 +923,18 @@
     "st": [
      [
       "48",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "6",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 48 vastaanottojaardia"
+    "desc": "TE · 48 rec yds"
    },
    {
     "u": "off",
@@ -939,7 +942,7 @@
     "name": "Cameron Williams",
     "short": "Williams",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 23,
     "ht": "6'6",
     "wt": 317,
@@ -954,7 +957,7 @@
     "name": "Kyle Hinton",
     "short": "Hinton",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 28,
     "ht": "6'2",
     "wt": 315,
@@ -969,7 +972,7 @@
     "name": "Andrew Vorhees",
     "short": "Vorhees",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 27,
     "ht": "6'6",
     "wt": 320,
@@ -984,7 +987,7 @@
     "name": "Ethan Onianwa",
     "short": "Onianwa",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 23,
     "ht": "6'7",
     "wt": 331,
@@ -999,7 +1002,7 @@
     "name": "Chris Blair",
     "short": "Blair",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 29,
     "ht": "6'2",
     "wt": 215,
@@ -1008,14 +1011,14 @@
     "st": [
      [
       "51",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 51 vastaanottojaardia"
+    "desc": "WR · 51 rec yds"
    }
   ],
   "def": [
@@ -1025,7 +1028,7 @@
     "name": "LaCale London",
     "short": "London",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 29,
     "ht": "6'3",
     "wt": 297,
@@ -1034,15 +1037,15 @@
     "st": [
      [
       "41",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "DE · 41 taklausta"
+    "inj": "Questionable",
+    "desc": "DE · 41 tackles"
    },
    {
     "u": "def",
@@ -1057,7 +1060,7 @@
     "exp": 0,
     "col": "Washington",
     "st": [],
-    "inj": "Pois",
+    "inj": "Out",
     "desc": "NT"
    },
    {
@@ -1066,7 +1069,7 @@
     "name": "Zach Harrison",
     "short": "Harrison",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 25,
     "ht": "6'5",
     "wt": 270,
@@ -1075,14 +1078,14 @@
     "st": [
      [
       "30",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 30 taklausta"
+    "desc": "DE · 30 tackles"
    },
    {
     "u": "def",
@@ -1090,7 +1093,7 @@
     "name": "Za'Darius Smith",
     "short": "Smith",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 34,
     "ht": "6'4",
     "wt": 270,
@@ -1099,14 +1102,14 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "5,5",
-      "Säkit"
+      "5.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 13 taklausta"
+    "desc": "OLB · 13 tackles"
    },
    {
     "u": "def",
@@ -1114,7 +1117,7 @@
     "name": "Josh Woods",
     "short": "Woods",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 30,
     "ht": "6'1",
     "wt": 235,
@@ -1123,10 +1126,10 @@
     "st": [
      [
       "22",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 22 taklausta"
+    "desc": "ILB · 22 tackles"
    },
    {
     "u": "def",
@@ -1134,7 +1137,7 @@
     "name": "Brian Asamoah II",
     "short": "Asamoah II",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 26,
     "ht": "6'1",
     "wt": 230,
@@ -1143,10 +1146,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 15 taklausta"
+    "desc": "ILB · 15 tackles"
    },
    {
     "u": "def",
@@ -1154,7 +1157,7 @@
     "name": "Yasir Abdullah",
     "short": "Abdullah",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 26,
     "ht": "6'1",
     "wt": 240,
@@ -1169,7 +1172,7 @@
     "name": "Mike Ford Jr.",
     "short": "Ford Jr.",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 31,
     "ht": "6'0",
     "wt": 199,
@@ -1178,10 +1181,10 @@
     "st": [
      [
       "12",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 12 taklausta"
+    "desc": "CB · 12 tackles"
    }
   ],
   "st": []
@@ -1234,43 +1237,43 @@
  },
  "kpis": [
   [
-   "332,5",
-   "jaardia / ottelu"
+   "332.5",
+   "passing yards per game"
   ],
   [
-   "122,5",
-   "juoksujaardia / ottelu"
+   "122.5",
+   "rushing yards per game"
   ],
   [
    "25",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "11",
-   "riistoa (4 INT, 7 kaatunutta palloa)"
+   "takeaways (4 INT, 7 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-93",
-   "pisteero kaudella (240 tehty, 333 päästetty)"
+   "point differential (240 scored, 333 allowed)"
   ],
   [
    "1–6",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "6",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "72,7 %",
-   "kenttämaaleista onnistunut (16/22)"
+   "72.7%",
+   "field goals made (16 of 22)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

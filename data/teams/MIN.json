@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Kevin O'Connell",
   "season": 2026,
   "record": "10–3",
-  "ppg": "19,5",
-  "papg": "15,5",
+  "ppg": "19.5",
+  "papg": "15.5",
   "color": "#4f2683",
   "color2": "#ffc62f"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "DET",
   "title": "Detroit Lions (10–3)",
-  "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
+  "short": "SUN 12/20",
+  "kick": "2026-12-21T01:20Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "GB",
    "pf": 39,
    "pa": 22,
-   "head": "Carson Wentz syötti 133 jaardia ja 3 TD:tä",
+   "head": "Carson Wentz throws for 133 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 39–22 Green Bay Packers.",
-    "Carson Wentz syötti: 12/19, 133 jaardia, 3 TD. Jordan Mason juoksi: 15 yritystä, 59 jaardia, 1 TD. Justin Jefferson nappasi: 8 koppia, 92 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Minnesota Vikings beat the Green Bay Packers 39–22 at U.S. Bank Stadium.",
+    "Vikings: Carson Wentz 12/19, 133 yds, 3 TD; Jordan Mason 15 car, 59 yds, 1 TD; Justin Jefferson 8 rec, 92 yds, 2 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@CHI",
    "pf": 9,
    "pa": 3,
-   "head": "Carson Wentz syötti 143 jaardia",
+   "head": "Carson Wentz throws for 143 yards",
    "recap": [
-    "Vierasottelu (Soldier Field): Minnesota Vikings 9–3 Chicago Bears.",
-    "Carson Wentz syötti: 11/20, 143 jaardia. Aaron Jones Sr. juoksi: 23 yritystä, 105 jaardia. Justin Jefferson nappasi: 3 koppia, 55 jaardia.",
-    "Ottelun jälkeen tilanne 2–0."
+    "The Minnesota Vikings beat the Chicago Bears 9–3 at Soldier Field.",
+    "Vikings: Carson Wentz 11/20, 143 yds; Aaron Jones Sr. 23 car, 105 yds; Justin Jefferson 3 rec, 55 yds.",
+    "Record after the game: 2–0."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@TB",
    "pf": 23,
    "pa": 16,
-   "head": "Kyler Murray syötti 168 jaardia ja 1 TD:n",
+   "head": "Kyler Murray throws for 168 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Raymond James Stadium): Minnesota Vikings 23–16 Tampa Bay Buccaneers.",
-    "Kyler Murray syötti: 15/29, 168 jaardia, 1 TD, 1 sieppausta. Aaron Jones Sr. juoksi: 17 yritystä, 58 jaardia. Jordan Addison nappasi: 5 koppia, 90 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–0."
+    "The Minnesota Vikings beat the Tampa Bay Buccaneers 23–16 at Raymond James Stadium.",
+    "Vikings: Kyler Murray 15/29, 168 yds, 1 TD, 1 INT; Aaron Jones Sr. 17 car, 58 yds; Jordan Addison 5 rec, 90 yds, 1 TD.",
+    "Record after the game: 3–0."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "MIA",
    "pf": 15,
    "pa": 10,
-   "head": "Kyler Murray syötti 247 jaardia",
+   "head": "Kyler Murray throws for 247 yards",
    "recap": [
-    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 15–10 Miami Dolphins.",
-    "Kyler Murray syötti: 27/37, 247 jaardia. Aaron Jones Sr. juoksi: 20 yritystä, 94 jaardia. T.J. Hockenson nappasi: 13 koppia, 119 jaardia.",
-    "Ottelun jälkeen tilanne 4–0."
+    "The Minnesota Vikings beat the Miami Dolphins 15–10 at U.S. Bank Stadium.",
+    "Vikings: Kyler Murray 27/37, 247 yds; Aaron Jones Sr. 20 car, 94 yds; T.J. Hockenson 13 rec, 119 yds.",
+    "Record after the game: 4–0."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@NO",
    "pf": 23,
    "pa": 13,
-   "head": "Kyler Murray syötti 229 jaardia ja 1 TD:n",
+   "head": "Kyler Murray throws for 229 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Caesars Superdome): Minnesota Vikings 23–13 New Orleans Saints.",
-    "Kyler Murray syötti: 24/30, 229 jaardia, 1 TD. Aaron Jones Sr. juoksi: 25 yritystä, 113 jaardia, 1 TD. Justin Jefferson nappasi: 6 koppia, 79 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–0."
+    "The Minnesota Vikings beat the New Orleans Saints 23–13 at Caesars Superdome.",
+    "Vikings: Kyler Murray 24/30, 229 yds, 1 TD; Aaron Jones Sr. 25 car, 113 yds, 1 TD; Justin Jefferson 6 rec, 79 yds, 1 TD.",
+    "Record after the game: 5–0."
    ]
   },
   {
@@ -94,11 +95,11 @@
    "opp": "IND",
    "pf": 16,
    "pa": 10,
-   "head": "Kyler Murray syötti 150 jaardia ja 1 TD:n",
+   "head": "Kyler Murray throws for 150 yards, 1 TD",
    "recap": [
-    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 16–10 Indianapolis Colts.",
-    "Kyler Murray syötti: 14/24, 150 jaardia, 1 TD. Jordan Mason juoksi: 15 yritystä, 68 jaardia. Justin Jefferson nappasi: 4 koppia, 44 jaardia.",
-    "Ottelun jälkeen tilanne 6–0."
+    "The Minnesota Vikings beat the Indianapolis Colts 16–10 at U.S. Bank Stadium.",
+    "Vikings: Kyler Murray 14/24, 150 yds, 1 TD; Jordan Mason 15 car, 68 yds; Justin Jefferson 4 rec, 44 yds.",
+    "Record after the game: 6–0."
    ]
   },
   {
@@ -106,11 +107,11 @@
    "opp": "@DET",
    "pf": 15,
    "pa": 19,
-   "head": "Kyler Murray syötti 210 jaardia ja 2 TD:tä",
+   "head": "Kyler Murray throws for 210 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Ford Field): Minnesota Vikings 15–19 Detroit Lions.",
-    "Kyler Murray syötti: 17/29, 210 jaardia, 2 TD, 1 sieppausta. Kyler Murray juoksi: 4 yritystä, 35 jaardia. Jordan Addison nappasi: 3 koppia, 66 jaardia.",
-    "Ottelun jälkeen tilanne 6–1."
+    "The Minnesota Vikings fell to the Detroit Lions 19–15 at Ford Field.",
+    "Vikings: Kyler Murray 17/29, 210 yds, 2 TD, 1 INT; Kyler Murray 4 car, 35 yds; Jordan Addison 3 rec, 66 yds.",
+    "Record after the game: 6–1."
    ]
   },
   {
@@ -118,11 +119,11 @@
    "opp": "BUF",
    "pf": 6,
    "pa": 23,
-   "head": "Carson Wentz syötti 81 jaardia",
+   "head": "Carson Wentz throws for 81 yards",
    "recap": [
-    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 6–23 Buffalo Bills.",
-    "Carson Wentz syötti: 8/25, 81 jaardia, 2 sieppausta. Jordan Mason juoksi: 6 yritystä, 35 jaardia. Justin Jefferson nappasi: 3 koppia, 58 jaardia.",
-    "Ottelun jälkeen tilanne 6–2."
+    "The Minnesota Vikings fell to the Buffalo Bills 23–6 at U.S. Bank Stadium.",
+    "Vikings: Carson Wentz 8/25, 81 yds, 2 INT; Jordan Mason 6 car, 35 yds; Justin Jefferson 3 rec, 58 yds.",
+    "Record after the game: 6–2."
    ]
   },
   {
@@ -130,11 +131,11 @@
    "opp": "@GB",
    "pf": 30,
    "pa": 10,
-   "head": "Kirk Cousins syötti 207 jaardia ja 2 TD:tä",
+   "head": "Kirk Cousins throws for 207 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Lambeau Field): Minnesota Vikings 30–10 Green Bay Packers.",
-    "Kirk Cousins syötti: 21/31, 207 jaardia, 2 TD, 1 sieppausta. Jordan Mason juoksi: 16 yritystä, 59 jaardia. Justin Jefferson nappasi: 9 koppia, 74 jaardia.",
-    "Ottelun jälkeen tilanne 7–2."
+    "The Minnesota Vikings beat the Green Bay Packers 30–10 at Lambeau Field.",
+    "Vikings: Kirk Cousins 21/31, 207 yds, 2 TD, 1 INT; Jordan Mason 16 car, 59 yds; Justin Jefferson 9 rec, 74 yds.",
+    "Record after the game: 7–2."
    ]
   },
   {
@@ -142,11 +143,11 @@
    "opp": "@SF",
    "pf": 10,
    "pa": 35,
-   "head": "Kirk Cousins syötti 235 jaardia",
+   "head": "Kirk Cousins throws for 235 yards",
    "recap": [
-    "Vierasottelu (Estadio Banorte): Minnesota Vikings 10–35 San Francisco 49ers.",
-    "Kirk Cousins syötti: 26/38, 235 jaardia, 1 sieppausta. Jordan Mason juoksi: 11 yritystä, 38 jaardia. Justin Jefferson nappasi: 7 koppia, 86 jaardia.",
-    "Ottelun jälkeen tilanne 7–3."
+    "The Minnesota Vikings fell to the San Francisco 49ers 35–10 at Estadio Banorte.",
+    "Vikings: Kirk Cousins 26/38, 235 yds, 1 INT; Jordan Mason 11 car, 38 yds; Justin Jefferson 7 rec, 86 yds.",
+    "Record after the game: 7–3."
    ]
   },
   {
@@ -154,11 +155,11 @@
    "opp": "ATL",
    "pf": 28,
    "pa": 14,
-   "head": "Kirk Cousins syötti 186 jaardia ja 1 TD:n",
+   "head": "Kirk Cousins throws for 186 yards, 1 TD",
    "recap": [
-    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 28–14 Atlanta Falcons.",
-    "Kirk Cousins syötti: 19/29, 186 jaardia, 1 TD, 1 sieppausta. Jordan Mason juoksi: 12 yritystä, 58 jaardia, 1 TD. Justin Jefferson nappasi: 8 koppia, 74 jaardia.",
-    "Ottelun jälkeen tilanne 8–3."
+    "The Minnesota Vikings beat the Atlanta Falcons 28–14 at U.S. Bank Stadium.",
+    "Vikings: Kirk Cousins 19/29, 186 yds, 1 TD, 1 INT; Jordan Mason 12 car, 58 yds, 1 TD; Justin Jefferson 8 rec, 74 yds.",
+    "Record after the game: 8–3."
    ]
   },
   {
@@ -166,11 +167,11 @@
    "opp": "CAR",
    "pf": 30,
    "pa": 17,
-   "head": "Kirk Cousins syötti 382 jaardia ja 2 TD:tä",
+   "head": "Kirk Cousins throws for 382 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (U.S. Bank Stadium): Minnesota Vikings 30–17 Carolina Panthers.",
-    "Kirk Cousins syötti: 28/42, 382 jaardia, 2 TD, 1 sieppausta. Aaron Jones Sr. juoksi: 11 yritystä, 56 jaardia. Justin Jefferson nappasi: 13 koppia, 219 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 9–3."
+    "The Minnesota Vikings beat the Carolina Panthers 30–17 at U.S. Bank Stadium.",
+    "Vikings: Kirk Cousins 28/42, 382 yds, 2 TD, 1 INT; Aaron Jones Sr. 11 car, 56 yds; Justin Jefferson 13 rec, 219 yds, 1 TD.",
+    "Record after the game: 9–3."
    ]
   },
   {
@@ -178,46 +179,48 @@
    "opp": "@NE",
    "pf": 10,
    "pa": 9,
-   "head": "Kirk Cousins syötti 266 jaardia",
+   "head": "Kirk Cousins throws for 266 yards",
    "recap": [
-    "Vierasottelu (Gillette Stadium): Minnesota Vikings 10–9 New England Patriots.",
-    "Kirk Cousins syötti: 24/38, 266 jaardia, 2 sieppausta. Jordan Mason juoksi: 12 yritystä, 38 jaardia, 1 TD. Justin Jefferson nappasi: 7 koppia, 83 jaardia.",
-    "Ottelun jälkeen tilanne 10–3."
+    "The Minnesota Vikings beat the New England Patriots 10–9 at Gillette Stadium.",
+    "Vikings: Kirk Cousins 24/38, 266 yds, 2 INT; Jordan Mason 12 car, 38 yds, 1 TD; Justin Jefferson 7 rec, 83 yds.",
+    "Record after the game: 10–3."
    ]
   },
   {
    "wk": 15,
    "opp": "DET",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-21T01:20Z",
    "upcoming": true,
-   "head": "Kotona Detroit Lions (10–3)",
-   "when": "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC",
+   "head": "vs. Detroit Lions (10–3)",
+   "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
    "preview": [
-    "Minnesota Vikings (10–3) isännöi Detroit Lions -joukkueen (10–3), U.S. Bank Stadium.",
-    "Minnesota Vikings: 5. sijalla, NFC. Detroit Lions: 5. sijalla, NFC.",
-    "Su 20.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC."
+    "The Minnesota Vikings (10–3) host the Detroit Lions (10–3) at U.S. Bank Stadium.",
+    "Minnesota Vikings: 5th in the NFC. Detroit Lions: 5th in the NFC."
    ]
   },
   {
    "wk": 16,
    "opp": "WAS",
-   "label": "LA 26.12.",
+   "label": "SAT 12/26",
+   "kick": "2026-12-27T01:00Z",
    "future": true,
-   "when": "La 26.12. · 20.00 ET = su 03.00 Suomen aikaa · NFL Net"
+   "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net"
   },
   {
    "wk": 17,
    "opp": "@NYJ",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
   },
   {
    "wk": 18,
    "opp": "CHI",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +230,7 @@
    "name": "Kirk Cousins",
    "short": "Cousins",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 38,
    "ht": "6'3",
    "wt": 209,
@@ -235,20 +238,20 @@
    "col": "Michigan State",
    "st": [
     [
-     "1 276",
-     "Syöttöjaardit"
+     "1,276",
+     "Passing yards"
     ],
     [
      "5",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "6",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "12",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -261,7 +264,7 @@
    "name": "Jordan Mason",
    "short": "Mason",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 27,
    "ht": "5'11",
    "wt": 230,
@@ -270,19 +273,19 @@
    "st": [
     [
      "430",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "4",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "5",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "15",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -304,18 +307,18 @@
    "st": [
     [
      "572",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "55",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Ben Yurosek"
@@ -326,7 +329,7 @@
    "name": "Christian Darrisaw",
    "short": "Darrisaw",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 27,
    "ht": "6'5",
    "wt": 315,
@@ -343,7 +346,7 @@
    "name": "Joe Huber",
    "short": "Huber",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 24,
    "ht": "6'5",
    "wt": 310,
@@ -360,7 +363,7 @@
    "name": "Blake Brandel",
    "short": "Brandel",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 29,
    "ht": "6'6",
    "wt": 315,
@@ -377,7 +380,7 @@
    "name": "Will Fries",
    "short": "Fries",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 28,
    "ht": "6'6",
    "wt": 321,
@@ -394,7 +397,7 @@
    "name": "Brian O'Neill",
    "short": "O'Neill",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 31,
    "ht": "6'7",
    "wt": 310,
@@ -411,7 +414,7 @@
    "name": "Justin Jefferson",
    "short": "Jefferson",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 27,
    "ht": "6'1",
    "wt": 195,
@@ -420,15 +423,15 @@
    "st": [
     [
      "929",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "75",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +444,7 @@
    "name": "Jordan Addison",
    "short": "Addison",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 24,
    "ht": "5'11",
    "wt": 179,
@@ -450,15 +453,15 @@
    "st": [
     [
      "358",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "26",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -471,7 +474,7 @@
    "name": "Tai Felton",
    "short": "Felton",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 23,
    "ht": "6'1",
    "wt": 186,
@@ -480,11 +483,11 @@
    "st": [
     [
      "149",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "15",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 19,
@@ -497,7 +500,7 @@
    "name": "Levi Drake Rodriguez",
    "short": "Rodriguez",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 26,
    "ht": "6'2",
    "wt": 307,
@@ -506,11 +509,11 @@
    "st": [
     [
      "32",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -532,7 +535,7 @@
    "st": [
     [
      "14",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 50,
@@ -545,7 +548,7 @@
    "name": "Jalen Redmond",
    "short": "Redmond",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 27,
    "ht": "6'3",
    "wt": 305,
@@ -554,11 +557,11 @@
    "st": [
     [
      "48",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,0",
-     "Säkit"
+     "5.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -571,7 +574,7 @@
    "name": "Kyle Van Noy",
    "short": "Van Noy",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 35,
    "ht": "6'3",
    "wt": 255,
@@ -580,11 +583,11 @@
    "st": [
     [
      "22",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -597,7 +600,7 @@
    "name": "Eric Wilson",
    "short": "Wilson",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 32,
    "ht": "6'1",
    "wt": 231,
@@ -606,11 +609,11 @@
    "st": [
     [
      "74",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "6,0",
-     "Säkit"
+     "6.0",
+     "Sacks"
     ]
    ],
    "x": 40,
@@ -623,7 +626,7 @@
    "name": "Blake Cashman",
    "short": "Cashman",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 30,
    "ht": "6'1",
    "wt": 235,
@@ -632,11 +635,11 @@
    "st": [
     [
      "93",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,5",
-     "Säkit"
+     "5.5",
+     "Sacks"
     ]
    ],
    "x": 60,
@@ -649,7 +652,7 @@
    "name": "Dallas Turner",
    "short": "Turner",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 23,
    "ht": "6'3",
    "wt": 247,
@@ -658,11 +661,11 @@
    "st": [
     [
      "35",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "8,5",
-     "Säkit"
+     "8.5",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -675,7 +678,7 @@
    "name": "Isaiah Rodgers",
    "short": "Rodgers",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 28,
    "ht": "5'10",
    "wt": 180,
@@ -684,11 +687,11 @@
    "st": [
     [
      "29",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -710,11 +713,11 @@
    "st": [
     [
      "81",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -736,15 +739,15 @@
    "st": [
     [
      "26",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -757,7 +760,7 @@
    "name": "James Pierre",
    "short": "Pierre",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 30,
    "ht": "6'2",
    "wt": 185,
@@ -766,11 +769,11 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -800,7 +803,7 @@
    "name": "Brett Thorson",
    "short": "Thorson",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 26,
    "ht": "6'1",
    "wt": 237,
@@ -817,7 +820,7 @@
    "name": "Will Reichard",
    "short": "Reichard",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 25,
    "ht": "6'1",
    "wt": 190,
@@ -834,7 +837,7 @@
    "name": "Myles Price",
    "short": "Price",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "5'9",
    "wt": 183,
@@ -843,18 +846,18 @@
    "st": [
     [
      "107",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "14",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "12",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Tai Felton"
@@ -868,7 +871,7 @@
     "name": "Kyler Murray",
     "short": "Murray",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 29,
     "ht": "5'10",
     "wt": 207,
@@ -876,23 +879,23 @@
     "col": "Oklahoma",
     "st": [
      [
-      "1 022",
-      "Syöttöjaardit"
+      "1,022",
+      "Passing yards"
      ],
      [
       "5",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "3",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "167",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 1 022 syöttöjaardia"
+    "desc": "QB · 1,022 pass yds"
    },
    {
     "u": "off",
@@ -900,7 +903,7 @@
     "name": "Aaron Jones Sr.",
     "short": "Jones Sr.",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 32,
     "ht": "5'10",
     "wt": 208,
@@ -909,22 +912,22 @@
     "st": [
      [
       "681",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "5",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "26",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "191",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 681 juoksujaardia"
+    "desc": "RB · 681 rush yds"
    },
    {
     "u": "off",
@@ -941,14 +944,14 @@
     "st": [
      [
       "81",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "TE · 81 vastaanottojaardia"
+    "desc": "TE · 81 rec yds"
    },
    {
     "u": "off",
@@ -956,7 +959,7 @@
     "name": "Ryan Van Demark",
     "short": "Van Demark",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 28,
     "ht": "6'7",
     "wt": 307,
@@ -971,7 +974,7 @@
     "name": "Caleb Tiernan",
     "short": "Tiernan",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 23,
     "ht": "6'7",
     "wt": 323,
@@ -986,7 +989,7 @@
     "name": "Michael Jurgens",
     "short": "Jurgens",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 26,
     "ht": "6'5",
     "wt": 311,
@@ -1001,7 +1004,7 @@
     "name": "Cody White",
     "short": "White",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 28,
     "ht": "6'3",
     "wt": 227,
@@ -1015,7 +1018,7 @@
     "name": "Jeshaun Jones",
     "short": "Jones",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 26,
     "ht": "6'1",
     "wt": 188,
@@ -1024,14 +1027,14 @@
     "st": [
      [
       "40",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 40 vastaanottojaardia"
+    "desc": "WR · 40 rec yds"
    }
   ],
   "def": [
@@ -1041,7 +1044,7 @@
     "name": "Elijah Williams",
     "short": "Williams",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'3",
     "wt": 298,
@@ -1050,14 +1053,14 @@
     "st": [
      [
       "17",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 17 taklausta"
+    "desc": "DE · 17 tackles"
    },
    {
     "u": "def",
@@ -1074,10 +1077,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "NT · 15 taklausta"
+    "desc": "NT · 15 tackles"
    },
    {
     "u": "def",
@@ -1085,7 +1088,7 @@
     "name": "Tyrion Ingram-Dawkins",
     "short": "Ingram-Dawkins",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'5",
     "wt": 290,
@@ -1094,14 +1097,14 @@
     "st": [
      [
       "29",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 29 taklausta"
+    "desc": "DE · 29 tackles"
    },
    {
     "u": "def",
@@ -1109,7 +1112,7 @@
     "name": "Jake Golday",
     "short": "Golday",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'4",
     "wt": 240,
@@ -1118,10 +1121,10 @@
     "st": [
      [
       "26",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 26 taklausta"
+    "desc": "OLB · 26 tackles"
    },
    {
     "u": "def",
@@ -1129,7 +1132,7 @@
     "name": "Ivan Pace Jr.",
     "short": "Pace Jr.",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "5'10",
     "wt": 236,
@@ -1138,14 +1141,14 @@
     "st": [
      [
       "53",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "ILB · 53 taklausta"
+    "desc": "ILB · 53 tackles"
    },
    {
     "u": "def",
@@ -1153,7 +1156,7 @@
     "name": "Josh Ross",
     "short": "Ross",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 27,
     "ht": "6'0",
     "wt": 229,
@@ -1168,7 +1171,7 @@
     "name": "Chaz Chambliss",
     "short": "Chambliss",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 24,
     "ht": "6'1",
     "wt": 244,
@@ -1177,10 +1180,10 @@
     "st": [
      [
       "12",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 12 taklausta"
+    "desc": "OLB · 12 tackles"
    },
    {
     "u": "def",
@@ -1188,7 +1191,7 @@
     "name": "Charles Demmings",
     "short": "Demmings",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 23,
     "ht": "6'1",
     "wt": 193,
@@ -1197,10 +1200,10 @@
     "st": [
      [
       "2",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "CB · 2 sieppausta"
+    "desc": "CB · 2 INT"
    }
   ],
   "st": []
@@ -1253,43 +1256,43 @@
  },
  "kpis": [
   [
-   "315,6",
-   "jaardia / ottelu"
+   "315.6",
+   "passing yards per game"
   ],
   [
-   "104,7",
-   "juoksujaardia / ottelu"
+   "104.7",
+   "rushing yards per game"
   ],
   [
    "47",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "23",
-   "riistoa (15 INT, 8 kaatunutta palloa)"
+   "takeaways (15 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+53",
-   "pisteero kaudella (254 tehty, 201 päästetty)"
+   "point differential (254 scored, 201 allowed)"
   ],
   [
    "5–1",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "5–2",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "3",
-   "voittoa putkeen"
+   "straight wins"
   ],
   [
-   "84,8 %",
-   "kenttämaaleista onnistunut (28/33)"
+   "84.8%",
+   "field goals made (28 of 33)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

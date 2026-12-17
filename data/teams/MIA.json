@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Jeff Hafley",
   "season": 2026,
   "record": "1–12",
-  "ppg": "15,5",
-  "papg": "26,4",
+  "ppg": "15.5",
+  "papg": "26.4",
   "color": "#008e97",
   "color2": "#fc4c02"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "GB",
   "title": "Green Bay Packers (7–6)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@LV",
    "pf": 13,
    "pa": 27,
-   "head": "Malik Willis syötti 220 jaardia",
+   "head": "Malik Willis throws for 220 yards",
    "recap": [
-    "Vierasottelu (Allegiant Stadium): Miami Dolphins 13–27 Las Vegas Raiders.",
-    "Malik Willis syötti: 15/27, 220 jaardia, 1 sieppausta. Malik Willis juoksi: 6 yritystä, 39 jaardia, 1 TD. Caleb Douglas nappasi: 5 koppia, 94 jaardia.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Miami Dolphins fell to the Las Vegas Raiders 27–13 at Allegiant Stadium.",
+    "Dolphins: Malik Willis 15/27, 220 yds, 1 INT; Malik Willis 6 car, 39 yds, 1 TD; Caleb Douglas 5 rec, 94 yds.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@SF",
    "pf": 13,
    "pa": 35,
-   "head": "Malik Willis syötti 197 jaardia ja 1 TD:n",
+   "head": "Malik Willis throws for 197 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Levi's Stadium): Miami Dolphins 13–35 San Francisco 49ers.",
-    "Malik Willis syötti: 14/23, 197 jaardia, 1 TD. De'Von Achane juoksi: 20 yritystä, 74 jaardia. Ryan Miller nappasi: 1 koppi, 77 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Miami Dolphins fell to the San Francisco 49ers 35–13 at Levi's Stadium.",
+    "Dolphins: Malik Willis 14/23, 197 yds, 1 TD; De'Von Achane 20 car, 74 yds; Ryan Miller 1 rec, 77 yds, 1 TD.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "KC",
    "pf": 10,
    "pa": 24,
-   "head": "Malik Willis syötti 210 jaardia",
+   "head": "Malik Willis throws for 210 yards",
    "recap": [
-    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 10–24 Kansas City Chiefs.",
-    "Malik Willis syötti: 20/36, 210 jaardia, 1 sieppausta. Malik Willis juoksi: 9 yritystä, 56 jaardia. Chris Bell nappasi: 4 koppia, 67 jaardia.",
-    "Ottelun jälkeen tilanne 0–3."
+    "The Miami Dolphins fell to the Kansas City Chiefs 24–10 at Hard Rock Stadium.",
+    "Dolphins: Malik Willis 20/36, 210 yds, 1 INT; Malik Willis 9 car, 56 yds; Chris Bell 4 rec, 67 yds.",
+    "Record after the game: 0–3."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@MIN",
    "pf": 10,
    "pa": 15,
-   "head": "Ollie Gordon II juoksi 100 jaardia ja 1 TD:n",
+   "head": "Ollie Gordon II runs for 100 yards, 1 TD",
    "recap": [
-    "Vierasottelu (U.S. Bank Stadium): Miami Dolphins 10–15 Minnesota Vikings.",
-    "Malik Willis syötti: 9/17, 85 jaardia. Ollie Gordon II juoksi: 9 yritystä, 100 jaardia, 1 TD. Malik Washington nappasi: 5 koppia, 67 jaardia.",
-    "Ottelun jälkeen tilanne 0–4."
+    "The Miami Dolphins fell to the Minnesota Vikings 15–10 at U.S. Bank Stadium.",
+    "Dolphins: Malik Willis 9/17, 85 yds; Ollie Gordon II 9 car, 100 yds, 1 TD; Malik Washington 5 rec, 67 yds.",
+    "Record after the game: 0–4."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "CIN",
    "pf": 24,
    "pa": 31,
-   "head": "Malik Willis syötti 137 jaardia ja 1 TD:n",
+   "head": "Malik Willis throws for 137 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 24–31 Cincinnati Bengals.",
-    "Malik Willis syötti: 15/27, 137 jaardia, 1 TD, 2 sieppausta. Ollie Gordon II juoksi: 18 yritystä, 88 jaardia, 1 TD. Malik Washington nappasi: 6 koppia, 43 jaardia.",
-    "Ottelun jälkeen tilanne 0–5."
+    "The Miami Dolphins fell to the Cincinnati Bengals 31–24 at Hard Rock Stadium.",
+    "Dolphins: Malik Willis 15/27, 137 yds, 1 TD, 2 INT; Ollie Gordon II 18 car, 88 yds, 1 TD; Malik Washington 6 rec, 43 yds.",
+    "Record after the game: 0–5."
    ]
   },
   {
@@ -94,11 +95,11 @@
    "opp": "@NYJ",
    "pf": 28,
    "pa": 25,
-   "head": "Malik Willis syötti 208 jaardia ja 2 TD:tä",
+   "head": "Malik Willis throws for 208 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Miami Dolphins 28–25 New York Jets.",
-    "Malik Willis syötti: 14/21, 208 jaardia, 2 TD. Ollie Gordon II juoksi: 25 yritystä, 103 jaardia, 1 TD. Greg Dulcich nappasi: 5 koppia, 86 jaardia.",
-    "Ottelun jälkeen tilanne 1–5."
+    "The Miami Dolphins beat the New York Jets 28–25 at MetLife Stadium.",
+    "Dolphins: Malik Willis 14/21, 208 yds, 2 TD; Ollie Gordon II 25 car, 103 yds, 1 TD; Greg Dulcich 5 rec, 86 yds.",
+    "Record after the game: 1–5."
    ]
   },
   {
@@ -106,11 +107,11 @@
    "opp": "NE",
    "pf": 19,
    "pa": 24,
-   "head": "Malik Willis syötti 211 jaardia ja 2 TD:tä",
+   "head": "Malik Willis throws for 211 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 19–24 New England Patriots.",
-    "Malik Willis syötti: 21/32, 211 jaardia, 2 TD, 1 sieppausta. Ollie Gordon II juoksi: 19 yritystä, 69 jaardia. Kevin Coleman Jr. nappasi: 3 koppia, 46 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–6."
+    "The Miami Dolphins fell to the New England Patriots 24–19 at Hard Rock Stadium.",
+    "Dolphins: Malik Willis 21/32, 211 yds, 2 TD, 1 INT; Ollie Gordon II 19 car, 69 yds; Kevin Coleman Jr. 3 rec, 46 yds, 1 TD.",
+    "Record after the game: 1–6."
    ]
   },
   {
@@ -118,11 +119,11 @@
    "opp": "DET",
    "pf": 9,
    "pa": 19,
-   "head": "Malik Willis syötti 128 jaardia",
+   "head": "Malik Willis throws for 128 yards",
    "recap": [
-    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 9–19 Detroit Lions.",
-    "Malik Willis syötti: 13/25, 128 jaardia, 1 sieppausta. Ollie Gordon II juoksi: 16 yritystä, 55 jaardia. Caleb Douglas nappasi: 6 koppia, 70 jaardia.",
-    "Ottelun jälkeen tilanne 1–7."
+    "The Miami Dolphins fell to the Detroit Lions 19–9 at Hard Rock Stadium.",
+    "Dolphins: Malik Willis 13/25, 128 yds, 1 INT; Ollie Gordon II 16 car, 55 yds; Caleb Douglas 6 rec, 70 yds.",
+    "Record after the game: 1–7."
    ]
   },
   {
@@ -130,11 +131,11 @@
    "opp": "@IND",
    "pf": 22,
    "pa": 24,
-   "head": "Kyle McCord syötti 209 jaardia",
+   "head": "Kyle McCord throws for 209 yards",
    "recap": [
-    "Vierasottelu (Lucas Oil Stadium): Miami Dolphins 22–24 Indianapolis Colts.",
-    "Kyle McCord syötti: 17/32, 209 jaardia. Ollie Gordon II juoksi: 20 yritystä, 76 jaardia. Caleb Douglas nappasi: 3 koppia, 71 jaardia.",
-    "Ottelun jälkeen tilanne 1–8."
+    "The Miami Dolphins fell to the Indianapolis Colts 24–22 at Lucas Oil Stadium.",
+    "Dolphins: Kyle McCord 17/32, 209 yds; Ollie Gordon II 20 car, 76 yds; Caleb Douglas 3 rec, 71 yds.",
+    "Record after the game: 1–8."
    ]
   },
   {
@@ -142,11 +143,11 @@
    "opp": "@BUF",
    "pf": 9,
    "pa": 26,
-   "head": "Kyle McCord syötti 102 jaardia",
+   "head": "Kyle McCord throws for 102 yards",
    "recap": [
-    "Vierasottelu (Highmark Stadium): Miami Dolphins 9–26 Buffalo Bills.",
-    "Kyle McCord syötti: 12/33, 102 jaardia, 1 sieppausta. Ollie Gordon II juoksi: 11 yritystä, 69 jaardia. Malik Washington nappasi: 3 koppia, 30 jaardia.",
-    "Ottelun jälkeen tilanne 1–9."
+    "The Miami Dolphins fell to the Buffalo Bills 26–9 at Highmark Stadium.",
+    "Dolphins: Kyle McCord 12/33, 102 yds, 1 INT; Ollie Gordon II 11 car, 69 yds; Malik Washington 3 rec, 30 yds.",
+    "Record after the game: 1–9."
    ]
   },
   {
@@ -154,11 +155,11 @@
    "opp": "NYJ",
    "pf": 12,
    "pa": 23,
-   "head": "Kyle McCord syötti 218 jaardia ja 1 TD:n",
+   "head": "Kyle McCord throws for 218 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 12–23 New York Jets.",
-    "Kyle McCord syötti: 27/40, 218 jaardia, 1 TD, 2 sieppausta. Ollie Gordon II juoksi: 16 yritystä, 65 jaardia. Caleb Douglas nappasi: 3 koppia, 49 jaardia.",
-    "Ottelun jälkeen tilanne 1–10."
+    "The Miami Dolphins fell to the New York Jets 23–12 at Hard Rock Stadium.",
+    "Dolphins: Kyle McCord 27/40, 218 yds, 1 TD, 2 INT; Ollie Gordon II 16 car, 65 yds; Caleb Douglas 3 rec, 49 yds.",
+    "Record after the game: 1–10."
    ]
   },
   {
@@ -166,11 +167,11 @@
    "opp": "@DEN",
    "pf": 10,
    "pa": 41,
-   "head": "Kyle McCord syötti 162 jaardia ja 1 TD:n",
+   "head": "Kyle McCord throws for 162 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Empower Field at Mile High): Miami Dolphins 10–41 Denver Broncos.",
-    "Kyle McCord syötti: 15/25, 162 jaardia, 1 TD. Ollie Gordon II juoksi: 7 yritystä, 32 jaardia. Caleb Douglas nappasi: 4 koppia, 70 jaardia.",
-    "Ottelun jälkeen tilanne 1–11."
+    "The Miami Dolphins fell to the Denver Broncos 41–10 at Empower Field at Mile High.",
+    "Dolphins: Kyle McCord 15/25, 162 yds, 1 TD; Ollie Gordon II 7 car, 32 yds; Caleb Douglas 4 rec, 70 yds.",
+    "Record after the game: 1–11."
    ]
   },
   {
@@ -178,46 +179,48 @@
    "opp": "CHI",
    "pf": 23,
    "pa": 29,
-   "head": "Kyle McCord syötti 315 jaardia ja 1 TD:n",
+   "head": "Kyle McCord throws for 315 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Hard Rock Stadium): Miami Dolphins 23–29 Chicago Bears.",
-    "Kyle McCord syötti: 24/44, 315 jaardia, 1 TD. Kaytron Allen juoksi: 15 yritystä, 55 jaardia. Kevin Coleman Jr. nappasi: 3 koppia, 70 jaardia.",
-    "Ottelun jälkeen tilanne 1–12."
+    "The Miami Dolphins fell to the Chicago Bears 29–23 at Hard Rock Stadium.",
+    "Dolphins: Kyle McCord 24/44, 315 yds, 1 TD; Kaytron Allen 15 car, 55 yds; Kevin Coleman Jr. 3 rec, 70 yds.",
+    "Record after the game: 1–12."
    ]
   },
   {
    "wk": 15,
    "opp": "@GB",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa Green Bay Packers (7–6)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "head": "at Green Bay Packers (7–6)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "Miami Dolphins (1–12) kohtaa vieraissa Green Bay Packers -joukkueen (7–6), Lambeau Field.",
-    "Miami Dolphins: 4. sijalla, AFC East. Green Bay Packers: 8. sijalla, NFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+    "The Miami Dolphins (1–12) visit the Green Bay Packers (7–6) at Lambeau Field.",
+    "Miami Dolphins: 4th in AFC East. Green Bay Packers: 8th in the NFC."
    ]
   },
   {
    "wk": 16,
    "opp": "LAC",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "BUF",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
   },
   {
    "wk": 18,
    "opp": "@NE",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +230,7 @@
    "name": "Kyle McCord",
    "short": "McCord",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 24,
    "ht": "6'3",
    "wt": 218,
@@ -235,20 +238,20 @@
    "col": "Syracuse",
    "st": [
     [
-     "1 006",
-     "Syöttöjaardit"
+     "1,006",
+     "Passing yards"
     ],
     [
      "3",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "3",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "42",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -261,7 +264,7 @@
    "name": "Ollie Gordon II",
    "short": "Gordon II",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 22,
    "ht": "6'2",
    "wt": 225,
@@ -270,22 +273,22 @@
    "st": [
     [
      "705",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "4",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "22",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "112",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Jaylen Wright"
@@ -305,18 +308,18 @@
    "st": [
     [
      "384",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "39",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Will Kacmarek"
@@ -327,7 +330,7 @@
    "name": "Patrick Paul",
    "short": "Paul",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 25,
    "ht": "6'7",
    "wt": 326,
@@ -344,7 +347,7 @@
    "name": "Kadyn Proctor",
    "short": "Proctor",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 21,
    "ht": "6'7",
    "wt": 352,
@@ -361,7 +364,7 @@
    "name": "Aaron Brewer",
    "short": "Brewer",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 29,
    "ht": "6'1",
    "wt": 295,
@@ -378,7 +381,7 @@
    "name": "Jonah Savaiinaea",
    "short": "Savaiinaea",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 22,
    "ht": "6'5",
    "wt": 326,
@@ -395,7 +398,7 @@
    "name": "Austin Jackson",
    "short": "Jackson",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 27,
    "ht": "6'5",
    "wt": 310,
@@ -412,7 +415,7 @@
    "name": "Caleb Douglas",
    "short": "Douglas",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 23,
    "ht": "6'4",
    "wt": 205,
@@ -421,18 +424,18 @@
    "st": [
     [
      "550",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "34",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Jalen Tolbert"
@@ -443,7 +446,7 @@
    "name": "Chris Bell",
    "short": "Bell",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 22,
    "ht": "6'2",
    "wt": 220,
@@ -452,15 +455,15 @@
    "st": [
     [
      "249",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "20",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -473,7 +476,7 @@
    "name": "Kevin Coleman Jr.",
    "short": "Coleman Jr.",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 23,
    "ht": "5'10",
    "wt": 180,
@@ -482,15 +485,15 @@
    "st": [
     [
      "177",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "15",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -503,7 +506,7 @@
    "name": "Chop Robinson",
    "short": "Robinson",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 23,
    "ht": "6'3",
    "wt": 254,
@@ -512,14 +515,14 @@
    "st": [
     [
      "36",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "7,0",
-     "Säkit"
+     "7.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 26,
    "y": 40,
    "bk": "Malik Herring"
@@ -530,7 +533,7 @@
    "name": "Keith Cooper Jr.",
    "short": "Cooper Jr.",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 23,
    "ht": "6'5",
    "wt": 280,
@@ -539,11 +542,11 @@
    "st": [
     [
      "17",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -556,7 +559,7 @@
    "name": "Kenneth Grant",
    "short": "Grant",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 23,
    "ht": "6'3",
    "wt": 335,
@@ -565,7 +568,7 @@
    "st": [
     [
      "16",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 58,
@@ -578,7 +581,7 @@
    "name": "Josh Uche",
    "short": "Uche",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 28,
    "ht": "6'3",
    "wt": 226,
@@ -587,14 +590,14 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 74,
    "y": 40,
    "bk": "Eric Watts"
@@ -605,7 +608,7 @@
    "name": "Jordyn Brooks",
    "short": "Brooks",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'0",
    "wt": 240,
@@ -614,11 +617,11 @@
    "st": [
     [
      "115",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 30,
@@ -631,7 +634,7 @@
    "name": "Jacob Rodriguez",
    "short": "Rodriguez",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 24,
    "ht": "6'1",
    "wt": 235,
@@ -640,15 +643,15 @@
    "st": [
     [
      "122",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 50,
@@ -661,7 +664,7 @@
    "name": "Willie Gay Jr.",
    "short": "Gay Jr.",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'1",
    "wt": 246,
@@ -670,7 +673,7 @@
    "st": [
     [
      "26",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 70,
@@ -683,7 +686,7 @@
    "name": "Jason Marshall Jr.",
    "short": "Marshall Jr.",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 24,
    "ht": "6'0",
    "wt": 204,
@@ -692,7 +695,7 @@
    "st": [
     [
      "42",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -714,14 +717,14 @@
    "st": [
     [
      "53",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson"
@@ -741,11 +744,11 @@
    "st": [
     [
      "72",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -758,7 +761,7 @@
    "name": "JuJu Brents",
    "short": "Brents",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'3",
    "wt": 198,
@@ -767,7 +770,7 @@
    "st": [
     [
      "40",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 93,
@@ -797,7 +800,7 @@
    "name": "Jack Browning",
    "short": "Browning",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 25,
    "ht": "5'11",
    "wt": 190,
@@ -814,7 +817,7 @@
    "name": "Daniel Carlson",
    "short": "Carlson",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 31,
    "ht": "6'5",
    "wt": 213,
@@ -831,7 +834,7 @@
    "name": "Kevin Coleman Jr.",
    "short": "Coleman Jr.",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 23,
    "ht": "5'10",
    "wt": 180,
@@ -840,15 +843,15 @@
    "st": [
     [
      "177",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "28",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "15",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -864,7 +867,7 @@
     "name": "Brady Cook",
     "short": "Cook",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 25,
     "ht": "6'2",
     "wt": 215,
@@ -879,7 +882,7 @@
     "name": "Jaylen Wright",
     "short": "Wright",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 23,
     "ht": "5'10",
     "wt": 208,
@@ -888,22 +891,22 @@
     "st": [
      [
       "71",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "8",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "57",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 71 juoksujaardia"
+    "desc": "RB · 71 rush yds"
    },
    {
     "u": "off",
@@ -920,15 +923,15 @@
     "st": [
      [
       "68",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "8",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "TE · 68 vastaanottojaardia"
+    "inj": "Questionable",
+    "desc": "TE · 68 rec yds"
    },
    {
     "u": "off",
@@ -936,7 +939,7 @@
     "name": "Caedan Wallace",
     "short": "Wallace",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 26,
     "ht": "6'5",
     "wt": 314,
@@ -951,7 +954,7 @@
     "name": "Jarrett Kingston",
     "short": "Kingston",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 27,
     "ht": "6'4",
     "wt": 308,
@@ -966,7 +969,7 @@
     "name": "Andrew Meyer",
     "short": "Meyer",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 26,
     "ht": "6'3",
     "wt": 295,
@@ -981,7 +984,7 @@
     "name": "Jalen Tolbert",
     "short": "Tolbert",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 27,
     "ht": "6'1",
     "wt": 195,
@@ -990,18 +993,18 @@
     "st": [
      [
       "174",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "9",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 174 vastaanottojaardia"
+    "desc": "WR · 174 rec yds"
    },
    {
     "u": "off",
@@ -1009,7 +1012,7 @@
     "name": "Jalen Reagor",
     "short": "Reagor",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 27,
     "ht": "5'11",
     "wt": 197,
@@ -1018,14 +1021,14 @@
     "st": [
      [
       "6",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "1",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 6 vastaanottojaardia"
+    "desc": "WR · 6 rec yds"
    }
   ],
   "def": [
@@ -1035,7 +1038,7 @@
     "name": "Malik Herring",
     "short": "Herring",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 29,
     "ht": "6'3",
     "wt": 280,
@@ -1044,14 +1047,14 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 14 taklausta"
+    "desc": "DE · 14 tackles"
    },
    {
     "u": "def",
@@ -1059,7 +1062,7 @@
     "name": "Jordan Phillips",
     "short": "Phillips",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 22,
     "ht": "6'3",
     "wt": 305,
@@ -1068,11 +1071,11 @@
     "st": [
      [
       "28",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DT · 28 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "DT · 28 tackles"
    },
    {
     "u": "def",
@@ -1080,7 +1083,7 @@
     "name": "Jordan Jefferson",
     "short": "Jefferson",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 25,
     "ht": "6'2",
     "wt": 316,
@@ -1088,10 +1091,10 @@
     "st": [
      [
       "4",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DT · 4 taklausta"
+    "desc": "DT · 4 tackles"
    },
    {
     "u": "def",
@@ -1099,7 +1102,7 @@
     "name": "Eric Watts",
     "short": "Watts",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 26,
     "ht": "6'5",
     "wt": 277,
@@ -1114,14 +1117,14 @@
     "name": "Trey Moore",
     "short": "Moore",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'2",
     "wt": 243,
     "exp": 0,
     "col": "Texas",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "OLB"
    },
    {
@@ -1130,7 +1133,7 @@
     "name": "Jackson Woodard",
     "short": "Woodard",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 24,
     "ht": "6'2",
     "wt": 230,
@@ -1139,10 +1142,10 @@
     "st": [
      [
       "18",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 18 taklausta"
+    "desc": "OLB · 18 tackles"
    },
    {
     "u": "def",
@@ -1150,7 +1153,7 @@
     "name": "Darrell Baker Jr.",
     "short": "Baker Jr.",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 28,
     "ht": "6'1",
     "wt": 190,
@@ -1159,10 +1162,10 @@
     "st": [
      [
       "5",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 5 taklausta"
+    "desc": "CB · 5 tackles"
    },
    {
     "u": "def",
@@ -1179,19 +1182,19 @@
     "st": [
      [
       "33",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "SS · 33 taklausta"
+    "inj": "Questionable",
+    "desc": "SS · 33 tackles"
    }
   ],
   "st": []
@@ -1244,43 +1247,43 @@
  },
  "kpis": [
   [
-   "294,2",
-   "jaardia / ottelu"
+   "294.2",
+   "passing yards per game"
   ],
   [
-   "103,3",
-   "juoksujaardia / ottelu"
+   "103.3",
+   "rushing yards per game"
   ],
   [
    "20",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "13",
-   "riistoa (10 INT, 3 kaatunutta palloa)"
+   "takeaways (10 INT, 3 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-141",
-   "pisteero kaudella (202 tehty, 343 päästetty)"
+   "point differential (202 scored, 343 allowed)"
   ],
   [
    "0–6",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "1–6",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "7",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "78,6 %",
-   "kenttämaaleista onnistunut (22/28)"
+   "78.6%",
+   "field goals made (22 of 28)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

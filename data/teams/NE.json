@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Mike Vrabel",
   "season": 2026,
   "record": "7–6",
-  "ppg": "22,4",
-  "papg": "22,0",
+  "ppg": "22.4",
+  "papg": "22.0",
   "color": "#002a5c",
   "color2": "#c60c30"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "KC",
   "title": "Kansas City Chiefs (9–4)",
-  "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
-  "short": "MA 21.12."
+  "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
+  "short": "MON 12/21",
+  "kick": "2026-12-22T01:15Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@SEA",
    "pf": 10,
    "pa": 13,
-   "head": "Drake Maye syötti 178 jaardia ja 1 TD:n",
+   "head": "Drake Maye throws for 178 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lumen Field): New England Patriots 10–13 Seattle Seahawks.",
-    "Drake Maye syötti: 23/33, 178 jaardia, 1 TD, 3 sieppausta. Rhamondre Stevenson juoksi: 18 yritystä, 51 jaardia. Mack Hollins nappasi: 4 koppia, 51 jaardia.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The New England Patriots fell to the Seattle Seahawks 13–10 at Lumen Field.",
+    "Patriots: Drake Maye 23/33, 178 yds, 1 TD, 3 INT; Rhamondre Stevenson 18 car, 51 yds; Mack Hollins 4 rec, 51 yds.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "PIT",
    "pf": 20,
    "pa": 3,
-   "head": "Drake Maye syötti 208 jaardia",
+   "head": "Drake Maye throws for 208 yards",
    "recap": [
-    "Kotiottelu (Gillette Stadium): New England Patriots 20–3 Pittsburgh Steelers.",
-    "Drake Maye syötti: 14/22, 208 jaardia, 1 sieppausta. TreVeyon Henderson juoksi: 16 yritystä, 76 jaardia, 1 TD. Romeo Doubs nappasi: 3 koppia, 96 jaardia.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The New England Patriots beat the Pittsburgh Steelers 20–3 at Gillette Stadium.",
+    "Patriots: Drake Maye 14/22, 208 yds, 1 INT; TreVeyon Henderson 16 car, 76 yds, 1 TD; Romeo Doubs 3 rec, 96 yds.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@JAX",
    "pf": 6,
    "pa": 35,
-   "head": "Drake Maye syötti 199 jaardia",
+   "head": "Drake Maye throws for 199 yards",
    "recap": [
-    "Vierasottelu (EverBank Stadium): New England Patriots 6–35 Jacksonville Jaguars.",
-    "Drake Maye syötti: 14/25, 199 jaardia, 2 sieppausta. TreVeyon Henderson juoksi: 8 yritystä, 23 jaardia. Mack Hollins nappasi: 6 koppia, 87 jaardia.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The New England Patriots fell to the Jacksonville Jaguars 35–6 at EverBank Stadium.",
+    "Patriots: Drake Maye 14/25, 199 yds, 2 INT; TreVeyon Henderson 8 car, 23 yds; Mack Hollins 6 rec, 87 yds.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@BUF",
    "pf": 29,
    "pa": 26,
-   "head": "Drake Maye syötti 269 jaardia ja 3 TD:tä",
+   "head": "Drake Maye throws for 269 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Highmark Stadium): New England Patriots 29–26 Buffalo Bills.",
-    "Drake Maye syötti: 22/37, 269 jaardia, 3 TD, 1 sieppausta. Drake Maye juoksi: 8 yritystä, 54 jaardia. Hunter Henry nappasi: 5 koppia, 62 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The New England Patriots beat the Buffalo Bills 29–26 at Highmark Stadium.",
+    "Patriots: Drake Maye 22/37, 269 yds, 3 TD, 1 INT; Drake Maye 8 car, 54 yds; Hunter Henry 5 rec, 62 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "LV",
    "pf": 45,
    "pa": 17,
-   "head": "Drake Maye syötti 374 jaardia ja 4 TD:tä",
+   "head": "Drake Maye throws for 374 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (Gillette Stadium): New England Patriots 45–17 Las Vegas Raiders.",
-    "Drake Maye syötti: 26/34, 374 jaardia, 4 TD. Rhamondre Stevenson juoksi: 13 yritystä, 64 jaardia, 1 TD. Kyle Williams nappasi: 3 koppia, 91 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The New England Patriots beat the Las Vegas Raiders 45–17 at Gillette Stadium.",
+    "Patriots: Drake Maye 26/34, 374 yds, 4 TD; Rhamondre Stevenson 13 car, 64 yds, 1 TD; Kyle Williams 3 rec, 91 yds, 1 TD.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "NYJ",
    "pf": 26,
    "pa": 19,
-   "head": "Drake Maye syötti 235 jaardia ja 3 TD:tä",
+   "head": "Drake Maye throws for 235 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Gillette Stadium): New England Patriots 26–19 New York Jets.",
-    "Drake Maye syötti: 18/32, 235 jaardia, 3 TD. Corey Kiner juoksi: 11 yritystä, 57 jaardia. DeMario Douglas nappasi: 7 koppia, 86 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The New England Patriots beat the New York Jets 26–19 at Gillette Stadium.",
+    "Patriots: Drake Maye 18/32, 235 yds, 3 TD; Corey Kiner 11 car, 57 yds; DeMario Douglas 7 rec, 86 yds, 1 TD.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "@CHI",
    "pf": 24,
    "pa": 30,
-   "head": "Drake Maye syötti 321 jaardia ja 2 TD:tä",
+   "head": "Drake Maye throws for 321 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Soldier Field): New England Patriots 24–30 Chicago Bears.",
-    "Drake Maye syötti: 24/31, 321 jaardia, 2 TD, 1 sieppausta. Drake Maye juoksi: 4 yritystä, 26 jaardia, 1 TD. Rhamondre Stevenson nappasi: 5 koppia, 93 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–3."
+    "The New England Patriots fell to the Chicago Bears 30–24 at Soldier Field.",
+    "Patriots: Drake Maye 24/31, 321 yds, 2 TD, 1 INT; Drake Maye 4 car, 26 yds, 1 TD; Rhamondre Stevenson 5 rec, 93 yds, 1 TD.",
+    "Record after the game: 4–3."
    ]
   },
   {
@@ -114,11 +115,11 @@
    "opp": "@MIA",
    "pf": 24,
    "pa": 19,
-   "head": "Drake Maye syötti 199 jaardia ja 2 TD:tä",
+   "head": "Drake Maye throws for 199 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Hard Rock Stadium): New England Patriots 24–19 Miami Dolphins.",
-    "Drake Maye syötti: 16/20, 199 jaardia, 2 TD. Rhamondre Stevenson juoksi: 19 yritystä, 82 jaardia. DeMario Douglas nappasi: 3 koppia, 76 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–3."
+    "The New England Patriots beat the Miami Dolphins 24–19 at Hard Rock Stadium.",
+    "Patriots: Drake Maye 16/20, 199 yds, 2 TD; Rhamondre Stevenson 19 car, 82 yds; DeMario Douglas 3 rec, 76 yds, 1 TD.",
+    "Record after the game: 5–3."
    ]
   },
   {
@@ -126,11 +127,11 @@
    "opp": "GB",
    "pf": 27,
    "pa": 45,
-   "head": "Drake Maye syötti 299 jaardia ja 3 TD:tä",
+   "head": "Drake Maye throws for 299 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Gillette Stadium): New England Patriots 27–45 Green Bay Packers.",
-    "Drake Maye syötti: 21/38, 299 jaardia, 3 TD, 3 sieppausta. Corey Kiner juoksi: 8 yritystä, 55 jaardia, 1 TD. DeMario Douglas nappasi: 5 koppia, 102 jaardia.",
-    "Ottelun jälkeen tilanne 5–4."
+    "The New England Patriots fell to the Green Bay Packers 45–27 at Gillette Stadium.",
+    "Patriots: Drake Maye 21/38, 299 yds, 3 TD, 3 INT; Corey Kiner 8 car, 55 yds, 1 TD; DeMario Douglas 5 rec, 102 yds.",
+    "Record after the game: 5–4."
    ]
   },
   {
@@ -138,11 +139,11 @@
    "opp": "@DET",
    "pf": 10,
    "pa": 35,
-   "head": "Tommy DeVito syötti 81 jaardia ja 1 TD:n",
+   "head": "Tommy DeVito throws for 81 yards, 1 TD",
    "recap": [
-    "Vierasottelu (FC Bayern Munich Stadium): New England Patriots 10–35 Detroit Lions.",
-    "Tommy DeVito syötti: 12/24, 81 jaardia, 1 TD, 1 sieppausta. Corey Kiner juoksi: 10 yritystä, 25 jaardia. Mack Hollins nappasi: 5 koppia, 48 jaardia.",
-    "Ottelun jälkeen tilanne 5–5."
+    "The New England Patriots fell to the Detroit Lions 35–10 at FC Bayern Munich Stadium.",
+    "Patriots: Tommy DeVito 12/24, 81 yds, 1 TD, 1 INT; Corey Kiner 10 car, 25 yds; Mack Hollins 5 rec, 48 yds.",
+    "Record after the game: 5–5."
    ]
   },
   {
@@ -154,11 +155,11 @@
    "opp": "@LAC",
    "pf": 35,
    "pa": 10,
-   "head": "Tommy DeVito syötti 188 jaardia ja 2 TD:tä",
+   "head": "Tommy DeVito throws for 188 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (SoFi Stadium): New England Patriots 35–10 Los Angeles Chargers.",
-    "Tommy DeVito syötti: 17/22, 188 jaardia, 2 TD, 1 sieppausta. Rhamondre Stevenson juoksi: 18 yritystä, 109 jaardia, 3 TD. Eli Raridon nappasi: 3 koppia, 69 jaardia.",
-    "Ottelun jälkeen tilanne 6–5."
+    "The New England Patriots beat the Los Angeles Chargers 35–10 at SoFi Stadium.",
+    "Patriots: Tommy DeVito 17/22, 188 yds, 2 TD, 1 INT; Rhamondre Stevenson 18 car, 109 yds, 3 TD; Eli Raridon 3 rec, 69 yds.",
+    "Record after the game: 6–5."
    ]
   },
   {
@@ -166,11 +167,11 @@
    "opp": "BUF",
    "pf": 26,
    "pa": 24,
-   "head": "Tommy DeVito syötti 265 jaardia ja 2 TD:tä",
+   "head": "Tommy DeVito throws for 265 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Gillette Stadium): New England Patriots 26–24 Buffalo Bills.",
-    "Tommy DeVito syötti: 19/25, 265 jaardia, 2 TD. Rhamondre Stevenson juoksi: 17 yritystä, 92 jaardia. DeMario Douglas nappasi: 5 koppia, 76 jaardia.",
-    "Ottelun jälkeen tilanne 7–5."
+    "The New England Patriots beat the Buffalo Bills 26–24 at Gillette Stadium.",
+    "Patriots: Tommy DeVito 19/25, 265 yds, 2 TD; Rhamondre Stevenson 17 car, 92 yds; DeMario Douglas 5 rec, 76 yds.",
+    "Record after the game: 7–5."
    ]
   },
   {
@@ -178,46 +179,47 @@
    "opp": "MIN",
    "pf": 9,
    "pa": 10,
-   "head": "Tommy DeVito syötti 163 jaardia",
+   "head": "Tommy DeVito throws for 163 yards",
    "recap": [
-    "Kotiottelu (Gillette Stadium): New England Patriots 9–10 Minnesota Vikings.",
-    "Tommy DeVito syötti: 16/33, 163 jaardia, 2 sieppausta. Rhamondre Stevenson juoksi: 13 yritystä, 34 jaardia. Romeo Doubs nappasi: 4 koppia, 54 jaardia.",
-    "Ottelun jälkeen tilanne 7–6."
+    "The New England Patriots fell to the Minnesota Vikings 10–9 at Gillette Stadium.",
+    "Patriots: Tommy DeVito 16/33, 163 yds, 2 INT; Rhamondre Stevenson 13 car, 34 yds; Romeo Doubs 4 rec, 54 yds.",
+    "Record after the game: 7–6."
    ]
   },
   {
    "wk": 15,
    "opp": "@KC",
-   "label": "MA 21.12.",
+   "label": "MON 12/21",
+   "kick": "2026-12-22T01:15Z",
    "upcoming": true,
-   "head": "Vieraissa Kansas City Chiefs (9–4)",
-   "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
+   "head": "at Kansas City Chiefs (9–4)",
+   "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
    "preview": [
-    "New England Patriots (7–6) kohtaa vieraissa Kansas City Chiefs -joukkueen (9–4), Arrowhead Stadium.",
-    "New England Patriots: 2. sijalla, AFC East. Kansas City Chiefs: 2. sijalla, AFC West.",
-    "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN."
+    "The New England Patriots (7–6) visit the Kansas City Chiefs (9–4) at Arrowhead Stadium.",
+    "New England Patriots: 2nd in AFC East. Kansas City Chiefs: 2nd in AFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "@NYJ",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "DEN",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
    "future": true,
-   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 3 · Time TBD"
   },
   {
    "wk": 18,
    "opp": "MIA",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +229,7 @@
    "name": "Tommy DeVito",
    "short": "DeVito",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 28,
    "ht": "6'2",
    "wt": 210,
@@ -236,22 +238,22 @@
    "st": [
     [
      "748",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "5",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "4",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "67",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 70,
    "bk": "Behren Morton"
@@ -262,7 +264,7 @@
    "name": "Rhamondre Stevenson",
    "short": "Stevenson",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 28,
    "ht": "6'0",
    "wt": 227,
@@ -271,19 +273,19 @@
    "st": [
     [
      "638",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "5",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "39",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "315",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +307,15 @@
    "st": [
     [
      "497",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "44",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +328,7 @@
    "name": "Will Campbell",
    "short": "Campbell",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 22,
    "ht": "6'6",
    "wt": 319,
@@ -343,7 +345,7 @@
    "name": "Alijah Vera-Tucker",
    "short": "Vera-Tucker",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 27,
    "ht": "6'4",
    "wt": 308,
@@ -360,7 +362,7 @@
    "name": "Jared Wilson",
    "short": "Wilson",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 23,
    "ht": "6'3",
    "wt": 310,
@@ -377,7 +379,7 @@
    "name": "Matt Pryor",
    "short": "Pryor",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 32,
    "ht": "6'7",
    "wt": 332,
@@ -394,7 +396,7 @@
    "name": "Morgan Moses",
    "short": "Moses",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 35,
    "ht": "6'6",
    "wt": 320,
@@ -411,7 +413,7 @@
    "name": "Romeo Doubs",
    "short": "Doubs",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 26,
    "ht": "6'2",
    "wt": 210,
@@ -420,15 +422,15 @@
    "st": [
     [
      "344",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +443,7 @@
    "name": "Mack Hollins",
    "short": "Hollins",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 33,
    "ht": "6'4",
    "wt": 221,
@@ -450,15 +452,15 @@
    "st": [
     [
      "381",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "33",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -471,7 +473,7 @@
    "name": "DeMario Douglas",
    "short": "Douglas",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 26,
    "ht": "5'8",
    "wt": 185,
@@ -480,15 +482,15 @@
    "st": [
     [
      "583",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "42",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -501,7 +503,7 @@
    "name": "DaQuan Jones",
    "short": "Jones",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 34,
    "ht": "6'4",
    "wt": 320,
@@ -510,7 +512,7 @@
    "st": [
     [
      "12",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 36,
@@ -532,11 +534,11 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -549,7 +551,7 @@
    "name": "Milton Williams",
    "short": "Williams",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 27,
    "ht": "6'3",
    "wt": 290,
@@ -558,11 +560,11 @@
    "st": [
     [
      "32",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -575,7 +577,7 @@
    "name": "Elijah Ponder",
    "short": "Ponder",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 24,
    "ht": "6'3",
    "wt": 261,
@@ -584,11 +586,11 @@
    "st": [
     [
      "39",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "8,5",
-     "Säkit"
+     "8.5",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -601,7 +603,7 @@
    "name": "Christian Elliss",
    "short": "Elliss",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 27,
    "ht": "6'2",
    "wt": 231,
@@ -610,11 +612,11 @@
    "st": [
     [
      "103",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 40,
@@ -627,7 +629,7 @@
    "name": "Robert Spillane",
    "short": "Spillane",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 31,
    "ht": "6'1",
    "wt": 234,
@@ -636,11 +638,11 @@
    "st": [
     [
      "85",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 60,
@@ -653,7 +655,7 @@
    "name": "Dre'Mont Jones",
    "short": "Jones",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'3",
    "wt": 268,
@@ -662,11 +664,11 @@
    "st": [
     [
      "32",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,5",
-     "Säkit"
+     "2.5",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -679,7 +681,7 @@
    "name": "Carlton Davis III",
    "short": "Davis III",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 29,
    "ht": "6'1",
    "wt": 200,
@@ -688,7 +690,7 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -710,11 +712,11 @@
    "st": [
     [
      "57",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -736,11 +738,11 @@
    "st": [
     [
      "72",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -753,7 +755,7 @@
    "name": "Christian Gonzalez",
    "short": "Gonzalez",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 24,
    "ht": "6'1",
    "wt": 205,
@@ -762,11 +764,11 @@
    "st": [
     [
      "49",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -796,7 +798,7 @@
    "name": "Mitch Wishnowsky",
    "short": "Wishnowsky",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 34,
    "ht": "6'2",
    "wt": 220,
@@ -813,7 +815,7 @@
    "name": "Andy Borregales",
    "short": "Borregales",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 23,
    "ht": "5'11",
    "wt": 202,
@@ -830,14 +832,14 @@
    "name": "Marcus Jones",
    "short": "Jones",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 28,
    "ht": "5'8",
    "wt": 188,
    "exp": 5,
    "col": "Houston",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Efton Chism III"
@@ -851,7 +853,7 @@
     "name": "Behren Morton",
     "short": "Morton",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 24,
     "ht": "6'2",
     "wt": 218,
@@ -860,10 +862,10 @@
     "st": [
      [
       "-3",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · -3 juoksujaardia"
+    "desc": "QB · -3 rush yds"
    },
    {
     "u": "off",
@@ -871,7 +873,7 @@
     "name": "Corey Kiner",
     "short": "Kiner",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 24,
     "ht": "5'9",
     "wt": 209,
@@ -880,22 +882,22 @@
     "st": [
      [
       "324",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "16",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 324 juoksujaardia"
+    "desc": "RB · 324 rush yds"
    },
    {
     "u": "off",
@@ -912,18 +914,18 @@
     "st": [
      [
       "361",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "22",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "3",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 361 vastaanottojaardia"
+    "desc": "TE · 361 rec yds"
    },
    {
     "u": "off",
@@ -931,14 +933,14 @@
     "name": "Caleb Lomu",
     "short": "Lomu",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 21,
     "ht": "6'6",
     "wt": 313,
     "exp": 0,
     "col": "Utah",
     "st": [],
-    "inj": "Epätodennäköinen",
+    "inj": "Doubtful",
     "desc": "LT"
    },
    {
@@ -947,7 +949,7 @@
     "name": "Walter Rouse",
     "short": "Rouse",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 25,
     "ht": "6'6",
     "wt": 330,
@@ -962,7 +964,7 @@
     "name": "Ben Brown",
     "short": "Brown",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 28,
     "ht": "6'5",
     "wt": 313,
@@ -977,7 +979,7 @@
     "name": "Efton Chism III",
     "short": "Chism III",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "5'10",
     "wt": 198,
@@ -986,18 +988,18 @@
     "st": [
      [
       "200",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "20",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 200 vastaanottojaardia"
+    "desc": "WR · 200 rec yds"
    },
    {
     "u": "off",
@@ -1005,7 +1007,7 @@
     "name": "Kyle Williams",
     "short": "Williams",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "5'11",
     "wt": 190,
@@ -1014,18 +1016,18 @@
     "st": [
      [
       "190",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 190 vastaanottojaardia"
+    "desc": "WR · 190 rec yds"
    }
   ],
   "def": [
@@ -1035,7 +1037,7 @@
     "name": "Leonard Taylor III",
     "short": "Taylor III",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'3",
     "wt": 305,
@@ -1044,14 +1046,14 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 13 taklausta"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1074,7 +1076,7 @@
     "name": "Joshua Farmer",
     "short": "Farmer",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'3",
     "wt": 312,
@@ -1083,14 +1085,14 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 13 taklausta"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1098,14 +1100,14 @@
     "name": "Harold Landry III",
     "short": "Landry III",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 30,
     "ht": "6'2",
     "wt": 252,
     "exp": 9,
     "col": "Boston College",
     "st": [],
-    "inj": "Pois",
+    "inj": "Out",
     "desc": "OLB"
    },
    {
@@ -1114,7 +1116,7 @@
     "name": "Darius Muasau",
     "short": "Muasau",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'0",
     "wt": 234,
@@ -1123,10 +1125,10 @@
     "st": [
      [
       "26",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 26 taklausta"
+    "desc": "ILB · 26 tackles"
    },
    {
     "u": "def",
@@ -1134,7 +1136,7 @@
     "name": "Erick Hunter",
     "short": "Hunter",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 23,
     "ht": "6'2",
     "wt": 224,
@@ -1143,10 +1145,10 @@
     "st": [
      [
       "19",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 19 taklausta"
+    "desc": "ILB · 19 tackles"
    },
    {
     "u": "def",
@@ -1154,7 +1156,7 @@
     "name": "Gabe Jacas",
     "short": "Jacas",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 22,
     "ht": "6'4",
     "wt": 261,
@@ -1163,18 +1165,18 @@
     "st": [
      [
       "37",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "4,5",
-      "Säkit"
+      "4.5",
+      "Sacks"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "OLB · 37 taklausta"
+    "desc": "OLB · 37 tackles"
    },
    {
     "u": "def",
@@ -1182,7 +1184,7 @@
     "name": "Charles Woods",
     "short": "Woods",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 26,
     "ht": "5'11",
     "wt": 185,
@@ -1191,14 +1193,14 @@
     "st": [
      [
       "41",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "2",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "CB · 41 taklausta"
+    "desc": "CB · 41 tackles"
    }
   ],
   "st": []
@@ -1251,39 +1253,39 @@
  },
  "kpis": [
   [
-   "352,2",
-   "jaardia / ottelu"
+   "352.2",
+   "passing yards per game"
   ],
   [
-   "114,2",
-   "juoksujaardia / ottelu"
+   "114.2",
+   "rushing yards per game"
   ],
   [
    "31",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "17",
-   "riistoa (11 INT, 6 kaatunutta palloa)"
+   "takeaways (11 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+5",
-   "pisteero kaudella (291 tehty, 286 päästetty)"
+   "point differential (291 scored, 286 allowed)"
   ],
   [
    "4–2",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "85,7 %",
-   "kenttämaaleista onnistunut (18/21)"
+   "85.7%",
+   "field goals made (18 of 21)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

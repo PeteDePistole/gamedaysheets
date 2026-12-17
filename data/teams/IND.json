@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Shane Steichen",
   "season": 2026,
   "record": "4–9",
-  "ppg": "20,6",
-  "papg": "25,5",
+  "ppg": "20.6",
+  "papg": "25.5",
   "color": "#003b75",
   "color2": "#ffffff"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "TEN",
   "title": "Tennessee Titans (2–11)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "BAL",
    "pf": 23,
    "pa": 41,
-   "head": "Daniel Jones syötti 166 jaardia ja 1 TD:n",
+   "head": "Daniel Jones throws for 166 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 23–41 Baltimore Ravens.",
-    "Daniel Jones syötti: 19/31, 166 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 19 yritystä, 98 jaardia, 2 TD. Alec Pierce nappasi: 4 koppia, 61 jaardia.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Indianapolis Colts fell to the Baltimore Ravens 41–23 at Lucas Oil Stadium.",
+    "Colts: Daniel Jones 19/31, 166 yds, 1 TD, 1 INT; Jonathan Taylor 19 car, 98 yds, 2 TD; Alec Pierce 4 rec, 61 yds.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -43,11 +44,11 @@
    "pf": 30,
    "pa": 33,
    "ot": true,
-   "head": "Daniel Jones syötti 210 jaardia ja 1 TD:n",
+   "head": "Daniel Jones throws for 210 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Arrowhead Stadium): Indianapolis Colts 30–33 Kansas City Chiefs jatkoajalla.",
-    "Daniel Jones syötti: 22/31, 210 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 24 yritystä, 92 jaardia, 2 TD. Josh Downs nappasi: 7 koppia, 72 jaardia.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Indianapolis Colts fell to the Kansas City Chiefs 33–30 in overtime at Arrowhead Stadium.",
+    "Colts: Daniel Jones 22/31, 210 yds, 1 TD, 1 INT; Jonathan Taylor 24 car, 92 yds, 2 TD; Josh Downs 7 rec, 72 yds.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -55,11 +56,11 @@
    "opp": "HOU",
    "pf": 19,
    "pa": 17,
-   "head": "Daniel Jones syötti 235 jaardia ja 1 TD:n",
+   "head": "Daniel Jones throws for 235 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 19–17 Houston Texans.",
-    "Daniel Jones syötti: 24/36, 235 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 23 yritystä, 68 jaardia. Josh Downs nappasi: 5 koppia, 77 jaardia.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The Indianapolis Colts beat the Houston Texans 19–17 at Lucas Oil Stadium.",
+    "Colts: Daniel Jones 24/36, 235 yds, 1 TD, 1 INT; Jonathan Taylor 23 car, 68 yds; Josh Downs 5 rec, 77 yds.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -67,11 +68,11 @@
    "opp": "@WAS",
    "pf": 30,
    "pa": 13,
-   "head": "Daniel Jones syötti 143 jaardia",
+   "head": "Daniel Jones throws for 143 yards",
    "recap": [
-    "Vierasottelu (Tottenham Hotspur Stadium): Indianapolis Colts 30–13 Washington Commanders.",
-    "Daniel Jones syötti: 19/34, 143 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 20 yritystä, 95 jaardia, 2 TD. Laquon Treadwell nappasi: 5 koppia, 42 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Indianapolis Colts beat the Washington Commanders 30–13 at Tottenham Hotspur Stadium.",
+    "Colts: Daniel Jones 19/34, 143 yds, 1 INT; Jonathan Taylor 20 car, 95 yds, 2 TD; Laquon Treadwell 5 rec, 42 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "opp": "@PIT",
    "pf": 22,
    "pa": 34,
-   "head": "Daniel Jones syötti 267 jaardia",
+   "head": "Daniel Jones throws for 267 yards",
    "recap": [
-    "Vierasottelu (Acrisure Stadium): Indianapolis Colts 22–34 Pittsburgh Steelers.",
-    "Daniel Jones syötti: 24/44, 267 jaardia. Jonathan Taylor juoksi: 15 yritystä, 45 jaardia. Tyler Warren nappasi: 7 koppia, 83 jaardia.",
-    "Ottelun jälkeen tilanne 2–3."
+    "The Indianapolis Colts fell to the Pittsburgh Steelers 34–22 at Acrisure Stadium.",
+    "Colts: Daniel Jones 24/44, 267 yds; Jonathan Taylor 15 car, 45 yds; Tyler Warren 7 rec, 83 yds.",
+    "Record after the game: 2–3."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "TEN",
    "pf": 20,
    "pa": 26,
-   "head": "Daniel Jones syötti 269 jaardia ja 1 TD:n",
+   "head": "Daniel Jones throws for 269 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 20–26 Tennessee Titans.",
-    "Daniel Jones syötti: 22/42, 269 jaardia, 1 TD, 2 sieppausta. Jonathan Taylor juoksi: 21 yritystä, 94 jaardia, 1 TD. Keenan Allen nappasi: 8 koppia, 82 jaardia.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The Indianapolis Colts fell to the Tennessee Titans 26–20 at Lucas Oil Stadium.",
+    "Colts: Daniel Jones 22/42, 269 yds, 1 TD, 2 INT; Jonathan Taylor 21 car, 94 yds, 1 TD; Keenan Allen 8 rec, 82 yds.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "@MIN",
    "pf": 10,
    "pa": 16,
-   "head": "Daniel Jones syötti 108 jaardia",
+   "head": "Daniel Jones throws for 108 yards",
    "recap": [
-    "Vierasottelu (U.S. Bank Stadium): Indianapolis Colts 10–16 Minnesota Vikings.",
-    "Daniel Jones syötti: 13/22, 108 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 18 yritystä, 95 jaardia, 1 TD. Keenan Allen nappasi: 3 koppia, 31 jaardia.",
-    "Ottelun jälkeen tilanne 2–5."
+    "The Indianapolis Colts fell to the Minnesota Vikings 16–10 at U.S. Bank Stadium.",
+    "Colts: Daniel Jones 13/22, 108 yds, 1 INT; Jonathan Taylor 18 car, 95 yds, 1 TD; Keenan Allen 3 rec, 31 yds.",
+    "Record after the game: 2–5."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "@JAX",
    "pf": 7,
    "pa": 42,
-   "head": "Daniel Jones syötti 144 jaardia ja 1 TD:n",
+   "head": "Daniel Jones throws for 144 yards, 1 TD",
    "recap": [
-    "Vierasottelu (EverBank Stadium): Indianapolis Colts 7–42 Jacksonville Jaguars.",
-    "Daniel Jones syötti: 19/28, 144 jaardia, 1 TD, 2 sieppausta. DJ Giddens juoksi: 6 yritystä, 43 jaardia. Keenan Allen nappasi: 7 koppia, 67 jaardia.",
-    "Ottelun jälkeen tilanne 2–6."
+    "The Indianapolis Colts fell to the Jacksonville Jaguars 42–7 at EverBank Stadium.",
+    "Colts: Daniel Jones 19/28, 144 yds, 1 TD, 2 INT; DJ Giddens 6 car, 43 yds; Keenan Allen 7 rec, 67 yds.",
+    "Record after the game: 2–6."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "DAL",
    "pf": 23,
    "pa": 27,
-   "head": "Daniel Jones syötti 180 jaardia ja 1 TD:n",
+   "head": "Daniel Jones throws for 180 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 23–27 Dallas Cowboys.",
-    "Daniel Jones syötti: 20/34, 180 jaardia, 1 TD, 1 sieppausta. Jonathan Taylor juoksi: 13 yritystä, 46 jaardia. Ashton Dulin nappasi: 1 koppi, 55 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–7."
+    "The Indianapolis Colts fell to the Dallas Cowboys 27–23 at Lucas Oil Stadium.",
+    "Colts: Daniel Jones 20/34, 180 yds, 1 TD, 1 INT; Jonathan Taylor 13 car, 46 yds; Ashton Dulin 1 rec, 55 yds, 1 TD.",
+    "Record after the game: 2–7."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "MIA",
    "pf": 24,
    "pa": 22,
-   "head": "Daniel Jones syötti 108 jaardia ja 1 TD:n",
+   "head": "Daniel Jones throws for 108 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 24–22 Miami Dolphins.",
-    "Daniel Jones syötti: 11/22, 108 jaardia, 1 TD, 2 sieppausta. Jonathan Taylor juoksi: 16 yritystä, 83 jaardia. Ashton Dulin nappasi: 1 koppi, 30 jaardia.",
-    "Ottelun jälkeen tilanne 3–7."
+    "The Indianapolis Colts beat the Miami Dolphins 24–22 at Lucas Oil Stadium.",
+    "Colts: Daniel Jones 11/22, 108 yds, 1 TD, 2 INT; Jonathan Taylor 16 car, 83 yds; Ashton Dulin 1 rec, 30 yds.",
+    "Record after the game: 3–7."
    ]
   },
   {
@@ -151,11 +152,11 @@
    "opp": "@HOU",
    "pf": 3,
    "pa": 26,
-   "head": "Daniel Jones syötti 144 jaardia",
+   "head": "Daniel Jones throws for 144 yards",
    "recap": [
-    "Vierasottelu (Reliant Stadium): Indianapolis Colts 3–26 Houston Texans.",
-    "Daniel Jones syötti: 12/27, 144 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 11 yritystä, 21 jaardia. Anthony Gould nappasi: 2 koppia, 48 jaardia.",
-    "Ottelun jälkeen tilanne 3–8."
+    "The Indianapolis Colts fell to the Houston Texans 26–3 at Reliant Stadium.",
+    "Colts: Daniel Jones 12/27, 144 yds, 1 INT; Jonathan Taylor 11 car, 21 yds; Anthony Gould 2 rec, 48 yds.",
+    "Record after the game: 3–8."
    ]
   },
   {
@@ -163,11 +164,11 @@
    "opp": "NYG",
    "pf": 30,
    "pa": 34,
-   "head": "Anthony Richardson Sr. syötti 198 jaardia",
+   "head": "Anthony Richardson Sr. throws for 198 yards",
    "recap": [
-    "Kotiottelu (Lucas Oil Stadium): Indianapolis Colts 30–34 New York Giants.",
-    "Anthony Richardson Sr. syötti: 14/25, 198 jaardia, 1 sieppausta. Jonathan Taylor juoksi: 21 yritystä, 133 jaardia, 2 TD. Tyler Warren nappasi: 6 koppia, 63 jaardia.",
-    "Ottelun jälkeen tilanne 3–9."
+    "The Indianapolis Colts fell to the New York Giants 34–30 at Lucas Oil Stadium.",
+    "Colts: Anthony Richardson Sr. 14/25, 198 yds, 1 INT; Jonathan Taylor 21 car, 133 yds, 2 TD; Tyler Warren 6 rec, 63 yds.",
+    "Record after the game: 3–9."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "@PHI",
    "pf": 27,
    "pa": 0,
-   "head": "Anthony Richardson Sr. syötti 210 jaardia ja 3 TD:tä",
+   "head": "Anthony Richardson Sr. throws for 210 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Lincoln Financial Field): Indianapolis Colts 27–0 Philadelphia Eagles.",
-    "Anthony Richardson Sr. syötti: 19/31, 210 jaardia, 3 TD. Jonathan Taylor juoksi: 31 yritystä, 107 jaardia. Laquon Treadwell nappasi: 5 koppia, 56 jaardia.",
-    "Ottelun jälkeen tilanne 4–9."
+    "The Indianapolis Colts beat the Philadelphia Eagles 27–0 at Lincoln Financial Field.",
+    "Colts: Anthony Richardson Sr. 19/31, 210 yds, 3 TD; Jonathan Taylor 31 car, 107 yds; Laquon Treadwell 5 rec, 56 yds.",
+    "Record after the game: 4–9."
    ]
   },
   {
    "wk": 15,
    "opp": "@TEN",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa Tennessee Titans (2–11)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "at Tennessee Titans (2–11)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "Indianapolis Colts (4–9) kohtaa vieraissa Tennessee Titans -joukkueen (2–11), Nissan Stadium.",
-    "Indianapolis Colts: 11. sijalla, AFC. Tennessee Titans: 14. sijalla, AFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The Indianapolis Colts (4–9) visit the Tennessee Titans (2–11) at Nissan Stadium.",
+    "Indianapolis Colts: 11th in the AFC. Tennessee Titans: 14th in the AFC."
    ]
   },
   {
    "wk": 16,
    "opp": "CIN",
-   "label": "LA 26.12.",
+   "label": "SAT 12/26",
+   "kick": "2026-12-26T21:30Z",
    "future": true,
-   "when": "La 26.12. · 16.30 ET = 23.30 Suomen aikaa · NFL Net"
+   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net"
   },
   {
    "wk": 17,
    "opp": "@CLE",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "JAX",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Anthony Richardson Sr.",
    "short": "Richardson Sr.",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 24,
    "ht": "6'4",
    "wt": 244,
@@ -237,19 +240,19 @@
    "st": [
     [
      "416",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "3",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "1",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "120",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Jonathan Taylor",
    "short": "Taylor",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 27,
    "ht": "5'10",
    "wt": 226,
@@ -270,20 +273,20 @@
    "col": "Wisconsin",
    "st": [
     [
-     "1 000",
-     "Juoksujaardit"
+     "1,000",
+     "Rushing yards"
     ],
     [
      "10",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "39",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "320",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +308,15 @@
    "st": [
     [
      "395",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "50",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +329,7 @@
    "name": "Bernhard Raimann",
    "short": "Raimann",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 29,
    "ht": "6'6",
    "wt": 303,
@@ -343,7 +346,7 @@
    "name": "Jalen Farmer",
    "short": "Farmer",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 22,
    "ht": "6'4",
    "wt": 312,
@@ -360,7 +363,7 @@
    "name": "Tanor Bortolini",
    "short": "Bortolini",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 24,
    "ht": "6'4",
    "wt": 303,
@@ -377,7 +380,7 @@
    "name": "Matt Goncalves",
    "short": "Goncalves",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 25,
    "ht": "6'6",
    "wt": 317,
@@ -394,7 +397,7 @@
    "name": "Jalen Travis",
    "short": "Travis",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 24,
    "ht": "6'8",
    "wt": 339,
@@ -411,7 +414,7 @@
    "name": "Laquon Treadwell",
    "short": "Treadwell",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 31,
    "ht": "6'2",
    "wt": 215,
@@ -420,15 +423,15 @@
    "st": [
     [
      "307",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "25",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +444,7 @@
    "name": "Anthony Gould",
    "short": "Gould",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 25,
    "ht": "5'8",
    "wt": 174,
@@ -450,15 +453,15 @@
    "st": [
     [
      "177",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "9",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -471,7 +474,7 @@
    "name": "Deion Burks",
    "short": "Burks",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 23,
    "ht": "5'9",
    "wt": 180,
@@ -480,11 +483,11 @@
    "st": [
     [
      "90",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "8",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 19,
@@ -497,7 +500,7 @@
    "name": "Arden Key",
    "short": "Key",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 30,
    "ht": "6'5",
    "wt": 240,
@@ -506,14 +509,14 @@
    "st": [
     [
      "15",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 26,
    "y": 40,
    "bk": "Jaylahn Tuimoloau"
@@ -524,7 +527,7 @@
    "name": "Grover Stewart",
    "short": "Stewart",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 33,
    "ht": "6'4",
    "wt": 314,
@@ -533,11 +536,11 @@
    "st": [
     [
      "46",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -550,7 +553,7 @@
    "name": "Adetomiwa Adebawore",
    "short": "Adebawore",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 25,
    "ht": "6'2",
    "wt": 282,
@@ -559,11 +562,11 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "7,0",
-     "Säkit"
+     "7.0",
+     "Sacks"
     ]
    ],
    "x": 58,
@@ -576,7 +579,7 @@
    "name": "Laiatu Latu",
    "short": "Latu",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'5",
    "wt": 265,
@@ -585,11 +588,11 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,0",
-     "Säkit"
+     "5.0",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -602,7 +605,7 @@
    "name": "Austin Ajiake",
    "short": "Ajiake",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 26,
    "ht": "6'1",
    "wt": 223,
@@ -611,7 +614,7 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 30,
@@ -624,7 +627,7 @@
    "name": "CJ Allen",
    "short": "Allen",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 21,
    "ht": "6'0",
    "wt": 230,
@@ -633,11 +636,11 @@
    "st": [
     [
      "62",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,5",
-     "Säkit"
+     "3.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -650,7 +653,7 @@
    "name": "Bryce Boettcher",
    "short": "Boettcher",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 24,
    "ht": "6'1",
    "wt": 230,
@@ -659,7 +662,7 @@
    "st": [
     [
      "70",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 70,
@@ -672,7 +675,7 @@
    "name": "Cam Taylor-Britt",
    "short": "Taylor-Britt",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 27,
    "ht": "5'11",
    "wt": 200,
@@ -681,11 +684,11 @@
    "st": [
     [
      "18",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 7,
@@ -707,11 +710,11 @@
    "st": [
     [
      "60",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -733,11 +736,11 @@
    "st": [
     [
      "45",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -750,7 +753,7 @@
    "name": "Charvarius Ward",
    "short": "Ward",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 30,
    "ht": "6'1",
    "wt": 196,
@@ -759,7 +762,7 @@
    "st": [
     [
      "35",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 93,
@@ -789,7 +792,7 @@
    "name": "Rigoberto Sanchez",
    "short": "Sanchez",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 32,
    "ht": "6'0",
    "wt": 195,
@@ -806,7 +809,7 @@
    "name": "Spencer Shrader",
    "short": "Shrader",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 27,
    "ht": "6'2",
    "wt": 201,
@@ -823,7 +826,7 @@
    "name": "Anthony Gould",
    "short": "Gould",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 25,
    "ht": "5'8",
    "wt": 174,
@@ -832,11 +835,11 @@
    "st": [
     [
      "177",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "9",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -852,7 +855,7 @@
     "name": "Riley Leonard",
     "short": "Leonard",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 24,
     "ht": "6'4",
     "wt": 213,
@@ -867,7 +870,7 @@
     "name": "Seth McGowan",
     "short": "McGowan",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 25,
     "ht": "6'0",
     "wt": 223,
@@ -876,23 +879,23 @@
     "st": [
      [
       "292",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "2",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "6",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "10",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "RB · 292 juoksujaardia"
+    "inj": "Questionable",
+    "desc": "RB · 292 rush yds"
    },
    {
     "u": "off",
@@ -909,15 +912,15 @@
     "st": [
      [
       "20",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "TE · 20 vastaanottojaardia"
+    "inj": "Questionable",
+    "desc": "TE · 20 rec yds"
    },
    {
     "u": "off",
@@ -925,7 +928,7 @@
     "name": "Luke Tenuta",
     "short": "Tenuta",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 27,
     "ht": "6'8",
     "wt": 314,
@@ -940,7 +943,7 @@
     "name": "Dalton Tucker",
     "short": "Tucker",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 26,
     "ht": "6'6",
     "wt": 307,
@@ -955,7 +958,7 @@
     "name": "Sedrick Van Pran-Granger",
     "short": "Van Pran-Granger",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 25,
     "ht": "6'4",
     "wt": 315,
@@ -970,7 +973,7 @@
     "name": "Ashton Dulin",
     "short": "Dulin",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 29,
     "ht": "6'2",
     "wt": 215,
@@ -979,19 +982,19 @@
     "st": [
      [
       "153",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "8",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "WR · 153 vastaanottojaardia"
+    "inj": "Questionable",
+    "desc": "WR · 153 rec yds"
    },
    {
     "u": "off",
@@ -999,7 +1002,7 @@
     "name": "Quez Watkins",
     "short": "Watkins",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 28,
     "ht": "6'0",
     "wt": 193,
@@ -1008,18 +1011,18 @@
     "st": [
      [
       "67",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "2",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 67 vastaanottojaardia"
+    "desc": "WR · 67 rec yds"
    }
   ],
   "def": [
@@ -1029,7 +1032,7 @@
     "name": "Jaylahn Tuimoloau",
     "short": "Tuimoloau",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'4",
     "wt": 264,
@@ -1038,14 +1041,14 @@
     "st": [
      [
       "26",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,5",
-      "Säkit"
+      "2.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 26 taklausta"
+    "desc": "DE · 26 tackles"
    },
    {
     "u": "def",
@@ -1053,7 +1056,7 @@
     "name": "Tim Smith",
     "short": "Smith",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 24,
     "ht": "6'4",
     "wt": 306,
@@ -1062,10 +1065,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DT · 13 taklausta"
+    "desc": "DT · 13 tackles"
    },
    {
     "u": "def",
@@ -1073,7 +1076,7 @@
     "name": "Jerry Tillery",
     "short": "Tillery",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 30,
     "ht": "6'6",
     "wt": 295,
@@ -1082,14 +1085,14 @@
     "st": [
      [
       "18",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 18 taklausta"
+    "desc": "DT · 18 tackles"
    },
    {
     "u": "def",
@@ -1097,7 +1100,7 @@
     "name": "Carl Lawson",
     "short": "Lawson",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 31,
     "ht": "6'2",
     "wt": 260,
@@ -1112,7 +1115,7 @@
     "name": "Tahj Chambers",
     "short": "Chambers",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 26,
     "ht": "6'2",
     "wt": 230,
@@ -1127,7 +1130,7 @@
     "name": "Jaylon Carlies",
     "short": "Carlies",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 25,
     "ht": "6'3",
     "wt": 227,
@@ -1136,15 +1139,15 @@
     "st": [
      [
       "19",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "MLB · 19 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "MLB · 19 tackles"
    },
    {
     "u": "def",
@@ -1152,7 +1155,7 @@
     "name": "West Weeks",
     "short": "Weeks",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 24,
     "ht": "6'2",
     "wt": 230,
@@ -1167,7 +1170,7 @@
     "name": "Sauce Gardner",
     "short": "Gardner",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "6'3",
     "wt": 190,
@@ -1176,11 +1179,11 @@
     "st": [
      [
       "35",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "CB · 35 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "CB · 35 tackles"
    }
   ],
   "st": []
@@ -1233,39 +1236,39 @@
  },
  "kpis": [
   [
-   "308,8",
-   "jaardia / ottelu"
+   "308.8",
+   "passing yards per game"
   ],
   [
-   "125,0",
-   "juoksujaardia / ottelu"
+   "125.0",
+   "rushing yards per game"
   ],
   [
    "31",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "11",
-   "riistoa (5 INT, 6 kaatunutta palloa)"
+   "takeaways (5 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-63",
-   "pisteero kaudella (268 tehty, 331 päästetty)"
+   "point differential (268 scored, 331 allowed)"
   ],
   [
    "2–4",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–5",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "82,9 %",
-   "kenttämaaleista onnistunut (29/35)"
+   "82.9%",
+   "field goals made (29 of 35)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

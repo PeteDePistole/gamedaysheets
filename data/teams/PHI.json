@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Nick Sirianni",
   "season": 2026,
   "record": "4–9",
-  "ppg": "18,8",
-  "papg": "26,2",
+  "ppg": "18.8",
+  "papg": "26.2",
   "color": "#06424d",
   "color2": "#000000"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "SEA",
   "title": "Seattle Seahawks (8–5)",
-  "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
-  "short": "LA 19.12."
+  "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
+  "short": "SAT 12/19",
+  "kick": "2026-12-19T22:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "WAS",
    "pf": 24,
    "pa": 22,
-   "head": "Jalen Hurts syötti 203 jaardia ja 3 TD:tä",
+   "head": "Jalen Hurts throws for 203 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 24–22 Washington Commanders.",
-    "Jalen Hurts syötti: 14/25, 203 jaardia, 3 TD. Saquon Barkley juoksi: 15 yritystä, 83 jaardia. Dallas Goedert nappasi: 4 koppia, 77 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Philadelphia Eagles beat the Washington Commanders 24–22 at Lincoln Financial Field.",
+    "Eagles: Jalen Hurts 14/25, 203 yds, 3 TD; Saquon Barkley 15 car, 83 yds; Dallas Goedert 4 rec, 77 yds, 2 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@TEN",
    "pf": 24,
    "pa": 20,
-   "head": "Jalen Hurts syötti 264 jaardia ja 2 TD:tä",
+   "head": "Jalen Hurts throws for 264 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Nissan Stadium): Philadelphia Eagles 24–20 Tennessee Titans.",
-    "Jalen Hurts syötti: 26/37, 264 jaardia, 2 TD, 2 sieppausta. Tank Bigsby juoksi: 13 yritystä, 33 jaardia, 1 TD. DeVonta Smith nappasi: 10 koppia, 117 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–0."
+    "The Philadelphia Eagles beat the Tennessee Titans 24–20 at Nissan Stadium.",
+    "Eagles: Jalen Hurts 26/37, 264 yds, 2 TD, 2 INT; Tank Bigsby 13 car, 33 yds, 1 TD; DeVonta Smith 10 rec, 117 yds, 1 TD.",
+    "Record after the game: 2–0."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@CHI",
    "pf": 7,
    "pa": 27,
-   "head": "Jalen Hurts syötti 153 jaardia",
+   "head": "Jalen Hurts throws for 153 yards",
    "recap": [
-    "Vierasottelu (Soldier Field): Philadelphia Eagles 7–27 Chicago Bears.",
-    "Jalen Hurts syötti: 16/25, 153 jaardia, 1 sieppausta. Saquon Barkley juoksi: 15 yritystä, 82 jaardia. DeVonta Smith nappasi: 6 koppia, 65 jaardia.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Philadelphia Eagles fell to the Chicago Bears 27–7 at Soldier Field.",
+    "Eagles: Jalen Hurts 16/25, 153 yds, 1 INT; Saquon Barkley 15 car, 82 yds; DeVonta Smith 6 rec, 65 yds.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "LAR",
    "pf": 20,
    "pa": 24,
-   "head": "Jalen Hurts syötti 93 jaardia ja 2 TD:tä",
+   "head": "Jalen Hurts throws for 93 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 20–24 Los Angeles Rams.",
-    "Jalen Hurts syötti: 12/27, 93 jaardia, 2 TD. Tank Bigsby juoksi: 14 yritystä, 55 jaardia. Darius Cooper nappasi: 3 koppia, 33 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Philadelphia Eagles fell to the Los Angeles Rams 24–20 at Lincoln Financial Field.",
+    "Eagles: Jalen Hurts 12/27, 93 yds, 2 TD; Tank Bigsby 14 car, 55 yds; Darius Cooper 3 rec, 33 yds, 2 TD.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@JAX",
    "pf": 17,
    "pa": 19,
-   "head": "Jalen Hurts syötti 220 jaardia ja 1 TD:n",
+   "head": "Jalen Hurts throws for 220 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Tottenham Hotspur Stadium): Philadelphia Eagles 17–19 Jacksonville Jaguars.",
-    "Jalen Hurts syötti: 21/40, 220 jaardia, 1 TD. Dameon Pierce juoksi: 11 yritystä, 14 jaardia. Darius Cooper nappasi: 2 koppia, 71 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–3."
+    "The Philadelphia Eagles fell to the Jacksonville Jaguars 19–17 at Tottenham Hotspur Stadium.",
+    "Eagles: Jalen Hurts 21/40, 220 yds, 1 TD; Dameon Pierce 11 car, 14 yds; Darius Cooper 2 rec, 71 yds, 1 TD.",
+    "Record after the game: 2–3."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "CAR",
    "pf": 14,
    "pa": 25,
-   "head": "Tanner McKee syötti 215 jaardia ja 1 TD:n",
+   "head": "Tanner McKee throws for 215 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 14–25 Carolina Panthers.",
-    "Tanner McKee syötti: 26/45, 215 jaardia, 1 TD. Dameon Pierce juoksi: 12 yritystä, 35 jaardia, 1 TD. DeVonta Smith nappasi: 7 koppia, 75 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The Philadelphia Eagles fell to the Carolina Panthers 25–14 at Lincoln Financial Field.",
+    "Eagles: Tanner McKee 26/45, 215 yds, 1 TD; Dameon Pierce 12 car, 35 yds, 1 TD; DeVonta Smith 7 rec, 75 yds, 1 TD.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "DAL",
    "pf": 21,
    "pa": 38,
-   "head": "Tanner McKee syötti 211 jaardia ja 1 TD:n",
+   "head": "Tanner McKee throws for 211 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 21–38 Dallas Cowboys.",
-    "Tanner McKee syötti: 23/35, 211 jaardia, 1 TD, 1 sieppausta. Saquon Barkley juoksi: 7 yritystä, 62 jaardia, 1 TD. Makai Lemon nappasi: 7 koppia, 67 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–5."
+    "The Philadelphia Eagles fell to the Dallas Cowboys 38–21 at Lincoln Financial Field.",
+    "Eagles: Tanner McKee 23/35, 211 yds, 1 TD, 1 INT; Saquon Barkley 7 car, 62 yds, 1 TD; Makai Lemon 7 rec, 67 yds, 1 TD.",
+    "Record after the game: 2–5."
    ]
   },
   {
@@ -114,11 +115,11 @@
    "opp": "@WAS",
    "pf": 10,
    "pa": 27,
-   "head": "Tanner McKee syötti 212 jaardia",
+   "head": "Tanner McKee throws for 212 yards",
    "recap": [
-    "Vierasottelu (Northwest Stadium): Philadelphia Eagles 10–27 Washington Commanders.",
-    "Tanner McKee syötti: 23/34, 212 jaardia, 1 sieppausta. Elijah Mitchell juoksi: 11 yritystä, 34 jaardia. Makai Lemon nappasi: 6 koppia, 57 jaardia.",
-    "Ottelun jälkeen tilanne 2–6."
+    "The Philadelphia Eagles fell to the Washington Commanders 27–10 at Northwest Stadium.",
+    "Eagles: Tanner McKee 23/34, 212 yds, 1 INT; Elijah Mitchell 11 car, 34 yds; Makai Lemon 6 rec, 57 yds.",
+    "Record after the game: 2–6."
    ]
   },
   {
@@ -126,11 +127,11 @@
    "opp": "NYG",
    "pf": 11,
    "pa": 19,
-   "head": "Joe Milton III syötti 169 jaardia",
+   "head": "Joe Milton III throws for 169 yards",
    "recap": [
-    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 11–19 New York Giants.",
-    "Joe Milton III syötti: 18/34, 169 jaardia. Joe Milton III juoksi: 9 yritystä, 64 jaardia. Makai Lemon nappasi: 6 koppia, 61 jaardia.",
-    "Ottelun jälkeen tilanne 2–7."
+    "The Philadelphia Eagles fell to the New York Giants 19–11 at Lincoln Financial Field.",
+    "Eagles: Joe Milton III 18/34, 169 yds; Joe Milton III 9 car, 64 yds; Makai Lemon 6 rec, 61 yds.",
+    "Record after the game: 2–7."
    ]
   },
   {
@@ -142,11 +143,11 @@
    "opp": "PIT",
    "pf": 19,
    "pa": 16,
-   "head": "Joe Milton III syötti 141 jaardia",
+   "head": "Joe Milton III throws for 141 yards",
    "recap": [
-    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 19–16 Pittsburgh Steelers.",
-    "Joe Milton III syötti: 11/21, 141 jaardia. Saquon Barkley juoksi: 17 yritystä, 75 jaardia, 1 TD. Darius Cooper nappasi: 4 koppia, 59 jaardia.",
-    "Ottelun jälkeen tilanne 3–7."
+    "The Philadelphia Eagles beat the Pittsburgh Steelers 19–16 at Lincoln Financial Field.",
+    "Eagles: Joe Milton III 11/21, 141 yds; Saquon Barkley 17 car, 75 yds, 1 TD; Darius Cooper 4 rec, 59 yds.",
+    "Record after the game: 3–7."
    ]
   },
   {
@@ -154,11 +155,11 @@
    "opp": "@DAL",
    "pf": 39,
    "pa": 38,
-   "head": "Joe Milton III syötti 331 jaardia ja 3 TD:tä",
+   "head": "Joe Milton III throws for 331 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (AT&T Stadium): Philadelphia Eagles 39–38 Dallas Cowboys.",
-    "Joe Milton III syötti: 21/31, 331 jaardia, 3 TD, 1 sieppausta. Will Shipley juoksi: 10 yritystä, 46 jaardia. DeVonta Smith nappasi: 11 koppia, 200 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 4–7."
+    "The Philadelphia Eagles beat the Dallas Cowboys 39–38 at AT&T Stadium.",
+    "Eagles: Joe Milton III 21/31, 331 yds, 3 TD, 1 INT; Will Shipley 10 car, 46 yds; DeVonta Smith 11 rec, 200 yds, 2 TD.",
+    "Record after the game: 4–7."
    ]
   },
   {
@@ -166,11 +167,11 @@
    "opp": "@ARI",
    "pf": 38,
    "pa": 39,
-   "head": "Joe Milton III syötti 155 jaardia ja 2 TD:tä",
+   "head": "Joe Milton III throws for 155 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (State Farm Stadium): Philadelphia Eagles 38–39 Arizona Cardinals.",
-    "Joe Milton III syötti: 15/28, 155 jaardia, 2 TD, 2 sieppausta. Saquon Barkley juoksi: 13 yritystä, 100 jaardia, 2 TD. DeVonta Smith nappasi: 4 koppia, 60 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–8."
+    "The Philadelphia Eagles fell to the Arizona Cardinals 39–38 at State Farm Stadium.",
+    "Eagles: Joe Milton III 15/28, 155 yds, 2 TD, 2 INT; Saquon Barkley 13 car, 100 yds, 2 TD; DeVonta Smith 4 rec, 60 yds, 1 TD.",
+    "Record after the game: 4–8."
    ]
   },
   {
@@ -178,46 +179,48 @@
    "opp": "IND",
    "pf": 0,
    "pa": 27,
-   "head": "Joe Milton III syötti 69 jaardia",
+   "head": "Joe Milton III throws for 69 yards",
    "recap": [
-    "Kotiottelu (Lincoln Financial Field): Philadelphia Eagles 0–27 Indianapolis Colts.",
-    "Joe Milton III syötti: 10/18, 69 jaardia, 1 sieppausta. Saquon Barkley juoksi: 10 yritystä, 43 jaardia. Makai Lemon nappasi: 4 koppia, 47 jaardia.",
-    "Ottelun jälkeen tilanne 4–9."
+    "The Philadelphia Eagles fell to the Indianapolis Colts 27–0 at Lincoln Financial Field.",
+    "Eagles: Joe Milton III 10/18, 69 yds, 1 INT; Saquon Barkley 10 car, 43 yds; Makai Lemon 4 rec, 47 yds.",
+    "Record after the game: 4–9."
    ]
   },
   {
    "wk": 15,
    "opp": "SEA",
-   "label": "LA 19.12.",
+   "label": "SAT 12/19",
+   "kick": "2026-12-19T22:00Z",
    "upcoming": true,
-   "head": "Kotona Seattle Seahawks (8–5)",
-   "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
+   "head": "vs. Seattle Seahawks (8–5)",
+   "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
    "preview": [
-    "Philadelphia Eagles (4–9) isännöi Seattle Seahawks -joukkueen (8–5), Lincoln Financial Field.",
-    "Philadelphia Eagles: 4. sijalla, NFC East. Seattle Seahawks: 2. sijalla, NFC West.",
-    "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox."
+    "The Philadelphia Eagles (4–9) host the Seattle Seahawks (8–5) at Lincoln Financial Field.",
+    "Philadelphia Eagles: 4th in NFC East. Seattle Seahawks: 2nd in NFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "HOU",
-   "label": "TO 24.12.",
+   "label": "THU 12/24",
+   "kick": "2026-12-25T01:15Z",
    "future": true,
-   "when": "To 24.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video"
+   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video"
   },
   {
    "wk": 17,
    "opp": "@SF",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-04T01:20Z",
    "future": true,
-   "when": "Su 3.1. · 20.20 ET = ma 03.20 Suomen aikaa · NBC"
+   "when": "Sun, Jan 3 · 8:20 PM ET · NBC"
   },
   {
    "wk": 18,
    "opp": "@NYG",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +230,7 @@
    "name": "Joe Milton III",
    "short": "Milton III",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 26,
    "ht": "6'5",
    "wt": 236,
@@ -236,19 +239,19 @@
    "st": [
     [
      "865",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "5",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "4",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "94",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -261,7 +264,7 @@
    "name": "Saquon Barkley",
    "short": "Barkley",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 29,
    "ht": "6'0",
    "wt": 233,
@@ -270,19 +273,19 @@
    "st": [
     [
      "521",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "6",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "9",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "57",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -304,18 +307,18 @@
    "st": [
     [
      "355",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "33",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Zach Ertz"
@@ -326,7 +329,7 @@
    "name": "Jordan Mailata",
    "short": "Mailata",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 29,
    "ht": "6'8",
    "wt": 365,
@@ -342,7 +345,7 @@
    "name": "Landon Dickerson",
    "short": "Dickerson",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 28,
    "ht": "6'6",
    "wt": 332,
@@ -359,14 +362,14 @@
    "name": "Drew Kendall",
    "short": "Kendall",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 25,
    "ht": "6'4",
    "wt": 308,
    "exp": 2,
    "col": "Boston College",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Willie Lampkin"
@@ -377,7 +380,7 @@
    "name": "Tyler Steen",
    "short": "Steen",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 26,
    "ht": "6'6",
    "wt": 321,
@@ -394,7 +397,7 @@
    "name": "Markel Bell",
    "short": "Bell",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 22,
    "ht": "6'9",
    "wt": 346,
@@ -411,7 +414,7 @@
    "name": "DeVonta Smith",
    "short": "Smith",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 28,
    "ht": "6'0",
    "wt": 170,
@@ -420,15 +423,15 @@
    "st": [
     [
      "611",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "46",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +444,7 @@
    "name": "Makai Lemon",
    "short": "Lemon",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 22,
    "ht": "5'11",
    "wt": 192,
@@ -450,15 +453,15 @@
    "st": [
     [
      "434",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "50",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -471,7 +474,7 @@
    "name": "Darius Cooper",
    "short": "Cooper",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 25,
    "ht": "5'11",
    "wt": 210,
@@ -480,18 +483,18 @@
    "st": [
     [
      "305",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "22",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 19,
    "y": 54,
    "bk": "Dontayvion Wicks"
@@ -502,7 +505,7 @@
    "name": "Jalen Carter",
    "short": "Carter",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'3",
    "wt": 314,
@@ -511,18 +514,18 @@
    "st": [
     [
      "38",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "8,0",
-     "Säkit"
+     "8.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 36,
    "y": 40,
    "bk": "–"
@@ -542,11 +545,11 @@
    "st": [
     [
      "40",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -559,7 +562,7 @@
    "name": "Moro Ojomo",
    "short": "Ojomo",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'3",
    "wt": 292,
@@ -568,7 +571,7 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 64,
@@ -581,7 +584,7 @@
    "name": "Nolan Smith Jr.",
    "short": "Smith Jr.",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 25,
    "ht": "6'2",
    "wt": 238,
@@ -590,11 +593,11 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "8,0",
-     "Säkit"
+     "8.0",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -607,7 +610,7 @@
    "name": "Jeremiah Trotter Jr.",
    "short": "Trotter Jr.",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 23,
    "ht": "6'0",
    "wt": 225,
@@ -616,14 +619,14 @@
    "st": [
     [
      "79",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 40,
    "y": 56,
    "bk": "Smael Mondon Jr."
@@ -634,7 +637,7 @@
    "name": "Jihaad Campbell",
    "short": "Campbell",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 22,
    "ht": "6'3",
    "wt": 235,
@@ -643,14 +646,14 @@
    "st": [
     [
      "89",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 60,
    "y": 56,
    "bk": "Chance Campbell"
@@ -661,7 +664,7 @@
    "name": "Arnold Ebiketie",
    "short": "Ebiketie",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 27,
    "ht": "6'3",
    "wt": 256,
@@ -670,7 +673,7 @@
    "st": [
     [
      "35",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 80,
@@ -683,7 +686,7 @@
    "name": "Jonathan Jones",
    "short": "Jones",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 33,
    "ht": "5'10",
    "wt": 190,
@@ -692,10 +695,10 @@
    "st": [
     [
      "11",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 7,
    "y": 44,
    "bk": "Riq Woolen"
@@ -715,7 +718,7 @@
    "st": [
     [
      "38",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 64,
@@ -737,11 +740,11 @@
    "st": [
     [
      "70",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -754,7 +757,7 @@
    "name": "Quinyon Mitchell",
    "short": "Mitchell",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 25,
    "ht": "6'0",
    "wt": 193,
@@ -763,11 +766,11 @@
    "st": [
     [
      "52",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -797,7 +800,7 @@
    "name": "Braden Mann",
    "short": "Mann",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 29,
    "ht": "5'11",
    "wt": 198,
@@ -814,7 +817,7 @@
    "name": "Jake Elliott",
    "short": "Elliott",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 31,
    "ht": "5'9",
    "wt": 167,
@@ -831,7 +834,7 @@
    "name": "Britain Covey",
    "short": "Covey",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 29,
    "ht": "5'8",
    "wt": 173,
@@ -840,11 +843,11 @@
    "st": [
     [
      "15",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "3",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -860,7 +863,7 @@
     "name": "Tanner McKee",
     "short": "McKee",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 26,
     "ht": "6'6",
     "wt": 231,
@@ -869,22 +872,22 @@
     "st": [
      [
       "685",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "2",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "2",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "26",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 685 syöttöjaardia"
+    "desc": "QB · 685 pass yds"
    },
    {
     "u": "off",
@@ -892,7 +895,7 @@
     "name": "Tank Bigsby",
     "short": "Bigsby",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 24,
     "ht": "5'11",
     "wt": 215,
@@ -901,22 +904,22 @@
     "st": [
      [
       "96",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "3",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "10",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 96 juoksujaardia"
+    "desc": "RB · 96 rush yds"
    },
    {
     "u": "off",
@@ -933,14 +936,14 @@
     "st": [
      [
       "52",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "8",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "TE · 52 vastaanottojaardia"
+    "desc": "TE · 52 rec yds"
    },
    {
     "u": "off",
@@ -948,7 +951,7 @@
     "name": "John Ojukwu",
     "short": "Ojukwu",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 27,
     "ht": "6'5",
     "wt": 309,
@@ -963,7 +966,7 @@
     "name": "Willie Lampkin",
     "short": "Lampkin",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 24,
     "ht": "5'11",
     "wt": 290,
@@ -978,7 +981,7 @@
     "name": "Micah Morris",
     "short": "Morris",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 23,
     "ht": "6'5",
     "wt": 334,
@@ -993,7 +996,7 @@
     "name": "Elijah Moore",
     "short": "Moore",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 26,
     "ht": "5'10",
     "wt": 178,
@@ -1002,14 +1005,14 @@
     "st": [
      [
       "74",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 74 vastaanottojaardia"
+    "desc": "WR · 74 rec yds"
    },
    {
     "u": "off",
@@ -1017,7 +1020,7 @@
     "name": "Dontayvion Wicks",
     "short": "Wicks",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "6'1",
     "wt": 206,
@@ -1026,19 +1029,19 @@
     "st": [
      [
       "284",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "19",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 284 vastaanottojaardia"
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 284 rec yds"
    }
   ],
   "def": [
@@ -1048,7 +1051,7 @@
     "name": "Ty Robinson",
     "short": "Robinson",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 25,
     "ht": "6'5",
     "wt": 288,
@@ -1057,14 +1060,14 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 13 taklausta"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1072,7 +1075,7 @@
     "name": "Mason Reiger",
     "short": "Reiger",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 24,
     "ht": "6'4",
     "wt": 251,
@@ -1087,7 +1090,7 @@
     "name": "Smael Mondon Jr.",
     "short": "Mondon Jr.",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 23,
     "ht": "6'2",
     "wt": 224,
@@ -1096,10 +1099,10 @@
     "st": [
      [
       "41",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 41 taklausta"
+    "desc": "ILB · 41 tackles"
    },
    {
     "u": "def",
@@ -1107,7 +1110,7 @@
     "name": "Chance Campbell",
     "short": "Campbell",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 27,
     "ht": "6'2",
     "wt": 232,
@@ -1122,7 +1125,7 @@
     "name": "A.J. Epenesa",
     "short": "Epenesa",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 28,
     "ht": "6'6",
     "wt": 280,
@@ -1131,10 +1134,10 @@
     "st": [
      [
       "7",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 7 taklausta"
+    "desc": "OLB · 7 tackles"
    },
    {
     "u": "def",
@@ -1142,7 +1145,7 @@
     "name": "Riq Woolen",
     "short": "Woolen",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 27,
     "ht": "6'4",
     "wt": 210,
@@ -1151,11 +1154,11 @@
     "st": [
      [
       "41",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "CB · 41 taklausta"
+    "inj": "Questionable",
+    "desc": "CB · 41 tackles"
    },
    {
     "u": "def",
@@ -1172,10 +1175,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "SS · 15 taklausta"
+    "desc": "SS · 15 tackles"
    },
    {
     "u": "def",
@@ -1190,7 +1193,7 @@
     "exp": 1,
     "col": "LSU",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "FS"
    }
   ],
@@ -1244,43 +1247,43 @@
  },
  "kpis": [
   [
-   "280,2",
-   "jaardia / ottelu"
+   "280.2",
+   "passing yards per game"
   ],
   [
-   "89,2",
-   "juoksujaardia / ottelu"
+   "89.2",
+   "rushing yards per game"
   ],
   [
    "30",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "10",
-   "riistoa (5 INT, 5 kaatunutta palloa)"
+   "takeaways (5 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-97",
-   "pisteero kaudella (244 tehty, 341 päästetty)"
+   "point differential (244 scored, 341 allowed)"
   ],
   [
    "2–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "93,3 %",
-   "kenttämaaleista onnistunut (14/15)"
+   "93.3%",
+   "field goals made (14 of 15)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

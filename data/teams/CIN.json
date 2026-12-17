@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Zac Taylor",
   "season": 2026,
   "record": "9–4",
-  "ppg": "27,5",
-  "papg": "20,8",
+  "ppg": "27.5",
+  "papg": "20.8",
   "color": "#fb4f14",
   "color2": "#000000"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "CAR",
   "title": "Carolina Panthers (7–6)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "TB",
    "pf": 33,
    "pa": 27,
-   "head": "Joe Burrow syötti 254 jaardia ja 1 TD:n",
+   "head": "Joe Burrow throws for 254 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Paycor Stadium): Cincinnati Bengals 33–27 Tampa Bay Buccaneers.",
-    "Joe Burrow syötti: 25/35, 254 jaardia, 1 TD, 1 sieppausta. Chase Brown juoksi: 16 yritystä, 56 jaardia, 1 TD. Mike Gesicki nappasi: 5 koppia, 78 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Cincinnati Bengals beat the Tampa Bay Buccaneers 33–27 at Paycor Stadium.",
+    "Bengals: Joe Burrow 25/35, 254 yds, 1 TD, 1 INT; Chase Brown 16 car, 56 yds, 1 TD; Mike Gesicki 5 rec, 78 yds, 1 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@HOU",
    "pf": 20,
    "pa": 6,
-   "head": "Joe Burrow syötti 207 jaardia ja 2 TD:tä",
+   "head": "Joe Burrow throws for 207 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Reliant Stadium): Cincinnati Bengals 20–6 Houston Texans.",
-    "Joe Burrow syötti: 20/31, 207 jaardia, 2 TD. Chase Brown juoksi: 20 yritystä, 80 jaardia. Tee Higgins nappasi: 5 koppia, 95 jaardia.",
-    "Ottelun jälkeen tilanne 2–0."
+    "The Cincinnati Bengals beat the Houston Texans 20–6 at Reliant Stadium.",
+    "Bengals: Joe Burrow 20/31, 207 yds, 2 TD; Chase Brown 20 car, 80 yds; Tee Higgins 5 rec, 95 yds.",
+    "Record after the game: 2–0."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@PIT",
    "pf": 27,
    "pa": 30,
-   "head": "Joe Burrow syötti 282 jaardia ja 3 TD:tä",
+   "head": "Joe Burrow throws for 282 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Acrisure Stadium): Cincinnati Bengals 27–30 Pittsburgh Steelers.",
-    "Joe Burrow syötti: 28/37, 282 jaardia, 3 TD. Chase Brown juoksi: 13 yritystä, 61 jaardia. Ja'Marr Chase nappasi: 9 koppia, 98 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Cincinnati Bengals fell to the Pittsburgh Steelers 30–27 at Acrisure Stadium.",
+    "Bengals: Joe Burrow 28/37, 282 yds, 3 TD; Chase Brown 13 car, 61 yds; Ja'Marr Chase 9 rec, 98 yds, 1 TD.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "JAX",
    "pf": 17,
    "pa": 22,
-   "head": "Joe Burrow syötti 428 jaardia ja 1 TD:n",
+   "head": "Joe Burrow throws for 428 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Paycor Stadium): Cincinnati Bengals 17–22 Jacksonville Jaguars.",
-    "Joe Burrow syötti: 39/54, 428 jaardia, 1 TD, 2 sieppausta. Chase Brown juoksi: 9 yritystä, 10 jaardia. Tee Higgins nappasi: 11 koppia, 157 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Cincinnati Bengals fell to the Jacksonville Jaguars 22–17 at Paycor Stadium.",
+    "Bengals: Joe Burrow 39/54, 428 yds, 1 TD, 2 INT; Chase Brown 9 car, 10 yds; Tee Higgins 11 rec, 157 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@MIA",
    "pf": 31,
    "pa": 24,
-   "head": "Joe Burrow syötti 190 jaardia ja 4 TD:tä",
+   "head": "Joe Burrow throws for 190 yards, 4 TDs",
    "recap": [
-    "Vierasottelu (Hard Rock Stadium): Cincinnati Bengals 31–24 Miami Dolphins.",
-    "Joe Burrow syötti: 23/32, 190 jaardia, 4 TD. Samaje Perine juoksi: 14 yritystä, 68 jaardia. Ja'Marr Chase nappasi: 6 koppia, 77 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Cincinnati Bengals beat the Miami Dolphins 31–24 at Hard Rock Stadium.",
+    "Bengals: Joe Burrow 23/32, 190 yds, 4 TD; Samaje Perine 14 car, 68 yds; Ja'Marr Chase 6 rec, 77 yds, 1 TD.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -94,11 +95,11 @@
    "opp": "@BAL",
    "pf": 35,
    "pa": 13,
-   "head": "Joe Burrow syötti 292 jaardia ja 4 TD:tä",
+   "head": "Joe Burrow throws for 292 yards, 4 TDs",
    "recap": [
-    "Vierasottelu (M&T Bank Stadium): Cincinnati Bengals 35–13 Baltimore Ravens.",
-    "Joe Burrow syötti: 22/30, 292 jaardia, 4 TD. Chase Brown juoksi: 11 yritystä, 39 jaardia. Tee Higgins nappasi: 6 koppia, 148 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Cincinnati Bengals beat the Baltimore Ravens 35–13 at M&T Bank Stadium.",
+    "Bengals: Joe Burrow 22/30, 292 yds, 4 TD; Chase Brown 11 car, 39 yds; Tee Higgins 6 rec, 148 yds, 1 TD.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -107,11 +108,11 @@
    "pf": 43,
    "pa": 36,
    "ot": true,
-   "head": "Joe Burrow syötti 462 jaardia ja 5 TD:tä",
+   "head": "Joe Burrow throws for 462 yards, 5 TDs",
    "recap": [
-    "Kotiottelu (Paycor Stadium): Cincinnati Bengals 43–36 Tennessee Titans jatkoajalla.",
-    "Joe Burrow syötti: 38/48, 462 jaardia, 5 TD, 3 sieppausta. Chase Brown juoksi: 12 yritystä, 55 jaardia. Tee Higgins nappasi: 10 koppia, 155 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 5–2."
+    "The Cincinnati Bengals beat the Tennessee Titans 43–36 in overtime at Paycor Stadium.",
+    "Bengals: Joe Burrow 38/48, 462 yds, 5 TD, 3 INT; Chase Brown 12 car, 55 yds; Tee Higgins 10 rec, 155 yds, 2 TD.",
+    "Record after the game: 5–2."
    ]
   },
   {
@@ -119,11 +120,11 @@
    "opp": "@ATL",
    "pf": 34,
    "pa": 17,
-   "head": "Joe Burrow syötti 271 jaardia ja 3 TD:tä",
+   "head": "Joe Burrow throws for 271 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Santiago Bernabéu): Cincinnati Bengals 34–17 Atlanta Falcons.",
-    "Joe Burrow syötti: 24/29, 271 jaardia, 3 TD. Chase Brown juoksi: 9 yritystä, 57 jaardia. Ja'Marr Chase nappasi: 10 koppia, 155 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–2."
+    "The Cincinnati Bengals beat the Atlanta Falcons 34–17 at Santiago Bernabéu.",
+    "Bengals: Joe Burrow 24/29, 271 yds, 3 TD; Chase Brown 9 car, 57 yds; Ja'Marr Chase 10 rec, 155 yds, 1 TD.",
+    "Record after the game: 6–2."
    ]
   },
   {
@@ -131,11 +132,11 @@
    "opp": "PIT",
    "pf": 38,
    "pa": 18,
-   "head": "Joe Burrow syötti 409 jaardia ja 4 TD:tä",
+   "head": "Joe Burrow throws for 409 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (Paycor Stadium): Cincinnati Bengals 38–18 Pittsburgh Steelers.",
-    "Joe Burrow syötti: 35/44, 409 jaardia, 4 TD. Chase Brown juoksi: 10 yritystä, 44 jaardia. Ja'Marr Chase nappasi: 11 koppia, 231 jaardia.",
-    "Ottelun jälkeen tilanne 7–2."
+    "The Cincinnati Bengals beat the Pittsburgh Steelers 38–18 at Paycor Stadium.",
+    "Bengals: Joe Burrow 35/44, 409 yds, 4 TD; Chase Brown 10 car, 44 yds; Ja'Marr Chase 11 rec, 231 yds.",
+    "Record after the game: 7–2."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "@WAS",
    "pf": 20,
    "pa": 22,
-   "head": "Joe Burrow syötti 300 jaardia ja 2 TD:tä",
+   "head": "Joe Burrow throws for 300 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Northwest Stadium): Cincinnati Bengals 20–22 Washington Commanders.",
-    "Joe Burrow syötti: 28/40, 300 jaardia, 2 TD. Samaje Perine juoksi: 6 yritystä, 26 jaardia. Mike Gesicki nappasi: 5 koppia, 77 jaardia.",
-    "Ottelun jälkeen tilanne 7–3."
+    "The Cincinnati Bengals fell to the Washington Commanders 22–20 at Northwest Stadium.",
+    "Bengals: Joe Burrow 28/40, 300 yds, 2 TD; Samaje Perine 6 car, 26 yds; Mike Gesicki 5 rec, 77 yds.",
+    "Record after the game: 7–3."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "NO",
    "pf": 19,
    "pa": 9,
-   "head": "Joe Burrow syötti 141 jaardia ja 1 TD:n",
+   "head": "Joe Burrow throws for 141 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Paycor Stadium): Cincinnati Bengals 19–9 New Orleans Saints.",
-    "Joe Burrow syötti: 11/19, 141 jaardia, 1 TD. Samaje Perine juoksi: 14 yritystä, 64 jaardia. Andrei Iosivas nappasi: 2 koppia, 51 jaardia.",
-    "Ottelun jälkeen tilanne 8–3."
+    "The Cincinnati Bengals beat the New Orleans Saints 19–9 at Paycor Stadium.",
+    "Bengals: Joe Burrow 11/19, 141 yds, 1 TD; Samaje Perine 14 car, 64 yds; Andrei Iosivas 2 rec, 51 yds.",
+    "Record after the game: 8–3."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "@CLE",
    "pf": 10,
    "pa": 27,
-   "head": "Joe Burrow syötti 306 jaardia",
+   "head": "Joe Burrow throws for 306 yards",
    "recap": [
-    "Vierasottelu (Huntington Bank Field): Cincinnati Bengals 10–27 Cleveland Browns.",
-    "Joe Burrow syötti: 24/46, 306 jaardia, 1 sieppausta. Chase Brown juoksi: 4 yritystä, 26 jaardia. Ja'Marr Chase nappasi: 12 koppia, 172 jaardia.",
-    "Ottelun jälkeen tilanne 8–4."
+    "The Cincinnati Bengals fell to the Cleveland Browns 27–10 at Huntington Bank Field.",
+    "Bengals: Joe Burrow 24/46, 306 yds, 1 INT; Chase Brown 4 car, 26 yds; Ja'Marr Chase 12 rec, 172 yds.",
+    "Record after the game: 8–4."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "KC",
    "pf": 30,
    "pa": 20,
-   "head": "Joe Burrow syötti 217 jaardia",
+   "head": "Joe Burrow throws for 217 yards",
    "recap": [
-    "Kotiottelu (Paycor Stadium): Cincinnati Bengals 30–20 Kansas City Chiefs.",
-    "Joe Burrow syötti: 20/31, 217 jaardia. Chase Brown juoksi: 17 yritystä, 80 jaardia, 1 TD. Ja'Marr Chase nappasi: 7 koppia, 80 jaardia.",
-    "Ottelun jälkeen tilanne 9–4."
+    "The Cincinnati Bengals beat the Kansas City Chiefs 30–20 at Paycor Stadium.",
+    "Bengals: Joe Burrow 20/31, 217 yds; Chase Brown 17 car, 80 yds, 1 TD; Ja'Marr Chase 7 rec, 80 yds.",
+    "Record after the game: 9–4."
    ]
   },
   {
    "wk": 15,
    "opp": "@CAR",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa Carolina Panthers (7–6)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox",
+   "head": "at Carolina Panthers (7–6)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "Cincinnati Bengals (9–4) kohtaa vieraissa Carolina Panthers -joukkueen (7–6), Bank of America Stadium.",
-    "Cincinnati Bengals: 3. sijalla, AFC. Carolina Panthers: 4. sijalla, NFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · Fox."
+    "The Cincinnati Bengals (9–4) visit the Carolina Panthers (7–6) at Bank of America Stadium.",
+    "Cincinnati Bengals: 3rd in the AFC. Carolina Panthers: 4th in the NFC."
    ]
   },
   {
    "wk": 16,
    "opp": "@IND",
-   "label": "LA 26.12.",
+   "label": "SAT 12/26",
+   "kick": "2026-12-26T21:30Z",
    "future": true,
-   "when": "La 26.12. · 16.30 ET = 23.30 Suomen aikaa · NFL Net"
+   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net"
   },
   {
    "wk": 17,
    "opp": "BAL",
-   "label": "TO 31.12.",
+   "label": "THU 12/31",
+   "kick": "2027-01-01T01:15Z",
    "future": true,
-   "when": "To 31.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video"
+   "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video"
   },
   {
    "wk": 18,
    "opp": "CLE",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Joe Burrow",
    "short": "Burrow",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 30,
    "ht": "6'4",
    "wt": 215,
@@ -236,20 +239,20 @@
    "col": "LSU",
    "st": [
     [
-     "3 759",
-     "Syöttöjaardit"
+     "3,759",
+     "Passing yards"
     ],
     [
      "30",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "7",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "139",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Chase Brown",
    "short": "Brown",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 26,
    "ht": "5'10",
    "wt": 210,
@@ -271,19 +274,19 @@
    "st": [
     [
      "580",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "2",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "61",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "346",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +308,15 @@
    "st": [
     [
      "400",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "29",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "6",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +329,7 @@
    "name": "Orlando Brown Jr.",
    "short": "Brown Jr.",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 30,
    "ht": "6'8",
    "wt": 350,
@@ -343,7 +346,7 @@
    "name": "Dylan Fairchild",
    "short": "Fairchild",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 23,
    "ht": "6'5",
    "wt": 318,
@@ -360,7 +363,7 @@
    "name": "Ted Karras",
    "short": "Karras",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 33,
    "ht": "6'4",
    "wt": 310,
@@ -377,7 +380,7 @@
    "name": "Dalton Risner",
    "short": "Risner",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 31,
    "ht": "6'5",
    "wt": 312,
@@ -394,7 +397,7 @@
    "name": "Amarius Mims",
    "short": "Mims",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 24,
    "ht": "6'8",
    "wt": 350,
@@ -411,7 +414,7 @@
    "name": "Ja'Marr Chase",
    "short": "Chase",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 26,
    "ht": "6'0",
    "wt": 205,
@@ -419,16 +422,16 @@
    "col": "LSU",
    "st": [
     [
-     "1 176",
-     "Vastaanottojaardit"
+     "1,176",
+     "Receiving yards"
     ],
     [
      "89",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "7",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +444,7 @@
    "name": "Tee Higgins",
    "short": "Higgins",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 27,
    "ht": "6'4",
    "wt": 220,
@@ -450,15 +453,15 @@
    "st": [
     [
      "913",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "58",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "7",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -471,7 +474,7 @@
    "name": "Colbie Young",
    "short": "Young",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 24,
    "ht": "6'3",
    "wt": 218,
@@ -480,15 +483,15 @@
    "st": [
     [
      "38",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "6",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -501,7 +504,7 @@
    "name": "Boye Mafe",
    "short": "Mafe",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 28,
    "ht": "6'4",
    "wt": 265,
@@ -510,11 +513,11 @@
    "st": [
     [
      "46",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "13,5",
-     "Säkit"
+     "13.5",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -527,7 +530,7 @@
    "name": "Dexter Lawrence II",
    "short": "Lawrence II",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 29,
    "ht": "6'5",
    "wt": 350,
@@ -536,11 +539,11 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "6,0",
-     "Säkit"
+     "6.0",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -553,7 +556,7 @@
    "name": "Jonathan Allen",
    "short": "Allen",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 31,
    "ht": "6'3",
    "wt": 300,
@@ -562,11 +565,11 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 58,
@@ -579,7 +582,7 @@
    "name": "Myles Murphy",
    "short": "Murphy",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 24,
    "ht": "6'5",
    "wt": 275,
@@ -588,11 +591,11 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,5",
-     "Säkit"
+     "2.5",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -605,7 +608,7 @@
    "name": "Demetrius Knight Jr.",
    "short": "Knight Jr.",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 26,
    "ht": "6'2",
    "wt": 240,
@@ -614,11 +617,11 @@
    "st": [
     [
      "90",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 30,
@@ -631,7 +634,7 @@
    "name": "Barrett Carter",
    "short": "Carter",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 24,
    "ht": "6'0",
    "wt": 231,
@@ -640,15 +643,15 @@
    "st": [
     [
      "102",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 50,
@@ -661,7 +664,7 @@
    "name": "Swayze Bozeman",
    "short": "Bozeman",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'2",
    "wt": 225,
@@ -670,7 +673,7 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 70,
@@ -683,7 +686,7 @@
    "name": "Dax Hill",
    "short": "Hill",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'0",
    "wt": 195,
@@ -692,7 +695,7 @@
    "st": [
     [
      "57",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -714,15 +717,15 @@
    "st": [
     [
      "74",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "4",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -744,15 +747,15 @@
    "st": [
     [
      "67",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -765,7 +768,7 @@
    "name": "DJ Turner II",
    "short": "Turner II",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "5'11",
    "wt": 185,
@@ -774,7 +777,7 @@
    "st": [
     [
      "39",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 93,
@@ -804,7 +807,7 @@
    "name": "Ryan Rehkow",
    "short": "Rehkow",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 28,
    "ht": "6'4",
    "wt": 235,
@@ -821,7 +824,7 @@
    "name": "Evan McPherson",
    "short": "McPherson",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 27,
    "ht": "5'11",
    "wt": 185,
@@ -838,7 +841,7 @@
    "name": "Dohnte Meyers",
    "short": "Meyers",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 26,
    "ht": "5'11",
    "wt": 186,
@@ -847,15 +850,15 @@
    "st": [
     [
      "271",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "42",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "23",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -871,7 +874,7 @@
     "name": "Joe Flacco",
     "short": "Flacco",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 41,
     "ht": "6'6",
     "wt": 245,
@@ -880,10 +883,10 @@
     "st": [
      [
       "23",
-      "Syöttöjaardit"
+      "Passing yards"
      ]
     ],
-    "desc": "QB · 23 syöttöjaardia"
+    "desc": "QB · 23 pass yds"
    },
    {
     "u": "off",
@@ -891,7 +894,7 @@
     "name": "Samaje Perine",
     "short": "Perine",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 31,
     "ht": "5'11",
     "wt": 240,
@@ -900,22 +903,22 @@
     "st": [
      [
       "314",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "3",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "17",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "173",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 314 juoksujaardia"
+    "desc": "RB · 314 rush yds"
    },
    {
     "u": "off",
@@ -932,18 +935,18 @@
     "st": [
      [
       "96",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "14",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 96 vastaanottojaardia"
+    "desc": "TE · 96 rec yds"
    },
    {
     "u": "off",
@@ -951,7 +954,7 @@
     "name": "Javon Foster",
     "short": "Foster",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 26,
     "ht": "6'5",
     "wt": 319,
@@ -966,7 +969,7 @@
     "name": "Jacob Bayer",
     "short": "Bayer",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 24,
     "ht": "6'3",
     "wt": 310,
@@ -981,7 +984,7 @@
     "name": "Connor Lew",
     "short": "Lew",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 21,
     "ht": "6'4",
     "wt": 310,
@@ -996,7 +999,7 @@
     "name": "Jalen Rivers",
     "short": "Rivers",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 24,
     "ht": "6'5",
     "wt": 319,
@@ -1011,7 +1014,7 @@
     "name": "Andrei Iosivas",
     "short": "Iosivas",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 27,
     "ht": "6'3",
     "wt": 210,
@@ -1020,14 +1023,14 @@
     "st": [
      [
       "115",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "8",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 115 vastaanottojaardia"
+    "desc": "WR · 115 rec yds"
    }
   ],
   "def": [
@@ -1037,7 +1040,7 @@
     "name": "Cedric Johnson",
     "short": "Johnson",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'3",
     "wt": 264,
@@ -1046,14 +1049,14 @@
     "st": [
      [
       "19",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 19 taklausta"
+    "desc": "DE · 19 tackles"
    },
    {
     "u": "def",
@@ -1061,7 +1064,7 @@
     "name": "T.J. Slaton Jr.",
     "short": "Slaton Jr.",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 29,
     "ht": "6'5",
     "wt": 340,
@@ -1070,10 +1073,10 @@
     "st": [
      [
       "22",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DT · 22 taklausta"
+    "desc": "DT · 22 tackles"
    },
    {
     "u": "def",
@@ -1081,7 +1084,7 @@
     "name": "B.J. Hill",
     "short": "Hill",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 31,
     "ht": "6'3",
     "wt": 311,
@@ -1090,11 +1093,11 @@
     "st": [
      [
       "34",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "DT · 34 taklausta"
+    "inj": "Questionable",
+    "desc": "DT · 34 tackles"
    },
    {
     "u": "def",
@@ -1102,7 +1105,7 @@
     "name": "Shemar Stewart",
     "short": "Stewart",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'5",
     "wt": 267,
@@ -1110,11 +1113,11 @@
     "col": "Texas A&M",
     "st": [
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 1,0 säkkiä"
+    "desc": "DE · 1.0 sacks"
    },
    {
     "u": "def",
@@ -1122,7 +1125,7 @@
     "name": "Jack Kiser",
     "short": "Kiser",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 26,
     "ht": "6'2",
     "wt": 231,
@@ -1137,7 +1140,7 @@
     "name": "Joe Giles-Harris",
     "short": "Giles-Harris",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 29,
     "ht": "6'2",
     "wt": 234,
@@ -1146,10 +1149,10 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "MLB · 16 taklausta"
+    "desc": "MLB · 16 tackles"
    },
    {
     "u": "def",
@@ -1157,7 +1160,7 @@
     "name": "Oren Burks",
     "short": "Burks",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 31,
     "ht": "6'3",
     "wt": 233,
@@ -1166,11 +1169,11 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "OLB · 16 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "OLB · 16 tackles"
    },
    {
     "u": "def",
@@ -1178,7 +1181,7 @@
     "name": "Tacario Davis",
     "short": "Davis",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 22,
     "ht": "6'4",
     "wt": 194,
@@ -1187,10 +1190,10 @@
     "st": [
      [
       "20",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 20 taklausta"
+    "desc": "CB · 20 tackles"
    }
   ],
   "st": []
@@ -1243,39 +1246,39 @@
  },
  "kpis": [
   [
-   "376,4",
-   "jaardia / ottelu"
+   "376.4",
+   "passing yards per game"
   ],
   [
-   "85,5",
-   "juoksujaardia / ottelu"
+   "85.5",
+   "rushing yards per game"
   ],
   [
    "35",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "17",
-   "riistoa (8 INT, 9 kaatunutta palloa)"
+   "takeaways (8 INT, 9 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+86",
-   "pisteero kaudella (357 tehty, 271 päästetty)"
+   "point differential (357 scored, 271 allowed)"
   ],
   [
    "5–1",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "4–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "95,5 %",
-   "kenttämaaleista onnistunut (21/22)"
+   "95.5%",
+   "field goals made (21 of 22)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

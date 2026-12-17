@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Jim Harbaugh",
   "season": 2026,
   "record": "2–11",
-  "ppg": "17,8",
-  "papg": "26,1",
+  "ppg": "17.8",
+  "papg": "26.1",
   "color": "#0080c6",
   "color2": "#ffc20e"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "SF",
   "title": "San Francisco 49ers (12–1)",
-  "when": "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video",
-  "short": "TO 17.12."
+  "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
+  "short": "THU 12/17",
+  "kick": "2026-12-18T01:15Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "ARI",
    "pf": 14,
    "pa": 26,
-   "head": "Justin Herbert syötti 209 jaardia ja 1 TD:n",
+   "head": "Justin Herbert throws for 209 yards, 1 TD",
    "recap": [
-    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 14–26 Arizona Cardinals.",
-    "Justin Herbert syötti: 17/27, 209 jaardia, 1 TD, 1 sieppausta. Omarion Hampton juoksi: 12 yritystä, 43 jaardia, 1 TD. Ladd McConkey nappasi: 5 koppia, 82 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Los Angeles Chargers fell to the Arizona Cardinals 26–14 at SoFi Stadium.",
+    "Chargers: Justin Herbert 17/27, 209 yds, 1 TD, 1 INT; Omarion Hampton 12 car, 43 yds, 1 TD; Ladd McConkey 5 rec, 82 yds, 1 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "LV",
    "pf": 14,
    "pa": 26,
-   "head": "Justin Herbert syötti 192 jaardia ja 1 TD:n",
+   "head": "Justin Herbert throws for 192 yards, 1 TD",
    "recap": [
-    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 14–26 Las Vegas Raiders.",
-    "Justin Herbert syötti: 15/27, 192 jaardia, 1 TD, 2 sieppausta. Omarion Hampton juoksi: 23 yritystä, 94 jaardia, 1 TD. Tre' Harris nappasi: 1 koppi, 53 jaardia.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Los Angeles Chargers fell to the Las Vegas Raiders 26–14 at SoFi Stadium.",
+    "Chargers: Justin Herbert 15/27, 192 yds, 1 TD, 2 INT; Omarion Hampton 23 car, 94 yds, 1 TD; Tre' Harris 1 rec, 53 yds.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@BUF",
    "pf": 16,
    "pa": 24,
-   "head": "Justin Herbert syötti 226 jaardia ja 1 TD:n",
+   "head": "Justin Herbert throws for 226 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Highmark Stadium): Los Angeles Chargers 16–24 Buffalo Bills.",
-    "Justin Herbert syötti: 20/34, 226 jaardia, 1 TD, 1 sieppausta. Omarion Hampton juoksi: 15 yritystä, 56 jaardia. Tre' Harris nappasi: 6 koppia, 76 jaardia.",
-    "Ottelun jälkeen tilanne 0–3."
+    "The Los Angeles Chargers fell to the Buffalo Bills 24–16 at Highmark Stadium.",
+    "Chargers: Justin Herbert 20/34, 226 yds, 1 TD, 1 INT; Omarion Hampton 15 car, 56 yds; Tre' Harris 6 rec, 76 yds.",
+    "Record after the game: 0–3."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@SEA",
    "pf": 23,
    "pa": 30,
-   "head": "Justin Herbert syötti 189 jaardia ja 1 TD:n",
+   "head": "Justin Herbert throws for 189 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lumen Field): Los Angeles Chargers 23–30 Seattle Seahawks.",
-    "Justin Herbert syötti: 19/31, 189 jaardia, 1 TD, 2 sieppausta. Omarion Hampton juoksi: 9 yritystä, 45 jaardia, 1 TD. Tre' Harris nappasi: 3 koppia, 60 jaardia.",
-    "Ottelun jälkeen tilanne 0–4."
+    "The Los Angeles Chargers fell to the Seattle Seahawks 30–23 at Lumen Field.",
+    "Chargers: Justin Herbert 19/31, 189 yds, 1 TD, 2 INT; Omarion Hampton 9 car, 45 yds, 1 TD; Tre' Harris 3 rec, 60 yds.",
+    "Record after the game: 0–4."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "DEN",
    "pf": 17,
    "pa": 23,
-   "head": "Justin Herbert syötti 121 jaardia ja 1 TD:n",
+   "head": "Justin Herbert throws for 121 yards, 1 TD",
    "recap": [
-    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 17–23 Denver Broncos.",
-    "Justin Herbert syötti: 14/24, 121 jaardia, 1 TD, 1 sieppausta. Kimani Vidal juoksi: 8 yritystä, 57 jaardia, 1 TD. Charlie Kolar nappasi: 3 koppia, 37 jaardia.",
-    "Ottelun jälkeen tilanne 0–5."
+    "The Los Angeles Chargers fell to the Denver Broncos 23–17 at SoFi Stadium.",
+    "Chargers: Justin Herbert 14/24, 121 yds, 1 TD, 1 INT; Kimani Vidal 8 car, 57 yds, 1 TD; Charlie Kolar 3 rec, 37 yds.",
+    "Record after the game: 0–5."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "@KC",
    "pf": 6,
    "pa": 22,
-   "head": "Justin Herbert syötti 204 jaardia",
+   "head": "Justin Herbert throws for 204 yards",
    "recap": [
-    "Vierasottelu (Arrowhead Stadium): Los Angeles Chargers 6–22 Kansas City Chiefs.",
-    "Justin Herbert syötti: 22/37, 204 jaardia, 1 sieppausta. Justin Herbert juoksi: 5 yritystä, 26 jaardia. Quentin Johnston nappasi: 1 koppi, 57 jaardia.",
-    "Ottelun jälkeen tilanne 0–6."
+    "The Los Angeles Chargers fell to the Kansas City Chiefs 22–6 at Arrowhead Stadium.",
+    "Chargers: Justin Herbert 22/37, 204 yds, 1 INT; Justin Herbert 5 car, 26 yds; Quentin Johnston 1 rec, 57 yds.",
+    "Record after the game: 0–6."
    ]
   },
   {
@@ -106,11 +107,11 @@
    "opp": "@LAR",
    "pf": 9,
    "pa": 24,
-   "head": "Justin Herbert syötti 257 jaardia",
+   "head": "Justin Herbert throws for 257 yards",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Los Angeles Chargers 9–24 Los Angeles Rams.",
-    "Justin Herbert syötti: 24/32, 257 jaardia, 2 sieppausta. Kimani Vidal juoksi: 8 yritystä, 23 jaardia. Ladd McConkey nappasi: 4 koppia, 86 jaardia.",
-    "Ottelun jälkeen tilanne 0–7."
+    "The Los Angeles Chargers fell to the Los Angeles Rams 24–9 at SoFi Stadium.",
+    "Chargers: Justin Herbert 24/32, 257 yds, 2 INT; Kimani Vidal 8 car, 23 yds; Ladd McConkey 4 rec, 86 yds.",
+    "Record after the game: 0–7."
    ]
   },
   {
@@ -118,11 +119,11 @@
    "opp": "HOU",
    "pf": 22,
    "pa": 44,
-   "head": "Justin Herbert syötti 193 jaardia ja 1 TD:n",
+   "head": "Justin Herbert throws for 193 yards, 1 TD",
    "recap": [
-    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 22–44 Houston Texans.",
-    "Justin Herbert syötti: 13/23, 193 jaardia, 1 TD, 1 sieppausta. Omarion Hampton juoksi: 13 yritystä, 60 jaardia. Quentin Johnston nappasi: 1 koppi, 58 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–8."
+    "The Los Angeles Chargers fell to the Houston Texans 44–22 at SoFi Stadium.",
+    "Chargers: Justin Herbert 13/23, 193 yds, 1 TD, 1 INT; Omarion Hampton 13 car, 60 yds; Quentin Johnston 1 rec, 58 yds, 1 TD.",
+    "Record after the game: 0–8."
    ]
   },
   {
@@ -130,11 +131,11 @@
    "opp": "@BAL",
    "pf": 23,
    "pa": 20,
-   "head": "Justin Herbert syötti 129 jaardia",
+   "head": "Justin Herbert throws for 129 yards",
    "recap": [
-    "Vierasottelu (M&T Bank Stadium): Los Angeles Chargers 23–20 Baltimore Ravens.",
-    "Justin Herbert syötti: 12/18, 129 jaardia. Omarion Hampton juoksi: 22 yritystä, 105 jaardia, 1 TD. Tre' Harris nappasi: 5 koppia, 86 jaardia.",
-    "Ottelun jälkeen tilanne 1–8."
+    "The Los Angeles Chargers beat the Baltimore Ravens 23–20 at M&T Bank Stadium.",
+    "Chargers: Justin Herbert 12/18, 129 yds; Omarion Hampton 22 car, 105 yds, 1 TD; Tre' Harris 5 rec, 86 yds.",
+    "Record after the game: 1–8."
    ]
   },
   {
@@ -142,11 +143,11 @@
    "opp": "NYJ",
    "pf": 24,
    "pa": 27,
-   "head": "Justin Herbert syötti 131 jaardia ja 2 TD:tä",
+   "head": "Justin Herbert throws for 131 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 24–27 New York Jets.",
-    "Justin Herbert syötti: 15/21, 131 jaardia, 2 TD. Omarion Hampton juoksi: 14 yritystä, 89 jaardia. Ladd McConkey nappasi: 5 koppia, 37 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–9."
+    "The Los Angeles Chargers fell to the New York Jets 27–24 at SoFi Stadium.",
+    "Chargers: Justin Herbert 15/21, 131 yds, 2 TD; Omarion Hampton 14 car, 89 yds; Ladd McConkey 5 rec, 37 yds, 2 TD.",
+    "Record after the game: 1–9."
    ]
   },
   {
@@ -154,11 +155,11 @@
    "opp": "NE",
    "pf": 10,
    "pa": 35,
-   "head": "DJ Uiagalelei syötti 180 jaardia",
+   "head": "DJ Uiagalelei throws for 180 yards",
    "recap": [
-    "Kotiottelu (SoFi Stadium): Los Angeles Chargers 10–35 New England Patriots.",
-    "DJ Uiagalelei syötti: 15/34, 180 jaardia, 1 sieppausta. Omarion Hampton juoksi: 22 yritystä, 100 jaardia, 1 TD. Tre' Harris nappasi: 6 koppia, 57 jaardia.",
-    "Ottelun jälkeen tilanne 1–10."
+    "The Los Angeles Chargers fell to the New England Patriots 35–10 at SoFi Stadium.",
+    "Chargers: DJ Uiagalelei 15/34, 180 yds, 1 INT; Omarion Hampton 22 car, 100 yds, 1 TD; Tre' Harris 6 rec, 57 yds.",
+    "Record after the game: 1–10."
    ]
   },
   {
@@ -166,11 +167,11 @@
    "opp": "@TB",
    "pf": 12,
    "pa": 20,
-   "head": "Justin Herbert syötti 189 jaardia",
+   "head": "Justin Herbert throws for 189 yards",
    "recap": [
-    "Vierasottelu (Raymond James Stadium): Los Angeles Chargers 12–20 Tampa Bay Buccaneers.",
-    "Justin Herbert syötti: 17/28, 189 jaardia, 2 sieppausta. Omarion Hampton juoksi: 16 yritystä, 49 jaardia. Ladd McConkey nappasi: 6 koppia, 112 jaardia.",
-    "Ottelun jälkeen tilanne 1–11."
+    "The Los Angeles Chargers fell to the Tampa Bay Buccaneers 20–12 at Raymond James Stadium.",
+    "Chargers: Justin Herbert 17/28, 189 yds, 2 INT; Omarion Hampton 16 car, 49 yds; Ladd McConkey 6 rec, 112 yds.",
+    "Record after the game: 1–11."
    ]
   },
   {
@@ -178,46 +179,47 @@
    "opp": "@LV",
    "pf": 41,
    "pa": 18,
-   "head": "Justin Herbert syötti 272 jaardia ja 3 TD:tä",
+   "head": "Justin Herbert throws for 272 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Allegiant Stadium): Los Angeles Chargers 41–18 Las Vegas Raiders.",
-    "Justin Herbert syötti: 18/26, 272 jaardia, 3 TD, 1 sieppausta. Justin Herbert juoksi: 9 yritystä, 57 jaardia, 1 TD. Quentin Johnston nappasi: 5 koppia, 136 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–11."
+    "The Los Angeles Chargers beat the Las Vegas Raiders 41–18 at Allegiant Stadium.",
+    "Chargers: Justin Herbert 18/26, 272 yds, 3 TD, 1 INT; Justin Herbert 9 car, 57 yds, 1 TD; Quentin Johnston 5 rec, 136 yds, 1 TD.",
+    "Record after the game: 2–11."
    ]
   },
   {
    "wk": 15,
    "opp": "SF",
-   "label": "TO 17.12.",
+   "label": "THU 12/17",
+   "kick": "2026-12-18T01:15Z",
    "upcoming": true,
-   "head": "Kotona San Francisco 49ers (12–1)",
-   "when": "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video",
+   "head": "vs. San Francisco 49ers (12–1)",
+   "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
    "preview": [
-    "Los Angeles Chargers (2–11) isännöi San Francisco 49ers -joukkueen (12–1), SoFi Stadium.",
-    "Los Angeles Chargers: 4. sijalla, AFC West. San Francisco 49ers: 1. sijalla, NFC West.",
-    "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video."
+    "The Los Angeles Chargers (2–11) host the San Francisco 49ers (12–1) at SoFi Stadium.",
+    "Los Angeles Chargers: 4th in AFC West. San Francisco 49ers: 1st in NFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "@MIA",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "KC",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
    "future": true,
-   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 3 · Time TBD"
   },
   {
    "wk": 18,
    "opp": "@DEN",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +229,7 @@
    "name": "Justin Herbert",
    "short": "Herbert",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 28,
    "ht": "6'6",
    "wt": 236,
@@ -235,20 +237,20 @@
    "col": "Oregon",
    "st": [
     [
-     "2 312",
-     "Syöttöjaardit"
+     "2,312",
+     "Passing yards"
     ],
     [
      "11",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "14",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "344",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -261,7 +263,7 @@
    "name": "Omarion Hampton",
    "short": "Hampton",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 23,
    "ht": "6'0",
    "wt": 220,
@@ -270,19 +272,19 @@
    "st": [
     [
      "764",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "6",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "16",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "93",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -304,11 +306,11 @@
    "st": [
     [
      "150",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "15",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 80,
@@ -321,7 +323,7 @@
    "name": "Joe Alt",
    "short": "Alt",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 23,
    "ht": "6'8",
    "wt": 322,
@@ -338,7 +340,7 @@
    "name": "Cole Strange",
    "short": "Strange",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 28,
    "ht": "6'5",
    "wt": 305,
@@ -355,7 +357,7 @@
    "name": "Jake Slaughter",
    "short": "Slaughter",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 24,
    "ht": "6'5",
    "wt": 308,
@@ -372,7 +374,7 @@
    "name": "Kayode Awosika",
    "short": "Awosika",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 28,
    "ht": "6'3",
    "wt": 312,
@@ -389,7 +391,7 @@
    "name": "Trey Pipkins III",
    "short": "Pipkins III",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 30,
    "ht": "6'6",
    "wt": 307,
@@ -406,7 +408,7 @@
    "name": "Ladd McConkey",
    "short": "McConkey",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 25,
    "ht": "6'0",
    "wt": 185,
@@ -415,15 +417,15 @@
    "st": [
     [
      "533",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "36",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -436,7 +438,7 @@
    "name": "Quentin Johnston",
    "short": "Johnston",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 25,
    "ht": "6'2",
    "wt": 208,
@@ -445,15 +447,15 @@
    "st": [
     [
      "452",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "23",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -466,7 +468,7 @@
    "name": "Tre' Harris",
    "short": "Harris",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 24,
    "ht": "6'3",
    "wt": 210,
@@ -475,14 +477,14 @@
    "st": [
     [
      "442",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "36",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 19,
    "y": 54,
    "bk": "Brenen Thompson"
@@ -493,7 +495,7 @@
    "name": "Teair Tart",
    "short": "Tart",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'2",
    "wt": 315,
@@ -502,11 +504,11 @@
    "st": [
     [
      "29",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -528,11 +530,11 @@
    "st": [
     [
      "31",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -545,7 +547,7 @@
    "name": "Justin Eboigbe",
    "short": "Eboigbe",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'5",
    "wt": 292,
@@ -554,11 +556,11 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -571,7 +573,7 @@
    "name": "Tuli Tuipulotu",
    "short": "Tuipulotu",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 24,
    "ht": "6'3",
    "wt": 266,
@@ -580,15 +582,15 @@
    "st": [
     [
      "44",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 20,
@@ -601,7 +603,7 @@
    "name": "Daiyan Henley",
    "short": "Henley",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 27,
    "ht": "6'0",
    "wt": 225,
@@ -610,18 +612,18 @@
    "st": [
     [
      "62",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Out",
    "x": 40,
    "y": 56,
    "bk": "Troy Dye"
@@ -632,7 +634,7 @@
    "name": "Del'Shawn Phillips",
    "short": "Phillips",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 30,
    "ht": "6'2",
    "wt": 230,
@@ -641,15 +643,15 @@
    "st": [
     [
      "78",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 60,
@@ -662,7 +664,7 @@
    "name": "Khalil Mack",
    "short": "Mack",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 35,
    "ht": "6'3",
    "wt": 269,
@@ -671,11 +673,11 @@
    "st": [
     [
      "38",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,0",
-     "Säkit"
+     "5.0",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -688,7 +690,7 @@
    "name": "Cam Hart",
    "short": "Hart",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'2",
    "wt": 207,
@@ -697,11 +699,11 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -723,11 +725,11 @@
    "st": [
     [
      "65",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -749,11 +751,11 @@
    "st": [
     [
      "61",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -766,7 +768,7 @@
    "name": "Donte Jackson",
    "short": "Jackson",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 31,
    "ht": "5'10",
    "wt": 180,
@@ -775,7 +777,7 @@
    "st": [
     [
      "19",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 93,
@@ -805,7 +807,7 @@
    "name": "JK Scott",
    "short": "Scott",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 31,
    "ht": "6'5",
    "wt": 208,
@@ -822,7 +824,7 @@
    "name": "Cameron Dicker",
    "short": "Dicker",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 26,
    "ht": "6'1",
    "wt": 216,
@@ -839,7 +841,7 @@
    "name": "Derius Davis",
    "short": "Davis",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 26,
    "ht": "5'8",
    "wt": 165,
@@ -848,15 +850,15 @@
    "st": [
     [
      "35",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "1",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "3",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -872,7 +874,7 @@
     "name": "DJ Uiagalelei",
     "short": "Uiagalelei",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 25,
     "ht": "6'4",
     "wt": 252,
@@ -881,22 +883,22 @@
     "st": [
      [
       "204",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "1",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "1",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "25",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 204 syöttöjaardia"
+    "desc": "QB · 204 pass yds"
    },
    {
     "u": "off",
@@ -904,7 +906,7 @@
     "name": "Keaton Mitchell",
     "short": "Mitchell",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 24,
     "ht": "5'8",
     "wt": 191,
@@ -913,18 +915,18 @@
     "st": [
      [
       "185",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "20",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "114",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 185 juoksujaardia"
+    "desc": "RB · 185 rush yds"
    },
    {
     "u": "off",
@@ -941,14 +943,14 @@
     "st": [
      [
       "167",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "18",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "TE · 167 vastaanottojaardia"
+    "desc": "TE · 167 rec yds"
    },
    {
     "u": "off",
@@ -956,7 +958,7 @@
     "name": "Logan Taylor",
     "short": "Taylor",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 24,
     "ht": "6'7",
     "wt": 312,
@@ -971,7 +973,7 @@
     "name": "Jacob Spomer",
     "short": "Spomer",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 25,
     "ht": "6'3",
     "wt": 290,
@@ -986,7 +988,7 @@
     "name": "Alex Harkey",
     "short": "Harkey",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 25,
     "ht": "6'6",
     "wt": 327,
@@ -1001,14 +1003,14 @@
     "name": "Travis Burke",
     "short": "Burke",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 23,
     "ht": "6'9",
     "wt": 315,
     "exp": 0,
     "col": "Memphis",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "RT"
    },
    {
@@ -1017,7 +1019,7 @@
     "name": "KeAndre Lambert-Smith",
     "short": "Lambert-Smith",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "6'1",
     "wt": 182,
@@ -1026,14 +1028,14 @@
     "st": [
      [
       "106",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 106 vastaanottojaardia"
+    "desc": "WR · 106 rec yds"
    }
   ],
   "def": [
@@ -1052,14 +1054,14 @@
     "st": [
      [
       "23",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,5",
-      "Säkit"
+      "2.5",
+      "Sacks"
      ]
     ],
-    "desc": "NT · 23 taklausta"
+    "desc": "NT · 23 tackles"
    },
    {
     "u": "def",
@@ -1067,7 +1069,7 @@
     "name": "Nick Barrett",
     "short": "Barrett",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'3",
     "wt": 327,
@@ -1076,14 +1078,14 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "0,5",
-      "Säkit"
+      "0.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 16 taklausta"
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1091,7 +1093,7 @@
     "name": "Troy Dye",
     "short": "Dye",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 30,
     "ht": "6'3",
     "wt": 225,
@@ -1100,14 +1102,14 @@
     "st": [
      [
       "39",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,5",
-      "Säkit"
+      "2.5",
+      "Sacks"
      ]
     ],
-    "desc": "ILB · 39 taklausta"
+    "desc": "ILB · 39 tackles"
    },
    {
     "u": "def",
@@ -1115,7 +1117,7 @@
     "name": "Marlowe Wax",
     "short": "Wax",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 24,
     "ht": "6'1",
     "wt": 236,
@@ -1124,10 +1126,10 @@
     "st": [
      [
       "36",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 36 taklausta"
+    "desc": "ILB · 36 tackles"
    },
    {
     "u": "def",
@@ -1135,7 +1137,7 @@
     "name": "Akheem Mesidor",
     "short": "Mesidor",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 25,
     "ht": "6'3",
     "wt": 280,
@@ -1144,14 +1146,14 @@
     "st": [
      [
       "31",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,5",
-      "Säkit"
+      "2.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 31 taklausta"
+    "desc": "OLB · 31 tackles"
    },
    {
     "u": "def",
@@ -1159,7 +1161,7 @@
     "name": "Avery Smith",
     "short": "Smith",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 22,
     "ht": "5'10",
     "wt": 185,
@@ -1168,10 +1170,10 @@
     "st": [
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "CB · 1 sieppausta"
+    "desc": "CB · 1 INT"
    },
    {
     "u": "def",
@@ -1188,10 +1190,10 @@
     "st": [
      [
       "39",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "SS · 39 taklausta"
+    "desc": "SS · 39 tackles"
    },
    {
     "u": "def",
@@ -1208,14 +1210,14 @@
     "st": [
      [
       "31",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "2",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "FS · 31 taklausta"
+    "desc": "FS · 31 tackles"
    }
   ],
   "st": []
@@ -1268,39 +1270,39 @@
  },
  "kpis": [
   [
-   "312,8",
-   "jaardia / ottelu"
+   "312.8",
+   "passing yards per game"
   ],
   [
-   "119,2",
-   "juoksujaardia / ottelu"
+   "119.2",
+   "rushing yards per game"
   ],
   [
    "25",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "17",
-   "riistoa (10 INT, 7 kaatunutta palloa)"
+   "takeaways (10 INT, 7 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-108",
-   "pisteero kaudella (231 tehty, 339 päästetty)"
+   "point differential (231 scored, 339 allowed)"
   ],
   [
    "0–6",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–5",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "92,3 %",
-   "kenttämaaleista onnistunut (24/26)"
+   "92.3%",
+   "field goals made (24 of 26)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

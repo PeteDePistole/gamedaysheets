@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Jesse Minter",
   "season": 2026,
   "record": "4–9",
-  "ppg": "22,8",
-  "papg": "27,2",
+  "ppg": "22.8",
+  "papg": "27.2",
   "color": "#29126f",
   "color2": "#000000"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "PIT",
   "title": "Pittsburgh Steelers (8–5)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@IND",
    "pf": 41,
    "pa": 23,
-   "head": "Lamar Jackson syötti 324 jaardia ja 1 TD:n",
+   "head": "Lamar Jackson throws for 324 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lucas Oil Stadium): Baltimore Ravens 41–23 Indianapolis Colts.",
-    "Lamar Jackson syötti: 17/25, 324 jaardia, 1 TD. Derrick Henry juoksi: 24 yritystä, 144 jaardia, 3 TD. Zay Flowers nappasi: 5 koppia, 150 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Baltimore Ravens beat the Indianapolis Colts 41–23 at Lucas Oil Stadium.",
+    "Ravens: Lamar Jackson 17/25, 324 yds, 1 TD; Derrick Henry 24 car, 144 yds, 3 TD; Zay Flowers 5 rec, 150 yds, 1 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "NO",
    "pf": 17,
    "pa": 24,
-   "head": "Lamar Jackson syötti 235 jaardia ja 1 TD:n",
+   "head": "Lamar Jackson throws for 235 yards, 1 TD",
    "recap": [
-    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 17–24 New Orleans Saints.",
-    "Lamar Jackson syötti: 21/31, 235 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 16 yritystä, 68 jaardia, 1 TD. Rashod Bateman nappasi: 7 koppia, 88 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Baltimore Ravens fell to the New Orleans Saints 24–17 at M&T Bank Stadium.",
+    "Ravens: Lamar Jackson 21/31, 235 yds, 1 TD, 1 INT; Derrick Henry 16 car, 68 yds, 1 TD; Rashod Bateman 7 rec, 88 yds, 1 TD.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@DAL",
    "pf": 34,
    "pa": 31,
-   "head": "Lamar Jackson syötti 186 jaardia ja 2 TD:tä",
+   "head": "Lamar Jackson throws for 186 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Maracanã Stadium): Baltimore Ravens 34–31 Dallas Cowboys.",
-    "Lamar Jackson syötti: 15/20, 186 jaardia, 2 TD. Derrick Henry juoksi: 26 yritystä, 89 jaardia, 2 TD. Zay Flowers nappasi: 5 koppia, 84 jaardia.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Baltimore Ravens beat the Dallas Cowboys 34–31 at Maracanã Stadium.",
+    "Ravens: Lamar Jackson 15/20, 186 yds, 2 TD; Derrick Henry 26 car, 89 yds, 2 TD; Zay Flowers 5 rec, 84 yds.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "TEN",
    "pf": 24,
    "pa": 18,
-   "head": "Lamar Jackson syötti 222 jaardia ja 2 TD:tä",
+   "head": "Lamar Jackson throws for 222 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 24–18 Tennessee Titans.",
-    "Lamar Jackson syötti: 15/20, 222 jaardia, 2 TD. Derrick Henry juoksi: 23 yritystä, 73 jaardia, 1 TD. Zay Flowers nappasi: 8 koppia, 118 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–1."
+    "The Baltimore Ravens beat the Tennessee Titans 24–18 at M&T Bank Stadium.",
+    "Ravens: Lamar Jackson 15/20, 222 yds, 2 TD; Derrick Henry 23 car, 73 yds, 1 TD; Zay Flowers 8 rec, 118 yds, 1 TD.",
+    "Record after the game: 3–1."
    ]
   },
   {
@@ -79,11 +80,11 @@
    "pf": 30,
    "pa": 23,
    "ot": true,
-   "head": "Tyler Huntley syötti 201 jaardia ja 2 TD:tä",
+   "head": "Tyler Huntley throws for 201 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Mercedes-Benz Stadium): Baltimore Ravens 30–23 Atlanta Falcons jatkoajalla.",
-    "Tyler Huntley syötti: 24/32, 201 jaardia, 2 TD. Derrick Henry juoksi: 24 yritystä, 102 jaardia. Rashod Bateman nappasi: 5 koppia, 62 jaardia.",
-    "Ottelun jälkeen tilanne 4–1."
+    "The Baltimore Ravens beat the Atlanta Falcons 30–23 in overtime at Mercedes-Benz Stadium.",
+    "Ravens: Tyler Huntley 24/32, 201 yds, 2 TD; Derrick Henry 24 car, 102 yds; Rashod Bateman 5 rec, 62 yds.",
+    "Record after the game: 4–1."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "opp": "@CLE",
    "pf": 10,
    "pa": 13,
-   "head": "Tyler Huntley syötti 165 jaardia ja 1 TD:n",
+   "head": "Tyler Huntley throws for 165 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Huntington Bank Field): Baltimore Ravens 10–13 Cleveland Browns.",
-    "Tyler Huntley syötti: 19/31, 165 jaardia, 1 TD. Derrick Henry juoksi: 17 yritystä, 58 jaardia. Zay Flowers nappasi: 6 koppia, 66 jaardia.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Baltimore Ravens fell to the Cleveland Browns 13–10 at Huntington Bank Field.",
+    "Ravens: Tyler Huntley 19/31, 165 yds, 1 TD; Derrick Henry 17 car, 58 yds; Zay Flowers 6 rec, 66 yds.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "CIN",
    "pf": 13,
    "pa": 35,
-   "head": "Tyler Huntley syötti 298 jaardia ja 1 TD:n",
+   "head": "Tyler Huntley throws for 298 yards, 1 TD",
    "recap": [
-    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 13–35 Cincinnati Bengals.",
-    "Tyler Huntley syötti: 23/34, 298 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 17 yritystä, 45 jaardia. Zay Flowers nappasi: 8 koppia, 137 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–3."
+    "The Baltimore Ravens fell to the Cincinnati Bengals 35–13 at M&T Bank Stadium.",
+    "Ravens: Tyler Huntley 23/34, 298 yds, 1 TD, 1 INT; Derrick Henry 17 car, 45 yds; Zay Flowers 8 rec, 137 yds, 1 TD.",
+    "Record after the game: 4–3."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "@BUF",
    "pf": 10,
    "pa": 36,
-   "head": "Joe Fagnano syötti 91 jaardia",
+   "head": "Joe Fagnano throws for 91 yards",
    "recap": [
-    "Vierasottelu (Highmark Stadium): Baltimore Ravens 10–36 Buffalo Bills.",
-    "Joe Fagnano syötti: 10/21, 91 jaardia, 1 sieppausta. Derrick Henry juoksi: 11 yritystä, 53 jaardia, 1 TD. Rashod Bateman nappasi: 1 koppi, 22 jaardia.",
-    "Ottelun jälkeen tilanne 4–4."
+    "The Baltimore Ravens fell to the Buffalo Bills 36–10 at Highmark Stadium.",
+    "Ravens: Joe Fagnano 10/21, 91 yds, 1 INT; Derrick Henry 11 car, 53 yds, 1 TD; Rashod Bateman 1 rec, 22 yds.",
+    "Record after the game: 4–4."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "JAX",
    "pf": 10,
    "pa": 33,
-   "head": "Justice Hill juoksi 85 jaardia ja 1 TD:n",
+   "head": "Justice Hill runs for 85 yards, 1 TD",
    "recap": [
-    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 10–33 Jacksonville Jaguars.",
-    "Joe Fagnano syötti: 10/18, 60 jaardia, 2 sieppausta. Justice Hill juoksi: 9 yritystä, 85 jaardia, 1 TD. Mark Andrews nappasi: 2 koppia, 19 jaardia.",
-    "Ottelun jälkeen tilanne 4–5."
+    "The Baltimore Ravens fell to the Jacksonville Jaguars 33–10 at M&T Bank Stadium.",
+    "Ravens: Joe Fagnano 10/18, 60 yds, 2 INT; Justice Hill 9 car, 85 yds, 1 TD; Mark Andrews 2 rec, 19 yds.",
+    "Record after the game: 4–5."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "LAC",
    "pf": 20,
    "pa": 23,
-   "head": "Jacoby Brissett syötti 340 jaardia",
+   "head": "Jacoby Brissett throws for 340 yards",
    "recap": [
-    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 20–23 Los Angeles Chargers.",
-    "Jacoby Brissett syötti: 33/49, 340 jaardia, 1 sieppausta. Derrick Henry juoksi: 10 yritystä, 10 jaardia, 2 TD. Mark Andrews nappasi: 8 koppia, 82 jaardia.",
-    "Ottelun jälkeen tilanne 4–6."
+    "The Baltimore Ravens fell to the Los Angeles Chargers 23–20 at M&T Bank Stadium.",
+    "Ravens: Jacoby Brissett 33/49, 340 yds, 1 INT; Derrick Henry 10 car, 10 yds, 2 TD; Mark Andrews 8 rec, 82 yds.",
+    "Record after the game: 4–6."
    ]
   },
   {
@@ -151,11 +152,11 @@
    "opp": "@CAR",
    "pf": 33,
    "pa": 35,
-   "head": "Jacoby Brissett syötti 276 jaardia ja 1 TD:n",
+   "head": "Jacoby Brissett throws for 276 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Bank of America Stadium): Baltimore Ravens 33–35 Carolina Panthers.",
-    "Jacoby Brissett syötti: 24/37, 276 jaardia, 1 TD, 1 sieppausta. Derrick Henry juoksi: 13 yritystä, 94 jaardia, 1 TD. Zay Flowers nappasi: 8 koppia, 97 jaardia.",
-    "Ottelun jälkeen tilanne 4–7."
+    "The Baltimore Ravens fell to the Carolina Panthers 35–33 at Bank of America Stadium.",
+    "Ravens: Jacoby Brissett 24/37, 276 yds, 1 TD, 1 INT; Derrick Henry 13 car, 94 yds, 1 TD; Zay Flowers 8 rec, 97 yds.",
+    "Record after the game: 4–7."
    ]
   },
   {
@@ -164,11 +165,11 @@
    "pf": 23,
    "pa": 26,
    "ot": true,
-   "head": "Jacoby Brissett syötti 251 jaardia ja 1 TD:n",
+   "head": "Jacoby Brissett throws for 251 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Reliant Stadium): Baltimore Ravens 23–26 Houston Texans jatkoajalla.",
-    "Jacoby Brissett syötti: 13/27, 251 jaardia, 1 TD. Derrick Henry juoksi: 20 yritystä, 83 jaardia. Zay Flowers nappasi: 5 koppia, 110 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–8."
+    "The Baltimore Ravens fell to the Houston Texans 26–23 in overtime at Reliant Stadium.",
+    "Ravens: Jacoby Brissett 13/27, 251 yds, 1 TD; Derrick Henry 20 car, 83 yds; Zay Flowers 5 rec, 110 yds, 1 TD.",
+    "Record after the game: 4–8."
    ]
   },
   {
@@ -180,46 +181,48 @@
    "opp": "TB",
    "pf": 32,
    "pa": 33,
-   "head": "Jacoby Brissett syötti 303 jaardia ja 3 TD:tä",
+   "head": "Jacoby Brissett throws for 303 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (M&T Bank Stadium): Baltimore Ravens 32–33 Tampa Bay Buccaneers.",
-    "Jacoby Brissett syötti: 19/28, 303 jaardia, 3 TD, 1 sieppausta. Justice Hill juoksi: 4 yritystä, 84 jaardia. Zay Flowers nappasi: 4 koppia, 104 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–9."
+    "The Baltimore Ravens fell to the Tampa Bay Buccaneers 33–32 at M&T Bank Stadium.",
+    "Ravens: Jacoby Brissett 19/28, 303 yds, 3 TD, 1 INT; Justice Hill 4 car, 84 yds; Zay Flowers 4 rec, 104 yds, 1 TD.",
+    "Record after the game: 4–9."
    ]
   },
   {
    "wk": 15,
    "opp": "@PIT",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa Pittsburgh Steelers (8–5)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "at Pittsburgh Steelers (8–5)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "Baltimore Ravens (4–9) kohtaa vieraissa Pittsburgh Steelers -joukkueen (8–5), Acrisure Stadium.",
-    "Baltimore Ravens: 11. sijalla, AFC. Pittsburgh Steelers: 6. sijalla, AFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The Baltimore Ravens (4–9) visit the Pittsburgh Steelers (8–5) at Acrisure Stadium.",
+    "Baltimore Ravens: 11th in the AFC. Pittsburgh Steelers: 6th in the AFC."
    ]
   },
   {
    "wk": 16,
    "opp": "CLE",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "@CIN",
-   "label": "TO 31.12.",
+   "label": "THU 12/31",
+   "kick": "2027-01-01T01:15Z",
    "future": true,
-   "when": "To 31.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video"
+   "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video"
   },
   {
    "wk": 18,
    "opp": "PIT",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -229,7 +232,7 @@
    "name": "Jacoby Brissett",
    "short": "Brissett",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 34,
    "ht": "6'4",
    "wt": 235,
@@ -237,20 +240,20 @@
    "col": "NC State",
    "st": [
     [
-     "1 170",
-     "Syöttöjaardit"
+     "1,170",
+     "Passing yards"
     ],
     [
      "5",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "3",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "7",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -263,7 +266,7 @@
    "name": "Derrick Henry",
    "short": "Henry",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 32,
    "ht": "6'2",
    "wt": 252,
@@ -272,19 +275,19 @@
    "st": [
     [
      "902",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "12",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "22",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "105",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -306,15 +309,15 @@
    "st": [
     [
      "372",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "45",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -327,7 +330,7 @@
    "name": "Ronnie Stanley",
    "short": "Stanley",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 32,
    "ht": "6'6",
    "wt": 310,
@@ -344,7 +347,7 @@
    "name": "John Simpson",
    "short": "Simpson",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 29,
    "ht": "6'4",
    "wt": 330,
@@ -361,7 +364,7 @@
    "name": "Cam Jurgens",
    "short": "Jurgens",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 27,
    "ht": "6'3",
    "wt": 303,
@@ -378,7 +381,7 @@
    "name": "Olaivavega Ioane",
    "short": "Ioane",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 22,
    "ht": "6'4",
    "wt": 320,
@@ -395,7 +398,7 @@
    "name": "Roger Rosengarten",
    "short": "Rosengarten",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 24,
    "ht": "6'5",
    "wt": 316,
@@ -412,7 +415,7 @@
    "name": "Zay Flowers",
    "short": "Flowers",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 26,
    "ht": "5'9",
    "wt": 183,
@@ -421,18 +424,18 @@
    "st": [
     [
      "999",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "66",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Devontez Walker"
@@ -443,7 +446,7 @@
    "name": "Rashod Bateman",
    "short": "Bateman",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 27,
    "ht": "6'1",
    "wt": 193,
@@ -452,15 +455,15 @@
    "st": [
     [
      "403",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "25",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -473,7 +476,7 @@
    "name": "Ja'Kobi Lane",
    "short": "Lane",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 22,
    "ht": "6'4",
    "wt": 200,
@@ -482,11 +485,11 @@
    "st": [
     [
      "230",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "15",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 19,
@@ -499,7 +502,7 @@
    "name": "Nnamdi Madubuike",
    "short": "Madubuike",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'3",
    "wt": 305,
@@ -508,11 +511,11 @@
    "st": [
     [
      "26",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -534,11 +537,11 @@
    "st": [
     [
      "42",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -551,7 +554,7 @@
    "name": "Calais Campbell",
    "short": "Campbell",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 40,
    "ht": "6'8",
    "wt": 307,
@@ -560,11 +563,11 @@
    "st": [
     [
      "19",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -577,7 +580,7 @@
    "name": "Mike Green",
    "short": "Green",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 23,
    "ht": "6'3",
    "wt": 250,
@@ -586,11 +589,11 @@
    "st": [
     [
      "46",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "10,0",
-     "Säkit"
+     "10.0",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -603,7 +606,7 @@
    "name": "Roquan Smith",
    "short": "Smith",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 29,
    "ht": "6'1",
    "wt": 235,
@@ -612,15 +615,15 @@
    "st": [
     [
      "104",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,5",
-     "Säkit"
+     "2.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -633,7 +636,7 @@
    "name": "Trenton Simpson",
    "short": "Simpson",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 25,
    "ht": "6'2",
    "wt": 235,
@@ -642,15 +645,15 @@
    "st": [
     [
      "89",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 60,
@@ -663,7 +666,7 @@
    "name": "Trey Hendrickson",
    "short": "Hendrickson",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 32,
    "ht": "6'4",
    "wt": 270,
@@ -672,14 +675,14 @@
    "st": [
     [
      "14",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 40,
    "bk": "Zion Young"
@@ -690,7 +693,7 @@
    "name": "Nate Wiggins",
    "short": "Wiggins",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 23,
    "ht": "6'1",
    "wt": 182,
@@ -699,10 +702,10 @@
    "st": [
     [
      "31",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 7,
    "y": 44,
    "bk": "Chidobe Awuzie"
@@ -722,7 +725,7 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 64,
@@ -744,11 +747,11 @@
    "st": [
     [
      "81",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -761,7 +764,7 @@
    "name": "Marlon Humphrey",
    "short": "Humphrey",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 30,
    "ht": "6'0",
    "wt": 210,
@@ -770,7 +773,7 @@
    "st": [
     [
      "46",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 93,
@@ -800,7 +803,7 @@
    "name": "Ryan Eckley",
    "short": "Eckley",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 22,
    "ht": "6'0",
    "wt": 200,
@@ -817,7 +820,7 @@
    "name": "Riley Patterson",
    "short": "Patterson",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 27,
    "ht": "6'0",
    "wt": 190,
@@ -834,7 +837,7 @@
    "name": "Gage Larvadain",
    "short": "Larvadain",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 23,
    "ht": "5'8",
    "wt": 171,
@@ -854,7 +857,7 @@
     "name": "Joe Fagnano",
     "short": "Fagnano",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 25,
     "ht": "6'3",
     "wt": 226,
@@ -863,18 +866,18 @@
     "st": [
      [
       "151",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "3",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "16",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 151 syöttöjaardia"
+    "desc": "QB · 151 pass yds"
    },
    {
     "u": "off",
@@ -882,7 +885,7 @@
     "name": "Justice Hill",
     "short": "Hill",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 29,
     "ht": "5'10",
     "wt": 205,
@@ -891,22 +894,22 @@
     "st": [
      [
       "438",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "3",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "34",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "211",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 438 juoksujaardia"
+    "desc": "RB · 438 rush yds"
    },
    {
     "u": "off",
@@ -923,18 +926,18 @@
     "st": [
      [
       "171",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "12",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 171 vastaanottojaardia"
+    "desc": "TE · 171 rec yds"
    },
    {
     "u": "off",
@@ -942,7 +945,7 @@
     "name": "Carson Vinson",
     "short": "Vinson",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 25,
     "ht": "6'7",
     "wt": 320,
@@ -957,7 +960,7 @@
     "name": "Emery Jones Jr.",
     "short": "Jones Jr.",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 22,
     "ht": "6'5",
     "wt": 320,
@@ -972,7 +975,7 @@
     "name": "Ryan Neuzil",
     "short": "Neuzil",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 29,
     "ht": "6'3",
     "wt": 305,
@@ -987,14 +990,14 @@
     "name": "Chuma Edoga",
     "short": "Edoga",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 29,
     "ht": "6'3",
     "wt": 308,
     "exp": 8,
     "col": "USC",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "RG"
    },
    {
@@ -1003,7 +1006,7 @@
     "name": "Devontez Walker",
     "short": "Walker",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "6'1",
     "wt": 198,
@@ -1012,19 +1015,19 @@
     "st": [
      [
       "179",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "WR · 179 vastaanottojaardia"
+    "inj": "Questionable",
+    "desc": "WR · 179 rec yds"
    }
   ],
   "def": [
@@ -1034,7 +1037,7 @@
     "name": "Broderick Washington Jr.",
     "short": "Washington Jr.",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 30,
     "ht": "6'2",
     "wt": 315,
@@ -1043,14 +1046,14 @@
     "st": [
      [
       "19",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "DE · 19 taklausta"
+    "desc": "DE · 19 tackles"
    },
    {
     "u": "def",
@@ -1067,10 +1070,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "NT · 13 taklausta"
+    "desc": "NT · 13 tackles"
    },
    {
     "u": "def",
@@ -1078,7 +1081,7 @@
     "name": "David Olajiga",
     "short": "Olajiga",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 29,
     "ht": "6'3",
     "wt": 315,
@@ -1093,7 +1096,7 @@
     "name": "Ethan Burke",
     "short": "Burke",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'6",
     "wt": 267,
@@ -1102,14 +1105,14 @@
     "st": [
      [
       "23",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "3,5",
-      "Säkit"
+      "3.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 23 taklausta"
+    "desc": "OLB · 23 tackles"
    },
    {
     "u": "def",
@@ -1117,7 +1120,7 @@
     "name": "Jay Higgins IV",
     "short": "Higgins IV",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 24,
     "ht": "6'0",
     "wt": 230,
@@ -1126,10 +1129,10 @@
     "st": [
      [
       "10",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 10 taklausta"
+    "desc": "ILB · 10 tackles"
    },
    {
     "u": "def",
@@ -1137,7 +1140,7 @@
     "name": "Teddye Buchanan",
     "short": "Buchanan",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 24,
     "ht": "6'2",
     "wt": 240,
@@ -1146,10 +1149,10 @@
     "st": [
      [
       "21",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 21 taklausta"
+    "desc": "ILB · 21 tackles"
    },
    {
     "u": "def",
@@ -1157,7 +1160,7 @@
     "name": "Zion Young",
     "short": "Young",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 22,
     "ht": "6'5",
     "wt": 262,
@@ -1166,14 +1169,14 @@
     "st": [
      [
       "26",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 26 taklausta"
+    "desc": "OLB · 26 tackles"
    },
    {
     "u": "def",
@@ -1181,7 +1184,7 @@
     "name": "Chidobe Awuzie",
     "short": "Awuzie",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 31,
     "ht": "5'11",
     "wt": 202,
@@ -1190,10 +1193,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 15 taklausta"
+    "desc": "CB · 15 tackles"
    }
   ],
   "st": []
@@ -1246,43 +1249,43 @@
  },
  "kpis": [
   [
-   "358,6",
-   "jaardia / ottelu"
+   "358.6",
+   "passing yards per game"
   ],
   [
-   "126,9",
-   "juoksujaardia / ottelu"
+   "126.9",
+   "rushing yards per game"
   ],
   [
    "36",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "11",
-   "riistoa (5 INT, 6 kaatunutta palloa)"
+   "takeaways (5 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-56",
-   "pisteero kaudella (297 tehty, 353 päästetty)"
+   "point differential (297 scored, 353 allowed)"
   ],
   [
    "1–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "8",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "80,8 %",
-   "kenttämaaleista onnistunut (21/26)"
+   "80.8%",
+   "field goals made (21 of 26)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

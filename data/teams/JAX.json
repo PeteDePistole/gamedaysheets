@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Liam Coen",
   "season": 2026,
   "record": "9–4",
-  "ppg": "27,7",
-  "papg": "17,2",
+  "ppg": "27.7",
+  "papg": "17.2",
   "color": "#007487",
   "color2": "#d7a22a"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "HOU",
   "title": "Houston Texans (5–8)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "CLE",
    "pf": 34,
    "pa": 10,
-   "head": "Trevor Lawrence syötti 245 jaardia ja 4 TD:tä",
+   "head": "Trevor Lawrence throws for 245 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 34–10 Cleveland Browns.",
-    "Trevor Lawrence syötti: 18/23, 245 jaardia, 4 TD. Bhayshul Tuten juoksi: 15 yritystä, 66 jaardia. Parker Washington nappasi: 5 koppia, 83 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Jacksonville Jaguars beat the Cleveland Browns 34–10 at EverBank Stadium.",
+    "Jaguars: Trevor Lawrence 18/23, 245 yds, 4 TD; Bhayshul Tuten 15 car, 66 yds; Parker Washington 5 rec, 83 yds, 1 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@DEN",
    "pf": 13,
    "pa": 20,
-   "head": "Trevor Lawrence syötti 189 jaardia",
+   "head": "Trevor Lawrence throws for 189 yards",
    "recap": [
-    "Vierasottelu (Empower Field at Mile High): Jacksonville Jaguars 13–20 Denver Broncos.",
-    "Trevor Lawrence syötti: 17/29, 189 jaardia, 1 sieppausta. Bhayshul Tuten juoksi: 13 yritystä, 65 jaardia, 1 TD. Parker Washington nappasi: 7 koppia, 98 jaardia.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Jacksonville Jaguars fell to the Denver Broncos 20–13 at Empower Field at Mile High.",
+    "Jaguars: Trevor Lawrence 17/29, 189 yds, 1 INT; Bhayshul Tuten 13 car, 65 yds, 1 TD; Parker Washington 7 rec, 98 yds.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "NE",
    "pf": 35,
    "pa": 6,
-   "head": "Trevor Lawrence syötti 182 jaardia ja 3 TD:tä",
+   "head": "Trevor Lawrence throws for 182 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 35–6 New England Patriots.",
-    "Trevor Lawrence syötti: 19/29, 182 jaardia, 3 TD, 1 sieppausta. Bhayshul Tuten juoksi: 15 yritystä, 73 jaardia, 1 TD. Jakobi Meyers nappasi: 7 koppia, 64 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Jacksonville Jaguars beat the New England Patriots 35–6 at EverBank Stadium.",
+    "Jaguars: Trevor Lawrence 19/29, 182 yds, 3 TD, 1 INT; Bhayshul Tuten 15 car, 73 yds, 1 TD; Jakobi Meyers 7 rec, 64 yds, 1 TD.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@CIN",
    "pf": 22,
    "pa": 17,
-   "head": "Trevor Lawrence syötti 227 jaardia ja 1 TD:n",
+   "head": "Trevor Lawrence throws for 227 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Paycor Stadium): Jacksonville Jaguars 22–17 Cincinnati Bengals.",
-    "Trevor Lawrence syötti: 18/23, 227 jaardia, 1 TD. Bhayshul Tuten juoksi: 17 yritystä, 73 jaardia. Brenton Strange nappasi: 7 koppia, 95 jaardia.",
-    "Ottelun jälkeen tilanne 3–1."
+    "The Jacksonville Jaguars beat the Cincinnati Bengals 22–17 at Paycor Stadium.",
+    "Jaguars: Trevor Lawrence 18/23, 227 yds, 1 TD; Bhayshul Tuten 17 car, 73 yds; Brenton Strange 7 rec, 95 yds.",
+    "Record after the game: 3–1."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "PHI",
    "pf": 19,
    "pa": 17,
-   "head": "Trevor Lawrence syötti 331 jaardia ja 2 TD:tä",
+   "head": "Trevor Lawrence throws for 331 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Tottenham Hotspur Stadium): Jacksonville Jaguars 19–17 Philadelphia Eagles.",
-    "Trevor Lawrence syötti: 24/39, 331 jaardia, 2 TD, 1 sieppausta. Bhayshul Tuten juoksi: 22 yritystä, 72 jaardia. Parker Washington nappasi: 6 koppia, 124 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 4–1."
+    "The Jacksonville Jaguars beat the Philadelphia Eagles 19–17 at Tottenham Hotspur Stadium.",
+    "Jaguars: Trevor Lawrence 24/39, 331 yds, 2 TD, 1 INT; Bhayshul Tuten 22 car, 72 yds; Parker Washington 6 rec, 124 yds, 2 TD.",
+    "Record after the game: 4–1."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "HOU",
    "pf": 31,
    "pa": 34,
-   "head": "Trevor Lawrence syötti 306 jaardia ja 4 TD:tä",
+   "head": "Trevor Lawrence throws for 306 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (Wembley Stadium): Jacksonville Jaguars 31–34 Houston Texans.",
-    "Trevor Lawrence syötti: 24/41, 306 jaardia, 4 TD, 1 sieppausta. Chris Rodriguez Jr. juoksi: 11 yritystä, 55 jaardia. Jakobi Meyers nappasi: 5 koppia, 83 jaardia.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Jacksonville Jaguars fell to the Houston Texans 34–31 at Wembley Stadium.",
+    "Jaguars: Trevor Lawrence 24/41, 306 yds, 4 TD, 1 INT; Chris Rodriguez Jr. 11 car, 55 yds; Jakobi Meyers 5 rec, 83 yds.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -106,11 +107,11 @@
    "opp": "IND",
    "pf": 42,
    "pa": 7,
-   "head": "Trevor Lawrence syötti 210 jaardia ja 3 TD:tä",
+   "head": "Trevor Lawrence throws for 210 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 42–7 Indianapolis Colts.",
-    "Trevor Lawrence syötti: 10/14, 210 jaardia, 3 TD. Bhayshul Tuten juoksi: 16 yritystä, 104 jaardia, 1 TD. Bhayshul Tuten nappasi: 2 koppia, 55 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–2."
+    "The Jacksonville Jaguars beat the Indianapolis Colts 42–7 at EverBank Stadium.",
+    "Jaguars: Trevor Lawrence 10/14, 210 yds, 3 TD; Bhayshul Tuten 16 car, 104 yds, 1 TD; Bhayshul Tuten 2 rec, 55 yds, 1 TD.",
+    "Record after the game: 5–2."
    ]
   },
   {
@@ -118,11 +119,11 @@
    "opp": "@BAL",
    "pf": 33,
    "pa": 10,
-   "head": "Trevor Lawrence syötti 242 jaardia ja 1 TD:n",
+   "head": "Trevor Lawrence throws for 242 yards, 1 TD",
    "recap": [
-    "Vierasottelu (M&T Bank Stadium): Jacksonville Jaguars 33–10 Baltimore Ravens.",
-    "Trevor Lawrence syötti: 16/26, 242 jaardia, 1 TD. Ameer Abdullah juoksi: 7 yritystä, 30 jaardia. Jakobi Meyers nappasi: 4 koppia, 65 jaardia.",
-    "Ottelun jälkeen tilanne 6–2."
+    "The Jacksonville Jaguars beat the Baltimore Ravens 33–10 at M&T Bank Stadium.",
+    "Jaguars: Trevor Lawrence 16/26, 242 yds, 1 TD; Ameer Abdullah 7 car, 30 yds; Jakobi Meyers 4 rec, 65 yds.",
+    "Record after the game: 6–2."
    ]
   },
   {
@@ -130,11 +131,11 @@
    "opp": "@TEN",
    "pf": 40,
    "pa": 23,
-   "head": "Trevor Lawrence syötti 352 jaardia ja 3 TD:tä",
+   "head": "Trevor Lawrence throws for 352 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Nissan Stadium): Jacksonville Jaguars 40–23 Tennessee Titans.",
-    "Trevor Lawrence syötti: 25/35, 352 jaardia, 3 TD, 1 sieppausta. Bhayshul Tuten juoksi: 26 yritystä, 88 jaardia, 1 TD. Parker Washington nappasi: 7 koppia, 152 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 7–2."
+    "The Jacksonville Jaguars beat the Tennessee Titans 40–23 at Nissan Stadium.",
+    "Jaguars: Trevor Lawrence 25/35, 352 yds, 3 TD, 1 INT; Bhayshul Tuten 26 car, 88 yds, 1 TD; Parker Washington 7 rec, 152 yds, 1 TD.",
+    "Record after the game: 7–2."
    ]
   },
   {
@@ -142,11 +143,11 @@
    "opp": "@NYG",
    "pf": 18,
    "pa": 23,
-   "head": "Trevor Lawrence syötti 301 jaardia ja 1 TD:n",
+   "head": "Trevor Lawrence throws for 301 yards, 1 TD",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Jacksonville Jaguars 18–23 New York Giants.",
-    "Trevor Lawrence syötti: 25/47, 301 jaardia, 1 TD, 2 sieppausta. Bhayshul Tuten juoksi: 10 yritystä, 33 jaardia. Parker Washington nappasi: 8 koppia, 103 jaardia.",
-    "Ottelun jälkeen tilanne 7–3."
+    "The Jacksonville Jaguars fell to the New York Giants 23–18 at MetLife Stadium.",
+    "Jaguars: Trevor Lawrence 25/47, 301 yds, 1 TD, 2 INT; Bhayshul Tuten 10 car, 33 yds; Parker Washington 8 rec, 103 yds.",
+    "Record after the game: 7–3."
    ]
   },
   {
@@ -154,11 +155,11 @@
    "opp": "TEN",
    "pf": 37,
    "pa": 20,
-   "head": "Trevor Lawrence syötti 258 jaardia",
+   "head": "Trevor Lawrence throws for 258 yards",
    "recap": [
-    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 37–20 Tennessee Titans.",
-    "Trevor Lawrence syötti: 25/31, 258 jaardia. Ameer Abdullah juoksi: 8 yritystä, 43 jaardia. Jakobi Meyers nappasi: 6 koppia, 60 jaardia.",
-    "Ottelun jälkeen tilanne 8–3."
+    "The Jacksonville Jaguars beat the Tennessee Titans 37–20 at EverBank Stadium.",
+    "Jaguars: Trevor Lawrence 25/31, 258 yds; Ameer Abdullah 8 car, 43 yds; Jakobi Meyers 6 rec, 60 yds.",
+    "Record after the game: 8–3."
    ]
   },
   {
@@ -166,11 +167,11 @@
    "opp": "@CHI",
    "pf": 9,
    "pa": 27,
-   "head": "Trevor Lawrence syötti 149 jaardia",
+   "head": "Trevor Lawrence throws for 149 yards",
    "recap": [
-    "Vierasottelu (Soldier Field): Jacksonville Jaguars 9–27 Chicago Bears.",
-    "Trevor Lawrence syötti: 18/38, 149 jaardia, 3 sieppausta. Ameer Abdullah juoksi: 12 yritystä, 51 jaardia. Jakobi Meyers nappasi: 9 koppia, 83 jaardia.",
-    "Ottelun jälkeen tilanne 8–4."
+    "The Jacksonville Jaguars fell to the Chicago Bears 27–9 at Soldier Field.",
+    "Jaguars: Trevor Lawrence 18/38, 149 yds, 3 INT; Ameer Abdullah 12 car, 51 yds; Jakobi Meyers 9 rec, 83 yds.",
+    "Record after the game: 8–4."
    ]
   },
   {
@@ -178,46 +179,47 @@
    "opp": "PIT",
    "pf": 27,
    "pa": 9,
-   "head": "Trevor Lawrence syötti 175 jaardia ja 1 TD:n",
+   "head": "Trevor Lawrence throws for 175 yards, 1 TD",
    "recap": [
-    "Kotiottelu (EverBank Stadium): Jacksonville Jaguars 27–9 Pittsburgh Steelers.",
-    "Trevor Lawrence syötti: 17/28, 175 jaardia, 1 TD, 1 sieppausta. Bhayshul Tuten juoksi: 20 yritystä, 79 jaardia, 1 TD. Jakobi Meyers nappasi: 9 koppia, 88 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 9–4."
+    "The Jacksonville Jaguars beat the Pittsburgh Steelers 27–9 at EverBank Stadium.",
+    "Jaguars: Trevor Lawrence 17/28, 175 yds, 1 TD, 1 INT; Bhayshul Tuten 20 car, 79 yds, 1 TD; Jakobi Meyers 9 rec, 88 yds, 1 TD.",
+    "Record after the game: 9–4."
    ]
   },
   {
    "wk": 15,
    "opp": "@HOU",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa Houston Texans (5–8)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "at Houston Texans (5–8)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "Jacksonville Jaguars (9–4) kohtaa vieraissa Houston Texans -joukkueen (5–8), Reliant Stadium.",
-    "Jacksonville Jaguars: 3. sijalla, AFC. Houston Texans: 9. sijalla, AFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The Jacksonville Jaguars (9–4) visit the Houston Texans (5–8) at Reliant Stadium.",
+    "Jacksonville Jaguars: 3rd in the AFC. Houston Texans: 9th in the AFC."
    ]
   },
   {
    "wk": 16,
    "opp": "@DAL",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-28T01:20Z",
    "future": true,
-   "when": "Su 27.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC"
+   "when": "Sun, Dec 27 · 8:20 PM ET · NBC"
   },
   {
    "wk": 17,
    "opp": "WAS",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
    "future": true,
-   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 3 · Time TBD"
   },
   {
    "wk": 18,
    "opp": "@IND",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +229,7 @@
    "name": "Trevor Lawrence",
    "short": "Lawrence",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 27,
    "ht": "6'6",
    "wt": 220,
@@ -235,23 +237,23 @@
    "col": "Clemson",
    "st": [
     [
-     "3 167",
-     "Syöttöjaardit"
+     "3,167",
+     "Passing yards"
     ],
     [
      "23",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "11",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "162",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 70,
    "bk": "Quinn Ewers"
@@ -262,7 +264,7 @@
    "name": "Bhayshul Tuten",
    "short": "Tuten",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 23,
    "ht": "5'9",
    "wt": 209,
@@ -271,22 +273,22 @@
    "st": [
     [
      "721",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "6",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "21",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "226",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "J.K. Dobbins"
@@ -306,15 +308,15 @@
    "st": [
     [
      "439",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "40",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -327,7 +329,7 @@
    "name": "Cole Van Lanen",
    "short": "Van Lanen",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 28,
    "ht": "6'5",
    "wt": 312,
@@ -344,7 +346,7 @@
    "name": "Emmanuel Pregnon",
    "short": "Pregnon",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 25,
    "ht": "6'4",
    "wt": 314,
@@ -361,7 +363,7 @@
    "name": "Jonah Monheim",
    "short": "Monheim",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 24,
    "ht": "6'5",
    "wt": 310,
@@ -378,7 +380,7 @@
    "name": "Ezra Cleveland",
    "short": "Cleveland",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 28,
    "ht": "6'6",
    "wt": 312,
@@ -395,7 +397,7 @@
    "name": "Daniel Faalele",
    "short": "Faalele",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 27,
    "ht": "6'8",
    "wt": 380,
@@ -412,7 +414,7 @@
    "name": "Parker Washington",
    "short": "Washington",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 24,
    "ht": "5'10",
    "wt": 204,
@@ -421,18 +423,18 @@
    "st": [
     [
      "748",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "44",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "6",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Brian Thomas Jr."
@@ -443,7 +445,7 @@
    "name": "Jakobi Meyers",
    "short": "Meyers",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 30,
    "ht": "6'2",
    "wt": 200,
@@ -452,15 +454,15 @@
    "st": [
     [
      "724",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "57",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -473,7 +475,7 @@
    "name": "Josh Cameron",
    "short": "Cameron",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 23,
    "ht": "6'1",
    "wt": 224,
@@ -482,15 +484,15 @@
    "st": [
     [
      "356",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "27",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -503,7 +505,7 @@
    "name": "Travon Walker",
    "short": "Walker",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'5",
    "wt": 272,
@@ -512,11 +514,11 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,0",
-     "Säkit"
+     "5.0",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -529,7 +531,7 @@
    "name": "Arik Armstead",
    "short": "Armstead",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 33,
    "ht": "6'7",
    "wt": 290,
@@ -538,11 +540,11 @@
    "st": [
     [
      "20",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -555,7 +557,7 @@
    "name": "Jordan Davis",
    "short": "Davis",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 26,
    "ht": "6'6",
    "wt": 336,
@@ -563,8 +565,8 @@
    "col": "Georgia",
    "st": [
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 58,
@@ -577,7 +579,7 @@
    "name": "Josh Hines-Allen",
    "short": "Hines-Allen",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'5",
    "wt": 255,
@@ -586,11 +588,11 @@
    "st": [
     [
      "49",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,5",
-     "Säkit"
+     "5.5",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -603,7 +605,7 @@
    "name": "Foyesade Oluokun",
    "short": "Oluokun",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 31,
    "ht": "6'2",
    "wt": 230,
@@ -612,15 +614,15 @@
    "st": [
     [
      "99",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 30,
@@ -633,7 +635,7 @@
    "name": "Ventrell Miller",
    "short": "Miller",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 27,
    "ht": "6'0",
    "wt": 232,
@@ -642,11 +644,11 @@
    "st": [
     [
      "77",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -659,7 +661,7 @@
    "name": "Dennis Gardeck",
    "short": "Gardeck",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 32,
    "ht": "6'0",
    "wt": 232,
@@ -668,10 +670,10 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 70,
    "y": 58,
    "bk": "Jalen McLeod"
@@ -682,7 +684,7 @@
    "name": "Travis Hunter",
    "short": "Hunter",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 23,
    "ht": "6'1",
    "wt": 185,
@@ -691,11 +693,11 @@
    "st": [
     [
      "59",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "4",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -717,11 +719,11 @@
    "st": [
     [
      "23",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -743,14 +745,14 @@
    "st": [
     [
      "61",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Rayuan Lane III"
@@ -761,7 +763,7 @@
    "name": "Montaric Brown",
    "short": "Brown",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 27,
    "ht": "6'0",
    "wt": 190,
@@ -770,11 +772,11 @@
    "st": [
     [
      "35",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -804,7 +806,7 @@
    "name": "Logan Cooke",
    "short": "Cooke",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 31,
    "ht": "6'5",
    "wt": 230,
@@ -821,7 +823,7 @@
    "name": "Cam Little",
    "short": "Little",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 23,
    "ht": "6'1",
    "wt": 172,
@@ -838,7 +840,7 @@
    "name": "Parker Washington",
    "short": "Washington",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "5'10",
    "wt": 204,
@@ -847,18 +849,18 @@
    "st": [
     [
      "748",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "13",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "44",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Ameer Abdullah"
@@ -872,7 +874,7 @@
     "name": "Quinn Ewers",
     "short": "Ewers",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 23,
     "ht": "6'2",
     "wt": 209,
@@ -881,10 +883,10 @@
     "st": [
      [
       "8",
-      "Syöttöjaardit"
+      "Passing yards"
      ]
     ],
-    "desc": "QB · 8 syöttöjaardia"
+    "desc": "QB · 8 pass yds"
    },
    {
     "u": "off",
@@ -892,7 +894,7 @@
     "name": "J.K. Dobbins",
     "short": "Dobbins",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 27,
     "ht": "5'10",
     "wt": 212,
@@ -901,14 +903,14 @@
     "st": [
      [
       "47",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ]
     ],
-    "desc": "RB · 47 juoksujaardia"
+    "desc": "RB · 47 rush yds"
    },
    {
     "u": "off",
@@ -925,18 +927,18 @@
     "st": [
      [
       "186",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "14",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 186 vastaanottojaardia"
+    "desc": "TE · 186 rec yds"
    },
    {
     "u": "off",
@@ -944,7 +946,7 @@
     "name": "Wyatt Milum",
     "short": "Milum",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 24,
     "ht": "6'6",
     "wt": 317,
@@ -959,7 +961,7 @@
     "name": "Robert Hainsey",
     "short": "Hainsey",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 28,
     "ht": "6'4",
     "wt": 306,
@@ -974,7 +976,7 @@
     "name": "Brian Thomas Jr.",
     "short": "Thomas Jr.",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "6'2",
     "wt": 209,
@@ -983,18 +985,18 @@
     "st": [
      [
       "181",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "16",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "3",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 181 vastaanottojaardia"
+    "desc": "WR · 181 rec yds"
    },
    {
     "u": "off",
@@ -1002,7 +1004,7 @@
     "name": "CJ Williams",
     "short": "Williams",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "6'1",
     "wt": 205,
@@ -1011,14 +1013,14 @@
     "st": [
      [
       "11",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "1",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 11 vastaanottojaardia"
+    "desc": "WR · 11 rec yds"
    }
   ],
   "def": [
@@ -1028,7 +1030,7 @@
     "name": "Danny Striggow",
     "short": "Striggow",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'5",
     "wt": 255,
@@ -1037,14 +1039,14 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 15 taklausta"
+    "desc": "DE · 15 tackles"
    },
    {
     "u": "def",
@@ -1052,7 +1054,7 @@
     "name": "Ruke Orhorhoro",
     "short": "Orhorhoro",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 25,
     "ht": "6'4",
     "wt": 294,
@@ -1061,14 +1063,14 @@
     "st": [
      [
       "19",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 19 taklausta"
+    "desc": "DT · 19 tackles"
    },
    {
     "u": "def",
@@ -1076,7 +1078,7 @@
     "name": "Davon Godchaux",
     "short": "Godchaux",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 32,
     "ht": "6'3",
     "wt": 330,
@@ -1085,10 +1087,10 @@
     "st": [
      [
       "12",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DT · 12 taklausta"
+    "desc": "DT · 12 tackles"
    },
    {
     "u": "def",
@@ -1096,7 +1098,7 @@
     "name": "Bryan Thomas Jr.",
     "short": "Thomas Jr.",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 22,
     "ht": "6'2",
     "wt": 250,
@@ -1104,11 +1106,11 @@
     "col": "South Carolina",
     "st": [
      [
-      "0,5",
-      "Säkit"
+      "0.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 0,5 säkkiä"
+    "desc": "DE · 0.5 sacks"
    },
    {
     "u": "def",
@@ -1116,7 +1118,7 @@
     "name": "Jahlani Tavai",
     "short": "Tavai",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 30,
     "ht": "6'2",
     "wt": 255,
@@ -1125,10 +1127,10 @@
     "st": [
      [
       "22",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 22 taklausta"
+    "desc": "OLB · 22 tackles"
    },
    {
     "u": "def",
@@ -1136,7 +1138,7 @@
     "name": "Branson Combs",
     "short": "Combs",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 26,
     "ht": "6'3",
     "wt": 228,
@@ -1145,18 +1147,18 @@
     "st": [
      [
       "30",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "MLB · 30 taklausta"
+    "desc": "MLB · 30 tackles"
    },
    {
     "u": "def",
@@ -1164,7 +1166,7 @@
     "name": "Jalen McLeod",
     "short": "McLeod",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 24,
     "ht": "6'1",
     "wt": 236,
@@ -1173,11 +1175,11 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "OLB · 15 taklausta"
+    "inj": "Questionable",
+    "desc": "OLB · 15 tackles"
    },
    {
     "u": "def",
@@ -1194,10 +1196,10 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "SS · 16 taklausta"
+    "desc": "SS · 16 tackles"
    }
   ],
   "st": []
@@ -1250,39 +1252,39 @@
  },
  "kpis": [
   [
-   "357,4",
-   "jaardia / ottelu"
+   "357.4",
+   "passing yards per game"
   ],
   [
-   "113,2",
-   "juoksujaardia / ottelu"
+   "113.2",
+   "rushing yards per game"
   ],
   [
    "25",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "18",
-   "riistoa (13 INT, 5 kaatunutta palloa)"
+   "takeaways (13 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+137",
-   "pisteero kaudella (360 tehty, 223 päästetty)"
+   "point differential (360 scored, 223 allowed)"
   ],
   [
    "6–1",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "93,3 %",
-   "kenttämaaleista onnistunut (28/30)"
+   "93.3%",
+   "field goals made (28 of 30)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

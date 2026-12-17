@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Brian Schottenheimer",
   "season": 2026,
   "record": "5–8",
-  "ppg": "29,6",
-  "papg": "29,8",
+  "ppg": "29.6",
+  "papg": "29.8",
   "color": "#002a5c",
   "color2": "#b0b7bc"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "LAR",
   "title": "Los Angeles Rams (7–6)",
-  "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T21:25Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@NYG",
    "pf": 20,
    "pa": 28,
-   "head": "Dak Prescott syötti 175 jaardia ja 2 TD:tä",
+   "head": "Dak Prescott throws for 175 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Dallas Cowboys 20–28 New York Giants.",
-    "Dak Prescott syötti: 22/34, 175 jaardia, 2 TD, 1 sieppausta. Javonte Williams juoksi: 12 yritystä, 41 jaardia, 1 TD. CeeDee Lamb nappasi: 5 koppia, 44 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Dallas Cowboys fell to the New York Giants 28–20 at MetLife Stadium.",
+    "Cowboys: Dak Prescott 22/34, 175 yds, 2 TD, 1 INT; Javonte Williams 12 car, 41 yds, 1 TD; CeeDee Lamb 5 rec, 44 yds, 1 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "WAS",
    "pf": 37,
    "pa": 20,
-   "head": "Dak Prescott syötti 279 jaardia ja 4 TD:tä",
+   "head": "Dak Prescott throws for 279 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (AT&T Stadium): Dallas Cowboys 37–20 Washington Commanders.",
-    "Dak Prescott syötti: 26/31, 279 jaardia, 4 TD. Javonte Williams juoksi: 12 yritystä, 30 jaardia. CeeDee Lamb nappasi: 8 koppia, 153 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Dallas Cowboys beat the Washington Commanders 37–20 at AT&T Stadium.",
+    "Cowboys: Dak Prescott 26/31, 279 yds, 4 TD; Javonte Williams 12 car, 30 yds; CeeDee Lamb 8 rec, 153 yds, 2 TD.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "BAL",
    "pf": 31,
    "pa": 34,
-   "head": "Dak Prescott syötti 276 jaardia ja 1 TD:n",
+   "head": "Dak Prescott throws for 276 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Maracanã Stadium): Dallas Cowboys 31–34 Baltimore Ravens.",
-    "Dak Prescott syötti: 25/40, 276 jaardia, 1 TD. Javonte Williams juoksi: 19 yritystä, 98 jaardia, 1 TD. CeeDee Lamb nappasi: 7 koppia, 112 jaardia.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The Dallas Cowboys fell to the Baltimore Ravens 34–31 at Maracanã Stadium.",
+    "Cowboys: Dak Prescott 25/40, 276 yds, 1 TD; Javonte Williams 19 car, 98 yds, 1 TD; CeeDee Lamb 7 rec, 112 yds.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@HOU",
    "pf": 34,
    "pa": 30,
-   "head": "Dak Prescott syötti 335 jaardia ja 1 TD:n",
+   "head": "Dak Prescott throws for 335 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Reliant Stadium): Dallas Cowboys 34–30 Houston Texans.",
-    "Dak Prescott syötti: 32/45, 335 jaardia, 1 TD. Javonte Williams juoksi: 19 yritystä, 62 jaardia, 3 TD. CeeDee Lamb nappasi: 17 koppia, 189 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Dallas Cowboys beat the Houston Texans 34–30 at Reliant Stadium.",
+    "Cowboys: Dak Prescott 32/45, 335 yds, 1 TD; Javonte Williams 19 car, 62 yds, 3 TD; CeeDee Lamb 17 rec, 189 yds, 1 TD.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "TB",
    "pf": 16,
    "pa": 24,
-   "head": "Dak Prescott syötti 316 jaardia ja 1 TD:n",
+   "head": "Dak Prescott throws for 316 yards, 1 TD",
    "recap": [
-    "Kotiottelu (AT&T Stadium): Dallas Cowboys 16–24 Tampa Bay Buccaneers.",
-    "Dak Prescott syötti: 24/42, 316 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 12 yritystä, 45 jaardia, 1 TD. George Pickens nappasi: 9 koppia, 130 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–3."
+    "The Dallas Cowboys fell to the Tampa Bay Buccaneers 24–16 at AT&T Stadium.",
+    "Cowboys: Dak Prescott 24/42, 316 yds, 1 TD, 2 INT; Javonte Williams 12 car, 45 yds, 1 TD; George Pickens 9 rec, 130 yds, 1 TD.",
+    "Record after the game: 2–3."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "@GB",
    "pf": 13,
    "pa": 23,
-   "head": "Dak Prescott syötti 258 jaardia ja 1 TD:n",
+   "head": "Dak Prescott throws for 258 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lambeau Field): Dallas Cowboys 13–23 Green Bay Packers.",
-    "Dak Prescott syötti: 34/54, 258 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 11 yritystä, 41 jaardia, 1 TD. George Pickens nappasi: 6 koppia, 73 jaardia.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The Dallas Cowboys fell to the Green Bay Packers 23–13 at Lambeau Field.",
+    "Cowboys: Dak Prescott 34/54, 258 yds, 1 TD, 2 INT; Javonte Williams 11 car, 41 yds, 1 TD; George Pickens 6 rec, 73 yds.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "@PHI",
    "pf": 38,
    "pa": 21,
-   "head": "Dak Prescott syötti 212 jaardia ja 3 TD:tä",
+   "head": "Dak Prescott throws for 212 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Lincoln Financial Field): Dallas Cowboys 38–21 Philadelphia Eagles.",
-    "Dak Prescott syötti: 15/27, 212 jaardia, 3 TD. Javonte Williams juoksi: 25 yritystä, 155 jaardia, 1 TD. CeeDee Lamb nappasi: 5 koppia, 74 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 3–4."
+    "The Dallas Cowboys beat the Philadelphia Eagles 38–21 at Lincoln Financial Field.",
+    "Cowboys: Dak Prescott 15/27, 212 yds, 3 TD; Javonte Williams 25 car, 155 yds, 1 TD; CeeDee Lamb 5 rec, 74 yds, 2 TD.",
+    "Record after the game: 3–4."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "pf": 30,
    "pa": 33,
    "ot": true,
-   "head": "Dak Prescott syötti 195 jaardia ja 1 TD:n",
+   "head": "Dak Prescott throws for 195 yards, 1 TD",
    "recap": [
-    "Kotiottelu (AT&T Stadium): Dallas Cowboys 30–33 Arizona Cardinals jatkoajalla.",
-    "Dak Prescott syötti: 19/29, 195 jaardia, 1 TD. Javonte Williams juoksi: 24 yritystä, 56 jaardia. CeeDee Lamb nappasi: 7 koppia, 58 jaardia.",
-    "Ottelun jälkeen tilanne 3–5."
+    "The Dallas Cowboys fell to the Arizona Cardinals 33–30 in overtime at AT&T Stadium.",
+    "Cowboys: Dak Prescott 19/29, 195 yds, 1 TD; Javonte Williams 24 car, 56 yds; CeeDee Lamb 7 rec, 58 yds.",
+    "Record after the game: 3–5."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "@IND",
    "pf": 27,
    "pa": 23,
-   "head": "Dak Prescott syötti 335 jaardia ja 2 TD:tä",
+   "head": "Dak Prescott throws for 335 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Lucas Oil Stadium): Dallas Cowboys 27–23 Indianapolis Colts.",
-    "Dak Prescott syötti: 21/34, 335 jaardia, 2 TD. Javonte Williams juoksi: 20 yritystä, 101 jaardia, 1 TD. CeeDee Lamb nappasi: 10 koppia, 195 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–5."
+    "The Dallas Cowboys beat the Indianapolis Colts 27–23 at Lucas Oil Stadium.",
+    "Cowboys: Dak Prescott 21/34, 335 yds, 2 TD; Javonte Williams 20 car, 101 yds, 1 TD; CeeDee Lamb 10 rec, 195 yds, 1 TD.",
+    "Record after the game: 4–5."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "SF",
    "pf": 40,
    "pa": 46,
-   "head": "Dak Prescott syötti 343 jaardia ja 5 TD:tä",
+   "head": "Dak Prescott throws for 343 yards, 5 TDs",
    "recap": [
-    "Kotiottelu (AT&T Stadium): Dallas Cowboys 40–46 San Francisco 49ers.",
-    "Dak Prescott syötti: 30/51, 343 jaardia, 5 TD, 1 sieppausta. Javonte Williams juoksi: 16 yritystä, 63 jaardia. George Pickens nappasi: 11 koppia, 145 jaardia, 3 TD.",
-    "Ottelun jälkeen tilanne 4–6."
+    "The Dallas Cowboys fell to the San Francisco 49ers 46–40 at AT&T Stadium.",
+    "Cowboys: Dak Prescott 30/51, 343 yds, 5 TD, 1 INT; Javonte Williams 16 car, 63 yds; George Pickens 11 rec, 145 yds, 3 TD.",
+    "Record after the game: 4–6."
    ]
   },
   {
@@ -151,11 +152,11 @@
    "opp": "TEN",
    "pf": 51,
    "pa": 30,
-   "head": "Dak Prescott syötti 325 jaardia ja 4 TD:tä",
+   "head": "Dak Prescott throws for 325 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (AT&T Stadium): Dallas Cowboys 51–30 Tennessee Titans.",
-    "Dak Prescott syötti: 28/33, 325 jaardia, 4 TD. Javonte Williams juoksi: 18 yritystä, 67 jaardia, 1 TD. CeeDee Lamb nappasi: 11 koppia, 132 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–6."
+    "The Dallas Cowboys beat the Tennessee Titans 51–30 at AT&T Stadium.",
+    "Cowboys: Dak Prescott 28/33, 325 yds, 4 TD; Javonte Williams 18 car, 67 yds, 1 TD; CeeDee Lamb 11 rec, 132 yds, 1 TD.",
+    "Record after the game: 5–6."
    ]
   },
   {
@@ -163,11 +164,11 @@
    "opp": "PHI",
    "pf": 38,
    "pa": 39,
-   "head": "Dak Prescott syötti 291 jaardia ja 2 TD:tä",
+   "head": "Dak Prescott throws for 291 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (AT&T Stadium): Dallas Cowboys 38–39 Philadelphia Eagles.",
-    "Dak Prescott syötti: 19/28, 291 jaardia, 2 TD, 1 sieppausta. Javonte Williams juoksi: 29 yritystä, 101 jaardia, 2 TD. CeeDee Lamb nappasi: 7 koppia, 134 jaardia.",
-    "Ottelun jälkeen tilanne 5–7."
+    "The Dallas Cowboys fell to the Philadelphia Eagles 39–38 at AT&T Stadium.",
+    "Cowboys: Dak Prescott 19/28, 291 yds, 2 TD, 1 INT; Javonte Williams 29 car, 101 yds, 2 TD; CeeDee Lamb 7 rec, 134 yds.",
+    "Record after the game: 5–7."
    ]
   },
   {
@@ -175,11 +176,11 @@
    "opp": "@SEA",
    "pf": 10,
    "pa": 36,
-   "head": "Dak Prescott syötti 193 jaardia ja 1 TD:n",
+   "head": "Dak Prescott throws for 193 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lumen Field): Dallas Cowboys 10–36 Seattle Seahawks.",
-    "Dak Prescott syötti: 16/24, 193 jaardia, 1 TD, 2 sieppausta. Javonte Williams juoksi: 14 yritystä, 32 jaardia. CeeDee Lamb nappasi: 5 koppia, 99 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–8."
+    "The Dallas Cowboys fell to the Seattle Seahawks 36–10 at Lumen Field.",
+    "Cowboys: Dak Prescott 16/24, 193 yds, 1 TD, 2 INT; Javonte Williams 14 car, 32 yds; CeeDee Lamb 5 rec, 99 yds, 1 TD.",
+    "Record after the game: 5–8."
    ]
   },
   {
@@ -189,36 +190,38 @@
   {
    "wk": 15,
    "opp": "@LAR",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T21:25Z",
    "upcoming": true,
-   "head": "Vieraissa Los Angeles Rams (7–6)",
-   "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+   "head": "at Los Angeles Rams (7–6)",
+   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
    "preview": [
-    "Dallas Cowboys (5–8) kohtaa vieraissa Los Angeles Rams -joukkueen (7–6), SoFi Stadium.",
-    "Dallas Cowboys: 3. sijalla, NFC East. Los Angeles Rams: 3. sijalla, NFC West.",
-    "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS."
+    "The Dallas Cowboys (5–8) visit the Los Angeles Rams (7–6) at SoFi Stadium.",
+    "Dallas Cowboys: 3rd in NFC East. Los Angeles Rams: 3rd in NFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "JAX",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-28T01:20Z",
    "future": true,
-   "when": "Su 27.12. · 20.20 ET = ma 03.20 Suomen aikaa · NBC"
+   "when": "Sun, Dec 27 · 8:20 PM ET · NBC"
   },
   {
    "wk": 17,
    "opp": "NYG",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "@WAS",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Dak Prescott",
    "short": "Prescott",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 33,
    "ht": "6'2",
    "wt": 230,
@@ -236,20 +239,20 @@
    "col": "Mississippi State",
    "st": [
     [
-     "3 533",
-     "Syöttöjaardit"
+     "3,533",
+     "Passing yards"
     ],
     [
      "28",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "9",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "158",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Javonte Williams",
    "short": "Williams",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 26,
    "ht": "5'10",
    "wt": 222,
@@ -271,19 +274,19 @@
    "st": [
     [
      "892",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "12",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "34",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "191",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,18 +308,18 @@
    "st": [
     [
      "136",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Brevyn Spann-Ford"
@@ -327,7 +330,7 @@
    "name": "Tyler Guyton",
    "short": "Guyton",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 25,
    "ht": "6'7",
    "wt": 325,
@@ -344,7 +347,7 @@
    "name": "Tyler Smith",
    "short": "Smith",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 25,
    "ht": "6'5",
    "wt": 328,
@@ -361,7 +364,7 @@
    "name": "Cooper Beebe",
    "short": "Beebe",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 25,
    "ht": "6'3",
    "wt": 320,
@@ -378,7 +381,7 @@
    "name": "Tyler Booker",
    "short": "Booker",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 22,
    "ht": "6'5",
    "wt": 330,
@@ -395,7 +398,7 @@
    "name": "Terence Steele",
    "short": "Steele",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 29,
    "ht": "6'6",
    "wt": 320,
@@ -412,7 +415,7 @@
    "name": "CeeDee Lamb",
    "short": "Lamb",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 27,
    "ht": "6'2",
    "wt": 198,
@@ -420,16 +423,16 @@
    "col": "Oklahoma",
    "st": [
     [
-     "1 341",
-     "Vastaanottojaardit"
+     "1,341",
+     "Receiving yards"
     ],
     [
      "100",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "10",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -442,7 +445,7 @@
    "name": "George Pickens",
    "short": "Pickens",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 25,
    "ht": "6'3",
    "wt": 200,
@@ -451,15 +454,15 @@
    "st": [
     [
      "870",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "65",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "6",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -472,7 +475,7 @@
    "name": "Ryan Flournoy",
    "short": "Flournoy",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 27,
    "ht": "6'1",
    "wt": 205,
@@ -481,15 +484,15 @@
    "st": [
     [
      "510",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "43",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -502,7 +505,7 @@
    "name": "Quinnen Williams",
    "short": "Williams",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 28,
    "ht": "6'3",
    "wt": 303,
@@ -511,11 +514,11 @@
    "st": [
     [
      "64",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "9,0",
-     "Säkit"
+     "9.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -537,11 +540,11 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -554,7 +557,7 @@
    "name": "Kenny Clark",
    "short": "Clark",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 31,
    "ht": "6'3",
    "wt": 314,
@@ -563,11 +566,11 @@
    "st": [
     [
      "26",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -580,7 +583,7 @@
    "name": "Rashan Gary",
    "short": "Gary",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'5",
    "wt": 277,
@@ -589,11 +592,11 @@
    "st": [
     [
      "36",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
    "x": 20,
@@ -606,7 +609,7 @@
    "name": "Shemar James",
    "short": "James",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 22,
    "ht": "6'1",
    "wt": 235,
@@ -615,15 +618,15 @@
    "st": [
     [
      "55",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -636,7 +639,7 @@
    "name": "Dee Winters",
    "short": "Winters",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 26,
    "ht": "5'11",
    "wt": 227,
@@ -645,11 +648,11 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 60,
@@ -662,7 +665,7 @@
    "name": "Donovan Ezeiruaku",
    "short": "Ezeiruaku",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 23,
    "ht": "6'2",
    "wt": 255,
@@ -671,11 +674,11 @@
    "st": [
     [
      "40",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -688,7 +691,7 @@
    "name": "Joey Porter Jr.",
    "short": "Porter Jr.",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'2",
    "wt": 194,
@@ -697,7 +700,7 @@
    "st": [
     [
      "16",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -719,7 +722,7 @@
    "st": [
     [
      "26",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 64,
@@ -741,7 +744,7 @@
    "st": [
     [
      "41",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 36,
@@ -754,7 +757,7 @@
    "name": "Cobie Durant",
    "short": "Durant",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 28,
    "ht": "5'11",
    "wt": 181,
@@ -763,11 +766,11 @@
    "st": [
     [
      "28",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -797,7 +800,7 @@
    "name": "Bryan Anger",
    "short": "Anger",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 38,
    "ht": "6'3",
    "wt": 214,
@@ -814,7 +817,7 @@
    "name": "Brandon Aubrey",
    "short": "Aubrey",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 31,
    "ht": "6'3",
    "wt": 218,
@@ -831,7 +834,7 @@
    "name": "KaVontae Turpin",
    "short": "Turpin",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 30,
    "ht": "5'7",
    "wt": 158,
@@ -840,18 +843,18 @@
    "st": [
     [
      "80",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "70",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "6",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Jonathan Mingo"
@@ -865,7 +868,7 @@
     "name": "Sam Howell",
     "short": "Howell",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 26,
     "ht": "6'1",
     "wt": 225,
@@ -874,10 +877,10 @@
     "st": [
      [
       "20",
-      "Syöttöjaardit"
+      "Passing yards"
      ]
     ],
-    "desc": "QB · 20 syöttöjaardia"
+    "desc": "QB · 20 pass yds"
    },
    {
     "u": "off",
@@ -885,7 +888,7 @@
     "name": "Tyler Goodson",
     "short": "Goodson",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 26,
     "ht": "5'9",
     "wt": 197,
@@ -894,19 +897,19 @@
     "st": [
      [
       "163",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "23",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "RB · 163 juoksujaardia"
+    "inj": "Injured reserve (IR)",
+    "desc": "RB · 163 rush yds"
    },
    {
     "u": "off",
@@ -923,18 +926,18 @@
     "st": [
      [
       "201",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "21",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 201 vastaanottojaardia"
+    "desc": "TE · 201 rec yds"
    },
    {
     "u": "off",
@@ -942,7 +945,7 @@
     "name": "Drew Shelton",
     "short": "Shelton",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 22,
     "ht": "6'5",
     "wt": 313,
@@ -957,7 +960,7 @@
     "name": "Elijah Klein",
     "short": "Klein",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 26,
     "ht": "6'4",
     "wt": 319,
@@ -972,7 +975,7 @@
     "name": "Nick Leverett",
     "short": "Leverett",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 29,
     "ht": "6'3",
     "wt": 310,
@@ -987,7 +990,7 @@
     "name": "Broderick Jones",
     "short": "Jones",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 25,
     "ht": "6'5",
     "wt": 311,
@@ -1002,7 +1005,7 @@
     "name": "Jonathan Mingo",
     "short": "Mingo",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "6'2",
     "wt": 225,
@@ -1011,15 +1014,15 @@
     "st": [
      [
       "53",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "WR · 53 vastaanottojaardia"
+    "inj": "Questionable",
+    "desc": "WR · 53 rec yds"
    }
   ],
   "def": [
@@ -1029,7 +1032,7 @@
     "name": "LT Overton",
     "short": "Overton",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 22,
     "ht": "6'5",
     "wt": 274,
@@ -1038,15 +1041,15 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 16 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1062,11 +1065,11 @@
     "col": "Florida",
     "st": [
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "NT · 1,5 säkkiä"
+    "desc": "NT · 1.5 sacks"
    },
    {
     "u": "def",
@@ -1074,7 +1077,7 @@
     "name": "Elijah Garcia",
     "short": "Garcia",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 28,
     "ht": "6'5",
     "wt": 302,
@@ -1083,14 +1086,14 @@
     "st": [
      [
       "23",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "3,5",
-      "Säkit"
+      "3.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 23 taklausta"
+    "desc": "DE · 23 tackles"
    },
    {
     "u": "def",
@@ -1098,7 +1101,7 @@
     "name": "Malachi Lawrence",
     "short": "Lawrence",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'4",
     "wt": 253,
@@ -1107,14 +1110,14 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 16 taklausta"
+    "desc": "OLB · 16 tackles"
    },
    {
     "u": "def",
@@ -1122,7 +1125,7 @@
     "name": "DeMarvion Overshown",
     "short": "Overshown",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 26,
     "ht": "6'3",
     "wt": 230,
@@ -1131,18 +1134,18 @@
     "st": [
      [
       "41",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "ILB · 41 taklausta"
+    "desc": "ILB · 41 tackles"
    },
    {
     "u": "def",
@@ -1150,7 +1153,7 @@
     "name": "Justin Barron",
     "short": "Barron",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'4",
     "wt": 235,
@@ -1159,10 +1162,10 @@
     "st": [
      [
       "18",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 18 taklausta"
+    "desc": "ILB · 18 tackles"
    },
    {
     "u": "def",
@@ -1170,7 +1173,7 @@
     "name": "James Houston",
     "short": "Houston",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 28,
     "ht": "6'1",
     "wt": 248,
@@ -1179,14 +1182,14 @@
     "st": [
      [
       "20",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "3,5",
-      "Säkit"
+      "3.5",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 20 taklausta"
+    "desc": "OLB · 20 tackles"
    },
    {
     "u": "def",
@@ -1194,7 +1197,7 @@
     "name": "Shavon Revel Jr.",
     "short": "Revel Jr.",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "6'1",
     "wt": 198,
@@ -1203,10 +1206,10 @@
     "st": [
      [
       "24",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 24 taklausta"
+    "desc": "CB · 24 tackles"
    }
   ],
   "st": []
@@ -1259,43 +1262,43 @@
  },
  "kpis": [
   [
-   "381,8",
-   "jaardia / ottelu"
+   "381.8",
+   "passing yards per game"
   ],
   [
-   "108,5",
-   "juoksujaardia / ottelu"
+   "108.5",
+   "rushing yards per game"
   ],
   [
    "33",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "10",
-   "riistoa (5 INT, 5 kaatunutta palloa)"
+   "takeaways (5 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-2",
-   "pisteero kaudella (385 tehty, 387 päästetty)"
+   "point differential (385 scored, 387 allowed)"
   ],
   [
    "2–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "78,6 %",
-   "kenttämaaleista onnistunut (22/28)"
+   "78.6%",
+   "field goals made (22 of 28)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Sean Payton",
   "season": 2026,
   "record": "10–3",
-  "ppg": "23,5",
-  "papg": "20,7",
+  "ppg": "23.5",
+  "papg": "20.7",
   "color": "#0a2343",
   "color2": "#fc4c02"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "LV",
   "title": "Las Vegas Raiders (5–8)",
-  "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T21:25Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@KC",
    "pf": 10,
    "pa": 31,
-   "head": "Bo Nix syötti 131 jaardia ja 1 TD:n",
+   "head": "Bo Nix throws for 131 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Arrowhead Stadium): Denver Broncos 10–31 Kansas City Chiefs.",
-    "Bo Nix syötti: 17/28, 131 jaardia, 1 TD, 1 sieppausta. J.K. Dobbins juoksi: 8 yritystä, 36 jaardia. Evan Engram nappasi: 4 koppia, 43 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Denver Broncos fell to the Kansas City Chiefs 31–10 at Arrowhead Stadium.",
+    "Broncos: Bo Nix 17/28, 131 yds, 1 TD, 1 INT; J.K. Dobbins 8 car, 36 yds; Evan Engram 4 rec, 43 yds, 1 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "JAX",
    "pf": 20,
    "pa": 13,
-   "head": "Bo Nix syötti 288 jaardia ja 1 TD:n",
+   "head": "Bo Nix throws for 288 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Empower Field at Mile High): Denver Broncos 20–13 Jacksonville Jaguars.",
-    "Bo Nix syötti: 22/31, 288 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 10 yritystä, 39 jaardia, 1 TD. Jaylen Waddle nappasi: 8 koppia, 138 jaardia.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Denver Broncos beat the Jacksonville Jaguars 20–13 at Empower Field at Mile High.",
+    "Broncos: Bo Nix 22/31, 288 yds, 1 TD, 1 INT; Jonah Coleman 10 car, 39 yds, 1 TD; Jaylen Waddle 8 rec, 138 yds.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "LAR",
    "pf": 30,
    "pa": 26,
-   "head": "Bo Nix syötti 186 jaardia ja 2 TD:tä",
+   "head": "Bo Nix throws for 186 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Empower Field at Mile High): Denver Broncos 30–26 Los Angeles Rams.",
-    "Bo Nix syötti: 17/34, 186 jaardia, 2 TD, 1 sieppausta. J.K. Dobbins juoksi: 17 yritystä, 49 jaardia. Courtland Sutton nappasi: 3 koppia, 46 jaardia.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Denver Broncos beat the Los Angeles Rams 30–26 at Empower Field at Mile High.",
+    "Broncos: Bo Nix 17/34, 186 yds, 2 TD, 1 INT; J.K. Dobbins 17 car, 49 yds; Courtland Sutton 3 rec, 46 yds.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@SF",
    "pf": 14,
    "pa": 24,
-   "head": "Bo Nix syötti 214 jaardia ja 1 TD:n",
+   "head": "Bo Nix throws for 214 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Levi's Stadium): Denver Broncos 14–24 San Francisco 49ers.",
-    "Bo Nix syötti: 25/42, 214 jaardia, 1 TD. J.K. Dobbins juoksi: 11 yritystä, 40 jaardia. RJ Harvey nappasi: 10 koppia, 68 jaardia.",
-    "Ottelun jälkeen tilanne 2–2."
+    "The Denver Broncos fell to the San Francisco 49ers 24–14 at Levi's Stadium.",
+    "Broncos: Bo Nix 25/42, 214 yds, 1 TD; J.K. Dobbins 11 car, 40 yds; RJ Harvey 10 rec, 68 yds.",
+    "Record after the game: 2–2."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@LAC",
    "pf": 23,
    "pa": 17,
-   "head": "Bo Nix syötti 123 jaardia ja 1 TD:n",
+   "head": "Bo Nix throws for 123 yards, 1 TD",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Denver Broncos 23–17 Los Angeles Chargers.",
-    "Bo Nix syötti: 16/27, 123 jaardia, 1 TD. J.K. Dobbins juoksi: 18 yritystä, 68 jaardia, 1 TD. Evan Engram nappasi: 4 koppia, 55 jaardia.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Denver Broncos beat the Los Angeles Chargers 23–17 at SoFi Stadium.",
+    "Broncos: Bo Nix 16/27, 123 yds, 1 TD; J.K. Dobbins 18 car, 68 yds, 1 TD; Evan Engram 4 rec, 55 yds.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "pf": 17,
    "pa": 14,
    "ot": true,
-   "head": "Bo Nix syötti 107 jaardia",
+   "head": "Bo Nix throws for 107 yards",
    "recap": [
-    "Kotiottelu (Empower Field at Mile High): Denver Broncos 17–14 Seattle Seahawks jatkoajalla.",
-    "Bo Nix syötti: 17/27, 107 jaardia. J.K. Dobbins juoksi: 17 yritystä, 41 jaardia, 1 TD. RJ Harvey nappasi: 3 koppia, 31 jaardia.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Denver Broncos beat the Seattle Seahawks 17–14 in overtime at Empower Field at Mile High.",
+    "Broncos: Bo Nix 17/27, 107 yds; J.K. Dobbins 17 car, 41 yds, 1 TD; RJ Harvey 3 rec, 31 yds.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "@ARI",
    "pf": 30,
    "pa": 16,
-   "head": "Bo Nix syötti 222 jaardia ja 1 TD:n",
+   "head": "Bo Nix throws for 222 yards, 1 TD",
    "recap": [
-    "Vierasottelu (State Farm Stadium): Denver Broncos 30–16 Arizona Cardinals.",
-    "Bo Nix syötti: 15/29, 222 jaardia, 1 TD. Bo Nix juoksi: 7 yritystä, 73 jaardia, 1 TD. RJ Harvey nappasi: 2 koppia, 54 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–2."
+    "The Denver Broncos beat the Arizona Cardinals 30–16 at State Farm Stadium.",
+    "Broncos: Bo Nix 15/29, 222 yds, 1 TD; Bo Nix 7 car, 73 yds, 1 TD; RJ Harvey 2 rec, 54 yds, 1 TD.",
+    "Record after the game: 5–2."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "KC",
    "pf": 28,
    "pa": 24,
-   "head": "Bo Nix syötti 222 jaardia ja 2 TD:tä",
+   "head": "Bo Nix throws for 222 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Empower Field at Mile High): Denver Broncos 28–24 Kansas City Chiefs.",
-    "Bo Nix syötti: 20/32, 222 jaardia, 2 TD. Jonah Coleman juoksi: 11 yritystä, 41 jaardia, 1 TD. Jonah Coleman nappasi: 4 koppia, 63 jaardia.",
-    "Ottelun jälkeen tilanne 6–2."
+    "The Denver Broncos beat the Kansas City Chiefs 28–24 at Empower Field at Mile High.",
+    "Broncos: Bo Nix 20/32, 222 yds, 2 TD; Jonah Coleman 11 car, 41 yds, 1 TD; Jonah Coleman 4 rec, 63 yds.",
+    "Record after the game: 6–2."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "@CAR",
    "pf": 26,
    "pa": 21,
-   "head": "Bo Nix syötti 237 jaardia ja 2 TD:tä",
+   "head": "Bo Nix throws for 237 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Bank of America Stadium): Denver Broncos 26–21 Carolina Panthers.",
-    "Bo Nix syötti: 25/37, 237 jaardia, 2 TD, 1 sieppausta. Jonah Coleman juoksi: 17 yritystä, 57 jaardia, 1 TD. Pat Bryant nappasi: 4 koppia, 56 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 7–2."
+    "The Denver Broncos beat the Carolina Panthers 26–21 at Bank of America Stadium.",
+    "Broncos: Bo Nix 25/37, 237 yds, 2 TD, 1 INT; Jonah Coleman 17 car, 57 yds, 1 TD; Pat Bryant 4 rec, 56 yds, 1 TD.",
+    "Record after the game: 7–2."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "LV",
    "pf": 38,
    "pa": 24,
-   "head": "Bo Nix syötti 225 jaardia ja 1 TD:n",
+   "head": "Bo Nix throws for 225 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Empower Field at Mile High): Denver Broncos 38–24 Las Vegas Raiders.",
-    "Bo Nix syötti: 19/35, 225 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 24 yritystä, 111 jaardia, 3 TD. Evan Engram nappasi: 6 koppia, 74 jaardia.",
-    "Ottelun jälkeen tilanne 8–2."
+    "The Denver Broncos beat the Las Vegas Raiders 38–24 at Empower Field at Mile High.",
+    "Broncos: Bo Nix 19/35, 225 yds, 1 TD, 1 INT; Jonah Coleman 24 car, 111 yds, 3 TD; Evan Engram 6 rec, 74 yds.",
+    "Record after the game: 8–2."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "@PIT",
    "pf": 5,
    "pa": 27,
-   "head": "Bo Nix syötti 169 jaardia",
+   "head": "Bo Nix throws for 169 yards",
    "recap": [
-    "Vierasottelu (Acrisure Stadium): Denver Broncos 5–27 Pittsburgh Steelers.",
-    "Bo Nix syötti: 22/40, 169 jaardia, 2 sieppausta. Cody Schrader juoksi: 7 yritystä, 27 jaardia. Jaylen Waddle nappasi: 5 koppia, 53 jaardia.",
-    "Ottelun jälkeen tilanne 8–3."
+    "The Denver Broncos fell to the Pittsburgh Steelers 27–5 at Acrisure Stadium.",
+    "Broncos: Bo Nix 22/40, 169 yds, 2 INT; Cody Schrader 7 car, 27 yds; Jaylen Waddle 5 rec, 53 yds.",
+    "Record after the game: 8–3."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "MIA",
    "pf": 41,
    "pa": 10,
-   "head": "Bo Nix syötti 258 jaardia ja 3 TD:tä",
+   "head": "Bo Nix throws for 258 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Empower Field at Mile High): Denver Broncos 41–10 Miami Dolphins.",
-    "Bo Nix syötti: 23/27, 258 jaardia, 3 TD. Jonah Coleman juoksi: 18 yritystä, 90 jaardia, 1 TD. Pat Bryant nappasi: 8 koppia, 115 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 9–3."
+    "The Denver Broncos beat the Miami Dolphins 41–10 at Empower Field at Mile High.",
+    "Broncos: Bo Nix 23/27, 258 yds, 3 TD; Jonah Coleman 18 car, 90 yds, 1 TD; Pat Bryant 8 rec, 115 yds, 2 TD.",
+    "Record after the game: 9–3."
    ]
   },
   {
@@ -179,46 +180,47 @@
    "opp": "@NYJ",
    "pf": 24,
    "pa": 22,
-   "head": "Bo Nix syötti 314 jaardia ja 1 TD:n",
+   "head": "Bo Nix throws for 314 yards, 1 TD",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Denver Broncos 24–22 New York Jets.",
-    "Bo Nix syötti: 24/37, 314 jaardia, 1 TD, 1 sieppausta. Jonah Coleman juoksi: 14 yritystä, 39 jaardia, 1 TD. Pat Bryant nappasi: 4 koppia, 79 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 10–3."
+    "The Denver Broncos beat the New York Jets 24–22 at MetLife Stadium.",
+    "Broncos: Bo Nix 24/37, 314 yds, 1 TD, 1 INT; Jonah Coleman 14 car, 39 yds, 1 TD; Pat Bryant 4 rec, 79 yds, 1 TD.",
+    "Record after the game: 10–3."
    ]
   },
   {
    "wk": 15,
    "opp": "@LV",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T21:25Z",
    "upcoming": true,
-   "head": "Vieraissa Las Vegas Raiders (5–8)",
-   "when": "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS",
+   "head": "at Las Vegas Raiders (5–8)",
+   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
    "preview": [
-    "Denver Broncos (10–3) kohtaa vieraissa Las Vegas Raiders -joukkueen (5–8), Allegiant Stadium.",
-    "Denver Broncos: 1. sijalla, AFC West. Las Vegas Raiders: 3. sijalla, AFC West.",
-    "Su 20.12. · 16.25 ET = 23.25 Suomen aikaa · CBS."
+    "The Denver Broncos (10–3) visit the Las Vegas Raiders (5–8) at Allegiant Stadium.",
+    "Denver Broncos: 1st in AFC West. Las Vegas Raiders: 3rd in AFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "BUF",
-   "label": "PE 25.12.",
+   "label": "FRI 12/25",
+   "kick": "2026-12-25T21:30Z",
    "future": true,
-   "when": "Pe 25.12. · 16.30 ET = 23.30 Suomen aikaa · Netflix"
+   "when": "Fri, Dec 25 · 4:30 PM ET · Netflix"
   },
   {
    "wk": 17,
    "opp": "@NE",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
    "future": true,
-   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 3 · Time TBD"
   },
   {
    "wk": 18,
    "opp": "LAC",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +230,7 @@
    "name": "Bo Nix",
    "short": "Nix",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 26,
    "ht": "6'2",
    "wt": 217,
@@ -236,20 +238,20 @@
    "col": "Oregon",
    "st": [
     [
-     "2 696",
-     "Syöttöjaardit"
+     "2,696",
+     "Passing yards"
     ],
     [
      "16",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "8",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "135",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +264,7 @@
    "name": "Jonah Coleman",
    "short": "Coleman",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 23,
    "ht": "5'8",
    "wt": 220,
@@ -271,19 +273,19 @@
    "st": [
     [
      "457",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "8",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "27",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "195",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +307,15 @@
    "st": [
     [
      "270",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "24",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +328,7 @@
    "name": "Garett Bolles",
    "short": "Bolles",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 34,
    "ht": "6'5",
    "wt": 300,
@@ -343,7 +345,7 @@
    "name": "Ben Powers",
    "short": "Powers",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 30,
    "ht": "6'4",
    "wt": 310,
@@ -360,7 +362,7 @@
    "name": "Luke Wattenberg",
    "short": "Wattenberg",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 29,
    "ht": "6'5",
    "wt": 300,
@@ -377,7 +379,7 @@
    "name": "Quinn Meinerz",
    "short": "Meinerz",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 28,
    "ht": "6'3",
    "wt": 320,
@@ -394,7 +396,7 @@
    "name": "Mike McGlinchey",
    "short": "McGlinchey",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 31,
    "ht": "6'8",
    "wt": 315,
@@ -411,7 +413,7 @@
    "name": "Pat Bryant",
    "short": "Bryant",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 24,
    "ht": "6'2",
    "wt": 204,
@@ -420,15 +422,15 @@
    "st": [
     [
      "457",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "32",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +443,7 @@
    "name": "Jaylen Waddle",
    "short": "Waddle",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 28,
    "ht": "5'10",
    "wt": 185,
@@ -450,15 +452,15 @@
    "st": [
     [
      "552",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "47",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -471,7 +473,7 @@
    "name": "Courtland Sutton",
    "short": "Sutton",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 31,
    "ht": "6'4",
    "wt": 216,
@@ -480,15 +482,15 @@
    "st": [
     [
      "285",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "28",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -501,7 +503,7 @@
    "name": "Zach Allen",
    "short": "Allen",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'5",
    "wt": 285,
@@ -510,11 +512,11 @@
    "st": [
     [
      "43",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "6,5",
-     "Säkit"
+     "6.5",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -536,11 +538,11 @@
    "st": [
     [
      "29",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -553,7 +555,7 @@
    "name": "Tyler Onyedim",
    "short": "Onyedim",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 23,
    "ht": "6'3",
    "wt": 292,
@@ -570,7 +572,7 @@
    "name": "Jonathon Cooper",
    "short": "Cooper",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'4",
    "wt": 257,
@@ -579,14 +581,14 @@
    "st": [
     [
      "23",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Dondrea Tillman"
@@ -597,7 +599,7 @@
    "name": "Alex Singleton",
    "short": "Singleton",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 33,
    "ht": "6'2",
    "wt": 240,
@@ -606,11 +608,11 @@
    "st": [
     [
      "150",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 40,
@@ -623,7 +625,7 @@
    "name": "Justin Strnad",
    "short": "Strnad",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 30,
    "ht": "6'3",
    "wt": 235,
@@ -632,11 +634,11 @@
    "st": [
     [
      "61",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 60,
@@ -649,7 +651,7 @@
    "name": "Nik Bonitto",
    "short": "Bonitto",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 27,
    "ht": "6'3",
    "wt": 240,
@@ -658,11 +660,11 @@
    "st": [
     [
      "28",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "7,0",
-     "Säkit"
+     "7.0",
+     "Sacks"
     ]
    ],
    "x": 80,
@@ -675,7 +677,7 @@
    "name": "Pat Surtain II",
    "short": "Surtain II",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'2",
    "wt": 202,
@@ -684,7 +686,7 @@
    "st": [
     [
      "40",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -706,15 +708,15 @@
    "st": [
     [
      "43",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -736,11 +738,11 @@
    "st": [
     [
      "74",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -753,7 +755,7 @@
    "name": "Riley Moss",
    "short": "Moss",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'0",
    "wt": 193,
@@ -762,11 +764,11 @@
    "st": [
     [
      "41",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -796,7 +798,7 @@
    "name": "Jeremy Crawshaw",
    "short": "Crawshaw",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 25,
    "ht": "6'3",
    "wt": 205,
@@ -813,7 +815,7 @@
    "name": "Wil Lutz",
    "short": "Lutz",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 32,
    "ht": "5'11",
    "wt": 184,
@@ -830,7 +832,7 @@
    "name": "Marvin Mims Jr.",
    "short": "Mims Jr.",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "5'11",
    "wt": 182,
@@ -839,15 +841,15 @@
    "st": [
     [
      "169",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "26",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "14",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -863,7 +865,7 @@
     "name": "Jarrett Stidham",
     "short": "Stidham",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 30,
     "ht": "6'3",
     "wt": 215,
@@ -872,14 +874,14 @@
     "st": [
      [
       "14",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "-2",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 14 syöttöjaardia"
+    "desc": "QB · 14 pass yds"
    },
    {
     "u": "off",
@@ -887,7 +889,7 @@
     "name": "RJ Harvey",
     "short": "Harvey",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 25,
     "ht": "5'8",
     "wt": 205,
@@ -896,22 +898,22 @@
     "st": [
      [
       "119",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "37",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "332",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 119 juoksujaardia"
+    "desc": "RB · 119 rush yds"
    },
    {
     "u": "off",
@@ -928,18 +930,18 @@
     "st": [
      [
       "102",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "12",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 102 vastaanottojaardia"
+    "desc": "TE · 102 rec yds"
    },
    {
     "u": "off",
@@ -947,7 +949,7 @@
     "name": "Matt Peart",
     "short": "Peart",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 29,
     "ht": "6'7",
     "wt": 318,
@@ -962,7 +964,7 @@
     "name": "Alex Forsyth",
     "short": "Forsyth",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 27,
     "ht": "6'4",
     "wt": 312,
@@ -977,7 +979,7 @@
     "name": "Alex Palczewski",
     "short": "Palczewski",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 27,
     "ht": "6'6",
     "wt": 314,
@@ -992,7 +994,7 @@
     "name": "Troy Franklin",
     "short": "Franklin",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 23,
     "ht": "6'3",
     "wt": 180,
@@ -1001,14 +1003,14 @@
     "st": [
      [
       "152",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "12",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 152 vastaanottojaardia"
+    "desc": "WR · 152 rec yds"
    }
   ],
   "def": [
@@ -1018,7 +1020,7 @@
     "name": "Sai'vion Jones",
     "short": "Jones",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'5",
     "wt": 289,
@@ -1026,12 +1028,12 @@
     "col": "LSU",
     "st": [
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "DE · 1,0 säkkiä"
+    "inj": "Injured reserve (IR)",
+    "desc": "DE · 1.0 sacks"
    },
    {
     "u": "def",
@@ -1048,10 +1050,10 @@
     "st": [
      [
       "10",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "NT · 10 taklausta"
+    "desc": "NT · 10 tackles"
    },
    {
     "u": "def",
@@ -1059,7 +1061,7 @@
     "name": "Malcolm Roach",
     "short": "Roach",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 28,
     "ht": "6'3",
     "wt": 290,
@@ -1068,14 +1070,14 @@
     "st": [
      [
       "33",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "5,0",
-      "Säkit"
+      "5.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 33 taklausta"
+    "desc": "DE · 33 tackles"
    },
    {
     "u": "def",
@@ -1083,7 +1085,7 @@
     "name": "Dondrea Tillman",
     "short": "Tillman",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 28,
     "ht": "6'4",
     "wt": 247,
@@ -1092,10 +1094,10 @@
     "st": [
      [
       "30",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 30 taklausta"
+    "desc": "OLB · 30 tackles"
    },
    {
     "u": "def",
@@ -1103,7 +1105,7 @@
     "name": "Jordan Turner",
     "short": "Turner",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'1",
     "wt": 231,
@@ -1112,10 +1114,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 13 taklausta"
+    "desc": "ILB · 13 tackles"
    },
    {
     "u": "def",
@@ -1123,14 +1125,14 @@
     "name": "Levelle Bailey",
     "short": "Bailey",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 26,
     "ht": "6'2",
     "wt": 225,
     "exp": 2,
     "col": "Fresno State",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "ILB"
    },
    {
@@ -1139,7 +1141,7 @@
     "name": "Que Robinson",
     "short": "Robinson",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 25,
     "ht": "6'4",
     "wt": 243,
@@ -1148,14 +1150,14 @@
     "st": [
      [
       "36",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "3,0",
-      "Säkit"
+      "3.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 36 taklausta"
+    "desc": "OLB · 36 tackles"
    },
    {
     "u": "def",
@@ -1163,7 +1165,7 @@
     "name": "Jahdae Barron",
     "short": "Barron",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "5'11",
     "wt": 200,
@@ -1172,10 +1174,10 @@
     "st": [
      [
       "37",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 37 taklausta"
+    "desc": "CB · 37 tackles"
    }
   ],
   "st": []
@@ -1228,43 +1230,43 @@
  },
  "kpis": [
   [
-   "302,5",
-   "jaardia / ottelu"
+   "302.5",
+   "passing yards per game"
   ],
   [
-   "94,0",
-   "juoksujaardia / ottelu"
+   "94.0",
+   "rushing yards per game"
   ],
   [
    "37",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "14",
-   "riistoa (9 INT, 5 kaatunutta palloa)"
+   "takeaways (9 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+37",
-   "pisteero kaudella (306 tehty, 269 päästetty)"
+   "point differential (306 scored, 269 allowed)"
   ],
   [
    "6–0",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "4–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "voittoa putkeen"
+   "straight wins"
   ],
   [
-   "85,2 %",
-   "kenttämaaleista onnistunut (23/27)"
+   "85.2%",
+   "field goals made (23 of 27)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

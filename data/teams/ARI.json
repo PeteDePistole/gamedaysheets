@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Mike LaFleur",
   "season": 2026,
   "record": "4–9",
-  "ppg": "19,0",
-  "papg": "29,8",
+  "ppg": "19.0",
+  "papg": "29.8",
   "color": "#a40227",
   "color2": "#ffffff"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "NYJ",
   "title": "New York Jets (4–9)",
-  "when": "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T21:05Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@LAC",
    "pf": 26,
    "pa": 14,
-   "head": "Jacoby Brissett syötti 277 jaardia ja 1 TD:n",
+   "head": "Jacoby Brissett throws for 277 yards, 1 TD",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Arizona Cardinals 26–14 Los Angeles Chargers.",
-    "Jacoby Brissett syötti: 27/37, 277 jaardia, 1 TD. Tyler Allgeier juoksi: 17 yritystä, 61 jaardia. Trey McBride nappasi: 9 koppia, 95 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Arizona Cardinals beat the Los Angeles Chargers 26–14 at SoFi Stadium.",
+    "Cardinals: Jacoby Brissett 27/37, 277 yds, 1 TD; Tyler Allgeier 17 car, 61 yds; Trey McBride 9 rec, 95 yds, 1 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "SEA",
    "pf": 7,
    "pa": 31,
-   "head": "Jacoby Brissett syötti 95 jaardia ja 1 TD:n",
+   "head": "Jacoby Brissett throws for 95 yards, 1 TD",
    "recap": [
-    "Kotiottelu (State Farm Stadium): Arizona Cardinals 7–31 Seattle Seahawks.",
-    "Jacoby Brissett syötti: 17/28, 95 jaardia, 1 TD, 1 sieppausta. Jeremiyah Love juoksi: 9 yritystä, 29 jaardia. Trey McBride nappasi: 8 koppia, 41 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Arizona Cardinals fell to the Seattle Seahawks 31–7 at State Farm Stadium.",
+    "Cardinals: Jacoby Brissett 17/28, 95 yds, 1 TD, 1 INT; Jeremiyah Love 9 car, 29 yds; Trey McBride 8 rec, 41 yds, 1 TD.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@SF",
    "pf": 30,
    "pa": 36,
-   "head": "Jacoby Brissett syötti 280 jaardia ja 2 TD:tä",
+   "head": "Jacoby Brissett throws for 280 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Levi's Stadium): Arizona Cardinals 30–36 San Francisco 49ers.",
-    "Jacoby Brissett syötti: 38/52, 280 jaardia, 2 TD. Jeremiyah Love juoksi: 21 yritystä, 90 jaardia. Michael Wilson nappasi: 11 koppia, 89 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–2."
+    "The Arizona Cardinals fell to the San Francisco 49ers 36–30 at Levi's Stadium.",
+    "Cardinals: Jacoby Brissett 38/52, 280 yds, 2 TD; Jeremiyah Love 21 car, 90 yds; Michael Wilson 11 rec, 89 yds, 1 TD.",
+    "Record after the game: 1–2."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@NYG",
    "pf": 24,
    "pa": 36,
-   "head": "Jacoby Brissett syötti 166 jaardia ja 2 TD:tä",
+   "head": "Jacoby Brissett throws for 166 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Arizona Cardinals 24–36 New York Giants.",
-    "Jacoby Brissett syötti: 21/35, 166 jaardia, 2 TD, 3 sieppausta. Jeremiyah Love juoksi: 14 yritystä, 63 jaardia. Michael Wilson nappasi: 7 koppia, 95 jaardia.",
-    "Ottelun jälkeen tilanne 1–3."
+    "The Arizona Cardinals fell to the New York Giants 36–24 at MetLife Stadium.",
+    "Cardinals: Jacoby Brissett 21/35, 166 yds, 2 TD, 3 INT; Jeremiyah Love 14 car, 63 yds; Michael Wilson 7 rec, 95 yds.",
+    "Record after the game: 1–3."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "DET",
    "pf": 21,
    "pa": 45,
-   "head": "Jacoby Brissett syötti 292 jaardia ja 3 TD:tä",
+   "head": "Jacoby Brissett throws for 292 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (State Farm Stadium): Arizona Cardinals 21–45 Detroit Lions.",
-    "Jacoby Brissett syötti: 29/47, 292 jaardia, 3 TD, 1 sieppausta. Jeremiyah Love juoksi: 12 yritystä, 22 jaardia. Kendrick Bourne nappasi: 5 koppia, 70 jaardia.",
-    "Ottelun jälkeen tilanne 1–4."
+    "The Arizona Cardinals fell to the Detroit Lions 45–21 at State Farm Stadium.",
+    "Cardinals: Jacoby Brissett 29/47, 292 yds, 3 TD, 1 INT; Jeremiyah Love 12 car, 22 yds; Kendrick Bourne 5 rec, 70 yds.",
+    "Record after the game: 1–4."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "@LAR",
    "pf": 18,
    "pa": 16,
-   "head": "Jacoby Brissett syötti 218 jaardia",
+   "head": "Jacoby Brissett throws for 218 yards",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Arizona Cardinals 18–16 Los Angeles Rams.",
-    "Jacoby Brissett syötti: 24/35, 218 jaardia, 1 sieppausta. Bam Knight juoksi: 15 yritystä, 80 jaardia. Trey McBride nappasi: 7 koppia, 53 jaardia.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The Arizona Cardinals beat the Los Angeles Rams 18–16 at SoFi Stadium.",
+    "Cardinals: Jacoby Brissett 24/35, 218 yds, 1 INT; Bam Knight 15 car, 80 yds; Trey McBride 7 rec, 53 yds.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "DEN",
    "pf": 16,
    "pa": 30,
-   "head": "Jacoby Brissett syötti 272 jaardia ja 1 TD:n",
+   "head": "Jacoby Brissett throws for 272 yards, 1 TD",
    "recap": [
-    "Kotiottelu (State Farm Stadium): Arizona Cardinals 16–30 Denver Broncos.",
-    "Jacoby Brissett syötti: 27/48, 272 jaardia, 1 TD. Bam Knight juoksi: 7 yritystä, 48 jaardia. Trey McBride nappasi: 10 koppia, 111 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–5."
+    "The Arizona Cardinals fell to the Denver Broncos 30–16 at State Farm Stadium.",
+    "Cardinals: Jacoby Brissett 27/48, 272 yds, 1 TD; Bam Knight 7 car, 48 yds; Trey McBride 10 rec, 111 yds, 1 TD.",
+    "Record after the game: 2–5."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "pf": 33,
    "pa": 30,
    "ot": true,
-   "head": "Gardner Minshew II syötti 188 jaardia ja 3 TD:tä",
+   "head": "Gardner Minshew II throws for 188 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (AT&T Stadium): Arizona Cardinals 33–30 Dallas Cowboys jatkoajalla.",
-    "Gardner Minshew II syötti: 17/23, 188 jaardia, 3 TD. Tyler Allgeier juoksi: 11 yritystä, 147 jaardia, 1 TD. Michael Wilson nappasi: 8 koppia, 111 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–5."
+    "The Arizona Cardinals beat the Dallas Cowboys 33–30 in overtime at AT&T Stadium.",
+    "Cardinals: Gardner Minshew II 17/23, 188 yds, 3 TD; Tyler Allgeier 11 car, 147 yds, 1 TD; Michael Wilson 8 rec, 111 yds, 1 TD.",
+    "Record after the game: 3–5."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "@SEA",
    "pf": 3,
    "pa": 17,
-   "head": "Gardner Minshew II syötti 166 jaardia",
+   "head": "Gardner Minshew II throws for 166 yards",
    "recap": [
-    "Vierasottelu (Lumen Field): Arizona Cardinals 3–17 Seattle Seahawks.",
-    "Gardner Minshew II syötti: 21/30, 166 jaardia. Tyler Allgeier juoksi: 17 yritystä, 46 jaardia. Michael Wilson nappasi: 6 koppia, 60 jaardia.",
-    "Ottelun jälkeen tilanne 3–6."
+    "The Arizona Cardinals fell to the Seattle Seahawks 17–3 at Lumen Field.",
+    "Cardinals: Gardner Minshew II 21/30, 166 yds; Tyler Allgeier 17 car, 46 yds; Michael Wilson 6 rec, 60 yds.",
+    "Record after the game: 3–6."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "LAR",
    "pf": 6,
    "pa": 34,
-   "head": "Carson Beck syötti 108 jaardia",
+   "head": "Carson Beck throws for 108 yards",
    "recap": [
-    "Kotiottelu (State Farm Stadium): Arizona Cardinals 6–34 Los Angeles Rams.",
-    "Carson Beck syötti: 11/18, 108 jaardia, 2 sieppausta. Bam Knight juoksi: 5 yritystä, 19 jaardia. Trey McBride nappasi: 5 koppia, 37 jaardia.",
-    "Ottelun jälkeen tilanne 3–7."
+    "The Arizona Cardinals fell to the Los Angeles Rams 34–6 at State Farm Stadium.",
+    "Cardinals: Carson Beck 11/18, 108 yds, 2 INT; Bam Knight 5 car, 19 yds; Trey McBride 5 rec, 37 yds.",
+    "Record after the game: 3–7."
    ]
   },
   {
@@ -151,11 +152,11 @@
    "opp": "@KC",
    "pf": 7,
    "pa": 34,
-   "head": "Josh Johnson syötti 155 jaardia ja 1 TD:n",
+   "head": "Josh Johnson throws for 155 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Arrowhead Stadium): Arizona Cardinals 7–34 Kansas City Chiefs.",
-    "Josh Johnson syötti: 18/31, 155 jaardia, 1 TD. Bam Knight juoksi: 7 yritystä, 35 jaardia. Harrison Wallace III nappasi: 4 koppia, 57 jaardia.",
-    "Ottelun jälkeen tilanne 3–8."
+    "The Arizona Cardinals fell to the Kansas City Chiefs 34–7 at Arrowhead Stadium.",
+    "Cardinals: Josh Johnson 18/31, 155 yds, 1 TD; Bam Knight 7 car, 35 yds; Harrison Wallace III 4 rec, 57 yds.",
+    "Record after the game: 3–8."
    ]
   },
   {
@@ -163,11 +164,11 @@
    "opp": "WAS",
    "pf": 17,
    "pa": 27,
-   "head": "Kedon Slovis syötti 98 jaardia ja 1 TD:n",
+   "head": "Kedon Slovis throws for 98 yards, 1 TD",
    "recap": [
-    "Kotiottelu (State Farm Stadium): Arizona Cardinals 17–27 Washington Commanders.",
-    "Kedon Slovis syötti: 8/11, 98 jaardia, 1 TD, 1 sieppausta. Tyler Allgeier juoksi: 21 yritystä, 83 jaardia. Trey McBride nappasi: 6 koppia, 67 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–9."
+    "The Arizona Cardinals fell to the Washington Commanders 27–17 at State Farm Stadium.",
+    "Cardinals: Kedon Slovis 8/11, 98 yds, 1 TD, 1 INT; Tyler Allgeier 21 car, 83 yds; Trey McBride 6 rec, 67 yds, 1 TD.",
+    "Record after the game: 3–9."
    ]
   },
   {
@@ -175,11 +176,11 @@
    "opp": "PHI",
    "pf": 39,
    "pa": 38,
-   "head": "Kedon Slovis syötti 309 jaardia ja 3 TD:tä",
+   "head": "Kedon Slovis throws for 309 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (State Farm Stadium): Arizona Cardinals 39–38 Philadelphia Eagles.",
-    "Kedon Slovis syötti: 17/23, 309 jaardia, 3 TD, 1 sieppausta. Tyler Allgeier juoksi: 29 yritystä, 141 jaardia, 1 TD. Reggie Virgil nappasi: 2 koppia, 114 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 4–9."
+    "The Arizona Cardinals beat the Philadelphia Eagles 39–38 at State Farm Stadium.",
+    "Cardinals: Kedon Slovis 17/23, 309 yds, 3 TD, 1 INT; Tyler Allgeier 29 car, 141 yds, 1 TD; Reggie Virgil 2 rec, 114 yds, 2 TD.",
+    "Record after the game: 4–9."
    ]
   },
   {
@@ -189,36 +190,38 @@
   {
    "wk": 15,
    "opp": "NYJ",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T21:05Z",
    "upcoming": true,
-   "head": "Kotona New York Jets (4–9)",
-   "when": "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox",
+   "head": "vs. New York Jets (4–9)",
+   "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
    "preview": [
-    "Arizona Cardinals (4–9) isännöi New York Jets -joukkueen (4–9), State Farm Stadium.",
-    "Arizona Cardinals: 4. sijalla, NFC West. New York Jets: 3. sijalla, AFC East.",
-    "Su 20.12. · 16.05 ET = 23.05 Suomen aikaa · Fox."
+    "The Arizona Cardinals (4–9) host the New York Jets (4–9) at State Farm Stadium.",
+    "Arizona Cardinals: 4th in NFC West. New York Jets: 3rd in AFC East."
    ]
   },
   {
    "wk": 16,
    "opp": "@NO",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "LV",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T21:05Z",
    "future": true,
-   "when": "Su 3.1. · 16.05 ET = 23.05 Suomen aikaa · CBS"
+   "when": "Sun, Jan 3 · 4:05 PM ET · CBS"
   },
   {
    "wk": 18,
    "opp": "SF",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Kedon Slovis",
    "short": "Slovis",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 25,
    "ht": "6'2",
    "wt": 223,
@@ -237,19 +240,19 @@
    "st": [
     [
      "407",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "4",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "2",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "19",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Tyler Allgeier",
    "short": "Allgeier",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 26,
    "ht": "5'10",
    "wt": 220,
@@ -271,19 +274,19 @@
    "st": [
     [
      "630",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "3",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "25",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "148",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +308,15 @@
    "st": [
     [
      "820",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "96",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "7",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +329,7 @@
    "name": "Josh Fryar",
    "short": "Fryar",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 24,
    "ht": "6'5",
    "wt": 320,
@@ -343,7 +346,7 @@
    "name": "Isaac Seumalo",
    "short": "Seumalo",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 33,
    "ht": "6'4",
    "wt": 310,
@@ -360,7 +363,7 @@
    "name": "Hjalte Froholdt",
    "short": "Froholdt",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 30,
    "ht": "6'5",
    "wt": 310,
@@ -377,7 +380,7 @@
    "name": "Isaiah Adams",
    "short": "Adams",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 26,
    "ht": "6'4",
    "wt": 315,
@@ -394,7 +397,7 @@
    "name": "Jayden Williams",
    "short": "Williams",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 23,
    "ht": "6'4",
    "wt": 307,
@@ -411,7 +414,7 @@
    "name": "Harrison Wallace III",
    "short": "Wallace III",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 23,
    "ht": "6'0",
    "wt": 192,
@@ -420,11 +423,11 @@
    "st": [
     [
      "209",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "18",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 7,
@@ -437,7 +440,7 @@
    "name": "Reggie Virgil",
    "short": "Virgil",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 22,
    "ht": "6'3",
    "wt": 187,
@@ -446,15 +449,15 @@
    "st": [
     [
      "168",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "5",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -467,7 +470,7 @@
    "name": "Simi Fehoko",
    "short": "Fehoko",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 29,
    "ht": "6'4",
    "wt": 225,
@@ -476,15 +479,15 @@
    "st": [
     [
      "95",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "8",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -497,7 +500,7 @@
    "name": "Josh Sweat",
    "short": "Sweat",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'5",
    "wt": 265,
@@ -506,11 +509,11 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -523,7 +526,7 @@
    "name": "Roy Lopez",
    "short": "Lopez",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 29,
    "ht": "6'2",
    "wt": 312,
@@ -532,11 +535,11 @@
    "st": [
     [
      "37",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -549,7 +552,7 @@
    "name": "Walter Nolen III",
    "short": "Nolen III",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 23,
    "ht": "6'4",
    "wt": 300,
@@ -558,11 +561,11 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
    "x": 58,
@@ -575,7 +578,7 @@
    "name": "Dante Stills",
    "short": "Stills",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 27,
    "ht": "6'4",
    "wt": 300,
@@ -584,11 +587,11 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -601,7 +604,7 @@
    "name": "Jack Gibbens",
    "short": "Gibbens",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'4",
    "wt": 242,
@@ -610,11 +613,11 @@
    "st": [
     [
      "86",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 30,
@@ -627,7 +630,7 @@
    "name": "Mack Wilson Sr.",
    "short": "Wilson Sr.",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 28,
    "ht": "6'1",
    "wt": 240,
@@ -636,11 +639,11 @@
    "st": [
     [
      "92",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 50,
@@ -653,7 +656,7 @@
    "name": "Zaven Collins",
    "short": "Collins",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 27,
    "ht": "6'4",
    "wt": 270,
@@ -662,11 +665,11 @@
    "st": [
     [
      "35",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ]
    ],
    "x": 70,
@@ -679,7 +682,7 @@
    "name": "Kalen King",
    "short": "King",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 23,
    "ht": "5'11",
    "wt": 190,
@@ -688,7 +691,7 @@
    "st": [
     [
      "30",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -710,15 +713,15 @@
    "st": [
     [
      "88",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,5",
-     "Säkit"
+     "3.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -740,7 +743,7 @@
    "st": [
     [
      "28",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 36,
@@ -753,7 +756,7 @@
    "name": "Denzel Burke",
    "short": "Burke",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 24,
    "ht": "5'11",
    "wt": 190,
@@ -762,11 +765,11 @@
    "st": [
     [
      "44",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -796,7 +799,7 @@
    "name": "Blake Gillikin",
    "short": "Gillikin",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 28,
    "ht": "6'2",
    "wt": 196,
@@ -813,7 +816,7 @@
    "name": "Chad Ryland",
    "short": "Ryland",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 27,
    "ht": "6'0",
    "wt": 195,
@@ -830,7 +833,7 @@
    "name": "Ke'Shawn Williams",
    "short": "Williams",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "5'9",
    "wt": 186,
@@ -850,7 +853,7 @@
     "name": "Carson Beck",
     "short": "Beck",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 24,
     "ht": "6'4",
     "wt": 220,
@@ -859,19 +862,19 @@
     "st": [
      [
       "108",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "2",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "1",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "QB · 108 syöttöjaardia"
+    "inj": "Questionable",
+    "desc": "QB · 108 pass yds"
    },
    {
     "u": "off",
@@ -879,7 +882,7 @@
     "name": "Bam Knight",
     "short": "Knight",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 25,
     "ht": "5'11",
     "wt": 210,
@@ -888,19 +891,19 @@
     "st": [
      [
       "276",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "53",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "RB · 276 juoksujaardia"
+    "inj": "Questionable",
+    "desc": "RB · 276 rush yds"
    },
    {
     "u": "off",
@@ -917,18 +920,18 @@
     "st": [
      [
       "166",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "19",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 166 vastaanottojaardia"
+    "desc": "TE · 166 rec yds"
    },
    {
     "u": "off",
@@ -936,7 +939,7 @@
     "name": "Hayden Conner",
     "short": "Conner",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 24,
     "ht": "6'6",
     "wt": 315,
@@ -951,14 +954,14 @@
     "name": "Jon Gaines II",
     "short": "Gaines II",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 27,
     "ht": "6'4",
     "wt": 320,
     "exp": 4,
     "col": "UCLA",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "C"
    },
    {
@@ -967,7 +970,7 @@
     "name": "Elijah Wilkinson",
     "short": "Wilkinson",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 31,
     "ht": "6'6",
     "wt": 315,
@@ -982,7 +985,7 @@
     "name": "Michael Wilson",
     "short": "Wilson",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 26,
     "ht": "6'2",
     "wt": 213,
@@ -991,19 +994,19 @@
     "st": [
      [
       "546",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "51",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 546 vastaanottojaardia"
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 546 rec yds"
    },
    {
     "u": "off",
@@ -1011,7 +1014,7 @@
     "name": "Kendrick Bourne",
     "short": "Bourne",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 31,
     "ht": "6'1",
     "wt": 205,
@@ -1020,15 +1023,15 @@
     "st": [
      [
       "263",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "26",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 263 vastaanottojaardia"
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 263 rec yds"
    }
   ],
   "def": [
@@ -1038,14 +1041,14 @@
     "name": "Eku Leota",
     "short": "Leota",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 27,
     "ht": "6'4",
     "wt": 257,
     "exp": 2,
     "col": "Auburn",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "DE"
    },
    {
@@ -1054,7 +1057,7 @@
     "name": "Jared Harrison-Hunte",
     "short": "Harrison-Hunte",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 26,
     "ht": "6'4",
     "wt": 294,
@@ -1069,7 +1072,7 @@
     "name": "L.J. Collier",
     "short": "Collier",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 31,
     "ht": "6'2",
     "wt": 300,
@@ -1078,14 +1081,14 @@
     "st": [
      [
       "22",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 22 taklausta"
+    "desc": "DT · 22 tackles"
    },
    {
     "u": "def",
@@ -1093,7 +1096,7 @@
     "name": "Darius Robinson",
     "short": "Robinson",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 25,
     "ht": "6'5",
     "wt": 290,
@@ -1102,14 +1105,14 @@
     "st": [
      [
       "36",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 36 taklausta"
+    "desc": "DE · 36 tackles"
    },
    {
     "u": "def",
@@ -1117,7 +1120,7 @@
     "name": "Baron Browning",
     "short": "Browning",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 27,
     "ht": "6'3",
     "wt": 255,
@@ -1126,14 +1129,14 @@
     "st": [
      [
       "25",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 25 taklausta"
+    "desc": "OLB · 25 tackles"
    },
    {
     "u": "def",
@@ -1141,7 +1144,7 @@
     "name": "Cody Simon",
     "short": "Simon",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 24,
     "ht": "6'2",
     "wt": 230,
@@ -1150,15 +1153,15 @@
     "st": [
      [
       "28",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "MLB · 28 taklausta"
+    "inj": "Questionable",
+    "desc": "MLB · 28 tackles"
    },
    {
     "u": "def",
@@ -1166,7 +1169,7 @@
     "name": "Karson Sharar",
     "short": "Sharar",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'2",
     "wt": 231,
@@ -1175,10 +1178,10 @@
     "st": [
      [
       "10",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 10 taklausta"
+    "desc": "OLB · 10 tackles"
    },
    {
     "u": "def",
@@ -1186,7 +1189,7 @@
     "name": "Garrett Williams",
     "short": "Williams",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "5'10",
     "wt": 192,
@@ -1195,10 +1198,10 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 14 taklausta"
+    "desc": "CB · 14 tackles"
    }
   ],
   "st": []
@@ -1251,39 +1254,39 @@
  },
  "kpis": [
   [
-   "321,5",
-   "jaardia / ottelu"
+   "321.5",
+   "passing yards per game"
   ],
   [
-   "104,5",
-   "juoksujaardia / ottelu"
+   "104.5",
+   "rushing yards per game"
   ],
   [
    "24",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "13",
-   "riistoa (7 INT, 6 kaatunutta palloa)"
+   "takeaways (7 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-141",
-   "pisteero kaudella (247 tehty, 388 päästetty)"
+   "point differential (247 scored, 388 allowed)"
   ],
   [
    "1–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "93,1 %",
-   "kenttämaaleista onnistunut (27/29)"
+   "93.1%",
+   "field goals made (27 of 29)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

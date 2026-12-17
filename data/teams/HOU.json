@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "DeMeco Ryans",
   "season": 2026,
   "record": "5–8",
-  "ppg": "24,2",
-  "papg": "21,5",
+  "ppg": "24.2",
+  "papg": "21.5",
   "color": "#021018",
   "color2": "#eb0028"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "JAX",
   "title": "Jacksonville Jaguars (9–4)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "BUF",
    "pf": 31,
    "pa": 36,
-   "head": "C.J. Stroud syötti 274 jaardia ja 2 TD:tä",
+   "head": "C.J. Stroud throws for 274 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Reliant Stadium): Houston Texans 31–36 Buffalo Bills.",
-    "C.J. Stroud syötti: 26/38, 274 jaardia, 2 TD. David Montgomery juoksi: 20 yritystä, 60 jaardia, 2 TD. Nico Collins nappasi: 7 koppia, 75 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Houston Texans fell to the Buffalo Bills 36–31 at Reliant Stadium.",
+    "Texans: C.J. Stroud 26/38, 274 yds, 2 TD; David Montgomery 20 car, 60 yds, 2 TD; Nico Collins 7 rec, 75 yds, 1 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "CIN",
    "pf": 6,
    "pa": 20,
-   "head": "C.J. Stroud syötti 353 jaardia",
+   "head": "C.J. Stroud throws for 353 yards",
    "recap": [
-    "Kotiottelu (Reliant Stadium): Houston Texans 6–20 Cincinnati Bengals.",
-    "C.J. Stroud syötti: 30/55, 353 jaardia. C.J. Stroud juoksi: 3 yritystä, 29 jaardia. Dalton Schultz nappasi: 12 koppia, 140 jaardia.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Houston Texans fell to the Cincinnati Bengals 20–6 at Reliant Stadium.",
+    "Texans: C.J. Stroud 30/55, 353 yds; C.J. Stroud 3 car, 29 yds; Dalton Schultz 12 rec, 140 yds.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@IND",
    "pf": 17,
    "pa": 19,
-   "head": "C.J. Stroud syötti 167 jaardia ja 1 TD:n",
+   "head": "C.J. Stroud throws for 167 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lucas Oil Stadium): Houston Texans 17–19 Indianapolis Colts.",
-    "C.J. Stroud syötti: 16/27, 167 jaardia, 1 TD. David Montgomery juoksi: 11 yritystä, 33 jaardia. Xavier Hutchinson nappasi: 3 koppia, 51 jaardia.",
-    "Ottelun jälkeen tilanne 0–3."
+    "The Houston Texans fell to the Indianapolis Colts 19–17 at Lucas Oil Stadium.",
+    "Texans: C.J. Stroud 16/27, 167 yds, 1 TD; David Montgomery 11 car, 33 yds; Xavier Hutchinson 3 rec, 51 yds.",
+    "Record after the game: 0–3."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "DAL",
    "pf": 30,
    "pa": 34,
-   "head": "C.J. Stroud syötti 347 jaardia ja 2 TD:tä",
+   "head": "C.J. Stroud throws for 347 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Reliant Stadium): Houston Texans 30–34 Dallas Cowboys.",
-    "C.J. Stroud syötti: 21/31, 347 jaardia, 2 TD. David Montgomery juoksi: 10 yritystä, 24 jaardia. Nico Collins nappasi: 7 koppia, 118 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 0–4."
+    "The Houston Texans fell to the Dallas Cowboys 34–30 at Reliant Stadium.",
+    "Texans: C.J. Stroud 21/31, 347 yds, 2 TD; David Montgomery 10 car, 24 yds; Nico Collins 7 rec, 118 yds, 2 TD.",
+    "Record after the game: 0–4."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@TEN",
    "pf": 26,
    "pa": 3,
-   "head": "C.J. Stroud syötti 261 jaardia ja 1 TD:n",
+   "head": "C.J. Stroud throws for 261 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Nissan Stadium): Houston Texans 26–3 Tennessee Titans.",
-    "C.J. Stroud syötti: 26/34, 261 jaardia, 1 TD. Woody Marks juoksi: 15 yritystä, 62 jaardia. Xavier Hutchinson nappasi: 4 koppia, 65 jaardia.",
-    "Ottelun jälkeen tilanne 1–4."
+    "The Houston Texans beat the Tennessee Titans 26–3 at Nissan Stadium.",
+    "Texans: C.J. Stroud 26/34, 261 yds, 1 TD; Woody Marks 15 car, 62 yds; Xavier Hutchinson 4 rec, 65 yds.",
+    "Record after the game: 1–4."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "@JAX",
    "pf": 34,
    "pa": 31,
-   "head": "C.J. Stroud syötti 312 jaardia ja 3 TD:tä",
+   "head": "C.J. Stroud throws for 312 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Wembley Stadium): Houston Texans 34–31 Jacksonville Jaguars.",
-    "C.J. Stroud syötti: 24/34, 312 jaardia, 3 TD, 1 sieppausta. Woody Marks juoksi: 15 yritystä, 56 jaardia. Jaylin Noel nappasi: 4 koppia, 107 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–4."
+    "The Houston Texans beat the Jacksonville Jaguars 34–31 at Wembley Stadium.",
+    "Texans: C.J. Stroud 24/34, 312 yds, 3 TD, 1 INT; Woody Marks 15 car, 56 yds; Jaylin Noel 4 rec, 107 yds, 1 TD.",
+    "Record after the game: 2–4."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "pf": 21,
    "pa": 27,
    "ot": true,
-   "head": "C.J. Stroud syötti 153 jaardia ja 2 TD:tä",
+   "head": "C.J. Stroud throws for 153 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Reliant Stadium): Houston Texans 21–27 New York Giants jatkoajalla.",
-    "C.J. Stroud syötti: 17/28, 153 jaardia, 2 TD. Woody Marks juoksi: 19 yritystä, 66 jaardia. Dalton Schultz nappasi: 5 koppia, 45 jaardia.",
-    "Ottelun jälkeen tilanne 2–5."
+    "The Houston Texans fell to the New York Giants 27–21 in overtime at Reliant Stadium.",
+    "Texans: C.J. Stroud 17/28, 153 yds, 2 TD; Woody Marks 19 car, 66 yds; Dalton Schultz 5 rec, 45 yds.",
+    "Record after the game: 2–5."
    ]
   },
   {
@@ -119,11 +120,11 @@
    "opp": "@LAC",
    "pf": 44,
    "pa": 22,
-   "head": "C.J. Stroud syötti 384 jaardia ja 5 TD:tä",
+   "head": "C.J. Stroud throws for 384 yards, 5 TDs",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Houston Texans 44–22 Los Angeles Chargers.",
-    "C.J. Stroud syötti: 21/35, 384 jaardia, 5 TD, 1 sieppausta. Woody Marks juoksi: 18 yritystä, 70 jaardia. Kayshon Boutte nappasi: 4 koppia, 125 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 3–5."
+    "The Houston Texans beat the Los Angeles Chargers 44–22 at SoFi Stadium.",
+    "Texans: C.J. Stroud 21/35, 384 yds, 5 TD, 1 INT; Woody Marks 18 car, 70 yds; Kayshon Boutte 4 rec, 125 yds, 2 TD.",
+    "Record after the game: 3–5."
    ]
   },
   {
@@ -131,11 +132,11 @@
    "opp": "@CLE",
    "pf": 24,
    "pa": 27,
-   "head": "C.J. Stroud syötti 211 jaardia ja 3 TD:tä",
+   "head": "C.J. Stroud throws for 211 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Huntington Bank Field): Houston Texans 24–27 Cleveland Browns.",
-    "C.J. Stroud syötti: 20/38, 211 jaardia, 3 TD, 1 sieppausta. Woody Marks juoksi: 12 yritystä, 50 jaardia. Nico Collins nappasi: 9 koppia, 94 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–6."
+    "The Houston Texans fell to the Cleveland Browns 27–24 at Huntington Bank Field.",
+    "Texans: C.J. Stroud 20/38, 211 yds, 3 TD, 1 INT; Woody Marks 12 car, 50 yds; Nico Collins 9 rec, 94 yds, 1 TD.",
+    "Record after the game: 3–6."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "IND",
    "pf": 26,
    "pa": 3,
-   "head": "C.J. Stroud syötti 194 jaardia ja 3 TD:tä",
+   "head": "C.J. Stroud throws for 194 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Reliant Stadium): Houston Texans 26–3 Indianapolis Colts.",
-    "C.J. Stroud syötti: 21/27, 194 jaardia, 3 TD, 1 sieppausta. David Montgomery juoksi: 26 yritystä, 107 jaardia. Nico Collins nappasi: 3 koppia, 58 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–6."
+    "The Houston Texans beat the Indianapolis Colts 26–3 at Reliant Stadium.",
+    "Texans: C.J. Stroud 21/27, 194 yds, 3 TD, 1 INT; David Montgomery 26 car, 107 yds; Nico Collins 3 rec, 58 yds, 1 TD.",
+    "Record after the game: 4–6."
    ]
   },
   {
@@ -156,11 +157,11 @@
    "pf": 26,
    "pa": 23,
    "ot": true,
-   "head": "C.J. Stroud syötti 346 jaardia ja 2 TD:tä",
+   "head": "C.J. Stroud throws for 346 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Reliant Stadium): Houston Texans 26–23 Baltimore Ravens jatkoajalla.",
-    "C.J. Stroud syötti: 26/42, 346 jaardia, 2 TD. David Montgomery juoksi: 13 yritystä, 35 jaardia. Nico Collins nappasi: 6 koppia, 102 jaardia.",
-    "Ottelun jälkeen tilanne 5–6."
+    "The Houston Texans beat the Baltimore Ravens 26–23 in overtime at Reliant Stadium.",
+    "Texans: C.J. Stroud 26/42, 346 yds, 2 TD; David Montgomery 13 car, 35 yds; Nico Collins 6 rec, 102 yds.",
+    "Record after the game: 5–6."
    ]
   },
   {
@@ -168,11 +169,11 @@
    "opp": "@PIT",
    "pf": 10,
    "pa": 13,
-   "head": "C.J. Stroud syötti 238 jaardia ja 1 TD:n",
+   "head": "C.J. Stroud throws for 238 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Acrisure Stadium): Houston Texans 10–13 Pittsburgh Steelers.",
-    "C.J. Stroud syötti: 25/39, 238 jaardia, 1 TD, 1 sieppausta. Woody Marks juoksi: 10 yritystä, 45 jaardia. Xavier Hutchinson nappasi: 4 koppia, 83 jaardia.",
-    "Ottelun jälkeen tilanne 5–7."
+    "The Houston Texans fell to the Pittsburgh Steelers 13–10 at Acrisure Stadium.",
+    "Texans: C.J. Stroud 25/39, 238 yds, 1 TD, 1 INT; Woody Marks 10 car, 45 yds; Xavier Hutchinson 4 rec, 83 yds.",
+    "Record after the game: 5–7."
    ]
   },
   {
@@ -181,46 +182,48 @@
    "pf": 19,
    "pa": 22,
    "ot": true,
-   "head": "C.J. Stroud syötti 254 jaardia ja 1 TD:n",
+   "head": "C.J. Stroud throws for 254 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Northwest Stadium): Houston Texans 19–22 Washington Commanders jatkoajalla.",
-    "C.J. Stroud syötti: 32/50, 254 jaardia, 1 TD, 1 sieppausta. Woody Marks juoksi: 13 yritystä, 40 jaardia. Nico Collins nappasi: 7 koppia, 83 jaardia.",
-    "Ottelun jälkeen tilanne 5–8."
+    "The Houston Texans fell to the Washington Commanders 22–19 in overtime at Northwest Stadium.",
+    "Texans: C.J. Stroud 32/50, 254 yds, 1 TD, 1 INT; Woody Marks 13 car, 40 yds; Nico Collins 7 rec, 83 yds.",
+    "Record after the game: 5–8."
    ]
   },
   {
    "wk": 15,
    "opp": "JAX",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Kotona Jacksonville Jaguars (9–4)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "vs. Jacksonville Jaguars (9–4)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "Houston Texans (5–8) isännöi Jacksonville Jaguars -joukkueen (9–4), Reliant Stadium.",
-    "Houston Texans: 9. sijalla, AFC. Jacksonville Jaguars: 3. sijalla, AFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The Houston Texans (5–8) host the Jacksonville Jaguars (9–4) at Reliant Stadium.",
+    "Houston Texans: 9th in the AFC. Jacksonville Jaguars: 3rd in the AFC."
    ]
   },
   {
    "wk": 16,
    "opp": "@PHI",
-   "label": "TO 24.12.",
+   "label": "THU 12/24",
+   "kick": "2026-12-25T01:15Z",
    "future": true,
-   "when": "To 24.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video"
+   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video"
   },
   {
    "wk": 17,
    "opp": "@GB",
-   "label": "MA 4.1.",
+   "label": "MON 1/4",
+   "kick": "2027-01-05T01:15Z",
    "future": true,
-   "when": "Ma 4.1. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN"
+   "when": "Mon, Jan 4 · 8:15 PM ET · ESPN"
   },
   {
    "wk": 18,
    "opp": "TEN",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -230,7 +233,7 @@
    "name": "C.J. Stroud",
    "short": "Stroud",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 25,
    "ht": "6'3",
    "wt": 218,
@@ -238,20 +241,20 @@
    "col": "Ohio State",
    "st": [
     [
-     "3 494",
-     "Syöttöjaardit"
+     "3,494",
+     "Passing yards"
     ],
     [
      "26",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "6",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "188",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -264,7 +267,7 @@
    "name": "Woody Marks",
    "short": "Marks",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 25,
    "ht": "5'10",
    "wt": 208,
@@ -273,19 +276,19 @@
    "st": [
     [
      "489",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "2",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "25",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "177",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -307,15 +310,15 @@
    "st": [
     [
      "448",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "44",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -328,14 +331,14 @@
    "name": "Aireontae Ersery",
    "short": "Ersery",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 24,
    "ht": "6'6",
    "wt": 330,
    "exp": 2,
    "col": "Minnesota",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Nate Thomas"
@@ -346,7 +349,7 @@
    "name": "Keylan Rutledge",
    "short": "Rutledge",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 23,
    "ht": "6'4",
    "wt": 330,
@@ -363,7 +366,7 @@
    "name": "Evan Brown",
    "short": "Brown",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 30,
    "ht": "6'3",
    "wt": 320,
@@ -380,14 +383,14 @@
    "name": "Ed Ingram",
    "short": "Ingram",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 27,
    "ht": "6'3",
    "wt": 307,
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Wyatt Teller"
@@ -398,14 +401,14 @@
    "name": "Trent Brown",
    "short": "Brown",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 33,
    "ht": "6'8",
    "wt": 380,
    "exp": 12,
    "col": "Florida",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Braden Smith"
@@ -416,7 +419,7 @@
    "name": "Nico Collins",
    "short": "Collins",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 27,
    "ht": "6'4",
    "wt": 222,
@@ -425,15 +428,15 @@
    "st": [
     [
      "736",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "56",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "6",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -446,7 +449,7 @@
    "name": "Xavier Hutchinson",
    "short": "Hutchinson",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 26,
    "ht": "6'3",
    "wt": 210,
@@ -455,18 +458,18 @@
    "st": [
     [
      "499",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "41",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Tank Dell"
@@ -477,7 +480,7 @@
    "name": "Marvin Harrison Jr.",
    "short": "Harrison Jr.",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 24,
    "ht": "6'3",
    "wt": 220,
@@ -486,15 +489,15 @@
    "st": [
     [
      "209",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -507,7 +510,7 @@
    "name": "Will Anderson Jr.",
    "short": "Anderson Jr.",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'4",
    "wt": 243,
@@ -516,11 +519,11 @@
    "st": [
     [
      "49",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "11,5",
-     "Säkit"
+     "11.5",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -533,7 +536,7 @@
    "name": "Tommy Togiai",
    "short": "Togiai",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 27,
    "ht": "6'2",
    "wt": 296,
@@ -542,7 +545,7 @@
    "st": [
     [
      "65",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 42,
@@ -555,7 +558,7 @@
    "name": "Christian Barmore",
    "short": "Barmore",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 27,
    "ht": "6'5",
    "wt": 315,
@@ -572,7 +575,7 @@
    "name": "Danielle Hunter",
    "short": "Hunter",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 32,
    "ht": "6'5",
    "wt": 263,
@@ -581,11 +584,11 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,0",
-     "Säkit"
+     "5.0",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -598,7 +601,7 @@
    "name": "Jake Hansen",
    "short": "Hansen",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 28,
    "ht": "6'1",
    "wt": 230,
@@ -607,18 +610,18 @@
    "st": [
     [
      "57",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 30,
    "y": 58,
    "bk": "Caleb Johnson"
@@ -629,7 +632,7 @@
    "name": "Henry To'oTo'o",
    "short": "To'oTo'o",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 25,
    "ht": "6'2",
    "wt": 228,
@@ -638,11 +641,11 @@
    "st": [
     [
      "58",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -655,7 +658,7 @@
    "name": "Wade Woodaz",
    "short": "Woodaz",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 22,
    "ht": "6'3",
    "wt": 235,
@@ -664,7 +667,7 @@
    "st": [
     [
      "17",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 70,
@@ -677,7 +680,7 @@
    "name": "Derek Stingley Jr.",
    "short": "Stingley Jr.",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 25,
    "ht": "6'1",
    "wt": 195,
@@ -686,11 +689,11 @@
    "st": [
     [
      "41",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -712,14 +715,14 @@
    "st": [
     [
      "77",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "M.J. Stewart"
@@ -739,11 +742,11 @@
    "st": [
     [
      "59",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -756,7 +759,7 @@
    "name": "Kamari Lassiter",
    "short": "Lassiter",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 23,
    "ht": "6'0",
    "wt": 180,
@@ -765,15 +768,15 @@
    "st": [
     [
      "72",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -803,7 +806,7 @@
    "name": "Kai Kroeger",
    "short": "Kroeger",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 24,
    "ht": "6'3",
    "wt": 213,
@@ -820,7 +823,7 @@
    "name": "Ka'imi Fairbairn",
    "short": "Fairbairn",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 32,
    "ht": "6'0",
    "wt": 183,
@@ -837,7 +840,7 @@
    "name": "Nikko Remigio",
    "short": "Remigio",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 27,
    "ht": "5'9",
    "wt": 187,
@@ -846,11 +849,11 @@
    "st": [
     [
      "2",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "1",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -866,7 +869,7 @@
     "name": "Davis Mills",
     "short": "Mills",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 28,
     "ht": "6'4",
     "wt": 225,
@@ -875,10 +878,10 @@
     "st": [
      [
       "7",
-      "Syöttöjaardit"
+      "Passing yards"
      ]
     ],
-    "desc": "QB · 7 syöttöjaardia"
+    "desc": "QB · 7 pass yds"
    },
    {
     "u": "off",
@@ -886,7 +889,7 @@
     "name": "Emari Demercado",
     "short": "Demercado",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 27,
     "ht": "5'9",
     "wt": 215,
@@ -895,18 +898,18 @@
     "st": [
      [
       "65",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "3",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 65 juoksujaardia"
+    "desc": "RB · 65 rush yds"
    },
    {
     "u": "off",
@@ -923,19 +926,19 @@
     "st": [
      [
       "84",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "10",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "TE · 84 vastaanottojaardia"
+    "inj": "Questionable",
+    "desc": "TE · 84 rec yds"
    },
    {
     "u": "off",
@@ -943,7 +946,7 @@
     "name": "Nate Thomas",
     "short": "Thomas",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 25,
     "ht": "6'5",
     "wt": 330,
@@ -958,7 +961,7 @@
     "name": "Febechi Nwaiwu",
     "short": "Nwaiwu",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 23,
     "ht": "6'4",
     "wt": 319,
@@ -973,7 +976,7 @@
     "name": "Jake Andrews",
     "short": "Andrews",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 27,
     "ht": "6'3",
     "wt": 308,
@@ -988,7 +991,7 @@
     "name": "Wyatt Teller",
     "short": "Teller",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 32,
     "ht": "6'4",
     "wt": 315,
@@ -1003,7 +1006,7 @@
     "name": "Braden Smith",
     "short": "Smith",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 30,
     "ht": "6'6",
     "wt": 312,
@@ -1020,7 +1023,7 @@
     "name": "Dominique Robinson",
     "short": "Robinson",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 28,
     "ht": "6'5",
     "wt": 275,
@@ -1029,10 +1032,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DE · 13 taklausta"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1040,7 +1043,7 @@
     "name": "Kayden McDonald",
     "short": "McDonald",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 21,
     "ht": "6'3",
     "wt": 326,
@@ -1049,10 +1052,10 @@
     "st": [
      [
       "20",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DT · 20 taklausta"
+    "desc": "DT · 20 tackles"
    },
    {
     "u": "def",
@@ -1060,7 +1063,7 @@
     "name": "Sheldon Rankins",
     "short": "Rankins",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 32,
     "ht": "6'2",
     "wt": 305,
@@ -1069,14 +1072,14 @@
     "st": [
      [
       "31",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "4,0",
-      "Säkit"
+      "4.0",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 31 taklausta"
+    "desc": "DT · 31 tackles"
    },
    {
     "u": "def",
@@ -1084,7 +1087,7 @@
     "name": "Jadeveon Clowney",
     "short": "Clowney",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 33,
     "ht": "6'5",
     "wt": 266,
@@ -1093,14 +1096,14 @@
     "st": [
      [
       "24",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "5,5",
-      "Säkit"
+      "5.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 24 taklausta"
+    "desc": "DE · 24 tackles"
    },
    {
     "u": "def",
@@ -1108,7 +1111,7 @@
     "name": "Caleb Johnson",
     "short": "Johnson",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 28,
     "ht": "6'2",
     "wt": 227,
@@ -1123,7 +1126,7 @@
     "name": "Kenneth Murray Jr.",
     "short": "Murray Jr.",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 28,
     "ht": "6'2",
     "wt": 241,
@@ -1132,10 +1135,10 @@
     "st": [
      [
       "11",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "MLB · 11 taklausta"
+    "desc": "MLB · 11 tackles"
    },
    {
     "u": "def",
@@ -1143,7 +1146,7 @@
     "name": "Chad Muma",
     "short": "Muma",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 27,
     "ht": "6'3",
     "wt": 239,
@@ -1158,7 +1161,7 @@
     "name": "Jaylin Smith",
     "short": "Smith",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 23,
     "ht": "5'11",
     "wt": 190,
@@ -1218,43 +1221,43 @@
  },
  "kpis": [
   [
-   "359,7",
-   "jaardia / ottelu"
+   "359.7",
+   "passing yards per game"
   ],
   [
-   "89,6",
-   "juoksujaardia / ottelu"
+   "89.6",
+   "rushing yards per game"
   ],
   [
    "38",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "11",
-   "riistoa (7 INT, 4 kaatunutta palloa)"
+   "takeaways (7 INT, 4 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+34",
-   "pisteero kaudella (314 tehty, 280 päästetty)"
+   "point differential (314 scored, 280 allowed)"
   ],
   [
    "2–4",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "3–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "tappiota putkeen"
+   "straight losses"
   ],
   [
-   "90,6 %",
-   "kenttämaaleista onnistunut (29/32)"
+   "90.6%",
+   "field goals made (29 of 32)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

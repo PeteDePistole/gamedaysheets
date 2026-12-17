@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Robert Saleh",
   "season": 2026,
   "record": "2–11",
-  "ppg": "20,6",
-  "papg": "29,1",
+  "ppg": "20.6",
+  "papg": "29.1",
   "color": "#4495d2",
   "color2": "#001532"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "IND",
   "title": "Indianapolis Colts (4–9)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "NYJ",
    "pf": 10,
    "pa": 23,
-   "head": "Cam Ward syötti 140 jaardia ja 1 TD:n",
+   "head": "Cam Ward throws for 140 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Nissan Stadium): Tennessee Titans 10–23 New York Jets.",
-    "Cam Ward syötti: 19/32, 140 jaardia, 1 TD. Tony Pollard juoksi: 7 yritystä, 35 jaardia. Wan'Dale Robinson nappasi: 5 koppia, 38 jaardia.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Tennessee Titans fell to the New York Jets 23–10 at Nissan Stadium.",
+    "Titans: Cam Ward 19/32, 140 yds, 1 TD; Tony Pollard 7 car, 35 yds; Wan'Dale Robinson 5 rec, 38 yds.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "PHI",
    "pf": 20,
    "pa": 24,
-   "head": "Cam Ward syötti 183 jaardia",
+   "head": "Cam Ward throws for 183 yards",
    "recap": [
-    "Kotiottelu (Nissan Stadium): Tennessee Titans 20–24 Philadelphia Eagles.",
-    "Cam Ward syötti: 13/20, 183 jaardia. Tony Pollard juoksi: 14 yritystä, 64 jaardia. Elic Ayomanor nappasi: 2 koppia, 69 jaardia.",
-    "Ottelun jälkeen tilanne 0–2."
+    "The Tennessee Titans fell to the Philadelphia Eagles 24–20 at Nissan Stadium.",
+    "Titans: Cam Ward 13/20, 183 yds; Tony Pollard 14 car, 64 yds; Elic Ayomanor 2 rec, 69 yds.",
+    "Record after the game: 0–2."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@NYG",
    "pf": 7,
    "pa": 12,
-   "head": "Cam Ward syötti 181 jaardia ja 1 TD:n",
+   "head": "Cam Ward throws for 181 yards, 1 TD",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Tennessee Titans 7–12 New York Giants.",
-    "Cam Ward syötti: 23/36, 181 jaardia, 1 TD, 1 sieppausta. Tony Pollard juoksi: 17 yritystä, 74 jaardia. Carnell Tate nappasi: 6 koppia, 58 jaardia.",
-    "Ottelun jälkeen tilanne 0–3."
+    "The Tennessee Titans fell to the New York Giants 12–7 at MetLife Stadium.",
+    "Titans: Cam Ward 23/36, 181 yds, 1 TD, 1 INT; Tony Pollard 17 car, 74 yds; Carnell Tate 6 rec, 58 yds.",
+    "Record after the game: 0–3."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "@BAL",
    "pf": 18,
    "pa": 24,
-   "head": "Cam Ward syötti 222 jaardia ja 1 TD:n",
+   "head": "Cam Ward throws for 222 yards, 1 TD",
    "recap": [
-    "Vierasottelu (M&T Bank Stadium): Tennessee Titans 18–24 Baltimore Ravens.",
-    "Cam Ward syötti: 20/31, 222 jaardia, 1 TD, 1 sieppausta. Tony Pollard juoksi: 16 yritystä, 48 jaardia, 1 TD. Carnell Tate nappasi: 9 koppia, 145 jaardia.",
-    "Ottelun jälkeen tilanne 0–4."
+    "The Tennessee Titans fell to the Baltimore Ravens 24–18 at M&T Bank Stadium.",
+    "Titans: Cam Ward 20/31, 222 yds, 1 TD, 1 INT; Tony Pollard 16 car, 48 yds, 1 TD; Carnell Tate 9 rec, 145 yds.",
+    "Record after the game: 0–4."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "HOU",
    "pf": 3,
    "pa": 26,
-   "head": "Cam Ward syötti 170 jaardia",
+   "head": "Cam Ward throws for 170 yards",
    "recap": [
-    "Kotiottelu (Nissan Stadium): Tennessee Titans 3–26 Houston Texans.",
-    "Cam Ward syötti: 23/36, 170 jaardia, 1 sieppausta. Tony Pollard juoksi: 14 yritystä, 52 jaardia. Wan'Dale Robinson nappasi: 6 koppia, 53 jaardia.",
-    "Ottelun jälkeen tilanne 0–5."
+    "The Tennessee Titans fell to the Houston Texans 26–3 at Nissan Stadium.",
+    "Titans: Cam Ward 23/36, 170 yds, 1 INT; Tony Pollard 14 car, 52 yds; Wan'Dale Robinson 6 rec, 53 yds.",
+    "Record after the game: 0–5."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "@IND",
    "pf": 26,
    "pa": 20,
-   "head": "Cam Ward syötti 102 jaardia ja 1 TD:n",
+   "head": "Cam Ward throws for 102 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Lucas Oil Stadium): Tennessee Titans 26–20 Indianapolis Colts.",
-    "Cam Ward syötti: 11/22, 102 jaardia, 1 TD, 1 sieppausta. Tony Pollard juoksi: 19 yritystä, 76 jaardia. Carnell Tate nappasi: 6 koppia, 70 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–5."
+    "The Tennessee Titans beat the Indianapolis Colts 26–20 at Lucas Oil Stadium.",
+    "Titans: Cam Ward 11/22, 102 yds, 1 TD, 1 INT; Tony Pollard 19 car, 76 yds; Carnell Tate 6 rec, 70 yds, 1 TD.",
+    "Record after the game: 1–5."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "CLE",
    "pf": 24,
    "pa": 27,
-   "head": "Cam Ward syötti 181 jaardia",
+   "head": "Cam Ward throws for 181 yards",
    "recap": [
-    "Kotiottelu (Nissan Stadium): Tennessee Titans 24–27 Cleveland Browns.",
-    "Cam Ward syötti: 20/31, 181 jaardia, 1 sieppausta. Tony Pollard juoksi: 25 yritystä, 129 jaardia, 3 TD. Carnell Tate nappasi: 5 koppia, 69 jaardia.",
-    "Ottelun jälkeen tilanne 1–6."
+    "The Tennessee Titans fell to the Cleveland Browns 27–24 at Nissan Stadium.",
+    "Titans: Cam Ward 20/31, 181 yds, 1 INT; Tony Pollard 25 car, 129 yds, 3 TD; Carnell Tate 5 rec, 69 yds.",
+    "Record after the game: 1–6."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "pf": 36,
    "pa": 43,
    "ot": true,
-   "head": "Cam Ward syötti 304 jaardia ja 2 TD:tä",
+   "head": "Cam Ward throws for 304 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Paycor Stadium): Tennessee Titans 36–43 Cincinnati Bengals jatkoajalla.",
-    "Cam Ward syötti: 26/40, 304 jaardia, 2 TD. Tony Pollard juoksi: 21 yritystä, 117 jaardia, 2 TD. Gunnar Helm nappasi: 5 koppia, 76 jaardia.",
-    "Ottelun jälkeen tilanne 1–7."
+    "The Tennessee Titans fell to the Cincinnati Bengals 43–36 in overtime at Paycor Stadium.",
+    "Titans: Cam Ward 26/40, 304 yds, 2 TD; Tony Pollard 21 car, 117 yds, 2 TD; Gunnar Helm 5 rec, 76 yds.",
+    "Record after the game: 1–7."
    ]
   },
   {
@@ -131,11 +132,11 @@
    "opp": "JAX",
    "pf": 23,
    "pa": 40,
-   "head": "Cam Ward syötti 231 jaardia ja 2 TD:tä",
+   "head": "Cam Ward throws for 231 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Nissan Stadium): Tennessee Titans 23–40 Jacksonville Jaguars.",
-    "Cam Ward syötti: 28/39, 231 jaardia, 2 TD, 1 sieppausta. Cam Ward juoksi: 3 yritystä, 39 jaardia. Elic Ayomanor nappasi: 5 koppia, 79 jaardia.",
-    "Ottelun jälkeen tilanne 1–8."
+    "The Tennessee Titans fell to the Jacksonville Jaguars 40–23 at Nissan Stadium.",
+    "Titans: Cam Ward 28/39, 231 yds, 2 TD, 1 INT; Cam Ward 3 car, 39 yds; Elic Ayomanor 5 rec, 79 yds.",
+    "Record after the game: 1–8."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "@DAL",
    "pf": 30,
    "pa": 51,
-   "head": "Cam Ward syötti 248 jaardia ja 2 TD:tä",
+   "head": "Cam Ward throws for 248 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (AT&T Stadium): Tennessee Titans 30–51 Dallas Cowboys.",
-    "Cam Ward syötti: 21/30, 248 jaardia, 2 TD. Tony Pollard juoksi: 21 yritystä, 110 jaardia. Chimere Dike nappasi: 6 koppia, 69 jaardia.",
-    "Ottelun jälkeen tilanne 1–9."
+    "The Tennessee Titans fell to the Dallas Cowboys 51–30 at AT&T Stadium.",
+    "Titans: Cam Ward 21/30, 248 yds, 2 TD; Tony Pollard 21 car, 110 yds; Chimere Dike 6 rec, 69 yds.",
+    "Record after the game: 1–9."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "@JAX",
    "pf": 20,
    "pa": 37,
-   "head": "Cam Ward syötti 253 jaardia ja 1 TD:n",
+   "head": "Cam Ward throws for 253 yards, 1 TD",
    "recap": [
-    "Vierasottelu (EverBank Stadium): Tennessee Titans 20–37 Jacksonville Jaguars.",
-    "Cam Ward syötti: 27/36, 253 jaardia, 1 TD. Tony Pollard juoksi: 20 yritystä, 75 jaardia. Carnell Tate nappasi: 8 koppia, 141 jaardia.",
-    "Ottelun jälkeen tilanne 1–10."
+    "The Tennessee Titans fell to the Jacksonville Jaguars 37–20 at EverBank Stadium.",
+    "Titans: Cam Ward 27/36, 253 yds, 1 TD; Tony Pollard 20 car, 75 yds; Carnell Tate 8 rec, 141 yds.",
+    "Record after the game: 1–10."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "WAS",
    "pf": 27,
    "pa": 20,
-   "head": "Cam Ward syötti 285 jaardia ja 2 TD:tä",
+   "head": "Cam Ward throws for 285 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Nissan Stadium): Tennessee Titans 27–20 Washington Commanders.",
-    "Cam Ward syötti: 19/25, 285 jaardia, 2 TD. Tony Pollard juoksi: 37 yritystä, 105 jaardia. Carnell Tate nappasi: 6 koppia, 187 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–10."
+    "The Tennessee Titans beat the Washington Commanders 27–20 at Nissan Stadium.",
+    "Titans: Cam Ward 19/25, 285 yds, 2 TD; Tony Pollard 37 car, 105 yds; Carnell Tate 6 rec, 187 yds, 1 TD.",
+    "Record after the game: 2–10."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "@DET",
    "pf": 24,
    "pa": 31,
-   "head": "Cam Ward syötti 256 jaardia ja 2 TD:tä",
+   "head": "Cam Ward throws for 256 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Ford Field): Tennessee Titans 24–31 Detroit Lions.",
-    "Cam Ward syötti: 29/40, 256 jaardia, 2 TD. Tony Pollard juoksi: 18 yritystä, 62 jaardia, 1 TD. Carnell Tate nappasi: 6 koppia, 112 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–11."
+    "The Tennessee Titans fell to the Detroit Lions 31–24 at Ford Field.",
+    "Titans: Cam Ward 29/40, 256 yds, 2 TD; Tony Pollard 18 car, 62 yds, 1 TD; Carnell Tate 6 rec, 112 yds, 1 TD.",
+    "Record after the game: 2–11."
    ]
   },
   {
    "wk": 15,
    "opp": "IND",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Kotona Indianapolis Colts (4–9)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "vs. Indianapolis Colts (4–9)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "Tennessee Titans (2–11) isännöi Indianapolis Colts -joukkueen (4–9), Nissan Stadium.",
-    "Tennessee Titans: 14. sijalla, AFC. Indianapolis Colts: 11. sijalla, AFC.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The Tennessee Titans (2–11) host the Indianapolis Colts (4–9) at Nissan Stadium.",
+    "Tennessee Titans: 14th in the AFC. Indianapolis Colts: 11th in the AFC."
    ]
   },
   {
    "wk": 16,
    "opp": "@LV",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T21:05Z",
    "future": true,
-   "when": "Su 27.12. · 16.05 ET = 23.05 Suomen aikaa · Fox"
+   "when": "Sun, Dec 27 · 4:05 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "PIT",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
   },
   {
    "wk": 18,
    "opp": "@HOU",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Cam Ward",
    "short": "Ward",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 24,
    "ht": "6'2",
    "wt": 219,
@@ -236,20 +239,20 @@
    "col": "Miami",
    "st": [
     [
-     "2 756",
-     "Syöttöjaardit"
+     "2,756",
+     "Passing yards"
     ],
     [
      "15",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "6",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "237",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Tony Pollard",
    "short": "Pollard",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 29,
    "ht": "6'0",
    "wt": 209,
@@ -271,22 +274,22 @@
    "st": [
     [
      "980",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "7",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "33",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "171",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Nicholas Singleton"
@@ -306,11 +309,11 @@
    "st": [
     [
      "285",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "34",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 80,
@@ -323,14 +326,14 @@
    "name": "Dan Moore Jr.",
    "short": "Moore Jr.",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 28,
    "ht": "6'5",
    "wt": 315,
    "exp": 6,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "James Hudson III"
@@ -341,7 +344,7 @@
    "name": "Chandler Zavala",
    "short": "Zavala",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 27,
    "ht": "6'5",
    "wt": 330,
@@ -358,7 +361,7 @@
    "name": "Austin Schlottmann",
    "short": "Schlottmann",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 31,
    "ht": "6'6",
    "wt": 300,
@@ -375,7 +378,7 @@
    "name": "Atonio Mafi",
    "short": "Mafi",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 26,
    "ht": "6'3",
    "wt": 330,
@@ -392,14 +395,14 @@
    "name": "JC Latham",
    "short": "Latham",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 23,
    "ht": "6'6",
    "wt": 342,
    "exp": 3,
    "col": "Alabama",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "James Hudson III"
@@ -410,7 +413,7 @@
    "name": "Carnell Tate",
    "short": "Tate",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 21,
    "ht": "6'2",
    "wt": 192,
@@ -419,15 +422,15 @@
    "st": [
     [
      "911",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "56",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -440,7 +443,7 @@
    "name": "Elic Ayomanor",
    "short": "Ayomanor",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 23,
    "ht": "6'2",
    "wt": 206,
@@ -449,15 +452,15 @@
    "st": [
     [
      "407",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "29",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -470,7 +473,7 @@
    "name": "Xavier Restrepo",
    "short": "Restrepo",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 24,
    "ht": "5'10",
    "wt": 202,
@@ -479,11 +482,11 @@
    "st": [
     [
      "111",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "16",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 19,
@@ -496,7 +499,7 @@
    "name": "Jacob Martin",
    "short": "Martin",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 31,
    "ht": "6'2",
    "wt": 242,
@@ -505,11 +508,11 @@
    "st": [
     [
      "22",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "9,5",
-     "Säkit"
+     "9.5",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -522,7 +525,7 @@
    "name": "John Franklin-Myers",
    "short": "Franklin-Myers",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 30,
    "ht": "6'4",
    "wt": 288,
@@ -531,14 +534,14 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,5",
-     "Säkit"
+     "1.5",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 42,
    "y": 40,
    "bk": "Jackie Marshall"
@@ -549,7 +552,7 @@
    "name": "Solomon Thomas",
    "short": "Thomas",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 30,
    "ht": "6'2",
    "wt": 285,
@@ -558,7 +561,7 @@
    "st": [
     [
      "22",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 58,
@@ -571,7 +574,7 @@
    "name": "Jermaine Johnson II",
    "short": "Johnson II",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 27,
    "ht": "6'5",
    "wt": 254,
@@ -580,11 +583,11 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -597,7 +600,7 @@
    "name": "Cedric Gray",
    "short": "Gray",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 24,
    "ht": "6'2",
    "wt": 234,
@@ -606,15 +609,15 @@
    "st": [
     [
      "81",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 30,
@@ -627,7 +630,7 @@
    "name": "Anthony Hill Jr.",
    "short": "Hill Jr.",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 21,
    "ht": "6'2",
    "wt": 238,
@@ -636,11 +639,11 @@
    "st": [
     [
      "123",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -653,7 +656,7 @@
    "name": "Cody Barton",
    "short": "Barton",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 30,
    "ht": "6'2",
    "wt": 237,
@@ -662,7 +665,7 @@
    "st": [
     [
      "39",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 70,
@@ -675,7 +678,7 @@
    "name": "Joshua Williams",
    "short": "Williams",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 27,
    "ht": "6'3",
    "wt": 193,
@@ -684,7 +687,7 @@
    "st": [
     [
      "38",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 7,
@@ -706,14 +709,14 @@
    "st": [
     [
      "50",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "Terrell Burgess"
@@ -733,7 +736,7 @@
    "st": [
     [
      "76",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 36,
@@ -746,7 +749,7 @@
    "name": "Cor'Dale Flott",
    "short": "Flott",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 25,
    "ht": "6'2",
    "wt": 175,
@@ -755,11 +758,11 @@
    "st": [
     [
      "39",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -789,7 +792,7 @@
    "name": "Thomas Morstead",
    "short": "Morstead",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 40,
    "ht": "6'4",
    "wt": 225,
@@ -806,7 +809,7 @@
    "name": "Joey Slye",
    "short": "Slye",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 30,
    "ht": "5'11",
    "wt": 213,
@@ -823,7 +826,7 @@
    "name": "Xavier Restrepo",
    "short": "Restrepo",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "5'10",
    "wt": 202,
@@ -832,11 +835,11 @@
    "st": [
     [
      "111",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "16",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -852,7 +855,7 @@
     "name": "Mitchell Trubisky",
     "short": "Trubisky",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 32,
     "ht": "6'3",
     "wt": 222,
@@ -867,7 +870,7 @@
     "name": "Nicholas Singleton",
     "short": "Singleton",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 22,
     "ht": "6'0",
     "wt": 219,
@@ -876,18 +879,18 @@
     "st": [
      [
       "19",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "5",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 19 juoksujaardia"
+    "desc": "RB · 19 rush yds"
    },
    {
     "u": "off",
@@ -904,18 +907,18 @@
     "st": [
      [
       "106",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "17",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 106 vastaanottojaardia"
+    "desc": "TE · 106 rec yds"
    },
    {
     "u": "off",
@@ -923,7 +926,7 @@
     "name": "James Hudson III",
     "short": "Hudson III",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 27,
     "ht": "6'5",
     "wt": 310,
@@ -938,7 +941,7 @@
     "name": "Pat Coogan",
     "short": "Coogan",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 24,
     "ht": "6'5",
     "wt": 310,
@@ -953,7 +956,7 @@
     "name": "Fernando Carmona",
     "short": "Carmona",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 24,
     "ht": "6'5",
     "wt": 316,
@@ -968,7 +971,7 @@
     "name": "Calvin Ridley",
     "short": "Ridley",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 31,
     "ht": "6'1",
     "wt": 190,
@@ -977,18 +980,18 @@
     "st": [
      [
       "168",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "12",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 168 vastaanottojaardia"
+    "desc": "WR · 168 rec yds"
    },
    {
     "u": "off",
@@ -996,7 +999,7 @@
     "name": "Wan'Dale Robinson",
     "short": "Robinson",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 25,
     "ht": "5'8",
     "wt": 185,
@@ -1005,19 +1008,19 @@
     "st": [
      [
       "272",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "38",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "3",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "WR · 272 vastaanottojaardia"
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 272 rec yds"
    }
   ],
   "def": [
@@ -1027,7 +1030,7 @@
     "name": "Keldric Faulk",
     "short": "Faulk",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 22,
     "ht": "6'5",
     "wt": 274,
@@ -1036,14 +1039,14 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 16 taklausta"
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1051,7 +1054,7 @@
     "name": "Jackie Marshall",
     "short": "Marshall",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 23,
     "ht": "6'2",
     "wt": 293,
@@ -1066,7 +1069,7 @@
     "name": "Nazir Stackhouse",
     "short": "Stackhouse",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 24,
     "ht": "6'4",
     "wt": 327,
@@ -1075,10 +1078,10 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DT · 15 taklausta"
+    "desc": "DT · 15 tackles"
    },
    {
     "u": "def",
@@ -1086,7 +1089,7 @@
     "name": "Oluwafemi Oladejo",
     "short": "Oladejo",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 23,
     "ht": "6'3",
     "wt": 259,
@@ -1095,14 +1098,14 @@
     "st": [
      [
       "24",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 24 taklausta"
+    "desc": "DE · 24 tackles"
    },
    {
     "u": "def",
@@ -1110,7 +1113,7 @@
     "name": "Dorian Mausi",
     "short": "Mausi",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 24,
     "ht": "6'1",
     "wt": 234,
@@ -1119,10 +1122,10 @@
     "st": [
      [
       "12",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 12 taklausta"
+    "desc": "OLB · 12 tackles"
    },
    {
     "u": "def",
@@ -1130,7 +1133,7 @@
     "name": "Tatum Bethune",
     "short": "Bethune",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 25,
     "ht": "6'1",
     "wt": 230,
@@ -1144,14 +1147,14 @@
     "name": "James Williams Sr.",
     "short": "Williams Sr.",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 23,
     "ht": "6'4",
     "wt": 232,
     "exp": 3,
     "col": "Miami",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "OLB"
    },
    {
@@ -1160,7 +1163,7 @@
     "name": "Corey Thornton",
     "short": "Thornton",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "6'1",
     "wt": 195,
@@ -1220,39 +1223,39 @@
  },
  "kpis": [
   [
-   "316,8",
-   "jaardia / ottelu"
+   "316.8",
+   "passing yards per game"
   ],
   [
-   "104,8",
-   "juoksujaardia / ottelu"
+   "104.8",
+   "rushing yards per game"
   ],
   [
    "26",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "13",
-   "riistoa (9 INT, 4 kaatunutta palloa)"
+   "takeaways (9 INT, 4 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-110",
-   "pisteero kaudella (268 tehty, 378 päästetty)"
+   "point differential (268 scored, 378 allowed)"
   ],
   [
    "1–5",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "1–6",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "92,0 %",
-   "kenttämaaleista onnistunut (23/25)"
+   "92.0%",
+   "field goals made (23 of 25)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

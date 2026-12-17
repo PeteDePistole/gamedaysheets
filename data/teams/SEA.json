@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Mike Macdonald",
   "season": 2026,
   "record": "8–5",
-  "ppg": "24,2",
-  "papg": "16,5",
+  "ppg": "24.2",
+  "papg": "16.5",
   "color": "#002a5c",
   "color2": "#69be28"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "PHI",
   "title": "Philadelphia Eagles (4–9)",
-  "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
-  "short": "LA 19.12."
+  "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
+  "short": "SAT 12/19",
+  "kick": "2026-12-19T22:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "NE",
    "pf": 13,
    "pa": 10,
-   "head": "Drew Lock syötti 187 jaardia ja 1 TD:n",
+   "head": "Drew Lock throws for 187 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 13–10 New England Patriots.",
-    "Drew Lock syötti: 16/22, 187 jaardia, 1 TD. Jadarian Price juoksi: 10 yritystä, 52 jaardia. Jaxon Smith-Njigba nappasi: 8 koppia, 122 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Seattle Seahawks beat the New England Patriots 13–10 at Lumen Field.",
+    "Seahawks: Drew Lock 16/22, 187 yds, 1 TD; Jadarian Price 10 car, 52 yds; Jaxon Smith-Njigba 8 rec, 122 yds, 1 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@ARI",
    "pf": 31,
    "pa": 7,
-   "head": "Drew Lock syötti 235 jaardia ja 3 TD:tä",
+   "head": "Drew Lock throws for 235 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (State Farm Stadium): Seattle Seahawks 31–7 Arizona Cardinals.",
-    "Drew Lock syötti: 19/26, 235 jaardia, 3 TD. Emanuel Wilson juoksi: 21 yritystä, 92 jaardia. Jaxon Smith-Njigba nappasi: 9 koppia, 155 jaardia, 3 TD.",
-    "Ottelun jälkeen tilanne 2–0."
+    "The Seattle Seahawks beat the Arizona Cardinals 31–7 at State Farm Stadium.",
+    "Seahawks: Drew Lock 19/26, 235 yds, 3 TD; Emanuel Wilson 21 car, 92 yds; Jaxon Smith-Njigba 9 rec, 155 yds, 3 TD.",
+    "Record after the game: 2–0."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "@WAS",
    "pf": 31,
    "pa": 33,
-   "head": "Sam Darnold syötti 379 jaardia ja 4 TD:tä",
+   "head": "Sam Darnold throws for 379 yards, 4 TDs",
    "recap": [
-    "Vierasottelu (Northwest Stadium): Seattle Seahawks 31–33 Washington Commanders.",
-    "Sam Darnold syötti: 31/45, 379 jaardia, 4 TD, 2 sieppausta. Jadarian Price juoksi: 5 yritystä, 15 jaardia. Jaxon Smith-Njigba nappasi: 10 koppia, 128 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Seattle Seahawks fell to the Washington Commanders 33–31 at Northwest Stadium.",
+    "Seahawks: Sam Darnold 31/45, 379 yds, 4 TD, 2 INT; Jadarian Price 5 car, 15 yds; Jaxon Smith-Njigba 10 rec, 128 yds, 2 TD.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "LAC",
    "pf": 30,
    "pa": 23,
-   "head": "Sam Darnold syötti 168 jaardia ja 2 TD:tä",
+   "head": "Sam Darnold throws for 168 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 30–23 Los Angeles Chargers.",
-    "Sam Darnold syötti: 13/22, 168 jaardia, 2 TD, 1 sieppausta. Emanuel Wilson juoksi: 21 yritystä, 81 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 5 koppia, 76 jaardia.",
-    "Ottelun jälkeen tilanne 3–1."
+    "The Seattle Seahawks beat the Los Angeles Chargers 30–23 at Lumen Field.",
+    "Seahawks: Sam Darnold 13/22, 168 yds, 2 TD, 1 INT; Emanuel Wilson 21 car, 81 yds, 1 TD; Jaxon Smith-Njigba 5 rec, 76 yds.",
+    "Record after the game: 3–1."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "SF",
    "pf": 29,
    "pa": 32,
-   "head": "Sam Darnold syötti 195 jaardia ja 1 TD:n",
+   "head": "Sam Darnold throws for 195 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 29–32 San Francisco 49ers.",
-    "Sam Darnold syötti: 18/29, 195 jaardia, 1 TD, 2 sieppausta. Emanuel Wilson juoksi: 20 yritystä, 61 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 5 koppia, 102 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Seattle Seahawks fell to the San Francisco 49ers 32–29 at Lumen Field.",
+    "Seahawks: Sam Darnold 18/29, 195 yds, 1 TD, 2 INT; Emanuel Wilson 20 car, 61 yds, 1 TD; Jaxon Smith-Njigba 5 rec, 102 yds, 1 TD.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -91,11 +92,11 @@
    "pf": 14,
    "pa": 17,
    "ot": true,
-   "head": "Sam Darnold syötti 278 jaardia",
+   "head": "Sam Darnold throws for 278 yards",
    "recap": [
-    "Vierasottelu (Empower Field at Mile High): Seattle Seahawks 14–17 Denver Broncos jatkoajalla.",
-    "Sam Darnold syötti: 27/51, 278 jaardia, 2 sieppausta. Emanuel Wilson juoksi: 14 yritystä, 52 jaardia. Jaxon Smith-Njigba nappasi: 12 koppia, 134 jaardia.",
-    "Ottelun jälkeen tilanne 3–3."
+    "The Seattle Seahawks fell to the Denver Broncos 17–14 in overtime at Empower Field at Mile High.",
+    "Seahawks: Sam Darnold 27/51, 278 yds, 2 INT; Emanuel Wilson 14 car, 52 yds; Jaxon Smith-Njigba 12 rec, 134 yds.",
+    "Record after the game: 3–3."
    ]
   },
   {
@@ -103,11 +104,11 @@
    "opp": "KC",
    "pf": 20,
    "pa": 3,
-   "head": "Sam Darnold syötti 257 jaardia ja 1 TD:n",
+   "head": "Sam Darnold throws for 257 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 20–3 Kansas City Chiefs.",
-    "Sam Darnold syötti: 20/28, 257 jaardia, 1 TD, 1 sieppausta. Emanuel Wilson juoksi: 24 yritystä, 100 jaardia, 1 TD. Jaxon Smith-Njigba nappasi: 9 koppia, 150 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–3."
+    "The Seattle Seahawks beat the Kansas City Chiefs 20–3 at Lumen Field.",
+    "Seahawks: Sam Darnold 20/28, 257 yds, 1 TD, 1 INT; Emanuel Wilson 24 car, 100 yds, 1 TD; Jaxon Smith-Njigba 9 rec, 150 yds, 1 TD.",
+    "Record after the game: 4–3."
    ]
   },
   {
@@ -115,11 +116,11 @@
    "opp": "CHI",
    "pf": 17,
    "pa": 34,
-   "head": "Sam Darnold syötti 188 jaardia ja 2 TD:tä",
+   "head": "Sam Darnold throws for 188 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 17–34 Chicago Bears.",
-    "Sam Darnold syötti: 17/34, 188 jaardia, 2 TD, 1 sieppausta. Jadarian Price juoksi: 10 yritystä, 29 jaardia. Jaxon Smith-Njigba nappasi: 6 koppia, 118 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 4–4."
+    "The Seattle Seahawks fell to the Chicago Bears 34–17 at Lumen Field.",
+    "Seahawks: Sam Darnold 17/34, 188 yds, 2 TD, 1 INT; Jadarian Price 10 car, 29 yds; Jaxon Smith-Njigba 6 rec, 118 yds, 1 TD.",
+    "Record after the game: 4–4."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "opp": "ARI",
    "pf": 17,
    "pa": 3,
-   "head": "Drew Lock syötti 175 jaardia ja 1 TD:n",
+   "head": "Drew Lock throws for 175 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 17–3 Arizona Cardinals.",
-    "Drew Lock syötti: 19/28, 175 jaardia, 1 TD. Zach Charbonnet juoksi: 16 yritystä, 77 jaardia. Jadarian Price nappasi: 4 koppia, 54 jaardia.",
-    "Ottelun jälkeen tilanne 5–4."
+    "The Seattle Seahawks beat the Arizona Cardinals 17–3 at Lumen Field.",
+    "Seahawks: Drew Lock 19/28, 175 yds, 1 TD; Zach Charbonnet 16 car, 77 yds; Jadarian Price 4 rec, 54 yds.",
+    "Record after the game: 5–4."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "@LV",
    "pf": 21,
    "pa": 13,
-   "head": "Drew Lock syötti 240 jaardia ja 2 TD:tä",
+   "head": "Drew Lock throws for 240 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Allegiant Stadium): Seattle Seahawks 21–13 Las Vegas Raiders.",
-    "Drew Lock syötti: 14/17, 240 jaardia, 2 TD. Zach Charbonnet juoksi: 20 yritystä, 94 jaardia. Jaxon Smith-Njigba nappasi: 8 koppia, 171 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–4."
+    "The Seattle Seahawks beat the Las Vegas Raiders 21–13 at Allegiant Stadium.",
+    "Seahawks: Drew Lock 14/17, 240 yds, 2 TD; Zach Charbonnet 20 car, 94 yds; Jaxon Smith-Njigba 8 rec, 171 yds, 1 TD.",
+    "Record after the game: 6–4."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "@SF",
    "pf": 17,
    "pa": 20,
-   "head": "Sam Darnold syötti 211 jaardia ja 2 TD:tä",
+   "head": "Sam Darnold throws for 211 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Levi's Stadium): Seattle Seahawks 17–20 San Francisco 49ers.",
-    "Sam Darnold syötti: 19/27, 211 jaardia, 2 TD, 2 sieppausta. Zach Charbonnet juoksi: 15 yritystä, 58 jaardia. Jaxon Smith-Njigba nappasi: 7 koppia, 138 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–5."
+    "The Seattle Seahawks fell to the San Francisco 49ers 20–17 at Levi's Stadium.",
+    "Seahawks: Sam Darnold 19/27, 211 yds, 2 TD, 2 INT; Zach Charbonnet 15 car, 58 yds; Jaxon Smith-Njigba 7 rec, 138 yds, 1 TD.",
+    "Record after the game: 6–5."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "DAL",
    "pf": 36,
    "pa": 10,
-   "head": "Sam Darnold syötti 137 jaardia",
+   "head": "Sam Darnold throws for 137 yards",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 36–10 Dallas Cowboys.",
-    "Sam Darnold syötti: 10/14, 137 jaardia. Zach Charbonnet juoksi: 23 yritystä, 111 jaardia, 2 TD. AJ Barner nappasi: 1 koppi, 34 jaardia.",
-    "Ottelun jälkeen tilanne 7–5."
+    "The Seattle Seahawks beat the Dallas Cowboys 36–10 at Lumen Field.",
+    "Seahawks: Sam Darnold 10/14, 137 yds; Zach Charbonnet 23 car, 111 yds, 2 TD; AJ Barner 1 rec, 34 yds.",
+    "Record after the game: 7–5."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "NYG",
    "pf": 38,
    "pa": 10,
-   "head": "Sam Darnold syötti 234 jaardia ja 5 TD:tä",
+   "head": "Sam Darnold throws for 234 yards, 5 TDs",
    "recap": [
-    "Kotiottelu (Lumen Field): Seattle Seahawks 38–10 New York Giants.",
-    "Sam Darnold syötti: 14/18, 234 jaardia, 5 TD. Emanuel Wilson juoksi: 10 yritystä, 72 jaardia. Jaxon Smith-Njigba nappasi: 7 koppia, 171 jaardia, 3 TD.",
-    "Ottelun jälkeen tilanne 8–5."
+    "The Seattle Seahawks beat the New York Giants 38–10 at Lumen Field.",
+    "Seahawks: Sam Darnold 14/18, 234 yds, 5 TD; Emanuel Wilson 10 car, 72 yds; Jaxon Smith-Njigba 7 rec, 171 yds, 3 TD.",
+    "Record after the game: 8–5."
    ]
   },
   {
    "wk": 15,
    "opp": "@PHI",
-   "label": "LA 19.12.",
+   "label": "SAT 12/19",
+   "kick": "2026-12-19T22:00Z",
    "upcoming": true,
-   "head": "Vieraissa Philadelphia Eagles (4–9)",
-   "when": "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox",
+   "head": "at Philadelphia Eagles (4–9)",
+   "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
    "preview": [
-    "Seattle Seahawks (8–5) kohtaa vieraissa Philadelphia Eagles -joukkueen (4–9), Lincoln Financial Field.",
-    "Seattle Seahawks: 2. sijalla, NFC West. Philadelphia Eagles: 4. sijalla, NFC East.",
-    "La 19.12. · 17.00 ET = su 00.00 Suomen aikaa · Fox."
+    "The Seattle Seahawks (8–5) visit the Philadelphia Eagles (4–9) at Lincoln Financial Field.",
+    "Seattle Seahawks: 2nd in NFC West. Philadelphia Eagles: 4th in NFC East."
    ]
   },
   {
    "wk": 16,
    "opp": "LAR",
-   "label": "PE 25.12.",
+   "label": "FRI 12/25",
+   "kick": "2026-12-26T01:15Z",
    "future": true,
-   "when": "Pe 25.12. · 20.15 ET = la 03.15 Suomen aikaa · Fox"
+   "when": "Fri, Dec 25 · 8:15 PM ET · Fox"
   },
   {
    "wk": 17,
    "opp": "@CAR",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "@LAR",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Sam Darnold",
    "short": "Darnold",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 29,
    "ht": "6'3",
    "wt": 225,
@@ -236,20 +239,20 @@
    "col": "USC",
    "st": [
     [
-     "2 060",
-     "Syöttöjaardit"
+     "2,060",
+     "Passing yards"
     ],
     [
      "17",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "11",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "106",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -262,7 +265,7 @@
    "name": "Zach Charbonnet",
    "short": "Charbonnet",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 25,
    "ht": "6'1",
    "wt": 220,
@@ -271,19 +274,19 @@
    "st": [
     [
      "428",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "2",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "11",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "65",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -305,15 +308,15 @@
    "st": [
     [
      "289",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "32",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -326,7 +329,7 @@
    "name": "Charles Cross",
    "short": "Cross",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 26,
    "ht": "6'5",
    "wt": 317,
@@ -343,14 +346,14 @@
    "name": "Quenton Nelson",
    "short": "Nelson",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 30,
    "ht": "6'5",
    "wt": 330,
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 40,
    "y": 48,
    "bk": "Beau Stephens"
@@ -361,7 +364,7 @@
    "name": "Jalen Sundell",
    "short": "Sundell",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 27,
    "ht": "6'5",
    "wt": 301,
@@ -378,7 +381,7 @@
    "name": "Grey Zabel",
    "short": "Zabel",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 24,
    "ht": "6'6",
    "wt": 316,
@@ -395,7 +398,7 @@
    "name": "Abraham Lucas",
    "short": "Lucas",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 28,
    "ht": "6'6",
    "wt": 322,
@@ -412,7 +415,7 @@
    "name": "Jaxon Smith-Njigba",
    "short": "Smith-Njigba",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 24,
    "ht": "6'0",
    "wt": 197,
@@ -420,16 +423,16 @@
    "col": "Ohio State",
    "st": [
     [
-     "1 548",
-     "Vastaanottojaardit"
+     "1,548",
+     "Receiving yards"
     ],
     [
      "95",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "14",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -442,7 +445,7 @@
    "name": "Rashid Shaheed",
    "short": "Shaheed",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 28,
    "ht": "6'0",
    "wt": 180,
@@ -451,11 +454,11 @@
    "st": [
     [
      "210",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "21",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 93,
@@ -468,7 +471,7 @@
    "name": "Cooper Kupp",
    "short": "Kupp",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 33,
    "ht": "6'1",
    "wt": 205,
@@ -477,15 +480,15 @@
    "st": [
     [
      "324",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "29",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -498,7 +501,7 @@
    "name": "Leonard Williams",
    "short": "Williams",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 32,
    "ht": "6'5",
    "wt": 310,
@@ -507,11 +510,11 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -533,11 +536,11 @@
    "st": [
     [
      "51",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "7,0",
-     "Säkit"
+     "7.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -550,7 +553,7 @@
    "name": "Jarran Reed",
    "short": "Reed",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 33,
    "ht": "6'3",
    "wt": 315,
@@ -559,11 +562,11 @@
    "st": [
     [
      "20",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -576,7 +579,7 @@
    "name": "DeMarcus Lawrence",
    "short": "Lawrence",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 34,
    "ht": "6'3",
    "wt": 254,
@@ -585,14 +588,14 @@
    "st": [
     [
      "31",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr."
@@ -603,7 +606,7 @@
    "name": "Drake Thomas",
    "short": "Thomas",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 26,
    "ht": "5'11",
    "wt": 228,
@@ -612,15 +615,15 @@
    "st": [
     [
      "68",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -633,7 +636,7 @@
    "name": "Ernest Jones IV",
    "short": "Jones IV",
    "pos": "ILB",
-   "role": "Linebacker",
+   "role": "Inside linebacker",
    "age": 27,
    "ht": "6'2",
    "wt": 233,
@@ -642,15 +645,15 @@
    "st": [
     [
      "123",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 60,
@@ -663,7 +666,7 @@
    "name": "Uchenna Nwosu",
    "short": "Nwosu",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'2",
    "wt": 265,
@@ -672,15 +675,15 @@
    "st": [
     [
      "18",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 80,
@@ -693,7 +696,7 @@
    "name": "Devon Witherspoon",
    "short": "Witherspoon",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'0",
    "wt": 185,
@@ -702,15 +705,15 @@
    "st": [
     [
      "72",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "3,0",
-     "Säkit"
+     "3.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -732,14 +735,14 @@
    "st": [
     [
      "34",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Out",
    "x": 64,
    "y": 74,
    "bk": "Rodney Thomas II"
@@ -759,15 +762,15 @@
    "st": [
     [
      "60",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -780,7 +783,7 @@
    "name": "Josh Jobe",
    "short": "Jobe",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 28,
    "ht": "5'11",
    "wt": 190,
@@ -789,11 +792,11 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "2",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -823,7 +826,7 @@
    "name": "Michael Dickson",
    "short": "Dickson",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 30,
    "ht": "6'2",
    "wt": 208,
@@ -840,7 +843,7 @@
    "name": "Jason Myers",
    "short": "Myers",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 35,
    "ht": "5'10",
    "wt": 190,
@@ -857,7 +860,7 @@
    "name": "Rashid Shaheed",
    "short": "Shaheed",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 28,
    "ht": "6'0",
    "wt": 180,
@@ -866,15 +869,15 @@
    "st": [
     [
      "210",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "39",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "21",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -890,7 +893,7 @@
     "name": "Jalen Milroe",
     "short": "Milroe",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 24,
     "ht": "6'2",
     "wt": 216,
@@ -905,7 +908,7 @@
     "name": "Emanuel Wilson",
     "short": "Wilson",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 27,
     "ht": "5'10",
     "wt": 226,
@@ -914,22 +917,22 @@
     "st": [
      [
       "562",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "3",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "80",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 562 juoksujaardia"
+    "desc": "RB · 562 rush yds"
    },
    {
     "u": "off",
@@ -946,18 +949,18 @@
     "st": [
      [
       "30",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 30 vastaanottojaardia"
+    "desc": "TE · 30 rec yds"
    },
    {
     "u": "off",
@@ -965,7 +968,7 @@
     "name": "Josh Jones",
     "short": "Jones",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 29,
     "ht": "6'7",
     "wt": 339,
@@ -980,7 +983,7 @@
     "name": "Beau Stephens",
     "short": "Stephens",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 24,
     "ht": "6'5",
     "wt": 315,
@@ -995,7 +998,7 @@
     "name": "Olu Oluwatimi",
     "short": "Oluwatimi",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 27,
     "ht": "6'3",
     "wt": 309,
@@ -1010,7 +1013,7 @@
     "name": "Tory Horton",
     "short": "Horton",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "6'2",
     "wt": 196,
@@ -1019,18 +1022,18 @@
     "st": [
      [
       "115",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "10",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 115 vastaanottojaardia"
+    "desc": "WR · 115 rec yds"
    },
    {
     "u": "off",
@@ -1038,14 +1041,14 @@
     "name": "Irv Charles",
     "short": "Charles",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 29,
     "ht": "6'4",
     "wt": 219,
     "exp": 4,
     "col": "IU Pennsylvania",
     "st": [],
-    "inj": "Epävarma",
+    "inj": "Questionable",
     "desc": "WR"
    }
   ],
@@ -1056,7 +1059,7 @@
     "name": "Mike Morris",
     "short": "Morris",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 25,
     "ht": "6'6",
     "wt": 306,
@@ -1065,14 +1068,14 @@
     "st": [
      [
       "17",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 17 taklausta"
+    "desc": "DE · 17 tackles"
    },
    {
     "u": "def",
@@ -1089,10 +1092,10 @@
     "st": [
      [
       "9",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "NT · 9 taklausta"
+    "desc": "NT · 9 tackles"
    },
    {
     "u": "def",
@@ -1100,7 +1103,7 @@
     "name": "Rylie Mills",
     "short": "Mills",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 25,
     "ht": "6'5",
     "wt": 296,
@@ -1109,14 +1112,14 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 16 taklausta"
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1124,7 +1127,7 @@
     "name": "Dante Fowler Jr.",
     "short": "Fowler Jr.",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 32,
     "ht": "6'3",
     "wt": 264,
@@ -1133,14 +1136,14 @@
     "st": [
      [
       "12",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "4,0",
-      "Säkit"
+      "4.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 12 taklausta"
+    "desc": "OLB · 12 tackles"
    },
    {
     "u": "def",
@@ -1148,7 +1151,7 @@
     "name": "Tyrice Knight",
     "short": "Knight",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 25,
     "ht": "6'0",
     "wt": 233,
@@ -1157,10 +1160,10 @@
     "st": [
      [
       "22",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 22 taklausta"
+    "desc": "ILB · 22 tackles"
    },
    {
     "u": "def",
@@ -1168,7 +1171,7 @@
     "name": "Patrick O'Connell",
     "short": "O'Connell",
     "pos": "ILB",
-    "role": "Linebacker",
+    "role": "Inside linebacker",
     "age": 27,
     "ht": "6'1",
     "wt": 231,
@@ -1177,10 +1180,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "ILB · 13 taklausta"
+    "desc": "ILB · 13 tackles"
    },
    {
     "u": "def",
@@ -1188,7 +1191,7 @@
     "name": "Derick Hall",
     "short": "Hall",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 25,
     "ht": "6'3",
     "wt": 260,
@@ -1197,14 +1200,14 @@
     "st": [
      [
       "33",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "5,0",
-      "Säkit"
+      "5.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 33 taklausta"
+    "desc": "OLB · 33 tackles"
    },
    {
     "u": "def",
@@ -1212,7 +1215,7 @@
     "name": "Nehemiah Pritchett",
     "short": "Pritchett",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "6'0",
     "wt": 190,
@@ -1221,15 +1224,15 @@
     "st": [
      [
       "21",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "2",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "inj": "Epävarma",
-    "desc": "CB · 21 taklausta"
+    "inj": "Questionable",
+    "desc": "CB · 21 tackles"
    }
   ],
   "st": []
@@ -1282,43 +1285,43 @@
  },
  "kpis": [
   [
-   "347,2",
-   "jaardia / ottelu"
+   "347.2",
+   "passing yards per game"
   ],
   [
-   "123,2",
-   "juoksujaardia / ottelu"
+   "123.2",
+   "rushing yards per game"
   ],
   [
    "36",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "19",
-   "riistoa (13 INT, 6 kaatunutta palloa)"
+   "takeaways (13 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+99",
-   "pisteero kaudella (314 tehty, 215 päästetty)"
+   "point differential (314 scored, 215 allowed)"
   ],
   [
    "6–2",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–3",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "voittoa putkeen"
+   "straight wins"
   ],
   [
-   "87,5 %",
-   "kenttämaaleista onnistunut (21/24)"
+   "87.5%",
+   "field goals made (21 of 24)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

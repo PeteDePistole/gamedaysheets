@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Todd Monken",
   "season": 2026,
   "record": "8–5",
-  "ppg": "19,6",
-  "papg": "19,9",
+  "ppg": "19.6",
+  "papg": "19.9",
   "color": "#472a08",
   "color2": "#ff3c00"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "NYG",
   "title": "New York Giants (7–5–1)",
-  "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
-  "short": "SU 20.12."
+  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
+  "short": "SUN 12/20",
+  "kick": "2026-12-20T18:00Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@JAX",
    "pf": 10,
    "pa": 34,
-   "head": "Deshaun Watson syötti 205 jaardia ja 1 TD:n",
+   "head": "Deshaun Watson throws for 205 yards, 1 TD",
    "recap": [
-    "Vierasottelu (EverBank Stadium): Cleveland Browns 10–34 Jacksonville Jaguars.",
-    "Deshaun Watson syötti: 16/22, 205 jaardia, 1 TD, 1 sieppausta. Deshaun Watson juoksi: 6 yritystä, 38 jaardia. Denzel Boston nappasi: 2 koppia, 59 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 0–1."
+    "The Cleveland Browns fell to the Jacksonville Jaguars 34–10 at EverBank Stadium.",
+    "Browns: Deshaun Watson 16/22, 205 yds, 1 TD, 1 INT; Deshaun Watson 6 car, 38 yds; Denzel Boston 2 rec, 59 yds, 1 TD.",
+    "Record after the game: 0–1."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "@TB",
    "pf": 23,
    "pa": 19,
-   "head": "Deshaun Watson syötti 238 jaardia ja 2 TD:tä",
+   "head": "Deshaun Watson throws for 238 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Raymond James Stadium): Cleveland Browns 23–19 Tampa Bay Buccaneers.",
-    "Deshaun Watson syötti: 24/30, 238 jaardia, 2 TD. Deshaun Watson juoksi: 7 yritystä, 22 jaardia. Denzel Boston nappasi: 5 koppia, 95 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–1."
+    "The Cleveland Browns beat the Tampa Bay Buccaneers 23–19 at Raymond James Stadium.",
+    "Browns: Deshaun Watson 24/30, 238 yds, 2 TD; Deshaun Watson 7 car, 22 yds; Denzel Boston 5 rec, 95 yds, 1 TD.",
+    "Record after the game: 1–1."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "CAR",
    "pf": 21,
    "pa": 18,
-   "head": "Deshaun Watson syötti 144 jaardia ja 2 TD:tä",
+   "head": "Deshaun Watson throws for 144 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Huntington Bank Field): Cleveland Browns 21–18 Carolina Panthers.",
-    "Deshaun Watson syötti: 16/30, 144 jaardia, 2 TD. Quinshon Judkins juoksi: 18 yritystä, 70 jaardia. Harold Fannin Jr. nappasi: 7 koppia, 51 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 2–1."
+    "The Cleveland Browns beat the Carolina Panthers 21–18 at Huntington Bank Field.",
+    "Browns: Deshaun Watson 16/30, 144 yds, 2 TD; Quinshon Judkins 18 car, 70 yds; Harold Fannin Jr. 7 rec, 51 yds, 2 TD.",
+    "Record after the game: 2–1."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "PIT",
    "pf": 27,
    "pa": 24,
-   "head": "Deshaun Watson syötti 268 jaardia ja 1 TD:n",
+   "head": "Deshaun Watson throws for 268 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–24 Pittsburgh Steelers.",
-    "Deshaun Watson syötti: 24/33, 268 jaardia, 1 TD, 1 sieppausta. Quinshon Judkins juoksi: 17 yritystä, 53 jaardia, 1 TD. Denzel Boston nappasi: 4 koppia, 89 jaardia.",
-    "Ottelun jälkeen tilanne 3–1."
+    "The Cleveland Browns beat the Pittsburgh Steelers 27–24 at Huntington Bank Field.",
+    "Browns: Deshaun Watson 24/33, 268 yds, 1 TD, 1 INT; Quinshon Judkins 17 car, 53 yds, 1 TD; Denzel Boston 4 rec, 89 yds.",
+    "Record after the game: 3–1."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@NYJ",
    "pf": 12,
    "pa": 17,
-   "head": "Deshaun Watson syötti 155 jaardia ja 1 TD:n",
+   "head": "Deshaun Watson throws for 155 yards, 1 TD",
    "recap": [
-    "Vierasottelu (MetLife Stadium): Cleveland Browns 12–17 New York Jets.",
-    "Deshaun Watson syötti: 15/33, 155 jaardia, 1 TD. Quinshon Judkins juoksi: 14 yritystä, 44 jaardia. Isaiah Bond nappasi: 3 koppia, 74 jaardia.",
-    "Ottelun jälkeen tilanne 3–2."
+    "The Cleveland Browns fell to the New York Jets 17–12 at MetLife Stadium.",
+    "Browns: Deshaun Watson 15/33, 155 yds, 1 TD; Quinshon Judkins 14 car, 44 yds; Isaiah Bond 3 rec, 74 yds.",
+    "Record after the game: 3–2."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "BAL",
    "pf": 13,
    "pa": 10,
-   "head": "Deshaun Watson syötti 164 jaardia",
+   "head": "Deshaun Watson throws for 164 yards",
    "recap": [
-    "Kotiottelu (Huntington Bank Field): Cleveland Browns 13–10 Baltimore Ravens.",
-    "Deshaun Watson syötti: 16/26, 164 jaardia. Jaleel McLaughlin juoksi: 9 yritystä, 41 jaardia. Jerry Jeudy nappasi: 4 koppia, 69 jaardia.",
-    "Ottelun jälkeen tilanne 4–2."
+    "The Cleveland Browns beat the Baltimore Ravens 13–10 at Huntington Bank Field.",
+    "Browns: Deshaun Watson 16/26, 164 yds; Jaleel McLaughlin 9 car, 41 yds; Jerry Jeudy 4 rec, 69 yds.",
+    "Record after the game: 4–2."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "@TEN",
    "pf": 27,
    "pa": 24,
-   "head": "Deshaun Watson syötti 308 jaardia",
+   "head": "Deshaun Watson throws for 308 yards",
    "recap": [
-    "Vierasottelu (Nissan Stadium): Cleveland Browns 27–24 Tennessee Titans.",
-    "Deshaun Watson syötti: 25/36, 308 jaardia, 1 sieppausta. Quinshon Judkins juoksi: 17 yritystä, 96 jaardia, 2 TD. KC Concepcion nappasi: 8 koppia, 129 jaardia.",
-    "Ottelun jälkeen tilanne 5–2."
+    "The Cleveland Browns beat the Tennessee Titans 27–24 at Nissan Stadium.",
+    "Browns: Deshaun Watson 25/36, 308 yds, 1 INT; Quinshon Judkins 17 car, 96 yds, 2 TD; KC Concepcion 8 rec, 129 yds.",
+    "Record after the game: 5–2."
    ]
   },
   {
@@ -114,11 +115,11 @@
    "opp": "@PIT",
    "pf": 6,
    "pa": 27,
-   "head": "Deshaun Watson syötti 324 jaardia",
+   "head": "Deshaun Watson throws for 324 yards",
    "recap": [
-    "Vierasottelu (Acrisure Stadium): Cleveland Browns 6–27 Pittsburgh Steelers.",
-    "Deshaun Watson syötti: 27/39, 324 jaardia. Quinshon Judkins juoksi: 11 yritystä, 25 jaardia. Harold Fannin Jr. nappasi: 10 koppia, 154 jaardia.",
-    "Ottelun jälkeen tilanne 5–3."
+    "The Cleveland Browns fell to the Pittsburgh Steelers 27–6 at Acrisure Stadium.",
+    "Browns: Deshaun Watson 27/39, 324 yds; Quinshon Judkins 11 car, 25 yds; Harold Fannin Jr. 10 rec, 154 yds.",
+    "Record after the game: 5–3."
    ]
   },
   {
@@ -127,11 +128,11 @@
    "pf": 22,
    "pa": 23,
    "ot": true,
-   "head": "Shedeur Sanders syötti 297 jaardia ja 2 TD:tä",
+   "head": "Shedeur Sanders throws for 297 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Caesars Superdome): Cleveland Browns 22–23 New Orleans Saints jatkoajalla.",
-    "Shedeur Sanders syötti: 19/31, 297 jaardia, 2 TD. Quinshon Judkins juoksi: 15 yritystä, 43 jaardia. Denzel Boston nappasi: 6 koppia, 98 jaardia.",
-    "Ottelun jälkeen tilanne 5–4."
+    "The Cleveland Browns fell to the New Orleans Saints 23–22 in overtime at Caesars Superdome.",
+    "Browns: Shedeur Sanders 19/31, 297 yds, 2 TD; Quinshon Judkins 15 car, 43 yds; Denzel Boston 6 rec, 98 yds.",
+    "Record after the game: 5–4."
    ]
   },
   {
@@ -139,11 +140,11 @@
    "opp": "HOU",
    "pf": 27,
    "pa": 24,
-   "head": "Deshaun Watson syötti 312 jaardia",
+   "head": "Deshaun Watson throws for 312 yards",
    "recap": [
-    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–24 Houston Texans.",
-    "Deshaun Watson syötti: 25/40, 312 jaardia, 1 sieppausta. Deshaun Watson juoksi: 8 yritystä, 49 jaardia, 1 TD. Harold Fannin Jr. nappasi: 7 koppia, 91 jaardia.",
-    "Ottelun jälkeen tilanne 6–4."
+    "The Cleveland Browns beat the Houston Texans 27–24 at Huntington Bank Field.",
+    "Browns: Deshaun Watson 25/40, 312 yds, 1 INT; Deshaun Watson 8 car, 49 yds, 1 TD; Harold Fannin Jr. 7 rec, 91 yds.",
+    "Record after the game: 6–4."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "LV",
    "pf": 13,
    "pa": 16,
-   "head": "Deshaun Watson syötti 270 jaardia ja 1 TD:n",
+   "head": "Deshaun Watson throws for 270 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Huntington Bank Field): Cleveland Browns 13–16 Las Vegas Raiders.",
-    "Deshaun Watson syötti: 24/37, 270 jaardia, 1 TD. Quinshon Judkins juoksi: 12 yritystä, 42 jaardia. Jerry Jeudy nappasi: 5 koppia, 70 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 6–5."
+    "The Cleveland Browns fell to the Las Vegas Raiders 16–13 at Huntington Bank Field.",
+    "Browns: Deshaun Watson 24/37, 270 yds, 1 TD; Quinshon Judkins 12 car, 42 yds; Jerry Jeudy 5 rec, 70 yds, 1 TD.",
+    "Record after the game: 6–5."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "CIN",
    "pf": 27,
    "pa": 10,
-   "head": "Shedeur Sanders syötti 209 jaardia ja 2 TD:tä",
+   "head": "Shedeur Sanders throws for 209 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–10 Cincinnati Bengals.",
-    "Shedeur Sanders syötti: 14/21, 209 jaardia, 2 TD. Shedeur Sanders juoksi: 11 yritystä, 75 jaardia. KC Concepcion nappasi: 3 koppia, 84 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 7–5."
+    "The Cleveland Browns beat the Cincinnati Bengals 27–10 at Huntington Bank Field.",
+    "Browns: Shedeur Sanders 14/21, 209 yds, 2 TD; Shedeur Sanders 11 car, 75 yds; KC Concepcion 3 rec, 84 yds, 1 TD.",
+    "Record after the game: 7–5."
    ]
   },
   {
@@ -179,46 +180,48 @@
    "opp": "ATL",
    "pf": 27,
    "pa": 13,
-   "head": "Shedeur Sanders syötti 235 jaardia ja 1 TD:n",
+   "head": "Shedeur Sanders throws for 235 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Huntington Bank Field): Cleveland Browns 27–13 Atlanta Falcons.",
-    "Shedeur Sanders syötti: 30/33, 235 jaardia, 1 TD. Raheim Sanders juoksi: 24 yritystä, 107 jaardia, 2 TD. KC Concepcion nappasi: 9 koppia, 79 jaardia.",
-    "Ottelun jälkeen tilanne 8–5."
+    "The Cleveland Browns beat the Atlanta Falcons 27–13 at Huntington Bank Field.",
+    "Browns: Shedeur Sanders 30/33, 235 yds, 1 TD; Raheim Sanders 24 car, 107 yds, 2 TD; KC Concepcion 9 rec, 79 yds.",
+    "Record after the game: 8–5."
    ]
   },
   {
    "wk": 15,
    "opp": "@NYG",
-   "label": "SU 20.12.",
+   "label": "SUN 12/20",
+   "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "Vieraissa New York Giants (7–5–1)",
-   "when": "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS",
+   "head": "at New York Giants (7–5–1)",
+   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "Cleveland Browns (8–5) kohtaa vieraissa New York Giants -joukkueen (7–5–1), MetLife Stadium.",
-    "Cleveland Browns: 6. sijalla, AFC. New York Giants: 1. sijalla, NFC East.",
-    "Su 20.12. · 13.00 ET = 20.00 Suomen aikaa · CBS."
+    "The Cleveland Browns (8–5) visit the New York Giants (7–5–1) at MetLife Stadium.",
+    "Cleveland Browns: 6th in the AFC. New York Giants: 1st in NFC East."
    ]
   },
   {
    "wk": 16,
    "opp": "@BAL",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T18:00Z",
    "future": true,
-   "when": "Su 27.12. · 13.00 ET = 20.00 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "IND",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Su 3.1. · 13.00 ET = 20.00 Suomen aikaa · Fox"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,
    "opp": "@CIN",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +231,7 @@
    "name": "Shedeur Sanders",
    "short": "Sanders",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 24,
    "ht": "6'2",
    "wt": 212,
@@ -237,15 +240,15 @@
    "st": [
     [
      "743",
-     "Syöttöjaardit"
+     "Passing yards"
     ],
     [
      "5",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "126",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -258,7 +261,7 @@
    "name": "Quinshon Judkins",
    "short": "Judkins",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 23,
    "ht": "6'0",
    "wt": 221,
@@ -267,22 +270,22 @@
    "st": [
     [
      "522",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "4",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "29",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "220",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Dylan Sampson"
@@ -302,18 +305,18 @@
    "st": [
     [
      "702",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "61",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Blake Whiteheart"
@@ -324,7 +327,7 @@
    "name": "Spencer Fano",
    "short": "Fano",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 22,
    "ht": "6'6",
    "wt": 315,
@@ -341,7 +344,7 @@
    "name": "Zion Johnson",
    "short": "Johnson",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 27,
    "ht": "6'3",
    "wt": 315,
@@ -358,14 +361,14 @@
    "name": "Elgton Jenkins",
    "short": "Jenkins",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 30,
    "ht": "6'5",
    "wt": 310,
    "exp": 8,
    "col": "Mississippi State",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Luke Wypler"
@@ -376,7 +379,7 @@
    "name": "Austin Barber",
    "short": "Barber",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 23,
    "ht": "6'7",
    "wt": 320,
@@ -393,14 +396,14 @@
    "name": "Tytus Howard",
    "short": "Howard",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 30,
    "ht": "6'5",
    "wt": 320,
    "exp": 8,
    "col": "Alabama State",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones"
@@ -411,7 +414,7 @@
    "name": "KC Concepcion",
    "short": "Concepcion",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 22,
    "ht": "6'0",
    "wt": 190,
@@ -420,15 +423,15 @@
    "st": [
     [
      "683",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "57",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -441,7 +444,7 @@
    "name": "Denzel Boston",
    "short": "Boston",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 23,
    "ht": "6'4",
    "wt": 215,
@@ -450,18 +453,18 @@
    "st": [
     [
      "554",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "36",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "3",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Malachi Corley"
@@ -472,7 +475,7 @@
    "name": "Jerry Jeudy",
    "short": "Jeudy",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 27,
    "ht": "6'1",
    "wt": 195,
@@ -481,15 +484,15 @@
    "st": [
     [
      "379",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "31",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -502,7 +505,7 @@
    "name": "Isaiah McGuire",
    "short": "McGuire",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'4",
    "wt": 268,
@@ -511,14 +514,14 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,0",
-     "Säkit"
+     "5.0",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 26,
    "y": 40,
    "bk": "Derek Barnett"
@@ -529,7 +532,7 @@
    "name": "Mason Graham",
    "short": "Graham",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 23,
    "ht": "6'4",
    "wt": 315,
@@ -538,11 +541,11 @@
    "st": [
     [
      "33",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,5",
-     "Säkit"
+     "4.5",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -555,7 +558,7 @@
    "name": "Maliek Collins",
    "short": "Collins",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 31,
    "ht": "6'2",
    "wt": 310,
@@ -564,14 +567,14 @@
    "st": [
     [
      "27",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,5",
-     "Säkit"
+     "5.5",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Mike Hall Jr."
@@ -582,7 +585,7 @@
    "name": "Jared Verse",
    "short": "Verse",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 26,
    "ht": "6'4",
    "wt": 260,
@@ -591,14 +594,14 @@
    "st": [
     [
      "27",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,5",
-     "Säkit"
+     "2.5",
+     "Sacks"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 74,
    "y": 40,
    "bk": "Sam Williams"
@@ -609,7 +612,7 @@
    "name": "Quincy Williams",
    "short": "Williams",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 30,
    "ht": "5'11",
    "wt": 230,
@@ -618,11 +621,11 @@
    "st": [
     [
      "89",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 30,
@@ -635,7 +638,7 @@
    "name": "Easton Mascarenas-Arnold",
    "short": "Mascarenas-Arnold",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 24,
    "ht": "5'11",
    "wt": 227,
@@ -644,11 +647,11 @@
    "st": [
     [
      "29",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -661,7 +664,7 @@
    "name": "Justin Jefferson",
    "short": "Jefferson",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 23,
    "ht": "6'0",
    "wt": 223,
@@ -678,7 +681,7 @@
    "name": "Denzel Ward",
    "short": "Ward",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 29,
    "ht": "5'11",
    "wt": 190,
@@ -687,11 +690,11 @@
    "st": [
     [
      "48",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "4",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -713,15 +716,15 @@
    "st": [
     [
      "58",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 64,
@@ -743,15 +746,15 @@
    "st": [
     [
      "72",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -764,7 +767,7 @@
    "name": "Tyson Campbell",
    "short": "Campbell",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'1",
    "wt": 195,
@@ -773,11 +776,11 @@
    "st": [
     [
      "54",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -807,7 +810,7 @@
    "name": "Corey Bojorquez",
    "short": "Bojorquez",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 30,
    "ht": "6'0",
    "wt": 217,
@@ -824,7 +827,7 @@
    "name": "Andre Szmyt",
    "short": "Szmyt",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 28,
    "ht": "6'0",
    "wt": 200,
@@ -841,7 +844,7 @@
    "name": "Tylan Wallace",
    "short": "Wallace",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 27,
    "ht": "5'11",
    "wt": 200,
@@ -850,11 +853,11 @@
    "st": [
     [
      "77",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "9",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -870,7 +873,7 @@
     "name": "Dillon Gabriel",
     "short": "Gabriel",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 25,
     "ht": "5'11",
     "wt": 205,
@@ -885,7 +888,7 @@
     "name": "Dylan Sampson",
     "short": "Sampson",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 22,
     "ht": "5'8",
     "wt": 200,
@@ -894,22 +897,22 @@
     "st": [
      [
       "160",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "1",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "26",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "234",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 160 juoksujaardia"
+    "desc": "RB · 160 rush yds"
    },
    {
     "u": "off",
@@ -926,18 +929,18 @@
     "st": [
      [
       "48",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 48 vastaanottojaardia"
+    "desc": "TE · 48 rec yds"
    },
    {
     "u": "off",
@@ -945,7 +948,7 @@
     "name": "Dawand Jones",
     "short": "Jones",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 25,
     "ht": "6'8",
     "wt": 374,
@@ -960,7 +963,7 @@
     "name": "Zak Zinter",
     "short": "Zinter",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 25,
     "ht": "6'6",
     "wt": 310,
@@ -975,7 +978,7 @@
     "name": "Luke Wypler",
     "short": "Wypler",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 25,
     "ht": "6'3",
     "wt": 303,
@@ -990,7 +993,7 @@
     "name": "Malachi Corley",
     "short": "Corley",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 24,
     "ht": "5'11",
     "wt": 215,
@@ -999,14 +1002,14 @@
     "st": [
      [
       "42",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "4",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 42 vastaanottojaardia"
+    "desc": "WR · 42 rec yds"
    },
    {
     "u": "off",
@@ -1014,7 +1017,7 @@
     "name": "Isaiah Bond",
     "short": "Bond",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 22,
     "ht": "5'11",
     "wt": 180,
@@ -1023,14 +1026,14 @@
     "st": [
      [
       "86",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "5",
-      "Kiinniotot"
+      "Receptions"
      ]
     ],
-    "desc": "WR · 86 vastaanottojaardia"
+    "desc": "WR · 86 rec yds"
    }
   ],
   "def": [
@@ -1040,7 +1043,7 @@
     "name": "Derek Barnett",
     "short": "Barnett",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 30,
     "ht": "6'3",
     "wt": 260,
@@ -1049,10 +1052,10 @@
     "st": [
      [
       "7",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DE · 7 taklausta"
+    "desc": "DE · 7 tackles"
    },
    {
     "u": "def",
@@ -1060,7 +1063,7 @@
     "name": "Adin Huntington",
     "short": "Huntington",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 24,
     "ht": "6'1",
     "wt": 281,
@@ -1069,14 +1072,14 @@
     "st": [
      [
       "25",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "4,5",
-      "Säkit"
+      "4.5",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 25 taklausta"
+    "desc": "DT · 25 tackles"
    },
    {
     "u": "def",
@@ -1084,7 +1087,7 @@
     "name": "Mike Hall Jr.",
     "short": "Hall Jr.",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 23,
     "ht": "6'3",
     "wt": 300,
@@ -1093,14 +1096,14 @@
     "st": [
      [
       "10",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 10 taklausta"
+    "desc": "DT · 10 tackles"
    },
    {
     "u": "def",
@@ -1108,7 +1111,7 @@
     "name": "Sam Williams",
     "short": "Williams",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 27,
     "ht": "6'4",
     "wt": 260,
@@ -1117,14 +1120,14 @@
     "st": [
      [
       "26",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,0",
-      "Säkit"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 26 taklausta"
+    "desc": "DE · 26 tackles"
    },
    {
     "u": "def",
@@ -1132,14 +1135,14 @@
     "name": "Jeremiah Owusu-Koramoah",
     "short": "Owusu-Koramoah",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 27,
     "ht": "6'2",
     "wt": 221,
     "exp": 6,
     "col": "Notre Dame",
     "st": [],
-    "inj": "Pois",
+    "inj": "Out",
     "desc": "OLB"
    },
    {
@@ -1148,7 +1151,7 @@
     "name": "Carson Schwesinger",
     "short": "Schwesinger",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 23,
     "ht": "6'3",
     "wt": 242,
@@ -1157,15 +1160,15 @@
     "st": [
      [
       "120",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "5,0",
-      "Säkit"
+      "5.0",
+      "Sacks"
      ]
     ],
-    "inj": "Loukkaantuneiden lista (IR)",
-    "desc": "MLB · 120 taklausta"
+    "inj": "Injured reserve (IR)",
+    "desc": "MLB · 120 tackles"
    },
    {
     "u": "def",
@@ -1173,7 +1176,7 @@
     "name": "Winston Reid",
     "short": "Reid",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 27,
     "ht": "6'0",
     "wt": 225,
@@ -1182,10 +1185,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 13 taklausta"
+    "desc": "OLB · 13 tackles"
    },
    {
     "u": "def",
@@ -1193,7 +1196,7 @@
     "name": "Toriano Pride Jr.",
     "short": "Pride Jr.",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 22,
     "ht": "5'10",
     "wt": 185,
@@ -1253,43 +1256,43 @@
  },
  "kpis": [
   [
-   "348,3",
-   "jaardia / ottelu"
+   "348.3",
+   "passing yards per game"
   ],
   [
-   "107,5",
-   "juoksujaardia / ottelu"
+   "107.5",
+   "rushing yards per game"
   ],
   [
    "39",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "15",
-   "riistoa (8 INT, 7 kaatunutta palloa)"
+   "takeaways (8 INT, 7 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "-4",
-   "pisteero kaudella (255 tehty, 259 päästetty)"
+   "point differential (255 scored, 259 allowed)"
   ],
   [
    "6–1",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "2–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "2",
-   "voittoa putkeen"
+   "straight wins"
   ],
   [
-   "90,0 %",
-   "kenttämaaleista onnistunut (27/30)"
+   "90.0%",
+   "field goals made (27 of 30)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

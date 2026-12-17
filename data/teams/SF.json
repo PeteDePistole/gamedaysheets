@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Kyle Shanahan",
   "season": 2026,
   "record": "12–1",
-  "ppg": "30,5",
-  "papg": "19,8",
+  "ppg": "30.5",
+  "papg": "19.8",
   "color": "#aa0000",
   "color2": "#b3995d"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "LAC",
   "title": "Los Angeles Chargers (2–11)",
-  "when": "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video",
-  "short": "TO 17.12."
+  "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
+  "short": "THU 12/17",
+  "kick": "2026-12-18T01:15Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "@LAR",
    "pf": 27,
    "pa": 7,
-   "head": "Brock Purdy syötti 205 jaardia ja 3 TD:tä",
+   "head": "Brock Purdy throws for 205 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Melbourne Cricket Ground): San Francisco 49ers 27–7 Los Angeles Rams.",
-    "Brock Purdy syötti: 25/34, 205 jaardia, 3 TD, 1 sieppausta. Christian McCaffrey juoksi: 10 yritystä, 68 jaardia. Demarcus Robinson nappasi: 2 koppia, 50 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The San Francisco 49ers beat the Los Angeles Rams 27–7 at Melbourne Cricket Ground.",
+    "49ers: Brock Purdy 25/34, 205 yds, 3 TD, 1 INT; Christian McCaffrey 10 car, 68 yds; Demarcus Robinson 2 rec, 50 yds, 1 TD.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -42,11 +43,11 @@
    "opp": "MIA",
    "pf": 35,
    "pa": 13,
-   "head": "Brock Purdy syötti 287 jaardia ja 2 TD:tä",
+   "head": "Brock Purdy throws for 287 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Levi's Stadium): San Francisco 49ers 35–13 Miami Dolphins.",
-    "Brock Purdy syötti: 20/22, 287 jaardia, 2 TD. Brock Purdy juoksi: 3 yritystä, 30 jaardia, 1 TD. George Kittle nappasi: 4 koppia, 80 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–0."
+    "The San Francisco 49ers beat the Miami Dolphins 35–13 at Levi's Stadium.",
+    "49ers: Brock Purdy 20/22, 287 yds, 2 TD; Brock Purdy 3 car, 30 yds, 1 TD; George Kittle 4 rec, 80 yds, 1 TD.",
+    "Record after the game: 2–0."
    ]
   },
   {
@@ -54,11 +55,11 @@
    "opp": "ARI",
    "pf": 36,
    "pa": 30,
-   "head": "Brock Purdy syötti 297 jaardia ja 4 TD:tä",
+   "head": "Brock Purdy throws for 297 yards, 4 TDs",
    "recap": [
-    "Kotiottelu (Levi's Stadium): San Francisco 49ers 36–30 Arizona Cardinals.",
-    "Brock Purdy syötti: 15/27, 297 jaardia, 4 TD. Christian McCaffrey juoksi: 15 yritystä, 75 jaardia, 1 TD. George Kittle nappasi: 6 koppia, 82 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 3–0."
+    "The San Francisco 49ers beat the Arizona Cardinals 36–30 at Levi's Stadium.",
+    "49ers: Brock Purdy 15/27, 297 yds, 4 TD; Christian McCaffrey 15 car, 75 yds, 1 TD; George Kittle 6 rec, 82 yds, 2 TD.",
+    "Record after the game: 3–0."
    ]
   },
   {
@@ -66,11 +67,11 @@
    "opp": "DEN",
    "pf": 24,
    "pa": 14,
-   "head": "Brock Purdy syötti 218 jaardia ja 2 TD:tä",
+   "head": "Brock Purdy throws for 218 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Levi's Stadium): San Francisco 49ers 24–14 Denver Broncos.",
-    "Brock Purdy syötti: 19/30, 218 jaardia, 2 TD. Christian McCaffrey juoksi: 15 yritystä, 52 jaardia, 1 TD. Mike Evans nappasi: 5 koppia, 76 jaardia.",
-    "Ottelun jälkeen tilanne 4–0."
+    "The San Francisco 49ers beat the Denver Broncos 24–14 at Levi's Stadium.",
+    "49ers: Brock Purdy 19/30, 218 yds, 2 TD; Christian McCaffrey 15 car, 52 yds, 1 TD; Mike Evans 5 rec, 76 yds.",
+    "Record after the game: 4–0."
    ]
   },
   {
@@ -78,11 +79,11 @@
    "opp": "@SEA",
    "pf": 32,
    "pa": 29,
-   "head": "Brock Purdy syötti 189 jaardia ja 2 TD:tä",
+   "head": "Brock Purdy throws for 189 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Lumen Field): San Francisco 49ers 32–29 Seattle Seahawks.",
-    "Brock Purdy syötti: 19/29, 189 jaardia, 2 TD, 1 sieppausta. Christian McCaffrey juoksi: 11 yritystä, 68 jaardia, 1 TD. Mike Evans nappasi: 7 koppia, 113 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–0."
+    "The San Francisco 49ers beat the Seattle Seahawks 32–29 at Lumen Field.",
+    "49ers: Brock Purdy 19/29, 189 yds, 2 TD, 1 INT; Christian McCaffrey 11 car, 68 yds, 1 TD; Mike Evans 7 rec, 113 yds, 1 TD.",
+    "Record after the game: 5–0."
    ]
   },
   {
@@ -90,11 +91,11 @@
    "opp": "WAS",
    "pf": 23,
    "pa": 17,
-   "head": "Brock Purdy syötti 264 jaardia ja 1 TD:n",
+   "head": "Brock Purdy throws for 264 yards, 1 TD",
    "recap": [
-    "Kotiottelu (Levi's Stadium): San Francisco 49ers 23–17 Washington Commanders.",
-    "Brock Purdy syötti: 21/29, 264 jaardia, 1 TD. Christian McCaffrey juoksi: 16 yritystä, 64 jaardia, 2 TD. Mike Evans nappasi: 3 koppia, 94 jaardia.",
-    "Ottelun jälkeen tilanne 6–0."
+    "The San Francisco 49ers beat the Washington Commanders 23–17 at Levi's Stadium.",
+    "49ers: Brock Purdy 21/29, 264 yds, 1 TD; Christian McCaffrey 16 car, 64 yds, 2 TD; Mike Evans 3 rec, 94 yds.",
+    "Record after the game: 6–0."
    ]
   },
   {
@@ -102,11 +103,11 @@
    "opp": "@ATL",
    "pf": 20,
    "pa": 29,
-   "head": "Brock Purdy syötti 288 jaardia ja 1 TD:n",
+   "head": "Brock Purdy throws for 288 yards, 1 TD",
    "recap": [
-    "Vierasottelu (Mercedes-Benz Stadium): San Francisco 49ers 20–29 Atlanta Falcons.",
-    "Brock Purdy syötti: 27/40, 288 jaardia, 1 TD, 2 sieppausta. Kaelon Black juoksi: 12 yritystä, 63 jaardia, 1 TD. George Kittle nappasi: 8 koppia, 88 jaardia.",
-    "Ottelun jälkeen tilanne 6–1."
+    "The San Francisco 49ers fell to the Atlanta Falcons 29–20 at Mercedes-Benz Stadium.",
+    "49ers: Brock Purdy 27/40, 288 yds, 1 TD, 2 INT; Kaelon Black 12 car, 63 yds, 1 TD; George Kittle 8 rec, 88 yds.",
+    "Record after the game: 6–1."
    ]
   },
   {
@@ -118,11 +119,11 @@
    "opp": "LV",
    "pf": 38,
    "pa": 17,
-   "head": "Brock Purdy syötti 232 jaardia ja 2 TD:tä",
+   "head": "Brock Purdy throws for 232 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Levi's Stadium): San Francisco 49ers 38–17 Las Vegas Raiders.",
-    "Brock Purdy syötti: 17/25, 232 jaardia, 2 TD, 1 sieppausta. Kaelon Black juoksi: 11 yritystä, 70 jaardia. Jordan Watkins nappasi: 4 koppia, 86 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 7–1."
+    "The San Francisco 49ers beat the Las Vegas Raiders 38–17 at Levi's Stadium.",
+    "49ers: Brock Purdy 17/25, 232 yds, 2 TD, 1 INT; Kaelon Black 11 car, 70 yds; Jordan Watkins 4 rec, 86 yds, 1 TD.",
+    "Record after the game: 7–1."
    ]
   },
   {
@@ -130,11 +131,11 @@
    "opp": "@DAL",
    "pf": 46,
    "pa": 40,
-   "head": "Brock Purdy syötti 389 jaardia ja 3 TD:tä",
+   "head": "Brock Purdy throws for 389 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (AT&T Stadium): San Francisco 49ers 46–40 Dallas Cowboys.",
-    "Brock Purdy syötti: 22/28, 389 jaardia, 3 TD. Deebo Samuel Sr. juoksi: 3 yritystä, 78 jaardia, 1 TD. Christian McCaffrey nappasi: 4 koppia, 161 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 8–1."
+    "The San Francisco 49ers beat the Dallas Cowboys 46–40 at AT&T Stadium.",
+    "49ers: Brock Purdy 22/28, 389 yds, 3 TD; Deebo Samuel Sr. 3 car, 78 yds, 1 TD; Christian McCaffrey 4 rec, 161 yds, 2 TD.",
+    "Record after the game: 8–1."
    ]
   },
   {
@@ -142,11 +143,11 @@
    "opp": "MIN",
    "pf": 35,
    "pa": 10,
-   "head": "Brock Purdy syötti 255 jaardia ja 3 TD:tä",
+   "head": "Brock Purdy throws for 255 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Estadio Banorte): San Francisco 49ers 35–10 Minnesota Vikings.",
-    "Brock Purdy syötti: 21/26, 255 jaardia, 3 TD. Christian McCaffrey juoksi: 12 yritystä, 49 jaardia, 1 TD. Mike Evans nappasi: 6 koppia, 109 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 9–1."
+    "The San Francisco 49ers beat the Minnesota Vikings 35–10 at Estadio Banorte.",
+    "49ers: Brock Purdy 21/26, 255 yds, 3 TD; Christian McCaffrey 12 car, 49 yds, 1 TD; Mike Evans 6 rec, 109 yds, 1 TD.",
+    "Record after the game: 9–1."
    ]
   },
   {
@@ -154,11 +155,11 @@
    "opp": "SEA",
    "pf": 20,
    "pa": 17,
-   "head": "Mac Jones syötti 225 jaardia ja 2 TD:tä",
+   "head": "Mac Jones throws for 225 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Levi's Stadium): San Francisco 49ers 20–17 Seattle Seahawks.",
-    "Mac Jones syötti: 18/35, 225 jaardia, 2 TD, 1 sieppausta. Christian McCaffrey juoksi: 13 yritystä, 55 jaardia. Deebo Samuel Sr. nappasi: 6 koppia, 87 jaardia.",
-    "Ottelun jälkeen tilanne 10–1."
+    "The San Francisco 49ers beat the Seattle Seahawks 20–17 at Levi's Stadium.",
+    "49ers: Mac Jones 18/35, 225 yds, 2 TD, 1 INT; Christian McCaffrey 13 car, 55 yds; Deebo Samuel Sr. 6 rec, 87 yds.",
+    "Record after the game: 10–1."
    ]
   },
   {
@@ -166,11 +167,11 @@
    "opp": "@NYG",
    "pf": 33,
    "pa": 23,
-   "head": "Brock Purdy syötti 308 jaardia ja 4 TD:tä",
+   "head": "Brock Purdy throws for 308 yards, 4 TDs",
    "recap": [
-    "Vierasottelu (MetLife Stadium): San Francisco 49ers 33–23 New York Giants.",
-    "Brock Purdy syötti: 25/34, 308 jaardia, 4 TD. Christian McCaffrey juoksi: 15 yritystä, 95 jaardia. Keenan Allen nappasi: 7 koppia, 99 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 11–1."
+    "The San Francisco 49ers beat the New York Giants 33–23 at MetLife Stadium.",
+    "49ers: Brock Purdy 25/34, 308 yds, 4 TD; Christian McCaffrey 15 car, 95 yds; Keenan Allen 7 rec, 99 yds, 1 TD.",
+    "Record after the game: 11–1."
    ]
   },
   {
@@ -178,46 +179,48 @@
    "opp": "LAR",
    "pf": 27,
    "pa": 12,
-   "head": "Brock Purdy syötti 217 jaardia ja 2 TD:tä",
+   "head": "Brock Purdy throws for 217 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Levi's Stadium): San Francisco 49ers 27–12 Los Angeles Rams.",
-    "Brock Purdy syötti: 20/28, 217 jaardia, 2 TD. Christian McCaffrey juoksi: 16 yritystä, 69 jaardia. Deebo Samuel Sr. nappasi: 6 koppia, 80 jaardia.",
-    "Ottelun jälkeen tilanne 12–1."
+    "The San Francisco 49ers beat the Los Angeles Rams 27–12 at Levi's Stadium.",
+    "49ers: Brock Purdy 20/28, 217 yds, 2 TD; Christian McCaffrey 16 car, 69 yds; Deebo Samuel Sr. 6 rec, 80 yds.",
+    "Record after the game: 12–1."
    ]
   },
   {
    "wk": 15,
    "opp": "@LAC",
-   "label": "TO 17.12.",
+   "label": "THU 12/17",
+   "kick": "2026-12-18T01:15Z",
    "upcoming": true,
-   "head": "Vieraissa Los Angeles Chargers (2–11)",
-   "when": "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video",
+   "head": "at Los Angeles Chargers (2–11)",
+   "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
    "preview": [
-    "San Francisco 49ers (12–1) kohtaa vieraissa Los Angeles Chargers -joukkueen (2–11), SoFi Stadium.",
-    "San Francisco 49ers: 1. sijalla, NFC West. Los Angeles Chargers: 4. sijalla, AFC West.",
-    "To 17.12. · 20.15 ET = pe 03.15 Suomen aikaa · Prime Video."
+    "The San Francisco 49ers (12–1) visit the Los Angeles Chargers (2–11) at SoFi Stadium.",
+    "San Francisco 49ers: 1st in NFC West. Los Angeles Chargers: 4th in AFC West."
    ]
   },
   {
    "wk": 16,
    "opp": "@KC",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T21:25Z",
    "future": true,
-   "when": "Su 27.12. · 16.25 ET = 23.25 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 4:25 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "PHI",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
+   "kick": "2027-01-04T01:20Z",
    "future": true,
-   "when": "Su 3.1. · 20.20 ET = ma 03.20 Suomen aikaa · NBC"
+   "when": "Sun, Jan 3 · 8:20 PM ET · NBC"
   },
   {
    "wk": 18,
    "opp": "@ARI",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -227,7 +230,7 @@
    "name": "Brock Purdy",
    "short": "Purdy",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 26,
    "ht": "6'1",
    "wt": 220,
@@ -235,20 +238,20 @@
    "col": "Iowa State",
    "st": [
     [
-     "3 149",
-     "Syöttöjaardit"
+     "3,149",
+     "Passing yards"
     ],
     [
      "29",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "5",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "260",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
    "x": 50,
@@ -261,7 +264,7 @@
    "name": "Christian McCaffrey",
    "short": "McCaffrey",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 30,
    "ht": "5'11",
    "wt": 210,
@@ -270,19 +273,19 @@
    "st": [
     [
      "787",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "11",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "55",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "550",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -304,15 +307,15 @@
    "st": [
     [
      "724",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "55",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "10",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -325,7 +328,7 @@
    "name": "Trent Williams",
    "short": "Williams",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 38,
    "ht": "6'5",
    "wt": 320,
@@ -342,7 +345,7 @@
    "name": "Connor Colby",
    "short": "Colby",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 23,
    "ht": "6'5",
    "wt": 309,
@@ -359,7 +362,7 @@
    "name": "Jake Brendel",
    "short": "Brendel",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 34,
    "ht": "6'4",
    "wt": 299,
@@ -376,14 +379,14 @@
    "name": "Dominick Puni",
    "short": "Puni",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 26,
    "ht": "6'5",
    "wt": 313,
    "exp": 3,
    "col": "Kansas",
    "st": [],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Austen Pleasants"
@@ -394,7 +397,7 @@
    "name": "Vederian Lowe",
    "short": "Lowe",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 27,
    "ht": "6'6",
    "wt": 320,
@@ -411,7 +414,7 @@
    "name": "Mike Evans",
    "short": "Evans",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 33,
    "ht": "6'5",
    "wt": 231,
@@ -420,18 +423,18 @@
    "st": [
     [
      "640",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "40",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Demarcus Robinson"
@@ -442,7 +445,7 @@
    "name": "Deebo Samuel Sr.",
    "short": "Samuel Sr.",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 30,
    "ht": "6'0",
    "wt": 215,
@@ -451,18 +454,18 @@
    "st": [
     [
      "424",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "34",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "4",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Jordan Watkins"
@@ -473,7 +476,7 @@
    "name": "Keenan Allen",
    "short": "Allen",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 34,
    "ht": "6'2",
    "wt": 211,
@@ -482,15 +485,15 @@
    "st": [
     [
      "240",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "20",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -503,7 +506,7 @@
    "name": "Keion White",
    "short": "White",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 27,
    "ht": "6'5",
    "wt": 290,
@@ -512,11 +515,11 @@
    "st": [
     [
      "20",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,5",
-     "Säkit"
+     "4.5",
+     "Sacks"
     ]
    ],
    "x": 26,
@@ -529,7 +532,7 @@
    "name": "Osa Odighizuwa",
    "short": "Odighizuwa",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 28,
    "ht": "6'2",
    "wt": 294,
@@ -538,11 +541,11 @@
    "st": [
     [
      "32",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "6,0",
-     "Säkit"
+     "6.0",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -555,7 +558,7 @@
    "name": "DeForest Buckner",
    "short": "Buckner",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 32,
    "ht": "6'7",
    "wt": 295,
@@ -564,11 +567,11 @@
    "st": [
     [
      "22",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 58,
@@ -581,7 +584,7 @@
    "name": "Nick Bosa",
    "short": "Bosa",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 29,
    "ht": "6'4",
    "wt": 266,
@@ -590,11 +593,11 @@
    "st": [
     [
      "16",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "4,0",
-     "Säkit"
+     "4.0",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -607,7 +610,7 @@
    "name": "Dre Greenlaw",
    "short": "Greenlaw",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 29,
    "ht": "6'0",
    "wt": 230,
@@ -616,18 +619,18 @@
    "st": [
     [
      "84",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 30,
    "y": 58,
    "bk": "Garret Wallow"
@@ -638,7 +641,7 @@
    "name": "Fred Warner",
    "short": "Warner",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 30,
    "ht": "6'3",
    "wt": 230,
@@ -647,11 +650,11 @@
    "st": [
     [
      "118",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -664,7 +667,7 @@
    "name": "Jaden Dugger",
    "short": "Dugger",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 22,
    "ht": "6'4",
    "wt": 240,
@@ -673,15 +676,15 @@
    "st": [
     [
      "52",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 70,
@@ -694,7 +697,7 @@
    "name": "Renardo Green",
    "short": "Green",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 26,
    "ht": "6'0",
    "wt": 186,
@@ -703,11 +706,11 @@
    "st": [
     [
      "60",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "4",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -729,11 +732,11 @@
    "st": [
     [
      "46",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "2,0",
-     "Säkit"
+     "2.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -755,11 +758,11 @@
    "st": [
     [
      "76",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "4",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -772,7 +775,7 @@
    "name": "Deommodore Lenoir",
    "short": "Lenoir",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 27,
    "ht": "5'10",
    "wt": 200,
@@ -781,10 +784,10 @@
    "st": [
     [
      "52",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
-   "inj": "Pois",
+   "inj": "Out",
    "x": 93,
    "y": 40,
    "bk": "Nate Hobbs"
@@ -812,7 +815,7 @@
    "name": "Corliss Waitman",
    "short": "Waitman",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 31,
    "ht": "6'2",
    "wt": 210,
@@ -829,7 +832,7 @@
    "name": "Eddy Pineiro",
    "short": "Pineiro",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 31,
    "ht": "5'11",
    "wt": 190,
@@ -846,7 +849,7 @@
    "name": "Jordan Watkins",
    "short": "Watkins",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 24,
    "ht": "5'11",
    "wt": 196,
@@ -855,15 +858,15 @@
    "st": [
     [
      "322",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "9",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "16",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -879,7 +882,7 @@
     "name": "Mac Jones",
     "short": "Jones",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 28,
     "ht": "6'3",
     "wt": 220,
@@ -888,22 +891,22 @@
     "st": [
      [
       "230",
-      "Syöttöjaardit"
+      "Passing yards"
      ],
      [
       "2",
-      "Syöttö-TD"
+      "Passing TDs"
      ],
      [
       "1",
-      "Sieppauksia"
+      "Interceptions"
      ],
      [
       "12",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 230 syöttöjaardia"
+    "desc": "QB · 230 pass yds"
    },
    {
     "u": "off",
@@ -911,7 +914,7 @@
     "name": "Kaelon Black",
     "short": "Black",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 25,
     "ht": "5'9",
     "wt": 208,
@@ -920,22 +923,22 @@
     "st": [
      [
       "449",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "3",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "8",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "36",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 449 juoksujaardia"
+    "desc": "RB · 449 rush yds"
    },
    {
     "u": "off",
@@ -952,18 +955,18 @@
     "st": [
      [
       "63",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "7",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 63 vastaanottojaardia"
+    "desc": "TE · 63 rec yds"
    },
    {
     "u": "off",
@@ -971,7 +974,7 @@
     "name": "Carver Willis",
     "short": "Willis",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 24,
     "ht": "6'5",
     "wt": 303,
@@ -986,7 +989,7 @@
     "name": "Jarrett Patterson",
     "short": "Patterson",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 27,
     "ht": "6'4",
     "wt": 310,
@@ -1001,7 +1004,7 @@
     "name": "Austen Pleasants",
     "short": "Pleasants",
     "pos": "RG",
-    "role": "Oikea guard",
+    "role": "Right guard",
     "age": 29,
     "ht": "6'7",
     "wt": 330,
@@ -1016,7 +1019,7 @@
     "name": "Demarcus Robinson",
     "short": "Robinson",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 32,
     "ht": "6'1",
     "wt": 202,
@@ -1025,18 +1028,18 @@
     "st": [
      [
       "122",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "9",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 122 vastaanottojaardia"
+    "desc": "WR · 122 rec yds"
    },
    {
     "u": "off",
@@ -1044,7 +1047,7 @@
     "name": "Brandin Cooks",
     "short": "Cooks",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 33,
     "ht": "5'10",
     "wt": 189,
@@ -1053,18 +1056,18 @@
     "st": [
      [
       "58",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "5",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 58 vastaanottojaardia"
+    "desc": "WR · 58 rec yds"
    }
   ],
   "def": [
@@ -1074,7 +1077,7 @@
     "name": "Romello Height",
     "short": "Height",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 25,
     "ht": "6'2",
     "wt": 239,
@@ -1083,14 +1086,14 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 14 taklausta"
+    "desc": "DE · 14 tackles"
    },
    {
     "u": "def",
@@ -1098,7 +1101,7 @@
     "name": "Sebastian Valdez",
     "short": "Valdez",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 24,
     "ht": "6'3",
     "wt": 301,
@@ -1107,14 +1110,14 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,5",
-      "Säkit"
+      "1.5",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 14 taklausta"
+    "desc": "DT · 14 tackles"
    },
    {
     "u": "def",
@@ -1122,7 +1125,7 @@
     "name": "James Thompson Jr.",
     "short": "Thompson Jr.",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 24,
     "ht": "6'6",
     "wt": 308,
@@ -1131,10 +1134,10 @@
     "st": [
      [
       "19",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "DT · 19 taklausta"
+    "desc": "DT · 19 tackles"
    },
    {
     "u": "def",
@@ -1142,7 +1145,7 @@
     "name": "Mykel Williams",
     "short": "Williams",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 22,
     "ht": "6'5",
     "wt": 267,
@@ -1151,14 +1154,14 @@
     "st": [
      [
       "16",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "2,5",
-      "Säkit"
+      "2.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 16 taklausta"
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1166,7 +1169,7 @@
     "name": "Garret Wallow",
     "short": "Wallow",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 27,
     "ht": "6'2",
     "wt": 230,
@@ -1175,10 +1178,10 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 14 taklausta"
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",
@@ -1186,14 +1189,14 @@
     "name": "Nick Martin",
     "short": "Martin",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 24,
     "ht": "5'11",
     "wt": 221,
     "exp": 2,
     "col": "Oklahoma State",
     "st": [],
-    "inj": "Loukkaantuneiden lista (IR)",
+    "inj": "Injured reserve (IR)",
     "desc": "MLB"
    },
    {
@@ -1202,7 +1205,7 @@
     "name": "Luke Gifford",
     "short": "Gifford",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 31,
     "ht": "6'3",
     "wt": 243,
@@ -1211,10 +1214,10 @@
     "st": [
      [
       "14",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 14 taklausta"
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",
@@ -1222,7 +1225,7 @@
     "name": "Ephesians Prysock",
     "short": "Prysock",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 23,
     "ht": "6'3",
     "wt": 196,
@@ -1282,43 +1285,43 @@
  },
  "kpis": [
   [
-   "396,8",
-   "jaardia / ottelu"
+   "396.8",
+   "passing yards per game"
   ],
   [
-   "136,8",
-   "juoksujaardia / ottelu"
+   "136.8",
+   "rushing yards per game"
   ],
   [
    "31",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "22",
-   "riistoa (14 INT, 8 kaatunutta palloa)"
+   "takeaways (14 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+138",
-   "pisteero kaudella (396 tehty, 258 päästetty)"
+   "point differential (396 scored, 258 allowed)"
   ],
   [
    "8–0",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "4–1",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
    "6",
-   "voittoa putkeen"
+   "straight wins"
   ],
   [
-   "73,7 %",
-   "kenttämaaleista onnistunut (14/19)"
+   "73.7%",
+   "field goals made (14 of 19)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }

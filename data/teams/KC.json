@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:15:48+02:00",
-  "status": "Ennen viikon 15 ottelua",
+  "updated": "2026-12-17T10:32:08+02:00",
+  "status": "Before Week 15",
   "changes": [],
   "auto": true
  },
@@ -12,8 +12,8 @@
   "coach": "Andy Reid",
   "season": 2026,
   "record": "9–4",
-  "ppg": "24,5",
-  "papg": "16,6",
+  "ppg": "24.5",
+  "papg": "16.6",
   "color": "#e31837",
   "color2": "#ffb612"
  },
@@ -21,8 +21,9 @@
   "week": 15,
   "opp": "NE",
   "title": "New England Patriots (7–6)",
-  "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
-  "short": "MA 21.12."
+  "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
+  "short": "MON 12/21",
+  "kick": "2026-12-22T01:15Z"
  },
  "games": [
   {
@@ -30,11 +31,11 @@
    "opp": "DEN",
    "pf": 31,
    "pa": 10,
-   "head": "Patrick Mahomes syötti 184 jaardia ja 2 TD:tä",
+   "head": "Patrick Mahomes throws for 184 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 31–10 Denver Broncos.",
-    "Patrick Mahomes syötti: 15/27, 184 jaardia, 2 TD, 1 sieppausta. Kenneth Walker III juoksi: 23 yritystä, 173 jaardia, 1 TD. Travis Kelce nappasi: 3 koppia, 71 jaardia.",
-    "Ottelun jälkeen tilanne 1–0."
+    "The Kansas City Chiefs beat the Denver Broncos 31–10 at Arrowhead Stadium.",
+    "Chiefs: Patrick Mahomes 15/27, 184 yds, 2 TD, 1 INT; Kenneth Walker III 23 car, 173 yds, 1 TD; Travis Kelce 3 rec, 71 yds.",
+    "Record after the game: 1–0."
    ]
   },
   {
@@ -43,11 +44,11 @@
    "pf": 33,
    "pa": 30,
    "ot": true,
-   "head": "Patrick Mahomes syötti 382 jaardia ja 3 TD:tä",
+   "head": "Patrick Mahomes throws for 382 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 33–30 Indianapolis Colts jatkoajalla.",
-    "Patrick Mahomes syötti: 32/47, 382 jaardia, 3 TD. Kenneth Walker III juoksi: 24 yritystä, 117 jaardia. Travis Kelce nappasi: 9 koppia, 101 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 2–0."
+    "The Kansas City Chiefs beat the Indianapolis Colts 33–30 in overtime at Arrowhead Stadium.",
+    "Chiefs: Patrick Mahomes 32/47, 382 yds, 3 TD; Kenneth Walker III 24 car, 117 yds; Travis Kelce 9 rec, 101 yds, 1 TD.",
+    "Record after the game: 2–0."
    ]
   },
   {
@@ -55,11 +56,11 @@
    "opp": "@MIA",
    "pf": 24,
    "pa": 10,
-   "head": "Patrick Mahomes syötti 246 jaardia ja 2 TD:tä",
+   "head": "Patrick Mahomes throws for 246 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Hard Rock Stadium): Kansas City Chiefs 24–10 Miami Dolphins.",
-    "Patrick Mahomes syötti: 20/24, 246 jaardia, 2 TD, 1 sieppausta. Kenneth Walker III juoksi: 18 yritystä, 70 jaardia, 1 TD. Rashee Rice nappasi: 7 koppia, 88 jaardia.",
-    "Ottelun jälkeen tilanne 3–0."
+    "The Kansas City Chiefs beat the Miami Dolphins 24–10 at Hard Rock Stadium.",
+    "Chiefs: Patrick Mahomes 20/24, 246 yds, 2 TD, 1 INT; Kenneth Walker III 18 car, 70 yds, 1 TD; Rashee Rice 7 rec, 88 yds.",
+    "Record after the game: 3–0."
    ]
   },
   {
@@ -67,11 +68,11 @@
    "opp": "@LV",
    "pf": 30,
    "pa": 27,
-   "head": "Patrick Mahomes syötti 225 jaardia ja 2 TD:tä",
+   "head": "Patrick Mahomes throws for 225 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Allegiant Stadium): Kansas City Chiefs 30–27 Las Vegas Raiders.",
-    "Patrick Mahomes syötti: 15/30, 225 jaardia, 2 TD. Kenneth Walker III juoksi: 22 yritystä, 177 jaardia, 2 TD. Tyquan Thornton nappasi: 5 koppia, 111 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 4–0."
+    "The Kansas City Chiefs beat the Las Vegas Raiders 30–27 at Allegiant Stadium.",
+    "Chiefs: Patrick Mahomes 15/30, 225 yds, 2 TD; Kenneth Walker III 22 car, 177 yds, 2 TD; Tyquan Thornton 5 rec, 111 yds, 2 TD.",
+    "Record after the game: 4–0."
    ]
   },
   {
@@ -83,11 +84,11 @@
    "opp": "LAC",
    "pf": 22,
    "pa": 6,
-   "head": "Patrick Mahomes syötti 272 jaardia",
+   "head": "Patrick Mahomes throws for 272 yards",
    "recap": [
-    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 22–6 Los Angeles Chargers.",
-    "Patrick Mahomes syötti: 23/30, 272 jaardia, 1 sieppausta. Kenneth Walker III juoksi: 19 yritystä, 128 jaardia, 2 TD. Xavier Worthy nappasi: 7 koppia, 73 jaardia.",
-    "Ottelun jälkeen tilanne 5–0."
+    "The Kansas City Chiefs beat the Los Angeles Chargers 22–6 at Arrowhead Stadium.",
+    "Chiefs: Patrick Mahomes 23/30, 272 yds, 1 INT; Kenneth Walker III 19 car, 128 yds, 2 TD; Xavier Worthy 7 rec, 73 yds.",
+    "Record after the game: 5–0."
    ]
   },
   {
@@ -95,11 +96,11 @@
    "opp": "@SEA",
    "pf": 3,
    "pa": 20,
-   "head": "Patrick Mahomes syötti 165 jaardia",
+   "head": "Patrick Mahomes throws for 165 yards",
    "recap": [
-    "Vierasottelu (Lumen Field): Kansas City Chiefs 3–20 Seattle Seahawks.",
-    "Patrick Mahomes syötti: 19/33, 165 jaardia, 1 sieppausta. Kenneth Walker III juoksi: 14 yritystä, 36 jaardia. Travis Kelce nappasi: 4 koppia, 44 jaardia.",
-    "Ottelun jälkeen tilanne 5–1."
+    "The Kansas City Chiefs fell to the Seattle Seahawks 20–3 at Lumen Field.",
+    "Chiefs: Patrick Mahomes 19/33, 165 yds, 1 INT; Kenneth Walker III 14 car, 36 yds; Travis Kelce 4 rec, 44 yds.",
+    "Record after the game: 5–1."
    ]
   },
   {
@@ -107,11 +108,11 @@
    "opp": "@DEN",
    "pf": 24,
    "pa": 28,
-   "head": "Patrick Mahomes syötti 321 jaardia ja 3 TD:tä",
+   "head": "Patrick Mahomes throws for 321 yards, 3 TDs",
    "recap": [
-    "Vierasottelu (Empower Field at Mile High): Kansas City Chiefs 24–28 Denver Broncos.",
-    "Patrick Mahomes syötti: 30/41, 321 jaardia, 3 TD. Kenneth Walker III juoksi: 21 yritystä, 69 jaardia. Emmett Johnson nappasi: 5 koppia, 128 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 5–2."
+    "The Kansas City Chiefs fell to the Denver Broncos 28–24 at Empower Field at Mile High.",
+    "Chiefs: Patrick Mahomes 30/41, 321 yds, 3 TD; Kenneth Walker III 21 car, 69 yds; Emmett Johnson 5 rec, 128 yds, 1 TD.",
+    "Record after the game: 5–2."
    ]
   },
   {
@@ -119,11 +120,11 @@
    "opp": "NYJ",
    "pf": 35,
    "pa": 12,
-   "head": "Patrick Mahomes syötti 242 jaardia ja 2 TD:tä",
+   "head": "Patrick Mahomes throws for 242 yards, 2 TDs",
    "recap": [
-    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 35–12 New York Jets.",
-    "Patrick Mahomes syötti: 23/31, 242 jaardia, 2 TD. Kenneth Walker III juoksi: 18 yritystä, 102 jaardia, 1 TD. Travis Kelce nappasi: 4 koppia, 72 jaardia.",
-    "Ottelun jälkeen tilanne 6–2."
+    "The Kansas City Chiefs beat the New York Jets 35–12 at Arrowhead Stadium.",
+    "Chiefs: Patrick Mahomes 23/31, 242 yds, 2 TD; Kenneth Walker III 18 car, 102 yds, 1 TD; Travis Kelce 4 rec, 72 yds.",
+    "Record after the game: 6–2."
    ]
   },
   {
@@ -131,11 +132,11 @@
    "opp": "@ATL",
    "pf": 35,
    "pa": 13,
-   "head": "Patrick Mahomes syötti 348 jaardia ja 5 TD:tä",
+   "head": "Patrick Mahomes throws for 348 yards, 5 TDs",
    "recap": [
-    "Vierasottelu (Mercedes-Benz Stadium): Kansas City Chiefs 35–13 Atlanta Falcons.",
-    "Patrick Mahomes syötti: 22/35, 348 jaardia, 5 TD. Emmett Johnson juoksi: 22 yritystä, 101 jaardia. Rashee Rice nappasi: 5 koppia, 82 jaardia.",
-    "Ottelun jälkeen tilanne 7–2."
+    "The Kansas City Chiefs beat the Atlanta Falcons 35–13 at Mercedes-Benz Stadium.",
+    "Chiefs: Patrick Mahomes 22/35, 348 yds, 5 TD; Emmett Johnson 22 car, 101 yds; Rashee Rice 5 rec, 82 yds.",
+    "Record after the game: 7–2."
    ]
   },
   {
@@ -143,11 +144,11 @@
    "opp": "ARI",
    "pf": 34,
    "pa": 7,
-   "head": "Patrick Mahomes syötti 324 jaardia ja 3 TD:tä",
+   "head": "Patrick Mahomes throws for 324 yards, 3 TDs",
    "recap": [
-    "Kotiottelu (Arrowhead Stadium): Kansas City Chiefs 34–7 Arizona Cardinals.",
-    "Patrick Mahomes syötti: 27/39, 324 jaardia, 3 TD. Emmett Johnson juoksi: 23 yritystä, 105 jaardia, 1 TD. Travis Kelce nappasi: 6 koppia, 74 jaardia, 2 TD.",
-    "Ottelun jälkeen tilanne 8–2."
+    "The Kansas City Chiefs beat the Arizona Cardinals 34–7 at Arrowhead Stadium.",
+    "Chiefs: Patrick Mahomes 27/39, 324 yds, 3 TD; Emmett Johnson 23 car, 105 yds, 1 TD; Travis Kelce 6 rec, 74 yds, 2 TD.",
+    "Record after the game: 8–2."
    ]
   },
   {
@@ -155,11 +156,11 @@
    "opp": "@BUF",
    "pf": 10,
    "pa": 13,
-   "head": "Patrick Mahomes syötti 174 jaardia",
+   "head": "Patrick Mahomes throws for 174 yards",
    "recap": [
-    "Vierasottelu (Highmark Stadium): Kansas City Chiefs 10–13 Buffalo Bills.",
-    "Patrick Mahomes syötti: 16/29, 174 jaardia. Emmett Johnson juoksi: 17 yritystä, 72 jaardia, 1 TD. Travis Kelce nappasi: 4 koppia, 71 jaardia.",
-    "Ottelun jälkeen tilanne 8–3."
+    "The Kansas City Chiefs fell to the Buffalo Bills 13–10 at Highmark Stadium.",
+    "Chiefs: Patrick Mahomes 16/29, 174 yds; Emmett Johnson 17 car, 72 yds, 1 TD; Travis Kelce 4 rec, 71 yds.",
+    "Record after the game: 8–3."
    ]
   },
   {
@@ -167,11 +168,11 @@
    "opp": "@LAR",
    "pf": 17,
    "pa": 10,
-   "head": "Patrick Mahomes syötti 315 jaardia",
+   "head": "Patrick Mahomes throws for 315 yards",
    "recap": [
-    "Vierasottelu (SoFi Stadium): Kansas City Chiefs 17–10 Los Angeles Rams.",
-    "Patrick Mahomes syötti: 28/43, 315 jaardia, 2 sieppausta. Kenneth Walker III juoksi: 20 yritystä, 60 jaardia, 1 TD. Josh Downs nappasi: 8 koppia, 86 jaardia.",
-    "Ottelun jälkeen tilanne 9–3."
+    "The Kansas City Chiefs beat the Los Angeles Rams 17–10 at SoFi Stadium.",
+    "Chiefs: Patrick Mahomes 28/43, 315 yds, 2 INT; Kenneth Walker III 20 car, 60 yds, 1 TD; Josh Downs 8 rec, 86 yds.",
+    "Record after the game: 9–3."
    ]
   },
   {
@@ -179,46 +180,47 @@
    "opp": "@CIN",
    "pf": 20,
    "pa": 30,
-   "head": "Patrick Mahomes syötti 243 jaardia ja 2 TD:tä",
+   "head": "Patrick Mahomes throws for 243 yards, 2 TDs",
    "recap": [
-    "Vierasottelu (Paycor Stadium): Kansas City Chiefs 20–30 Cincinnati Bengals.",
-    "Patrick Mahomes syötti: 19/34, 243 jaardia, 2 TD, 2 sieppausta. Kenneth Walker III juoksi: 19 yritystä, 59 jaardia. Travis Kelce nappasi: 7 koppia, 100 jaardia, 1 TD.",
-    "Ottelun jälkeen tilanne 9–4."
+    "The Kansas City Chiefs fell to the Cincinnati Bengals 30–20 at Paycor Stadium.",
+    "Chiefs: Patrick Mahomes 19/34, 243 yds, 2 TD, 2 INT; Kenneth Walker III 19 car, 59 yds; Travis Kelce 7 rec, 100 yds, 1 TD.",
+    "Record after the game: 9–4."
    ]
   },
   {
    "wk": 15,
    "opp": "NE",
-   "label": "MA 21.12.",
+   "label": "MON 12/21",
+   "kick": "2026-12-22T01:15Z",
    "upcoming": true,
-   "head": "Kotona New England Patriots (7–6)",
-   "when": "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN",
+   "head": "vs. New England Patriots (7–6)",
+   "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
    "preview": [
-    "Kansas City Chiefs (9–4) isännöi New England Patriots -joukkueen (7–6), Arrowhead Stadium.",
-    "Kansas City Chiefs: 2. sijalla, AFC West. New England Patriots: 2. sijalla, AFC East.",
-    "Ma 21.12. · 20.15 ET = ti 03.15 Suomen aikaa · ESPN."
+    "The Kansas City Chiefs (9–4) host the New England Patriots (7–6) at Arrowhead Stadium.",
+    "Kansas City Chiefs: 2nd in AFC West. New England Patriots: 2nd in AFC East."
    ]
   },
   {
    "wk": 16,
    "opp": "SF",
-   "label": "SU 27.12.",
+   "label": "SUN 12/27",
+   "kick": "2026-12-27T21:25Z",
    "future": true,
-   "when": "Su 27.12. · 16.25 ET = 23.25 Suomen aikaa · CBS"
+   "when": "Sun, Dec 27 · 4:25 PM ET · CBS"
   },
   {
    "wk": 17,
    "opp": "@LAC",
-   "label": "SU 3.1.",
+   "label": "SUN 1/3",
    "future": true,
-   "when": "Su 3.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 3 · Time TBD"
   },
   {
    "wk": 18,
    "opp": "LV",
-   "label": "SU 10.1.",
+   "label": "SUN 1/10",
    "future": true,
-   "when": "Su 10.1. · aika vahvistetaan myöhemmin"
+   "when": "Sun, Jan 10 · Time TBD"
   }
  ],
  "players": [
@@ -228,7 +230,7 @@
    "name": "Patrick Mahomes",
    "short": "Mahomes",
    "pos": "QB",
-   "role": "Pelinrakentaja",
+   "role": "Quarterback",
    "age": 31,
    "ht": "6'2",
    "wt": 225,
@@ -236,23 +238,23 @@
    "col": "Texas Tech",
    "st": [
     [
-     "3 441",
-     "Syöttöjaardit"
+     "3,441",
+     "Passing yards"
     ],
     [
      "24",
-     "Syöttö-TD"
+     "Passing TDs"
     ],
     [
      "8",
-     "Sieppauksia"
+     "Interceptions"
     ],
     [
      "150",
-     "Juoksujaardit"
+     "Rushing yards"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Questionable",
    "x": 50,
    "y": 70,
    "bk": "Justin Fields"
@@ -263,7 +265,7 @@
    "name": "Kenneth Walker III",
    "short": "Walker III",
    "pos": "RB",
-   "role": "Juoksija",
+   "role": "Running back",
    "age": 26,
    "ht": "5'9",
    "wt": 211,
@@ -272,19 +274,19 @@
    "st": [
     [
      "991",
-     "Juoksujaardit"
+     "Rushing yards"
     ],
     [
      "8",
-     "Juoksu-TD"
+     "Rushing TDs"
     ],
     [
      "32",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "228",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -306,15 +308,15 @@
    "st": [
     [
      "771",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "55",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "5",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -327,7 +329,7 @@
    "name": "Jaylon Moore",
    "short": "Moore",
    "pos": "LT",
-   "role": "Vasen tackle",
+   "role": "Left tackle",
    "age": 28,
    "ht": "6'4",
    "wt": 311,
@@ -344,7 +346,7 @@
    "name": "Kingsley Suamataia",
    "short": "Suamataia",
    "pos": "LG",
-   "role": "Vasen guard",
+   "role": "Left guard",
    "age": 23,
    "ht": "6'4",
    "wt": 326,
@@ -361,7 +363,7 @@
    "name": "Creed Humphrey",
    "short": "Humphrey",
    "pos": "C",
-   "role": "Sentteri",
+   "role": "Center",
    "age": 27,
    "ht": "6'4",
    "wt": 302,
@@ -378,7 +380,7 @@
    "name": "Trey Smith",
    "short": "Smith",
    "pos": "RG",
-   "role": "Oikea guard",
+   "role": "Right guard",
    "age": 27,
    "ht": "6'6",
    "wt": 321,
@@ -395,7 +397,7 @@
    "name": "Joshua Ezeudu",
    "short": "Ezeudu",
    "pos": "RT",
-   "role": "Oikea tackle",
+   "role": "Right tackle",
    "age": 27,
    "ht": "6'4",
    "wt": 308,
@@ -412,7 +414,7 @@
    "name": "Rashee Rice",
    "short": "Rice",
    "pos": "WR",
-   "role": "Laitahyökkääjä (X)",
+   "role": "Wide receiver (X)",
    "age": 26,
    "ht": "6'1",
    "wt": 204,
@@ -421,15 +423,15 @@
    "st": [
     [
      "523",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "45",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -442,7 +444,7 @@
    "name": "Xavier Worthy",
    "short": "Worthy",
    "pos": "WR",
-   "role": "Laitahyökkääjä (Z)",
+   "role": "Wide receiver (Z)",
    "age": 23,
    "ht": "5'11",
    "wt": 165,
@@ -451,15 +453,15 @@
    "st": [
     [
      "371",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "38",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "2",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 93,
@@ -472,7 +474,7 @@
    "name": "Josh Downs",
    "short": "Downs",
    "pos": "WR",
-   "role": "Laitahyökkääjä (slot)",
+   "role": "Wide receiver (slot)",
    "age": 25,
    "ht": "5'9",
    "wt": 171,
@@ -481,15 +483,15 @@
    "st": [
     [
      "228",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ],
     [
      "1",
-     "Vastaanotto-TD"
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -502,7 +504,7 @@
    "name": "George Karlaftis",
    "short": "Karlaftis",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 25,
    "ht": "6'4",
    "wt": 263,
@@ -511,15 +513,15 @@
    "st": [
     [
      "49",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "9,5",
-     "Säkit"
+     "9.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 26,
@@ -532,7 +534,7 @@
    "name": "Chris Jones",
    "short": "Jones",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 32,
    "ht": "6'6",
    "wt": 310,
@@ -541,11 +543,11 @@
    "st": [
     [
      "27",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "5,5",
-     "Säkit"
+     "5.5",
+     "Sacks"
     ]
    ],
    "x": 42,
@@ -558,7 +560,7 @@
    "name": "Khyiris Tonga",
    "short": "Tonga",
    "pos": "DT",
-   "role": "Puolustustackle",
+   "role": "Defensive tackle",
    "age": 30,
    "ht": "6'2",
    "wt": 335,
@@ -567,7 +569,7 @@
    "st": [
     [
      "29",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 58,
@@ -580,7 +582,7 @@
    "name": "Felix Anudike-Uzomah",
    "short": "Anudike-Uzomah",
    "pos": "DE",
-   "role": "Puolustuspääty",
+   "role": "Defensive end",
    "age": 24,
    "ht": "6'4",
    "wt": 255,
@@ -589,11 +591,11 @@
    "st": [
     [
      "22",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 74,
@@ -606,7 +608,7 @@
    "name": "Drue Tranquill",
    "short": "Tranquill",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 31,
    "ht": "6'2",
    "wt": 234,
@@ -615,7 +617,7 @@
    "st": [
     [
      "113",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 30,
@@ -628,7 +630,7 @@
    "name": "Nick Bolton",
    "short": "Bolton",
    "pos": "MLB",
-   "role": "Keskilinebacker",
+   "role": "Middle linebacker",
    "age": 26,
    "ht": "5'11",
    "wt": 237,
@@ -637,11 +639,11 @@
    "st": [
     [
      "128",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -654,7 +656,7 @@
    "name": "Jeffrey Bassa",
    "short": "Bassa",
    "pos": "OLB",
-   "role": "Ulkolinebacker / edge",
+   "role": "Outside linebacker / edge",
    "age": 24,
    "ht": "6'2",
    "wt": 235,
@@ -663,7 +665,7 @@
    "st": [
     [
      "21",
-     "Taklaukset"
+     "Tackles"
     ]
    ],
    "x": 70,
@@ -676,7 +678,7 @@
    "name": "Nohl Williams",
    "short": "Williams",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 24,
    "ht": "6'1",
    "wt": 200,
@@ -685,15 +687,15 @@
    "st": [
     [
      "51",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ],
     [
      "3",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -715,11 +717,11 @@
    "st": [
     [
      "56",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "1,0",
-     "Säkit"
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -741,11 +743,11 @@
    "st": [
     [
      "51",
-     "Taklaukset"
+     "Tackles"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 36,
@@ -758,7 +760,7 @@
    "name": "Mansoor Delane",
    "short": "Delane",
    "pos": "CB",
-   "role": "Kulmapuolustaja",
+   "role": "Cornerback",
    "age": 23,
    "ht": "6'0",
    "wt": 190,
@@ -767,15 +769,15 @@
    "st": [
     [
      "38",
-     "Taklaukset"
+     "Tackles"
     ],
     [
-     "0,5",
-     "Säkit"
+     "0.5",
+     "Sacks"
     ],
     [
      "1",
-     "Sieppaukset"
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -805,7 +807,7 @@
    "name": "Matt Araiza",
    "short": "Araiza",
    "pos": "P",
-   "role": "Punttaaja",
+   "role": "Punter",
    "age": 26,
    "ht": "6'1",
    "wt": 200,
@@ -822,7 +824,7 @@
    "name": "Justin Tucker",
    "short": "Tucker",
    "pos": "K",
-   "role": "Potkaisija",
+   "role": "Kicker",
    "age": 37,
    "ht": "6'1",
    "wt": 191,
@@ -839,7 +841,7 @@
    "name": "Josh Downs",
    "short": "Downs",
    "pos": "KR/PR",
-   "role": "Potkun- ja puntinpalauttaja",
+   "role": "Kick and punt returner",
    "age": 25,
    "ht": "5'9",
    "wt": 171,
@@ -848,11 +850,11 @@
    "st": [
     [
      "228",
-     "Vastaanottojaardit"
+     "Receiving yards"
     ],
     [
      "19",
-     "Kiinniotot"
+     "Receptions"
     ]
    ],
    "x": 50,
@@ -868,7 +870,7 @@
     "name": "Justin Fields",
     "short": "Fields",
     "pos": "QB",
-    "role": "Pelinrakentaja",
+    "role": "Quarterback",
     "age": 27,
     "ht": "6'3",
     "wt": 227,
@@ -877,10 +879,10 @@
     "st": [
      [
       "-3",
-      "Juoksujaardit"
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · -3 juoksujaardia"
+    "desc": "QB · -3 rush yds"
    },
    {
     "u": "off",
@@ -888,7 +890,7 @@
     "name": "Emmett Johnson",
     "short": "Johnson",
     "pos": "RB",
-    "role": "Juoksija",
+    "role": "Running back",
     "age": 23,
     "ht": "5'11",
     "wt": 200,
@@ -897,22 +899,22 @@
     "st": [
      [
       "391",
-      "Juoksujaardit"
+      "Rushing yards"
      ],
      [
       "3",
-      "Juoksu-TD"
+      "Rushing TDs"
      ],
      [
       "31",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "401",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 391 juoksujaardia"
+    "desc": "RB · 391 rush yds"
    },
    {
     "u": "off",
@@ -929,18 +931,18 @@
     "st": [
      [
       "289",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "26",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "1",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 289 vastaanottojaardia"
+    "desc": "TE · 289 rec yds"
    },
    {
     "u": "off",
@@ -948,7 +950,7 @@
     "name": "Kahlil Benson",
     "short": "Benson",
     "pos": "LT",
-    "role": "Vasen tackle",
+    "role": "Left tackle",
     "age": 24,
     "ht": "6'6",
     "wt": 319,
@@ -963,7 +965,7 @@
     "name": "Mike Caliendo",
     "short": "Caliendo",
     "pos": "LG",
-    "role": "Vasen guard",
+    "role": "Left guard",
     "age": 29,
     "ht": "6'4",
     "wt": 301,
@@ -978,7 +980,7 @@
     "name": "Hunter Nourzad",
     "short": "Nourzad",
     "pos": "C",
-    "role": "Sentteri",
+    "role": "Center",
     "age": 26,
     "ht": "6'3",
     "wt": 317,
@@ -993,7 +995,7 @@
     "name": "Fred Johnson",
     "short": "Johnson",
     "pos": "RT",
-    "role": "Oikea tackle",
+    "role": "Right tackle",
     "age": 29,
     "ht": "6'7",
     "wt": 326,
@@ -1008,7 +1010,7 @@
     "name": "Cyrus Allen",
     "short": "Allen",
     "pos": "WR",
-    "role": "Laitahyökkääjä",
+    "role": "Wide receiver",
     "age": 23,
     "ht": "5'11",
     "wt": 180,
@@ -1017,18 +1019,18 @@
     "st": [
      [
       "222",
-      "Vastaanottojaardit"
+      "Receiving yards"
      ],
      [
       "13",
-      "Kiinniotot"
+      "Receptions"
      ],
      [
       "2",
-      "Vastaanotto-TD"
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 222 vastaanottojaardia"
+    "desc": "WR · 222 rec yds"
    }
   ],
   "def": [
@@ -1038,7 +1040,7 @@
     "name": "Ashton Gillotte",
     "short": "Gillotte",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 24,
     "ht": "6'3",
     "wt": 270,
@@ -1047,14 +1049,14 @@
     "st": [
      [
       "44",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "3,5",
-      "Säkit"
+      "3.5",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 44 taklausta"
+    "desc": "DE · 44 tackles"
    },
    {
     "u": "def",
@@ -1062,7 +1064,7 @@
     "name": "Peter Woods",
     "short": "Woods",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 21,
     "ht": "6'3",
     "wt": 310,
@@ -1071,14 +1073,14 @@
     "st": [
      [
       "15",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "0,5",
-      "Säkit"
+      "0.5",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 15 taklausta"
+    "desc": "DT · 15 tackles"
    },
    {
     "u": "def",
@@ -1086,7 +1088,7 @@
     "name": "Bryson Eason",
     "short": "Eason",
     "pos": "DT",
-    "role": "Puolustustackle",
+    "role": "Defensive tackle",
     "age": 24,
     "ht": "6'3",
     "wt": 315,
@@ -1101,7 +1103,7 @@
     "name": "R Mason Thomas",
     "short": "Thomas",
     "pos": "DE",
-    "role": "Puolustuspääty",
+    "role": "Defensive end",
     "age": 22,
     "ht": "6'2",
     "wt": 249,
@@ -1110,14 +1112,14 @@
     "st": [
      [
       "10",
-      "Taklaukset"
+      "Tackles"
      ],
      [
-      "1,0",
-      "Säkit"
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DE · 10 taklausta"
+    "desc": "DE · 10 tackles"
    },
    {
     "u": "def",
@@ -1125,7 +1127,7 @@
     "name": "Jack Cochrane",
     "short": "Cochrane",
     "pos": "MLB",
-    "role": "Keskilinebacker",
+    "role": "Middle linebacker",
     "age": 27,
     "ht": "6'3",
     "wt": 236,
@@ -1134,14 +1136,14 @@
     "st": [
      [
       "36",
-      "Taklaukset"
+      "Tackles"
      ],
      [
       "1",
-      "Sieppaukset"
+      "Interceptions"
      ]
     ],
-    "desc": "MLB · 36 taklausta"
+    "desc": "MLB · 36 tackles"
    },
    {
     "u": "def",
@@ -1149,7 +1151,7 @@
     "name": "Cooper McDonald",
     "short": "McDonald",
     "pos": "OLB",
-    "role": "Ulkolinebacker / edge",
+    "role": "Outside linebacker / edge",
     "age": 25,
     "ht": "6'3",
     "wt": 240,
@@ -1158,10 +1160,10 @@
     "st": [
      [
       "13",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 13 taklausta"
+    "desc": "OLB · 13 tackles"
    },
    {
     "u": "def",
@@ -1169,7 +1171,7 @@
     "name": "Chris Roland-Wallace",
     "short": "Roland-Wallace",
     "pos": "CB",
-    "role": "Kulmapuolustaja",
+    "role": "Cornerback",
     "age": 25,
     "ht": "5'11",
     "wt": 202,
@@ -1178,10 +1180,10 @@
     "st": [
      [
       "42",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "CB · 42 taklausta"
+    "desc": "CB · 42 tackles"
    },
    {
     "u": "def",
@@ -1198,10 +1200,10 @@
     "st": [
      [
       "39",
-      "Taklaukset"
+      "Tackles"
      ]
     ],
-    "desc": "SS · 39 taklausta"
+    "desc": "SS · 39 tackles"
    }
   ],
   "st": []
@@ -1254,39 +1256,39 @@
  },
  "kpis": [
   [
-   "386,6",
-   "jaardia / ottelu"
+   "386.6",
+   "passing yards per game"
   ],
   [
-   "121,9",
-   "juoksujaardia / ottelu"
+   "121.9",
+   "rushing yards per game"
   ],
   [
    "27",
-   "säkkiä puolustukselta"
+   "sacks by the defense"
   ],
   [
    "16",
-   "riistoa (9 INT, 7 kaatunutta palloa)"
+   "takeaways (9 INT, 7 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
    "+102",
-   "pisteero kaudella (318 tehty, 216 päästetty)"
+   "point differential (318 scored, 216 allowed)"
   ],
   [
    "5–0",
-   "kotiotteluissa"
+   "at home"
   ],
   [
    "4–4",
-   "vierasotteluissa"
+   "on the road"
   ],
   [
-   "69,0 %",
-   "kenttämaaleista onnistunut (20/29)"
+   "69.0%",
+   "field goals made (20 of 29)"
   ]
  ],
- "sources": "ESPN:n avoin rajapinta (haettu automaattisesti)."
+ "sources": "ESPN public API (updated automatically)."
 }
