@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T17:52:49+02:00",
+  "updated": "2026-12-17T20:58:43+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -440,41 +440,11 @@
   },
   {
    "u": "off",
-   "n": 1,
-   "name": "Xavier Worthy",
-   "short": "Worthy",
-   "pos": "WR",
-   "role": "Wide receiver (Z)",
-   "age": 23,
-   "ht": "5'11",
-   "wt": 165,
-   "exp": 3,
-   "col": "Texas",
-   "st": [
-    [
-     "371",
-     "Receiving yards"
-    ],
-    [
-     "38",
-     "Receptions"
-    ],
-    [
-     "2",
-     "Receiving TDs"
-    ]
-   ],
-   "x": 93,
-   "y": 46,
-   "bk": "Andrew Armstrong"
-  },
-  {
-   "u": "off",
    "n": 12,
    "name": "Josh Downs",
    "short": "Downs",
    "pos": "WR",
-   "role": "Wide receiver (slot)",
+   "role": "Wide receiver (Z)",
    "age": 25,
    "ht": "5'9",
    "wt": 171,
@@ -491,6 +461,36 @@
     ],
     [
      "1",
+     "Receiving TDs"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Andrew Armstrong"
+  },
+  {
+   "u": "off",
+   "n": 1,
+   "name": "Xavier Worthy",
+   "short": "Worthy",
+   "pos": "WR",
+   "role": "Wide receiver (slot)",
+   "age": 23,
+   "ht": "5'11",
+   "wt": 165,
+   "exp": 3,
+   "col": "Texas",
+   "st": [
+    [
+     "371",
+     "Receiving yards"
+    ],
+    [
+     "38",
+     "Receptions"
+    ],
+    [
+     "2",
      "Receiving TDs"
     ]
    ],

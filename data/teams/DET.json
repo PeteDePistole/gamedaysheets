@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T17:52:49+02:00",
+  "updated": "2026-12-17T20:58:43+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -407,7 +407,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Blake Miller"
+   "bk": "Kelvin Beachum"
   },
   {
    "u": "off",
@@ -1003,22 +1003,6 @@
    },
    {
     "u": "off",
-    "n": 76,
-    "name": "Blake Miller",
-    "short": "Miller",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 22,
-    "ht": "6'6",
-    "wt": 320,
-    "exp": 0,
-    "col": "Clemson",
-    "st": [],
-    "inj": "Out",
-    "desc": "RT"
-   },
-   {
-    "u": "off",
     "n": 17,
     "name": "Tay Martin",
     "short": "Martin",
@@ -1040,6 +1024,22 @@
      ]
     ],
     "desc": "WR · 21 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 85,
+    "name": "Tom Kennedy",
+    "short": "Kennedy",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 30,
+    "ht": "5'10",
+    "wt": 195,
+    "exp": 4,
+    "col": "Bryant",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR"
    }
   ],
   "def": [

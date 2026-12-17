@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T17:52:49+02:00",
+  "updated": "2026-12-17T20:58:43+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -574,7 +574,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "–"
+   "bk": "Rakeem Nunez-Roches"
   },
   {
    "u": "def",
@@ -1102,6 +1102,26 @@
    },
    {
     "u": "def",
+    "n": 56,
+    "name": "Rakeem Nunez-Roches",
+    "short": "Nunez-Roches",
+    "pos": "DE",
+    "role": "Defensive end",
+    "age": 33,
+    "ht": "6'2",
+    "wt": 305,
+    "exp": 12,
+    "col": "Southern Miss",
+    "st": [
+     [
+      "10",
+      "Tackles"
+     ]
+    ],
+    "desc": "DE · 10 tackles"
+   },
+   {
+    "u": "def",
     "n": 97,
     "name": "Al-Quadin Muhammad",
     "short": "Muhammad",
@@ -1211,26 +1231,6 @@
      ]
     ],
     "desc": "CB · 20 tackles"
-   },
-   {
-    "u": "def",
-    "n": 29,
-    "name": "Miles Killebrew",
-    "short": "Killebrew",
-    "pos": "SS",
-    "role": "Strong safety",
-    "age": 33,
-    "ht": "6'2",
-    "wt": 222,
-    "exp": 11,
-    "col": "Southern Utah",
-    "st": [
-     [
-      "13",
-      "Tackles"
-     ]
-    ],
-    "desc": "SS · 13 tackles"
    }
   ],
   "st": []

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T17:52:49+02:00",
+  "updated": "2026-12-17T20:58:43+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -564,6 +564,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Nazir Stackhouse"
@@ -716,7 +717,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "Terrell Burgess"

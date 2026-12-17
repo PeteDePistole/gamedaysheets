@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T17:52:49+02:00",
+  "updated": "2026-12-17T20:58:43+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -434,7 +434,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Van Jefferson"
+   "bk": "Dyami Brown"
   },
   {
    "u": "off",
@@ -465,7 +465,7 @@
    "inj": "Questionable",
    "x": 93,
    "y": 46,
-   "bk": "Dyami Brown"
+   "bk": "Van Jefferson"
   },
   {
    "u": "off",
@@ -989,6 +989,31 @@
    },
    {
     "u": "off",
+    "n": 6,
+    "name": "Dyami Brown",
+    "short": "Brown",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 27,
+    "ht": "6'0",
+    "wt": 195,
+    "exp": 6,
+    "col": "North Carolina",
+    "st": [
+     [
+      "129",
+      "Receiving yards"
+     ],
+     [
+      "10",
+      "Receptions"
+     ]
+    ],
+    "inj": "Out",
+    "desc": "WR · 129 rec yds"
+   },
+   {
+    "u": "off",
     "n": 12,
     "name": "Van Jefferson",
     "short": "Jefferson",
@@ -1014,31 +1039,6 @@
      ]
     ],
     "desc": "WR · 89 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 6,
-    "name": "Dyami Brown",
-    "short": "Brown",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 27,
-    "ht": "6'0",
-    "wt": 195,
-    "exp": 6,
-    "col": "North Carolina",
-    "st": [
-     [
-      "129",
-      "Receiving yards"
-     ],
-     [
-      "10",
-      "Receptions"
-     ]
-    ],
-    "inj": "Out",
-    "desc": "WR · 129 rec yds"
    },
    {
     "u": "off",

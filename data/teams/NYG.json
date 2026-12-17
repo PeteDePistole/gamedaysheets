@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T17:52:49+02:00",
+  "updated": "2026-12-17T20:58:43+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -1000,7 +1000,7 @@
     "exp": 1,
     "col": "Louisville",
     "st": [],
-    "inj": "Doubtful",
+    "inj": "Out",
     "desc": "C"
    },
    {
