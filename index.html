@@ -1,4 +1,4 @@
-<!doctype html><html lang="fi"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <title>NFL Gameday Sheets</title>
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 /* Three views, chosen by the address (#/ , #/BUF , #/CHI-BUF):
-   front page (teams A–Ö or the next round) → one team's sheet → a game as two sheets side by side.
+   front page (teams A–Z or the next round) → one team's sheet → a game as two sheets side by side.
    All content comes from data/; this file only holds design and rendering. */
 :root{
   --bg:#F2F4F9; --surface:#FFFFFF; --line:#DDE2EE; --ink:#0D1730; --muted:#5B6683;
@@ -141,7 +141,7 @@ button.crest:hover{transform:scale(1.05)}
 .stats b{font:700 22px/1.05 var(--display);font-variant-numeric:tabular-nums}
 .stats small{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .note{font-size:13.5px;margin:0}
-.note::before{content:"Tiesitkö? ";font-weight:700;color:var(--red)}
+.note::before{content:"Did you know? ";font-weight:700;color:var(--red)}
 .meta{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--amber) 18%,transparent);color:var(--ink);border:1px solid color-mix(in srgb,var(--amber) 50%,transparent);width:max-content;max-width:100%}
 .career{display:flex;flex-direction:column;gap:6px}
@@ -283,14 +283,33 @@ footer{font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padd
 </style>
 
 <div class="wrap" id="app">
-  <p class="loading">Ladataan…</p>
+  <p class="loading">Loading…</p>
 </div>
 
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const cm = h => { const [f,i] = String(h).split("'").map(Number); return Math.round((f*12+(i||0))*2.54); };
-const kg = lb => Math.round(lb*0.4536);
-const fmtDate = iso => { try { return new Date(iso).toLocaleString("fi-FI",{day:"numeric",month:"numeric",year:"numeric",hour:"2-digit",minute:"2-digit"}); } catch(e){ return iso; } };
+const LOC = "en-US";
+const fmtDate = iso => { try { return new Date(iso).toLocaleString(LOC,{month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"}); } catch(e){ return iso; } };
+// Kick-off in the viewer's own time zone: "Sun, Dec 20" and "8:20 PM".
+const kDay = iso => new Date(iso).toLocaleDateString(LOC,{weekday:"short",month:"short",day:"numeric"});
+const kTime = iso => new Date(iso).toLocaleTimeString(LOC,{hour:"numeric",minute:"2-digit"});
+const kZone = iso => (new Date(iso).toLocaleTimeString(LOC,{timeZoneName:"short"}).match(/\s([A-Z]{2,5}|GMT[+−-]\d+(?::\d+)?|UTC[+−-]?\d*)$/)||[])[1] || "";
+// Data gives kick-off times in ET. Viewers outside Eastern time also get their own time: "(3:20 AM Sun your time)".
+const ET = "America/New_York";
+function localNote(iso){
+  if(!iso || isNaN(Date.parse(iso))) return "";
+  const here = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const fmt = tz => new Date(iso).toLocaleString(LOC,{timeZone:tz, weekday:"short", hour:"numeric", minute:"2-digit"});
+  if(!here || fmt(here)===fmt(ET)) return "";
+  const t = new Date(iso), d = t.toLocaleDateString(LOC,{weekday:"short"}), e = t.toLocaleDateString(LOC,{weekday:"short", timeZone:ET});
+  return ` (${kTime(iso)}${d!==e ? " "+d : ""} your time)`;
+}
+const whenLine = (when, kick) => {
+  if(!when) return "";
+  const note = localNote(kick); if(!note) return when;
+  // put the local time right after the ET time: "Sat, Dec 19 · 8:20 PM ET (3:20 AM Sun your time) · CBS"
+  return /\bET\b/.test(when) ? when.replace(/\bET\b/, "ET" + note) : when + note;
+};
 const store = { get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } }, set(k,v){ try{ localStorage.setItem(k,v) }catch(e){} } };
 
 const TEAMS = {ARI:"Arizona Cardinals",ATL:"Atlanta Falcons",BAL:"Baltimore Ravens",BUF:"Buffalo Bills",CAR:"Carolina Panthers",CHI:"Chicago Bears",
@@ -318,7 +337,7 @@ const teamUrl = abbr => `data/teams/${encodeURIComponent(abbr)}.json`;
 async function getJSON(url){ const r = await fetch(url, {cache:"no-store"}); if(!r.ok) throw new Error(r.status); return r.json(); }
 async function loadTeam(abbr){ return CACHE[abbr] || (CACHE[abbr] = await getJSON(teamUrl(abbr))); }
 
-/* ---- Read aloud: the browser's own speech synthesis, Finnish voice when one is installed.
+/* ---- Read aloud: the browser's own speech synthesis with an English voice (US first).
    One text at a time; pressing the playing button again stops it. ---- */
 const SPEAKER = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path class="w1" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="w2" d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
 const Speech = {
@@ -326,25 +345,28 @@ const Speech = {
   btn: null,
   voice(){
     const vs = speechSynthesis.getVoices();
-    return vs.find(v=>/^fi(-|_|$)/i.test(v.lang) && /natural|online/i.test(v.name)) || vs.find(v=>/^fi(-|_|$)/i.test(v.lang)) || null;
+    const us = v => /^en[-_]US$/i.test(v.lang), en = v => /^en([-_]|$)/i.test(v.lang), good = v => /natural|online|google/i.test(v.name);
+    return vs.find(v=>us(v) && good(v)) || vs.find(us) || vs.find(v=>en(v) && good(v)) || vs.find(en) || null;
   },
   // Keeps the button state in step when speech ends, is stopped or fails.
-  done(btn){ if(btn){ btn.setAttribute("aria-pressed","false"); btn.setAttribute("aria-label","Lue ääneen"); } if(this.btn===btn) this.btn = null; },
+  done(btn){ if(btn){ btn.setAttribute("aria-pressed","false"); btn.setAttribute("aria-label","Read aloud"); } if(this.btn===btn) this.btn = null; },
   stop(){ if(!this.ok) return; const b = this.btn; this.btn = null; speechSynthesis.cancel(); this.done(b); },
   stopIn(el){ if(this.btn && el.contains(this.btn)) this.stop(); },
   toggle(btn, text){
     if(!this.ok) return;
     if(this.btn===btn){ this.stop(); return; }
     this.stop();
-    const clean = text.replace(/(\d)–(\d)/g, "$1 – $2").replace(/\bTD:tä/g,"touchdownia").replace(/\bTD:n\b/g,"touchdownin").replace(/\bTD\b/g,"touchdown");
+    // Scores read as "40 to 37"; stat shorthand is spelled out so the voice doesn't spell letters.
+    const clean = text.replace(/(\d)\s?–\s?(\d)/g, "$1 to $2").replace(/\bTDs\b/g,"touchdowns").replace(/\bTD\b/g,"touchdown")
+      .replace(/\bINTs\b/g,"interceptions").replace(/\bINT\b/g,"interception").replace(/\byds\b/g,"yards").replace(/\bOT\b/g,"overtime");
     // One utterance per sentence: Chrome cuts long utterances off after about 15 seconds.
-    // A sentence ends where the next word starts with a capital, so "13. peräkkäinen" and "19.12." stay whole.
-    const parts = clean.split(/(?<=[.!?])\s+(?=["”“A-ZÅÄÖ])/);
+    // A sentence ends where the next word starts with a capital, so "No. 1 pick" and "6.5 points" stay whole.
+    const parts = clean.split(/(?<=[a-z0-9)”"'][.!?])\s+(?=["”“A-Z])/);
     const v = this.voice();
-    this.btn = btn; btn.setAttribute("aria-pressed","true"); btn.setAttribute("aria-label","Lopeta lukeminen");
+    this.btn = btn; btn.setAttribute("aria-pressed","true"); btn.setAttribute("aria-label","Stop reading");
     parts.map(s=>s.trim()).filter(Boolean).forEach((s, i, all)=>{
       const u = new SpeechSynthesisUtterance(s);
-      u.lang = "fi-FI"; if(v) u.voice = v;
+      u.lang = "en-US"; if(v) u.voice = v;
       if(i===all.length-1) u.onend = () => this.done(btn);
       u.onerror = e => { if(e.error!=="interrupted" && e.error!=="canceled") this.stop(); };
       speechSynthesis.speak(u);
@@ -357,7 +379,7 @@ if(Speech.ok){ try{ speechSynthesis.getVoices(); }catch(e){} }  // starts loadin
 let SEQ = 0, UNIT = ["off","def","st"].includes(store.get("gds-tab")) ? store.get("gds-tab") : "off";
 const resOf = g => g.pf>g.pa ? "W" : g.pf<g.pa ? "L" : "T";
 const hasText = g => !!(g.recap || g.preview || (g.future && g.when));
-const wkTag = g => g.rd ? esc(g.rd) : "VK " + (+g.wk);
+const wkTag = g => g.rd ? esc(g.rd) : "WK " + (+g.wk);
 
 class Sheet {
   constructor(el, D, url){
@@ -380,36 +402,36 @@ class Sheet {
   shell(){
     const D = this.D, t = D.team, nx = D.next, m = D.meta || {}, id = this.id;
     const crest = this.canRefresh
-      ? `<button type="button" class="crest" data-refresh title="Päivitä tiedot" aria-label="Päivitä tiedot" aria-busy="${this.busy}">${esc(t.abbr)}<span class="rf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></span></button>`
+      ? `<button type="button" class="crest" data-refresh title="Refresh data" aria-label="Refresh data" aria-busy="${this.busy}">${esc(t.abbr)}<span class="rf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></span></button>`
       : `<span class="crest" aria-hidden="true">${esc(t.abbr)}</span>`;
     this.el.innerHTML = `
     <header class="top">
       <div class="brand">
         ${crest}
-        <div><h1>${esc(t.name)}</h1><p>${esc(t.division)}${t.coach?` · Päävalmentaja ${esc(t.coach)}`:""} · Kausi ${esc(t.season)}</p></div>
+        <div><h1>${esc(t.name)}</h1><p>${esc(t.division)}${t.coach?` · Head coach ${esc(t.coach)}`:""} · ${esc(t.season)} season</p></div>
       </div>
       <div class="record">
-        <div><span class="eyebrow">Tilanne</span><b class="wl num">${esc(t.record)}</b></div>
-        <div><span class="eyebrow">Pisteet / ott.</span><b class="num">${esc(t.ppg)}</b></div>
-        <div><span class="eyebrow">Päästetty</span><b class="num">${esc(t.papg)}</b></div>
+        <div><span class="eyebrow">Record</span><b class="wl num">${esc(t.record)}</b></div>
+        <div><span class="eyebrow">Points / game</span><b class="num">${esc(t.ppg)}</b></div>
+        <div><span class="eyebrow">Allowed</span><b class="num">${esc(t.papg)}</b></div>
       </div>
-      ${nx ? `<div class="next"><span class="eyebrow">Seuraava · Viikko ${esc(nx.week)}</span><strong>${esc(nx.title)}</strong>${esc(nx.when)}</div>` : ""}
+      ${nx ? `<div class="next"><span class="eyebrow">Next · ${/^\d+$/.test(nx.week) && +nx.week > 18 ? "Playoffs" : "Week " + esc(nx.week)}</span><strong>${esc(nx.title)}</strong>${esc(whenLine(nx.when, nx.kick))}</div>` : ""}
     </header>
     <div class="upd">
-      <span><span class="dotlive"></span>Päivitetty ${esc(fmtDate(m.updated))} · ${esc(m.status)}</span>
+      <span><span class="dotlive"></span>Updated ${esc(fmtDate(m.updated))} · ${esc(m.status)}</span>
       <span class="rs ${this.RS.cls}" data-rs role="status">${esc(this.RS.text)}</span>
-      ${m.changes && m.changes.length ? `<details><summary>Mitä muuttui (${m.changes.length})</summary><ul>${m.changes.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></details>` : ""}
+      ${m.changes && m.changes.length ? `<details><summary>What changed (${m.changes.length})</summary><ul>${m.changes.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></details>` : ""}
     </div>
 
     <div>
-      <div class="tabs" role="tablist" aria-label="Kokoonpano">
-        <button class="tab" role="tab" data-unit="off">Hyökkäys</button>
-        <button class="tab" role="tab" data-unit="def">Puolustus</button>
-        <button class="tab" role="tab" data-unit="st">Erikoisjoukkueet</button>
+      <div class="tabs" role="tablist" aria-label="Lineup">
+        <button class="tab" role="tab" data-unit="off">Offense</button>
+        <button class="tab" role="tab" data-unit="def">Defense</button>
+        <button class="tab" role="tab" data-unit="st">Special teams</button>
       </div>
       <div class="stage">
         <div style="min-width:0">
-          <div class="field" aria-label="Kenttä"></div>
+          <div class="field" aria-label="Field"></div>
           <div class="bench"></div>
         </div>
         <aside class="card" aria-live="polite"></aside>
@@ -417,26 +439,26 @@ class Sheet {
     </div>
 
     <section>
-      <h2>Kausi ${esc(t.season)}</h2>
+      <h2>${esc(t.season)} Season</h2>
       <div class="games"></div>
-      <div class="gd" id="${id}-gd" role="region" aria-label="Otteluraportti" hidden></div>
+      <div class="gd" id="${id}-gd" role="region" aria-label="Game details" hidden></div>
     </section>
 
     <section>
-      <h2>Tilastojohtajat</h2>
+      <h2>Stat Leaders</h2>
       <div class="grid2">
-        <div class="panel"><h3>Vastaanottojaardit</h3><div data-lead="receiving"></div></div>
-        <div class="panel"><h3>Juoksujaardit</h3><div data-lead="rushing"></div></div>
-        <div class="panel"><h3>Joukkue</h3><div class="kpis">${(D.kpis||[]).map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div></div>
+        <div class="panel"><h3>Receiving yards</h3><div data-lead="receiving"></div></div>
+        <div class="panel"><h3>Rushing yards</h3><div data-lead="rushing"></div></div>
+        <div class="panel"><h3>Team</h3><div class="kpis">${(D.kpis||[]).map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div></div>
       </div>
     </section>
 
     ${(D.trivia||[]).length ? `<section>
-      <h2>Knoppitietoa</h2>
+      <h2>By the Numbers</h2>
       <ul class="trivia">${D.trivia.map(([b,s])=>`<li><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
     </section>` : ""}
 
-    <footer>Tiedot: ${esc(D.sources)} Pituus ja paino muunnettu metrisiksi.</footer>`;
+    <footer>Sources: ${esc(D.sources)}</footer>`;
 
     this.$$(".tab").forEach(tb=>tb.addEventListener("click",()=>{
       this.unit = tb.dataset.unit; this.sel = null; UNIT = this.unit; store.set("gds-tab", UNIT);
@@ -464,14 +486,14 @@ class Sheet {
         x: zero.map(r=>`${r.t} ${r.y}`).join(", ")});
     }
     const rows = items.map(r=>{
-      const cnt = +r.n ? `<b>${+r.n}</b> ${+r.n===1?"kausi":"kautta"}` : "";
+      const cnt = +r.n ? `<b>${+r.n}</b> ${+r.n===1?"season":"seasons"}` : "";
       return `<li class="${r.cur?"cur":""}"><span class="ab">${esc(r.t)}</span>
-        <span class="tm">${r.grp ? "Harjoitusryhmät ja leirit" : esc(TEAMS[r.t]||r.t)}${r.x?`<small>${esc(r.x)}</small>`:""}</span>
+        <span class="tm">${r.grp ? "Practice squads and camps" : esc(TEAMS[r.t]||r.t)}${r.x?`<small>${esc(r.x)}</small>`:""}</span>
         <span class="yr">${esc(r.y)}${cnt?" ·":""}${cnt}</span></li>`;
     }).join("");
     const nick = String(D.team.name).split(" ").pop();
-    return `<div class="career"><h4><span>NFL-ura${only?" · vain "+esc(nick):""}</span><span>${total} ${total===1?"kausi":"kautta"}</span></h4>
-      <ol>${rows}</ol>${p.joined?`<div class="how">Tuli joukkueeseen: <strong>${esc(p.joined)}</strong></div>`:""}</div>`;
+    return `<div class="career"><h4><span>NFL career${only?" · "+esc(nick)+" only":""}</span><span>${total} ${total===1?"season":"seasons"}</span></h4>
+      <ol>${rows}</ol>${p.joined?`<div class="how">Acquired: <strong>${esc(p.joined)}</strong></div>`:""}</div>`;
   }
 
   // Field geometry. The field is never turned sideways: offense always attacks up the screen.
@@ -498,7 +520,7 @@ class Sheet {
   token(p, top){
     const u = this.unit, id = this.id+"-"+u+"-"+(+p.n), name = String(p.short || p.name).toUpperCase(), C = this.COMPACT;
     const fit = name.length > 9 ? ' textLength="104" lengthAdjust="spacingAndGlyphs"' : "";
-    return `<button class="p ${u}" style="left:${+p.x}%;top:${top.toFixed(1)}px" data-n="${+p.n}" aria-label="${esc(p.pos)} ${esc(p.name)}, numero ${+p.n}${p.inj?", "+esc(p.inj):""}">
+    return `<button class="p ${u}" style="left:${+p.x}%;top:${top.toFixed(1)}px" data-n="${+p.n}" aria-label="${esc(p.pos)} ${esc(p.name)}, number ${+p.n}${p.inj?", "+esc(p.inj):""}">
       <svg viewBox="0 0 100 100" aria-hidden="true">
         <defs><path id="t-${id}" d="M15,50 A35,35 0 0 1 85,50"/><path id="b-${id}" d="M6,50 A44,44 0 0 0 94,50"/></defs>
         <circle class="halo" cx="50" cy="50" r="50"/>
@@ -540,7 +562,7 @@ class Sheet {
       const bar = (y, cls) => `<div class="${cls}" style="top:${(off+y).toFixed(1)}px;left:0;right:0;height:3px"></div>`;
       let h = this.lines(W, H, S) + bar(los,"los");
       if(unit==="off") h += bar(ltg,"ltg");
-      const dir = unit==="off" ? "Hyökkäyssuunta ↑" : unit==="def" ? "Vastustaja hyökkää ↓" : "Kenttämaaliyksikkö + palauttaja";
+      const dir = unit==="off" ? "Direction of play ↑" : unit==="def" ? "Opponent's offense ↓" : "Field goal unit + returner";
       h += `<span class="dir${st?" bot":""}">${dir}</span>`;
       all.forEach(p=>{ h += this.token(p, off + (p.pos==="KR/PR" ? kr : (+p.y-front)*S)); });
       field.innerHTML = h;
@@ -552,7 +574,7 @@ class Sheet {
     // Bench: a player with full details is a button that opens the same player card.
     this.$(".bench").innerHTML = this.benchOf(unit).map(b=>{
       const inner = `<b>${+b.n}</b>${esc(b.name)}${b.desc?` <span class="d">· ${esc(b.desc)}</span>`:""}`;
-      return (b.pos || b.age || b.st) ? `<button type="button" class="b" data-bn="${+b.n}" title="Avaa pelaajakortti">${inner}</button>` : `<span class="b">${inner}</span>`;
+      return (b.pos || b.age || b.st) ? `<button type="button" class="b" data-bn="${+b.n}" title="Open player card">${inner}</button>` : `<span class="b">${inner}</span>`;
     }).join("");
     this.$$(".bench button.b").forEach(b=>b.addEventListener("click",()=>this.show(+b.dataset.bn, true)));
     const sel = this.sel, onBench = typeof sel==="string" && this.benchOf(unit).some(b=>"b"+b.n===sel);
@@ -594,7 +616,7 @@ class Sheet {
 
   cardHtml(p, bench, u){
     const head = u==="def" ? "background:#0D1730;color:#fff" : u==="st" ? "background:var(--acc);color:var(--accfg)" : "background:var(--tc);color:var(--tcfg)";
-    const role = [bench ? "Varapelaaja" : "", p.pos, p.role].filter(Boolean).map(esc).join(" · ");
+    const role = [bench ? "Backup" : "", p.pos, p.role].filter(Boolean).map(esc).join(" · ");
     const auto = (this.D.meta||{}).auto;
     return `
       <div class="card-head ${u}" style="${head}">
@@ -604,33 +626,33 @@ class Sheet {
       <div class="card-body">
         ${p.inj?`<span class="chip">● ${esc(p.inj)}</span>`:""}
         ${p.age!=null ? `<div class="bio">
-          <div><b>${esc(p.age)}</b><small>Ikä</small></div>
-          <div><b>${p.ht?cm(p.ht):"–"}</b><small>cm</small></div>
-          <div><b>${p.wt?kg(p.wt):"–"}</b><small>kg</small></div>
-          <div><b>${p.exp===0?"R":esc(p.exp ?? "–")}</b><small>${p.exp===0?"Tulokas":"Kautta"}</small></div>
+          <div><b>${esc(p.age)}</b><small>Age</small></div>
+          <div><b>${p.ht?esc(String(p.ht).replace(/'(\d+)$/, "'$1\"")):"–"}</b><small>Height</small></div>
+          <div><b>${p.wt?+p.wt:"–"}</b><small>lb</small></div>
+          <div><b>${p.exp===0?"R":esc(p.exp ?? "–")}</b><small>${p.exp===0?"Rookie":"Seasons"}</small></div>
         </div>` : ""}
         ${(p.st||[]).length ? `<div class="stats" style="grid-template-columns:repeat(${p.st.length===4?2:3},minmax(0,1fr))">${p.st.map(([v,l])=>`<div><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div>` : ""}
         ${this.careerHtml(p)}
         ${p.note?`<p class="note">${esc(p.note)}</p>`:(bench && p.desc && !auto?`<p class="note">${esc(p.desc)}</p>`:"")}
-        ${p.col || (!bench && p.bk && p.bk!=="–") ? `<div class="meta">${p.col?`<span>Yliopisto: <strong>${esc(p.col)}</strong></span>`:""}${!bench && p.bk && p.bk!=="–"?`<span>Varalla: <strong>${esc(p.bk)}</strong></span>`:""}</div>` : ""}
+        ${p.col || (!bench && p.bk && p.bk!=="–") ? `<div class="meta">${p.col?`<span>College: <strong>${esc(p.col)}</strong></span>`:""}${!bench && p.bk && p.bk!=="–"?`<span>Backup: <strong>${esc(p.bk)}</strong></span>`:""}</div>` : ""}
       </div>`;
   }
 
   // Season strip: the whole known schedule. Played games open a recap, the next game a preview and
-  // later games (future) their date, Finnish kick-off time and channel, all in .gd below the row;
+  // later games (future) their date, kick-off time and channel, all in .gd below the row;
   // pressing the open card again, or ×, closes it. Playoff games carry rd (e.g. "WC") instead of a week label.
   games(){
     const el = this.$(".games"), gid = this.id + "-gd";
     el.innerHTML = (this.D.games||[]).map(g=>{
-      if(g.bye) return `<div class="g bye"><span class="wk">${wkTag(g)}</span><span class="opp" style="color:var(--muted)">Vapaa</span></div>`;
+      if(g.bye) return `<div class="g bye"><span class="wk">${wkTag(g)}</span><span class="opp" style="color:var(--muted)">Bye</span></div>`;
       const has = hasText(g), tag = has ? "button" : "div";
       const btn = has ? ` type="button" data-wk="${+g.wk}" aria-expanded="false" aria-controls="${gid}"` : "";
-      if(g.upcoming) return `<${tag} class="g nx"${btn}${has?' aria-label="Viikko '+(+g.wk)+', '+esc(g.opp)+', avaa ennakko"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc" style="color:var(--blue)">${esc(g.label||"")}</span><span class="res" style="color:var(--blue)">Seuraava</span></${tag}>`;
+      if(g.upcoming) return `<${tag} class="g nx"${btn}${has?' aria-label="'+(g.rd ? esc(g.rd) : 'Week '+(+g.wk))+', '+esc(g.opp)+', open preview"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc" style="color:var(--blue)">${esc(g.label||"")}</span><span class="res" style="color:var(--blue)">Next</span></${tag}>`;
       if(g.future || g.pf==null) return `<${tag} class="g fut"${btn}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${esc(g.label||"")}</span></${tag}>`;
       const r = resOf(g), d = Math.abs(g.pf-g.pa), hgt = Math.max(3, Math.min(28, d/26*28));
       const col = r==="W" ? "var(--win)" : r==="L" ? "var(--red)" : "var(--muted)";
-      return `<${tag} class="g ${r}"${btn}${g.ot?' title="Jatkoaika"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${+g.pf}–${+g.pa}</span>
-        <span class="bar"><i style="height:${hgt}px;background:${col}"></i></span><span class="res">${r==="W"?"V":r==="L"?"H":"T"}${g.ot?"<small>JA</small>":""}</span></${tag}>`;
+      return `<${tag} class="g ${r}"${btn}${g.ot?' title="Overtime"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${+g.pf}–${+g.pa}</span>
+        <span class="bar"><i style="height:${hgt}px;background:${col}"></i></span><span class="res">${r}${g.ot?"<small>OT</small>":""}</span></${tag}>`;
     }).join("");
     el.querySelectorAll("button.g").forEach(b=>b.addEventListener("click",()=>{
       const wk = +b.dataset.wk; this.openWk = this.openWk===wk ? null : wk; this.gdetail();
@@ -649,34 +671,36 @@ class Sheet {
     this.$$(".games button.g").forEach(b=>b.setAttribute("aria-expanded", String(+b.dataset.wk===this.openWk)));
     if(!g){ box.hidden = true; box.innerHTML = ""; return; }
     const code = String(g.opp||"").replace(/^@/,""), away = String(g.opp||"").startsWith("@");
-    const vs = `${away ? "Vieraissa" : "Kotona"} · ${esc(TEAMS[code]||code)}`;
+    const oppName = TEAMS[code]||code, vsText = `${away ? "at" : "vs."} ${oppName}`;
+    const vs = esc(vsText);
     const paras = [].concat(g.upcoming ? g.preview : g.recap).filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join("");
     let cls, top, when = "";
-    const wkName = g.rd ? "Pudotuspelit · " + esc(g.rd) : "Viikko " + (+g.wk);
+    const RD = {WC:"Wild Card", DIV:"Divisional Round", AFC:"AFC Championship", NFC:"NFC Championship", SB:"Super Bowl"};
+    const wkName = g.rd ? esc(RD[g.rd] || g.rd) : "Week " + (+g.wk);
+    const word = { W:"Win", L:"Loss", T:"Tie" };
     if(g.future && !g.upcoming){
       cls = "fut";
-      top = `<span class="eyebrow">Tuleva ottelu · ${wkName}</span><span class="score">${esc(g.label||"")}</span><span class="vs">${vs}</span>`;
-      when = `<p class="when">${esc(g.when||"")}</p><p>Ennakko julkaistaan, kun ottelu on seuraavana vuorossa.</p>`;
+      top = `<span class="eyebrow">Upcoming · ${wkName}</span><span class="score">${esc(g.label||"")}</span><span class="vs">${vs}</span>`;
+      when = `<p class="when">${esc(whenLine(g.when, g.kick))}</p><p>The preview goes up once this is the next game.</p>`;
     } else if(g.upcoming){
       cls = "nx";
-      top = `<span class="eyebrow">Ennakko · ${wkName}</span><span class="score">${esc(g.label||"Seuraava")}</span><span class="vs">${vs}</span>`;
-      if(D.next && +D.next.week===+g.wk && D.next.when && !D.meta.auto) when = `<p class="when">${esc(D.next.when)}</p>`;
+      top = `<span class="eyebrow">Preview · ${wkName}</span><span class="score">${esc(g.label||"Next")}</span><span class="vs">${vs}</span>`;
+      const w = g.when || (D.next && +D.next.week===+g.wk && !D.meta.auto ? D.next.when : ""), k = g.kick || (D.next && D.next.kick);
+      if(w) when = `<p class="when">${esc(whenLine(w, k))}</p>`;
     } else {
       cls = resOf(g);
-      const word = cls==="W" ? "Voitto" : cls==="L" ? "Tappio" : "Tasapeli";
-      top = `<span class="eyebrow">Otteluraportti · ${wkName}</span><span class="score"><span class="r">${word}</span>${+g.pf}–${+g.pa}${g.ot?" JA":""}</span><span class="vs">${vs}</span>`;
+      top = `<span class="eyebrow">Recap · ${wkName}</span><span class="score"><span class="r">${word[cls]}</span>${+g.pf}–${+g.pa}${g.ot?" OT":""}</span><span class="vs">${vs}</span>`;
     }
     box.className = "gd " + cls;
-    // Recaps and previews get a speaker button before the headline: it reads the panel aloud in Finnish.
+    // Recaps and previews get a speaker button before the headline: it reads the panel aloud.
     const sayable = Speech.ok && !(g.future && !g.upcoming) && paras;
-    const say = sayable ? `<button type="button" class="say" aria-pressed="false" aria-label="Lue ääneen">${SPEAKER}</button>` : "";
-    box.innerHTML = `<button type="button" class="x" aria-label="Sulje">×</button>
+    const say = sayable ? `<button type="button" class="say" aria-pressed="false" aria-label="Read aloud">${SPEAKER}</button>` : "";
+    box.innerHTML = `<button type="button" class="x" aria-label="Close">×</button>
       <div class="top">${top}</div>${g.head || say ? `<div class="hd">${say}${g.head ? `<h3>${esc(g.head)}</h3>` : ""}</div>` : ""}${when}${paras}`;
     box.hidden = false;
     if(sayable){
-      const vsText = `${away ? "Vieraissa" : "Kotona"}, ${TEAMS[code]||code}`;
-      const intro = g.upcoming ? `Ennakko, viikko ${+g.wk}. ${vsText}.`
-        : `${cls==="W" ? "Voitto" : cls==="L" ? "Tappio" : "Tasapeli"} ${+g.pf}–${+g.pa}${g.ot ? " jatkoajalla" : ""}. ${vsText}.`;
+      const intro = g.upcoming ? `Preview, ${g.rd ? RD[g.rd] || g.rd : "week " + (+g.wk)}: ${D.team.name} ${vsText}.`
+        : `${word[cls]}, ${+g.pf}–${+g.pa}${g.ot ? " in overtime" : ""}, ${vsText}.`;
       const text = [intro, g.head, ...[].concat(g.upcoming ? g.preview : g.recap)].filter(Boolean)
         .map(s=>String(s).trim().replace(/([^.!?])$/, "$1.")).join(" ");
       const btn = box.querySelector(".say");
@@ -692,7 +716,7 @@ class Sheet {
     const L = this.D.leaders || {};
     this.$$("[data-lead]").forEach(el=>{
       const rows = L[el.dataset.lead] || [], max = Math.max(...rows.map(r=>r[1]), 1) * 1.05;
-      el.innerHTML = rows.map(([n,v])=>`<div class="lead"><span>${esc(n)}</span><span class="track"><i style="width:${v/max*100}%"></i></span><b>${Number(v).toLocaleString("fi-FI")}</b></div>`).join("");
+      el.innerHTML = rows.map(([n,v])=>`<div class="lead"><span>${esc(n)}</span><span class="track"><i style="width:${v/max*100}%"></i></span><b>${Number(v).toLocaleString(LOC)}</b></div>`).join("");
     });
   }
 
@@ -704,24 +728,24 @@ class Sheet {
     if(this.busy) return;
     const started = getStarted();
     if(started && Date.now() - started < WINDOW_MS){
-      this.setStatus(`Päivitys käynnistettiin jo klo ${hhmm(started)}. Uudet tiedot tulevat sivulle muutaman minuutin kuluessa.`, "");
+      this.setStatus(`A refresh was already started at ${hhmm(started)}. New data will show up here within a few minutes.`, "");
       this.watch(started); return;
     }
-    this.setBusy(true); this.setStatus("Käynnistetään päivitystä…");
+    this.setBusy(true); this.setStatus("Starting refresh…");
     let mcp = null;
     try{ mcp = await window.claude.use("mcp"); }catch(e){}
-    if(!mcp){ this.setBusy(false); this.setStatus("Päivitys toimii, kun sivu on avattu claude.ai:ssa tai Claude-sovelluksessa.", "err"); return; }
+    if(!mcp){ this.setBusy(false); this.setStatus("Refresh works when the page is open in claude.ai or the Claude app.", "err"); return; }
     try{
       await mcp.callTool(REFRESH_SERVER, "fire_trigger", {trigger_id: REFRESH_TASK}, {cache:false});
       const now = Date.now(); setStarted(now);
-      this.setStatus(`Päivitys käynnistetty klo ${hhmm(now)}. Claude hakee tuoreet tiedot ja julkaisee ne tälle sivulle, yleensä 5–10 minuutissa.`, "ok");
+      this.setStatus(`Refresh started at ${hhmm(now)}. Claude is gathering fresh data and will publish it here, usually within 5–10 minutes.`, "ok");
       this.watch(now);
     }catch(e){
       const code = e && e.code;
       if(code==="server_unavailable" || code==="upstream_error" || code==="cancelled"){
         // Ambiguous: the task may still have started. Watch for new data, never re-fire on our own.
         const now = Date.now(); setStarted(now);
-        this.setStatus("Yhteys ei vastannut ajoissa, mutta päivitys saattoi silti käynnistyä. Sivu odottaa uusia tietoja.", "");
+        this.setStatus("The connection didn't answer in time, but the refresh may still have started. Waiting for new data.", "");
         this.watch(now); return;
       }
       this.setBusy(false); this.setStatus(errText(e), "err");
@@ -735,10 +759,10 @@ class Sheet {
         const data = await getJSON(this.url);
         if(data && data.meta && data.meta.updated !== (this.D.meta||{}).updated){
           this.D = CACHE[this.D.team.abbr] = data; setStarted(0); this.setBusy(false);
-          this.RS = {text:`Tiedot päivitetty klo ${hhmm(Date.now())}.`, cls:"ok"}; this.CARD_KEY = ""; this.mount(); return; }
+          this.RS = {text:`Data updated at ${hhmm(Date.now())}.`, cls:"ok"}; this.CARD_KEY = ""; this.mount(); return; }
       }catch(e){}
       if(Date.now() - since > WINDOW_MS){ setStarted(0); this.setBusy(false);
-        this.setStatus("Uudet tiedot eivät vielä näy tässä näkymässä. Lataa sivu uudelleen.", ""); return; }
+        this.setStatus("New data isn't showing here yet. Reload the page.", ""); return; }
       this.pollT = setTimeout(tick, POLL_MS);
     };
     this.pollT = setTimeout(tick, POLL_MS);
@@ -752,21 +776,21 @@ const REFRESH_TASK = "trig_01QfcVuca1KrkmR1QuKyRu49";  // the Bills scheduled ta
 const REFRESH_SERVER = "Claude Code Remote";
 const WINDOW_MS = 20*60*1000;               // how long one refresh is expected to take at most
 const POLL_MS = 45*1000;
-const hhmm = ms => new Date(ms).toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"});
+const hhmm = ms => new Date(ms).toLocaleTimeString(LOC,{hour:"numeric",minute:"2-digit"});
 const getStarted = () => +store.get("bills-refresh-at") || 0;
 const setStarted = v => { try{ v ? localStorage.setItem("bills-refresh-at", String(v)) : localStorage.removeItem("bills-refresh-at") }catch(e){} };
 function errText(e){
   const code = e && e.code;
   switch(code){
-    case "needs_reauth": return "Claude Code Remote -yhteys on vanhentunut. Yhdistä se uudelleen claude.ai:n asetuksista (Connectors) ja paina BUF-merkkiä uudelleen.";
-    case "server_not_connected": case "server_not_found": return "Claude Code Remote -yhteyttä ei löytynyt. Lisää se claude.ai:n asetuksista (Connectors) ja paina BUF-merkkiä uudelleen.";
-    case "selection_required": return "Valitse, mitä Claude Code Remote -yhteyttä sivu käyttää, ja paina BUF-merkkiä uudelleen.";
-    case "approval_required": case "consent_required": return "Päivitys tarvitsee luvan. Paina BUF-merkkiä uudelleen ja salli yhteys, kun Claude kysyy.";
-    case "not_in_manifest": return "Sivulla ei ole lupaa käynnistää päivitystä. Salli Claude Code Remote sivun lupavalikosta (Permissions) ja paina uudelleen.";
-    case "blocked_by_policy": return "Organisaation asetukset estävät päivityksen käynnistämisen tältä sivulta.";
-    case "tool_error": return "Päivitystehtävä ei käynnistynyt" + (e && e.message ? ": " + String(e.message).slice(0, 200) : ".") + " Jos tehtävä on poistettu, pyydä Claudea luomaan se uudelleen.";
-    case "not_granted": case "capability_disabled": case "capability_removed": return "Päivitys ei ole käytettävissä tässä näkymässä. Avaa sivu claude.ai:ssa tai Claude-sovelluksessa.";
-    default: return "Päivitystä ei voitu käynnistää" + (code ? " (" + code + ")" : "") + ".";
+    case "needs_reauth": return "The Claude Code Remote connection has expired. Reconnect it in claude.ai settings (Connectors) and press the BUF crest again.";
+    case "server_not_connected": case "server_not_found": return "No Claude Code Remote connection found. Add it in claude.ai settings (Connectors) and press the BUF crest again.";
+    case "selection_required": return "Choose which Claude Code Remote connection the page should use, then press the BUF crest again.";
+    case "approval_required": case "consent_required": return "The refresh needs permission. Press the BUF crest again and allow the connection when Claude asks.";
+    case "not_in_manifest": return "This page isn't allowed to start a refresh. Allow Claude Code Remote in the page's Permissions menu and try again.";
+    case "blocked_by_policy": return "Your organization's settings block starting a refresh from this page.";
+    case "tool_error": return "The refresh task didn't start" + (e && e.message ? ": " + String(e.message).slice(0, 200) : ".") + " If the task was deleted, ask Claude to create it again.";
+    case "not_granted": case "capability_disabled": case "capability_removed": return "Refresh isn't available in this view. Open the page in claude.ai or the Claude app.";
+    default: return "Couldn't start the refresh" + (code ? " (" + code + ")" : "") + ".";
   }
 }
 
@@ -778,40 +802,43 @@ function home(){
   const view = store.get("gds-home")==="round" ? "round" : "teams", R = IDX.round || {games:[]};
   app.className = "wrap";
   app.innerHTML = `
-    <header class="hub"><div class="brand"><img src="icons/bison-160.png" alt="" width="64" height="64"><div><h1>NFL Gameday</h1><p>Kausi ${esc(IDX.season)} · Päivitetty ${esc(fmtDate(IDX.updated))}</p></div></div></header>
-    <div class="tabs" role="tablist" aria-label="Näkymä">
-      <button class="tab" role="tab" data-view="teams" aria-selected="${view==="teams"}">Joukkueet A–Ö</button>
-      <button class="tab" role="tab" data-view="round" aria-selected="${view==="round"}">${esc(R.label || "Seuraava kierros")}</button>
+    <header class="hub"><div class="brand"><img src="icons/bison-160.png" alt="" width="64" height="64"><div><h1>NFL Gameday</h1><p>${esc(IDX.season)} season · Updated ${esc(fmtDate(IDX.updated))}</p></div></div></header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button class="tab" role="tab" data-view="teams" aria-selected="${view==="teams"}">Teams A–Z</button>
+      <button class="tab" role="tab" data-view="round" aria-selected="${view==="round"}">${esc(R.label || "Next round")}</button>
     </div>
     <div id="view"></div>`;
   app.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{ store.set("gds-home", b.dataset.view); home(); }));
   const v = document.getElementById("view");
   if(view==="teams"){
     v.className = "teams";
-    v.innerHTML = IDX.teams.map(t=>`<a class="tm" href="#/${esc(t.abbr)}" style="${colors(t)}">${crestOf(t)}
+    v.innerHTML = [...IDX.teams].sort((a,b)=>a.name.localeCompare(b.name,"en")).map(t=>`<a class="tm" href="#/${esc(t.abbr)}" style="${colors(t)}">${crestOf(t)}
       <span><b>${esc(t.name)}</b><small>${esc(t.division)}</small></span><span class="rec">${esc(t.record)}</span></a>`).join("");
   } else {
     v.className = "day";
+    // Days and kick-off times in the viewer's own time zone.
     const days = {};
-    R.games.forEach(g=>{ (days[g.day] = days[g.day] || []).push(g); });
+    R.games.forEach(g=>{ const d = new Date(g.date).toLocaleDateString(LOC,{weekday:"long",month:"long",day:"numeric"}); (days[d] = days[d] || []).push(g); });
     v.innerHTML = Object.entries(days).map(([day, gs])=>`<div class="day"><h2>${esc(day)}</h2>${gs.map(g=>{
       const a = teamInfo(g.away), h = teamInfo(g.home), live = g.state==="in", done = g.state==="post";
       const mid = done || live
-        ? `<b>${+g.as}–${+g.hs}</b><small class="${live?"live":""}">${esc(live ? (g.detail||"Käynnissä") : "Päättynyt")}</small>`
-        : `<b>${esc(g.time || "–")}</b><small>${esc(g.tv || "")}</small>`;
+        ? `<b>${+g.as}–${+g.hs}</b><small class="${live?"live":""}">${esc(live ? (g.detail||"Live") : "Final")}</small>`
+        : `<b>${esc(isTbd(g) ? "TBD" : kTime(g.date))}</b><small>${esc(g.tv || "")}</small>`;
       const side = (t, cls) => `<span class="side ${cls}" style="${colors(t)}">${crestOf(t)}<span class="nm"><b>${esc(t.name)}</b><small>${esc(t.record||"")}</small></span></span>`;
-      return `<a class="mg" href="#/${esc(g.away)}-${esc(g.home)}" aria-label="${esc(a.name)} vieraana, ${esc(h.name)} kotona">${side(a,"a")}<span class="mid">${mid}</span>${side(h,"h")}</a>`;
-    }).join("")}</div>`).join("") + (R.bye && R.bye.length ? `<p class="byes">Vapaalla: ${R.bye.map(b=>esc(teamInfo(b).name)).join(", ")}</p>` : "");
+      return `<a class="mg" href="#/${esc(g.away)}-${esc(g.home)}" aria-label="${esc(a.name)} at ${esc(h.name)}">${side(a,"a")}<span class="mid">${mid}</span>${side(h,"h")}</a>`;
+    }).join("")}</div>`).join("") + (R.bye && R.bye.length ? `<p class="byes">On bye: ${R.bye.map(b=>esc(teamInfo(b).name)).join(", ")}</p>` : "");
   }
   document.title = "NFL Gameday Sheets";
 }
 
-const backLink = `<nav class="nav"><a class="back" href="#/">← Kaikki joukkueet</a></nav>`;
+const backLink = `<nav class="nav"><a class="back" href="#/">← All teams</a></nav>`;
+// A kick-off time ESPN hasn't confirmed yet (older data used an empty time for this).
+const isTbd = g => g.tbd || g.time === "" || !g.date;
 
 async function teamPage(abbr){
   app.className = "wrap";
-  app.innerHTML = backLink + `<div class="sheet-host"><p class="loading">Ladataan joukkueen tietoja…</p></div>`;
-  let D; try{ D = await loadTeam(abbr); }catch(e){ app.querySelector(".loading").textContent = "Joukkueen tietoja ei saatu ladattua. Lataa sivu uudelleen."; return; }
+  app.innerHTML = backLink + `<div class="sheet-host"><p class="loading">Loading team…</p></div>`;
+  let D; try{ D = await loadTeam(abbr); }catch(e){ app.querySelector(".loading").textContent = "Couldn't load this team. Reload the page."; return; }
   const host = app.querySelector(".sheet-host"); host.innerHTML = "";
   const s = new Sheet(host, D, teamUrl(abbr)); SHEETS = [s]; s.mount(); resumeRefresh(s);
   document.title = `${D.team.name} · Gameday Sheet`;
@@ -820,16 +847,17 @@ async function teamPage(abbr){
 async function gamePage(away, homeT){
   const R = (IDX && IDX.round) || {games:[]}, g = R.games.find(x=>x.away===away && x.home===homeT);
   const a = teamInfo(away), h = teamInfo(homeT);
-  const info = g ? (g.state==="pre" ? `${esc(R.label)} · ${esc(g.day)}${g.time?" klo "+esc(g.time):""} Suomen aikaa${g.tv?" · "+esc(g.tv):""}`
-                                    : `${esc(R.label)} · ${g.state==="in" ? "Käynnissä" : "Päättynyt"} ${+g.as}–${+g.hs}`) : "";
+  const info = g ? (g.state==="pre"
+      ? `${esc(R.label)} · ${esc(kDay(g.date))}${isTbd(g) ? " · Time TBD" : ", " + esc(kTime(g.date)) + " " + esc(kZone(g.date))}${g.tv?" · "+esc(g.tv):""}`
+      : `${esc(R.label)} · ${g.state==="in" ? "Live" : "Final"} ${+g.as}–${+g.hs}`) : "";
   app.className = "wrap wide";
   app.innerHTML = `${backLink}
     <div class="mbar"><div class="mt">${esc(a.name)}<span>@</span>${esc(h.name)}</div><small>${info}</small></div>
-    <div class="tabs pick" role="tablist" aria-label="Joukkue">
+    <div class="tabs pick" role="tablist" aria-label="Team">
       <button class="tab" role="tab" data-pick="0" aria-selected="true">${esc(a.name)}</button>
       <button class="tab" role="tab" data-pick="1" aria-selected="false">${esc(h.name)}</button>
     </div>
-    <div class="split"><div class="on"><p class="loading">Ladataan…</p></div><div><p class="loading">Ladataan…</p></div></div>`;
+    <div class="split"><div class="on"><p class="loading">Loading…</p></div><div><p class="loading">Loading…</p></div></div>`;
   const hosts = [...app.querySelectorAll(".split > div")];
   app.querySelectorAll("[data-pick]").forEach(b=>b.addEventListener("click",()=>{
     app.querySelectorAll("[data-pick]").forEach(x=>x.setAttribute("aria-selected", String(x===b)));
@@ -838,7 +866,7 @@ async function gamePage(away, homeT){
   }));
   SHEETS = [];
   await Promise.all([away, homeT].map(async (abbr, i)=>{
-    let D; try{ D = await loadTeam(abbr); }catch(e){ hosts[i].innerHTML = `<p class="loading">${esc(teamInfo(abbr).name)}: tietoja ei saatu ladattua.</p>`; return; }
+    let D; try{ D = await loadTeam(abbr); }catch(e){ hosts[i].innerHTML = `<p class="loading">Couldn't load ${esc(teamInfo(abbr).name)}.</p>`; return; }
     hosts[i].innerHTML = "";
     const s = new Sheet(hosts[i], D, teamUrl(abbr)); SHEETS[i] = s; s.mount(); resumeRefresh(s);
   }));
@@ -850,8 +878,8 @@ function resumeRefresh(s){
   if(!s.canRefresh) return;
   const started = getStarted(); if(!started) return;
   const upd = Date.parse((s.D.meta||{}).updated) || 0;
-  if(upd > started){ setStarted(0); s.setStatus(`Tiedot päivitetty klo ${hhmm(upd)}.`, "ok"); }
-  else if(Date.now() - started < WINDOW_MS){ s.setStatus(`Päivitys käynnistetty klo ${hhmm(started)}. Odotetaan uusia tietoja…`, ""); s.watch(started); }
+  if(upd > started){ setStarted(0); s.setStatus(`Data updated at ${hhmm(upd)}.`, "ok"); }
+  else if(Date.now() - started < WINDOW_MS){ s.setStatus(`Refresh started at ${hhmm(started)}. Waiting for new data…`, ""); s.watch(started); }
   else setStarted(0);
 }
 
@@ -866,7 +894,7 @@ function route(){
 }
 
 getJSON("data/index.json").then(d=>{ IDX = d; window.addEventListener("hashchange", route); route(); })
-  .catch(()=>{ app.innerHTML = `<p class="loading">Tietoja ei saatu ladattua. Lataa sivu uudelleen.</p>`; });
+  .catch(()=>{ app.innerHTML = `<p class="loading">Couldn't load the data. Reload the page.</p>`; });
 </script>
 
 </body></html>

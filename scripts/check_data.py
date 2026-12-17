@@ -64,8 +64,8 @@ def check_team(path):
             err(f"{w}: puuttuu opp")
         if g.get("upcoming"):
             need(g, ["label", "head", "preview"], w)
-            if str(g.get("head", "")).lower().startswith("ennakko"):
-                warnings.append(f"{w}: head alkaa sanalla Ennakko (sivu näyttää sen jo)")
+            if str(g.get("head", "")).lower().startswith(("ennakko", "preview")):
+                warnings.append(f"{w}: head alkaa sanalla Preview (sivu näyttää sen jo)")
         elif g.get("future"):
             need(g, ["label", "when"], w)
         else:

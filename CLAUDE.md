@@ -10,7 +10,8 @@ rinnakkain (jaettu näkymä).
 - Vanha Bills-sivu on yhä claude.ai-artifactina: https://claude.ai/code/artifact/3224ce21-a17e-44d0-afc3-39da48c04a8e
   (Billsin päivitystehtävä `trig_01QfcVuca1KrkmR1QuKyRu49` päivittää sitä, ei tätä repoa).
 
-Kaikki käyttöliittymän tekstit ja kaikki vastaukset Peterille ovat suomeksi. Älä käytä sanaa "mun".
+Sovellus on kokonaan englanninkielinen (käyttöliittymä, data, ääneenluku, US-yksiköt ja -päivämäärät).
+Kaikki vastaukset Peterille ovat suomeksi. Älä käytä sanaa "mun".
 
 ## Tiedostot
 
@@ -59,7 +60,7 @@ Kaikki käyttöliittymän tekstit ja kaikki vastaukset Peterille ovat suomeksi. 
 - Pelaajakortti on samankokoinen kaikilla pelaajilla, myös varapelaajilla.
 - Kauden koko otteluohjelma näkyy yhdellä rivillä; kapealla näytöllä rivi vierii sivuttain.
 - Ottelukortti avaa raportin (pelattu), ennakon (seuraava) tai ajan ja kanavan (tuleva).
-- Raportin ja ennakon otsikon edessä on kaiutinnappi, joka lukee tekstin ääneen suomeksi (selaimen
+- Raportin ja ennakon otsikon edessä on kaiutinnappi, joka lukee tekstin ääneen englanniksi (selaimen
   puhesynteesi, `Speech` `index.html`:ssä). Uusi painallus pysäyttää lukemisen.
 - Varapelaajien laatat avaavat pelaajakortin.
 - Etusivulla kaksi näkymää: joukkueet aakkosjärjestyksessä ja seuraavan kierroksen ottelut.

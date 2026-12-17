@@ -124,7 +124,7 @@ async function checkHome(browser, base, width) {
   const tiles = await page.$$eval("#view a.tm", es => es.map(e => e.getAttribute("href")));
   if (tiles.length !== 32) fail(where, `joukkueita ${tiles.length}, odotus 32`);
   const names = await page.$$eval("#view a.tm b", es => es.map(e => e.textContent));
-  if (names.join("|") !== [...names].sort((a, b) => a.localeCompare(b, "fi")).join("|")) fail(where, "joukkueet eivät ole aakkosjärjestyksessä");
+  if (names.join("|") !== [...names].sort((a, b) => a.localeCompare(b, "en")).join("|")) fail(where, "joukkueet eivät ole aakkosjärjestyksessä");
   await page.click('.tab[data-view="round"]');
   const games = await page.$$eval("#view a.mg", es => es.map(e => e.getAttribute("href")));
   if (games.length !== INDEX.round.games.length) fail(where, `kierroksen otteluita ${games.length}, datassa ${INDEX.round.games.length}`);

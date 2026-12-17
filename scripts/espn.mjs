@@ -23,45 +23,42 @@ async function getJson(url, tries = 4) {
     }
   }
 }
-const must = (data, what) => { if (!data) throw new Error(`ESPN ei palauttanut: ${what}`); return data; };
+const must = (data, what) => { if (!data) throw new Error(`ESPN returned no ${what}`); return data; };
 
-// ---------- Finnish formatting ----------
-const fiNum = (v, dec = 0) => {
+// ---------- US English formatting ----------
+const num = (v, dec = 0) => {
   const n = Number(String(v).replace(/,/g, ""));
   if (!Number.isFinite(n)) return String(v);
-  return n.toLocaleString("fi-FI", { minimumFractionDigits: dec, maximumFractionDigits: dec }).replace(/ /g, " ").replace(/−/g, "-");
+  return n.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
 };
 const dash = s => String(s || "").replace(/-/g, "–");
 const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
-const parts = (iso, tz) => {
+const ET = "America/New_York";
+const etParts = iso => {
   const p = {};
-  new Intl.DateTimeFormat("fi-FI", { timeZone: tz, weekday: "short", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit", hour12: false })
+  new Intl.DateTimeFormat("en-US", { timeZone: ET, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", hour12: true })
     .formatToParts(new Date(iso)).forEach(x => { p[x.type] = x.value; });
-  return { wd: p.weekday.replace(".", ""), d: +p.day, m: +p.month, hm: `${p.hour}.${p.minute}` };
+  const m = new Intl.DateTimeFormat("en-US", { timeZone: ET, month: "numeric" }).format(new Date(iso));
+  return { wd: p.weekday, mon: p.month, m: +m, d: +p.day, hm: `${p.hour}:${p.minute} ${String(p.dayPeriod || "").toUpperCase()}`.trim() };
 };
-// "LA 19.12." (US date, as the Bills page shows it)
-export const dayLabel = iso => { const e = parts(iso, "America/New_York"); return `${e.wd.toUpperCase()} ${e.d}.${e.m}.`; };
-// "La 19.12. · 20.20 ET = su 03.20 Suomen aikaa · CBS"
+// "SAT 12/19" (US Eastern date) for the season strip
+export const dayLabel = iso => { const e = etParts(iso); return `${e.wd.toUpperCase()} ${e.m}/${e.d}`; };
+// "Sat, Dec 19 · 8:20 PM ET · CBS". The page adds the viewer's own time from the ISO kick-off.
 export function whenText(iso, timeValid, tv) {
-  const e = parts(iso, "America/New_York"), f = parts(iso, "Europe/Helsinki");
-  const day = `${cap(e.wd)} ${e.d}.${e.m}.`;
-  const t = timeValid === false ? "aika vahvistetaan myöhemmin"
-    : `${e.hm} ET = ${f.d !== e.d ? f.wd + " " : ""}${f.hm} Suomen aikaa`;
-  return [day, t, tv].filter(Boolean).join(" · ");
+  const e = etParts(iso);
+  return [`${e.wd}, ${e.mon} ${e.d}`, timeValid === false ? "Time TBD" : `${e.hm} ET`, tv].filter(Boolean).join(" · ");
 }
-// "su 03.20" in Finnish time, for the front page
-export const fiKickoff = iso => { const f = parts(iso, "Europe/Helsinki"); return { day: `${cap(f.wd)} ${f.d}.${f.m}.`, time: f.hm }; };
 
-const POS_FI = {
-  QB: "Pelinrakentaja", RB: "Juoksija", FB: "Fullback", WR: "Laitahyökkääjä", TE: "Tight end",
-  LT: "Vasen tackle", LG: "Vasen guard", C: "Sentteri", RG: "Oikea guard", RT: "Oikea tackle",
-  DE: "Puolustuspääty", DT: "Puolustustackle", NT: "Nose tackle", OLB: "Ulkolinebacker / edge",
-  ILB: "Linebacker", MLB: "Keskilinebacker", LB: "Linebacker", CB: "Kulmapuolustaja",
-  NB: "Nickel-kulma", FS: "Free safety", SS: "Strong safety", S: "Safety",
-  K: "Potkaisija", P: "Punttaaja", LS: "Long snapper", "KR/PR": "Potkun- ja puntinpalauttaja",
+const POS_EN = {
+  QB: "Quarterback", RB: "Running back", FB: "Fullback", WR: "Wide receiver", TE: "Tight end",
+  LT: "Left tackle", LG: "Left guard", C: "Center", RG: "Right guard", RT: "Right tackle",
+  DE: "Defensive end", DT: "Defensive tackle", NT: "Nose tackle", OLB: "Outside linebacker / edge",
+  ILB: "Inside linebacker", MLB: "Middle linebacker", LB: "Linebacker", CB: "Cornerback",
+  NB: "Nickel corner", FS: "Free safety", SS: "Strong safety", S: "Safety",
+  K: "Kicker", P: "Punter", LS: "Long snapper", "KR/PR": "Kick and punt returner",
 };
-const INJ_FI = { out: "Pois", questionable: "Epävarma", doubtful: "Epätodennäköinen", "injured reserve": "Loukkaantuneiden lista (IR)",
-  "day-to-day": "Päivä kerrallaan", suspension: "Pelikielto", "physically unable to perform": "PUP-lista", probable: "Todennäköinen" };
+const INJ_EN = { out: "Out", questionable: "Questionable", doubtful: "Doubtful", "injured reserve": "Injured reserve (IR)",
+  "day-to-day": "Day-to-day", suspension: "Suspended", "physically unable to perform": "PUP list", probable: "Probable" };
 
 // ---------- Field templates (x, y on the 0–100 grid of docs/data-schema.md) ----------
 // Linemen stand 10 units apart; medallions in one column are at least 16 units apart.
@@ -79,25 +76,25 @@ const DEF43 = { lde: ["DE", 26, 40], ldt: ["DT", 42, 40], rdt: ["DT", 58, 40], r
   fs: ["FS", 36, 80], ss: ["SS", 64, 76], nb: ["NB", 18, 60] };
 const ST = { ls: ["LS", 50, 58], p: ["P", 50, 76], pk: ["K", 40, 86] };
 
-// Season stats for the card, by position: [leaders category, Finnish label, decimals]
+// Season stats for the card, by position: [leaders category, label, decimals]
 const CARD_STATS = {
-  QB: [["passingYards", "Syöttöjaardit"], ["passingTouchdowns", "Syöttö-TD"], ["interceptions_thrown", "Sieppauksia"], ["rushingYards", "Juoksujaardit"]],
-  RB: [["rushingYards", "Juoksujaardit"], ["rushingTouchdowns", "Juoksu-TD"], ["receptions", "Kiinniotot"], ["receivingYards", "Vastaanottojaardit"]],
-  FB: [["rushingYards", "Juoksujaardit"], ["receptions", "Kiinniotot"], ["receivingYards", "Vastaanottojaardit"]],
-  WR: [["receivingYards", "Vastaanottojaardit"], ["receptions", "Kiinniotot"], ["receivingTouchdowns", "Vastaanotto-TD"]],
-  TE: [["receivingYards", "Vastaanottojaardit"], ["receptions", "Kiinniotot"], ["receivingTouchdowns", "Vastaanotto-TD"]],
-  DEF: [["totalTackles", "Taklaukset"], ["sacks", "Säkit", 1], ["interceptions", "Sieppaukset"]],
-  KR: [["receivingYards", "Vastaanottojaardit"], ["rushingYards", "Juoksujaardit"], ["receptions", "Kiinniotot"]],
+  QB: [["passingYards", "Passing yards"], ["passingTouchdowns", "Passing TDs"], ["interceptions_thrown", "Interceptions"], ["rushingYards", "Rushing yards"]],
+  RB: [["rushingYards", "Rushing yards"], ["rushingTouchdowns", "Rushing TDs"], ["receptions", "Receptions"], ["receivingYards", "Receiving yards"]],
+  FB: [["rushingYards", "Rushing yards"], ["receptions", "Receptions"], ["receivingYards", "Receiving yards"]],
+  WR: [["receivingYards", "Receiving yards"], ["receptions", "Receptions"], ["receivingTouchdowns", "Receiving TDs"]],
+  TE: [["receivingYards", "Receiving yards"], ["receptions", "Receptions"], ["receivingTouchdowns", "Receiving TDs"]],
+  DEF: [["totalTackles", "Tackles"], ["sacks", "Sacks", 1], ["interceptions", "Interceptions"]],
+  KR: [["receivingYards", "Receiving yards"], ["rushingYards", "Rushing yards"], ["receptions", "Receptions"]],
 };
 // Divisions do not change; ESPN's standing text sometimes gives the conference rank instead.
 const DIVISION = Object.fromEntries(Object.entries({
   "AFC East": "BUF MIA NE NYJ", "AFC North": "BAL CIN CLE PIT", "AFC South": "HOU IND JAX TEN", "AFC West": "DEN KC LV LAC",
   "NFC East": "DAL NYG PHI WAS", "NFC North": "CHI DET GB MIN", "NFC South": "ATL CAR NO TB", "NFC West": "ARI LAR SF SEA",
 }).flatMap(([d, list]) => list.split(" ").map(a => [a, d])));
-// Season-stat labels as they read after a number in a bench tile: "409 syöttöjaardia"
-const DESC_FI = { "Syöttöjaardit": "syöttöjaardia", "Juoksujaardit": "juoksujaardia", "Vastaanottojaardit": "vastaanottojaardia",
-  "Kiinniotot": "koppia", "Taklaukset": "taklausta", "Säkit": "säkkiä", "Sieppaukset": "sieppausta", "Syöttö-TD": "syöttö-TD:tä",
-  "Juoksu-TD": "juoksu-TD:tä", "Vastaanotto-TD": "TD-koppia", "Sieppauksia": "sieppausta" };
+// Season-stat labels as they read after a number in a bench tile: "409 pass yds"
+const DESC_EN = { "Passing yards": "pass yds", "Rushing yards": "rush yds", "Receiving yards": "rec yds",
+  "Receptions": "rec", "Tackles": "tackles", "Sacks": "sacks", "Interceptions": "INT", "Passing TDs": "pass TD",
+  "Rushing TDs": "rush TD", "Receiving TDs": "rec TD" };
 const DEF_POS = new Set(["DE", "DT", "NT", "OLB", "ILB", "MLB", "LB", "CB", "NB", "FS", "SS", "S"]);
 
 const refId = ref => (String(ref || "").match(/athletes\/(\d+)/) || [])[1];
@@ -115,17 +112,17 @@ function spots(chart, key) {
 function injuryText(a) {
   const i = (a.injuries || [])[0]; if (!i) return undefined;
   const s = String(i.status || (i.type && i.type.description) || "").toLowerCase();
-  return INJ_FI[s] || cap(s) || undefined;
+  return INJ_EN[s] || cap(s) || undefined;
 }
 
 // ---------- One team ----------
 export async function buildTeam(t, ctx) {
   const id = t.id, yr = ctx.season;
   const [info, sched, post, roster, depth, leaders, stats] = await Promise.all([
-    getJson(`${SITE}/teams/${id}`).then(d => must(d, "joukkue")),
-    getJson(`${SITE}/teams/${id}/schedule`).then(d => must(d, "otteluohjelma")),
+    getJson(`${SITE}/teams/${id}`).then(d => must(d, "team")),
+    getJson(`${SITE}/teams/${id}/schedule`).then(d => must(d, "schedule")),
     getJson(`${SITE}/teams/${id}/schedule?seasontype=3`).catch(() => null),
-    getJson(`${SITE}/teams/${id}/roster`).then(d => must(d, "pelaajalista")),
+    getJson(`${SITE}/teams/${id}/roster`).then(d => must(d, "roster")),
     getJson(`${CORE}/seasons/${yr}/teams/${id}/depthcharts`),
     getJson(`${CORE}/seasons/${yr}/types/2/teams/${id}/leaders`).catch(() => null),
     getJson(`${SITE}/teams/${id}/statistics`).catch(() => null),
@@ -155,13 +152,13 @@ export async function buildTeam(t, ctx) {
   const statsFor = (aid, pos) => {
     const s = L[aid]; if (!s) return [];
     const list = CARD_STATS[DEF_POS.has(pos) ? "DEF" : pos] || CARD_STATS[pos === "KR/PR" ? "KR" : ""] || [];
-    return list.filter(([k]) => s[k] && s[k].value).map(([k, label, dec]) => [fiNum(s[k].value, dec || 0), label]);
+    return list.filter(([k]) => s[k] && s[k].value).map(([k, label, dec]) => [num(s[k].value, dec || 0), label]);
   };
 
   const person = (aid, extra) => {
     const a = R[aid]; if (!a) return null;
     const pos = extra.pos;
-    const p = { u: extra.u, n: +a.jersey || 0, name: a.displayName, short: a.lastName || a.displayName, pos, role: extra.role || POS_FI[pos] || pos,
+    const p = { u: extra.u, n: +a.jersey || 0, name: a.displayName, short: a.lastName || a.displayName, pos, role: extra.role || POS_EN[pos] || pos,
       age: a.age, ht: inchToFt(a.height), wt: a.weight, exp: a.experience ? a.experience.years : undefined,
       col: a.college ? (a.college.name || a.college) : undefined, st: statsFor(aid, pos), id: aid };
     const inj = injuryText(a); if (inj) p.inj = inj;
@@ -195,7 +192,7 @@ export async function buildTeam(t, ctx) {
     }
     spots(offChart, "wr").slice(0, 3).forEach((s, i) => {
       const [x, y, tag] = WR_SPOTS[i];
-      take(offChart, "wr", "off", { pos: "WR", role: `Laitahyökkääjä ${tag}`, x, y }, s);
+      take(offChart, "wr", "off", { pos: "WR", role: `Wide receiver ${tag}`, x, y }, s);
     });
   }
   if (defChart) {
@@ -207,7 +204,7 @@ export async function buildTeam(t, ctx) {
       const spec = T[key]; if (!spec) continue;
       spots(defChart, key).forEach((s, i) => {
         if (i > 0 || placed >= 11) return;
-        take(defChart, key, "def", { pos: spec[0], role: POS_FI[spec[0]], x: spec[1], y: spec[2] }, s);
+        take(defChart, key, "def", { pos: spec[0], role: POS_EN[spec[0]], x: spec[1], y: spec[2] }, s);
         placed = players.filter(p => p.u === "def").length;
       });
     }
@@ -248,7 +245,7 @@ export async function buildTeam(t, ctx) {
       if (seen.has(aid) || players.some(p => p.id === aid)) continue; seen.add(aid);
       const b = person(aid, { u, pos }); if (!b) continue;
       const top = b.st[0];
-      b.desc = `${pos}${top ? ` · ${top[0]} ${DESC_FI[top[1]] || top[1].toLowerCase()}` : ""}`;
+      b.desc = `${pos}${top ? ` · ${top[0]} ${DESC_EN[top[1]] || top[1].toLowerCase()}` : ""}`;
       bench[u].push(b);
     }
     bench[u] = bench[u].slice(0, 8);
@@ -257,21 +254,23 @@ export async function buildTeam(t, ctx) {
   // Schedule
   const recOf = c => { const r = (c.record || c.records || []).find(x => x.type === "total") || (c.record || c.records || [])[0]; return r ? dash(r.displayValue || r.summary) : ""; };
   const tvOf = comp => { const b = (comp.broadcasts || [])[0]; return b ? ((b.media && b.media.shortName) || (b.names || [])[0] || "") : ""; };
-  const lineFi = s => String(s || "").replace(/ YDS/g, " jaardia").replace(/ CAR/g, " yritystä").replace(/ REC/g, " koppia").replace(/ INT/g, " sieppausta")
-    .replace(/\b1 (sieppaus|yritys|koppi)(tä|a)(?![a-zåäö])/g, "1 $1");
-  const leaderLines = (c, who) => (c.leaders || []).map(l => {
+  // Box-score lines in ESPN's own shorthand, lower-cased: "22/30, 222 yds, 2 TD, 1 INT"
+  const lineEn = s => String(s || "").replace(/ YDS/g, " yds").replace(/ CAR/g, " car").replace(/ REC/g, " rec");
+  const leaderLines = c => (c.leaders || []).map(l => {
     const x = ((l && l.leaders) || [])[0]; if (!x || !x.athlete) return null;
-    const kind = l.name === "passingLeader" ? "syötti" : l.name === "rushingLeader" ? "juoksi" : "nappasi";
-    return `${x.athlete.displayName} ${kind}: ${lineFi(x.displayValue)}`;
+    return `${x.athlete.displayName} ${lineEn(x.displayValue)}`;
   }).filter(Boolean);
-  // Recap headline from the team's best performer of the game: "Caleb Williams syötti 222 jaardia ja 2 TD:tä"
+  // Recap headline from the team's best performer of the game: "Caleb Williams throws for 222 yards, 2 TDs"
   const headline = c => {
     const best = (c.leaders || []).map(l => ({ l, x: ((l && l.leaders) || [])[0] })).filter(o => o.x && o.x.athlete)
       .sort((a, b) => (b.x.value || 0) - (a.x.value || 0))[0];
     if (!best) return "";
     const d = String(best.x.displayValue || ""), yds = (d.match(/(\d+) YDS/) || [])[1], td = +((d.match(/(\d+) TD/) || [])[1] || 0);
-    const kind = best.l.name === "passingLeader" ? "syötti" : best.l.name === "rushingLeader" ? "juoksi" : "nappasi";
-    return yds ? `${best.x.athlete.displayName} ${kind} ${yds} jaardia${td ? ` ja ${td} TD:${td === 1 ? "n" : "tä"}` : ""}` : "";
+    if (!yds) return "";
+    const verb = best.l.name === "passingLeader" ? "throws for" : best.l.name === "rushingLeader" ? "runs for" : "catches";
+    const rec = best.l.name === "receivingLeader" ? (d.match(/(\d+) REC/) || [])[1] : null;
+    const what = rec ? `${rec} for ${yds} yards` : `${yds} yards`;
+    return `${best.x.athlete.displayName} ${verb} ${what}${td ? `, ${td} TD${td === 1 ? "" : "s"}` : ""}`;
   };
 
   const events =[...((sched && sched.events) || []), ...((post && post.events) || [])];
@@ -297,19 +296,23 @@ export async function buildTeam(t, ctx) {
       if ((comp.status.period || 4) > 4) g.ot = true;
       const mine = leaderLines(me), theirs = leaderLines(op);
       g.head = headline(me) || `${t.shortDisplayName} ${g.pf}–${g.pa} ${op.team.shortDisplayName || oName}`;
-      const recap = [`${home ? "Kotiottelu" : "Vierasottelu"}${place ? ` (${place})` : ""}: ${t.displayName} ${g.pf}–${g.pa} ${oName}${g.ot ? " jatkoajalla" : ""}.`];
-      if (mine.length) recap.push(mine.join(". ") + ".");
-      if (theirs.length) recap.push(`${oName}: ` + theirs.join(". ") + ".");
-      const r1 = recOf(me); if (r1) recap.push(`Ottelun jälkeen tilanne ${r1}.`);
+      const hi = Math.max(g.pf, g.pa), lo = Math.min(g.pf, g.pa);
+      const verb = g.pf > g.pa ? "beat" : g.pf < g.pa ? "fell to" : "tied";
+      const where = place ? ` at ${place}` : home ? " at home" : " on the road";
+      const recap = [`The ${t.displayName} ${verb} the ${oName} ${hi}–${lo}${g.ot ? " in overtime" : ""}${where}.`];
+      if (mine.length) recap.push(`${t.shortDisplayName || t.displayName}: ${mine.join("; ")}.`);
+      if (theirs.length) recap.push(`${op.team.shortDisplayName || oName}: ${theirs.join("; ")}.`);
+      const r1 = recOf(me); if (r1) recap.push(`Record after the game: ${r1}.`);
       g.recap = recap;
     } else {
-      const tv = tvOf(comp);
-      g.label = state === "in" ? "KÄYNNISSÄ" : dayLabel(ev.date);
-      const when = whenText(ev.date, comp.timeValid !== false && ev.timeValid !== false, tv);
+      const tv = tvOf(comp), timeOk = comp.timeValid !== false && ev.timeValid !== false;
+      g.label = state === "in" ? "LIVE" : dayLabel(ev.date);
+      const when = whenText(ev.date, timeOk, tv);
+      if (timeOk) g.kick = ev.date;
       if (!nextGame) {
-        nextGame = { ev, op, home, when, tv };
+        nextGame = { ev, op, home, when, tv, timeOk };
         g.upcoming = true;
-        g.head = `${home ? "Kotona" : "Vieraissa"}: ${oName}`;
+        g.head = `${home ? "vs." : "at"} ${oName}`;
         g.when = when;
       } else { g.future = true; g.when = when; }
     }
@@ -331,6 +334,7 @@ export async function buildTeam(t, ctx) {
   if (nextGame) {
     const g = games.find(x => x.upcoming), oAbbr = fixAbbr(nextGame.op.team.abbreviation);
     next = { week: g.wk, opp: oAbbr, title: nextGame.op.team.displayName, when: nextGame.when, short: g.label };
+    if (nextGame.timeOk) next.kick = nextGame.ev.date;
     g.preview = [];
     ctx.previews.push({ abbr, oAbbr, g, next, home: nextGame.home, venue: nextGame.ev.competitions[0].venue });
   }
@@ -340,10 +344,10 @@ export async function buildTeam(t, ctx) {
   for (const c of (stats && stats.results && stats.results.stats && stats.results.stats.categories) || [])
     for (const s of c.stats) if (!(c.name + "." + s.name in S)) S[c.name + "." + s.name] = s.value;
   const kpis = [];
-  if (S["passing.yardsPerGame"] != null) kpis.push([fiNum(S["passing.yardsPerGame"], 1), "jaardia / ottelu"]);
-  if (S["rushing.rushingYardsPerGame"] != null) kpis.push([fiNum(S["rushing.rushingYardsPerGame"], 1), "juoksujaardia / ottelu"]);
-  if (S["defensive.sacks"] != null) kpis.push([fiNum(S["defensive.sacks"]), "säkkiä puolustukselta"]);
-  if (S["miscellaneous.totalTakeaways"] != null) kpis.push([fiNum(S["miscellaneous.totalTakeaways"]), `riistoa (${fiNum(S["defensiveInterceptions.interceptions"] || 0)} INT, ${fiNum(S["general.fumblesRecovered"] || 0)} kaatunutta palloa)`]);
+  if (S["passing.yardsPerGame"] != null) kpis.push([num(S["passing.yardsPerGame"], 1), "passing yards per game"]);
+  if (S["rushing.rushingYardsPerGame"] != null) kpis.push([num(S["rushing.rushingYardsPerGame"], 1), "rushing yards per game"]);
+  if (S["defensive.sacks"] != null) kpis.push([num(S["defensive.sacks"]), "sacks by the defense"]);
+  if (S["miscellaneous.totalTakeaways"] != null) kpis.push([num(S["miscellaneous.totalTakeaways"]), `takeaways (${num(S["defensiveInterceptions.interceptions"] || 0)} INT, ${num(S["general.fumblesRecovered"] || 0)} fumble recoveries)`]);
 
   const nameOf = aid => (R[aid] && R[aid].displayName) || null;
   const top = (cat, n) => (LCAT[cat] || []).filter(([aid]) => nameOf(aid)).sort((a, b) => b[1] - a[1]).slice(0, n).map(([aid, v]) => [nameOf(aid), Math.round(v)]);
@@ -353,26 +357,26 @@ export async function buildTeam(t, ctx) {
   const sub = type => dash((items.find(i => i.type === type) || {}).summary || "");
   const trivia = [];
   const pf = rstat("pointsFor"), pa = rstat("pointsAgainst");
-  if (pf != null && pa != null) trivia.push([`${pf - pa > 0 ? "+" : ""}${fiNum(pf - pa)}`, `pisteero kaudella (${fiNum(pf)} tehty, ${fiNum(pa)} päästetty)`]);
-  if (sub("home")) trivia.push([sub("home"), "kotiotteluissa"]);
-  if (sub("road")) trivia.push([sub("road"), "vierasotteluissa"]);
+  if (pf != null && pa != null) trivia.push([`${pf - pa > 0 ? "+" : ""}${num(pf - pa)}`, `point differential (${num(pf)} scored, ${num(pa)} allowed)`]);
+  if (sub("home")) trivia.push([sub("home"), "at home"]);
+  if (sub("road")) trivia.push([sub("road"), "on the road"]);
   let streak = 0, kind = "";
   for (const g of games.filter(g => g.pf != null).reverse()) { const r = g.pf > g.pa ? "W" : g.pf < g.pa ? "L" : "T"; if (!kind) kind = r; if (r !== kind) break; streak++; }
-  if (streak >= 2 && kind !== "T") trivia.push([String(streak), `${kind === "W" ? "voittoa" : "tappiota"} putkeen`]);
-  if (S["kicking.fieldGoalPct"] != null) trivia.push([fiNum(S["kicking.fieldGoalPct"], 1) + " %", `kenttämaaleista onnistunut (${fiNum(S["kicking.fieldGoalsMade"])}/${fiNum(S["kicking.fieldGoalAttempts"])})`]);
+  if (streak >= 2 && kind !== "T") trivia.push([String(streak), `straight ${kind === "W" ? "wins" : "losses"}`]);
+  if (S["kicking.fieldGoalPct"] != null) trivia.push([num(S["kicking.fieldGoalPct"], 1) + "%", `field goals made (${num(S["kicking.fieldGoalsMade"])} of ${num(S["kicking.fieldGoalAttempts"])})`]);
 
   players.forEach(p => { delete p.id; });
   Object.values(bench).forEach(list => list.forEach(b => { delete b.id; delete b.x; delete b.y; }));
 
   return {
-    meta: { updated: ctx.updated, status: next ? `Ennen viikon ${next.week} ottelua` : "Kausi päättynyt", changes: [], auto: true },
+    meta: { updated: ctx.updated, status: next ? (next.week > 18 ? "Playoffs" : `Before Week ${next.week}`) : "Season over", changes: [], auto: true },
     team: { name: t.displayName, abbr, division, coach: coach ? `${coach.firstName} ${coach.lastName}` : "", season: yr, record,
-      ppg: fiNum(rstat("avgPointsFor") || 0, 1), papg: fiNum(rstat("avgPointsAgainst") || 0, 1),
+      ppg: num(rstat("avgPointsFor") || 0, 1), papg: num(rstat("avgPointsAgainst") || 0, 1),
       color: "#" + (t.color || "333333"), color2: "#" + (t.alternateColor || "999999") },
     next, games, players, bench,
     leaders: { receiving: top("receivingYards", 5), rushing: top("rushingYards", 5) },
     kpis, trivia,
-    sources: "ESPN:n avoin rajapinta (haettu automaattisesti).",
+    sources: "ESPN public API (updated automatically).",
   };
 }
 
@@ -387,17 +391,20 @@ async function nextRound() {
     if (n && n.events && n.events.length) sb = n;
   }
   const type = sb.season.type, wk = sb.week.number;
-  const label = type === 3 ? ({ 1: "Wild Card", 2: "Divisioonafinaalit", 3: "Konferenssifinaalit", 5: "Super Bowl" }[wk] || "Pudotuspelit") : `Viikko ${wk}`;
+  const label = type === 3 ? ({ 1: "Wild Card Round", 2: "Divisional Round", 3: "Conference Championships", 5: "Super Bowl" }[wk] || "Playoffs") : `Week ${wk}`;
+  // The page shows the day and time in the viewer's own time zone from `date`; `tbd` marks an unset time.
   const games = sb.events.map(ev => {
     const c = ev.competitions[0], h = c.competitors.find(x => x.homeAway === "home"), a = c.competitors.find(x => x.homeAway === "away");
-    const st = c.status.type.state, k = fiKickoff(ev.date), b = (c.broadcasts || [])[0];
-    const g = { date: ev.date, day: k.day, time: c.timeValid === false ? "" : k.time, home: fixAbbr(h.team.abbreviation), away: fixAbbr(a.team.abbreviation),
+    const st = c.status.type.state, b = (c.broadcasts || [])[0];
+    const g = { date: ev.date, home: fixAbbr(h.team.abbreviation), away: fixAbbr(a.team.abbreviation),
       tv: b ? ((b.names || [])[0] || (b.media && b.media.shortName) || "") : "", state: st };
+    if (c.timeValid === false || ev.timeValid === false) g.tbd = true;
     if (st !== "pre") { g.hs = +h.score; g.as = +a.score; g.detail = c.status.type.shortDetail; }
     return g;
   }).sort((x, y) => x.date.localeCompare(y.date));
   return { type, week: wk, label, games, bye: ((sb.week && sb.week.teamsOnBye) || []).map(t => fixAbbr(t.abbreviation)) };
 }
+
 
 // ---------- Everything ----------
 // options.only: list of abbreviations to build (default all); options.skip: abbreviations whose
@@ -433,26 +440,27 @@ export async function buildAll({ only, skip = [], concurrency = 4, log = () => {
     }
   };
   await Promise.all(Array.from({ length: concurrency }, work));
-  index.teams.sort((a, b) => a.name.localeCompare(b.name, "fi"));
+  index.teams.sort((a, b) => a.name.localeCompare(b.name, "en"));
+
 
   // Previews need both teams' records, so they are written last.
   const byAbbr = Object.fromEntries(index.teams.map(t => [t.abbr, t]));
   for (const pv of ctx.previews) {
     const me = byAbbr[pv.abbr], op = byAbbr[pv.oAbbr]; if (!me || !op) continue;
     pv.next.title = `${op.name} (${op.record})`;
-    pv.g.head = `${pv.home ? "Kotona" : "Vieraissa"} ${op.name} (${op.record})`;
+    pv.g.head = `${pv.home ? "vs." : "at"} ${op.name} (${op.record})`;
     pv.g.preview = [
-      `${me.name} (${me.record}) ${pv.home ? "isännöi" : "kohtaa vieraissa"} ${op.name} -joukkueen (${op.record})${pv.venue && pv.venue.fullName ? `, ${pv.venue.fullName}` : ""}.`,
-      [me.standing && `${me.name}: ${standFi(me.standing)}`, op.standing && `${op.name}: ${standFi(op.standing)}`].filter(Boolean).join(". ") + ".",
-      pv.next.when + ".",
-    ];
+      `The ${me.name} (${me.record}) ${pv.home ? "host" : "visit"} the ${op.name} (${op.record})${pv.venue && pv.venue.fullName ? ` at ${pv.venue.fullName}` : ""}.`,
+      [me.standing && `${me.name}: ${standing(me.standing)}`, op.standing && `${op.name}: ${standing(op.standing)}`].filter(Boolean).join(". ") + ".",
+    ].filter(s => s !== ".");
   }
   return { index, teams: out, errors };
 }
 
-function standFi(s) {
-  const m = String(s).match(/^(\d+)(?:st|nd|rd|th) in (.+)$/);
+// "15th in National Football Conference" → "15th in the NFC"; "1st in AFC East" stays.
+function standing(s) {
+  const m = String(s).match(/^(\d+(?:st|nd|rd|th)) in (.+)$/);
   if (!m) return s;
-  const grp = { "American Football Conference": "AFC", "National Football Conference": "NFC" }[m[2]] || m[2];
-  return `${m[1]}. sijalla, ${grp}`;
+  const grp = { "American Football Conference": "the AFC", "National Football Conference": "the NFC" }[m[2]] || m[2];
+  return `${m[1]} in ${grp}`;
 }

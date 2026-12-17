@@ -1,8 +1,8 @@
 {
   "name": "NFL Gameday Sheets",
   "short_name": "Gameday",
-  "description": "NFL-joukkueiden otteluiltasivut suomeksi",
-  "lang": "fi",
+  "description": "Gameday sheets for every NFL team: lineups, schedule, recaps and previews",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

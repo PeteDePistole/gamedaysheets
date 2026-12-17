@@ -1,6 +1,6 @@
 # NFL Gameday Sheets
 
-NFL-joukkueiden otteluiltasivut suomeksi. Etusivulta valitaan joukkue aakkosjärjestyksestä tai
+NFL-joukkueiden otteluiltasivut englanniksi. Etusivulta valitaan joukkue aakkosjärjestyksestä tai
 seuraavan kierroksen ottelu. Joukkueen sivulla on kenttä kokoonpanoineen, pelaajakortit, koko kauden
 otteluohjelma raportteineen ja ennakkoineen sekä tilastojohtajat. Ottelu avaa molemmat joukkueet
 rinnakkain.
