@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -318,7 +318,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out",
    "x": 80,
    "y": 48,
    "bk": "Zach Ertz"
@@ -494,7 +494,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out",
    "x": 19,
    "y": 54,
    "bk": "Dontayvion Wicks"
@@ -525,7 +525,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 36,
    "y": 40,
    "bk": "–"
@@ -626,7 +625,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 40,
    "y": 56,
    "bk": "Smael Mondon Jr."
@@ -653,7 +651,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 60,
    "y": 56,
    "bk": "Chance Campbell"
@@ -1157,7 +1154,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out",
     "desc": "CB · 41 tackles"
    },
    {

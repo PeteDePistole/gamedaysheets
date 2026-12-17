@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -373,7 +373,7 @@
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Bryan Hudson"
+   "bk": "Kendrick Green"
   },
   {
    "u": "off",
@@ -406,6 +406,7 @@
    "exp": 10,
    "col": "Texas A&M",
    "st": [],
+   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Marcus Mbow"
@@ -989,18 +990,17 @@
    },
    {
     "u": "off",
-    "n": 60,
-    "name": "Bryan Hudson",
-    "short": "Hudson",
+    "n": 0,
+    "name": "Kendrick Green",
+    "short": "Green",
     "pos": "C",
     "role": "Center",
-    "age": 25,
-    "ht": "6'5",
-    "wt": 305,
-    "exp": 1,
-    "col": "Louisville",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 315,
+    "exp": 5,
+    "col": "Illinois",
     "st": [],
-    "inj": "Out",
     "desc": "C"
    },
    {

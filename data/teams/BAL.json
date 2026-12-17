@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -518,6 +518,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 36,
    "y": 40,
    "bk": "Broderick Washington Jr."
@@ -596,6 +597,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Ethan Burke"

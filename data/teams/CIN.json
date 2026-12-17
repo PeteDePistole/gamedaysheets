@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -255,6 +255,7 @@
      "Rushing yards"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 70,
    "bk": "Joe Flacco"
@@ -918,6 +919,7 @@
       "Receiving yards"
      ]
     ],
+    "inj": "Questionable",
     "desc": "RB · 314 rush yds"
    },
    {

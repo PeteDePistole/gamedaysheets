@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -288,6 +288,7 @@
      "Receiving yards"
     ]
    ],
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Corey Kiner"
@@ -335,6 +336,7 @@
    "exp": 2,
    "col": "LSU",
    "st": [],
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Caleb Lomu"
@@ -386,6 +388,7 @@
    "exp": 9,
    "col": "TCU",
    "st": [],
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Ben Brown"
@@ -403,6 +406,7 @@
    "exp": 13,
    "col": "Virginia",
    "st": [],
+   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Caleb Lomu"
@@ -493,6 +497,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable",
    "x": 19,
    "y": 54,
    "bk": "A.J. Brown"
@@ -541,6 +546,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 40,
    "bk": "Eric Gregory"
@@ -1128,6 +1134,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Questionable",
     "desc": "ILB · 26 tackles"
    },
    {

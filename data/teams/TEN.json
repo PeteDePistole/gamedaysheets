@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -289,7 +289,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Nicholas Singleton"
@@ -541,7 +540,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 42,
    "y": 40,
    "bk": "Jackie Marshall"
@@ -564,7 +562,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Nazir Stackhouse"

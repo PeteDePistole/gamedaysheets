@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -762,7 +762,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Doubtful",
+   "inj": "Out",
    "x": 36,
    "y": 80,
    "bk": "Elijah Hicks"
@@ -978,7 +978,7 @@
     "exp": 2,
     "col": "Boston College",
     "st": [],
-    "inj": "Questionable",
+    "inj": "Out",
     "desc": "LT"
    },
    {

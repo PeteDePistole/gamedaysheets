@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -434,7 +434,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Brian Thomas Jr."
@@ -860,7 +859,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Ameer Abdullah"

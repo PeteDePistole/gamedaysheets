@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -894,7 +894,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
     "desc": "RB · 292 rush yds"
    },
    {
@@ -993,7 +992,6 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable",
     "desc": "WR · 153 rec yds"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -487,7 +487,7 @@
    "inj": "Questionable",
    "x": 19,
    "y": 54,
-   "bk": "Brenen Thompson"
+   "bk": "Luke Grimm"
   },
   {
    "u": "def",
@@ -712,29 +712,26 @@
   },
   {
    "u": "def",
-   "n": 23,
-   "name": "Tony Jefferson",
-   "short": "Jefferson",
+   "n": 3,
+   "name": "Derwin James Jr.",
+   "short": "James Jr.",
    "pos": "SS",
    "role": "Strong safety",
-   "age": 34,
-   "ht": "5'11",
-   "wt": 212,
-   "exp": 12,
-   "col": "Oklahoma",
+   "age": 30,
+   "ht": "6'2",
+   "wt": 215,
+   "exp": 9,
+   "col": "Florida State",
    "st": [
     [
-     "65",
+     "21",
      "Tackles"
-    ],
-    [
-     "1.0",
-     "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 64,
    "y": 74,
-   "bk": "RJ Mickens"
+   "bk": "Tony Jefferson"
   },
   {
    "u": "def",
@@ -1177,23 +1174,27 @@
    },
    {
     "u": "def",
-    "n": 27,
-    "name": "RJ Mickens",
-    "short": "Mickens",
+    "n": 23,
+    "name": "Tony Jefferson",
+    "short": "Jefferson",
     "pos": "SS",
     "role": "Strong safety",
-    "age": 25,
-    "ht": "6'0",
-    "wt": 210,
-    "exp": 2,
-    "col": "Clemson",
+    "age": 34,
+    "ht": "5'11",
+    "wt": 212,
+    "exp": 12,
+    "col": "Oklahoma",
     "st": [
      [
-      "39",
+      "65",
       "Tackles"
+     ],
+     [
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "SS · 39 tackles"
+    "desc": "SS · 65 tackles"
    },
    {
     "u": "def",

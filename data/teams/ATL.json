@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:58:43+02:00",
+  "updated": "2026-12-17T23:50:57+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -487,6 +487,7 @@
      "Receptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 19,
    "y": 54,
    "bk": "Beaux Collins"
@@ -593,6 +594,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Za'Darius Smith"
@@ -623,6 +625,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 40,
    "y": 56,
    "bk": "Josh Woods"
@@ -715,6 +718,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable",
    "x": 64,
    "y": 74,
    "bk": "Jammie Robinson"
@@ -1085,6 +1089,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable",
     "desc": "DE · 30 tackles"
    },
    {
@@ -1129,6 +1134,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Questionable",
     "desc": "ILB · 22 tackles"
    },
    {
