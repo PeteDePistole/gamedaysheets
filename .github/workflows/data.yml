@@ -1,5 +1,7 @@
 # Fetches every team's data from ESPN (scripts/build-data.mjs) and commits it when it changed.
 # Runs every three hours, after a change to the generator, and by hand (Actions → Päivitä data → Run).
+# The repository secret YOUTUBE_API_KEY (YouTube Data API v3) lets scripts/videos.mjs read the NFL
+# channel's whole season of uploads; without it only the channel's 15 newest videos are seen.
 name: Päivitä data
 
 on:
