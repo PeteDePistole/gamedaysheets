@@ -175,6 +175,7 @@ section h2{font-size:28px;font-weight:700;text-transform:uppercase;display:flex;
 .g .wk{font-size:9.5px;color:var(--muted);letter-spacing:.04em}
 .g .opp{font:700 15px/1 var(--display)}
 .g .sc{font-size:10.5px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.g .sc .dw{display:block;font-size:9.5px;letter-spacing:.04em}
 .g .bar{height:28px;display:flex;align-items:flex-end;justify-content:center;margin-top:4px}
 .g .bar i{display:block;width:56%;border-radius:3px 3px 0 0}
 .g .res small{font:700 9.5px var(--body);margin-left:2px;letter-spacing:.02em}
@@ -380,6 +381,8 @@ let SEQ = 0, UNIT = ["off","def","st"].includes(store.get("gds-tab")) ? store.ge
 const resOf = g => g.pf>g.pa ? "W" : g.pf<g.pa ? "L" : "T";
 const hasText = g => !!(g.recap || g.preview || (g.future && g.when));
 const wkTag = g => g.rd ? esc(g.rd) : "WK " + (+g.wk);
+// "SAT 12/19" on two lines (weekday over date), so it fits a narrow game card.
+const dateHtml = label => { const m = String(label||"").match(/^([A-Z]{3}) (\S+)$/); return m ? `<span class="dw">${m[1]}</span>${esc(m[2])}` : esc(label||""); };
 
 class Sheet {
   constructor(el, D, url){
@@ -647,8 +650,8 @@ class Sheet {
       if(g.bye) return `<div class="g bye"><span class="wk">${wkTag(g)}</span><span class="opp" style="color:var(--muted)">Bye</span></div>`;
       const has = hasText(g), tag = has ? "button" : "div";
       const btn = has ? ` type="button" data-wk="${+g.wk}" aria-expanded="false" aria-controls="${gid}"` : "";
-      if(g.upcoming) return `<${tag} class="g nx"${btn}${has?' aria-label="'+(g.rd ? esc(g.rd) : 'Week '+(+g.wk))+', '+esc(g.opp)+', open preview"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc" style="color:var(--blue)">${esc(g.label||"")}</span><span class="res" style="color:var(--blue)">Next</span></${tag}>`;
-      if(g.future || g.pf==null) return `<${tag} class="g fut"${btn}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${esc(g.label||"")}</span></${tag}>`;
+      if(g.upcoming) return `<${tag} class="g nx"${btn}${has?' aria-label="'+(g.rd ? esc(g.rd) : 'Week '+(+g.wk))+', '+esc(g.opp)+', open preview"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc" style="color:var(--blue)">${dateHtml(g.label)}</span><span class="res" style="color:var(--blue)">Next</span></${tag}>`;
+      if(g.future || g.pf==null) return `<${tag} class="g fut"${btn}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${dateHtml(g.label)}</span></${tag}>`;
       const r = resOf(g), d = Math.abs(g.pf-g.pa), hgt = Math.max(3, Math.min(28, d/26*28));
       const col = r==="W" ? "var(--win)" : r==="L" ? "var(--red)" : "var(--muted)";
       return `<${tag} class="g ${r}"${btn}${g.ot?' title="Overtime"':""}><span class="wk">${wkTag(g)}</span><span class="opp">${esc(g.opp)}</span><span class="sc">${+g.pf}–${+g.pa}</span>
