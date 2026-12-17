@@ -59,6 +59,8 @@ Kaikki käyttöliittymän tekstit ja kaikki vastaukset Peterille ovat suomeksi. 
 - Pelaajakortti on samankokoinen kaikilla pelaajilla, myös varapelaajilla.
 - Kauden koko otteluohjelma näkyy yhdellä rivillä; kapealla näytöllä rivi vierii sivuttain.
 - Ottelukortti avaa raportin (pelattu), ennakon (seuraava) tai ajan ja kanavan (tuleva).
+- Raportin ja ennakon otsikon edessä on kaiutinnappi, joka lukee tekstin ääneen suomeksi (selaimen
+  puhesynteesi, `Speech` `index.html`:ssä). Uusi painallus pysäyttää lukemisen.
 - Varapelaajien laatat avaavat pelaajakortin.
 - Etusivulla kaksi näkymää: joukkueet aakkosjärjestyksessä ja seuraavan kierroksen ottelut.
   Joukkue avaa yhden joukkueen, ottelu molemmat joukkueet rinnakkain.

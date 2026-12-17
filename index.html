@@ -200,6 +200,17 @@ button.g[aria-expanded="true"]{border:1px solid var(--blue);background:color-mix
 .gd.W .score .r{color:var(--win)} .gd.L .score .r{color:var(--red)} .gd.nx .score{color:var(--blue)}
 .gd .vs{font-size:13px;color:var(--muted)}
 .gd h3{font-size:22px;line-height:1.15;margin:8px 0 6px}
+.gd .hd{display:flex;align-items:center;gap:10px;margin:8px 0 6px}
+.gd .hd h3{margin:0}
+.gd .say{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--blue);cursor:pointer;display:grid;place-items:center;padding:0;transition:background-color .15s,border-color .15s}
+.gd .say svg{width:20px;height:20px;display:block}
+.gd .say:hover{border-color:var(--blue)}
+.gd .say:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.gd .say[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.gd .say[aria-pressed="true"] .w1{animation:say 1s ease-in-out infinite}
+.gd .say[aria-pressed="true"] .w2{animation:say 1s ease-in-out .25s infinite}
+@keyframes say{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.gd .say[aria-pressed="true"] path{animation:none}}
 .gd p{margin:0 0 8px;max-width:75ch;font-size:14.5px;line-height:1.6}
 .gd p:last-child{margin-bottom:0}
 .gd .when{font-size:13px;color:var(--muted);margin:0 0 8px}
@@ -306,6 +317,41 @@ let IDX = null; const CACHE = {};
 const teamUrl = abbr => `data/teams/${encodeURIComponent(abbr)}.json`;
 async function getJSON(url){ const r = await fetch(url, {cache:"no-store"}); if(!r.ok) throw new Error(r.status); return r.json(); }
 async function loadTeam(abbr){ return CACHE[abbr] || (CACHE[abbr] = await getJSON(teamUrl(abbr))); }
+
+/* ---- Read aloud: the browser's own speech synthesis, Finnish voice when one is installed.
+   One text at a time; pressing the playing button again stops it. ---- */
+const SPEAKER = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path class="w1" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="w2" d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
+const Speech = {
+  ok: typeof window.speechSynthesis !== "undefined" && typeof window.SpeechSynthesisUtterance !== "undefined",
+  btn: null,
+  voice(){
+    const vs = speechSynthesis.getVoices();
+    return vs.find(v=>/^fi(-|_|$)/i.test(v.lang) && /natural|online/i.test(v.name)) || vs.find(v=>/^fi(-|_|$)/i.test(v.lang)) || null;
+  },
+  // Keeps the button state in step when speech ends, is stopped or fails.
+  done(btn){ if(btn){ btn.setAttribute("aria-pressed","false"); btn.setAttribute("aria-label","Lue ääneen"); } if(this.btn===btn) this.btn = null; },
+  stop(){ if(!this.ok) return; const b = this.btn; this.btn = null; speechSynthesis.cancel(); this.done(b); },
+  stopIn(el){ if(this.btn && el.contains(this.btn)) this.stop(); },
+  toggle(btn, text){
+    if(!this.ok) return;
+    if(this.btn===btn){ this.stop(); return; }
+    this.stop();
+    const clean = text.replace(/(\d)–(\d)/g, "$1 – $2").replace(/\bTD:tä/g,"touchdownia").replace(/\bTD:n\b/g,"touchdownin").replace(/\bTD\b/g,"touchdown");
+    // One utterance per sentence: Chrome cuts long utterances off after about 15 seconds.
+    // A sentence ends where the next word starts with a capital, so "13. peräkkäinen" and "19.12." stay whole.
+    const parts = clean.split(/(?<=[.!?])\s+(?=["”“A-ZÅÄÖ])/);
+    const v = this.voice();
+    this.btn = btn; btn.setAttribute("aria-pressed","true"); btn.setAttribute("aria-label","Lopeta lukeminen");
+    parts.map(s=>s.trim()).filter(Boolean).forEach((s, i, all)=>{
+      const u = new SpeechSynthesisUtterance(s);
+      u.lang = "fi-FI"; if(v) u.voice = v;
+      if(i===all.length-1) u.onend = () => this.done(btn);
+      u.onerror = e => { if(e.error!=="interrupted" && e.error!=="canceled") this.stop(); };
+      speechSynthesis.speak(u);
+    });
+  },
+};
+if(Speech.ok){ try{ speechSynthesis.getVoices(); }catch(e){} }  // starts loading the voice list early
 
 /* ===================== One team's sheet ===================== */
 let SEQ = 0, UNIT = ["off","def","st"].includes(store.get("gds-tab")) ? store.get("gds-tab") : "off";
@@ -597,6 +643,7 @@ class Sheet {
 
   gdetail(){
     const D = this.D, box = this.$(".gd");
+    Speech.stopIn(box);
     const g = (D.games||[]).find(x=>+x.wk===this.openWk && hasText(x));
     if(!g) this.openWk = null;
     this.$$(".games button.g").forEach(b=>b.setAttribute("aria-expanded", String(+b.dataset.wk===this.openWk)));
@@ -620,9 +667,21 @@ class Sheet {
       top = `<span class="eyebrow">Otteluraportti · ${wkName}</span><span class="score"><span class="r">${word}</span>${+g.pf}–${+g.pa}${g.ot?" JA":""}</span><span class="vs">${vs}</span>`;
     }
     box.className = "gd " + cls;
+    // Recaps and previews get a speaker button before the headline: it reads the panel aloud in Finnish.
+    const sayable = Speech.ok && !(g.future && !g.upcoming) && paras;
+    const say = sayable ? `<button type="button" class="say" aria-pressed="false" aria-label="Lue ääneen">${SPEAKER}</button>` : "";
     box.innerHTML = `<button type="button" class="x" aria-label="Sulje">×</button>
-      <div class="top">${top}</div>${g.head ? `<h3>${esc(g.head)}</h3>` : ""}${when}${paras}`;
+      <div class="top">${top}</div>${g.head || say ? `<div class="hd">${say}${g.head ? `<h3>${esc(g.head)}</h3>` : ""}</div>` : ""}${when}${paras}`;
     box.hidden = false;
+    if(sayable){
+      const vsText = `${away ? "Vieraissa" : "Kotona"}, ${TEAMS[code]||code}`;
+      const intro = g.upcoming ? `Ennakko, viikko ${+g.wk}. ${vsText}.`
+        : `${cls==="W" ? "Voitto" : cls==="L" ? "Tappio" : "Tasapeli"} ${+g.pf}–${+g.pa}${g.ot ? " jatkoajalla" : ""}. ${vsText}.`;
+      const text = [intro, g.head, ...[].concat(g.upcoming ? g.preview : g.recap)].filter(Boolean)
+        .map(s=>String(s).trim().replace(/([^.!?])$/, "$1.")).join(" ");
+      const btn = box.querySelector(".say");
+      btn.addEventListener("click", ()=> Speech.toggle(btn, text));
+    }
     box.querySelector(".x").addEventListener("click",()=>{
       const wk = this.openWk; this.openWk = null; this.gdetail();
       const b = this.$(`.games button.g[data-wk="${wk}"]`); if(b) b.focus();
@@ -797,6 +856,7 @@ function resumeRefresh(s){
 }
 
 function route(){
+  Speech.stop();
   SHEETS.forEach(s=>{ clearTimeout(s.pollT); if(s.RO) s.RO.disconnect(); }); SHEETS = [];
   const parts = decodeURIComponent(location.hash.replace(/^#\/?/, "")).toUpperCase().split("-").filter(Boolean);
   window.scrollTo(0, 0);
