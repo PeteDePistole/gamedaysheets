@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -286,6 +286,7 @@
      "Vastaanottojaardit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 62,
    "y": 71,
    "bk": "Chris Brooks"
@@ -588,6 +589,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 20,
    "y": 40,
    "bk": "Brenton Cox Jr."
@@ -658,6 +660,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 80,
    "y": 40,
    "bk": "Barryn Sorrell"

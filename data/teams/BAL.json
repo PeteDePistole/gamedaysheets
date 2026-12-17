@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -385,7 +385,6 @@
    "exp": 0,
    "col": "Penn State",
    "st": [],
-   "inj": "Epävarma",
    "x": 60,
    "y": 48,
    "bk": "Chuma Edoga"
@@ -433,6 +432,7 @@
      "Vastaanotto-TD"
     ]
    ],
+   "inj": "Epävarma",
    "x": 7,
    "y": 46,
    "bk": "Devontez Walker"
@@ -463,7 +463,6 @@
      "Vastaanotto-TD"
     ]
    ],
-   "inj": "Epävarma",
    "x": 93,
    "y": 46,
    "bk": "Elijah Sarratt"

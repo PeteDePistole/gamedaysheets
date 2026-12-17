@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -335,6 +335,7 @@
    "exp": 2,
    "col": "Texas",
    "st": [],
+   "inj": "Epävarma",
    "x": 30,
    "y": 48,
    "bk": "Asim Richards"
@@ -623,6 +624,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 40,
    "y": 56,
    "bk": "Isaiah Stalbird"
@@ -823,6 +825,7 @@
    "wt": 210,
    "exp": 2,
    "st": [],
+   "inj": "Epävarma",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -1132,6 +1135,7 @@
       "Taklaukset"
      ]
     ],
+    "inj": "Epävarma",
     "desc": "ILB · 16 taklausta"
    },
    {

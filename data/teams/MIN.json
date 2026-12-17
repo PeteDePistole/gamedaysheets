@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -691,7 +691,6 @@
      "Sieppaukset"
     ]
    ],
-   "inj": "Epävarma",
    "x": 7,
    "y": 44,
    "bk": "Charles Demmings"

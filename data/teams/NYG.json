@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -357,21 +357,20 @@
   },
   {
    "u": "off",
-   "n": 60,
-   "name": "Bryan Hudson",
-   "short": "Hudson",
+   "n": 61,
+   "name": "John Michael Schmitz Jr.",
+   "short": "Schmitz Jr.",
    "pos": "C",
    "role": "Sentteri",
-   "age": 25,
-   "ht": "6'5",
-   "wt": 305,
-   "exp": 1,
-   "col": "Louisville",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 320,
+   "exp": 4,
+   "col": "Minnesota",
    "st": [],
-   "inj": "Epätodennäköinen",
    "x": 50,
    "y": 48,
-   "bk": "John Michael Schmitz Jr."
+   "bk": "Bryan Hudson"
   },
   {
    "u": "off",
@@ -386,6 +385,7 @@
    "exp": 0,
    "col": "Miami",
    "st": [],
+   "inj": "Epävarma",
    "x": 60,
    "y": 48,
    "bk": "Josh Sills"
@@ -858,6 +858,7 @@
      "Kiinniotot"
     ]
    ],
+   "inj": "Epävarma",
    "x": 50,
    "y": 14,
    "bk": "Jevon Holland"
@@ -985,17 +986,18 @@
    },
    {
     "u": "off",
-    "n": 61,
-    "name": "John Michael Schmitz Jr.",
-    "short": "Schmitz Jr.",
+    "n": 60,
+    "name": "Bryan Hudson",
+    "short": "Hudson",
     "pos": "C",
     "role": "Sentteri",
-    "age": 27,
-    "ht": "6'4",
-    "wt": 320,
-    "exp": 4,
-    "col": "Minnesota",
+    "age": 25,
+    "ht": "6'5",
+    "wt": 305,
+    "exp": 1,
+    "col": "Louisville",
     "st": [],
+    "inj": "Epätodennäköinen",
     "desc": "C"
    },
    {

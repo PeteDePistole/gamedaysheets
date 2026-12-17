@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -316,6 +316,7 @@
      "Vastaanotto-TD"
     ]
    ],
+   "inj": "Epävarma",
    "x": 80,
    "y": 48,
    "bk": "Will Kacmarek"
@@ -401,7 +402,6 @@
    "exp": 7,
    "col": "USC",
    "st": [],
-   "inj": "Epävarma",
    "x": 70,
    "y": 48,
    "bk": "Caedan Wallace"
@@ -519,6 +519,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 26,
    "y": 40,
    "bk": "Malik Herring"
@@ -593,6 +594,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 74,
    "y": 40,
    "bk": "Eric Watts"
@@ -719,6 +721,7 @@
      "Sieppaukset"
     ]
    ],
+   "inj": "Epävarma",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson"
@@ -1187,6 +1190,7 @@
       "Sieppaukset"
      ]
     ],
+    "inj": "Epävarma",
     "desc": "SS · 33 taklausta"
    }
   ],

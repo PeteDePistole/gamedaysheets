@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -336,7 +336,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Giovanni Manu"
+   "bk": "Kelvin Beachum"
   },
   {
    "u": "off",
@@ -391,21 +391,20 @@
   },
   {
    "u": "off",
-   "n": 76,
-   "name": "Blake Miller",
-   "short": "Miller",
+   "n": 64,
+   "name": "Chris Hubbard",
+   "short": "Hubbard",
    "pos": "RT",
    "role": "Oikea tackle",
-   "age": 22,
-   "ht": "6'6",
-   "wt": 320,
-   "exp": 0,
-   "col": "Clemson",
+   "age": 35,
+   "ht": "6'4",
+   "wt": 285,
+   "exp": 12,
+   "col": "UAB",
    "st": [],
-   "inj": "Pois",
    "x": 70,
    "y": 48,
-   "bk": "Devin Cochran"
+   "bk": "Blake Miller"
   },
   {
    "u": "off",
@@ -869,7 +868,6 @@
      "Kiinniotot"
     ]
    ],
-   "inj": "Epävarma",
    "x": 50,
    "y": 14,
    "bk": "Amon-Ra St. Brown"
@@ -956,18 +954,17 @@
    },
    {
     "u": "off",
-    "n": 59,
-    "name": "Giovanni Manu",
-    "short": "Manu",
+    "n": 0,
+    "name": "Kelvin Beachum",
+    "short": "Beachum",
     "pos": "LT",
     "role": "Vasen tackle",
-    "age": 25,
-    "ht": "6'7",
-    "wt": 345,
-    "exp": 3,
-    "col": "British Columbia",
+    "age": 37,
+    "ht": "6'3",
+    "wt": 308,
+    "exp": 14,
+    "col": "SMU",
     "st": [],
-    "inj": "Pois",
     "desc": "LT"
    },
    {
@@ -1003,16 +1000,16 @@
    },
    {
     "u": "off",
-    "n": 77,
-    "name": "Devin Cochran",
-    "short": "Cochran",
+    "n": 76,
+    "name": "Blake Miller",
+    "short": "Miller",
     "pos": "RT",
     "role": "Oikea tackle",
-    "age": 28,
-    "ht": "6'7",
-    "wt": 322,
-    "exp": 3,
-    "col": "Georgia Tech",
+    "age": 22,
+    "ht": "6'6",
+    "wt": 320,
+    "exp": 0,
+    "col": "Clemson",
     "st": [],
     "inj": "Pois",
     "desc": "RT"

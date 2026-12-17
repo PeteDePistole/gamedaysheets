@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -784,7 +784,7 @@
      "Taklaukset"
     ]
    ],
-   "inj": "Epävarma",
+   "inj": "Pois",
    "x": 93,
    "y": 40,
    "bk": "Nate Hobbs"
@@ -903,7 +903,6 @@
       "Juoksujaardit"
      ]
     ],
-    "inj": "Epävarma",
     "desc": "QB · 230 syöttöjaardia"
    },
    {
@@ -1179,7 +1178,6 @@
       "Taklaukset"
      ]
     ],
-    "inj": "Epävarma",
     "desc": "OLB · 14 taklausta"
    },
    {
@@ -1216,7 +1214,6 @@
       "Taklaukset"
      ]
     ],
-    "inj": "Epävarma",
     "desc": "OLB · 14 taklausta"
    },
    {

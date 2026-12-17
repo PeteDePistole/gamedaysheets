@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -402,7 +402,6 @@
    "exp": 5,
    "col": "Washington State",
    "st": [],
-   "inj": "Epävarma",
    "x": 70,
    "y": 48,
    "bk": "Josh Jones"
@@ -459,7 +458,6 @@
      "Kiinniotot"
     ]
    ],
-   "inj": "Epävarma",
    "x": 93,
    "y": 46,
    "bk": "Irv Charles"
@@ -568,7 +566,6 @@
      "Säkit"
     ]
    ],
-   "inj": "Epävarma",
    "x": 64,
    "y": 40,
    "bk": "Rylie Mills"
@@ -880,7 +877,6 @@
      "Kiinniotot"
     ]
    ],
-   "inj": "Epävarma",
    "x": 50,
    "y": 14,
    "bk": "Tory Horton"

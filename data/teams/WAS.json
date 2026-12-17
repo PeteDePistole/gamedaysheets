@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -364,6 +364,7 @@
    "exp": 10,
    "col": "Duke",
    "st": [],
+   "inj": "Epävarma",
    "x": 50,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -1171,6 +1172,7 @@
     "exp": 3,
     "col": "Temple",
     "st": [],
+    "inj": "Epävarma",
     "desc": "ILB"
    },
    {
@@ -1223,6 +1225,7 @@
       "Säkit"
      ]
     ],
+    "inj": "Epävarma",
     "desc": "OLB · 32 taklausta"
    },
    {

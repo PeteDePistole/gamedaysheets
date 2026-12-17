@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:52:52+02:00",
+  "updated": "2026-12-17T03:15:45+02:00",
   "status": "Ennen viikon 15 ottelua",
   "changes": [],
   "auto": true
@@ -286,6 +286,7 @@
      "Vastaanottojaardit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 62,
    "y": 71,
    "bk": "J.K. Dobbins"
@@ -670,6 +671,7 @@
      "Taklaukset"
     ]
    ],
+   "inj": "Epävarma",
    "x": 70,
    "y": 58,
    "bk": "Jalen McLeod"
@@ -748,6 +750,7 @@
      "Säkit"
     ]
    ],
+   "inj": "Epävarma",
    "x": 36,
    "y": 80,
    "bk": "Rayuan Lane III"
