@@ -9,6 +9,8 @@
 // Official titles (away team first):
 //   "Buffalo Bills vs Green Bay Packers Game Highlights | 2026 NFL Season Week 14"
 //   "Cleveland Browns vs New York Giants | 2026 Week 15 Game Preview"
+// Bump when parseTitle changes: the next run with a key then reads the whole season again.
+const PARSER = 2;
 const CHANNEL = "UCDVYQ4Zhbm3S2dlz7P1GBDg";           // youtube.com/@NFL
 const UPLOADS = "UU" + CHANNEL.slice(2);
 
@@ -26,25 +28,39 @@ const NICK = Object.fromEntries(Object.entries(NAMES).map(([n, a]) => [n.split("
 const ROUND = { "wild card": 19, "divisional": 20, "conference championship": 21, "afc championship": 21, "nfc championship": 21, "super bowl": 22 };
 
 const clean = s => String(s || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, " ").trim();
-const team = s => { s = clean(s).replace(/\.$/, ""); return NAMES[s] || NICK[s] || NICK[s.split(" ").pop()] || null; };
+// Any team name in a title, full name or nickname ("Buffalo Bills", "Bills"), longest first.
+const TEAM_RE = new RegExp(`\\b(${[...Object.keys(NAMES), ...Object.keys(NICK)].sort((a, b) => b.length - a.length)
+  .map(s => s.replace(/\s+/g, "\\s+")).join("|")})\\b`, "gi");
+const team = s => { s = clean(s); const k = Object.keys(NAMES).find(n => n.toLowerCase() === s.toLowerCase()) || Object.keys(NICK).find(n => n.toLowerCase() === s.toLowerCase()); return k ? (NAMES[k] || NICK[k]) : null; };
 
-// One video title → {kind, away, home, season, wk} or null when it is not an official preview or highlights video.
+// One video title → {kind, away, home, season, wk, rank} or null when it is not an official preview or
+// highlights video. `rank` orders highlights: "Game Highlights" (3) beat other highlights (2) and "Extended Highlights" (1),
+// which the NFL posts instead for some prime-time games.
 export function parseTitle(title) {
   const t = clean(title);
-  let kind = null;
-  if (/\bGame Preview\b/i.test(t)) kind = "preview";
-  else if (/\bGame Highlights\b/i.test(t) && !/\b(extended|full game|top|best|every)\b/i.test(t)) kind = "highlights";
+  if (/\b(full game|top \d+|best|every|mic'?d|all-22|condensed)\b/i.test(t)) return null;
+  let kind = null, rank = 2;
+  if (/\bPreview\b/i.test(t)) kind = "preview";
+  else if (/\bExtended Highlights\b/i.test(t)) { kind = "highlights"; rank = 1; }
+  else if (/\bGame Highlights\b/i.test(t)) { kind = "highlights"; rank = 3; }
+  else if (/\bHighlights\b/i.test(t)) kind = "highlights";
   if (!kind) return null;
-  const m = t.match(/^(.+?)\s+vs\.?\s+(.+?)(?:\s+Game Highlights)?\s*\|/i);
-  if (!m) return null;
-  const away = team(m[1]), home = team(m[2]);
+  // The first two teams named, with only "vs"/"vs."/"at"/"@" between them: away first, as the NFL writes it.
+  const hits = [...t.matchAll(TEAM_RE)];
+  if (hits.length < 2) return null;
+  const [a, b] = hits;
+  // Titles start with the matchup; a longer lead-in ("Josh Allen's 5-TD game: ...") is about a player, not the game.
+  if (a.index > 20 || /'s\b/.test(t.slice(0, a.index))) return null;
+  const between = t.slice(a.index + a[0].length, b.index);
+  if (!/^\s*(vs\.?|v\.?|at|@)\s*$/i.test(between)) return null;
+  const away = team(a[0]), home = team(b[0]);
   if (!away || !home || away === home) return null;
-  const tail = t.slice(m[0].length);
-  const season = +((tail.match(/\b(20\d\d)\b/) || [])[1] || 0);
-  let wk = +((tail.match(/\bWeek (\d{1,2})\b/i) || [])[1] || 0);
-  if (!wk) { const r = Object.keys(ROUND).find(k => tail.toLowerCase().includes(k)); if (r) wk = ROUND[r]; }
+  const rest = t.slice(b.index + b[0].length);
+  const season = +((rest.match(/\b(20\d\d)\b/) || [])[1] || 0);
+  let wk = +((rest.match(/\bWeek (\d{1,2})\b/i) || [])[1] || 0);
+  if (!wk) { const r = Object.keys(ROUND).find(k => rest.toLowerCase().includes(k)); if (r) wk = ROUND[r]; }
   if (!wk) return null;
-  return { kind, away, home, season, wk };
+  return { kind, away, home, season, wk, rank };
 }
 
 async function getText(url) {
@@ -80,7 +96,7 @@ async function uploads({ key, since, maxPages = 150 }) {
 // Reads new uploads and adds every official preview and highlights video of `season` to `store`.
 // Returns the updated store and a count of what was found.
 export async function updateVideos(store, { season, key, log = () => {} } = {}) {
-  const s = store && store.season === season ? store : { season, games: {} };
+  const s = store && store.season === season && store.parser === PARSER ? store : { season, parser: PARSER, games: {} };
   s.games = s.games || {};
   // With a key: everything since the newest upload seen before (two days of overlap), or the whole
   // season the first time. Without a key there is only the feed's latest 15.
@@ -94,6 +110,10 @@ export async function updateVideos(store, { season, key, log = () => {} } = {}) 
     if (!p || (p.season && p.season !== season && !(p.wk >= 19 && p.season === season + 1))) continue;
     for (const abbr of [p.away, p.home]) {
       const g = ((s.games[abbr] = s.games[abbr] || {})[p.wk] = s.games[abbr][p.wk] || {});
+      // A game's best highlights win: "Game Highlights" over "Highlights" over "Extended Highlights";
+      // among equals the newer upload (a re-upload) wins.
+      if (p.kind === "highlights" && (g.hlRank || 0) > p.rank) continue;
+      if (p.kind === "highlights") g.hlRank = p.rank;
       if (g[p.kind] !== v.id) { g[p.kind] = v.id; added++; }
     }
   }

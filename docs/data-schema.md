@@ -92,6 +92,8 @@ käsin ylläpidetty Billsin data saa videonsa.
 | `games` | `{ "BUF": { "14": { "highlights": "<videotunnus>", "preview": "<videotunnus>" } } }`; viikot 19–22 ovat pudotuspelit |
 | `scanned` | Uusimman luetun videon julkaisuaika |
 | `full` | `true`, kun koko kausi on luettu API-avaimella |
+| `parser` | Otsikkotunnistuksen versio; kun se vaihtuu, seuraava ajo lukee koko kauden uudelleen |
+| `games.<joukkue>.<viikko>.hlRank` | Koosteen laatu: 3 = "Game Highlights", 2 = "Highlights", 1 = "Extended Highlights"; parempi voittaa |
 
 Videot tunnistetaan otsikosta: `"Buffalo Bills vs Green Bay Packers Game Highlights | 2026 NFL Season Week 14"`
 ja `"Cleveland Browns vs New York Giants | 2026 Week 15 Game Preview"`. API-avaimella (`YOUTUBE_API_KEY`)
