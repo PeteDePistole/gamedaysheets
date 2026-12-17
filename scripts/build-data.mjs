@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildAll } from "./espn.mjs";
+import { updateVideos } from "./videos.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = path.join(ROOT, "data", "teams");
@@ -26,6 +27,16 @@ try {
   for (const [abbr, data] of Object.entries(teams)) write(path.join(DIR, `${abbr}.json`), data);
   write(path.join(ROOT, "data", "index.json"), index);
   console.log(`Kirjoitettu ${Object.keys(teams).length} joukkuetta, käsin ylläpidetyt: ${skip.join(", ") || "–"}.`);
+  // YouTube previews and highlights (data/videos.json). A failure here never stops the data update.
+  try {
+    const file = path.join(ROOT, "data", "videos.json");
+    let store = null; try { store = JSON.parse(fs.readFileSync(file, "utf8")); } catch {}
+    store = await updateVideos(store, { season: index.season, key: process.env.YOUTUBE_API_KEY || "", log: m => console.log(m) });
+    write(file, store);
+  } catch (e) {
+    const msg = `YouTube-videoiden haku epäonnistui: ${e && e.message ? e.message : e}`;
+    console.error(process.env.GITHUB_ACTIONS ? `::warning::${msg}` : msg);
+  }
   // A few teams failing (ESPN hiccups) only warns: their previous files stay, the rest is saved.
   // The run fails if many teams failed or a team has no file at all.
   const missing = index.teams.filter(t => !fs.existsSync(path.join(DIR, `${t.abbr}.json`))).map(t => t.abbr);

@@ -215,6 +215,17 @@ button.g[aria-expanded="true"]{border:1px solid var(--blue);background:color-mix
 .gd p{margin:0 0 8px;max-width:75ch;font-size:14.5px;line-height:1.6}
 .gd p:last-child{margin-bottom:0}
 .gd .when{font-size:13px;color:var(--muted);margin:0 0 8px}
+.gd .vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:14px;max-width:760px}
+.gd .vids figure{margin:0;display:flex;flex-direction:column;gap:6px;min-width:0}
+.gd .vids .yt,.gd .vids iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;overflow:hidden;background:#000}
+.gd .vids .yt{position:relative;padding:0;cursor:pointer}
+.gd .vids .yt img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .15s}
+.gd .vids .yt:hover img{opacity:.85}
+.gd .vids .yt:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.gd .vids .play{position:absolute;left:50%;top:50%;width:64px;height:45px;transform:translate(-50%,-50%)}
+.gd .vids .play svg{width:100%;height:100%;display:block}
+.gd .vids figcaption{font-size:12.5px;color:var(--muted)}
+.gd .vids figcaption a{color:inherit}
 .gd .x{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font:400 20px/1 var(--body);display:grid;place-items:center}
 .gd .x:hover{color:var(--ink);border-color:var(--muted)}
 .gd .x:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
@@ -333,7 +344,7 @@ function colors(t){
 const teamInfo = abbr => (IDX && IDX.teams.find(t=>t.abbr===abbr)) || {abbr, name: TEAMS[abbr]||abbr};
 
 /* ---- Data ---- */
-let IDX = null; const CACHE = {};
+let IDX = null, VIDEOS = {}; const CACHE = {};
 const teamUrl = abbr => `data/teams/${encodeURIComponent(abbr)}.json`;
 async function getJSON(url){ const r = await fetch(url, {cache:"no-store"}); if(!r.ok) throw new Error(r.status); return r.json(); }
 async function loadTeam(abbr){ return CACHE[abbr] || (CACHE[abbr] = await getJSON(teamUrl(abbr))); }
@@ -666,6 +677,20 @@ class Sheet {
     this.gdetail();
   }
 
+  // The NFL's official YouTube videos of one game (data/videos.json): highlights under a recap,
+  // the game preview under a preview (and after the highlights once the game is played).
+  videosHtml(g){
+    const v = ((VIDEOS.games||{})[this.D.team.abbr]||{})[+g.wk] || {};
+    const list = (g.pf!=null ? [["highlights","Game highlights"],["preview","Game preview"]] : [["preview","Game preview"]])
+      .filter(([k])=>v[k] && /^[\w-]{6,20}$/.test(v[k]));
+    if(!list.length) return "";
+    return `<div class="vids">${list.map(([k,label])=>`<figure>
+      <button type="button" class="yt" data-yt="${esc(v[k])}" aria-label="Play ${label}">
+        <img src="https://i.ytimg.com/vi/${esc(v[k])}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3s-21.3 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 12.9.1 24 .1 24s0 11.1 1.4 16.3a8.5 8.5 0 0 0 6 6c5.2 1.4 26.5 1.4 26.5 1.4s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6c1.4-5.2 1.4-16.3 1.4-16.3s0-11.1-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+      </button><figcaption>${label} · <a href="https://www.youtube.com/watch?v=${esc(v[k])}" target="_blank" rel="noopener">YouTube</a></figcaption></figure>`).join("")}</div>`;
+  }
+
   gdetail(){
     const D = this.D, box = this.$(".gd");
     Speech.stopIn(box);
@@ -699,8 +724,18 @@ class Sheet {
     const sayable = Speech.ok && !(g.future && !g.upcoming) && paras;
     const say = sayable ? `<button type="button" class="say" aria-pressed="false" aria-label="Read aloud">${SPEAKER}</button>` : "";
     box.innerHTML = `<button type="button" class="x" aria-label="Close">×</button>
-      <div class="top">${top}</div>${g.head || say ? `<div class="hd">${say}${g.head ? `<h3>${esc(g.head)}</h3>` : ""}</div>` : ""}${when}${paras}`;
+      <div class="top">${top}</div>${g.head || say ? `<div class="hd">${say}${g.head ? `<h3>${esc(g.head)}</h3>` : ""}</div>` : ""}${when}${paras}${this.videosHtml(g)}`;
     box.hidden = false;
+    // A video loads from YouTube only when its thumbnail is pressed; it then plays in place.
+    box.querySelectorAll("button.yt").forEach(b=>b.addEventListener("click",()=>{
+      Speech.stop();
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0&playsinline=1`;
+      f.title = b.getAttribute("aria-label").replace(/^Play /, "");
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      b.replaceWith(f);
+    }));
     if(sayable){
       const intro = g.upcoming ? `Preview, ${g.rd ? RD[g.rd] || g.rd : "week " + (+g.wk)}: ${D.team.name} ${vsText}.`
         : `${word[cls]}, ${+g.pf}–${+g.pa}${g.ot ? " in overtime" : ""}, ${vsText}.`;
@@ -896,7 +931,9 @@ function route(){
   home();
 }
 
-getJSON("data/index.json").then(d=>{ IDX = d; window.addEventListener("hashchange", route); route(); })
+// The video list is optional: without it the game panels simply have no videos.
+Promise.all([getJSON("data/index.json"), getJSON("data/videos.json").catch(()=>({}))])
+  .then(([d, v])=>{ IDX = d; VIDEOS = v || {}; window.addEventListener("hashchange", route); route(); })
   .catch(()=>{ app.innerHTML = `<p class="loading">Couldn't load the data. Reload the page.</p>`; });
 </script>
 

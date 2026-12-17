@@ -11,6 +11,7 @@ on:
     paths:
       - scripts/espn.mjs
       - scripts/build-data.mjs
+      - scripts/videos.mjs
       - .github/workflows/data.yml
 
 permissions:
@@ -31,6 +32,8 @@ jobs:
           node-version: 22
       - name: Hae ESPN:n data
         run: node scripts/build-data.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - name: Tarkista data
         run: python3 scripts/check_data.py
       - name: Commitoi muutokset

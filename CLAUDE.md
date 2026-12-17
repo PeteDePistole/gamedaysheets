@@ -23,6 +23,7 @@ Kaikki vastaukset Peterille ovat suomeksi. Älä käytä sanaa "mun".
 | `data/teams/BUF.json` | Billsin käsin ylläpidetty data (`meta.curated: true`), generaattori ei koske siihen. |
 | `scripts/espn.mjs` | Tekee joukkueiden datan ESPN:n avoimesta rajapinnasta (toimii Nodessa ja selaimessa). |
 | `scripts/build-data.mjs` | Ajaa generaattorin ja kirjoittaa `data/`-tiedostot. |
+| `scripts/videos.mjs` | Hakee NFL:n YouTube-koosteet ja -ennakot tiedostoon `data/videos.json` (avain: repon secret `YOUTUBE_API_KEY`). |
 | `scripts/check_data.py` | Tarkistaa datan rakenteen. |
 | `tests/check-page.js` | Avaa sivut Chromiumissa ja tarkistaa asettelun säännöt alta. |
 | `.github/workflows/data.yml` | Hakee datan kolmen tunnin välein ja commitoi muutokset. |
@@ -62,6 +63,8 @@ Kaikki vastaukset Peterille ovat suomeksi. Älä käytä sanaa "mun".
 - Ottelukortti avaa raportin (pelattu), ennakon (seuraava) tai ajan ja kanavan (tuleva).
 - Raportin ja ennakon otsikon edessä on kaiutinnappi, joka lukee tekstin ääneen englanniksi (selaimen
   puhesynteesi, `Speech` `index.html`:ssä). Uusi painallus pysäyttää lukemisen.
+- Raportin alla on NFL:n virallinen koostevideo ja ennakon alla ennakkovideo YouTubesta. Video latautuu
+  vasta painettaessa (youtube-nocookie).
 - Varapelaajien laatat avaavat pelaajakortin.
 - Etusivulla kaksi näkymää: joukkueet aakkosjärjestyksessä ja seuraavan kierroksen ottelut.
   Joukkue avaa yhden joukkueen, ottelu molemmat joukkueet rinnakkain.

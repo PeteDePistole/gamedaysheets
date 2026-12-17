@@ -78,3 +78,21 @@ Etusivun data, jonka `scripts/build-data.mjs` kirjoittaa.
 | `teams[]` | `abbr`, `name`, `short`, `location`, `division`, `record`, `standing`, `color`, `color2`, `curated` (vain käsin ylläpidetyillä). Aakkosjärjestyksessä nimen mukaan. |
 | `round` | Seuraava kierros: `label` (`"Week 15"`), `week`, `type` (2 = runkosarja, 3 = pudotuspelit), `bye` (vapaalla olevat) ja `games[]` |
 | `round.games[]` | `date` (ISO; sivu näyttää päivän ja ajan katsojan aikavyöhykkeessä), `tbd: true` jos aikaa ei ole vahvistettu, `away`, `home`, `tv`, `state` (`pre`/`in`/`post`), pelatuissa ja käynnissä olevissa `as`, `hs` ja `detail` |
+
+# data/videos.json
+
+NFL:n virallisen YouTube-kanavan (youtube.com/@NFL) ottelukoosteet ja -ennakot. `scripts/videos.mjs`
+tekee tiedoston datan rakentamisen yhteydessä, ja sivu näyttää videot ottelupaneelissa: koosteen
+raportin alla ja ennakon ennakon alla. Koska videot haetaan joukkueen ja viikon mukaan, myös
+käsin ylläpidetty Billsin data saa videonsa.
+
+| Kenttä | Kuvaus |
+|---|---|
+| `season` | Kausi |
+| `games` | `{ "BUF": { "14": { "highlights": "<videotunnus>", "preview": "<videotunnus>" } } }`; viikot 19–22 ovat pudotuspelit |
+| `scanned` | Uusimman luetun videon julkaisuaika |
+| `full` | `true`, kun koko kausi on luettu API-avaimella |
+
+Videot tunnistetaan otsikosta: `"Buffalo Bills vs Green Bay Packers Game Highlights | 2026 NFL Season Week 14"`
+ja `"Cleveland Browns vs New York Giants | 2026 Week 15 Game Preview"`. API-avaimella (`YOUTUBE_API_KEY`)
+haku lukee koko kauden; ilman avainta vain kanavan 15 uusinta videota.
