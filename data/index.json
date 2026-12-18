@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:15:22+02:00",
+ "updated": "2026-12-18T05:58:28+02:00",
  "season": 2026,
  "teams": [
   {
@@ -366,7 +366,10 @@
     "home": "LAC",
     "away": "SF",
     "tv": "Prime Video",
-    "state": "pre"
+    "state": "in",
+    "hs": 7,
+    "as": 28,
+    "detail": "7:16 - 4th"
    },
    {
     "date": "2026-12-19T22:00Z",

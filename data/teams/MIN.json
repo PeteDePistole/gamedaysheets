@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T03:15:22+02:00",
+  "updated": "2026-12-18T05:58:28+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -1000,14 +1000,15 @@
    },
    {
     "u": "off",
-    "n": 0,
+    "n": 14,
     "name": "Cody White",
     "short": "White",
     "pos": "WR",
     "role": "Wide receiver",
     "age": 28,
     "ht": "6'3",
-    "wt": 227,
+    "wt": 215,
+    "exp": 5,
     "col": "Michigan State",
     "st": [],
     "desc": "WR"
@@ -1152,7 +1153,7 @@
    },
    {
     "u": "def",
-    "n": 52,
+    "n": 56,
     "name": "Josh Ross",
     "short": "Ross",
     "pos": "ILB",

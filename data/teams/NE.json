@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T03:15:22+02:00",
+  "updated": "2026-12-18T05:58:28+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -958,7 +958,7 @@
     "role": "Left guard",
     "age": 25,
     "ht": "6'6",
-    "wt": 330,
+    "wt": 314,
     "exp": 3,
     "col": "Oklahoma",
     "st": [],
