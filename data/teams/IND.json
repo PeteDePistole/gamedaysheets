@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "BAL",
+   "id": "401872659",
    "pf": 23,
    "pa": 41,
    "head": "Daniel Jones throws for 166 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@KC",
+   "id": "401872945",
    "pf": 30,
    "pa": 33,
    "ot": true,
@@ -54,6 +56,7 @@
   {
    "wk": 3,
    "opp": "HOU",
+   "id": "401872951",
    "pf": 19,
    "pa": 17,
    "head": "Daniel Jones throws for 235 yards, 1 TD",
@@ -66,6 +69,7 @@
   {
    "wk": 4,
    "opp": "@WAS",
+   "id": "401872965",
    "pf": 30,
    "pa": 13,
    "head": "Daniel Jones throws for 143 yards",
@@ -78,6 +82,7 @@
   {
    "wk": 5,
    "opp": "@PIT",
+   "id": "401872985",
    "pf": 22,
    "pa": 34,
    "head": "Daniel Jones throws for 267 yards",
@@ -90,6 +95,7 @@
   {
    "wk": 6,
    "opp": "TEN",
+   "id": "401873003",
    "pf": 20,
    "pa": 26,
    "head": "Daniel Jones throws for 269 yards, 1 TD",
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "@MIN",
+   "id": "401873014",
    "pf": 10,
    "pa": 16,
    "head": "Daniel Jones throws for 108 yards",
@@ -114,6 +121,7 @@
   {
    "wk": 8,
    "opp": "@JAX",
+   "id": "401873028",
    "pf": 7,
    "pa": 42,
    "head": "Daniel Jones throws for 144 yards, 1 TD",
@@ -126,6 +134,7 @@
   {
    "wk": 9,
    "opp": "DAL",
+   "id": "401873040",
    "pf": 23,
    "pa": 27,
    "head": "Daniel Jones throws for 180 yards, 1 TD",
@@ -138,6 +147,7 @@
   {
    "wk": 10,
    "opp": "MIA",
+   "id": "401873059",
    "pf": 24,
    "pa": 22,
    "head": "Daniel Jones throws for 108 yards, 1 TD",
@@ -150,6 +160,7 @@
   {
    "wk": 11,
    "opp": "@HOU",
+   "id": "401873066",
    "pf": 3,
    "pa": 26,
    "head": "Daniel Jones throws for 144 yards",
@@ -162,6 +173,7 @@
   {
    "wk": 12,
    "opp": "NYG",
+   "id": "401873088",
    "pf": 30,
    "pa": 34,
    "head": "Anthony Richardson Sr. throws for 198 yards",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "@PHI",
+   "id": "401873114",
    "pf": 27,
    "pa": 0,
    "head": "Anthony Richardson Sr. throws for 210 yards, 3 TDs",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "@TEN",
+   "id": "401873131",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "CIN",
+   "id": "401873145",
    "label": "SAT 12/26",
    "kick": "2026-12-26T21:30Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "@CLE",
+   "id": "401873162",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -219,6 +235,7 @@
   {
    "wk": 18,
    "opp": "JAX",
+   "id": "401873177",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -516,7 +533,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 26,
    "y": 40,
    "bk": "Jaylahn Tuimoloau"
@@ -918,7 +935,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Hamstring",
     "desc": "TE · 20 rec yds"
    },
    {
@@ -1180,7 +1197,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Neck",
     "desc": "CB · 35 tackles"
    }
   ],

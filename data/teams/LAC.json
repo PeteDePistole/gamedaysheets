@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 16",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "ARI",
+   "id": "401872926",
    "pf": 14,
    "pa": 26,
    "head": "Justin Herbert throws for 209 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "LV",
+   "id": "401872941",
    "pf": 14,
    "pa": 26,
    "head": "Justin Herbert throws for 192 yards, 1 TD",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "@BUF",
+   "id": "401872953",
    "pf": 16,
    "pa": 24,
    "head": "Justin Herbert throws for 226 yards, 1 TD",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "@SEA",
+   "id": "401872977",
    "pf": 23,
    "pa": 30,
    "head": "Justin Herbert throws for 189 yards, 1 TD",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "DEN",
+   "id": "401872989",
    "pf": 17,
    "pa": 23,
    "head": "Justin Herbert throws for 121 yards, 1 TD",
@@ -89,6 +94,7 @@
   {
    "wk": 6,
    "opp": "@KC",
+   "id": "401873006",
    "pf": 6,
    "pa": 22,
    "head": "Justin Herbert throws for 204 yards",
@@ -105,6 +111,7 @@
   {
    "wk": 8,
    "opp": "@LAR",
+   "id": "401873032",
    "pf": 9,
    "pa": 24,
    "head": "Justin Herbert throws for 257 yards",
@@ -117,6 +124,7 @@
   {
    "wk": 9,
    "opp": "HOU",
+   "id": "401873046",
    "pf": 22,
    "pa": 44,
    "head": "Justin Herbert throws for 193 yards, 1 TD",
@@ -129,6 +137,7 @@
   {
    "wk": 10,
    "opp": "@BAL",
+   "id": "401873065",
    "pf": 23,
    "pa": 20,
    "head": "Justin Herbert throws for 129 yards",
@@ -141,6 +150,7 @@
   {
    "wk": 11,
    "opp": "NYJ",
+   "id": "401873074",
    "pf": 24,
    "pa": 27,
    "head": "Justin Herbert throws for 131 yards, 2 TDs",
@@ -153,6 +163,7 @@
   {
    "wk": 12,
    "opp": "NE",
+   "id": "401873093",
    "pf": 10,
    "pa": 35,
    "head": "DJ Uiagalelei throws for 180 yards",
@@ -165,6 +176,7 @@
   {
    "wk": 13,
    "opp": "@TB",
+   "id": "401873101",
    "pf": 12,
    "pa": 20,
    "head": "Justin Herbert throws for 189 yards",
@@ -177,6 +189,7 @@
   {
    "wk": 14,
    "opp": "@LV",
+   "id": "401873118",
    "pf": 41,
    "pa": 18,
    "head": "Justin Herbert throws for 272 yards, 3 TDs",
@@ -189,6 +202,7 @@
   {
    "wk": 15,
    "opp": "SF",
+   "id": "401873124",
    "pf": 21,
    "pa": 31,
    "head": "Justin Herbert throws for 291 yards, 2 TDs",
@@ -201,6 +215,7 @@
   {
    "wk": 16,
    "opp": "@MIA",
+   "id": "401873150",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
@@ -214,6 +229,7 @@
   {
    "wk": 17,
    "opp": "KC",
+   "id": "401873158",
    "label": "SUN 1/3",
    "future": true,
    "when": "Sun, Jan 3 · Time TBD"
@@ -221,6 +237,7 @@
   {
    "wk": 18,
    "opp": "@DEN",
+   "id": "401873179",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -488,7 +505,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Back",
    "x": 19,
    "y": 54,
    "bk": "Luke Grimm"
@@ -780,7 +797,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Hamstring",
    "x": 93,
    "y": 44,
    "bk": "Isas Waxter"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "@MIN",
+   "id": "401872927",
    "pf": 22,
    "pa": 39,
    "head": "Jordan Love throws for 387 yards, 2 TDs",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@NYJ",
+   "id": "401872936",
    "pf": 20,
    "pa": 17,
    "ot": true,
@@ -54,6 +56,7 @@
   {
    "wk": 3,
    "opp": "ATL",
+   "id": "401872948",
    "pf": 14,
    "pa": 35,
    "head": "Jordan Love throws for 312 yards, 2 TDs",
@@ -66,6 +69,7 @@
   {
    "wk": 4,
    "opp": "@TB",
+   "id": "401872968",
    "pf": 17,
    "pa": 14,
    "head": "Jordan Love throws for 197 yards, 2 TDs",
@@ -78,6 +82,7 @@
   {
    "wk": 5,
    "opp": "CHI",
+   "id": "401872990",
    "pf": 31,
    "pa": 7,
    "head": "Jordan Love throws for 367 yards, 2 TDs",
@@ -90,6 +95,7 @@
   {
    "wk": 6,
    "opp": "DAL",
+   "id": "401873007",
    "pf": 23,
    "pa": 13,
    "head": "Jordan Love throws for 276 yards, 1 TD",
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "@DET",
+   "id": "401873020",
    "pf": 17,
    "pa": 20,
    "head": "Jordan Love throws for 274 yards, 2 TDs",
@@ -114,6 +121,7 @@
   {
    "wk": 8,
    "opp": "CAR",
+   "id": "401873023",
    "pf": 27,
    "pa": 19,
    "head": "Jordan Love throws for 288 yards, 3 TDs",
@@ -126,6 +134,7 @@
   {
    "wk": 9,
    "opp": "@NE",
+   "id": "401873049",
    "pf": 45,
    "pa": 27,
    "head": "Jordan Love throws for 372 yards, 3 TDs",
@@ -138,6 +147,7 @@
   {
    "wk": 10,
    "opp": "MIN",
+   "id": "401873060",
    "pf": 10,
    "pa": 30,
    "head": "Jordan Love throws for 220 yards, 1 TD",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "@LAR",
+   "id": "401873079",
    "pf": 13,
    "pa": 26,
    "head": "Jordan Love throws for 198 yards, 1 TD",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "@NO",
+   "id": "401873099",
    "pf": 33,
    "pa": 20,
    "head": "Jordan Love throws for 344 yards, 3 TDs",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "BUF",
+   "id": "401873122",
    "pf": 37,
    "pa": 40,
    "head": "Jordan Love throws for 282 yards, 3 TDs",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "MIA",
+   "id": "401873133",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "@CHI",
+   "id": "401873141",
    "label": "FRI 12/25",
    "kick": "2026-12-25T18:00Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "HOU",
+   "id": "401873171",
    "label": "MON 1/4",
    "kick": "2027-01-05T01:15Z",
    "future": true,
@@ -219,6 +235,7 @@
   {
    "wk": 18,
    "opp": "DET",
+   "id": "401873176",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -289,7 +306,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Finger",
    "x": 62,
    "y": 71,
    "bk": "Chris Brooks"
@@ -592,7 +609,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Toe",
    "x": 20,
    "y": 40,
    "bk": "Brenton Cox Jr."
@@ -862,7 +879,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ribs",
    "x": 50,
    "y": 14,
    "bk": "Matthew Golden"
@@ -1063,7 +1080,7 @@
     "exp": 2,
     "col": "Georgia",
     "st": [],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Groin",
     "desc": "DE"
    },
    {

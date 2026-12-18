@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "CHI",
+   "id": "401872661",
    "pf": 37,
    "pa": 59,
    "head": "Bryce Young throws for 361 yards, 3 TDs",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@ATL",
+   "id": "401872933",
    "pf": 34,
    "pa": 3,
    "head": "Bryce Young throws for 287 yards, 3 TDs",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "@CLE",
+   "id": "401872949",
    "pf": 18,
    "pa": 21,
    "head": "Bryce Young throws for 291 yards, 1 TD",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "DET",
+   "id": "401872978",
    "pf": 32,
    "pa": 26,
    "head": "Bryce Young throws for 329 yards, 2 TDs",
@@ -81,6 +85,7 @@
   {
    "wk": 6,
    "opp": "@PHI",
+   "id": "401872998",
    "pf": 25,
    "pa": 14,
    "head": "Bryce Young throws for 281 yards, 2 TDs",
@@ -93,6 +98,7 @@
   {
    "wk": 7,
    "opp": "TB",
+   "id": "401873018",
    "pf": 13,
    "pa": 43,
    "head": "Bryce Young throws for 163 yards, 1 TD",
@@ -105,6 +111,7 @@
   {
    "wk": 8,
    "opp": "@GB",
+   "id": "401873023",
    "pf": 19,
    "pa": 27,
    "head": "Bryce Young throws for 209 yards, 1 TD",
@@ -117,6 +124,7 @@
   {
    "wk": 9,
    "opp": "DEN",
+   "id": "401873041",
    "pf": 21,
    "pa": 26,
    "head": "Bryce Young throws for 276 yards, 3 TDs",
@@ -129,6 +137,7 @@
   {
    "wk": 10,
    "opp": "@NO",
+   "id": "401873055",
    "pf": 20,
    "pa": 17,
    "head": "Bryce Young throws for 200 yards",
@@ -141,6 +150,7 @@
   {
    "wk": 11,
    "opp": "BAL",
+   "id": "401873068",
    "pf": 35,
    "pa": 33,
    "head": "Bryce Young throws for 254 yards, 2 TDs",
@@ -153,6 +163,7 @@
   {
    "wk": 12,
    "opp": "@TB",
+   "id": "401873094",
    "pf": 38,
    "pa": 20,
    "head": "Bryce Young throws for 304 yards, 2 TDs",
@@ -165,6 +176,7 @@
   {
    "wk": 13,
    "opp": "@MIN",
+   "id": "401873106",
    "pf": 17,
    "pa": 30,
    "head": "Bryce Young throws for 255 yards, 2 TDs",
@@ -177,6 +189,7 @@
   {
    "wk": 14,
    "opp": "NO",
+   "id": "401873115",
    "pf": 52,
    "pa": 35,
    "head": "Bryce Young throws for 312 yards, 4 TDs",
@@ -189,6 +202,7 @@
   {
    "wk": 15,
    "opp": "CIN",
+   "id": "401873129",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -202,6 +216,7 @@
   {
    "wk": 16,
    "opp": "@PIT",
+   "id": "401873144",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "future": true,
@@ -210,6 +225,7 @@
   {
    "wk": 17,
    "opp": "SEA",
+   "id": "401873167",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -218,6 +234,7 @@
   {
    "wk": 18,
    "opp": "ATL",
+   "id": "401873172",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -352,7 +369,7 @@
    "exp": 7,
    "col": "LSU",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 40,
    "y": 48,
    "bk": "Torricelli Simpkins III"
@@ -516,7 +533,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Calf",
    "x": 36,
    "y": 40,
    "bk": "Aaron Hall"
@@ -949,7 +966,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Doubtful",
+    "inj": "Doubtful · Knee",
     "desc": "TE · 410 rec yds"
    },
    {
@@ -1047,7 +1064,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Knee",
     "desc": "WR · 64 rec yds"
    }
   ],

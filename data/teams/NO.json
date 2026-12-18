@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "@DET",
+   "id": "401872923",
    "pf": 30,
    "pa": 31,
    "ot": true,
@@ -42,6 +43,7 @@
   {
    "wk": 2,
    "opp": "@BAL",
+   "id": "401872938",
    "pf": 24,
    "pa": 17,
    "head": "Tyler Shough throws for 252 yards, 1 TD",
@@ -54,6 +56,7 @@
   {
    "wk": 3,
    "opp": "LV",
+   "id": "401872961",
    "pf": 27,
    "pa": 35,
    "head": "Tyler Shough throws for 255 yards, 4 TDs",
@@ -66,6 +69,7 @@
   {
    "wk": 4,
    "opp": "ATL",
+   "id": "401872979",
    "pf": 24,
    "pa": 45,
    "head": "Tyler Shough throws for 286 yards, 1 TD",
@@ -78,6 +82,7 @@
   {
    "wk": 5,
    "opp": "MIN",
+   "id": "401872987",
    "pf": 13,
    "pa": 23,
    "head": "Tyler Shough throws for 96 yards",
@@ -90,6 +95,7 @@
   {
    "wk": 6,
    "opp": "@NYG",
+   "id": "401873000",
    "pf": 34,
    "pa": 27,
    "head": "Tyler Shough throws for 144 yards, 3 TDs",
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "PIT",
+   "id": "401873011",
    "pf": 10,
    "pa": 16,
    "head": "Tyler Shough throws for 278 yards, 1 TD",
@@ -118,6 +125,7 @@
   {
    "wk": 9,
    "opp": "CLE",
+   "id": "401873039",
    "pf": 23,
    "pa": 22,
    "ot": true,
@@ -131,6 +139,7 @@
   {
    "wk": 10,
    "opp": "CAR",
+   "id": "401873055",
    "pf": 17,
    "pa": 20,
    "head": "Tyler Shough throws for 187 yards, 1 TD",
@@ -143,6 +152,7 @@
   {
    "wk": 11,
    "opp": "@CHI",
+   "id": "401873071",
    "pf": 13,
    "pa": 21,
    "head": "Tyler Shough throws for 222 yards, 1 TD",
@@ -155,6 +165,7 @@
   {
    "wk": 12,
    "opp": "@CIN",
+   "id": "401873087",
    "pf": 9,
    "pa": 19,
    "head": "Tyler Shough throws for 238 yards, 1 TD",
@@ -167,6 +178,7 @@
   {
    "wk": 13,
    "opp": "GB",
+   "id": "401873099",
    "pf": 20,
    "pa": 33,
    "head": "Travis Etienne Jr. runs for 118 yards",
@@ -179,6 +191,7 @@
   {
    "wk": 14,
    "opp": "@CAR",
+   "id": "401873115",
    "pf": 35,
    "pa": 52,
    "head": "Spencer Rattler throws for 327 yards, 2 TDs",
@@ -191,6 +204,7 @@
   {
    "wk": 15,
    "opp": "@TB",
+   "id": "401873134",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -204,6 +218,7 @@
   {
    "wk": 16,
    "opp": "ARI",
+   "id": "401873148",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "future": true,
@@ -212,6 +227,7 @@
   {
    "wk": 17,
    "opp": "@ATL",
+   "id": "401873164",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -220,6 +236,7 @@
   {
    "wk": 18,
    "opp": "TB",
+   "id": "401873186",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -338,7 +355,7 @@
    "exp": 2,
    "col": "Texas",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Toe",
    "x": 30,
    "y": 48,
    "bk": "Asim Richards"
@@ -627,7 +644,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Hamstring",
    "x": 40,
    "y": 56,
    "bk": "Isaiah Stalbird"
@@ -828,7 +845,7 @@
    "wt": 210,
    "exp": 2,
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Right Hip",
    "x": 40,
    "y": 86,
    "bk": "–"

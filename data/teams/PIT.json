@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "ATL",
+   "id": "401872658",
    "pf": 20,
    "pa": 13,
    "head": "Aaron Rodgers throws for 221 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@NE",
+   "id": "401872946",
    "pf": 3,
    "pa": 20,
    "head": "Aaron Rodgers throws for 187 yards",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "CIN",
+   "id": "401872950",
    "pf": 30,
    "pa": 27,
    "head": "Aaron Rodgers throws for 292 yards, 3 TDs",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "@CLE",
+   "id": "401872964",
    "pf": 24,
    "pa": 27,
    "head": "Aaron Rodgers throws for 299 yards, 3 TDs",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "IND",
+   "id": "401872985",
    "pf": 34,
    "pa": 22,
    "head": "Aaron Rodgers throws for 235 yards, 3 TDs",
@@ -89,6 +94,7 @@
   {
    "wk": 6,
    "opp": "@TB",
+   "id": "401873002",
    "pf": 26,
    "pa": 19,
    "ot": true,
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "@NO",
+   "id": "401873011",
    "pf": 16,
    "pa": 10,
    "head": "Aaron Rodgers throws for 212 yards, 1 TD",
@@ -114,6 +121,7 @@
   {
    "wk": 8,
    "opp": "CLE",
+   "id": "401873027",
    "pf": 27,
    "pa": 6,
    "head": "Aaron Rodgers throws for 172 yards",
@@ -130,6 +138,7 @@
   {
    "wk": 10,
    "opp": "@CIN",
+   "id": "401873064",
    "pf": 18,
    "pa": 38,
    "head": "Aaron Rodgers throws for 143 yards, 2 TDs",
@@ -142,6 +151,7 @@
   {
    "wk": 11,
    "opp": "@PHI",
+   "id": "401873076",
    "pf": 16,
    "pa": 19,
    "head": "Aaron Rodgers throws for 227 yards, 1 TD",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "DEN",
+   "id": "401873083",
    "pf": 27,
    "pa": 5,
    "head": "Mason Rudolph throws for 142 yards, 1 TD",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "HOU",
+   "id": "401873107",
    "pf": 13,
    "pa": 10,
    "head": "Mason Rudolph throws for 286 yards, 1 TD",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "@JAX",
+   "id": "401873123",
    "pf": 9,
    "pa": 27,
    "head": "Mason Rudolph throws for 231 yards",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "BAL",
+   "id": "401873128",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "CAR",
+   "id": "401873144",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "@TEN",
+   "id": "401873166",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -219,6 +235,7 @@
   {
    "wk": 18,
    "opp": "@BAL",
+   "id": "401873183",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -370,7 +387,7 @@
    "exp": 3,
    "col": "West Virginia",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Left Knee",
    "x": 50,
    "y": 48,
    "bk": "Ryan McCollum"
@@ -844,7 +861,7 @@
    "exp": 12,
    "col": "Rice",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Back",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -1130,7 +1147,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Knee",
     "desc": "OLB · 23 tackles"
    },
    {

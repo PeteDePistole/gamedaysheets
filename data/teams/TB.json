@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "@CIN",
+   "id": "401872925",
    "pf": 27,
    "pa": 33,
    "head": "Baker Mayfield throws for 216 yards",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "CLE",
+   "id": "401872935",
    "pf": 19,
    "pa": 23,
    "head": "Baker Mayfield throws for 182 yards, 1 TD",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "MIN",
+   "id": "401872959",
    "pf": 16,
    "pa": 23,
    "head": "Baker Mayfield throws for 217 yards, 1 TD",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "GB",
+   "id": "401872968",
    "pf": 14,
    "pa": 17,
    "head": "Jalon Daniels throws for 148 yards, 1 TD",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "@DAL",
+   "id": "401872980",
    "pf": 24,
    "pa": 16,
    "head": "Jalon Daniels throws for 189 yards, 1 TD",
@@ -89,6 +94,7 @@
   {
    "wk": 6,
    "opp": "PIT",
+   "id": "401873002",
    "pf": 19,
    "pa": 26,
    "ot": true,
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "@CAR",
+   "id": "401873018",
    "pf": 43,
    "pa": 13,
    "head": "Bucky Irving runs for 106 yards, 2 TDs",
@@ -114,6 +121,7 @@
   {
    "wk": 8,
    "opp": "ATL",
+   "id": "401873025",
    "pf": 16,
    "pa": 0,
    "head": "Bucky Irving runs for 170 yards, 1 TD",
@@ -126,6 +134,7 @@
   {
    "wk": 9,
    "opp": "@CHI",
+   "id": "401873050",
    "pf": 24,
    "pa": 27,
    "head": "Baker Mayfield throws for 243 yards",
@@ -142,6 +151,7 @@
   {
    "wk": 11,
    "opp": "@DET",
+   "id": "401873072",
    "pf": 21,
    "pa": 31,
    "head": "Baker Mayfield throws for 187 yards, 2 TDs",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "CAR",
+   "id": "401873094",
    "pf": 20,
    "pa": 38,
    "head": "Baker Mayfield throws for 323 yards, 1 TD",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "LAC",
+   "id": "401873101",
    "pf": 20,
    "pa": 12,
    "head": "Baker Mayfield throws for 234 yards, 1 TD",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "@BAL",
+   "id": "401873116",
    "pf": 33,
    "pa": 32,
    "head": "Baker Mayfield throws for 306 yards, 4 TDs",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "NO",
+   "id": "401873134",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "@ATL",
+   "id": "401873146",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "LAR",
+   "id": "401873159",
    "label": "SUN 1/3",
    "future": true,
    "when": "Sun, Jan 3 · Time TBD"
@@ -218,6 +234,7 @@
   {
    "wk": 18,
    "opp": "@NO",
+   "id": "401873186",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -288,7 +305,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Right Ankle",
    "x": 62,
    "y": 71,
    "bk": "Sean Tucker"
@@ -628,7 +645,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 40,
    "y": 56,
    "bk": "Christian Rozeboom"
@@ -741,7 +758,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 64,
    "y": 74,
    "bk": "Miles Killebrew"
@@ -764,7 +781,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 36,
    "y": 80,
    "bk": "Ifeatu Melifonwu"

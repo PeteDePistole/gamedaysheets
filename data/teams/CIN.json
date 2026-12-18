@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "TB",
+   "id": "401872925",
    "pf": 33,
    "pa": 27,
    "head": "Joe Burrow throws for 254 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@HOU",
+   "id": "401872934",
    "pf": 20,
    "pa": 6,
    "head": "Joe Burrow throws for 207 yards, 2 TDs",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "@PIT",
+   "id": "401872950",
    "pf": 27,
    "pa": 30,
    "head": "Joe Burrow throws for 282 yards, 3 TDs",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "JAX",
+   "id": "401872969",
    "pf": 17,
    "pa": 22,
    "head": "Joe Burrow throws for 428 yards, 1 TD",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "@MIA",
+   "id": "401872982",
    "pf": 31,
    "pa": 24,
    "head": "Joe Burrow throws for 190 yards, 4 TDs",
@@ -93,6 +98,7 @@
   {
    "wk": 7,
    "opp": "@BAL",
+   "id": "401873012",
    "pf": 35,
    "pa": 13,
    "head": "Joe Burrow throws for 292 yards, 4 TDs",
@@ -105,6 +111,7 @@
   {
    "wk": 8,
    "opp": "TEN",
+   "id": "401873031",
    "pf": 43,
    "pa": 36,
    "ot": true,
@@ -118,6 +125,7 @@
   {
    "wk": 9,
    "opp": "@ATL",
+   "id": "401873038",
    "pf": 34,
    "pa": 17,
    "head": "Joe Burrow throws for 271 yards, 3 TDs",
@@ -130,6 +138,7 @@
   {
    "wk": 10,
    "opp": "PIT",
+   "id": "401873064",
    "pf": 38,
    "pa": 18,
    "head": "Joe Burrow throws for 409 yards, 4 TDs",
@@ -142,6 +151,7 @@
   {
    "wk": 11,
    "opp": "@WAS",
+   "id": "401873078",
    "pf": 20,
    "pa": 22,
    "head": "Joe Burrow throws for 300 yards, 2 TDs",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "NO",
+   "id": "401873087",
    "pf": 19,
    "pa": 9,
    "head": "Joe Burrow throws for 141 yards, 1 TD",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "@CLE",
+   "id": "401873097",
    "pf": 10,
    "pa": 27,
    "head": "Joe Burrow throws for 306 yards",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "KC",
+   "id": "401873119",
    "pf": 30,
    "pa": 20,
    "head": "Joe Burrow throws for 217 yards",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "@CAR",
+   "id": "401873129",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "@IND",
+   "id": "401873145",
    "label": "SAT 12/26",
    "kick": "2026-12-26T21:30Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "BAL",
+   "id": "401873156",
    "label": "THU 12/31",
    "kick": "2027-01-01T01:15Z",
    "future": true,
@@ -219,6 +235,7 @@
   {
    "wk": 18,
    "opp": "CLE",
+   "id": "401873174",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -255,7 +272,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ribs",
    "x": 50,
    "y": 70,
    "bk": "Joe Flacco"
@@ -919,7 +936,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Hip",
     "desc": "RB · 314 rush yds"
    },
    {
@@ -1098,7 +1115,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Illness",
     "desc": "DT · 34 tackles"
    },
    {
@@ -1174,7 +1191,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Groin",
     "desc": "OLB · 16 tackles"
    },
    {

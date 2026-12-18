@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "NE",
+   "id": "401872656",
    "pf": 13,
    "pa": 10,
    "head": "Drew Lock throws for 187 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@ARI",
+   "id": "401872943",
    "pf": 31,
    "pa": 7,
    "head": "Drew Lock throws for 235 yards, 3 TDs",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "@WAS",
+   "id": "401872955",
    "pf": 31,
    "pa": 33,
    "head": "Sam Darnold throws for 379 yards, 4 TDs",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "LAC",
+   "id": "401872977",
    "pf": 30,
    "pa": 23,
    "head": "Sam Darnold throws for 168 yards, 2 TDs",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "SF",
+   "id": "401872992",
    "pf": 29,
    "pa": 32,
    "head": "Sam Darnold throws for 195 yards, 1 TD",
@@ -89,6 +94,7 @@
   {
    "wk": 6,
    "opp": "@DEN",
+   "id": "401872995",
    "pf": 14,
    "pa": 17,
    "ot": true,
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "KC",
+   "id": "401873022",
    "pf": 20,
    "pa": 3,
    "head": "Sam Darnold throws for 257 yards, 1 TD",
@@ -114,6 +121,7 @@
   {
    "wk": 8,
    "opp": "CHI",
+   "id": "401873036",
    "pf": 17,
    "pa": 34,
    "head": "Sam Darnold throws for 188 yards, 2 TDs",
@@ -126,6 +134,7 @@
   {
    "wk": 9,
    "opp": "ARI",
+   "id": "401873048",
    "pf": 17,
    "pa": 3,
    "head": "Drew Lock throws for 175 yards, 1 TD",
@@ -138,6 +147,7 @@
   {
    "wk": 10,
    "opp": "@LV",
+   "id": "401873062",
    "pf": 21,
    "pa": 13,
    "head": "Drew Lock throws for 240 yards, 2 TDs",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "@SF",
+   "id": "401873091",
    "pf": 17,
    "pa": 20,
    "head": "Sam Darnold throws for 211 yards, 2 TDs",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "DAL",
+   "id": "401873108",
    "pf": 36,
    "pa": 10,
    "head": "Sam Darnold throws for 137 yards",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "NYG",
+   "id": "401873121",
    "pf": 38,
    "pa": 10,
    "head": "Sam Darnold throws for 234 yards, 5 TDs",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "@PHI",
+   "id": "401873125",
    "label": "SAT 12/19",
    "kick": "2026-12-19T22:00Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "LAR",
+   "id": "401873143",
    "label": "FRI 12/25",
    "kick": "2026-12-26T01:15Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "@CAR",
+   "id": "401873167",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -219,6 +235,7 @@
   {
    "wk": 18,
    "opp": "@LAR",
+   "id": "401873185",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -289,7 +306,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Knee",
    "x": 62,
    "y": 71,
    "bk": "Emanuel Wilson"
@@ -569,7 +586,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Toe",
    "x": 64,
    "y": 40,
    "bk": "Rylie Mills"
@@ -596,7 +613,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Shoulder",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr."
@@ -743,7 +760,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Knee",
    "x": 64,
    "y": 74,
    "bk": "Rodney Thomas II"
@@ -1231,7 +1248,7 @@
       "Interceptions"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Hamstring",
     "desc": "CB · 21 tackles"
    }
   ],

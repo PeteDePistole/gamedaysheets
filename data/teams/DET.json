@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "NO",
+   "id": "401872923",
    "pf": 31,
    "pa": 30,
    "ot": true,
@@ -42,6 +43,7 @@
   {
    "wk": 2,
    "opp": "@BUF",
+   "id": "401872932",
    "pf": 31,
    "pa": 41,
    "head": "Jared Goff throws for 327 yards, 4 TDs",
@@ -54,6 +56,7 @@
   {
    "wk": 3,
    "opp": "NYJ",
+   "id": "401872954",
    "pf": 31,
    "pa": 24,
    "head": "Jared Goff throws for 269 yards, 2 TDs",
@@ -66,6 +69,7 @@
   {
    "wk": 4,
    "opp": "@CAR",
+   "id": "401872978",
    "pf": 26,
    "pa": 32,
    "head": "Jared Goff throws for 412 yards, 1 TD",
@@ -78,6 +82,7 @@
   {
    "wk": 5,
    "opp": "@ARI",
+   "id": "401872991",
    "pf": 45,
    "pa": 21,
    "head": "Jared Goff throws for 271 yards, 3 TDs",
@@ -94,6 +99,7 @@
   {
    "wk": 7,
    "opp": "GB",
+   "id": "401873020",
    "pf": 20,
    "pa": 17,
    "head": "Jared Goff throws for 303 yards, 2 TDs",
@@ -106,6 +112,7 @@
   {
    "wk": 8,
    "opp": "MIN",
+   "id": "401873030",
    "pf": 19,
    "pa": 15,
    "head": "Jared Goff throws for 176 yards, 1 TD",
@@ -118,6 +125,7 @@
   {
    "wk": 9,
    "opp": "@MIA",
+   "id": "401873042",
    "pf": 19,
    "pa": 9,
    "head": "Jared Goff throws for 170 yards",
@@ -130,6 +138,7 @@
   {
    "wk": 10,
    "opp": "NE",
+   "id": "401873053",
    "pf": 35,
    "pa": 10,
    "head": "Jared Goff throws for 303 yards, 3 TDs",
@@ -142,6 +151,7 @@
   {
    "wk": 11,
    "opp": "TB",
+   "id": "401873072",
    "pf": 31,
    "pa": 21,
    "head": "Jared Goff throws for 279 yards, 2 TDs",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "CHI",
+   "id": "401873081",
    "pf": 35,
    "pa": 39,
    "head": "Jared Goff throws for 313 yards, 1 TD",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "@ATL",
+   "id": "401873098",
    "pf": 20,
    "pa": 12,
    "head": "Jared Goff throws for 258 yards, 1 TD",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "TEN",
+   "id": "401873117",
    "pf": 31,
    "pa": 24,
    "head": "Jared Goff throws for 286 yards, 2 TDs",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "@MIN",
+   "id": "401873138",
    "label": "SUN 12/20",
    "kick": "2026-12-21T01:20Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "NYG",
+   "id": "401873155",
    "label": "MON 12/28",
    "kick": "2026-12-29T01:15Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "@CHI",
+   "id": "401873169",
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
    "future": true,
@@ -219,6 +235,7 @@
   {
    "wk": 18,
    "opp": "@GB",
+   "id": "401873176",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -289,7 +306,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 62,
    "y": 71,
    "bk": "Sione Vaki"
@@ -929,7 +946,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Concussion",
     "desc": "RB · 267 rush yds"
    },
    {

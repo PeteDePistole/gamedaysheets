@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "@LV",
+   "id": "401872928",
    "pf": 13,
    "pa": 27,
    "head": "Malik Willis throws for 220 yards",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@SF",
+   "id": "401872942",
    "pf": 13,
    "pa": 35,
    "head": "Malik Willis throws for 197 yards, 1 TD",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "KC",
+   "id": "401872952",
    "pf": 10,
    "pa": 24,
    "head": "Malik Willis throws for 210 yards",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "@MIN",
+   "id": "401872974",
    "pf": 10,
    "pa": 15,
    "head": "Ollie Gordon II runs for 100 yards, 1 TD",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "CIN",
+   "id": "401872982",
    "pf": 24,
    "pa": 31,
    "head": "Malik Willis throws for 137 yards, 1 TD",
@@ -93,6 +98,7 @@
   {
    "wk": 7,
    "opp": "@NYJ",
+   "id": "401873015",
    "pf": 28,
    "pa": 25,
    "head": "Malik Willis throws for 208 yards, 2 TDs",
@@ -105,6 +111,7 @@
   {
    "wk": 8,
    "opp": "NE",
+   "id": "401873034",
    "pf": 19,
    "pa": 24,
    "head": "Malik Willis throws for 211 yards, 2 TDs",
@@ -117,6 +124,7 @@
   {
    "wk": 9,
    "opp": "DET",
+   "id": "401873042",
    "pf": 9,
    "pa": 19,
    "head": "Malik Willis throws for 128 yards",
@@ -129,6 +137,7 @@
   {
    "wk": 10,
    "opp": "@IND",
+   "id": "401873059",
    "pf": 22,
    "pa": 24,
    "head": "Kyle McCord throws for 209 yards",
@@ -141,6 +150,7 @@
   {
    "wk": 11,
    "opp": "@BUF",
+   "id": "401873070",
    "pf": 9,
    "pa": 26,
    "head": "Kyle McCord throws for 102 yards",
@@ -153,6 +163,7 @@
   {
    "wk": 12,
    "opp": "NYJ",
+   "id": "401873089",
    "pf": 12,
    "pa": 23,
    "head": "Kyle McCord throws for 218 yards, 1 TD",
@@ -165,6 +176,7 @@
   {
    "wk": 13,
    "opp": "@DEN",
+   "id": "401873103",
    "pf": 10,
    "pa": 41,
    "head": "Kyle McCord throws for 162 yards, 1 TD",
@@ -177,6 +189,7 @@
   {
    "wk": 14,
    "opp": "CHI",
+   "id": "401873111",
    "pf": 23,
    "pa": 29,
    "head": "Kyle McCord throws for 315 yards, 1 TD",
@@ -189,6 +202,7 @@
   {
    "wk": 15,
    "opp": "@GB",
+   "id": "401873133",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -202,6 +216,7 @@
   {
    "wk": 16,
    "opp": "LAC",
+   "id": "401873150",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "future": true,
@@ -210,6 +225,7 @@
   {
    "wk": 17,
    "opp": "BUF",
+   "id": "401873161",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -218,6 +234,7 @@
   {
    "wk": 18,
    "opp": "@NE",
+   "id": "401873180",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -288,7 +305,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Left Ankle",
    "x": 62,
    "y": 71,
    "bk": "Jaylen Wright"
@@ -319,7 +336,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 80,
    "y": 48,
    "bk": "Will Kacmarek"
@@ -721,7 +738,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Groin",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson"

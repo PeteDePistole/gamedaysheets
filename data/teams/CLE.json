@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "@JAX",
+   "id": "401872922",
    "pf": 10,
    "pa": 34,
    "head": "Deshaun Watson throws for 205 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@TB",
+   "id": "401872935",
    "pf": 23,
    "pa": 19,
    "head": "Deshaun Watson throws for 238 yards, 2 TDs",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "CAR",
+   "id": "401872949",
    "pf": 21,
    "pa": 18,
    "head": "Deshaun Watson throws for 144 yards, 2 TDs",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "PIT",
+   "id": "401872964",
    "pf": 27,
    "pa": 24,
    "head": "Deshaun Watson throws for 268 yards, 1 TD",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "@NYJ",
+   "id": "401872983",
    "pf": 12,
    "pa": 17,
    "head": "Deshaun Watson throws for 155 yards, 1 TD",
@@ -89,6 +94,7 @@
   {
    "wk": 6,
    "opp": "BAL",
+   "id": "401872997",
    "pf": 13,
    "pa": 10,
    "head": "Deshaun Watson throws for 164 yards",
@@ -101,6 +107,7 @@
   {
    "wk": 7,
    "opp": "@TEN",
+   "id": "401873013",
    "pf": 27,
    "pa": 24,
    "head": "Deshaun Watson throws for 308 yards",
@@ -113,6 +120,7 @@
   {
    "wk": 8,
    "opp": "@PIT",
+   "id": "401873027",
    "pf": 6,
    "pa": 27,
    "head": "Deshaun Watson throws for 324 yards",
@@ -125,6 +133,7 @@
   {
    "wk": 9,
    "opp": "@NO",
+   "id": "401873039",
    "pf": 22,
    "pa": 23,
    "ot": true,
@@ -138,6 +147,7 @@
   {
    "wk": 10,
    "opp": "HOU",
+   "id": "401873056",
    "pf": 27,
    "pa": 24,
    "head": "Deshaun Watson throws for 312 yards",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "LV",
+   "id": "401873086",
    "pf": 13,
    "pa": 16,
    "head": "Deshaun Watson throws for 270 yards, 1 TD",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "CIN",
+   "id": "401873097",
    "pf": 27,
    "pa": 10,
    "head": "Shedeur Sanders throws for 209 yards, 2 TDs",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "ATL",
+   "id": "401873110",
    "pf": 27,
    "pa": 13,
    "head": "Shedeur Sanders throws for 235 yards, 1 TD",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "@NYG",
+   "id": "401873130",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "@BAL",
+   "id": "401873149",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "IND",
+   "id": "401873162",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -219,6 +235,7 @@
   {
    "wk": 18,
    "opp": "@CIN",
+   "id": "401873174",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -285,7 +302,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Concussion",
    "x": 62,
    "y": 71,
    "bk": "Dylan Sampson"
@@ -316,7 +333,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Groin",
    "x": 80,
    "y": 48,
    "bk": "Blake Whiteheart"
@@ -403,7 +420,7 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Knee",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones"
@@ -464,7 +481,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Concussion",
    "x": 93,
    "y": 46,
    "bk": "Malachi Corley"
@@ -1101,7 +1118,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Concussion",
     "desc": "DT · 10 tackles"
    },
    {

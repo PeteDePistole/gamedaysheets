@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "@IND",
+   "id": "401872659",
    "pf": 41,
    "pa": 23,
    "head": "Lamar Jackson throws for 324 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "NO",
+   "id": "401872938",
    "pf": 17,
    "pa": 24,
    "head": "Lamar Jackson throws for 235 yards, 1 TD",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "@DAL",
+   "id": "401872960",
    "pf": 34,
    "pa": 31,
    "head": "Lamar Jackson throws for 186 yards, 2 TDs",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "TEN",
+   "id": "401872973",
    "pf": 24,
    "pa": 18,
    "head": "Lamar Jackson throws for 222 yards, 2 TDs",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "@ATL",
+   "id": "401872993",
    "pf": 30,
    "pa": 23,
    "ot": true,
@@ -90,6 +95,7 @@
   {
    "wk": 6,
    "opp": "@CLE",
+   "id": "401872997",
    "pf": 10,
    "pa": 13,
    "head": "Tyler Huntley throws for 165 yards, 1 TD",
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "CIN",
+   "id": "401873012",
    "pf": 13,
    "pa": 35,
    "head": "Tyler Huntley throws for 298 yards, 1 TD",
@@ -114,6 +121,7 @@
   {
    "wk": 8,
    "opp": "@BUF",
+   "id": "401873026",
    "pf": 10,
    "pa": 36,
    "head": "Joe Fagnano throws for 91 yards",
@@ -126,6 +134,7 @@
   {
    "wk": 9,
    "opp": "JAX",
+   "id": "401873037",
    "pf": 10,
    "pa": 33,
    "head": "Justice Hill runs for 85 yards, 1 TD",
@@ -138,6 +147,7 @@
   {
    "wk": 10,
    "opp": "LAC",
+   "id": "401873065",
    "pf": 20,
    "pa": 23,
    "head": "Jacoby Brissett throws for 340 yards",
@@ -150,6 +160,7 @@
   {
    "wk": 11,
    "opp": "@CAR",
+   "id": "401873068",
    "pf": 33,
    "pa": 35,
    "head": "Jacoby Brissett throws for 276 yards, 1 TD",
@@ -162,6 +173,7 @@
   {
    "wk": 12,
    "opp": "@HOU",
+   "id": "401873085",
    "pf": 23,
    "pa": 26,
    "ot": true,
@@ -179,6 +191,7 @@
   {
    "wk": 14,
    "opp": "TB",
+   "id": "401873116",
    "pf": 32,
    "pa": 33,
    "head": "Jacoby Brissett throws for 303 yards, 3 TDs",
@@ -191,6 +204,7 @@
   {
    "wk": 15,
    "opp": "@PIT",
+   "id": "401873128",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -204,6 +218,7 @@
   {
    "wk": 16,
    "opp": "CLE",
+   "id": "401873149",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "future": true,
@@ -212,6 +227,7 @@
   {
    "wk": 17,
    "opp": "@CIN",
+   "id": "401873156",
    "label": "THU 12/31",
    "kick": "2027-01-01T01:15Z",
    "future": true,
@@ -220,6 +236,7 @@
   {
    "wk": 18,
    "opp": "PIT",
+   "id": "401873183",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -435,7 +452,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Foot",
    "x": 7,
    "y": 46,
    "bk": "Devontez Walker"
@@ -518,7 +535,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Hamstring",
    "x": 36,
    "y": 40,
    "bk": "Broderick Washington Jr."
@@ -597,7 +614,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Foot",
    "x": 20,
    "y": 40,
    "bk": "Ethan Burke"
@@ -707,7 +724,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Concussion",
    "x": 7,
    "y": 44,
    "bk": "Chidobe Awuzie"
@@ -1028,7 +1045,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Knee",
     "desc": "WR · 179 rec yds"
    }
   ],

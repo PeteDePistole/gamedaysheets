@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "CLE",
+   "id": "401872922",
    "pf": 34,
    "pa": 10,
    "head": "Trevor Lawrence throws for 245 yards, 4 TDs",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@DEN",
+   "id": "401872940",
    "pf": 13,
    "pa": 20,
    "head": "Trevor Lawrence throws for 189 yards",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "NE",
+   "id": "401872957",
    "pf": 35,
    "pa": 6,
    "head": "Trevor Lawrence throws for 182 yards, 3 TDs",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "@CIN",
+   "id": "401872969",
    "pf": 22,
    "pa": 17,
    "head": "Trevor Lawrence throws for 227 yards, 1 TD",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "PHI",
+   "id": "401872981",
    "pf": 19,
    "pa": 17,
    "head": "Trevor Lawrence throws for 331 yards, 2 TDs",
@@ -89,6 +94,7 @@
   {
    "wk": 6,
    "opp": "HOU",
+   "id": "401872996",
    "pf": 31,
    "pa": 34,
    "head": "Trevor Lawrence throws for 306 yards, 4 TDs",
@@ -105,6 +111,7 @@
   {
    "wk": 8,
    "opp": "IND",
+   "id": "401873028",
    "pf": 42,
    "pa": 7,
    "head": "Trevor Lawrence throws for 210 yards, 3 TDs",
@@ -117,6 +124,7 @@
   {
    "wk": 9,
    "opp": "@BAL",
+   "id": "401873037",
    "pf": 33,
    "pa": 10,
    "head": "Trevor Lawrence throws for 242 yards, 1 TD",
@@ -129,6 +137,7 @@
   {
    "wk": 10,
    "opp": "@TEN",
+   "id": "401873057",
    "pf": 40,
    "pa": 23,
    "head": "Trevor Lawrence throws for 352 yards, 3 TDs",
@@ -141,6 +150,7 @@
   {
    "wk": 11,
    "opp": "@NYG",
+   "id": "401873069",
    "pf": 18,
    "pa": 23,
    "head": "Trevor Lawrence throws for 301 yards, 1 TD",
@@ -153,6 +163,7 @@
   {
    "wk": 12,
    "opp": "TEN",
+   "id": "401873090",
    "pf": 37,
    "pa": 20,
    "head": "Trevor Lawrence throws for 258 yards",
@@ -165,6 +176,7 @@
   {
    "wk": 13,
    "opp": "@CHI",
+   "id": "401873100",
    "pf": 9,
    "pa": 27,
    "head": "Trevor Lawrence throws for 149 yards",
@@ -177,6 +189,7 @@
   {
    "wk": 14,
    "opp": "PIT",
+   "id": "401873123",
    "pf": 27,
    "pa": 9,
    "head": "Trevor Lawrence throws for 175 yards, 1 TD",
@@ -189,6 +202,7 @@
   {
    "wk": 15,
    "opp": "@HOU",
+   "id": "401873132",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -202,6 +216,7 @@
   {
    "wk": 16,
    "opp": "@DAL",
+   "id": "401873154",
    "label": "SUN 12/27",
    "kick": "2026-12-28T01:20Z",
    "future": true,
@@ -210,6 +225,7 @@
   {
    "wk": 17,
    "opp": "WAS",
+   "id": "401873160",
    "label": "SUN 1/3",
    "future": true,
    "when": "Sun, Jan 3 · Time TBD"
@@ -217,6 +233,7 @@
   {
    "wk": 18,
    "opp": "@IND",
+   "id": "401873177",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -253,7 +270,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Concussion",
    "x": 50,
    "y": 70,
    "bk": "Quinn Ewers"
@@ -288,7 +305,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 62,
    "y": 71,
    "bk": "J.K. Dobbins"
@@ -672,7 +689,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Neck",
    "x": 70,
    "y": 58,
    "bk": "Jalen McLeod"
@@ -751,7 +768,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Shoulder",
    "x": 36,
    "y": 80,
    "bk": "Rayuan Lane III"
@@ -1176,7 +1193,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Concussion",
     "desc": "OLB · 15 tackles"
    },
    {

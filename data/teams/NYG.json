@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "DAL",
+   "id": "401872930",
    "pf": 28,
    "pa": 20,
    "head": "Jaxson Dart throws for 230 yards, 3 TDs",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@LAR",
+   "id": "401872947",
    "pf": 6,
    "pa": 28,
    "head": "Jameis Winston throws for 111 yards",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "TEN",
+   "id": "401872956",
    "pf": 12,
    "pa": 7,
    "head": "Jameis Winston throws for 118 yards",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "ARI",
+   "id": "401872966",
    "pf": 36,
    "pa": 24,
    "head": "Jameis Winston throws for 250 yards, 3 TDs",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "@WAS",
+   "id": "401872988",
    "pf": 27,
    "pa": 27,
    "ot": true,
@@ -90,6 +95,7 @@
   {
    "wk": 6,
    "opp": "NO",
+   "id": "401873000",
    "pf": 27,
    "pa": 34,
    "head": "J.J. McCarthy throws for 243 yards, 1 TD",
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "@HOU",
+   "id": "401873016",
    "pf": 27,
    "pa": 21,
    "ot": true,
@@ -119,6 +126,7 @@
   {
    "wk": 9,
    "opp": "@PHI",
+   "id": "401873044",
    "pf": 19,
    "pa": 11,
    "head": "J.J. McCarthy throws for 127 yards",
@@ -131,6 +139,7 @@
   {
    "wk": 10,
    "opp": "WAS",
+   "id": "401873052",
    "pf": 21,
    "pa": 24,
    "head": "J.J. McCarthy throws for 293 yards, 1 TD",
@@ -143,6 +152,7 @@
   {
    "wk": 11,
    "opp": "JAX",
+   "id": "401873069",
    "pf": 23,
    "pa": 18,
    "head": "J.J. McCarthy throws for 173 yards, 1 TD",
@@ -155,6 +165,7 @@
   {
    "wk": 12,
    "opp": "@IND",
+   "id": "401873088",
    "pf": 34,
    "pa": 30,
    "head": "J.J. McCarthy throws for 268 yards, 1 TD",
@@ -167,6 +178,7 @@
   {
    "wk": 13,
    "opp": "SF",
+   "id": "401873095",
    "pf": 23,
    "pa": 33,
    "head": "J.J. McCarthy throws for 238 yards, 2 TDs",
@@ -179,6 +191,7 @@
   {
    "wk": 14,
    "opp": "@SEA",
+   "id": "401873121",
    "pf": 10,
    "pa": 38,
    "head": "J.J. McCarthy throws for 166 yards, 1 TD",
@@ -191,6 +204,7 @@
   {
    "wk": 15,
    "opp": "CLE",
+   "id": "401873130",
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
@@ -204,6 +218,7 @@
   {
    "wk": 16,
    "opp": "@DET",
+   "id": "401873155",
    "label": "MON 12/28",
    "kick": "2026-12-29T01:15Z",
    "future": true,
@@ -212,6 +227,7 @@
   {
    "wk": 17,
    "opp": "@DAL",
+   "id": "401873165",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -220,6 +236,7 @@
   {
    "wk": 18,
    "opp": "PHI",
+   "id": "401873182",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -406,7 +423,7 @@
    "exp": 10,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Chest",
    "x": 70,
    "y": 48,
    "bk": "Marcus Mbow"
@@ -493,7 +510,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Knee",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -754,7 +771,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Right Shoulder - AC Joint",
    "x": 36,
    "y": 80,
    "bk": "Tyler Nubin"
@@ -862,7 +879,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 14,
    "bk": "Jevon Holland"

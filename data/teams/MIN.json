@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "GB",
+   "id": "401872927",
    "pf": 39,
    "pa": 22,
    "head": "Carson Wentz throws for 133 yards, 3 TDs",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "@CHI",
+   "id": "401872937",
    "pf": 9,
    "pa": 3,
    "head": "Carson Wentz throws for 143 yards",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "@TB",
+   "id": "401872959",
    "pf": 23,
    "pa": 16,
    "head": "Kyler Murray throws for 168 yards, 1 TD",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "MIA",
+   "id": "401872974",
    "pf": 15,
    "pa": 10,
    "head": "Kyler Murray throws for 247 yards",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "@NO",
+   "id": "401872987",
    "pf": 23,
    "pa": 13,
    "head": "Kyler Murray throws for 229 yards, 1 TD",
@@ -93,6 +98,7 @@
   {
    "wk": 7,
    "opp": "IND",
+   "id": "401873014",
    "pf": 16,
    "pa": 10,
    "head": "Kyler Murray throws for 150 yards, 1 TD",
@@ -105,6 +111,7 @@
   {
    "wk": 8,
    "opp": "@DET",
+   "id": "401873030",
    "pf": 15,
    "pa": 19,
    "head": "Kyler Murray throws for 210 yards, 2 TDs",
@@ -117,6 +124,7 @@
   {
    "wk": 9,
    "opp": "BUF",
+   "id": "401873051",
    "pf": 6,
    "pa": 23,
    "head": "Carson Wentz throws for 81 yards",
@@ -129,6 +137,7 @@
   {
    "wk": 10,
    "opp": "@GB",
+   "id": "401873060",
    "pf": 30,
    "pa": 10,
    "head": "Kirk Cousins throws for 207 yards, 2 TDs",
@@ -141,6 +150,7 @@
   {
    "wk": 11,
    "opp": "@SF",
+   "id": "401873077",
    "pf": 10,
    "pa": 35,
    "head": "Kirk Cousins throws for 235 yards",
@@ -153,6 +163,7 @@
   {
    "wk": 12,
    "opp": "ATL",
+   "id": "401873084",
    "pf": 28,
    "pa": 14,
    "head": "Kirk Cousins throws for 186 yards, 1 TD",
@@ -165,6 +176,7 @@
   {
    "wk": 13,
    "opp": "CAR",
+   "id": "401873106",
    "pf": 30,
    "pa": 17,
    "head": "Kirk Cousins throws for 382 yards, 2 TDs",
@@ -177,6 +189,7 @@
   {
    "wk": 14,
    "opp": "@NE",
+   "id": "401873109",
    "pf": 10,
    "pa": 9,
    "head": "Kirk Cousins throws for 266 yards",
@@ -189,6 +202,7 @@
   {
    "wk": 15,
    "opp": "DET",
+   "id": "401873138",
    "label": "SUN 12/20",
    "kick": "2026-12-21T01:20Z",
    "upcoming": true,
@@ -202,6 +216,7 @@
   {
    "wk": 16,
    "opp": "WAS",
+   "id": "401873147",
    "label": "SAT 12/26",
    "kick": "2026-12-27T01:00Z",
    "future": true,
@@ -210,6 +225,7 @@
   {
    "wk": 17,
    "opp": "@NYJ",
+   "id": "401873163",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "future": true,
@@ -218,6 +234,7 @@
   {
    "wk": 18,
    "opp": "CHI",
+   "id": "401873173",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -318,7 +335,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Illness",
    "x": 80,
    "y": 48,
    "bk": "Ben Yurosek"
@@ -857,7 +874,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Groin",
    "x": 50,
    "y": 14,
    "bk": "Tai Felton"

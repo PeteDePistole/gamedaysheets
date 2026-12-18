@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T11:58:19+02:00",
+  "updated": "2026-12-18T14:42:41+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -29,6 +29,7 @@
   {
    "wk": 1,
    "opp": "@KC",
+   "id": "401872931",
    "pf": 10,
    "pa": 31,
    "head": "Bo Nix throws for 131 yards, 1 TD",
@@ -41,6 +42,7 @@
   {
    "wk": 2,
    "opp": "JAX",
+   "id": "401872940",
    "pf": 20,
    "pa": 13,
    "head": "Bo Nix throws for 288 yards, 1 TD",
@@ -53,6 +55,7 @@
   {
    "wk": 3,
    "opp": "LAR",
+   "id": "401872962",
    "pf": 30,
    "pa": 26,
    "head": "Bo Nix throws for 186 yards, 2 TDs",
@@ -65,6 +68,7 @@
   {
    "wk": 4,
    "opp": "@SF",
+   "id": "401872975",
    "pf": 14,
    "pa": 24,
    "head": "Bo Nix throws for 214 yards, 1 TD",
@@ -77,6 +81,7 @@
   {
    "wk": 5,
    "opp": "@LAC",
+   "id": "401872989",
    "pf": 23,
    "pa": 17,
    "head": "Bo Nix throws for 123 yards, 1 TD",
@@ -89,6 +94,7 @@
   {
    "wk": 6,
    "opp": "SEA",
+   "id": "401872995",
    "pf": 17,
    "pa": 14,
    "ot": true,
@@ -102,6 +108,7 @@
   {
    "wk": 7,
    "opp": "@ARI",
+   "id": "401873019",
    "pf": 30,
    "pa": 16,
    "head": "Bo Nix throws for 222 yards, 1 TD",
@@ -114,6 +121,7 @@
   {
    "wk": 8,
    "opp": "KC",
+   "id": "401873033",
    "pf": 28,
    "pa": 24,
    "head": "Bo Nix throws for 222 yards, 2 TDs",
@@ -126,6 +134,7 @@
   {
    "wk": 9,
    "opp": "@CAR",
+   "id": "401873041",
    "pf": 26,
    "pa": 21,
    "head": "Bo Nix throws for 237 yards, 2 TDs",
@@ -142,6 +151,7 @@
   {
    "wk": 11,
    "opp": "LV",
+   "id": "401873075",
    "pf": 38,
    "pa": 24,
    "head": "Bo Nix throws for 225 yards, 1 TD",
@@ -154,6 +164,7 @@
   {
    "wk": 12,
    "opp": "@PIT",
+   "id": "401873083",
    "pf": 5,
    "pa": 27,
    "head": "Bo Nix throws for 169 yards",
@@ -166,6 +177,7 @@
   {
    "wk": 13,
    "opp": "MIA",
+   "id": "401873103",
    "pf": 41,
    "pa": 10,
    "head": "Bo Nix throws for 258 yards, 3 TDs",
@@ -178,6 +190,7 @@
   {
    "wk": 14,
    "opp": "@NYJ",
+   "id": "401873112",
    "pf": 24,
    "pa": 22,
    "head": "Bo Nix throws for 314 yards, 1 TD",
@@ -190,6 +203,7 @@
   {
    "wk": 15,
    "opp": "@LV",
+   "id": "401873137",
    "label": "SUN 12/20",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
@@ -203,6 +217,7 @@
   {
    "wk": 16,
    "opp": "BUF",
+   "id": "401873142",
    "label": "FRI 12/25",
    "kick": "2026-12-25T21:30Z",
    "future": true,
@@ -211,6 +226,7 @@
   {
    "wk": 17,
    "opp": "@NE",
+   "id": "401873157",
    "label": "SUN 1/3",
    "future": true,
    "when": "Sun, Jan 3 · Time TBD"
@@ -218,6 +234,7 @@
   {
    "wk": 18,
    "opp": "LAC",
+   "id": "401873179",
    "label": "SUN 1/10",
    "future": true,
    "when": "Sun, Jan 10 · Time TBD"
@@ -588,7 +605,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 20,
    "y": 40,
    "bk": "Dondrea Tillman"
@@ -1032,7 +1049,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Hamstring",
     "desc": "DE · 1.0 sacks"
    },
    {
