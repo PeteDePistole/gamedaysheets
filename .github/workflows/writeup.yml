@@ -9,6 +9,11 @@ name: Viikkotekstit
 on:
   schedule:
     - cron: "0 8 * * 2,3,4"
+  # A push that changes .github/writeup-run runs it for the teams named in that file (e.g. "--force CHI DET").
+  push:
+    branches: [main]
+    paths:
+      - .github/writeup-run
   workflow_dispatch:
     inputs:
       teams:
@@ -42,7 +47,9 @@ jobs:
       - name: Hae tuorein ESPN-data
         run: node scripts/build-data.mjs
       - name: Kirjoita tekstit
-        run: node scripts/writeup.mjs ${{ github.event.inputs.force == 'true' && '--force' || '' }} ${{ github.event.inputs.teams }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then ARGS=$(tr -cd 'A-Za-z \n-' < .github/writeup-run); else ARGS="${{ github.event.inputs.force == 'true' && '--force' || '' }} ${{ github.event.inputs.teams }}"; fi
+          node scripts/writeup.mjs $ARGS
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
