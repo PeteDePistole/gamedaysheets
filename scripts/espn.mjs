@@ -283,7 +283,7 @@ export async function buildTeam(t, ctx) {
     const playoff = ev.seasonType && +ev.seasonType.type === 3;
     const wk = playoff ? 18 + ev.week.number - (ev.week.number >= 5 ? 1 : 0) : ev.week.number;
     const oAbbr = fixAbbr(op.team.abbreviation), home = me.homeAway === "home";
-    const g = { wk, opp: (home ? "" : "@") + oAbbr };
+    const g = { wk, opp: (home ? "" : "@") + oAbbr, id: String(ev.id) };
     if (playoff) {
       g.rd = ROUNDS[ev.week.number] || "PO";
       if (g.rd === "AFC" && t.conference === "NFC") g.rd = "NFC";
@@ -337,6 +337,19 @@ export async function buildTeam(t, ctx) {
     if (nextGame.timeOk) next.kick = nextGame.ev.date;
     g.preview = [];
     ctx.previews.push({ abbr, oAbbr, g, next, home: nextGame.home, venue: nextGame.ev.competitions[0].venue });
+  }
+
+  // Injury details from the next game's summary ("Questionable · Knee"); the roster only has the status.
+  if (nextGame) {
+    const sum = await getJson(`${SITE}/summary?event=${nextGame.ev.id}`).catch(() => null);
+    const mine = ((sum && sum.injuries) || []).find(x => x.team && String(x.team.id) === String(id));
+    const detail = {};
+    for (const i of (mine && mine.injuries) || []) {
+      const name = i.athlete && i.athlete.displayName, d = i.details || {};
+      const what = [d.side && !/not specified/i.test(d.side) ? d.side : "", d.type || ""].join(" ").trim();
+      if (name && what && !/not specified/i.test(what)) detail[name] = what;
+    }
+    for (const p of [...players, ...bench.off, ...bench.def]) if (p.inj && detail[p.name]) p.inj = `${p.inj} · ${detail[p.name]}`;
   }
 
   // KPIs from team statistics

@@ -98,3 +98,23 @@ käsin ylläpidetty Billsin data saa videonsa.
 Videot tunnistetaan otsikosta: `"Buffalo Bills vs Green Bay Packers Game Highlights | 2026 NFL Season Week 14"`
 ja `"Cleveland Browns vs New York Giants | 2026 Week 15 Game Preview"`. API-avaimella (`YOUTUBE_API_KEY`)
 haku lukee koko kauden; ilman avainta vain kanavan 15 uusinta videota.
+
+# data/writeups/<LYHENNE>.json
+
+Clauden viikoittain kirjoittamat tekstit automaattisille joukkueille (`scripts/writeup.mjs`, työnkulku
+`Viikkotekstit` tiistaiaamuisin, secret `ANTHROPIC_API_KEY`). `scripts/enrich.mjs` yhdistää ne
+joukkueen dataan jokaisella datan päivityksellä. Billsin käsin ylläpidettyä dataa ne eivät koske.
+
+| Kenttä | Kuvaus |
+|---|---|
+| `season`, `written`, `model` | Kausi, kirjoitusaika ja malli |
+| `forWeek` | Viikko, jota ennen tekstit kirjoitettiin. Muutoslista, knoppitiedot ja loukkaantumisten tarkennukset näkyvät vain, kun `next.week` on sama |
+| `games.<viikko>` | `{ head, recap: [kappaleet] }`: korvaa ESPN:n lyhyen raportin; vanhat viikot säilyvät |
+| `preview` | `{ wk, head, text: [kappaleet] }`: korvaa seuraavan ottelun ennakon, kun viikko täsmää |
+| `changes` | "What changed" -lista (`meta.changes`) |
+| `trivia` | `[[arvo, selite]]`: lisätään knoppitietojen alkuun (yhteensä enintään 9) |
+| `players.<nimi>` | `{ note, inj }`: `note` = "Did you know?" -teksti, `inj` = loukkaantumisen tarkennus (vain kun ESPN listaa pelaajan) |
+
+Ilman viikkotekstiä `meta.changes` lasketaan automaattisesti edellisestä tiedostosta (uudet tulokset ja
+loukkaantumislistan muutokset). Automaattisten joukkueiden otteluissa on lisäksi ESPN:n ottelutunnus `id`,
+ja loukkaantumistilan perässä on vamman laatu ("Questionable · Knee").

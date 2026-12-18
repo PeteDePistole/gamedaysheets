@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildAll } from "./espn.mjs";
 import { updateVideos } from "./videos.mjs";
+import { enrich } from "./enrich.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = path.join(ROOT, "data", "teams");
@@ -24,7 +25,12 @@ try {
   console.log();
 
   const write = (file, data) => fs.writeFileSync(file, JSON.stringify(data, null, 1) + "\n");
-  for (const [abbr, data] of Object.entries(teams)) write(path.join(DIR, `${abbr}.json`), data);
+  const readJson = f => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return null; } };
+  for (const [abbr, data] of Object.entries(teams)) {
+    const file = path.join(DIR, `${abbr}.json`);
+    enrich(data, readJson(file), readJson(path.join(ROOT, "data", "writeups", `${abbr}.json`)));
+    write(file, data);
+  }
   write(path.join(ROOT, "data", "index.json"), index);
   console.log(`Kirjoitettu ${Object.keys(teams).length} joukkuetta, käsin ylläpidetyt: ${skip.join(", ") || "–"}.`);
   // YouTube previews and highlights (data/videos.json). A failure here never stops the data update.

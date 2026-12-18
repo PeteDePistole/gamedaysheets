@@ -1,12 +1,15 @@
 {
   "name": "gamedaysheets",
   "private": true,
-  "description": "NFL-joukkueiden otteluiltasivut suomeksi",
+  "description": "NFL-joukkueiden otteluiltasivut englanniksi",
   "scripts": {
     "test": "python3 scripts/check_data.py && node tests/check-page.js",
     "check:data": "python3 scripts/check_data.py",
     "build:data": "node scripts/build-data.mjs",
     "serve": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0"
   },
   "devDependencies": {
     "playwright": "1.63.0"

@@ -14,6 +14,7 @@ on:
       - scripts/espn.mjs
       - scripts/build-data.mjs
       - scripts/videos.mjs
+      - scripts/enrich.mjs
       - .github/workflows/data.yml
 
 permissions:
