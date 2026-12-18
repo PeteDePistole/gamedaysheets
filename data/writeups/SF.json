@@ -1,34 +1,34 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:29:55.362Z",
+ "written": "2026-12-18T13:38:19.043Z",
  "model": "openai/gpt-oss-120b",
  "forWeek": 16,
  "games": {
   "15": {
    "head": "Purdy’s three TDs lift 49ers past Chargers, 13-1",
    "recap": [
-    "Brock Purdy threw for three touchdowns and 327 yards in a 31-21 win over the Los Angeles Chargers, giving San Francisco its third 13-1 start in franchise history.",
-    "Christian McCaffrey was the leading rusher with 39 yards on 15 carries and added seven catches for 113 yards, including a 50-yard TD on the opening drive. He also contributed as a receiver, finishing the game with 663 receiving yards on the season.",
-    "Mike Evans recorded five catches for 106 yards before exiting with a left Achilles injury. Deebo Samuel Sr. was listed as questionable with a right shoulder issue after the game. The defense forced a fumble that Nick Bosa recovered, helping to maintain the lead."
+    "Brock Purdy threw for three touchdowns and 327 yards in a 31-21 win at Los Angeles, giving San Francisco its third 13-1 start in franchise history and extending its winning streak to seven games.",
+    "Christian McCaffrey led the offense with seven catches for 113 yards and a 50‑yard TD, while also topping the ground game with 39 rushing yards. George Kittle added a six‑yard TD reception, and the defense forced a fumble that set up Purdy’s longest score.",
+    "The 49ers’ defense held the Chargers to 58 rushing yards and sacked Justin Herbert four times, contributing to the team’s season‑high 35 sacks and 24 takeaways. Two turnovers by Purdy – an interception and a strip‑sack fumble – ended his interception‑free run and the Niners’ perfect red‑zone scoring streak.",
+    "Mike Evans left after five catches for 106 yards due to an Achilles issue, and Deebo Samuel Sr. was listed as questionable with a shoulder concern. The win kept San Francisco at 13-1, 8‑0 at home and 5‑1 on the road."
    ]
   }
  },
  "preview": {
   "wk": 16,
-  "head": "49ers aim to stay perfect at Arrowhead vs. Chiefs",
+  "head": "49ers aim to silence Chiefs at Arrowhead",
   "text": [
-   "San Francisco (13-1) travels to Arrowhead Stadium to face the Kansas City Chiefs (9-4).",
-   "Key matchups include Brock Purdy versus Patrick Mahomes and the battle in the trenches between Trent Williams and the Chiefs’ defensive line. The 49ers will look to exploit Kansas City’s 16.6 points‑allowed average with their balanced attack.",
-   "Injury updates: Deebo Samuel Sr. and Mike Evans remain questionable (shoulder and Achilles, respectively). Jacob Cowing, Brandin Cooks and Kurtis Rourke are out. The Chiefs have several defensive players listed as questionable or on IR, but the 49ers’ defensive front remains healthy."
+   "San Francisco (13-1) travels to Arrowhead Stadium to face the Kansas City Chiefs (9-4). The 49ers will look to exploit Kansas City’s 16.6 points‑allowed average with their balanced attack and stout defense that has recorded 35 sacks and 24 takeaways this season.",
+   "Key matchups include Brock Purdy versus Patrick Mahomes and the trench battle between veteran left tackle Trent Williams and the Chiefs’ defensive line. The 49ers will also test Kansas City’s secondary with George Kittle and the receiving trio of Mike Evans and Deebo Samuel Sr., both listed as questionable.",
+   "Injury updates: Deebo Samuel Sr. (shoulder) and Mike Evans (Achilles) remain questionable. Jacob Cowing and Brandin Cooks are out, as is backup quarterback Kurtis Rourke. The Chiefs have several defensive players on IR or questionable, but the 49ers’ front seven stays healthy."
   ]
  },
  "changes": [
-  "Record improved to 13-1",
-  "Seven straight wins",
-  "8-0 at home, 5-1 on the road",
-  "Mike Evans listed as questionable (Achilles)",
-  "Deebo Samuel Sr. listed as questionable (shoulder)",
-  "Kurtis Rourke out (coach's decision)"
+  "Record improved to 13-1, extending winning streak to seven games",
+  "Home record now 8-0; road record 5-1",
+  "Defense increased season total to 35 sacks and 24 takeaways",
+  "Mike Evans and Deebo Samuel Sr. moved to questionable status after week 15",
+  "Kurtis Rourke listed as out for the Chiefs game"
  ],
  "trivia": [
   [
@@ -40,10 +40,6 @@
    "consecutive wins"
   ],
   [
-   "8-0",
-   "home record"
-  ],
-  [
    "35",
    "sacks recorded by the defense"
   ],
@@ -52,39 +48,46 @@
    "total takeaways (14 INT, 10 FR)"
   ],
   [
-   "148",
-   "point differential"
+   "8-0",
+   "home record"
+  ],
+  [
+   "+148",
+   "point differential (427 scored, 279 allowed)"
   ]
  ],
  "players": {
   "Brock Purdy": {
-   "note": "career‑high 32 passing TDs on the season after throwing three in the Chargers win"
+   "note": "Career‑high 32 TD passes on the season after throwing three in the Chargers win"
   },
   "Christian McCaffrey": {
-   "note": "826 rushing yards and 11 rushing TDs; 663 receiving yards this season"
+   "note": "Had seven receptions for 113 yards and a 50‑yard TD against the Chargers"
   },
   "George Kittle": {
-   "note": "team leader with 762 receiving yards and 59 receptions"
+   "note": "Led the team with 762 receiving yards, 59 catches this season"
   },
   "Mike Evans": {
-   "note": "746 receiving yards, 45 receptions; left game with Achilles issue",
+   "note": "Recorded 746 receiving yards and 45 catches; left week 15 with an Achilles issue",
    "inj": "Achilles"
   },
   "Deebo Samuel Sr.": {
-   "note": "475 receiving yards, 38 receptions; listed questionable with shoulder injury",
+   "note": "Compiled 475 receiving yards and 38 catches; listed as questionable with a shoulder injury",
    "inj": "Shoulder"
   },
-  "Keenan Allen": {
-   "note": "253 receiving yards, 22 receptions"
-  },
-  "Nick Bosa": {
-   "note": "19 tackles, 5.0 sacks"
+  "Trent Williams": {
+   "note": "Veteran left tackle anchoring the offensive line"
   },
   "Fred Warner": {
-   "note": "121 tackles, 0.5 sacks"
+   "note": "Led the defense with 121 tackles this season"
   },
-  "Eddy Pineiro": {
-   "note": "68.2% field goal conversion (15 of 22)"
+  "Nick Bosa": {
+   "note": "Recorded 5.0 sacks and a forced fumble in the Chargers game"
+  },
+  "Keenan Allen": {
+   "note": "Added 253 receiving yards and 22 catches to the offense"
+  },
+  "Jordan Watkins": {
+   "note": "Contributed 322 receiving yards and 23 rushing yards on special teams"
   }
  }
 }
