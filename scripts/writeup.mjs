@@ -217,7 +217,7 @@ async function writeTeam(abbr, force) {
 
 if (!ENGINE) { report("warning", "Ei GROQ_API_KEY- eikä ANTHROPIC_API_KEY-avainta: viikkotekstejä ei kirjoiteta."); process.exit(0); }
 const args = process.argv.slice(2), force = args.includes("--force");
-const only = args.filter(a => a !== "--force").map(s => s.toUpperCase());
+const only = args.filter(a => /^[A-Za-z]{2,3}$/.test(a)).map(s => s.toUpperCase());
 const all = fs.readdirSync(TEAMS).filter(f => f.endsWith(".json")).map(f => f.replace(/\.json$/, ""));
 const queue = (only.length ? all.filter(a => only.includes(a)) : all).slice();
 const errors = []; let tin = 0, tout = 0, done = 0, skipped = 0, stopped = "";
