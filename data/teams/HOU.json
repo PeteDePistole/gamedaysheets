@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -554,17 +554,18 @@
   },
   {
    "u": "def",
-   "n": 0,
+   "n": 58,
    "name": "Christian Barmore",
    "short": "Barmore",
    "pos": "DT",
    "role": "Defensive tackle",
    "age": 27,
    "ht": "6'5",
-   "wt": 315,
+   "wt": 310,
    "exp": 6,
    "col": "Alabama",
    "st": [],
+   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Sheldon Rankins"
@@ -648,6 +649,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 58,
    "bk": "Kenneth Murray Jr."
@@ -722,7 +724,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "M.J. Stewart"

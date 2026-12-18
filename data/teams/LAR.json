@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -433,7 +433,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "CJ Daniels"
@@ -910,7 +909,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
     "desc": "RB · 711 rush yds"
    },
    {

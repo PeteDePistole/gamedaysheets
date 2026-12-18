@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -521,7 +521,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 26,
    "y": 40,
    "bk": "Derek Barnett"
@@ -601,7 +600,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 74,
    "y": 40,
    "bk": "Sam Williams"
@@ -1103,6 +1101,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable",
     "desc": "DT · 10 tackles"
    },
    {

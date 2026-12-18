@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -484,7 +484,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out",
    "x": 19,
    "y": 54,
    "bk": "Luke Grimm"
@@ -728,7 +728,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 74,
    "bk": "Tony Jefferson"
@@ -992,6 +991,7 @@
     "exp": 0,
     "col": "Oregon",
     "st": [],
+    "inj": "Out",
     "desc": "RG"
    },
    {
@@ -1007,7 +1007,6 @@
     "exp": 0,
     "col": "Memphis",
     "st": [],
-    "inj": "Questionable",
     "desc": "RT"
    },
    {

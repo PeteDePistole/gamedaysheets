@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -1160,7 +1160,8 @@
     "role": "Inside linebacker",
     "age": 28,
     "ht": "6'0",
-    "wt": 237,
+    "wt": 242,
+    "exp": 7,
     "col": "Texas A&M",
     "st": [
      [

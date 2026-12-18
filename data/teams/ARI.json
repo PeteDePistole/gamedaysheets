@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -227,7 +227,7 @@
  "players": [
   {
    "u": "off",
-   "n": 0,
+   "n": 15,
    "name": "Kedon Slovis",
    "short": "Slovis",
    "pos": "QB",
@@ -746,6 +746,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Kitan Crawford"

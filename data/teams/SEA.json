@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -354,7 +354,6 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
-   "inj": "Questionable",
    "x": 40,
    "y": 48,
    "bk": "Beau Stephens"
@@ -570,6 +569,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "Rylie Mills"
@@ -596,7 +596,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr."
@@ -1049,7 +1049,6 @@
     "exp": 4,
     "col": "IU Pennsylvania",
     "st": [],
-    "inj": "Questionable",
     "desc": "WR"
    }
   ],
@@ -1232,7 +1231,7 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out",
     "desc": "CB · 21 tackles"
    }
   ],

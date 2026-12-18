@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:50:57+02:00",
+  "updated": "2026-12-18T03:15:22+02:00",
   "status": "Before Week 15",
   "changes": [],
   "auto": true
@@ -871,6 +871,7 @@
      "Receptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Amon-Ra St. Brown"
@@ -957,14 +958,14 @@
    },
    {
     "u": "off",
-    "n": 0,
+    "n": 68,
     "name": "Kelvin Beachum",
     "short": "Beachum",
     "pos": "LT",
     "role": "Left tackle",
     "age": 37,
     "ht": "6'3",
-    "wt": 308,
+    "wt": 303,
     "exp": 14,
     "col": "SMU",
     "st": [],
