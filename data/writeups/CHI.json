@@ -1,22 +1,21 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:02:21.851Z",
+ "written": "2026-12-18T13:05:01.963Z",
  "model": "openai/gpt-oss-120b",
  "forWeek": 15,
  "games": {
   "14": {
-   "head": "Williams' 58‑yard TD lift Bears past Dolphins 29‑23",
+   "head": "Williams' highlight-reel TD pass lifts Bears past Dolphins 29-23",
    "recap": [
-    "Caleb Williams threw two touchdown passes, including a 58‑yard heave to Luther Burden III that turned into a score after a deflection, helping Chicago beat Miami 29‑23 and push its winning streak to eight games.",
-    "Kalif Raymond added a scoring catch early, and rookie running back Kyle Monangai punched in a short touchdown before missing the extra point. The Bears outgained the Dolphins but had to defend a late surge as Miami closed to six points.",
-    "Defensive highlights included James Lynch’s interception and a collective 20 takeaways this season. The Bears held the Dolphins to 23 points despite Miami’s 315 passing yards from Kyle McCord.",
-    "Chicago’s special teams were solid, with Cairo Santos converting three field goals (41, 43 and 40 yards) and finishing 82.1% on the season. The win improves the Bears to 11‑2 and keeps them atop the NFC North."
+    "Caleb Williams threw two touchdown passes, including a deflected 58‑yard strike to Luther Burden III that turned a sack into a score, as Chicago held off Miami 29‑23 to extend its winning streak to eight games.",
+    "Kalif Raymond added a scoring catch and rookie running back Kyle Monangai punched in a short TD, while the defense forced 20 takeaways all season, helping the Bears improve to 11‑2.",
+    "The Dolphins’ leading quarterback Kyle McCord threw for 315 yards, but the Bears’ defense limited Miami’s offense enough to preserve the win despite a late field goal by Daniel Carlson."
    ]
   }
  },
  "preview": {
   "wk": 15,
-  "head": "Bears aim to stay perfect in the NFC at Buffalo",
+  "head": "Bears aim to clinch NFC North at Buffalo",
   "text": [
    "Chicago (11‑2) travels to Highmark Stadium to face the Buffalo Bills (11‑2) in a clash of unbeaten teams. A win would give the Bears a chance to clinch the NFC North and keep pace with Buffalo for the top seed in the conference.",
    "Key matchups: Williams versus Bills quarterback Josh Allen, and the Bears secondary (Jaylon Johnson, Malik Muhammad II) testing Buffalo’s potent passing attack. On the line, Theo Benedet and D'Andre Swift will look to sustain the Bears’ 389.8 passing yards per game and 136.5 rushing yards per game averages.",
@@ -24,17 +23,20 @@
   ]
  },
  "changes": [
-  "Winning streak extended to 8 games",
-  "Record improved to 11‑2, leading NFC North",
-  "Caleb Williams posted 2,528 passing yards and 17 TDs this season",
-  "Defense recorded 37 sacks and 20 takeaways",
-  "Field goal accuracy at 82.1% (23 of 28)",
-  "Colston Loveland remains out (TE) with no recent stats"
+  "Extended win streak to 8 games",
+  "Improved to 11‑2 overall, 6‑1 at home",
+  "Caleb Williams posted a 58‑yard TD pass vs. Miami",
+  "Lost linebacker Devin Bush to a knee injury in Week 14",
+  "Safety Cam Lewis listed out with an ankle injury"
  ],
  "trivia": [
   [
    "8",
-   "consecutive wins entering week 15"
+   "consecutive wins entering Week 15"
+  ],
+  [
+   "11‑2",
+   "current record, tied for best in the league"
   ],
   [
    "389.8",
@@ -45,36 +47,35 @@
    "average rushing yards per game"
   ],
   [
+   "20",
+   "total takeaways this season"
+  ],
+  [
    "37",
    "sacks recorded by the defense"
-  ],
-  [
-   "20",
-   "total takeaways (12 INT, 8 fumble recoveries)"
-  ],
-  [
-   "23",
-   "field goals made this season"
   ]
  ],
  "players": {
   "Caleb Williams": {
-   "note": "Threw for 2,528 yards and 17 TDs; delivered a 58‑yard TD pass to Burden in week 14"
-  },
-  "D'Andre Swift": {
-   "note": "Leads the team with 727 rushing yards and 11 rushing TDs"
+   "note": "Threw for 222 yards and two TDs, including a 58‑yard deflected TD to Burden."
   },
   "Luther Burden III": {
-   "note": "Caught a 58‑yard TD pass in the win over Miami, finishing with 794 receiving yards"
+   "note": "Caught the 58‑yard TD pass after a deflection, finishing with 794 receiving yards this season."
   },
-  "Rome Odunze": {
-   "note": "Team leader in receiving yards with 852 and 51 receptions"
+  "Kalif Raymond": {
+   "note": "Scored a receiving TD and contributed as a KR/PR with 387 receiving yards and 37 rushing yards."
+  },
+  "D'Andre Swift": {
+   "note": "Rushed for 727 yards and 11 TDs, leading the team in rushing yards."
   },
   "Jaylon Johnson": {
-   "note": "Recorded 45 tackles and 1 sack from cornerback position"
+   "note": "Recorded 45 tackles and 1 sack, anchoring the Bears’ secondary."
   },
-  "James Lynch": {
-   "note": "Posted 28 tackles and an interception this season"
+  "Malik Muhammad II": {
+   "note": "Added 36 tackles and 1 sack from cornerback position."
+  },
+  "Theo Benedet": {
+   "note": "Started at left tackle, protecting Williams’ blind side."
   },
   "Cam Lewis": {
    "inj": "ankle"
