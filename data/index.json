@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:58:28+02:00",
+ "updated": "2026-12-18T09:20:14+02:00",
  "season": 2026,
  "teams": [
   {
@@ -196,7 +196,7 @@
    "short": "Chargers",
    "location": "Los Angeles",
    "division": "AFC West",
-   "record": "2–11",
+   "record": "2–12",
    "standing": "4th in AFC West",
    "color": "#0080c6",
    "color2": "#ffc20e"
@@ -306,7 +306,7 @@
    "short": "49ers",
    "location": "San Francisco",
    "division": "NFC West",
-   "record": "12–1",
+   "record": "13–1",
    "standing": "1st in NFC West",
    "color": "#aa0000",
    "color2": "#b3995d"
@@ -366,10 +366,10 @@
     "home": "LAC",
     "away": "SF",
     "tv": "Prime Video",
-    "state": "in",
-    "hs": 7,
-    "as": 28,
-    "detail": "7:16 - 4th"
+    "state": "post",
+    "hs": 21,
+    "as": 31,
+    "detail": "Final"
    },
    {
     "date": "2026-12-19T22:00Z",

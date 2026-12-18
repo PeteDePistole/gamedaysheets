@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-18T05:58:28+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-18T09:20:14+02:00",
+  "status": "Before Week 16",
   "changes": [],
   "auto": true
  },
@@ -11,19 +11,19 @@
   "division": "NFC West",
   "coach": "Kyle Shanahan",
   "season": 2026,
-  "record": "12–1",
+  "record": "13–1",
   "ppg": "30.5",
-  "papg": "19.8",
+  "papg": "19.9",
   "color": "#aa0000",
   "color2": "#b3995d"
  },
  "next": {
-  "week": 15,
-  "opp": "LAC",
-  "title": "Los Angeles Chargers (2–11)",
-  "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
-  "short": "LIVE",
-  "kick": "2026-12-18T01:15Z"
+  "week": 16,
+  "opp": "KC",
+  "title": "Kansas City Chiefs (9–4)",
+  "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T21:25Z"
  },
  "games": [
   {
@@ -189,14 +189,13 @@
   {
    "wk": 15,
    "opp": "@LAC",
-   "label": "LIVE",
-   "kick": "2026-12-18T01:15Z",
-   "upcoming": true,
-   "head": "at Los Angeles Chargers (2–11)",
-   "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
-   "preview": [
-    "The San Francisco 49ers (12–1) visit the Los Angeles Chargers (2–11) at SoFi Stadium.",
-    "San Francisco 49ers: 1st in NFC West. Los Angeles Chargers: 4th in AFC West."
+   "pf": 31,
+   "pa": 21,
+   "head": "Brock Purdy throws for 327 yards, 3 TDs",
+   "recap": [
+    "The San Francisco 49ers beat the Los Angeles Chargers 31–21 at SoFi Stadium.",
+    "49ers: Brock Purdy 24/33, 327 yds, 3 TD, 1 INT; Christian McCaffrey 15 car, 39 yds; Christian McCaffrey 7 rec, 113 yds, 1 TD.",
+    "Record after the game: 13–1."
    ]
   },
   {
@@ -204,8 +203,13 @@
    "opp": "@KC",
    "label": "SUN 12/27",
    "kick": "2026-12-27T21:25Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 4:25 PM ET · CBS"
+   "upcoming": true,
+   "head": "at Kansas City Chiefs (9–4)",
+   "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
+   "preview": [
+    "The San Francisco 49ers (13–1) visit the Kansas City Chiefs (9–4) at Arrowhead Stadium.",
+    "San Francisco 49ers: 1st in NFC West. Kansas City Chiefs: 2nd in AFC West."
+   ]
   },
   {
    "wk": 17,
@@ -238,19 +242,19 @@
    "col": "Iowa State",
    "st": [
     [
-     "3,149",
+     "3,476",
      "Passing yards"
     ],
     [
-     "29",
+     "32",
      "Passing TDs"
     ],
     [
-     "5",
+     "6",
      "Interceptions"
     ],
     [
-     "260",
+     "275",
      "Rushing yards"
     ]
    ],
@@ -272,7 +276,7 @@
    "col": "Stanford",
    "st": [
     [
-     "787",
+     "826",
      "Rushing yards"
     ],
     [
@@ -280,11 +284,11 @@
      "Rushing TDs"
     ],
     [
-     "55",
+     "62",
      "Receptions"
     ],
     [
-     "550",
+     "663",
      "Receiving yards"
     ]
    ],
@@ -306,15 +310,15 @@
    "col": "Iowa",
    "st": [
     [
-     "724",
+     "762",
      "Receiving yards"
     ],
     [
-     "55",
+     "59",
      "Receptions"
     ],
     [
-     "10",
+     "11",
      "Receiving TDs"
     ]
    ],
@@ -421,11 +425,11 @@
    "col": "Texas A&M",
    "st": [
     [
-     "640",
+     "746",
      "Receiving yards"
     ],
     [
-     "40",
+     "45",
      "Receptions"
     ],
     [
@@ -452,11 +456,11 @@
    "col": "South Carolina",
    "st": [
     [
-     "424",
+     "475",
      "Receiving yards"
     ],
     [
-     "34",
+     "38",
      "Receptions"
     ],
     [
@@ -464,6 +468,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Jordan Watkins"
@@ -482,11 +487,11 @@
    "col": "California",
    "st": [
     [
-     "240",
+     "253",
      "Receiving yards"
     ],
     [
-     "20",
+     "22",
      "Receptions"
     ],
     [
@@ -512,7 +517,7 @@
    "col": "Georgia Tech",
    "st": [
     [
-     "20",
+     "21",
      "Tackles"
     ],
     [
@@ -538,11 +543,11 @@
    "col": "UCLA",
    "st": [
     [
-     "32",
+     "34",
      "Tackles"
     ],
     [
-     "6.0",
+     "7.5",
      "Sacks"
     ]
    ],
@@ -564,11 +569,11 @@
    "col": "Oregon",
    "st": [
     [
-     "22",
+     "24",
      "Tackles"
     ],
     [
-     "2.0",
+     "3.5",
      "Sacks"
     ]
    ],
@@ -590,11 +595,11 @@
    "col": "Ohio State",
    "st": [
     [
-     "16",
+     "19",
      "Tackles"
     ],
     [
-     "4.0",
+     "5.0",
      "Sacks"
     ]
    ],
@@ -616,7 +621,7 @@
    "col": "Arkansas",
    "st": [
     [
-     "84",
+     "90",
      "Tackles"
     ],
     [
@@ -646,7 +651,7 @@
    "col": "BYU",
    "st": [
     [
-     "118",
+     "121",
      "Tackles"
     ],
     [
@@ -672,7 +677,7 @@
    "col": "Louisiana",
    "st": [
     [
-     "52",
+     "57",
      "Tackles"
     ],
     [
@@ -702,7 +707,7 @@
    "col": "Florida State",
    "st": [
     [
-     "60",
+     "66",
      "Tackles"
     ],
     [
@@ -728,7 +733,7 @@
    "col": "Kansas State",
    "st": [
     [
-     "46",
+     "54",
      "Tackles"
     ],
     [
@@ -754,7 +759,7 @@
    "col": "Penn State",
    "st": [
     [
-     "76",
+     "81",
      "Tackles"
     ],
     [
@@ -858,7 +863,7 @@
      "Receiving yards"
     ],
     [
-     "9",
+     "23",
      "Rushing yards"
     ],
     [
@@ -899,7 +904,7 @@
       "Interceptions"
      ],
      [
-      "12",
+      "10",
       "Rushing yards"
      ]
     ],
@@ -919,11 +924,11 @@
     "col": "Indiana",
     "st": [
      [
-      "449",
+      "480",
       "Rushing yards"
      ],
      [
-      "3",
+      "4",
       "Rushing TDs"
      ],
      [
@@ -935,7 +940,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 449 rush yds"
+    "desc": "RB · 480 rush yds"
    },
    {
     "u": "off",
@@ -1083,7 +1088,7 @@
     "col": "Texas Tech",
     "st": [
      [
-      "14",
+      "15",
       "Tackles"
      ],
      [
@@ -1091,7 +1096,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 14 tackles"
+    "desc": "DE · 15 tackles"
    },
    {
     "u": "def",
@@ -1107,7 +1112,7 @@
     "col": "Washington",
     "st": [
      [
-      "14",
+      "16",
       "Tackles"
      ],
      [
@@ -1115,7 +1120,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 14 tackles"
+    "desc": "DT · 16 tackles"
    },
    {
     "u": "def",
@@ -1131,11 +1136,11 @@
     "col": "Illinois",
     "st": [
      [
-      "19",
+      "20",
       "Tackles"
      ]
     ],
-    "desc": "DT · 19 tackles"
+    "desc": "DT · 20 tackles"
    },
    {
     "u": "def",
@@ -1151,7 +1156,7 @@
     "col": "Georgia",
     "st": [
      [
-      "16",
+      "18",
       "Tackles"
      ],
      [
@@ -1159,7 +1164,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 16 tackles"
+    "desc": "DE · 18 tackles"
    },
    {
     "u": "def",
@@ -1175,11 +1180,11 @@
     "col": "TCU",
     "st": [
      [
-      "14",
+      "15",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 14 tackles"
+    "desc": "OLB · 15 tackles"
    },
    {
     "u": "def",
@@ -1239,19 +1244,19 @@
   "receiving": [
    [
     "George Kittle",
-    724
+    762
    ],
    [
     "Mike Evans",
-    640
+    746
    ],
    [
     "Christian McCaffrey",
-    550
+    663
    ],
    [
     "Deebo Samuel Sr.",
-    424
+    475
    ],
    [
     "Jordan Watkins",
@@ -1261,64 +1266,64 @@
   "rushing": [
    [
     "Christian McCaffrey",
-    787
+    826
    ],
    [
     "Kaelon Black",
-    449
+    480
    ],
    [
     "Brock Purdy",
-    260
+    275
    ],
    [
     "Deebo Samuel Sr.",
-    207
+    211
    ],
    [
     "Jordan James",
-    39
+    59
    ]
   ]
  },
  "kpis": [
   [
-   "396.8",
+   "400.4",
    "passing yards per game"
   ],
   [
-   "136.8",
+   "135.7",
    "rushing yards per game"
   ],
   [
-   "31",
+   "35",
    "sacks by the defense"
   ],
   [
-   "22",
-   "takeaways (14 INT, 8 fumble recoveries)"
+   "24",
+   "takeaways (14 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "+138",
-   "point differential (396 scored, 258 allowed)"
+   "+148",
+   "point differential (427 scored, 279 allowed)"
   ],
   [
    "8–0",
    "at home"
   ],
   [
-   "4–1",
+   "5–1",
    "on the road"
   ],
   [
-   "6",
+   "7",
    "straight wins"
   ],
   [
-   "73.7%",
-   "field goals made (14 of 19)"
+   "68.2%",
+   "field goals made (15 of 22)"
   ]
  ],
  "sources": "ESPN public API (updated automatically)."

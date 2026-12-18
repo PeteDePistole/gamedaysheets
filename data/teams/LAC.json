@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-18T05:58:28+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-18T09:20:14+02:00",
+  "status": "Before Week 16",
   "changes": [],
   "auto": true
  },
@@ -11,19 +11,19 @@
   "division": "AFC West",
   "coach": "Jim Harbaugh",
   "season": 2026,
-  "record": "2–11",
-  "ppg": "17.8",
-  "papg": "26.1",
+  "record": "2–12",
+  "ppg": "18.0",
+  "papg": "26.4",
   "color": "#0080c6",
   "color2": "#ffc20e"
  },
  "next": {
-  "week": 15,
-  "opp": "SF",
-  "title": "San Francisco 49ers (12–1)",
-  "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
-  "short": "LIVE",
-  "kick": "2026-12-18T01:15Z"
+  "week": 16,
+  "opp": "MIA",
+  "title": "Miami Dolphins (1–12)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -189,14 +189,13 @@
   {
    "wk": 15,
    "opp": "SF",
-   "label": "LIVE",
-   "kick": "2026-12-18T01:15Z",
-   "upcoming": true,
-   "head": "vs. San Francisco 49ers (12–1)",
-   "when": "Thu, Dec 17 · 8:15 PM ET · Prime Video",
-   "preview": [
-    "The Los Angeles Chargers (2–11) host the San Francisco 49ers (12–1) at SoFi Stadium.",
-    "Los Angeles Chargers: 4th in AFC West. San Francisco 49ers: 1st in NFC West."
+   "pf": 21,
+   "pa": 31,
+   "head": "Justin Herbert throws for 291 yards, 2 TDs",
+   "recap": [
+    "The Los Angeles Chargers fell to the San Francisco 49ers 31–21 at SoFi Stadium.",
+    "Chargers: Justin Herbert 29/45, 291 yds, 2 TD; Omarion Hampton 12 car, 44 yds; Quentin Johnston 6 rec, 62 yds.",
+    "Record after the game: 2–12."
    ]
   },
   {
@@ -204,8 +203,13 @@
    "opp": "@MIA",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Miami Dolphins (1–12)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Los Angeles Chargers (2–12) visit the Miami Dolphins (1–12) at Hard Rock Stadium.",
+    "Los Angeles Chargers: 4th in AFC West. Miami Dolphins: 4th in AFC East."
+   ]
   },
   {
    "wk": 17,
@@ -237,11 +241,11 @@
    "col": "Oregon",
    "st": [
     [
-     "2,312",
+     "2,603",
      "Passing yards"
     ],
     [
-     "11",
+     "13",
      "Passing TDs"
     ],
     [
@@ -249,7 +253,7 @@
      "Interceptions"
     ],
     [
-     "344",
+     "352",
      "Rushing yards"
     ]
    ],
@@ -271,7 +275,7 @@
    "col": "North Carolina",
    "st": [
     [
-     "764",
+     "808",
      "Rushing yards"
     ],
     [
@@ -279,11 +283,11 @@
      "Rushing TDs"
     ],
     [
-     "16",
+     "20",
      "Receptions"
     ],
     [
-     "93",
+     "115",
      "Receiving yards"
     ]
    ],
@@ -305,11 +309,11 @@
    "col": "Miami",
    "st": [
     [
-     "150",
+     "198",
      "Receiving yards"
     ],
     [
-     "15",
+     "19",
      "Receptions"
     ]
    ],
@@ -416,11 +420,11 @@
    "col": "Georgia",
    "st": [
     [
-     "533",
+     "566",
      "Receiving yards"
     ],
     [
-     "36",
+     "39",
      "Receptions"
     ],
     [
@@ -446,11 +450,11 @@
    "col": "TCU",
    "st": [
     [
-     "452",
+     "514",
      "Receiving yards"
     ],
     [
-     "23",
+     "29",
      "Receptions"
     ],
     [
@@ -503,7 +507,7 @@
    "col": "Florida International",
    "st": [
     [
-     "29",
+     "35",
      "Tackles"
     ],
     [
@@ -529,7 +533,7 @@
    "col": "Oregon",
    "st": [
     [
-     "31",
+     "32",
      "Tackles"
     ],
     [
@@ -581,7 +585,7 @@
    "col": "USC",
    "st": [
     [
-     "44",
+     "48",
      "Tackles"
     ],
     [
@@ -642,7 +646,7 @@
    "col": "Illinois",
    "st": [
     [
-     "78",
+     "86",
      "Tackles"
     ],
     [
@@ -672,11 +676,11 @@
    "col": "Buffalo",
    "st": [
     [
-     "38",
+     "41",
      "Tackles"
     ],
     [
-     "5.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -698,11 +702,11 @@
    "col": "Notre Dame",
    "st": [
     [
-     "54",
+     "58",
      "Tackles"
     ],
     [
-     "3",
+     "4",
      "Interceptions"
     ]
    ],
@@ -724,7 +728,7 @@
    "col": "Florida State",
    "st": [
     [
-     "21",
+     "25",
      "Tackles"
     ]
    ],
@@ -746,7 +750,7 @@
    "col": "Washington",
    "st": [
     [
-     "61",
+     "71",
      "Tackles"
     ],
     [
@@ -772,7 +776,7 @@
    "col": "LSU",
    "st": [
     [
-     "19",
+     "22",
      "Tackles"
     ]
    ],
@@ -846,7 +850,7 @@
    "col": "TCU",
    "st": [
     [
-     "35",
+     "79",
      "Receiving yards"
     ],
     [
@@ -854,7 +858,7 @@
      "Rushing yards"
     ],
     [
-     "3",
+     "7",
      "Receptions"
     ]
    ],
@@ -911,19 +915,19 @@
     "col": "East Carolina",
     "st": [
      [
-      "185",
+      "191",
       "Rushing yards"
      ],
      [
-      "20",
+      "21",
       "Receptions"
      ],
      [
-      "114",
+      "117",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 185 rush yds"
+    "desc": "RB · 191 rush yds"
    },
    {
     "u": "off",
@@ -939,15 +943,19 @@
     "col": "Iowa State",
     "st": [
      [
-      "167",
+      "219",
       "Receiving yards"
      ],
      [
-      "18",
+      "23",
       "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 167 rec yds"
+    "desc": "TE · 219 rec yds"
    },
    {
     "u": "off",
@@ -1024,15 +1032,15 @@
     "col": "Auburn",
     "st": [
      [
-      "106",
+      "126",
       "Receiving yards"
      ],
      [
-      "7",
+      "8",
       "Receptions"
      ]
     ],
-    "desc": "WR · 106 rec yds"
+    "desc": "WR · 126 rec yds"
    }
   ],
   "def": [
@@ -1050,15 +1058,15 @@
     "col": "Alabama",
     "st": [
      [
-      "23",
+      "25",
       "Tackles"
      ],
      [
-      "2.5",
+      "3.5",
       "Sacks"
      ]
     ],
-    "desc": "NT · 23 tackles"
+    "desc": "NT · 25 tackles"
    },
    {
     "u": "def",
@@ -1122,11 +1130,11 @@
     "col": "Syracuse",
     "st": [
      [
-      "36",
+      "48",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 36 tackles"
+    "desc": "ILB · 48 tackles"
    },
    {
     "u": "def",
@@ -1142,7 +1150,7 @@
     "col": "Miami",
     "st": [
      [
-      "31",
+      "33",
       "Tackles"
      ],
      [
@@ -1150,7 +1158,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 31 tackles"
+    "desc": "OLB · 33 tackles"
    },
    {
     "u": "def",
@@ -1186,7 +1194,7 @@
     "col": "Oklahoma",
     "st": [
      [
-      "65",
+      "71",
       "Tackles"
      ],
      [
@@ -1194,7 +1202,7 @@
       "Sacks"
      ]
     ],
-    "desc": "SS · 65 tackles"
+    "desc": "SS · 71 tackles"
    },
    {
     "u": "def",
@@ -1210,7 +1218,7 @@
     "col": "Arizona",
     "st": [
      [
-      "31",
+      "32",
       "Tackles"
      ],
      [
@@ -1218,7 +1226,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "FS · 31 tackles"
+    "desc": "FS · 32 tackles"
    }
   ],
   "st": []
@@ -1227,33 +1235,33 @@
   "receiving": [
    [
     "Ladd McConkey",
-    533
+    566
    ],
    [
     "Quentin Johnston",
-    452
+    514
    ],
    [
     "Tre' Harris",
     442
    ],
    [
-    "Oronde Gadsden",
-    202
+    "Charlie Kolar",
+    219
    ],
    [
-    "Charlie Kolar",
-    167
+    "Oronde Gadsden",
+    209
    ]
   ],
   "rushing": [
    [
     "Omarion Hampton",
-    764
+    808
    ],
    [
     "Justin Herbert",
-    344
+    352
    ],
    [
     "Kimani Vidal",
@@ -1261,7 +1269,7 @@
    ],
    [
     "Keaton Mitchell",
-    185
+    191
    ],
    [
     "DJ Uiagalelei",
@@ -1271,29 +1279,29 @@
  },
  "kpis": [
   [
-   "312.8",
+   "315.4",
    "passing yards per game"
   ],
   [
-   "119.2",
+   "114.9",
    "rushing yards per game"
   ],
   [
-   "25",
+   "27",
    "sacks by the defense"
   ],
   [
-   "17",
-   "takeaways (10 INT, 7 fumble recoveries)"
+   "19",
+   "takeaways (11 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "-108",
-   "point differential (231 scored, 339 allowed)"
+   "-118",
+   "point differential (252 scored, 370 allowed)"
   ],
   [
-   "0–6",
+   "0–7",
    "at home"
   ],
   [
@@ -1301,8 +1309,8 @@
    "on the road"
   ],
   [
-   "92.3%",
-   "field goals made (24 of 26)"
+   "88.9%",
+   "field goals made (24 of 27)"
   ]
  ],
  "sources": "ESPN public API (updated automatically)."
