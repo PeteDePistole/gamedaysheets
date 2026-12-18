@@ -1,0 +1,96 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:03:09.643Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Lions edge Titans 31-24, tie Vikings for second in NFC North",
+   "recap": [
+    "Jameson Williams turned a early drop into a breakout performance, catching six passes for a season‑high 132 yards and a touchdown while also scoring on an end‑around run as Detroit held off Tennessee 31-24.",
+    "Jared Goff was efficient, completing 24 of 33 attempts for 286 yards, throwing two TD passes and adding a rushing TD on a quarterback sneak, while Amon‑Ra St. Brown contributed 10 receptions for 92 yards and his ninth receiving score.",
+    "The Lions played without star RB Jahmyr Gibbs, who rested an ankle injury, and lost rookie OT Blake Miller to a knee injury early. Safety Chuck Clark was ejected for unsportsmanlike conduct, and the defense forced a crucial turnover on fourth‑and‑3 late in the game."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Lions travel to Minnesota for a pivotal NFC North showdown",
+  "text": [
+   "Detroit (10‑3) heads to U.S. Bank Stadium to face a Minnesota Vikings team also sitting at 10‑3, with the winner likely taking the lead in the NFC North race.",
+   "Key matchups include Jared Goff versus Kirk Cousins in the passing game and the Lions' pass rush—led by DJ Wonnum (9 sacks) and Derrick Moore (7.5 sacks)—against Minnesota's offensive line. Watch Amon‑Ra St. Brown and Jameson Williams as they test the Vikings' secondary anchored by Roger McCreary.",
+   "Injury concerns: the Lions have several backs listed as questionable (Jahmyr Gibbs, Isiah Pacheco, Sione Vaki) and lose OT Giovanni Manu to a knee injury, while Minnesota deals with questions at WR Myles Price and TE T.J. Hockenson."
+  ]
+ },
+ "changes": [
+  "Jahmyr Gibbs listed as questionable with an ankle injury",
+  "Isiah Pacheco listed as questionable with an ankle injury",
+  "Sione Vaki listed as questionable with a concussion",
+  "Giovanni Manu (OT) out with a knee injury",
+  "Chuck Clark suspended after ejection in week 14",
+  "Rookie OT Blake Miller placed on IR after knee injury"
+ ],
+ "trivia": [
+  [
+   "31.0",
+   "average points per game, 2nd in the league"
+  ],
+  [
+   "22.7",
+   "points allowed per game, top‑5 defense"
+  ],
+  [
+   "45",
+   "sacks recorded by the defense so far"
+  ],
+  [
+   "12",
+   "takeaways (9 INT, 3 fumble recoveries)"
+  ],
+  [
+   "7‑1",
+   "home record"
+  ],
+  [
+   "88.0%",
+   "field goal success rate (22 of 25)"
+  ]
+ ],
+ "players": {
+  "Jared Goff": {
+   "note": "Completed 24 of 33 passes for 286 yards and two TDs vs. Titans"
+  },
+  "Jameson Williams": {
+   "note": "Season‑high 132 receiving yards and a rushing TD in the win over Tennessee"
+  },
+  "Amon-Ra St. Brown": {
+   "note": "Recorded his ninth receiving touchdown of the season"
+  },
+  "Jahmyr Gibbs": {
+   "note": "Rushed for 1,337 yards and 17 TDs this season",
+   "inj": "ankle"
+  },
+  "Sam LaPorta": {
+   "note": "572 receiving yards and 49 catches as the team's top tight end"
+  },
+  "DJ Wonnum": {
+   "note": "Leads the defensive line with 9.0 sacks"
+  },
+  "Derrick Moore": {
+   "note": "Posted 7.5 sacks and 17 tackles from DE"
+  },
+  "Alim McNeill": {
+   "note": "7.5 sacks and 23 tackles from DT"
+  },
+  "Chuck Clark": {
+   "note": "Suspended after throwing punches in week 14"
+  },
+  "DeAndre Carter": {
+   "note": "Listed as questionable as a KR/PR",
+   "inj": "questionable"
+  },
+  "Jake Bates": {
+   "note": "Made a 58‑yard field goal, the longest of the season"
+  }
+ }
+}

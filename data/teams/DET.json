@@ -1,8 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-18T14:55:24+02:00",
+  "updated": "2026-12-18T15:03:09+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Jahmyr Gibbs listed as questionable with an ankle injury",
+   "Isiah Pacheco listed as questionable with an ankle injury",
+   "Sione Vaki listed as questionable with a concussion",
+   "Giovanni Manu (OT) out with a knee injury",
+   "Chuck Clark suspended after ejection in week 14",
+   "Rookie OT Blake Miller placed on IR after knee injury"
+  ],
   "auto": true
  },
  "team": {
@@ -193,11 +200,11 @@
    "id": "401873117",
    "pf": 31,
    "pa": 24,
-   "head": "Jared Goff throws for 286 yards, 2 TDs",
+   "head": "Lions edge Titans 31-24, tie Vikings for second in NFC North",
    "recap": [
-    "The Detroit Lions beat the Tennessee Titans 31–24 at Ford Field.",
-    "Lions: Jared Goff 24/33, 286 yds, 2 TD; Isiah Pacheco 15 car, 57 yds; Jameson Williams 6 rec, 132 yds, 1 TD.",
-    "Record after the game: 10–3."
+    "Jameson Williams turned a early drop into a breakout performance, catching six passes for a season‑high 132 yards and a touchdown while also scoring on an end‑around run as Detroit held off Tennessee 31-24.",
+    "Jared Goff was efficient, completing 24 of 33 attempts for 286 yards, throwing two TD passes and adding a rushing TD on a quarterback sneak, while Amon‑Ra St. Brown contributed 10 receptions for 92 yards and his ninth receiving score.",
+    "The Lions played without star RB Jahmyr Gibbs, who rested an ankle injury, and lost rookie OT Blake Miller to a knee injury early. Safety Chuck Clark was ejected for unsportsmanlike conduct, and the defense forced a crucial turnover on fourth‑and‑3 late in the game."
    ]
   },
   {
@@ -207,11 +214,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-21T01:20Z",
    "upcoming": true,
-   "head": "at Minnesota Vikings (10–3)",
+   "head": "Lions travel to Minnesota for a pivotal NFC North showdown",
    "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
    "preview": [
-    "The Detroit Lions (10–3) visit the Minnesota Vikings (10–3) at U.S. Bank Stadium.",
-    "Detroit Lions: 5th in the NFC. Minnesota Vikings: 5th in the NFC."
+    "Detroit (10‑3) heads to U.S. Bank Stadium to face a Minnesota Vikings team also sitting at 10‑3, with the winner likely taking the lead in the NFC North race.",
+    "Key matchups include Jared Goff versus Kirk Cousins in the passing game and the Lions' pass rush—led by DJ Wonnum (9 sacks) and Derrick Moore (7.5 sacks)—against Minnesota's offensive line. Watch Amon‑Ra St. Brown and Jameson Williams as they test the Vikings' secondary anchored by Roger McCreary.",
+    "Injury concerns: the Lions have several backs listed as questionable (Jahmyr Gibbs, Isiah Pacheco, Sione Vaki) and lose OT Giovanni Manu to a knee injury, while Minnesota deals with questions at WR Myles Price and TE T.J. Hockenson."
    ]
   },
   {
@@ -274,7 +282,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Joshua Dobbs"
+   "bk": "Joshua Dobbs",
+   "note": "Completed 24 of 33 passes for 286 yards and two TDs vs. Titans"
   },
   {
    "u": "off",
@@ -306,10 +315,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 62,
    "y": 71,
-   "bk": "Sione Vaki"
+   "bk": "Sione Vaki",
+   "note": "Rushed for 1,337 yards and 17 TDs this season"
   },
   {
    "u": "off",
@@ -339,7 +349,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Brock Wright"
+   "bk": "Brock Wright",
+   "note": "572 receiving yards and 49 catches as the team's top tight end"
   },
   {
    "u": "off",
@@ -454,7 +465,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Tay Martin"
+   "bk": "Tay Martin",
+   "note": "Recorded his ninth receiving touchdown of the season"
   },
   {
    "u": "off",
@@ -484,7 +496,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "DeAndre Carter"
+   "bk": "DeAndre Carter",
+   "note": "Season‑high 132 receiving yards and a rushing TD in the win over Tennessee"
   },
   {
    "u": "off",
@@ -540,7 +553,8 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Ahmed Hassanein"
+   "bk": "Ahmed Hassanein",
+   "note": "Posted 7.5 sacks and 17 tackles from DE"
   },
   {
    "u": "def",
@@ -566,7 +580,8 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Mekhi Wingo"
+   "bk": "Mekhi Wingo",
+   "note": "7.5 sacks and 23 tackles from DT"
   },
   {
    "u": "def",
@@ -614,7 +629,8 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Tyler Lacy"
+   "bk": "Tyler Lacy",
+   "note": "Leads the defensive line with 9.0 sacks"
   },
   {
    "u": "def",
@@ -761,7 +777,8 @@
    "inj": "Suspended",
    "x": 64,
    "y": 76,
-   "bk": "Brian Branch"
+   "bk": "Brian Branch",
+   "note": "Suspended after throwing punches in week 14"
   },
   {
    "u": "def",
@@ -864,7 +881,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made a 58‑yard field goal, the longest of the season"
   },
   {
    "u": "st",
@@ -888,10 +906,11 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · questionable",
    "x": 50,
    "y": 14,
-   "bk": "Amon-Ra St. Brown"
+   "bk": "Amon-Ra St. Brown",
+   "note": "Listed as questionable as a KR/PR"
   }
  ],
  "bench": {
@@ -1270,6 +1289,30 @@
  ],
  "trivia": [
   [
+   "31.0",
+   "average points per game, 2nd in the league"
+  ],
+  [
+   "22.7",
+   "points allowed per game, top‑5 defense"
+  ],
+  [
+   "45",
+   "sacks recorded by the defense so far"
+  ],
+  [
+   "12",
+   "takeaways (9 INT, 3 fumble recoveries)"
+  ],
+  [
+   "7‑1",
+   "home record"
+  ],
+  [
+   "88.0%",
+   "field goal success rate (22 of 25)"
+  ],
+  [
    "+79",
    "point differential (374 scored, 295 allowed)"
   ],
@@ -1280,15 +1323,7 @@
   [
    "3–2",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "88.0%",
-   "field goals made (22 of 25)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

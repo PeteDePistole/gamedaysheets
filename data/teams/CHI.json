@@ -1,8 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-18T14:55:24+02:00",
+  "updated": "2026-12-18T15:03:09+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Winning streak extended to 8 games",
+   "Record improved to 11‑2, leading NFC North",
+   "Caleb Williams posted 2,528 passing yards and 17 TDs this season",
+   "Defense recorded 37 sacks and 20 takeaways",
+   "Field goal accuracy at 82.1% (23 of 28)",
+   "Colston Loveland remains out (TE) with no recent stats"
+  ],
   "auto": true
  },
  "team": {
@@ -188,11 +195,12 @@
    "id": "401873111",
    "pf": 29,
    "pa": 23,
-   "head": "Caleb Williams throws for 222 yards, 2 TDs",
+   "head": "Williams' 58‑yard TD lift Bears past Dolphins 29‑23",
    "recap": [
-    "The Chicago Bears beat the Miami Dolphins 29–23 at Hard Rock Stadium.",
-    "Bears: Caleb Williams 13/25, 222 yds, 2 TD, 1 INT; Kyle Monangai 21 car, 82 yds, 1 TD; Rome Odunze 4 rec, 63 yds.",
-    "Record after the game: 11–2."
+    "Caleb Williams threw two touchdown passes, including a 58‑yard heave to Luther Burden III that turned into a score after a deflection, helping Chicago beat Miami 29‑23 and push its winning streak to eight games.",
+    "Kalif Raymond added a scoring catch early, and rookie running back Kyle Monangai punched in a short touchdown before missing the extra point. The Bears outgained the Dolphins but had to defend a late surge as Miami closed to six points.",
+    "Defensive highlights included James Lynch’s interception and a collective 20 takeaways this season. The Bears held the Dolphins to 23 points despite Miami’s 315 passing yards from Kyle McCord.",
+    "Chicago’s special teams were solid, with Cairo Santos converting three field goals (41, 43 and 40 yards) and finishing 82.1% on the season. The win improves the Bears to 11‑2 and keeps them atop the NFC North."
    ]
   },
   {
@@ -202,11 +210,12 @@
    "label": "SAT 12/19",
    "kick": "2026-12-20T01:20Z",
    "upcoming": true,
-   "head": "at Buffalo Bills (11–2)",
+   "head": "Bears aim to stay perfect in the NFC at Buffalo",
    "when": "Sat, Dec 19 · 8:20 PM ET · CBS",
    "preview": [
-    "The Chicago Bears (11–2) visit the Buffalo Bills (11–2) at Highmark Stadium.",
-    "Chicago Bears: 2nd in the NFC. Buffalo Bills: 1st in AFC East."
+    "Chicago (11‑2) travels to Highmark Stadium to face the Buffalo Bills (11‑2) in a clash of unbeaten teams. A win would give the Bears a chance to clinch the NFC North and keep pace with Buffalo for the top seed in the conference.",
+    "Key matchups: Williams versus Bills quarterback Josh Allen, and the Bears secondary (Jaylon Johnson, Malik Muhammad II) testing Buffalo’s potent passing attack. On the line, Theo Benedet and D'Andre Swift will look to sustain the Bears’ 389.8 passing yards per game and 136.5 rushing yards per game averages.",
+    "Injury updates: The Bears enter without safety Coby Bryant (knee), cornerback Cam Lewis (ankle), offensive tackle Ozzy Trapilo (foot) and tight end Hayden Large (abdomen). Buffalo lists several players on IR, but the Bills are at full strength on offense."
    ]
   },
   {
@@ -269,7 +278,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Tyson Bagent"
+   "bk": "Tyson Bagent",
+   "note": "Threw for 2,528 yards and 17 TDs; delivered a 58‑yard TD pass to Burden in week 14"
   },
   {
    "u": "off",
@@ -303,7 +313,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Kyle Monangai"
+   "bk": "Kyle Monangai",
+   "note": "Leads the team with 727 rushing yards and 11 rushing TDs"
   },
   {
    "u": "off",
@@ -449,7 +460,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Zavion Thomas"
+   "bk": "Zavion Thomas",
+   "note": "Team leader in receiving yards with 852 and 51 receptions"
   },
   {
    "u": "off",
@@ -479,7 +491,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Jahdae Walker"
+   "bk": "Jahdae Walker",
+   "note": "Caught a 58‑yard TD pass in the win over Miami, finishing with 794 receiving yards"
   },
   {
    "u": "off",
@@ -613,7 +626,8 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Dayo Odeyingbo"
+   "bk": "Dayo Odeyingbo",
+   "note": "Posted 28 tackles and an interception this season"
   },
   {
    "u": "def",
@@ -721,7 +735,8 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Josh Blackwell"
+   "bk": "Josh Blackwell",
+   "note": "Recorded 45 tackles and 1 sack from cornerback position"
   },
   {
    "u": "def",
@@ -779,7 +794,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 36,
    "y": 80,
    "bk": "Elijah Hicks"
@@ -995,7 +1010,7 @@
     "exp": 2,
     "col": "Boston College",
     "st": [],
-    "inj": "Out · Foot",
+    "inj": "Out · foot",
     "desc": "LT"
    },
    {
@@ -1298,6 +1313,30 @@
  ],
  "trivia": [
   [
+   "8",
+   "consecutive wins entering week 15"
+  ],
+  [
+   "389.8",
+   "average passing yards per game"
+  ],
+  [
+   "136.5",
+   "average rushing yards per game"
+  ],
+  [
+   "37",
+   "sacks recorded by the defense"
+  ],
+  [
+   "20",
+   "total takeaways (12 INT, 8 fumble recoveries)"
+  ],
+  [
+   "23",
+   "field goals made this season"
+  ],
+  [
    "+93",
    "point differential (357 scored, 264 allowed)"
   ],
@@ -1308,15 +1347,7 @@
   [
    "5–1",
    "on the road"
-  ],
-  [
-   "8",
-   "straight wins"
-  ],
-  [
-   "82.1%",
-   "field goals made (23 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }
