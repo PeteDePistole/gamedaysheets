@@ -110,7 +110,7 @@ function clean(x, d) {
   const players = {};
   for (const v of list) {
     if (!v || !names.has(v.name)) continue;
-    const o = {}; const note = str(v.note, 240), inj = str(v.inj, 70);
+    const o = {}; const note = str(v.note, 240), inj = str(String(v.inj || "").replace(/\(?\b(questionable|doubtful|probable|out|injured reserve|IR|day-to-day)\b\)?/gi, "").replace(/^[\s,;:·-]+|[\s,;:·-]+$/g, "").replace(/\s{2,}/g, " "), 70);
     if (note) o.note = note; if (inj) o.inj = inj;
     if (Object.keys(o).length) players[v.name] = o;
   }
