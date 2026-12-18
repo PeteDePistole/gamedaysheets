@@ -1,18 +1,24 @@
-# Weekly texts by Claude for every automatically built team (scripts/writeup.mjs): recap of the last
-# game, preview of the next, "What changed", facts and player notes. Runs on Tuesday morning after
-# Monday Night Football, and by hand (Actions → Viikkotekstit → Run workflow; optionally only some teams).
-# Needs the repository secret ANTHROPIC_API_KEY.
+# Weekly texts for every automatically built team (scripts/writeup.mjs): recap of the last game,
+# preview of the next, "What changed", facts and player notes. Runs on Tuesday, Wednesday and Thursday
+# mornings: the first run writes what the free daily limit allows, the next ones finish the rest (teams
+# already written for the coming week are skipped). Also by hand (Actions → Viikkotekstit → Run workflow).
+# Engine: the repository secret GROQ_API_KEY (free, open-weight model) or ANTHROPIC_API_KEY (Claude, paid;
+# wins when both are set).
 name: Viikkotekstit
 
 on:
   schedule:
-    - cron: "0 8 * * 2"
+    - cron: "0 8 * * 2,3,4"
   workflow_dispatch:
     inputs:
       teams:
         description: "Joukkueet välilyönnein (esim. CHI DET), tyhjä = kaikki"
         required: false
         default: ""
+      force:
+        description: "Kirjoita uudelleen, vaikka teksti on jo tältä viikolta"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,7 +30,7 @@ concurrency:
 jobs:
   write:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -36,8 +42,9 @@ jobs:
       - name: Hae tuorein ESPN-data
         run: node scripts/build-data.mjs
       - name: Kirjoita tekstit
-        run: node scripts/writeup.mjs ${{ github.event.inputs.teams }}
+        run: node scripts/writeup.mjs ${{ github.event.inputs.force == 'true' && '--force' || '' }} ${{ github.event.inputs.teams }}
         env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Yhdistä tekstit dataan
         run: node scripts/build-data.mjs

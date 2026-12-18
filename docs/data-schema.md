@@ -101,8 +101,11 @@ haku lukee koko kauden; ilman avainta vain kanavan 15 uusinta videota.
 
 # data/writeups/<LYHENNE>.json
 
-Clauden viikoittain kirjoittamat tekstit automaattisille joukkueille (`scripts/writeup.mjs`, työnkulku
-`Viikkotekstit` tiistaiaamuisin, secret `ANTHROPIC_API_KEY`). `scripts/enrich.mjs` yhdistää ne
+Tekoälyn viikoittain kirjoittamat tekstit automaattisille joukkueille (`scripts/writeup.mjs`, työnkulku
+`Viikkotekstit` ti–to aamuisin). Moottori valitaan avaimesta: `GROQ_API_KEY` = ilmainen avoin malli
+Groqissa (`openai/gpt-oss-120b`, vain ESPN:n tiedot, joukkue kerrallaan ilmaisen päivärajan puitteissa;
+loput kirjoitetaan seuraavana aamuna), `ANTHROPIC_API_KEY` = Claude verkkohaulla (maksullinen, voittaa jos
+molemmat on asetettu). Jo tälle viikolle kirjoitettu joukkue ohitetaan, ellei ajoa käynnistetä valinnalla force. `scripts/enrich.mjs` yhdistää ne
 joukkueen dataan jokaisella datan päivityksellä. Billsin käsin ylläpidettyä dataa ne eivät koske.
 
 | Kenttä | Kuvaus |

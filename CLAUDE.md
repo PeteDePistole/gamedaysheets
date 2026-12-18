@@ -24,9 +24,9 @@ Kaikki vastaukset Peterille ovat suomeksi. Älä käytä sanaa "mun".
 | `scripts/espn.mjs` | Tekee joukkueiden datan ESPN:n avoimesta rajapinnasta (toimii Nodessa ja selaimessa). |
 | `scripts/build-data.mjs` | Ajaa generaattorin ja kirjoittaa `data/`-tiedostot. |
 | `scripts/videos.mjs` | Hakee NFL:n YouTube-koosteet ja -ennakot tiedostoon `data/videos.json` (avain: repon secret `YOUTUBE_API_KEY`). |
-| `scripts/writeup.mjs` | Claude kirjoittaa viikoittain raportit, ennakot, muutoslistat ja knoppitiedot tiedostoihin `data/writeups/` (secret `ANTHROPIC_API_KEY`, työnkulku `Viikkotekstit`). |
+| `scripts/writeup.mjs` | Tekoäly kirjoittaa viikoittain raportit, ennakot, muutoslistat ja knoppitiedot tiedostoihin `data/writeups/`: ilmainen avoin malli Groqissa (secret `GROQ_API_KEY`) tai Claude (secret `ANTHROPIC_API_KEY`). Työnkulku `Viikkotekstit`. |
 | `scripts/enrich.mjs` | Yhdistää viikkotekstit ESPN-dataan ja laskee "What changed" -listan. |
-| `.github/workflows/writeup.yml` | Viikkotekstit tiistaiaamuisin (ja käsin, myös vain osalle joukkueista). |
+| `.github/workflows/writeup.yml` | Viikkotekstit ti–to aamuisin (ja käsin, myös vain osalle joukkueista). |
 | `scripts/check_data.py` | Tarkistaa datan rakenteen. |
 | `tests/check-page.js` | Avaa sivut Chromiumissa ja tarkistaa asettelun säännöt alta. |
 | `.github/workflows/data.yml` | Hakee datan kolmen tunnin välein ja commitoi muutokset. |
