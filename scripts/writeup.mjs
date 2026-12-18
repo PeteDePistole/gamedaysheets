@@ -102,7 +102,7 @@ function clean(x, d) {
   const str = (s, max) => typeof s === "string" && s.trim() ? s.trim().slice(0, max) : null;
   // Small models still call an 11-2 team "unbeaten": such sentences are dropped when the team has lost.
   const lost = /-[1-9]/.test(String(d.team.record || "").replace(/[–—]/g, "-"));
-  const fix = p => !lost ? p : p.split(/(?<=[.!?])\s+/).filter(s => !/\b(unbeaten|undefeated|perfect (record|season|in))\b/i.test(s)).join(" ");
+  const fix = p => !lost ? p : p.split(/(?<=[.!?])\s+/).filter(s => !/\b(unbeaten|undefeated|(stay|remain|still|keep \w+) perfect|perfect (record|season|start|mark|in))\b/i.test(s)).join(" ");
   const paras = a => Array.isArray(a) ? a.map(p => str(fix(String(p || "")), 2000)).filter(Boolean).slice(0, 6) : [];
   const part = o => o && Number.isInteger(+o.wk) && paras(o.paragraphs).length ? { wk: +o.wk, head: str(fix(String(o.head || "")), 90) || undefined, paragraphs: paras(o.paragraphs) } : null;
   const names = new Set([...(d.players || []), ...((d.bench && d.bench.off) || []), ...((d.bench && d.bench.def) || [])].map(p => p.name));
