@@ -1,0 +1,90 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:28:18.276Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Jaguars dominate Steelers 27-9 in rain‑soaked Monday night",
+   "recap": [
+    "The Jacksonville Jaguars held the Pittsburgh Steelers to just nine points on a rainy Monday night, snapping the Steelers' six‑game winning streak and dropping them to 8‑5. Jacksonville’s ground game, led by Bhayshul Tuten’s 79 rushing yards and J.K. Dobbins’ 47 yards, controlled the tempo against the league’s top rushing defense.",
+    "Defensive end Cameron Heyward recorded a late‑fourth‑quarter interception that set up Trevor Lawrence’s go‑ahead touchdown pass to Jakobi Meyers. The Jaguars’ defense forced three fourth‑down stops and limited Pittsburgh to 270 total yards.",
+    "Mason Rudolph was under constant pressure and failed to reach the end zone for the first time in his three starts, finishing the game with only a field goal. The Steelers’ offense extended its road woes, falling to 2‑5 away from Acrisure Stadium, while the home crowd saw the team’s first loss at home this season."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Steelers host Ravens in a battle for AFC North positioning",
+  "text": [
+   "Pittsburgh (8‑5) will look to rebound at home against the Baltimore Ravens (4‑9) on Sunday. A win would keep the Steelers in sixth place in the AFC and preserve their perfect 6‑0 record at Acrisure Stadium.",
+   "Key matchups include T.J. Watt versus the Ravens’ pass rush, and DK Metcalf testing Baltimore’s secondary. The Steelers will need to protect Mason Rudolph, who has struggled on the road, and generate a balanced attack to avoid another low‑scoring outing.",
+   "Injury updates: Chris Boswell (kicker) and Zach Frazier (center) are listed as questionable, while Jack Sawyer (linebacker) remains a question‑mark with a knee issue. Baltimore also has several questionables, including Zay Flowers (wide receiver) and Nate Wiggins (cornerback)."
+  ]
+ },
+ "changes": [
+  "Chris Boswell listed as questionable (back) for week 15",
+  "Zach Frazier (center) listed as questionable with left knee",
+  "Jack Sawyer (linebacker) listed as questionable with knee",
+  "Steelers remain 6‑0 at home, 2‑5 on the road",
+  "Mason Rudolph now 1‑11 in road starts"
+ ],
+ "trivia": [
+  [
+   "34",
+   "total sacks recorded by the defense"
+  ],
+  [
+   "20",
+   "takeaways (11 interceptions, 9 fumble recoveries)"
+  ],
+  [
+   "85.3%",
+   "field‑goal conversion rate (29 of 34)"
+  ],
+  [
+   "6‑0",
+   "record at home"
+  ],
+  [
+   "2‑5",
+   "record on the road"
+  ],
+  [
+   "20.2",
+   "average points scored per game"
+  ]
+ ],
+ "players": {
+  "Mason Rudolph": {
+   "note": "has thrown for 661 yards and 2 TDs this season"
+  },
+  "Jaylen Warren": {
+   "note": "lead rusher with 898 yards and 2 rushing TDs"
+  },
+  "DK Metcalf": {
+   "note": "top receiver with 620 yards on 46 catches"
+  },
+  "Pat Freiermuth": {
+   "note": "tight end with 390 yards on 41 receptions"
+  },
+  "T.J. Watt": {
+   "note": "recorded 8.5 sacks, leading the team’s pass rush"
+  },
+  "Cameron Heyward": {
+   "note": "added a rare interception in the loss to Jacksonville"
+  },
+  "Zach Frazier": {
+   "inj": "left knee"
+  },
+  "Chris Boswell": {
+   "inj": "back"
+  },
+  "Jack Sawyer": {
+   "inj": "knee"
+  },
+  "Daylen Everette": {
+   "note": "has 2 interceptions on the season"
+  }
+ }
+}

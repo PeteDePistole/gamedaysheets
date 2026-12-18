@@ -1,8 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Spencer Rattler started at quarterback in place of injured Tyler Shough",
+   "Tyler Shough listed as out for the season",
+   "Kelvin Banks Jr. (OT) moved to questionable with a toe injury",
+   "Kaden Elliss (ILB) listed as questionable with a hamstring issue",
+   "Charlie Smyth (K) listed as questionable with a right hip injury",
+   "Alvin Kamara (RB) listed as questionable due to illness"
+  ],
   "auto": true
  },
  "team": {
@@ -194,11 +201,12 @@
    "id": "401873115",
    "pf": 35,
    "pa": 52,
-   "head": "Spencer Rattler throws for 327 yards, 2 TDs",
+   "head": "Panthers roll past Saints 52-35 in week 14 showdown",
    "recap": [
-    "The New Orleans Saints fell to the Carolina Panthers 52–35 at Bank of America Stadium.",
-    "Saints: Spencer Rattler 24/35, 327 yds, 2 TD, 2 INT; Travis Etienne Jr. 10 car, 22 yds, 1 TD; Chris Olave 7 rec, 146 yds, 1 TD.",
-    "Record after the game: 3–10."
+    "The Saints fell to 3-10 as Carolina piled up 52 points, matching a franchise record for a single game. Bryce Young threw for 312 yards and a career‑high four touchdowns while Chuba Hubbard rushed for 174 yards and three scores.",
+    "Spencer Rattler stepped in for the injured Tyler Shough and completed 327 yards, two touchdowns and two interceptions, adding two rushing scores. He became the fourth quarterback since 1950 to start his career 1-15.",
+    "Chris Olave was the Saints’ bright spot, hauling in seven catches for 146 yards and a touchdown. The defense forced six turnovers all season but could not stop the Panthers’ early lead, falling behind 14-0 in the first five minutes.",
+    "New Orleans’ offense never recovered, managing only 35 points and falling behind for the entire game. The loss extended the Saints’ skid to five straight and kept them winless at home this season (1‑6)."
    ]
   },
   {
@@ -208,11 +216,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "at Tampa Bay Buccaneers (5–8)",
+   "head": "Saints aim to snap skid at Tampa Bay",
    "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "The New Orleans Saints (3–10) visit the Tampa Bay Buccaneers (5–8) at Raymond James Stadium.",
-    "New Orleans Saints: 15th in the NFC. Tampa Bay Buccaneers: 11th in the NFC."
+    "New Orleans (3‑10) travels to Raymond James Stadium to face the Buccaneers (5‑8). Both teams sit in the lower half of the NFC South, and a win would give the Saints a chance to avoid a winless finish while keeping Tampa Bay within striking distance of a playoff spot.",
+    "Key matchups include the Saints’ pass rush led by Carl Granderson (10.5 sacks) and Chase Young (9 sacks) against Baker Mayfield and the Buccaneers’ offensive line. Watch Chris Olave, who posted 146 yards last week, as he battles the Bucs’ secondary anchored by Tykee Smith and Antoine Winfield Jr., both listed as questionable.",
+    "Injury updates: New Orleans enters the game with Jalen Moreno‑Cropper, Kelvin Banks Jr., Kaden Elliss, Charlie Smyth and Alvin Kamara all listed as questionable. Tampa Bay also has several players on the doubt list, including Bucky Irving and Alex Anzalone."
    ]
   },
   {
@@ -355,7 +364,7 @@
    "exp": 2,
    "col": "Texas",
    "st": [],
-   "inj": "Questionable · Toe",
+   "inj": "Questionable · toe",
    "x": 30,
    "y": 48,
    "bk": "Asim Richards"
@@ -456,7 +465,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Barion Brown"
+   "bk": "Barion Brown",
+   "note": "Recorded 146 receiving yards and a touchdown in the week‑14 loss to Carolina"
   },
   {
    "u": "off",
@@ -620,7 +630,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Anfernee Jennings"
+   "bk": "Anfernee Jennings",
+   "note": "Leads the team with 10.5 sacks this season"
   },
   {
    "u": "def",
@@ -644,7 +655,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Hamstring",
+   "inj": "Questionable · hamstring",
    "x": 40,
    "y": 56,
    "bk": "Isaiah Stalbird"
@@ -700,7 +711,8 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "–"
+   "bk": "–",
+   "note": "Posted nine sacks, second‑most on the defense"
   },
   {
    "u": "def",
@@ -845,7 +857,7 @@
    "wt": 210,
    "exp": 2,
    "st": [],
-   "inj": "Questionable · Right Hip",
+   "inj": "Questionable · right hip",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -910,7 +922,8 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 441 pass yds"
+    "desc": "QB · 441 pass yds",
+    "note": "Threw for 327 yards, two passing TDs, two interceptions and added two rushing scores"
    },
    {
     "u": "off",
@@ -1281,6 +1294,30 @@
  ],
  "trivia": [
   [
+   "1‑6",
+   "home record"
+  ],
+  [
+   "5",
+   "straight losses"
+  ],
+  [
+   "34",
+   "sacks recorded by the defense"
+  ],
+  [
+   "12",
+   "total takeaways (6 INT, 6 fumble recoveries)"
+  ],
+  [
+   "73.9%",
+   "field‑goal percentage (17 of 23)"
+  ],
+  [
+   "-82",
+   "point differential"
+  ],
+  [
    "-82",
    "point differential (279 scored, 361 allowed)"
   ],
@@ -1291,15 +1328,7 @@
   [
    "2–4",
    "on the road"
-  ],
-  [
-   "5",
-   "straight losses"
-  ],
-  [
-   "73.9%",
-   "field goals made (17 of 23)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

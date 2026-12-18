@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Extended one‑score win streak to 17 games",
+   "Improved to 10‑3 overall, 6‑0 at home",
+   "Defense recorded 37 sacks and 14 takeaways",
+   "Field‑goal accuracy rose to 85.2% (23/27)",
+   "Two straight victories (Jets, Raiders win last meeting)"
+  ],
   "auto": true
  },
  "team": {
@@ -193,11 +199,11 @@
    "id": "401873112",
    "pf": 24,
    "pa": 22,
-   "head": "Bo Nix throws for 314 yards, 1 TD",
+   "head": "Broncos rally late, Lutz boots winner past Jets 24-22",
    "recap": [
-    "The Denver Broncos beat the New York Jets 24–22 at MetLife Stadium.",
-    "Broncos: Bo Nix 24/37, 314 yds, 1 TD, 1 INT; Jonah Coleman 14 car, 39 yds, 1 TD; Pat Bryant 4 rec, 79 yds, 1 TD.",
-    "Record after the game: 10–3."
+    "Bo Nix engineered a dramatic comeback in the final minutes at MetLife Stadium, guiding Denver to a 24-22 win over the New York Jets. After trailing 15-13 with under four minutes left, Nix connected with Jaylen Waddle on a 21-yard pass and later hit Pat Bryant and RJ Harvey to move deep into Jets territory.",
+    "Jonah Coleman punched it in from four yards out, and Nix completed a two‑point conversion to Courtland Sutton, giving the Broncos a 21-15 edge. The Jets answered with a one‑yard touchdown pass from Geno Smith to Adonai Mitchell, but Wil Lutz nailed a 39‑yard field goal as time expired to seal the victory.",
+    "The win extended Denver’s streak of one‑score victories to 17 games, the longest run of its kind dating back to last season."
    ]
   },
   {
@@ -207,11 +213,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
-   "head": "at Las Vegas Raiders (5–8)",
+   "head": "Broncos aim to stay atop AFC West at Raiders",
    "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
    "preview": [
-    "The Denver Broncos (10–3) visit the Las Vegas Raiders (5–8) at Allegiant Stadium.",
-    "Denver Broncos: 1st in AFC West. Las Vegas Raiders: 3rd in AFC West."
+    "Denver (10‑3) travels to Allegiant Stadium to face the Las Vegas Raiders (5‑8) in a crucial AFC West showdown. A win would clinch at least a division title and keep the Broncos on pace for a top‑seed playoff berth.",
+    "Key matchups include Bo Nix versus rookie quarterback Fernando Mendoza and the Broncos’ pass rush anchored by Zach Allen and Nik Bonitto against a Raiders offensive line that has several questionables. Denver will look to exploit Las Vegas’ porous 29.3 points‑allowed average.",
+    "Injury updates: LB Jonathon Cooper (ankle) and safety Taylor Rapp (personal) are listed as questionable for Denver. Caleb Lohner (TE) remains on IR with a foot injury, while Sai'vion Jones (DE) and Jonah Elliss (LB) are also on IR."
    ]
   },
   {
@@ -273,7 +280,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Jarrett Stidham"
+   "bk": "Jarrett Stidham",
+   "note": "Thrown for 2,696 yards and 16 TDs; his 17 game‑winning drives are an NFL record for a three‑season span."
   },
   {
    "u": "off",
@@ -307,7 +315,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "RJ Harvey"
+   "bk": "RJ Harvey",
+   "note": "Rushed for 457 yards and eight touchdowns, including the go‑ahead score vs. the Jets."
   },
   {
    "u": "off",
@@ -452,7 +461,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Troy Franklin"
+   "bk": "Troy Franklin",
+   "note": "Second‑leading receiver with 457 yards and 32 receptions."
   },
   {
    "u": "off",
@@ -482,7 +492,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Marvin Mims Jr."
+   "bk": "Marvin Mims Jr.",
+   "note": "Led the team in receiving with 552 yards on 47 catches."
   },
   {
    "u": "off",
@@ -538,7 +549,8 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "Sai'vion Jones"
+   "bk": "Sai'vion Jones",
+   "note": "Recorded 43 tackles and 6.5 sacks from defensive end."
   },
   {
    "u": "def",
@@ -605,7 +617,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 20,
    "y": 40,
    "bk": "Dondrea Tillman"
@@ -634,7 +646,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Jordan Turner"
+   "bk": "Jordan Turner",
+   "note": "Led the linebacking corps with 150 tackles and four sacks."
   },
   {
    "u": "def",
@@ -686,7 +699,8 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Que Robinson"
+   "bk": "Que Robinson",
+   "note": "Tied for most sacks on the team with seven."
   },
   {
    "u": "def",
@@ -1265,6 +1279,30 @@
  ],
  "trivia": [
   [
+   "23.5",
+   "average points per game scored"
+  ],
+  [
+   "20.7",
+   "average points allowed per game"
+  ],
+  [
+   "37",
+   "sacks recorded by the defense"
+  ],
+  [
+   "14",
+   "total takeaways (9 INT, 5 fumbles)"
+  ],
+  [
+   "85.2%",
+   "field‑goal success rate"
+  ],
+  [
+   "6‑0",
+   "home record"
+  ],
+  [
    "+37",
    "point differential (306 scored, 269 allowed)"
   ],
@@ -1275,15 +1313,7 @@
   [
    "4–3",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "85.2%",
-   "field goals made (23 of 27)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

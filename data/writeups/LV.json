@@ -1,0 +1,90 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:21:55.523Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Chargers roll past Raiders 41-18 in Day's debut as play-caller",
+   "recap": [
+    "Justin Herbert threw for 272 yards and four touchdowns as the Los Angeles Chargers dismantled the Las Vegas Raiders 41-18 on Sunday. The Chargers jumped to a 21-6 halftime lead, highlighted by a 70-yard TD pass to Quentin Johnston and a 19-yard strike to Ladd McConkey.",
+    "Raider quarterback Fernando Mendoza completed 17 of 33 passes for 211 yards but was sacked five times, raising his season total to 22. He was replaced late in the fourth quarter by Aidan O'Connell, who connected with Tre Tucker for a 34-yard TD pass.",
+    "Tight end Brock Bowers returned from an ankle injury and caught three passes for 55 yards. The Raiders failed to reach the end zone on any of their four red‑zone trips, and the defense could not contain the Chargers' balanced attack."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Raiders vs. Broncos: AFC West showdown at Allegiant",
+  "text": [
+   "The Las Vegas Raiders (5-8) host the Denver Broncos (10-3) on Sunday. Both teams are fighting for AFC West positioning, with Denver sitting atop the division and Las Vegas looking to climb out of the bottom half.",
+   "Key matchups include the Raiders' struggling offensive line versus Denver's pass rush anchored by OLB Jonathon Cooper (questionable, ankle). Watch rookie QB Fernando Mendoza's ability to avoid the five sacks he took last week, and whether TE Brock Bowers can stay healthy and provide a reliable target.",
+   "Injury concerns for Las Vegas: Brock Bowers (ankle), Jack Bech (concussion), Trey Zuhn III (illness) and Jalen Nailor (knee) are all listed as questionable. Denver will be without TE Caleb Lohner (foot) and DE Sai'vion Jones (hamstring) on IR."
+  ]
+ },
+ "changes": [
+  "Raiders fell to 5-8 after a 41-18 loss at home to the Chargers",
+  "Offensive line has three players listed as questionable (Spencer Burford, Trey Zuhn III, Jack Bech)",
+  "Brock Bowers returned from ankle injury but is now questionable again",
+  "Defensive sack total remains at 29, with Maxx Crosby leading at 5.5",
+  "Field goal accuracy improved to 90.6% (29 of 32) this season"
+ ],
+ "trivia": [
+  [
+   "5-8",
+   "current record after week 14"
+  ],
+  [
+   "-72",
+   "point differential (points scored minus allowed)"
+  ],
+  [
+   "1–5",
+   "home record"
+  ],
+  [
+   "4–3",
+   "road record"
+  ],
+  [
+   "29",
+   "total sacks recorded by the defense"
+  ],
+  [
+   "19",
+   "total takeaways (9 INT, 10 fumble recoveries)"
+  ]
+ ],
+ "players": {
+  "Fernando Mendoza": {
+   "note": "Completed 17 of 33 passes for 211 yards and was sacked five times against the Chargers"
+  },
+  "Brock Bowers": {
+   "note": "Caught three passes for 55 yards after returning from an ankle injury",
+   "inj": "ankle"
+  },
+  "Tre Tucker": {
+   "note": "Recorded 699 receiving yards on 42 catches, including a 34‑yard TD pass from Aidan O'Connell"
+  },
+  "Maxx Crosby": {
+   "note": "Leads the team with 5.5 sacks this season"
+  },
+  "Nakobe Dean": {
+   "note": "Tied for most tackles on the team with 139"
+  },
+  "Matt Gay": {
+   "note": "Made three field goals (38, 37, 34 yards) and a 54‑yard attempt against the Chargers"
+  },
+  "Jack Bech": {
+   "note": "Has 212 receiving yards on 19 catches this season",
+   "inj": "concussion"
+  },
+  "Trey Zuhn III": {
+   "note": "Starting right guard listed as questionable with an illness",
+   "inj": "illness"
+  },
+  "Kwity Paye": {
+   "note": "Recorded 5.0 sacks, second‑most on the defense"
+  }
+ }
+}

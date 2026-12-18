@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Eagles fell to 4‑9, first losing season under Sirianni",
+   "Joe Milton threw three TDs in Thanksgiving win, then was intercepted and fumbled vs. Colts",
+   "Dallas Goedert listed as out with right shoulder injury",
+   "Darius Cooper out with knee injury after Week 13",
+   "Jalen Carter posted 8 sacks, tying for team lead"
+  ],
   "auto": true
  },
  "team": {
@@ -192,11 +198,11 @@
    "id": "401873114",
    "pf": 0,
    "pa": 27,
-   "head": "Joe Milton III throws for 69 yards",
+   "head": "Eagles shut out 27-0 by Colts, first blank in nine years",
    "recap": [
-    "The Philadelphia Eagles fell to the Indianapolis Colts 27–0 at Lincoln Financial Field.",
-    "Eagles: Joe Milton III 10/18, 69 yds, 1 INT; Saquon Barkley 10 car, 43 yds; Makai Lemon 4 rec, 47 yds.",
-    "Record after the game: 4–9."
+    "Philadelphia fell 27-0 at home to Indianapolis, snapping a two‑game losing streak and marking the franchise’s first shutout since Dec. 31, 2017. Anthony Richardson threw for 210 yards and three touchdowns, while Jonathan Taylor ran for 107 yards.",
+    "The Eagles managed only 69 passing yards, with starter Joe Milton completing a woeful effort that included an interception and a fumble that led to a Colts touchdown. The offense never found a rhythm, converting just two first downs in the first half.",
+    "Defensively, Philadelphia recorded 30 sacks on the season but could not generate a turnover, allowing ten takeaways total. The loss dropped the Eagles to 4‑9 and cemented their first losing record in Nick Sirianni’s six‑year tenure."
    ]
   },
   {
@@ -206,11 +212,12 @@
    "label": "SAT 12/19",
    "kick": "2026-12-19T22:00Z",
    "upcoming": true,
-   "head": "vs. Seattle Seahawks (8–5)",
+   "head": "Eagles aim to rebound vs. Seahawks in Seattle showdown",
    "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
    "preview": [
-    "The Philadelphia Eagles (4–9) host the Seattle Seahawks (8–5) at Lincoln Financial Field.",
-    "Philadelphia Eagles: 4th in NFC East. Seattle Seahawks: 2nd in NFC West."
+    "Philadelphia (4‑9) hosts Seattle (8‑5) on Saturday night. The Seahawks come in hot after three straight wins, while the Eagles look to avoid a third straight loss and keep any playoff hopes alive.",
+    "Key matchups: Eagles’ pass rush, led by Jalen Carter (8 sacks) and Nolan Smith Jr. (8 sacks), will test Seattle’s offensive line and Sam Darnold’s protection. On the other side, DeVonta Smith (611 receiving yards) and Makai Lemon (434 yards) will look to exploit a Seahawks secondary that has lost CBs Kelee Ringo and Riq Woolen.",
+    "Injury updates: Philadelphia lists CB Jonathan Jones as questionable, TE Dallas Goedert out with a shoulder issue, and WR Darius Cooper out with a knee injury. Seattle’s CB Nehemiah Pritchett is out, and DE Jarran Reed is questionable with a toe injury."
    ]
   },
   {
@@ -273,7 +280,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Tanner McKee"
+   "bk": "Tanner McKee",
+   "note": "865 passing yards and five TDs through 14 weeks"
   },
   {
    "u": "off",
@@ -307,7 +315,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Tank Bigsby"
+   "bk": "Tank Bigsby",
+   "note": "521 rushing yards and six rushing TDs"
   },
   {
    "u": "off",
@@ -335,10 +344,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Right Shoulder",
+   "inj": "Out · shoulder",
    "x": 80,
    "y": 48,
-   "bk": "Zach Ertz"
+   "bk": "Zach Ertz",
+   "note": "355 receiving yards, 33 receptions"
   },
   {
    "u": "off",
@@ -453,7 +463,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Elijah Moore"
+   "bk": "Elijah Moore",
+   "note": "Team leader in receiving yards with 611"
   },
   {
    "u": "off",
@@ -483,7 +494,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Britain Covey"
+   "bk": "Britain Covey",
+   "note": "434 receiving yards on 50 catches"
   },
   {
    "u": "off",
@@ -511,10 +523,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 19,
    "y": 54,
-   "bk": "Dontayvion Wicks"
+   "bk": "Dontayvion Wicks",
+   "note": "305 receiving yards before going out with a knee injury"
   },
   {
    "u": "def",
@@ -544,7 +557,8 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "–"
+   "bk": "–",
+   "note": "8 sacks and 38 tackles from the defensive end position"
   },
   {
    "u": "def",
@@ -618,7 +632,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Mason Reiger"
+   "bk": "Mason Reiger",
+   "note": "8 sacks and 34 tackles as an OLB"
   },
   {
    "u": "def",
@@ -644,7 +659,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Smael Mondon Jr."
+   "bk": "Smael Mondon Jr.",
+   "note": "79 tackles and 1.5 sacks from inside linebacker"
   },
   {
    "u": "def",
@@ -715,7 +731,8 @@
    "inj": "Questionable",
    "x": 7,
    "y": 44,
-   "bk": "Riq Woolen"
+   "bk": "Riq Woolen",
+   "note": "11 tackles as a CB, listed as questionable"
   },
   {
    "u": "def",
@@ -1279,6 +1296,30 @@
  ],
  "trivia": [
   [
+   "30",
+   "total sacks recorded by the defense"
+  ],
+  [
+   "10",
+   "total takeaways (5 INT, 5 fumble recoveries)"
+  ],
+  [
+   "-97",
+   "point differential (244 scored, 341 allowed)"
+  ],
+  [
+   "93.3%",
+   "field goal success rate (14 of 15)"
+  ],
+  [
+   "2‑5",
+   "home record"
+  ],
+  [
+   "2‑4",
+   "road record"
+  ],
+  [
    "-97",
    "point differential (244 scored, 341 allowed)"
   ],
@@ -1289,15 +1330,7 @@
   [
    "2–4",
    "on the road"
-  ],
-  [
-   "2",
-   "straight losses"
-  ],
-  [
-   "93.3%",
-   "field goals made (14 of 15)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

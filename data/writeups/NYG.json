@@ -1,0 +1,87 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:25:55.376Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Giants stifled by Seahawks, fall 38-10 at Lumen Field",
+   "recap": [
+    "Seattle dominated New York, scoring 38 points while holding the Giants to just 10. J.J. McCarthy connected with Isaiah Likely for a 19‑yard touchdown early, but the offense never recovered.",
+    "McCarthy was sacked six times and threw an interception before being replaced by Jameis Winston, who also threw a pick in the end zone. The Giants’ defense could not contain Sam Darnold, who threw five touchdowns, three to Jaxon Smith‑Njigba.",
+    "The loss marks the Giants' second straight defeat, dropping their record to 7‑5‑1 and shrinking their NFC East lead to a single game over Washington."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Giants aim to rebound vs. Browns in battle for NFC East lead",
+  "text": [
+   "New York (7‑5‑1) hosts Cleveland (8‑5) on Sunday. A win keeps the Giants atop the NFC East and preserves a one‑game cushion over Washington.",
+   "Key matchups: Malik Nabers (917 yards, 78 receptions) versus the Browns’ secondary, and the Giants’ pass rush—led by Ar'Darius Washington (54 tackles, 1 INT) and Abdul Carter (4.0 sacks)—against Cleveland’s offensive line, which has several questionables.",
+   "Injury updates: Jermaine Eluemunor (OT) is questionable with a chest issue; Jevon Holland (FS) remains questionable with a right‑shoulder AC joint injury; Darnell Mooney (WR) and Xavier Gipson (KR/PR) are both questionable with knee concerns."
+  ]
+ },
+ "changes": [
+  "Giants fell to 7‑5‑1 after two straight losses",
+  "Defense allowed 24.2 points per game, up from 22.5 last week",
+  "Field‑goal percentage sits at 75.0% (24 of 32)",
+  "Francis Mauigoa (RG) listed as questionable",
+  "Arvell Reese recorded 113 tackles and 4.5 sacks this season"
+ ],
+ "trivia": [
+  [
+   "22.5",
+   "average points scored per game"
+  ],
+  [
+   "24.2",
+   "average points allowed per game"
+  ],
+  [
+   "25",
+   "sacks recorded by the defense"
+  ],
+  [
+   "16",
+   "total takeaways (11 INT, 5 FR)"
+  ],
+  [
+   "75.0%",
+   "field‑goal success rate"
+  ],
+  [
+   "340.4",
+   "passing yards per game"
+  ]
+ ],
+ "players": {
+  "Malik Nabers": {
+   "note": "Leads the team with 917 receiving yards and 78 catches."
+  },
+  "Isaiah Likely": {
+   "note": "Second‑leading receiver with 763 yards and 71 receptions."
+  },
+  "Cam Skattebo": {
+   "note": "Top rusher with 628 yards and four rushing touchdowns."
+  },
+  "Ar'Darius Washington": {
+   "note": "Safety with 54 tackles and an interception."
+  },
+  "Jevon Holland": {
+   "inj": "right shoulder AC joint"
+  },
+  "Jermaine Eluemunor": {
+   "inj": "chest"
+  },
+  "Darnell Mooney": {
+   "inj": "knee"
+  },
+  "Xavier Gipson": {
+   "inj": "knee"
+  },
+  "Arvell Reese": {
+   "note": "ILB with 113 tackles and 4.5 sacks this season."
+  }
+ }
+}

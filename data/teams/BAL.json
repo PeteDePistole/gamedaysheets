@@ -1,8 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Eight straight losses after week 14 defeat",
+   "Record falls to 4‑9, 1‑5 at home",
+   "Jacoby Brissett threw for 306 yards in week 14",
+   "Nnamdi Madubuike listed as questionable with hamstring",
+   "Mike Green listed as questionable with foot injury",
+   "Zay Flowers listed as questionable with foot injury"
+  ],
   "auto": true
  },
  "team": {
@@ -194,11 +201,13 @@
    "id": "401873116",
    "pf": 32,
    "pa": 33,
-   "head": "Jacoby Brissett throws for 303 yards, 3 TDs",
+   "head": "Ravens fall 33-32 to Buccaneers, 8th straight loss",
    "recap": [
-    "The Baltimore Ravens fell to the Tampa Bay Buccaneers 33–32 at M&T Bank Stadium.",
-    "Ravens: Jacoby Brissett 19/28, 303 yds, 3 TD, 1 INT; Justice Hill 4 car, 84 yds; Zay Flowers 4 rec, 104 yds, 1 TD.",
-    "Record after the game: 4–9."
+    "Baltimore's offense moved the ball early and built a 30-21 lead in the fourth quarter, but Tampa Bay rallied behind Baker Mayfield's two touchdown passes in the final 4:31 to win 33-32.",
+    "Jacoby Brissett threw for 306 yards and two fourth‑quarter touchdowns, but his pass was tipped and intercepted with two minutes left, setting up the Bucs' game‑winning drive.",
+    "The Ravens sacked Mayfield six times and forced a fumble return for a touchdown, yet they could not generate a turnover of their own as the clock expired.",
+    "Defensive end Nnamdi Madubuike, listed as questionable with a hamstring injury, recorded two sacks in the loss.",
+    "Riley Patterson missed the opening extra point and the team finished the season at 4‑9, now 1‑5 at home and on an eight‑game losing streak."
    ]
   },
   {
@@ -208,11 +217,13 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "at Pittsburgh Steelers (8–5)",
+   "head": "Ravens aim to snap skid at Steelers",
    "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "The Baltimore Ravens (4–9) visit the Pittsburgh Steelers (8–5) at Acrisure Stadium.",
-    "Baltimore Ravens: 11th in the AFC. Pittsburgh Steelers: 6th in the AFC."
+    "Baltimore (4‑9) travels to Acrisure Stadium to face the 8‑5 Steelers, a game that could determine the final AFC North standings.",
+    "Key matchups include the Ravens' run game led by Derrick Henry (902 rushing yards, 12 TDs) against Pittsburgh's defense that has allowed just 18.7 points per game.",
+    "Watch the battle between the Ravens' pass rush—anchored by Roquan Smith and Travis Jones—and the Steelers' offensive line protecting Mason Rudolph.",
+    "Injury concerns: Baltimore lists Nnamdi Madubuike (DT), Mike Green (LB), Zay Flowers (WR) and Nate Wiggins (CB) as questionable, while Pittsburgh has Chris Boswell (K) and Zach Frazier (C) on the questionable list."
    ]
   },
   {
@@ -275,7 +286,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Joe Fagnano"
+   "bk": "Joe Fagnano",
+   "note": "Passed for 1,170 yards and five touchdowns this season."
   },
   {
    "u": "off",
@@ -309,7 +321,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Justice Hill"
+   "bk": "Justice Hill",
+   "note": "Leads the team with 902 rushing yards and 12 rushing touchdowns."
   },
   {
    "u": "off",
@@ -339,7 +352,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Matt Hibner"
+   "bk": "Matt Hibner",
+   "note": "Collected 372 receiving yards on 45 catches."
   },
   {
    "u": "off",
@@ -452,10 +466,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Foot",
+   "inj": "Questionable · – foot",
    "x": 7,
    "y": 46,
-   "bk": "Devontez Walker"
+   "bk": "Devontez Walker",
+   "note": "Near 1,000 receiving yards (999) and 66 receptions."
   },
   {
    "u": "off",
@@ -535,10 +550,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Hamstring",
+   "inj": "Questionable · – hamstring",
    "x": 36,
    "y": 40,
-   "bk": "Broderick Washington Jr."
+   "bk": "Broderick Washington Jr.",
+   "note": "Recorded two sacks in the week‑14 loss."
   },
   {
    "u": "def",
@@ -564,7 +580,8 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "John Jenkins"
+   "bk": "John Jenkins",
+   "note": "Contributed 42 tackles and two sacks."
   },
   {
    "u": "def",
@@ -614,10 +631,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Foot",
+   "inj": "Questionable · – foot",
    "x": 20,
    "y": 40,
-   "bk": "Ethan Burke"
+   "bk": "Ethan Burke",
+   "note": "Has 10 sacks on the season."
   },
   {
    "u": "def",
@@ -647,7 +665,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Jay Higgins IV"
+   "bk": "Jay Higgins IV",
+   "note": "Posted 104 tackles and 2.5 sacks this year."
   },
   {
    "u": "def",
@@ -724,10 +743,11 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · – concussion",
    "x": 7,
    "y": 44,
-   "bk": "Chidobe Awuzie"
+   "bk": "Chidobe Awuzie",
+   "note": "Has 31 tackles this season."
   },
   {
    "u": "def",
@@ -848,7 +868,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "Tyler Loop"
+   "bk": "Tyler Loop",
+   "note": "Made 21 of 26 field goals (80.8%)."
   },
   {
    "u": "st",
@@ -1286,6 +1307,30 @@
  ],
  "trivia": [
   [
+   "8",
+   "consecutive losses, longest streak of the season"
+  ],
+  [
+   "21",
+   "field goals made out of 26 attempts (80.8%)"
+  ],
+  [
+   "36",
+   "sacks recorded by the defense so far"
+  ],
+  [
+   "5",
+   "interceptions forced this season"
+  ],
+  [
+   "6",
+   "fumble recoveries this season"
+  ],
+  [
+   "-56",
+   "point differential (297 scored, 353 allowed)"
+  ],
+  [
    "-56",
    "point differential (297 scored, 353 allowed)"
   ],
@@ -1296,15 +1341,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "8",
-   "straight losses"
-  ],
-  [
-   "80.8%",
-   "field goals made (21 of 26)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

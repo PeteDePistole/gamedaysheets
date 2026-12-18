@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Record fell to 7‑6 after loss to 49ers",
+   "Two straight losses, now 2‑0 in last two games",
+   "Field‑goal percentage at 80.0% (20 of 25)",
+   "Defense has 23 sacks and 17 takeaways this season",
+   "Home record 3‑4, road record improved to 4‑2"
+  ],
   "auto": true
  },
  "team": {
@@ -193,11 +199,11 @@
    "id": "401873120",
    "pf": 12,
    "pa": 27,
-   "head": "Matthew Stafford throws for 236 yards",
+   "head": "Rams fall 27-12 to 49ers, drop to 7-6",
    "recap": [
-    "The Los Angeles Rams fell to the San Francisco 49ers 27–12 at Levi's Stadium.",
-    "Rams: Matthew Stafford 20/34, 236 yds, 2 INT; Blake Corum 11 car, 93 yds; Tutu Atwell 3 rec, 48 yds.",
-    "Record after the game: 7–6."
+    "The San Francisco 49ers beat the Los Angeles Rams 27-12 on Sunday, pushing the Rams to a 7-6 record and a two‑game losing streak. Brock Purdy threw two touchdown passes while the 49ers’ defense limited Los Angeles to three field goals and no touchdowns.",
+    "Matthew Stafford finished 20‑for‑34 for 236 yards with two interceptions. The Rams settled for field goals on all three red‑zone trips, and their top receivers Puka Nacua and Davante Adams were unavailable due to injuries.",
+    "Aaron Donald and Myles Garrett were largely neutralized, with Donald recording 23 tackles and 1.5 sacks and Garrett posting three sacks for the season. The defense forced three turnovers, adding to its season total of 17 takeaways."
    ]
   },
   {
@@ -207,11 +213,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
-   "head": "vs. Dallas Cowboys (5–8)",
+   "head": "Rams host Cowboys, fight for NFC West playoff spot",
    "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
    "preview": [
-    "The Los Angeles Rams (7–6) host the Dallas Cowboys (5–8) at SoFi Stadium.",
-    "Los Angeles Rams: 3rd in NFC West. Dallas Cowboys: 3rd in NFC East."
+    "The Rams (7‑6) welcome the Dallas Cowboys (5‑8) at SoFi Stadium on Sunday. A win keeps Los Angeles within striking distance of the NFC West’s final playoff berth, while Dallas looks to climb out of the bottom of the NFC East.",
+    "Key matchups include Matthew Stafford versus Dak Prescott and the Rams’ pass rush—anchored by Aaron Donald and Byron Young—against the Cowboys’ offensive line. Byron Young leads the team with 6.5 sacks, and the defense has recorded 23 sacks overall.",
+    "Injury updates: Trent McDuffie (CB) is questionable with an ankle injury, Josh Wallace (CB) is questionable with a hamstring, and veteran wideout Davante Adams remains on IR with a hamstring. Dallas lists TE Jake Ferguson as questionable (MCL) and WR KaVontae Turpin as questionable (toe)."
    ]
   },
   {
@@ -273,7 +280,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Stetson Bennett IV"
+   "bk": "Stetson Bennett IV",
+   "note": "Thrown for 3,125 yards and 20 TDs this season"
   },
   {
    "u": "off",
@@ -307,7 +315,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Kyren Williams"
+   "bk": "Kyren Williams",
+   "note": "Rushed for 931 yards and 6 touchdowns"
   },
   {
    "u": "off",
@@ -578,7 +587,8 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Tyler Davis"
+   "bk": "Tyler Davis",
+   "note": "Recorded 23 tackles and 1.5 sacks"
   },
   {
    "u": "def",
@@ -604,7 +614,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Josaiah Stewart"
+   "bk": "Josaiah Stewart",
+   "note": "Leads team with 6.5 sacks"
   },
   {
    "u": "def",
@@ -653,7 +664,8 @@
    "inj": "Doubtful · Knee - MCL",
    "x": 60,
    "y": 56,
-   "bk": "Shaun Dolac"
+   "bk": "Shaun Dolac",
+   "note": "Recorded 53 tackles and 2 sacks"
   },
   {
    "u": "def",
@@ -680,7 +692,8 @@
    "inj": "Questionable",
    "x": 80,
    "y": 40,
-   "bk": "Wesley Bailey"
+   "bk": "Wesley Bailey",
+   "note": "Has 3 sacks on the season"
   },
   {
    "u": "def",
@@ -707,7 +720,8 @@
    "inj": "Questionable · Hamstring",
    "x": 7,
    "y": 44,
-   "bk": "Emmanuel Forbes Jr."
+   "bk": "Emmanuel Forbes Jr.",
+   "note": "43 tackles and 1 interception"
   },
   {
    "u": "def",
@@ -786,7 +800,8 @@
    "inj": "Questionable · Ankle",
    "x": 93,
    "y": 44,
-   "bk": "Cam Lampkin"
+   "bk": "Cam Lampkin",
+   "note": "Has 2 interceptions and 37 tackles"
   },
   {
    "u": "st",
@@ -837,7 +852,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "Joshua Karty"
+   "bk": "Joshua Karty",
+   "note": "Made 20 of 25 field goals (80%)"
   },
   {
    "u": "st",
@@ -1300,6 +1316,30 @@
  ],
  "trivia": [
   [
+   "22.8",
+   "average points per game scored"
+  ],
+  [
+   "18.8",
+   "average points per game allowed"
+  ],
+  [
+   "23",
+   "sacks recorded by the defense"
+  ],
+  [
+   "17",
+   "total takeaways (13 INT, 4 FR)"
+  ],
+  [
+   "80.0%",
+   "field‑goal success rate"
+  ],
+  [
+   "+52",
+   "point differential (296‑244)"
+  ],
+  [
    "+52",
    "point differential (296 scored, 244 allowed)"
   ],
@@ -1310,15 +1350,7 @@
   [
    "4–2",
    "on the road"
-  ],
-  [
-   "2",
-   "straight losses"
-  ],
-  [
-   "80.0%",
-   "field goals made (20 of 25)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

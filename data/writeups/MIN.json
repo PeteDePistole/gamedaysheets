@@ -1,0 +1,92 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:23:30.645Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Vikings edge Patriots 10-9 in defensive showdown",
+   "recap": [
+    "Minnesota held New England to just nine points, sealing a 10-9 win at Gillette Stadium thanks to a 57‑yard field goal by Will Reichard in the fourth quarter.",
+    "The Vikings’ defense, second‑fewest yards allowed per game (286.7) and league‑leading in sacks (44), forced three turnovers and limited the Patriots to 54 rushing yards on 23 attempts.",
+    "Kirk Cousins threw for 163 yards with two interceptions, while Jordan Mason added a short rushing TD. T.J. Hockenson was listed as questionable with an illness and did not record a catch."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Vikings host Lions in NFC North showdown",
+  "text": [
+   "Both teams sit at 10‑3 and are tied for fifth in the NFC, making this week‑15 clash a de facto tiebreaker for the division lead.",
+   "Watch Kirk Cousins and Justin Jefferson, who leads the Vikings with 929 receiving yards, against Jared Goff and Amon‑Ra St. Brown, who have been moving the ball well for Detroit.",
+   "Minnesota enters with T.J. Hockenson and Myles Price listed as questionable, while Detroit lists Jahmyr Gibbs and Sione Vaki as questionable on offense."
+  ]
+ },
+ "changes": [
+  "T.J. Hockenson moved to questionable (illness) after week 14 game",
+  "Myles Price listed as questionable (groin) on injury report",
+  "Gavin Bartholomew placed on IR (knee‑MCL)",
+  "Andrew Van Ginkel placed on IR (shoulder)",
+  "Josh Oliver placed on IR (biceps)"
+ ],
+ "trivia": [
+  [
+   "10-9",
+   "final score of the Vikings' win over New England"
+  ],
+  [
+   "47",
+   "total sacks recorded by the Vikings defense this season"
+  ],
+  [
+   "23",
+   "takeaways (15 INT, 8 fumble recoveries) recorded by Minnesota"
+  ],
+  [
+   "84.8%",
+   "field‑goal conversion rate (28 of 33)"
+  ],
+  [
+   "5‑1",
+   "home record entering week 15"
+  ],
+  [
+   "3",
+   "straight wins heading into the Lions game"
+  ]
+ ],
+ "players": {
+  "Kirk Cousins": {
+   "note": "threw for 163 yards with two interceptions in the win at New England"
+  },
+  "Justin Jefferson": {
+   "note": "league leader with 929 receiving yards and 75 catches"
+  },
+  "Jordan Mason": {
+   "note": "rushed for 430 yards and four TDs; scored a rushing TD vs. Patriots"
+  },
+  "T.J. Hockenson": {
+   "note": "questionable with illness; 572 receiving yards and 55 receptions this season",
+   "inj": "illness"
+  },
+  "Myles Price": {
+   "note": "questionable with a groin issue; contributed 107 receiving yards on KR/PR duties",
+   "inj": "groin"
+  },
+  "Dallas Turner": {
+   "note": "led the defense with 8.5 sacks"
+  },
+  "Blake Cashman": {
+   "note": "recorded 93 tackles and 5.5 sacks from inside linebacker"
+  },
+  "Will Reichard": {
+   "note": "kicker who hit the game‑winning 57‑yard field goal against New England"
+  },
+  "James Pierre": {
+   "note": "tied for team lead with three interceptions"
+  },
+  "Eric Wilson": {
+   "note": "contributed 74 tackles and six sacks from outside linebacker"
+  }
+ }
+}

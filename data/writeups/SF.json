@@ -1,0 +1,90 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:29:55.362Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 16,
+ "games": {
+  "15": {
+   "head": "Purdy’s three TDs lift 49ers past Chargers, 13-1",
+   "recap": [
+    "Brock Purdy threw for three touchdowns and 327 yards in a 31-21 win over the Los Angeles Chargers, giving San Francisco its third 13-1 start in franchise history.",
+    "Christian McCaffrey was the leading rusher with 39 yards on 15 carries and added seven catches for 113 yards, including a 50-yard TD on the opening drive. He also contributed as a receiver, finishing the game with 663 receiving yards on the season.",
+    "Mike Evans recorded five catches for 106 yards before exiting with a left Achilles injury. Deebo Samuel Sr. was listed as questionable with a right shoulder issue after the game. The defense forced a fumble that Nick Bosa recovered, helping to maintain the lead."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 16,
+  "head": "49ers aim to stay perfect at Arrowhead vs. Chiefs",
+  "text": [
+   "San Francisco (13-1) travels to Arrowhead Stadium to face the Kansas City Chiefs (9-4).",
+   "Key matchups include Brock Purdy versus Patrick Mahomes and the battle in the trenches between Trent Williams and the Chiefs’ defensive line. The 49ers will look to exploit Kansas City’s 16.6 points‑allowed average with their balanced attack.",
+   "Injury updates: Deebo Samuel Sr. and Mike Evans remain questionable (shoulder and Achilles, respectively). Jacob Cowing, Brandin Cooks and Kurtis Rourke are out. The Chiefs have several defensive players listed as questionable or on IR, but the 49ers’ defensive front remains healthy."
+  ]
+ },
+ "changes": [
+  "Record improved to 13-1",
+  "Seven straight wins",
+  "8-0 at home, 5-1 on the road",
+  "Mike Evans listed as questionable (Achilles)",
+  "Deebo Samuel Sr. listed as questionable (shoulder)",
+  "Kurtis Rourke out (coach's decision)"
+ ],
+ "trivia": [
+  [
+   "13-1",
+   "current season record"
+  ],
+  [
+   "7",
+   "consecutive wins"
+  ],
+  [
+   "8-0",
+   "home record"
+  ],
+  [
+   "35",
+   "sacks recorded by the defense"
+  ],
+  [
+   "24",
+   "total takeaways (14 INT, 10 FR)"
+  ],
+  [
+   "148",
+   "point differential"
+  ]
+ ],
+ "players": {
+  "Brock Purdy": {
+   "note": "career‑high 32 passing TDs on the season after throwing three in the Chargers win"
+  },
+  "Christian McCaffrey": {
+   "note": "826 rushing yards and 11 rushing TDs; 663 receiving yards this season"
+  },
+  "George Kittle": {
+   "note": "team leader with 762 receiving yards and 59 receptions"
+  },
+  "Mike Evans": {
+   "note": "746 receiving yards, 45 receptions; left game with Achilles issue",
+   "inj": "Achilles"
+  },
+  "Deebo Samuel Sr.": {
+   "note": "475 receiving yards, 38 receptions; listed questionable with shoulder injury",
+   "inj": "Shoulder"
+  },
+  "Keenan Allen": {
+   "note": "253 receiving yards, 22 receptions"
+  },
+  "Nick Bosa": {
+   "note": "19 tackles, 5.0 sacks"
+  },
+  "Fred Warner": {
+   "note": "121 tackles, 0.5 sacks"
+  },
+  "Eddy Pineiro": {
+   "note": "68.2% field goal conversion (15 of 22)"
+  }
+ }
+}

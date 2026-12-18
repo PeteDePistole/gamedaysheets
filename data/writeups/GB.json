@@ -1,0 +1,88 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:16:19.463Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Bills rally past Packers 40-37 after 17-point comeback",
+   "recap": [
+    "The Buffalo Bills erased a 17-point third‑quarter deficit to defeat the Green Bay Packers 40‑37 on Sunday night. Josh Allen led the comeback with four touchdown passes and a 1‑yard rushing TD in the final minute.",
+    "Jordan Love threw three touchdown passes but also threw an interception that gave the Bills a short field. The Packers’ defense forced 17 turnovers all season but allowed 40 points, matching the most points they have ever given up in a home game while scoring 37.",
+    "Packers safety Xavier McKinney recorded his league‑leading eighth interception of the year. Green Bay fell to 7‑6, a game behind Seattle for the final NFC playoff spot, and must win out to keep their postseason hopes alive."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Packers look to bounce back vs. winless Dolphins",
+  "text": [
+   "Green Bay (7‑6) hosts the Miami Dolphins (1‑12) on Sunday at Lambeau Field. A win would keep the Packers within striking distance of the NFC’s seventh seed, while the Dolphins aim to avoid a winless season.",
+   "Key matchups include Jordan Love versus Miami’s rookie quarterback Kyle McCord and the Packers’ top receiving duo—Christian Watson (1,132 yards) and Matthew Golden (1,122 yards)—against a Dolphins secondary that has allowed 26.4 points per game.",
+   "Injury updates: Skyy Moore (WR) and Josh Jacobs (RB) are listed as Questionable (ribs and finger, respectively). Lukas Van Ness (DE) is Questionable with a toe injury, and Tucker Kraft (TE) remains on IR with a knee‑MCL issue."
+  ]
+ },
+ "changes": [
+  "Packers fell to 7‑6, now a game behind Seattle for the final playoff spot",
+  "Josh Jacobs listed as Questionable (finger)",
+  "Skyy Moore listed as Questionable (ribs)",
+  "Lukas Van Ness listed as Questionable (toe)",
+  "Tucker Kraft placed on IR (knee‑MCL)",
+  "Warren Brinson placed on IR (groin)"
+ ],
+ "trivia": [
+  [
+   "7-6",
+   "record after 13 weeks"
+  ],
+  [
+   "34",
+   "total sacks recorded by the defense"
+  ],
+  [
+   "26",
+   "total takeaways (17 INT, 9 FR)"
+  ],
+  [
+   "75.9%",
+   "field‑goal conversion rate (22 of 29)"
+  ],
+  [
+   "3-3",
+   "home record"
+  ],
+  [
+   "4-3",
+   "road record"
+  ]
+ ],
+ "players": {
+  "Jordan Love": {
+   "note": "threw three touchdown passes in the loss to Buffalo"
+  },
+  "Christian Watson": {
+   "note": "1,132 receiving yards and 66 receptions"
+  },
+  "Matthew Golden": {
+   "note": "1,122 receiving yards and 69 receptions"
+  },
+  "Josh Jacobs": {
+   "note": "225 rushing yards and 2 rushing touchdowns",
+   "inj": "(finger)"
+  },
+  "Skyy Moore": {
+   "note": "52 receiving yards and 8 receptions on special teams",
+   "inj": "(ribs)"
+  },
+  "Karl Brooks": {
+   "note": "28 tackles and 3.0 sacks"
+  },
+  "Lukas Van Ness": {
+   "note": "50 tackles and 6.0 sacks",
+   "inj": "(toe)"
+  },
+  "Keisean Nixon": {
+   "note": "76 tackles and 0.5 sacks from cornerback"
+  }
+ }
+}

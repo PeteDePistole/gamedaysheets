@@ -1,0 +1,88 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:17:55.607Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Richardson throws 3 TDs as Colts shut out Eagles 27-0",
+   "recap": [
+    "Anthony Richardson Sr. threw for 210 yards and a career‑high three touchdowns, leading Indianapolis to a 27‑0 victory at Philadelphia, the Eagles' first shutout since 2017.",
+    "Jonathan Taylor added 107 rushing yards and a 2‑yard touchdown reception, giving the Colts 268 total points on the season while keeping their defense at 31 sacks and 11 takeaways.",
+    "Spencer Shrader was perfect on the day, converting a 36‑yard and a 23‑yard field goal, while the defense forced two turnovers and held the Eagles to just 69 passing yards."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Colts look to extend winning streak at Titans",
+  "text": [
+   "The 4‑9 Colts travel to Nissan Stadium to face the 2‑11 Titans. Both clubs sit near the bottom of the AFC, so a win could improve Indianapolis' standing in the AFC South and keep the Titans from slipping further.",
+   "Key matchups include Richardson versus Titans' QB Cam Ward and the ground battle between Jonathan Taylor and Tony Pollard. The Colts will also test the Titans' secondary with Tyler Warren and Laquon Treadwell.",
+   "Injury updates: Indianapolis is without CB Sauce Gardner (neck) and has Arden Key (ankle) listed as questionable. Tennessee is missing several starters on the line, including OT Dan Moore Jr. (biceps) and DE Truman Jones (hamstring)."
+  ]
+ },
+ "changes": [
+  "Colts snapped a two‑game losing streak with a 27‑0 win over Philadelphia",
+  "Record improved to 4‑9, still 2‑4 at home and 2‑5 on the road",
+  "Anthony Richardson posted his first three‑TD game as a starter",
+  "Jonathan Taylor reached 1,000 rushing yards for the season",
+  "Defensive takeaways remain at 11 despite the recent shutout"
+ ],
+ "trivia": [
+  [
+   "27‑0",
+   "largest margin of victory for the Colts this season"
+  ],
+  [
+   "31",
+   "sacks recorded by the Indianapolis defense"
+  ],
+  [
+   "11",
+   "total takeaways (5 INT, 6 fumble recoveries)"
+  ],
+  [
+   "82.9%",
+   "field goal conversion rate (29 of 35)"
+  ],
+  [
+   "4‑9",
+   "current record after week 14"
+  ],
+  [
+   "308.8",
+   "average passing yards per game"
+  ]
+ ],
+ "players": {
+  "Anthony Richardson Sr.": {
+   "note": "Threw for 210 yards and three touchdowns in the shutout win over the Eagles."
+  },
+  "Jonathan Taylor": {
+   "note": "Rushed for 107 yards and caught a 2‑yard TD pass, reaching 1,000 rushing yards on the season."
+  },
+  "Tyler Warren": {
+   "note": "Leads the team with 395 receiving yards and 50 receptions."
+  },
+  "Arden Key": {
+   "note": "Recorded 15 tackles and 1 sack this season.",
+   "inj": "ankle"
+  },
+  "A.J. Haulcy": {
+   "note": "Safety with 60 tackles and three interceptions."
+  },
+  "Spencer Shrader": {
+   "note": "Perfect on the day with field goals of 36 and 23 yards."
+  },
+  "Sauce Gardner": {
+   "inj": "neck"
+  },
+  "Laquon Treadwell": {
+   "note": "Fourth‑leading receiver with 307 yards and 25 catches."
+  },
+  "Adetomiwa Adebawore": {
+   "note": "Registered 7 sacks on the defensive line."
+  }
+ }
+}

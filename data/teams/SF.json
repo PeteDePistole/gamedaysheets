@@ -1,8 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 16",
-  "changes": [],
+  "changes": [
+   "Record improved to 13-1",
+   "Seven straight wins",
+   "8-0 at home, 5-1 on the road",
+   "Mike Evans listed as questionable (Achilles)",
+   "Deebo Samuel Sr. listed as questionable (shoulder)",
+   "Kurtis Rourke out (coach's decision)"
+  ],
   "auto": true
  },
  "team": {
@@ -205,11 +212,11 @@
    "id": "401873124",
    "pf": 31,
    "pa": 21,
-   "head": "Brock Purdy throws for 327 yards, 3 TDs",
+   "head": "Purdy’s three TDs lift 49ers past Chargers, 13-1",
    "recap": [
-    "The San Francisco 49ers beat the Los Angeles Chargers 31–21 at SoFi Stadium.",
-    "49ers: Brock Purdy 24/33, 327 yds, 3 TD, 1 INT; Christian McCaffrey 15 car, 39 yds; Christian McCaffrey 7 rec, 113 yds, 1 TD.",
-    "Record after the game: 13–1."
+    "Brock Purdy threw for three touchdowns and 327 yards in a 31-21 win over the Los Angeles Chargers, giving San Francisco its third 13-1 start in franchise history.",
+    "Christian McCaffrey was the leading rusher with 39 yards on 15 carries and added seven catches for 113 yards, including a 50-yard TD on the opening drive. He also contributed as a receiver, finishing the game with 663 receiving yards on the season.",
+    "Mike Evans recorded five catches for 106 yards before exiting with a left Achilles injury. Deebo Samuel Sr. was listed as questionable with a right shoulder issue after the game. The defense forced a fumble that Nick Bosa recovered, helping to maintain the lead."
    ]
   },
   {
@@ -219,11 +226,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T21:25Z",
    "upcoming": true,
-   "head": "at Kansas City Chiefs (9–4)",
+   "head": "49ers aim to stay perfect at Arrowhead vs. Chiefs",
    "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
    "preview": [
-    "The San Francisco 49ers (13–1) visit the Kansas City Chiefs (9–4) at Arrowhead Stadium.",
-    "San Francisco 49ers: 1st in NFC West. Kansas City Chiefs: 2nd in AFC West."
+    "San Francisco (13-1) travels to Arrowhead Stadium to face the Kansas City Chiefs (9-4).",
+    "Key matchups include Brock Purdy versus Patrick Mahomes and the battle in the trenches between Trent Williams and the Chiefs’ defensive line. The 49ers will look to exploit Kansas City’s 16.6 points‑allowed average with their balanced attack.",
+    "Injury updates: Deebo Samuel Sr. and Mike Evans remain questionable (shoulder and Achilles, respectively). Jacob Cowing, Brandin Cooks and Kurtis Rourke are out. The Chiefs have several defensive players listed as questionable or on IR, but the 49ers’ defensive front remains healthy."
    ]
   },
   {
@@ -277,7 +285,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Mac Jones"
+   "bk": "Mac Jones",
+   "note": "career‑high 32 passing TDs on the season after throwing three in the Chargers win"
   },
   {
    "u": "off",
@@ -311,7 +320,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Kaelon Black"
+   "bk": "Kaelon Black",
+   "note": "826 rushing yards and 11 rushing TDs; 663 receiving yards this season"
   },
   {
    "u": "off",
@@ -341,7 +351,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Luke Farrell"
+   "bk": "Luke Farrell",
+   "note": "team leader with 762 receiving yards and 59 receptions"
   },
   {
    "u": "off",
@@ -454,10 +465,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Left Achilles",
+   "inj": "Questionable · Achilles",
    "x": 7,
    "y": 46,
-   "bk": "Demarcus Robinson"
+   "bk": "Demarcus Robinson",
+   "note": "746 receiving yards, 45 receptions; left game with Achilles issue"
   },
   {
    "u": "off",
@@ -485,10 +497,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Right Shoulder",
+   "inj": "Questionable · Shoulder",
    "x": 93,
    "y": 46,
-   "bk": "Jordan Watkins"
+   "bk": "Jordan Watkins",
+   "note": "475 receiving yards, 38 receptions; listed questionable with shoulder injury"
   },
   {
    "u": "off",
@@ -518,7 +531,8 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Brandin Cooks"
+   "bk": "Brandin Cooks",
+   "note": "253 receiving yards, 22 receptions"
   },
   {
    "u": "def",
@@ -622,7 +636,8 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Mykel Williams"
+   "bk": "Mykel Williams",
+   "note": "19 tackles, 5.0 sacks"
   },
   {
    "u": "def",
@@ -678,7 +693,8 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Nick Martin"
+   "bk": "Nick Martin",
+   "note": "121 tackles, 0.5 sacks"
   },
   {
    "u": "def",
@@ -860,7 +876,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "68.2% field goal conversion (15 of 22)"
   },
   {
    "u": "st",
@@ -1323,6 +1340,30 @@
  ],
  "trivia": [
   [
+   "13-1",
+   "current season record"
+  ],
+  [
+   "7",
+   "consecutive wins"
+  ],
+  [
+   "8-0",
+   "home record"
+  ],
+  [
+   "35",
+   "sacks recorded by the defense"
+  ],
+  [
+   "24",
+   "total takeaways (14 INT, 10 FR)"
+  ],
+  [
+   "148",
+   "point differential"
+  ],
+  [
    "+148",
    "point differential (427 scored, 279 allowed)"
   ],
@@ -1333,15 +1374,7 @@
   [
    "5–1",
    "on the road"
-  ],
-  [
-   "7",
-   "straight wins"
-  ],
-  [
-   "68.2%",
-   "field goals made (15 of 22)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

@@ -1,0 +1,83 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:25:07.188Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Panthers roll past Saints 52-35 in week 14 showdown",
+   "recap": [
+    "The Saints fell to 3-10 as Carolina piled up 52 points, matching a franchise record for a single game. Bryce Young threw for 312 yards and a career‑high four touchdowns while Chuba Hubbard rushed for 174 yards and three scores.",
+    "Spencer Rattler stepped in for the injured Tyler Shough and completed 327 yards, two touchdowns and two interceptions, adding two rushing scores. He became the fourth quarterback since 1950 to start his career 1-15.",
+    "Chris Olave was the Saints’ bright spot, hauling in seven catches for 146 yards and a touchdown. The defense forced six turnovers all season but could not stop the Panthers’ early lead, falling behind 14-0 in the first five minutes.",
+    "New Orleans’ offense never recovered, managing only 35 points and falling behind for the entire game. The loss extended the Saints’ skid to five straight and kept them winless at home this season (1‑6)."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Saints aim to snap skid at Tampa Bay",
+  "text": [
+   "New Orleans (3‑10) travels to Raymond James Stadium to face the Buccaneers (5‑8). Both teams sit in the lower half of the NFC South, and a win would give the Saints a chance to avoid a winless finish while keeping Tampa Bay within striking distance of a playoff spot.",
+   "Key matchups include the Saints’ pass rush led by Carl Granderson (10.5 sacks) and Chase Young (9 sacks) against Baker Mayfield and the Buccaneers’ offensive line. Watch Chris Olave, who posted 146 yards last week, as he battles the Bucs’ secondary anchored by Tykee Smith and Antoine Winfield Jr., both listed as questionable.",
+   "Injury updates: New Orleans enters the game with Jalen Moreno‑Cropper, Kelvin Banks Jr., Kaden Elliss, Charlie Smyth and Alvin Kamara all listed as questionable. Tampa Bay also has several players on the doubt list, including Bucky Irving and Alex Anzalone."
+  ]
+ },
+ "changes": [
+  "Spencer Rattler started at quarterback in place of injured Tyler Shough",
+  "Tyler Shough listed as out for the season",
+  "Kelvin Banks Jr. (OT) moved to questionable with a toe injury",
+  "Kaden Elliss (ILB) listed as questionable with a hamstring issue",
+  "Charlie Smyth (K) listed as questionable with a right hip injury",
+  "Alvin Kamara (RB) listed as questionable due to illness"
+ ],
+ "trivia": [
+  [
+   "1‑6",
+   "home record"
+  ],
+  [
+   "5",
+   "straight losses"
+  ],
+  [
+   "34",
+   "sacks recorded by the defense"
+  ],
+  [
+   "12",
+   "total takeaways (6 INT, 6 fumble recoveries)"
+  ],
+  [
+   "73.9%",
+   "field‑goal percentage (17 of 23)"
+  ],
+  [
+   "-82",
+   "point differential"
+  ]
+ ],
+ "players": {
+  "Chris Olave": {
+   "note": "Recorded 146 receiving yards and a touchdown in the week‑14 loss to Carolina"
+  },
+  "Spencer Rattler": {
+   "note": "Threw for 327 yards, two passing TDs, two interceptions and added two rushing scores"
+  },
+  "Carl Granderson": {
+   "note": "Leads the team with 10.5 sacks this season"
+  },
+  "Chase Young": {
+   "note": "Posted nine sacks, second‑most on the defense"
+  },
+  "Kaden Elliss": {
+   "inj": "hamstring"
+  },
+  "Kelvin Banks Jr.": {
+   "inj": "toe"
+  },
+  "Charlie Smyth": {
+   "inj": "right hip"
+  }
+ }
+}

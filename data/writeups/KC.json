@@ -1,0 +1,87 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:19:31.092Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Chiefs fall 30-20 to Bengals in AFC showdown",
+   "recap": [
+    "Patrick Mahomes threw for 243 yards, two touchdowns and two interceptions as Kansas City was unable to overcome a late surge by Cincinnati. The Chiefs led 20-13 early in the fourth quarter, but a Bryan Cook interception in the end zone and a Dexter Lawrence fumble recovery for a touchdown sealed the 30-20 loss.",
+    "Mahomes was 19 of 34 passing and became the first quarterback since 2021 to throw multiple interceptions in consecutive games. Kenneth Walker III was stopped for a 2-yard loss on first down and nearly threw a pick‑6 that would have tied the game at 98‑0.",
+    "The defeat dropped Kansas City to 9-4, leaving the Chiefs a game behind the division leader and snapping their perfect home record. The defense recorded 27 sacks on the season and forced 16 takeaways, but the Bengals' defense made the key plays when it mattered most."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Chiefs host Patriots in a battle for AFC West positioning",
+  "text": [
+   "Kansas City (9-4) stays second in the AFC West as they welcome New England (7-6) at Arrowhead. A win would keep the Chiefs within one game of the division lead and solidify their playoff seeding.",
+   "Key matchups include Mahomes versus Patriots safety Kyle Dugger and Travis Kelce testing New England’s secondary. The Chiefs’ defensive line, led by George Karlaftis (9.5 sacks), will look to pressure the questionable Patriots quarterback Tommy DeVito.",
+   "Injury updates: Chiefs linebacker Jeffrey Bassa is listed as questionable with an ankle injury, while the Patriots have several questionables on offense, including RB Rhamondre Stevenson (knee) and WR DeMario Douglas (ankle)."
+  ]
+ },
+ "changes": [
+  "Chiefs fell to 9-4 after a 30-20 loss at Cincinnati",
+  "Home record remains perfect at 5-0",
+  "Road record sits at 4-4 after the recent road defeat",
+  "Defense has accumulated 27 sacks and 16 takeaways this season",
+  "Mahomes threw multiple interceptions in consecutive games for the first time since 2021"
+ ],
+ "trivia": [
+  [
+   "9-4",
+   "current overall record"
+  ],
+  [
+   "5-0",
+   "perfect home record"
+  ],
+  [
+   "27",
+   "sacks recorded by the defense"
+  ],
+  [
+   "16",
+   "total takeaways (9 INT, 7 fumbles)"
+  ],
+  [
+   "+102",
+   "point differential (318 scored, 216 allowed)"
+  ],
+  [
+   "69.0%",
+   "field goal success rate (20 of 29)"
+  ]
+ ],
+ "players": {
+  "Patrick Mahomes": {
+   "note": "243 yards, 2 TDs, 2 INTs in the loss to Cincinnati"
+  },
+  "Kenneth Walker III": {
+   "note": "991 rushing yards, 8 TDs season total"
+  },
+  "Travis Kelce": {
+   "note": "771 receiving yards, 55 receptions"
+  },
+  "Rashee Rice": {
+   "note": "523 receiving yards, 45 receptions"
+  },
+  "Xavier Worthy": {
+   "note": "371 receiving yards, 38 receptions"
+  },
+  "George Karlaftis": {
+   "note": "49 tackles, 9.5 sacks"
+  },
+  "Chris Jones": {
+   "note": "27 tackles, 5.5 sacks"
+  },
+  "Nick Bolton": {
+   "note": "128 tackles, 1 sack"
+  },
+  "Jeffrey Bassa": {
+   "inj": "ankle"
+  }
+ }
+}

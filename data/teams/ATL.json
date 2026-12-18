@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Record fell to 3-10 after loss at Cleveland",
+   "Six straight defeats, now 1-6 at home",
+   "Andy Dalton's passing totals sit at 503 yards and 3 TDs",
+   "Bijan Robinson leads the team with 1,151 rushing yards",
+   "Drake London tops receiving with 1,123 yards"
+  ],
   "auto": true
  },
  "team": {
@@ -189,11 +195,12 @@
    "id": "401873110",
    "pf": 13,
    "pa": 27,
-   "head": "Andy Dalton throws for 250 yards, 2 TDs",
+   "head": "Falcons fall 27-13 at Cleveland, sixth straight loss",
    "recap": [
-    "The Atlanta Falcons fell to the Cleveland Browns 27–13 at Huntington Bank Field.",
-    "Falcons: Andy Dalton 23/41, 250 yds, 2 TD; Bijan Robinson 8 car, 31 yds; Drake London 8 rec, 126 yds, 1 TD.",
-    "Record after the game: 3–10."
+    "Kevin Stefanski's Falcons were shut out in the first half and could only answer with a late touchdown pass from Andy Dalton to Bijan Robinson. The Browns controlled the clock, holding the ball for nearly 42 minutes and limiting Atlanta to just 13 points.",
+    "Shedeur Sanders was efficient for Cleveland, completing 30 of 33 passes for 235 yards and a touchdown without an interception. The Browns scored on four of their first five possessions, building a 27-6 lead before the Falcons scored.",
+    "Atlanta's offense struggled to get going, managing only a 16-yard Drake London reception in the second quarter before the extra point was blocked. The Falcons' defense could not contain the Browns' ground game, allowing multiple long drives.",
+    "The loss drops Atlanta to 3-10, extends the losing streak to six games, and leaves the team 1-6 at home. The Falcons remain 15th in the NFC."
    ]
   },
   {
@@ -203,11 +210,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "at Washington Commanders (6–6–1)",
+   "head": "Falcons aim to snap skid in Washington",
    "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "The Atlanta Falcons (3–10) visit the Washington Commanders (6–6–1) at Northwest Stadium.",
-    "Atlanta Falcons: 15th in the NFC. Washington Commanders: 2nd in NFC East."
+    "Atlanta (3-10) travels to Northwest Stadium to face the Washington Commanders (6-6-1). Both teams are fighting for pride as the Falcons try to halt a six‑game losing streak while the Commanders look to solidify a .500 record in the NFC East.",
+    "Key matchups include Andy Dalton versus Commanders quarterback Jayden Daniels and the Falcons' receiving corps—Drake London and Jahan Dotson—against Washington's deep threat Stefon Diggs. Bijan Robinson will again be the focal point of the ground attack.",
+    "Injury concerns for Atlanta: C.J. Henderson (CB) is questionable with a knee issue, Kendal Daniels (LB) is questionable with an Achilles injury, Zachariah Branch (WR) is questionable with a hamstring strain, and Brian Robinson Jr. remains on injured reserve with a hamstring. Washington also lists several players as questionable, but only Atlanta's injuries are noted here."
    ]
   },
   {
@@ -270,7 +278,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Jack Strand"
+   "bk": "Jack Strand",
+   "note": "has thrown for 503 yards and 3 passing touchdowns this season"
   },
   {
    "u": "off",
@@ -304,7 +313,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Khalil Herbert"
+   "bk": "Khalil Herbert",
+   "note": "rushed for 1,151 yards and 7 touchdowns, the team's leading rusher"
   },
   {
    "u": "off",
@@ -335,7 +345,8 @@
    "inj": "Questionable",
    "x": 80,
    "y": 48,
-   "bk": "Charlie Woerner"
+   "bk": "Charlie Woerner",
+   "note": "has 361 receiving yards on 39 receptions"
   },
   {
    "u": "off",
@@ -450,7 +461,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Chris Blair"
+   "bk": "Chris Blair",
+   "note": "leads the team with 1,123 receiving yards on 72 catches"
   },
   {
    "u": "off",
@@ -480,7 +492,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Olamide Zaccheaus"
+   "bk": "Olamide Zaccheaus",
+   "note": "has 423 receiving yards on 20 catches"
   },
   {
    "u": "off",
@@ -504,10 +517,11 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Hamstring",
+   "inj": "Questionable · hamstring",
    "x": 19,
    "y": 54,
-   "bk": "Beaux Collins"
+   "bk": "Beaux Collins",
+   "note": "has 100 receiving yards on 15 catches"
   },
   {
    "u": "def",
@@ -642,7 +656,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Achilles",
+   "inj": "Questionable · achilles",
    "x": 40,
    "y": 56,
    "bk": "Josh Woods"
@@ -788,7 +802,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 93,
    "y": 44,
    "bk": "Mike Hughes"
@@ -1278,6 +1292,30 @@
  ],
  "trivia": [
   [
+   "6",
+   "straight losses"
+  ],
+  [
+   "1-6",
+   "home record"
+  ],
+  [
+   "72.7%",
+   "field goal conversion rate (16 of 22)"
+  ],
+  [
+   "25",
+   "sacks recorded by the defense"
+  ],
+  [
+   "11",
+   "takeaways (4 INT, 7 fumble recoveries)"
+  ],
+  [
+   "-93",
+   "point differential"
+  ],
+  [
    "-93",
    "point differential (240 scored, 333 allowed)"
   ],
@@ -1288,15 +1326,7 @@
   [
    "2–4",
    "on the road"
-  ],
-  [
-   "6",
-   "straight losses"
-  ],
-  [
-   "72.7%",
-   "field goals made (16 of 22)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

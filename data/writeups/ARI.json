@@ -1,0 +1,96 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:09:55.418Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "13": {
+   "head": "Cardinals rally for dramatic 39-38 win over Eagles",
+   "recap": [
+    "Arizona snapped a 12-game home losing streak and a four-game overall skid with a 39-38 comeback victory over Philadelphia. Kedon Slovis threw for 309 yards, three touchdowns and one interception in his first NFL start, becoming the sixth non‑replacement quarterback since 1950 to throw for 300+ yards with three TDs and win his debut.",
+    "Tyler Allgeier powered the ground game with 141 rushing yards and a touchdown, while Trey McBride added a 29‑yard touchdown catch. Reggie Virgil hauled in a 91‑yard touchdown pass, his second of the game, and caught a second touchdown earlier for 114 receiving yards total.",
+    "Mack Wilson Sr. sealed the win with two fourth‑quarter interceptions, the second setting up Chad Ryland’s go‑ahead 32‑yard field goal with 1:12 left. The Cardinals improved to 4‑9 and earned a bye week before facing the Jets."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Cardinals host Jets in a battle for playoff hopes",
+  "text": [
+   "Arizona (4‑9) will look to build momentum against the New York Jets (4‑9) at State Farm Stadium. Both clubs sit in the middle of their divisions, and a win keeps slim postseason hopes alive.",
+   "Key matchups include the Cardinals’ passing attack led by Slovis and McBride versus the Jets’ secondary anchored by Geno Smith’s receivers. On defense, Arizona’s pass rush, highlighted by Walter Nolen III and Zaven Collins, will test the Jets’ offensive line and rookie QB.",
+   "Injury concerns: safety Wydett Williams Jr. is questionable with a knee issue, running back Bam Knight is questionable with a back injury, and backup quarterback Carson Beck is also questionable with a back strain. The Jets list several players out, but the Cardinals must stay healthy to compete."
+  ]
+ },
+ "changes": [
+  "Ended a 12‑game home losing streak with the win over Philadelphia",
+  "Snapped a four‑game overall losing streak",
+  "Improved to 4‑9 overall, 1‑5 at home, 3‑4 on the road",
+  "Kedon Slovis earned his first career start and win",
+  "Earned a bye week after the victory"
+ ],
+ "trivia": [
+  [
+   "309",
+   "passing yards by Slovis in his first start"
+  ],
+  [
+   "141",
+   "rushing yards by Allgeier in the win"
+  ],
+  [
+   "91",
+   "yard touchdown reception by Reggie Virgil"
+  ],
+  [
+   "24",
+   "sacks recorded by the Cardinals defense this season"
+  ],
+  [
+   "13",
+   "takeaways (7 INT, 6 fumble recoveries)"
+  ],
+  [
+   "93.1%",
+   "field goal percentage (27 of 29)"
+  ]
+ ],
+ "players": {
+  "Kedon Slovis": {
+   "note": "threw for 309 yards, three TDs and one INT in his first NFL start"
+  },
+  "Tyler Allgeier": {
+   "note": "rushed for 141 yards and a touchdown in the win over the Eagles"
+  },
+  "Trey McBride": {
+   "note": "caught a 29‑yard TD pass and finished the season with 820 receiving yards"
+  },
+  "Reggie Virgil": {
+   "note": "had 114 receiving yards and two TD catches, including a 91‑yard score"
+  },
+  "Mack Wilson Sr.": {
+   "note": "recorded two fourth‑quarter interceptions to secure the win"
+  },
+  "Walter Nolen III": {
+   "note": "registered 33 tackles and three sacks on the defensive line"
+  },
+  "Zaven Collins": {
+   "note": "posted 35 tackles and three sacks this season"
+  },
+  "Budda Baker": {
+   "note": "led the secondary with 88 tackles and 3.5 sacks"
+  },
+  "Wydett Williams Jr.": {
+   "inj": "knee"
+  },
+  "Bam Knight": {
+   "inj": "back"
+  },
+  "Carson Beck": {
+   "inj": "back"
+  },
+  "Cody Simon": {
+   "inj": "shoulder"
+  }
+ }
+}

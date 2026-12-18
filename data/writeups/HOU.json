@@ -1,0 +1,88 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:17:08.620Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Commanders rally in OT, beat Texans 22-19 on the road",
+   "recap": [
+    "Washington used a ground‑and‑pound approach to upset Houston 22-19 in overtime on Sunday. The Commanders ran for 130 yards, highlighted by Jacory Croskey‑Merritt’s 56‑yard rush that set up a short touchdown and kept the Texans’ pass rush at bay.",
+    "C.J. Stroud threw for 254 yards and a touchdown, but a late interception by rookie linebacker Sonny Styles set up Washington’s go‑ahead score. Houston’s only touchdown came on a 6‑yard pass to an unnamed receiver early in the first quarter.",
+    "Ka’imi Fairbairn was perfect on the day, converting four field goals, but the Texans could not stop the run in the fourth quarter and overtime, falling to 5‑8 and ending any playoff hopes."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Texans look to bounce back against Jaguars in Sunday showdown",
+  "text": [
+   "Houston (5‑8) hosts Jacksonville (9‑4) at Reliant Stadium Sunday. The Jaguars sit third in the AFC and bring a potent offense that averages 27.7 points per game, while the Texans have struggled defensively, allowing 21.5 points per game.",
+   "Key matchups include the Texans’ pass rush led by Will Anderson Jr. (11.5 sacks) versus Jacksonville’s offensive line and the battle in the secondary between Derek Stingley Jr. and Jaguars receiver Parker Washington. Expect the Jaguars to test Houston’s secondary with their aerial attack.",
+   "Injury concerns for Houston: Henry To’oTo’o (LB) is questionable with a hand injury, Christian Barmore (DT) questionable with a knee, Xavier Hutchinson (WR) questionable with a hip, Tank Dell (WR) questionable with a shoulder, and Marlin Klein (TE) questionable with a concussion."
+  ]
+ },
+ "changes": [
+  "Record fell to 5‑8 after a second straight loss",
+  "Field‑goal accuracy sits at 90.6% (29 of 32)",
+  "Defense has recorded 38 sacks and 11 takeaways this season",
+  "Houston is 2‑4 at home and 3‑4 on the road",
+  "Two consecutive overtime games (weeks 13 and 14)"
+ ],
+ "trivia": [
+  [
+   "5‑8",
+   "current season record"
+  ],
+  [
+   "38",
+   "sacks recorded by the defense"
+  ],
+  [
+   "11",
+   "total takeaways (7 INT, 4 fumble recoveries)"
+  ],
+  [
+   "90.6%",
+   "field‑goal success rate"
+  ],
+  [
+   "+34",
+   "point differential (314 scored, 280 allowed)"
+  ],
+  [
+   "2‑4",
+   "home record"
+  ]
+ ],
+ "players": {
+  "C.J. Stroud": {
+   "note": "Threw for 254 yards and a touchdown in the overtime loss to Washington"
+  },
+  "Will Anderson Jr.": {
+   "note": "Led the defense with 11.5 sacks this season"
+  },
+  "Ka'imi Fairbairn": {
+   "note": "Made four field goals, including a 55‑yard attempt, against Washington"
+  },
+  "Nico Collins": {
+   "note": "Leads the team with 736 receiving yards"
+  },
+  "Xavier Hutchinson": {
+   "note": "Questionable with a hip injury; has 499 receiving yards",
+   "inj": "hip"
+  },
+  "Dalton Schultz": {
+   "note": "Top tight end with 448 receiving yards"
+  },
+  "Derek Stingley Jr.": {
+   "note": "Recorded 41 tackles and an interception this season"
+  },
+  "Henry To'oTo'o": {
+   "inj": "hand"
+  },
+  "Christian Barmore": {
+   "inj": "knee"
+  }
+ }
+}

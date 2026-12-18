@@ -1,0 +1,88 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:13:05.953Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Burrow, Bengals hold off Mahomes, Chiefs 30-20",
+   "recap": [
+    "Joe Burrow threw for 217 yards and added a 1‑yard rushing TD as Cincinnati beat Kansas City 30‑20, pulling within a half‑game of the AFC North lead. The Bengals ran the ball 31 times for 4.2 yards per carry, with Chase Brown hitting a season‑high 80 yards and a 1‑yard TD in the third quarter.",
+    "The defense made the difference, with Bryan Cook intercepting Mahomes in the end zone late in the fourth and Dexter Lawrence scoring on a fumble recovery in the end zone as time expired. Lawrence recorded his first career TD and added to his 6.0 sack total for the season.",
+    "Cincinnati improved to 9‑4, scoring 357 points while allowing 271, and posted a +86 point differential. The win kept the Bengals at 5‑1 at home and 4‑3 on the road."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Bengals travel to Panthers in late‑season showdown",
+  "text": [
+   "Cincinnati (9‑4) heads to Bank of America Stadium to take on Carolina (7‑6) in a game that could affect AFC playoff seeding. Both clubs sit near the middle of their conferences, so a win keeps the Bengals in the hunt for the division crown.",
+   "Key matchups include the Bengals' pass rush versus the Panthers' offensive line. Boye Mafe (13.5 sacks) and Dexter Lawrence (6.0 sacks) will look to pressure Bryce Young, while Carolina's defensive end Derrick Brown is listed as questionable with a calf issue.",
+   "Injury notes: Joe Burrow is questionable with rib soreness, and Samaje Perine is questionable with a hip injury. On defense, Oren Burks remains on IR with a groin injury, and B.J. Hill is a question mark due to illness."
+  ]
+ },
+ "changes": [
+  "Bengals improved to 9‑4 overall, 5‑1 at home",
+  "Defense recorded 35 sacks this season",
+  "Field goal accuracy rose to 95.5% (21 of 22)",
+  "Dexter Lawrence scored his first career defensive TD",
+  "Chase Brown posted a season‑high 80 rushing yards"
+ ],
+ "trivia": [
+  [
+   "30",
+   "points scored in the win over Kansas City"
+  ],
+  [
+   "35",
+   "sacks recorded by the Bengals defense"
+  ],
+  [
+   "9‑4",
+   "current record entering week 15"
+  ],
+  [
+   "95.5%",
+   "field goal success rate (21 of 22)"
+  ],
+  [
+   "4.2",
+   "yards per carry in the Chiefs game"
+  ],
+  [
+   "13.5",
+   "sacks by Boye Mafe this season"
+  ]
+ ],
+ "players": {
+  "Joe Burrow": {
+   "note": "completed 20 of 31 passes for 217 yards and added a 1‑yard rushing TD",
+   "inj": "ribs"
+  },
+  "Chase Brown": {
+   "note": "tied a season‑high with 80 rushing yards and scored his second TD"
+  },
+  "Ja'Marr Chase": {
+   "note": "led the team with 1,176 receiving yards"
+  },
+  "Tee Higgins": {
+   "note": "second‑leading receiver with 913 yards"
+  },
+  "Boye Mafe": {
+   "note": "registered 13.5 sacks, the most on the team"
+  },
+  "Dexter Lawrence II": {
+   "note": "scored his first defensive touchdown on a fumble recovery"
+  },
+  "Bryan Cook": {
+   "note": "made the game‑saving interception in the end zone"
+  },
+  "Evan McPherson": {
+   "note": "hit three field goals, including a 48‑yard kick"
+  },
+  "Mike Gesicki": {
+   "note": "caught 29 passes for 400 yards this season"
+  }
+ }
+}

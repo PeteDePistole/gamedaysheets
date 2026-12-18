@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 16",
-  "changes": [],
+  "changes": [
+   "Record fell to 2‑12, still 0‑7 at home",
+   "Field‑goal accuracy now 88.9% (24/27)",
+   "Defense posted 27 sacks and forced 19 takeaways",
+   "Herbert's season totals: 2,603 passing yards, 13 TDs",
+   "Omarion Hampton leads rushing with 808 yards"
+  ],
   "auto": true
  },
  "team": {
@@ -205,11 +211,11 @@
    "id": "401873124",
    "pf": 21,
    "pa": 31,
-   "head": "Justin Herbert throws for 291 yards, 2 TDs",
+   "head": "Chargers fall 31-21 at home, slide to 0-7 in SoFi Stadium",
    "recap": [
-    "The Los Angeles Chargers fell to the San Francisco 49ers 31–21 at SoFi Stadium.",
-    "Chargers: Justin Herbert 29/45, 291 yds, 2 TD; Omarion Hampton 12 car, 44 yds; Quentin Johnston 6 rec, 62 yds.",
-    "Record after the game: 2–12."
+    "The Los Angeles Chargers lost to the San Francisco 49ers 31-21 on Thursday night, dropping to 2-12 overall and 0-7 at home. Justin Herbert threw for 291 yards and two touchdowns but was sacked four times as the 49ers' defense dominated the line of scrimmage.",
+    "San Francisco built a 28-7 lead before the Chargers rallied late, with Derius Davis catching a 14‑yard pass from Herbert and a two‑point conversion to make it 31-15. Donte Jackson returned a blocked field‑goal attempt 54 yards for a Chargers touchdown, but the comeback fell short.",
+    "The Bolts were held to just 58 rushing yards, with Omarion Hampton limited to 44 yards on the ground. The 49ers forced a fumble on Hampton that set up an early touchdown, and their defense recorded multiple sacks and turnovers to seal the win."
    ]
   },
   {
@@ -219,11 +225,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "at Miami Dolphins (1–12)",
+   "head": "Chargers head to Miami to try to snap home losing streak",
    "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
    "preview": [
-    "The Los Angeles Chargers (2–12) visit the Miami Dolphins (1–12) at Hard Rock Stadium.",
-    "Los Angeles Chargers: 4th in AFC West. Miami Dolphins: 4th in AFC East."
+    "Los Angeles (2‑12) travels to Hard Rock Stadium to face the Miami Dolphins (1‑12) on Sunday. Both clubs sit near the bottom of their divisions, and a win would give the Chargers a rare road victory and keep their slim hopes of finishing above last place alive.",
+    "Key matchups include Justin Herbert versus Miami's secondary and the Chargers' run game with Omarion Hampton against a Dolphins defense that has allowed 26.4 points per game. The battle in the trenches will feature the Chargers' offensive line—Joe Alt, Cole Strange, Kayode Awosika, and Trey Pipkins III—trying to protect Herbert after a week with Jake Browning listed out.",
+    "Injury notes: Donte Jackson (CB) is questionable with a hamstring strain, RJ Mickens (S) is questionable with a lower‑leg issue, and Tre' Harris (WR) is out with a back injury. Miami also deals with question marks at quarterback Kyle McCord and tight end Greg Dulcich."
    ]
   },
   {
@@ -276,7 +283,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "DJ Uiagalelei"
+   "bk": "DJ Uiagalelei",
+   "note": "Passed for 2,603 yards and 13 touchdowns this season"
   },
   {
    "u": "off",
@@ -310,7 +318,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Keaton Mitchell"
+   "bk": "Keaton Mitchell",
+   "note": "Leads the team with 808 rushing yards and six rushing TDs"
   },
   {
    "u": "off",
@@ -451,7 +460,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Derius Davis"
+   "bk": "Derius Davis",
+   "note": "Top receiver with 566 yards and 39 catches"
   },
   {
    "u": "off",
@@ -481,7 +491,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "KeAndre Lambert-Smith"
+   "bk": "KeAndre Lambert-Smith",
+   "note": "Second‑leading receiver with 514 yards and 29 catches"
   },
   {
    "u": "off",
@@ -505,7 +516,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Back",
+   "inj": "Out · back",
    "x": 19,
    "y": 54,
    "bk": "Luke Grimm"
@@ -703,7 +714,8 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Akheem Mesidor"
+   "bk": "Akheem Mesidor",
+   "note": "Recorded 6 sacks, the most on the defense"
   },
   {
    "u": "def",
@@ -729,7 +741,8 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Avery Smith"
+   "bk": "Avery Smith",
+   "note": "Four interceptions and 58 tackles from cornerback"
   },
   {
    "u": "def",
@@ -797,7 +810,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Hamstring",
+   "inj": "Questionable · hamstring",
    "x": 93,
    "y": 44,
    "bk": "Isas Waxter"
@@ -1314,6 +1327,30 @@
  ],
  "trivia": [
   [
+   "2-12",
+   "current overall record"
+  ],
+  [
+   "0-7",
+   "home record, winless at SoFi Stadium"
+  ],
+  [
+   "27",
+   "sacks recorded by the defense"
+  ],
+  [
+   "19",
+   "total takeaways (11 INT, 8 fumble recoveries)"
+  ],
+  [
+   "88.9%",
+   "field‑goal success rate"
+  ],
+  [
+   "-118",
+   "point differential (252 scored, 370 allowed)"
+  ],
+  [
    "-118",
    "point differential (252 scored, 370 allowed)"
   ],
@@ -1324,11 +1361,7 @@
   [
    "2–5",
    "on the road"
-  ],
-  [
-   "88.9%",
-   "field goals made (24 of 27)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Record improved to 8‑5 after a 38‑10 win over the Giants",
+   "Two straight victories, extending winning streak to four games overall",
+   "Field‑goal accuracy now 87.5% (21 of 24) this season",
+   "Defensive takeaways up to 19 (13 INT, 6 FR)",
+   "Leonard Williams added a sack, bringing his total to 4 for the year"
+  ],
   "auto": true
  },
  "team": {
@@ -193,11 +199,11 @@
    "id": "401873121",
    "pf": 38,
    "pa": 10,
-   "head": "Sam Darnold throws for 234 yards, 5 TDs",
+   "head": "Seahawks dominate Giants 38-10, Smith‑Njigba ties franchise TD record",
    "recap": [
-    "The Seattle Seahawks beat the New York Giants 38–10 at Lumen Field.",
-    "Seahawks: Sam Darnold 14/18, 234 yds, 5 TD; Emanuel Wilson 10 car, 72 yds; Jaxon Smith-Njigba 7 rec, 171 yds, 3 TD.",
-    "Record after the game: 8–5."
+    "Seattle rolled to a 38‑10 victory at Lumen Field, improving to 8‑5 and keeping the NFC wild‑card race alive. Sam Darnold was flawless, completing 14 of 18 passes for 234 yards and five touchdowns, matching the franchise mark for TD passes in a game.",
+    "Jaxon Smith‑Njigba was the offensive catalyst, hauling in seven receptions for 171 yards and three scores, including an 89‑yard strike that set a personal career long. His 14 touchdown catches now tie Doug Baldwin’s single‑season franchise record.",
+    "The defense forced six sacks on Giants quarterback J.J. McCarthy and added two interceptions, while Devon Witherspoon contributed his third sack of the season. Special teams sparked early with a blocked punt recovered for a touchdown and a 49‑yard kickoff return by Rashid Shaheed."
    ]
   },
   {
@@ -207,11 +213,12 @@
    "label": "SAT 12/19",
    "kick": "2026-12-19T22:00Z",
    "upcoming": true,
-   "head": "at Philadelphia Eagles (4–9)",
+   "head": "Seahawks travel to Philadelphia seeking fourth straight win",
    "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
    "preview": [
-    "The Seattle Seahawks (8–5) visit the Philadelphia Eagles (4–9) at Lincoln Financial Field.",
-    "Seattle Seahawks: 2nd in NFC West. Philadelphia Eagles: 4th in NFC East."
+    "Seattle (8‑5) heads to Lincoln Financial Field to face a struggling Eagles squad (4‑9). A win would give the Seahawks their fourth straight victory and solidify a shot at the final NFC wild‑card spot.",
+    "Key matchups include Darnold versus Eagles backup Joe Milton III and the battle between Smith‑Njigba and Philadelphia’s secondary, which has been missing several starters. The Seahawks’ defensive line, led by Byron Murphy II’s 7 sacks, will look to pressure the Eagles’ offense that has allowed 26.2 points per game.",
+    "Injuries to watch: Seattle’s Zach Charbonnet is questionable with a knee issue, and Jarran Reed remains a toe question. Philadelphia is without CB Kelee Ringo and TE Dallas Goedert, while CB Jonathan Jones is listed as questionable."
    ]
   },
   {
@@ -274,7 +281,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Jalen Milroe"
+   "bk": "Jalen Milroe",
+   "note": "Completed 14 of 18 passes for 234 yards and five touchdowns, a perfect passer rating of 158.3."
   },
   {
    "u": "off",
@@ -306,10 +314,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 62,
    "y": 71,
-   "bk": "Emanuel Wilson"
+   "bk": "Emanuel Wilson",
+   "note": "Rushed for 428 yards and two touchdowns this season; listed as questionable with a knee injury."
   },
   {
    "u": "off",
@@ -510,7 +519,8 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Jake Bobo"
+   "bk": "Jake Bobo",
+   "note": "Recorded 324 receiving yards and a touchdown in the Giants win."
   },
   {
    "u": "def",
@@ -536,7 +546,8 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "Mike Morris"
+   "bk": "Mike Morris",
+   "note": "Recorded 34 tackles and four sacks."
   },
   {
    "u": "def",
@@ -562,7 +573,8 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "Brandon Pili"
+   "bk": "Brandon Pili",
+   "note": "Posted 7 sacks on the season, including a sack in the Giants game."
   },
   {
    "u": "def",
@@ -586,10 +598,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Toe",
+   "inj": "Questionable · toe",
    "x": 64,
    "y": 40,
-   "bk": "Rylie Mills"
+   "bk": "Rylie Mills",
+   "note": "Has 20 tackles and one sack; listed as questionable with a toe injury."
   },
   {
    "u": "def",
@@ -613,10 +626,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Shoulder",
+   "inj": "Out · shoulder",
    "x": 20,
    "y": 40,
-   "bk": "Dante Fowler Jr."
+   "bk": "Dante Fowler Jr.",
+   "note": "Out with a shoulder injury after posting 31 tackles and two sacks."
   },
   {
    "u": "def",
@@ -676,7 +690,8 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Patrick O'Connell"
+   "bk": "Patrick O'Connell",
+   "note": "Tallied 123 tackles and three sacks this year."
   },
   {
    "u": "def",
@@ -736,7 +751,8 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Nehemiah Pritchett"
+   "bk": "Nehemiah Pritchett",
+   "note": "Added his third sack of the season and helped block a punt against New York."
   },
   {
    "u": "def",
@@ -1320,6 +1336,30 @@
  ],
  "trivia": [
   [
+   "14",
+   "Smith‑Njigba’s touchdown receptions tie franchise single‑season record"
+  ],
+  [
+   "5",
+   "Darnold’s touchdown passes match the Seahawks’ single‑game record"
+  ],
+  [
+   "36",
+   "Total sacks recorded by Seattle’s defense"
+  ],
+  [
+   "99",
+   "Point differential (+99) after 13 games"
+  ],
+  [
+   "21",
+   "Field goals made this season"
+  ],
+  [
+   "2‑3",
+   "Seattle’s road record"
+  ],
+  [
    "+99",
    "point differential (314 scored, 215 allowed)"
   ],
@@ -1330,15 +1370,7 @@
   [
    "2–3",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "87.5%",
-   "field goals made (21 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

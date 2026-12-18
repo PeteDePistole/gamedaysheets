@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Patriots fell to 7‑6 after a 10‑9 loss to Minnesota",
+   "Andy Borregales improved field‑goal percentage to 85.7% (18/21)",
+   "Rhamondre Stevenson listed as questionable with a knee issue",
+   "DeMario Douglas moved to questionable with an ankle injury",
+   "Matt Pryor and Morgan Moses added to the injury report"
+  ],
   "auto": true
  },
  "team": {
@@ -192,11 +198,12 @@
    "id": "401873109",
    "pf": 9,
    "pa": 10,
-   "head": "Tommy DeVito throws for 163 yards",
+   "head": "Patriots fall 10-9 to Vikings in defensive battle",
    "recap": [
-    "The New England Patriots fell to the Minnesota Vikings 10–9 at Gillette Stadium.",
-    "Patriots: Tommy DeVito 16/33, 163 yds, 2 INT; Rhamondre Stevenson 13 car, 34 yds; Romeo Doubs 4 rec, 54 yds.",
-    "Record after the game: 7–6."
+    "Andy Borregales accounted for all three New England points, converting field goals from 47, 60 and 29 yards, but the offense could not reach the end zone as Tommy DeVito threw an interception with 47 seconds left.",
+    "DeVito finished 16 of 33 for 163 yards and was held to just 54 rushing yards on 23 carries, extending the Patriots' six‑quarter stretch without a touchdown that began after the second‑half win over Buffalo.",
+    "New England forced three turnovers – two interceptions by Christian Gonzalez and a fumble recovery by Kevin Byard – but managed only five of 15 third‑down conversions and 11 first downs overall.",
+    "The Vikings' defense, second‑best in fewest yards allowed and league‑leading in sacks, limited the Patriots and secured a 10-9 victory, leaving New England at 7‑6."
    ]
   },
   {
@@ -206,11 +213,12 @@
    "label": "MON 12/21",
    "kick": "2026-12-22T01:15Z",
    "upcoming": true,
-   "head": "at Kansas City Chiefs (9–4)",
+   "head": "Patriots aim to snap skid at Chiefs",
    "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
    "preview": [
-    "The New England Patriots (7–6) visit the Kansas City Chiefs (9–4) at Arrowhead Stadium.",
-    "New England Patriots: 2nd in AFC East. Kansas City Chiefs: 2nd in AFC West."
+    "New England (7‑6) travels to Arrowhead to face the 9‑4 Chiefs, a game that could determine AFC East seeding and keep the Patriots in the playoff hunt.",
+    "Key matchups include DeVito versus Patrick Mahomes and the Patriots' run game with Rhamondre Stevenson against Kansas City’s stout defensive line anchored by Jeffrey Bassa (questionable, ankle).",
+    "Injury concerns for New England: DeMario Douglas (WR, ankle), Stevenson (RB, knee), Matt Pryor (OT, thumb) and Morgan Moses (OT, knee) are all listed as questionable."
    ]
   },
   {
@@ -273,7 +281,8 @@
    "inj": "Questionable",
    "x": 50,
    "y": 70,
-   "bk": "Behren Morton"
+   "bk": "Behren Morton",
+   "note": "Completed 16 of 33 passes for 163 yards but threw a game‑ending interception."
   },
   {
    "u": "off",
@@ -305,10 +314,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 62,
    "y": 71,
-   "bk": "Corey Kiner"
+   "bk": "Corey Kiner",
+   "note": "Rushed for 638 yards and five touchdowns this season."
   },
   {
    "u": "off",
@@ -338,7 +348,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Eli Raridon"
+   "bk": "Eli Raridon",
+   "note": "Top tight end with 497 yards and 44 receptions."
   },
   {
    "u": "off",
@@ -405,10 +416,11 @@
    "exp": 9,
    "col": "TCU",
    "st": [],
-   "inj": "Questionable · Thumb",
+   "inj": "Questionable · thumb",
    "x": 60,
    "y": 48,
-   "bk": "Ben Brown"
+   "bk": "Ben Brown",
+   "note": "Right guard on the injury report with a thumb issue."
   },
   {
    "u": "off",
@@ -423,10 +435,11 @@
    "exp": 13,
    "col": "Virginia",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 70,
    "y": 48,
-   "bk": "Caleb Lomu"
+   "bk": "Caleb Lomu",
+   "note": "Starting right tackle listed as questionable with a knee injury."
   },
   {
    "u": "off",
@@ -514,10 +527,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 19,
    "y": 54,
-   "bk": "A.J. Brown"
+   "bk": "A.J. Brown",
+   "note": "Leads the team with 583 receiving yards on 42 catches."
   },
   {
    "u": "def",
@@ -566,7 +580,8 @@
    "inj": "Questionable",
    "x": 50,
    "y": 40,
-   "bk": "Eric Gregory"
+   "bk": "Eric Gregory",
+   "note": "Recorded 30 tackles and 1.5 sacks from the interior line."
   },
   {
    "u": "def",
@@ -770,7 +785,8 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Mike Brown"
+   "bk": "Mike Brown",
+   "note": "Recovered a fumble against Minnesota, contributing to three takeaways."
   },
   {
    "u": "def",
@@ -796,7 +812,8 @@
    ],
    "x": 93,
    "y": 44,
-   "bk": "Channing Canada"
+   "bk": "Channing Canada",
+   "note": "Recorded an interception that set up a Patriots field goal."
   },
   {
    "u": "st",
@@ -847,7 +864,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made three field goals (47, 60, 29 yards) to score all Patriots points."
   },
   {
    "u": "st",
@@ -1295,6 +1313,30 @@
  ],
  "trivia": [
   [
+   "7‑6",
+   "current record after week 14"
+  ],
+  [
+   "5",
+   "point differential (+5) for the season"
+  ],
+  [
+   "31",
+   "sacks recorded by the defense"
+  ],
+  [
+   "17",
+   "total takeaways (11 INT, 6 FR)"
+  ],
+  [
+   "85.7%",
+   "field‑goal success rate"
+  ],
+  [
+   "4‑2",
+   "home record"
+  ],
+  [
    "+5",
    "point differential (291 scored, 286 allowed)"
   ],
@@ -1305,11 +1347,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "85.7%",
-   "field goals made (18 of 21)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

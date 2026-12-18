@@ -1,0 +1,95 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:30:43.172Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Mayfield's last‑second TD pass to Otton lifts Bucs 33‑32 over Ravens",
+   "recap": [
+    "Baker Mayfield delivered a walk‑off strike as he scrambled and found tight end Cade Otton for a 10‑yard touchdown with zero seconds left, giving Tampa Bay a 33‑32 win at Baltimore. The play was upheld after replay, handing the Ravens their eighth straight loss.",
+    "Mayfield finished with 306 passing yards and four touchdowns, including a 5‑yard score to Ted Hurst III that briefly put the Bucs within three. The Ravens intercepted Mayfield six times and sacked him six, but a late interception by Al‑Quadin Muhammad set up the final drive.",
+    "Bucky Irving was limited to 48 rushing yards, the first time in seven games he failed to reach 100 yards from scrimmage. Tampa Bay improved to 5‑8, staying within two games of first place in the NFC South and extending their winning streak to two.",
+    "The game featured a defensive two‑point conversion by the Ravens after a blocked extra point, but the Bucs answered with a fourth‑down conversion and the decisive touchdown on the final play."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Bucs host Saints in a battle for NFC South positioning",
+  "text": [
+   "The Buccaneers (5‑8) will try to keep their two‑game winning streak alive when they host the New Orleans Saints (3‑10) on Sunday at Raymond James Stadium. Both teams are fighting for the last spots in the division, and a win could move Tampa Bay into a tie for third place.",
+   "Key matchups include Mayfield versus the Saints' backup quarterback situation and the Bucs' receiving corps led by Emeka Egbuka (466 yards) and Cade Otton (402 yards) against New Orleans' deep threat Chris Olave. The defensive battle will feature Tampa Bay's pass rush with Yaya Diaby (4.5 sacks) and the Saints' secondary, which is dealing with several questionable starters.",
+   "Injury concerns for Tampa Bay remain: Tykee Smith (SS), Bucky Irving (RB), Antoine Winfield Jr. (FS) and Alex Anzalone (ILB) are all listed as questionable with ankle issues, and Justin Skule (OT) is questionable with a calf strain. New Orleans also has several questionables, including WR Juwan Johnson and RB Alvin Kamara."
+  ]
+ },
+ "changes": [
+  "Improved to 5‑8 overall, two straight wins after a 33‑32 comeback",
+  "Field goal accuracy now 92.3% (24 of 26) after recent success",
+  "Defense recorded 23 sacks and 27 takeaways (19 INT, 8 FR) this season",
+  "Offense averaging 22.8 points per game, up from previous week",
+  "Bucs now 2‑5 at home and 3‑3 on the road"
+ ],
+ "trivia": [
+  [
+   "5‑8",
+   "current season record"
+  ],
+  [
+   "22.8",
+   "points per game scored"
+  ],
+  [
+   "22.4",
+   "points per game allowed"
+  ],
+  [
+   "23",
+   "sacks recorded by the defense"
+  ],
+  [
+   "27",
+   "total takeaways (19 INT, 8 fumble recoveries)"
+  ],
+  [
+   "92.3%",
+   "field goal success rate (24/26)"
+  ]
+ ],
+ "players": {
+  "Baker Mayfield": {
+   "note": "Threw for 306 yards and four TDs, including the game‑winning pass to Otton"
+  },
+  "Cade Otton": {
+   "note": "Caught the walk‑off 10‑yard TD, finishing the season with 402 receiving yards"
+  },
+  "Emeka Egbuka": {
+   "note": "Team leader in receiving yards with 466 and 50 catches"
+  },
+  "Bucky Irving": {
+   "note": "Rushed for 1,170 yards and 10 TDs this season; held to 48 yards vs. BAL",
+   "inj": "ankle"
+  },
+  "Yaya Diaby": {
+   "note": "Recorded 4.5 sacks, the most on the Bucs defense"
+  },
+  "Alex Anzalone": {
+   "note": "Logged 66 tackles and a sack; listed as questionable with an ankle injury",
+   "inj": "ankle"
+  },
+  "Tykee Smith": {
+   "note": "Contributed 83 tackles and three interceptions from safety",
+   "inj": "ankle"
+  },
+  "Antoine Winfield Jr.": {
+   "note": "Added 35 tackles from free safety before being listed as questionable",
+   "inj": "ankle"
+  },
+  "Zyon McCollum": {
+   "note": "Returned a fumble 67 yards for a touchdown in the win over Baltimore"
+  },
+  "Chase McLaughlin": {
+   "note": "Made 24 of 26 field goals this season, 92.3% accuracy"
+  }
+ }
+}

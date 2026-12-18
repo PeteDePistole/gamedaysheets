@@ -1,8 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Record improved to 6‑6‑1 after OT win over Houston",
+   "Moved into second place in the NFC East",
+   "Defense recorded 24 sacks on the season",
+   "Field‑goal percentage rose to 87.9% (29 of 33)",
+   "Offensive line dealt multiple questionable injuries (Patrick, Cosmi)",
+   "Sonny Styles' first career interception returned for a score"
+  ],
   "auto": true
  },
  "team": {
@@ -194,11 +201,11 @@
    "pf": 22,
    "pa": 19,
    "ot": true,
-   "head": "Jacory Croskey-Merritt runs for 130 yards",
+   "head": "Commanders rally in OT, beat Texans 22-19 on the ground",
    "recap": [
-    "The Washington Commanders beat the Houston Texans 22–19 in overtime at Northwest Stadium.",
-    "Commanders: Jayden Daniels 12/17, 79 yds, 1 TD; Jacory Croskey-Merritt 17 car, 130 yds; Stefon Diggs 4 rec, 48 yds.",
-    "Record after the game: 6–6–1."
+    "Washington survived a tight contest with Houston, pulling out a 22-19 overtime win thanks to a dominant rushing attack. Jayden Daniels limited his passing to 12 of 17 for 79 yards and a touchdown, but added 75 yards on the ground, including a 29‑yard read‑option scramble that set up the game‑winning field goal.",
+    "Running back Jacory Croskey‑Merritt was the workhorse, rushing for 130 yards and a score, and breaking a 56‑yard run in the third quarter that helped tie the game at 13‑13. The offensive line, anchored by Brandon Coleman and Josh Conerly Jr., kept the Texans’ pass rush at bay, allowing the Commanders to control the clock with two long first‑half drives.",
+    "Defensively, rookie linebacker Sonny Styles made a key play, intercepting C.J. Stroud with 4:24 left in regulation and returning it 33 yards to set up a short Daniels touchdown pass to John Bates. The defense forced two turnovers and limited Houston to just 19 points despite the Texans’ 254 passing yards."
    ]
   },
   {
@@ -208,11 +215,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "vs. Atlanta Falcons (3–10)",
+   "head": "Commanders host Falcons, eye NFC East spot",
    "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "The Washington Commanders (6–6–1) host the Atlanta Falcons (3–10) at Northwest Stadium.",
-    "Washington Commanders: 2nd in NFC East. Atlanta Falcons: 15th in the NFC."
+    "Washington (6‑6‑1) stays in second place in the NFC East as it welcomes the Atlanta Falcons (3‑10) to Northwest Stadium. A win would keep the Commanders in the hunt for a wild‑card berth, while a loss could drop them out of the playoff picture.",
+    "Key matchups include the Commanders’ ground game versus Atlanta’s run‑heavy attack led by Bijan Robinson. Jayden Daniels will look to balance his passing with more rushing, and Jacory Croskey‑Merritt will aim to repeat his 130‑yard performance from week 14.",
+    "Injury concerns for Washington: CB Amik Robertson (ankle), WR Antonio Williams (right‑knee meniscus), TE Colson Yankoff (neck), G Lucas Patrick (knee) and LB Jordan Magee (ankle) are all listed as questionable. Atlanta also deals with several questionables, including CB C.J. Henderson and TE Kyle Pitts Sr."
    ]
   },
   {
@@ -274,7 +282,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Marcus Mariota"
+   "bk": "Marcus Mariota",
+   "note": "Rushed for 75 yards on nine carries and threw a 5‑yard TD pass in OT"
   },
   {
    "u": "off",
@@ -334,7 +343,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Ben Sinnott"
+   "bk": "Ben Sinnott",
+   "note": "Recorded 381 receiving yards on 40 catches this season"
   },
   {
    "u": "off",
@@ -383,7 +393,7 @@
    "exp": 10,
    "col": "Duke",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 50,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -451,7 +461,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Dyami Brown"
+   "bk": "Dyami Brown",
+   "note": "Only Washington receiver with more than one catch in the win"
   },
   {
    "u": "off",
@@ -479,10 +490,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Right Knee - Meniscus",
+   "inj": "Questionable · right‑knee meniscus",
    "x": 93,
    "y": 46,
-   "bk": "Van Jefferson"
+   "bk": "Van Jefferson",
+   "note": "Led the team with 480 receiving yards; listed as questionable with a meniscus issue"
   },
   {
    "u": "off",
@@ -539,7 +551,8 @@
    "inj": "Questionable",
    "x": 36,
    "y": 40,
-   "bk": "Jer'Zhan Newton"
+   "bk": "Jer'Zhan Newton",
+   "note": "Registered 1.5 sacks on the season"
   },
   {
    "u": "def",
@@ -617,7 +630,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Joshua Josephs"
+   "bk": "Joshua Josephs",
+   "note": "Led the linebacking corps with six sacks"
   },
   {
    "u": "def",
@@ -643,7 +657,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Jordan Magee"
+   "bk": "Jordan Magee",
+   "note": "Compiled 84 tackles and two sacks"
   },
   {
    "u": "def",
@@ -673,7 +688,8 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Kain Medrano"
+   "bk": "Kain Medrano",
+   "note": "Intercepted C.J. Stroud and returned 33 yards, setting up the go‑ahead TD"
   },
   {
    "u": "def",
@@ -725,7 +741,8 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Mike Sainristil"
+   "bk": "Mike Sainristil",
+   "note": "Four interceptions this season"
   },
   {
    "u": "def",
@@ -755,7 +772,8 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Tyler Owens"
+   "bk": "Tyler Owens",
+   "note": "57 tackles and half a sack from safety"
   },
   {
    "u": "def",
@@ -803,7 +821,8 @@
    ],
    "x": 93,
    "y": 44,
-   "bk": "Fabian Moreau"
+   "bk": "Fabian Moreau",
+   "note": "Added 36 tackles in the secondary"
   },
   {
    "u": "st",
@@ -878,10 +897,11 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Right Knee - Meniscus",
+   "inj": "Questionable · right‑knee meniscus",
    "x": 50,
    "y": 14,
-   "bk": "Treylon Burks"
+   "bk": "Treylon Burks",
+   "note": "Led the team with 480 receiving yards; listed as questionable with a meniscus issue"
   }
  ],
  "bench": {
@@ -1336,6 +1356,30 @@
  ],
  "trivia": [
   [
+   "6‑6‑1",
+   "current record after week 14"
+  ],
+  [
+   "22.1",
+   "average points scored per game"
+  ],
+  [
+   "24",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (11 INT, 10 fumble recoveries)"
+  ],
+  [
+   "87.9%",
+   "field‑goal success rate"
+  ],
+  [
+   "4‑2‑1",
+   "home record"
+  ],
+  [
    "-19",
    "point differential (287 scored, 306 allowed)"
   ],
@@ -1346,11 +1390,7 @@
   [
    "2–4",
    "on the road"
-  ],
-  [
-   "87.9%",
-   "field goals made (29 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

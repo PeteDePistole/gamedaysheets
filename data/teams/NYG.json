@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Giants fell to 7‑5‑1 after two straight losses",
+   "Defense allowed 24.2 points per game, up from 22.5 last week",
+   "Field‑goal percentage sits at 75.0% (24 of 32)",
+   "Francis Mauigoa (RG) listed as questionable",
+   "Arvell Reese recorded 113 tackles and 4.5 sacks this season"
+  ],
   "auto": true
  },
  "team": {
@@ -194,11 +200,11 @@
    "id": "401873121",
    "pf": 10,
    "pa": 38,
-   "head": "J.J. McCarthy throws for 166 yards, 1 TD",
+   "head": "Giants stifled by Seahawks, fall 38-10 at Lumen Field",
    "recap": [
-    "The New York Giants fell to the Seattle Seahawks 38–10 at Lumen Field.",
-    "Giants: J.J. McCarthy 17/30, 166 yds, 1 TD, 1 INT; Cam Skattebo 11 car, 45 yds; Isaiah Likely 7 rec, 66 yds, 1 TD.",
-    "Record after the game: 7–5–1."
+    "Seattle dominated New York, scoring 38 points while holding the Giants to just 10. J.J. McCarthy connected with Isaiah Likely for a 19‑yard touchdown early, but the offense never recovered.",
+    "McCarthy was sacked six times and threw an interception before being replaced by Jameis Winston, who also threw a pick in the end zone. The Giants’ defense could not contain Sam Darnold, who threw five touchdowns, three to Jaxon Smith‑Njigba.",
+    "The loss marks the Giants' second straight defeat, dropping their record to 7‑5‑1 and shrinking their NFC East lead to a single game over Washington."
    ]
   },
   {
@@ -208,11 +214,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "vs. Cleveland Browns (8–5)",
+   "head": "Giants aim to rebound vs. Browns in battle for NFC East lead",
    "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "The New York Giants (7–5–1) host the Cleveland Browns (8–5) at MetLife Stadium.",
-    "New York Giants: 1st in NFC East. Cleveland Browns: 6th in the AFC."
+    "New York (7‑5‑1) hosts Cleveland (8‑5) on Sunday. A win keeps the Giants atop the NFC East and preserves a one‑game cushion over Washington.",
+    "Key matchups: Malik Nabers (917 yards, 78 receptions) versus the Browns’ secondary, and the Giants’ pass rush—led by Ar'Darius Washington (54 tackles, 1 INT) and Abdul Carter (4.0 sacks)—against Cleveland’s offensive line, which has several questionables.",
+    "Injury updates: Jermaine Eluemunor (OT) is questionable with a chest issue; Jevon Holland (FS) remains questionable with a right‑shoulder AC joint injury; Darnell Mooney (WR) and Xavier Gipson (KR/PR) are both questionable with knee concerns."
    ]
   },
   {
@@ -309,7 +316,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Tyrone Tracy Jr."
+   "bk": "Tyrone Tracy Jr.",
+   "note": "Top rusher with 628 yards and four rushing touchdowns."
   },
   {
    "u": "off",
@@ -339,7 +347,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Thomas Fidone II"
+   "bk": "Thomas Fidone II",
+   "note": "Second‑leading receiver with 763 yards and 71 receptions."
   },
   {
    "u": "off",
@@ -423,7 +432,7 @@
    "exp": 10,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Questionable · Chest",
+   "inj": "Questionable · chest",
    "x": 70,
    "y": 48,
    "bk": "Marcus Mbow"
@@ -456,7 +465,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Xavier Gipson"
+   "bk": "Xavier Gipson",
+   "note": "Leads the team with 917 receiving yards and 78 catches."
   },
   {
    "u": "off",
@@ -510,7 +520,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -643,7 +653,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Jack Kelly"
+   "bk": "Jack Kelly",
+   "note": "ILB with 113 tackles and 4.5 sacks this season."
   },
   {
    "u": "def",
@@ -747,7 +758,8 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Elijah Campbell"
+   "bk": "Elijah Campbell",
+   "note": "Safety with 54 tackles and an interception."
   },
   {
    "u": "def",
@@ -771,7 +783,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Right Shoulder - AC Joint",
+   "inj": "Questionable · right shoulder AC joint",
    "x": 36,
    "y": 80,
    "bk": "Tyler Nubin"
@@ -879,7 +891,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 50,
    "y": 14,
    "bk": "Jevon Holland"
@@ -1280,6 +1292,30 @@
  ],
  "trivia": [
   [
+   "22.5",
+   "average points scored per game"
+  ],
+  [
+   "24.2",
+   "average points allowed per game"
+  ],
+  [
+   "25",
+   "sacks recorded by the defense"
+  ],
+  [
+   "16",
+   "total takeaways (11 INT, 5 FR)"
+  ],
+  [
+   "75.0%",
+   "field‑goal success rate"
+  ],
+  [
+   "340.4",
+   "passing yards per game"
+  ],
+  [
    "-22",
    "point differential (293 scored, 315 allowed)"
   ],
@@ -1290,15 +1326,7 @@
   [
    "3–2–1",
    "on the road"
-  ],
-  [
-   "2",
-   "straight losses"
-  ],
-  [
-   "75.0%",
-   "field goals made (24 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

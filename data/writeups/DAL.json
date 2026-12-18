@@ -1,0 +1,93 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:14:42.180Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "13": {
+   "head": "Cowboys crushed 36-10 by Seahawks in Seattle",
+   "recap": [
+    "Dallas fell to 5-8 as Seattle dominated the night, forcing three turnovers and piling up 36 points on the ground. Zach Charbonnet rushed for 111 yards and two touchdowns while the Seahawks tallied 208 rushing yards, the most on the ground since 2014.",
+    "Dak Prescott threw a 67-yard touchdown to CeeDee Lamb on the opening drive, but the quarterback was intercepted twice and lost a fumble, each leading to Seattle scores. The Cowboys managed only a 29-yard field goal from Brandon Aubrey before halftime.",
+    "The defense could not stop the Seahawks' run game, giving up four rushing touchdowns. Dallas' lone score came early, and a 19‑play, 83‑yard drive in the fourth quarter ended with an interception by Devon Witherspoon, sealing the loss.",
+    "Owner Jerry Jones reiterated he will not fire head coach Brian Schottenheimer despite the defeat. The loss marks the Cowboys' third straight loss and drops them out of playoff contention."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Cowboys aim to rebound at Rams in SoFi showdown",
+  "text": [
+   "Dallas (5‑8) travels to SoFi Stadium to face the Los Angeles Rams (7‑6) on Sunday. Both teams sit third in their divisions, and a win could keep the Cowboys alive for a wild‑card spot while the Rams look to solidify a playoff berth.",
+   "Key matchups include Dak Prescott versus Matthew Stafford and the Cowboys' receiving corps—CeeDee Lamb and George Pickens—against the Rams' secondary, which is dealing with injuries to CBs Trent McDuffie and Josh Wallace.",
+   "Injury concerns for Dallas: TE Jake Ferguson is questionable with an MCL sprain, and KR/PR KaVontae Turpin is questionable with a toe issue. The Rams also list several defensive players as questionable or doubtful, including OLB Myles Garrett."
+  ]
+ },
+ "changes": [
+  "Record fell to 5‑8 after loss to Seahawks",
+  "Defense gave up 33 sacks on the season",
+  "Field‑goal percentage at 78.6% (22 of 28) after recent miss",
+  "Jake Ferguson moved to questionable status with MCL injury",
+  "KaVontae Turpin listed as questionable with toe injury"
+ ],
+ "trivia": [
+  [
+   "5‑8",
+   "current overall record"
+  ],
+  [
+   "-2",
+   "point differential (385 scored, 387 allowed)"
+  ],
+  [
+   "33",
+   "sacks recorded by the defense"
+  ],
+  [
+   "10",
+   "total takeaways (5 interceptions, 5 fumble recoveries)"
+  ],
+  [
+   "2‑5",
+   "home record"
+  ],
+  [
+   "3‑3",
+   "road record"
+  ]
+ ],
+ "players": {
+  "Dak Prescott": {
+   "note": "Threw for 3,533 yards and 28 TDs this season"
+  },
+  "CeeDee Lamb": {
+   "note": "Leads the team with 1,341 receiving yards"
+  },
+  "Javonte Williams": {
+   "note": "Rushed for 892 yards and 12 TDs, team’s top rusher"
+  },
+  "Jake Ferguson": {
+   "note": "Has 136 receiving yards on 19 catches",
+   "inj": "MCL"
+  },
+  "KaVontae Turpin": {
+   "note": "Contributed 80 receiving yards and 70 rushing yards",
+   "inj": "Toe"
+  },
+  "Quinnen Williams": {
+   "note": "Recorded 64 tackles and 9.0 sacks"
+  },
+  "Rashan Gary": {
+   "note": "Posted 36 tackles and 3.0 sacks"
+  },
+  "Dee Winters": {
+   "note": "Tallied 54 tackles and an interception"
+  },
+  "Donovan Ezeiruaku": {
+   "note": "Registered 40 tackles and 4.0 sacks"
+  },
+  "Brandon Aubrey": {
+   "note": "Made 22 of 28 field goals (78.6%)"
+  }
+ }
+}

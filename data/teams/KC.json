@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Chiefs fell to 9-4 after a 30-20 loss at Cincinnati",
+   "Home record remains perfect at 5-0",
+   "Road record sits at 4-4 after the recent road defeat",
+   "Defense has accumulated 27 sacks and 16 takeaways this season",
+   "Mahomes threw multiple interceptions in consecutive games for the first time since 2021"
+  ],
   "auto": true
  },
  "team": {
@@ -193,11 +199,11 @@
    "id": "401873119",
    "pf": 20,
    "pa": 30,
-   "head": "Patrick Mahomes throws for 243 yards, 2 TDs",
+   "head": "Chiefs fall 30-20 to Bengals in AFC showdown",
    "recap": [
-    "The Kansas City Chiefs fell to the Cincinnati Bengals 30–20 at Paycor Stadium.",
-    "Chiefs: Patrick Mahomes 19/34, 243 yds, 2 TD, 2 INT; Kenneth Walker III 19 car, 59 yds; Travis Kelce 7 rec, 100 yds, 1 TD.",
-    "Record after the game: 9–4."
+    "Patrick Mahomes threw for 243 yards, two touchdowns and two interceptions as Kansas City was unable to overcome a late surge by Cincinnati. The Chiefs led 20-13 early in the fourth quarter, but a Bryan Cook interception in the end zone and a Dexter Lawrence fumble recovery for a touchdown sealed the 30-20 loss.",
+    "Mahomes was 19 of 34 passing and became the first quarterback since 2021 to throw multiple interceptions in consecutive games. Kenneth Walker III was stopped for a 2-yard loss on first down and nearly threw a pick‑6 that would have tied the game at 98‑0.",
+    "The defeat dropped Kansas City to 9-4, leaving the Chiefs a game behind the division leader and snapping their perfect home record. The defense recorded 27 sacks on the season and forced 16 takeaways, but the Bengals' defense made the key plays when it mattered most."
    ]
   },
   {
@@ -207,11 +213,12 @@
    "label": "MON 12/21",
    "kick": "2026-12-22T01:15Z",
    "upcoming": true,
-   "head": "vs. New England Patriots (7–6)",
+   "head": "Chiefs host Patriots in a battle for AFC West positioning",
    "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
    "preview": [
-    "The Kansas City Chiefs (9–4) host the New England Patriots (7–6) at Arrowhead Stadium.",
-    "Kansas City Chiefs: 2nd in AFC West. New England Patriots: 2nd in AFC East."
+    "Kansas City (9-4) stays second in the AFC West as they welcome New England (7-6) at Arrowhead. A win would keep the Chiefs within one game of the division lead and solidify their playoff seeding.",
+    "Key matchups include Mahomes versus Patriots safety Kyle Dugger and Travis Kelce testing New England’s secondary. The Chiefs’ defensive line, led by George Karlaftis (9.5 sacks), will look to pressure the questionable Patriots quarterback Tommy DeVito.",
+    "Injury updates: Chiefs linebacker Jeffrey Bassa is listed as questionable with an ankle injury, while the Patriots have several questionables on offense, including RB Rhamondre Stevenson (knee) and WR DeMario Douglas (ankle)."
    ]
   },
   {
@@ -273,7 +280,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Justin Fields"
+   "bk": "Justin Fields",
+   "note": "243 yards, 2 TDs, 2 INTs in the loss to Cincinnati"
   },
   {
    "u": "off",
@@ -307,7 +315,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Emmett Johnson"
+   "bk": "Emmett Johnson",
+   "note": "991 rushing yards, 8 TDs season total"
   },
   {
    "u": "off",
@@ -337,7 +346,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Noah Gray"
+   "bk": "Noah Gray",
+   "note": "771 receiving yards, 55 receptions"
   },
   {
    "u": "off",
@@ -452,7 +462,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Cyrus Allen"
+   "bk": "Cyrus Allen",
+   "note": "523 receiving yards, 45 receptions"
   },
   {
    "u": "off",
@@ -512,7 +523,8 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Jalen Royals"
+   "bk": "Jalen Royals",
+   "note": "371 receiving yards, 38 receptions"
   },
   {
    "u": "def",
@@ -542,7 +554,8 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Ashton Gillotte"
+   "bk": "Ashton Gillotte",
+   "note": "49 tackles, 9.5 sacks"
   },
   {
    "u": "def",
@@ -568,7 +581,8 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Peter Woods"
+   "bk": "Peter Woods",
+   "note": "27 tackles, 5.5 sacks"
   },
   {
    "u": "def",
@@ -664,7 +678,8 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Jack Cochrane"
+   "bk": "Jack Cochrane",
+   "note": "128 tackles, 1 sack"
   },
   {
    "u": "def",
@@ -684,7 +699,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 70,
    "y": 58,
    "bk": "Cooper McDonald"
@@ -1291,6 +1306,30 @@
  ],
  "trivia": [
   [
+   "9-4",
+   "current overall record"
+  ],
+  [
+   "5-0",
+   "perfect home record"
+  ],
+  [
+   "27",
+   "sacks recorded by the defense"
+  ],
+  [
+   "16",
+   "total takeaways (9 INT, 7 fumbles)"
+  ],
+  [
+   "+102",
+   "point differential (318 scored, 216 allowed)"
+  ],
+  [
+   "69.0%",
+   "field goal success rate (20 of 29)"
+  ],
+  [
    "+102",
    "point differential (318 scored, 216 allowed)"
   ],
@@ -1301,11 +1340,7 @@
   [
    "4–4",
    "on the road"
-  ],
-  [
-   "69.0%",
-   "field goals made (20 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

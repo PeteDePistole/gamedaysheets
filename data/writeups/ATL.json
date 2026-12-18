@@ -1,0 +1,86 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:10:43.267Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Falcons fall 27-13 at Cleveland, sixth straight loss",
+   "recap": [
+    "Kevin Stefanski's Falcons were shut out in the first half and could only answer with a late touchdown pass from Andy Dalton to Bijan Robinson. The Browns controlled the clock, holding the ball for nearly 42 minutes and limiting Atlanta to just 13 points.",
+    "Shedeur Sanders was efficient for Cleveland, completing 30 of 33 passes for 235 yards and a touchdown without an interception. The Browns scored on four of their first five possessions, building a 27-6 lead before the Falcons scored.",
+    "Atlanta's offense struggled to get going, managing only a 16-yard Drake London reception in the second quarter before the extra point was blocked. The Falcons' defense could not contain the Browns' ground game, allowing multiple long drives.",
+    "The loss drops Atlanta to 3-10, extends the losing streak to six games, and leaves the team 1-6 at home. The Falcons remain 15th in the NFC."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Falcons aim to snap skid in Washington",
+  "text": [
+   "Atlanta (3-10) travels to Northwest Stadium to face the Washington Commanders (6-6-1). Both teams are fighting for pride as the Falcons try to halt a six‑game losing streak while the Commanders look to solidify a .500 record in the NFC East.",
+   "Key matchups include Andy Dalton versus Commanders quarterback Jayden Daniels and the Falcons' receiving corps—Drake London and Jahan Dotson—against Washington's deep threat Stefon Diggs. Bijan Robinson will again be the focal point of the ground attack.",
+   "Injury concerns for Atlanta: C.J. Henderson (CB) is questionable with a knee issue, Kendal Daniels (LB) is questionable with an Achilles injury, Zachariah Branch (WR) is questionable with a hamstring strain, and Brian Robinson Jr. remains on injured reserve with a hamstring. Washington also lists several players as questionable, but only Atlanta's injuries are noted here."
+  ]
+ },
+ "changes": [
+  "Record fell to 3-10 after loss at Cleveland",
+  "Six straight defeats, now 1-6 at home",
+  "Andy Dalton's passing totals sit at 503 yards and 3 TDs",
+  "Bijan Robinson leads the team with 1,151 rushing yards",
+  "Drake London tops receiving with 1,123 yards"
+ ],
+ "trivia": [
+  [
+   "6",
+   "straight losses"
+  ],
+  [
+   "1-6",
+   "home record"
+  ],
+  [
+   "72.7%",
+   "field goal conversion rate (16 of 22)"
+  ],
+  [
+   "25",
+   "sacks recorded by the defense"
+  ],
+  [
+   "11",
+   "takeaways (4 INT, 7 fumble recoveries)"
+  ],
+  [
+   "-93",
+   "point differential"
+  ]
+ ],
+ "players": {
+  "Andy Dalton": {
+   "note": "has thrown for 503 yards and 3 passing touchdowns this season"
+  },
+  "Bijan Robinson": {
+   "note": "rushed for 1,151 yards and 7 touchdowns, the team's leading rusher"
+  },
+  "Drake London": {
+   "note": "leads the team with 1,123 receiving yards on 72 catches"
+  },
+  "Jahan Dotson": {
+   "note": "has 423 receiving yards on 20 catches"
+  },
+  "Zachariah Branch": {
+   "note": "has 100 receiving yards on 15 catches",
+   "inj": "hamstring"
+  },
+  "Kyle Pitts Sr.": {
+   "note": "has 361 receiving yards on 39 receptions"
+  },
+  "C.J. Henderson": {
+   "inj": "knee"
+  },
+  "Kendal Daniels": {
+   "inj": "achilles"
+  }
+ }
+}

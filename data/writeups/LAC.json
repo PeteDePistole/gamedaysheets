@@ -1,0 +1,84 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:20:19.182Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 16,
+ "games": {
+  "15": {
+   "head": "Chargers fall 31-21 at home, slide to 0-7 in SoFi Stadium",
+   "recap": [
+    "The Los Angeles Chargers lost to the San Francisco 49ers 31-21 on Thursday night, dropping to 2-12 overall and 0-7 at home. Justin Herbert threw for 291 yards and two touchdowns but was sacked four times as the 49ers' defense dominated the line of scrimmage.",
+    "San Francisco built a 28-7 lead before the Chargers rallied late, with Derius Davis catching a 14‑yard pass from Herbert and a two‑point conversion to make it 31-15. Donte Jackson returned a blocked field‑goal attempt 54 yards for a Chargers touchdown, but the comeback fell short.",
+    "The Bolts were held to just 58 rushing yards, with Omarion Hampton limited to 44 yards on the ground. The 49ers forced a fumble on Hampton that set up an early touchdown, and their defense recorded multiple sacks and turnovers to seal the win."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 16,
+  "head": "Chargers head to Miami to try to snap home losing streak",
+  "text": [
+   "Los Angeles (2‑12) travels to Hard Rock Stadium to face the Miami Dolphins (1‑12) on Sunday. Both clubs sit near the bottom of their divisions, and a win would give the Chargers a rare road victory and keep their slim hopes of finishing above last place alive.",
+   "Key matchups include Justin Herbert versus Miami's secondary and the Chargers' run game with Omarion Hampton against a Dolphins defense that has allowed 26.4 points per game. The battle in the trenches will feature the Chargers' offensive line—Joe Alt, Cole Strange, Kayode Awosika, and Trey Pipkins III—trying to protect Herbert after a week with Jake Browning listed out.",
+   "Injury notes: Donte Jackson (CB) is questionable with a hamstring strain, RJ Mickens (S) is questionable with a lower‑leg issue, and Tre' Harris (WR) is out with a back injury. Miami also deals with question marks at quarterback Kyle McCord and tight end Greg Dulcich."
+  ]
+ },
+ "changes": [
+  "Record fell to 2‑12, still 0‑7 at home",
+  "Field‑goal accuracy now 88.9% (24/27)",
+  "Defense posted 27 sacks and forced 19 takeaways",
+  "Herbert's season totals: 2,603 passing yards, 13 TDs",
+  "Omarion Hampton leads rushing with 808 yards"
+ ],
+ "trivia": [
+  [
+   "2-12",
+   "current overall record"
+  ],
+  [
+   "0-7",
+   "home record, winless at SoFi Stadium"
+  ],
+  [
+   "27",
+   "sacks recorded by the defense"
+  ],
+  [
+   "19",
+   "total takeaways (11 INT, 8 fumble recoveries)"
+  ],
+  [
+   "88.9%",
+   "field‑goal success rate"
+  ],
+  [
+   "-118",
+   "point differential (252 scored, 370 allowed)"
+  ]
+ ],
+ "players": {
+  "Justin Herbert": {
+   "note": "Passed for 2,603 yards and 13 touchdowns this season"
+  },
+  "Omarion Hampton": {
+   "note": "Leads the team with 808 rushing yards and six rushing TDs"
+  },
+  "Ladd McConkey": {
+   "note": "Top receiver with 566 yards and 39 catches"
+  },
+  "Quentin Johnston": {
+   "note": "Second‑leading receiver with 514 yards and 29 catches"
+  },
+  "Khalil Mack": {
+   "note": "Recorded 6 sacks, the most on the defense"
+  },
+  "Cam Hart": {
+   "note": "Four interceptions and 58 tackles from cornerback"
+  },
+  "Donte Jackson": {
+   "inj": "hamstring"
+  },
+  "Tre' Harris": {
+   "inj": "back"
+  }
+ }
+}

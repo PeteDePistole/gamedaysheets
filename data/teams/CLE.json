@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Browns improved to 2 straight wins, now 6‑1 at home",
+   "Record fell to 8‑5, keeping them 6th in the AFC",
+   "Field‑goal accuracy rose to 90.0% (27 of 30)",
+   "Defense recorded 39 sacks and 15 takeaways this season",
+   "Quinshon Judkins listed as questionable with a concussion"
+  ],
   "auto": true
  },
  "team": {
@@ -193,11 +199,12 @@
    "id": "401873110",
    "pf": 27,
    "pa": 13,
-   "head": "Shedeur Sanders throws for 235 yards, 1 TD",
+   "head": "Browns dominate Falcons 27-13 to stay in AFC playoff hunt",
    "recap": [
-    "The Cleveland Browns beat the Atlanta Falcons 27–13 at Huntington Bank Field.",
-    "Browns: Shedeur Sanders 30/33, 235 yds, 1 TD; Raheim Sanders 24 car, 107 yds, 2 TD; KC Concepcion 9 rec, 79 yds.",
-    "Record after the game: 8–5."
+    "Shedeur Sanders threw for 235 yards and a touchdown on 30 of 33 passes, posting a 90.9% completion rate – the second‑best in franchise history – as Cleveland rolled to a 27-13 win at home.",
+    "With starter Quinshon Judkins out, backup Raheim Sanders rushed for a career‑high 107 yards and two scores, including a 33‑yard dash to open the game that set the tone for the Browns’ early lead.",
+    "KC Concepcion led the receiving corps with nine catches for 79 yards, while TE Harold Fannin Jr. added a 4‑yard touchdown; the defense forced three turnovers and limited Atlanta to just 13 points.",
+    "Coach Todd Monken praised the ball‑control approach, noting the Browns held the ball for nearly 42 minutes and kept the Falcons’ run game off the field for most of the contest."
    ]
   },
   {
@@ -207,11 +214,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "at New York Giants (7–5–1)",
+   "head": "Browns travel to MetLife to chase AFC playoff spot",
    "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
    "preview": [
-    "The Cleveland Browns (8–5) visit the New York Giants (7–5–1) at MetLife Stadium.",
-    "Cleveland Browns: 6th in the AFC. New York Giants: 1st in NFC East."
+    "Cleveland (8‑5) visits the New York Giants (7‑5‑1) on Sunday. A win keeps the Browns in the top six of the AFC and could clinch a wild‑card berth with a loss by a rival.",
+    "Key matchups include Shedeur Sanders versus J.J. McCarthy and the Browns’ pass rush – led by Isaiah McGuire (33 tackles, 5 sacks) – against the Giants’ offensive line, which is missing Francis Mauigoa (questionable, chest).",
+    "Injuries to watch: Cleveland has several questionables – DT Mike Hall Jr. (concussion), TE Harold Fannin Jr. (groin), WR Denzel Boston (concussion), RB Quinshon Judkins (concussion) and OT Tytus Howard (knee). The Giants also have multiple questionables on the offensive line and at receiver."
    ]
   },
   {
@@ -270,7 +278,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Dillon Gabriel"
+   "bk": "Dillon Gabriel",
+   "note": "Completed 30 of 33 passes for 235 yards and a TD, 90.9% completion rate, second‑best in franchise history."
   },
   {
    "u": "off",
@@ -302,10 +311,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 62,
    "y": 71,
-   "bk": "Dylan Sampson"
+   "bk": "Dylan Sampson",
+   "note": "Rushed for 522 yards and 4 TDs this season; listed as questionable with a concussion."
   },
   {
    "u": "off",
@@ -333,10 +343,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Groin",
+   "inj": "Questionable · groin",
    "x": 80,
    "y": 48,
-   "bk": "Blake Whiteheart"
+   "bk": "Blake Whiteheart",
+   "note": "Top receiver with 702 yards and 61 catches; questionable with a groin issue."
   },
   {
    "u": "off",
@@ -420,10 +431,11 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 70,
    "y": 48,
-   "bk": "Dawand Jones"
+   "bk": "Dawand Jones",
+   "note": "Starting right tackle; questionable with a knee injury."
   },
   {
    "u": "off",
@@ -481,10 +493,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 93,
    "y": 46,
-   "bk": "Malachi Corley"
+   "bk": "Malachi Corley",
+   "note": "Fourth‑leading receiver at 554 yards; questionable with a concussion."
   },
   {
    "u": "off",
@@ -540,7 +553,8 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Derek Barnett"
+   "bk": "Derek Barnett",
+   "note": "Defensive end with 33 tackles and 5.0 sacks this season."
   },
   {
    "u": "def",
@@ -566,7 +580,8 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Adin Huntington"
+   "bk": "Adin Huntington",
+   "note": "Defensive tackle posted 33 tackles and 4.5 sacks."
   },
   {
    "u": "def",
@@ -714,7 +729,8 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Toriano Pride Jr."
+   "bk": "Toriano Pride Jr.",
+   "note": "Cornerback recorded 48 tackles and 4 interceptions."
   },
   {
    "u": "def",
@@ -851,7 +867,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Kicker made 27 of 30 field goals, 90% accuracy."
   },
   {
    "u": "st",
@@ -1290,6 +1307,30 @@
  ],
  "trivia": [
   [
+   "90%",
+   "field‑goal success rate (27 of 30)"
+  ],
+  [
+   "39",
+   "sacks recorded by the defense"
+  ],
+  [
+   "15",
+   "total takeaways (8 INT, 7 FR)"
+  ],
+  [
+   "2‑0",
+   "record as a starter for Shedeur Sanders"
+  ],
+  [
+   "6‑1",
+   "home record"
+  ],
+  [
+   "2",
+   "consecutive wins entering week 15"
+  ],
+  [
    "-4",
    "point differential (255 scored, 259 allowed)"
   ],
@@ -1300,15 +1341,7 @@
   [
    "2–4",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "90.0%",
-   "field goals made (27 of 30)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

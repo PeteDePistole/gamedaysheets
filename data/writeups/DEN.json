@@ -1,0 +1,84 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:15:30.576Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Broncos rally late, Lutz boots winner past Jets 24-22",
+   "recap": [
+    "Bo Nix engineered a dramatic comeback in the final minutes at MetLife Stadium, guiding Denver to a 24-22 win over the New York Jets. After trailing 15-13 with under four minutes left, Nix connected with Jaylen Waddle on a 21-yard pass and later hit Pat Bryant and RJ Harvey to move deep into Jets territory.",
+    "Jonah Coleman punched it in from four yards out, and Nix completed a two‑point conversion to Courtland Sutton, giving the Broncos a 21-15 edge. The Jets answered with a one‑yard touchdown pass from Geno Smith to Adonai Mitchell, but Wil Lutz nailed a 39‑yard field goal as time expired to seal the victory.",
+    "The win extended Denver’s streak of one‑score victories to 17 games, the longest run of its kind dating back to last season."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Broncos aim to stay atop AFC West at Raiders",
+  "text": [
+   "Denver (10‑3) travels to Allegiant Stadium to face the Las Vegas Raiders (5‑8) in a crucial AFC West showdown. A win would clinch at least a division title and keep the Broncos on pace for a top‑seed playoff berth.",
+   "Key matchups include Bo Nix versus rookie quarterback Fernando Mendoza and the Broncos’ pass rush anchored by Zach Allen and Nik Bonitto against a Raiders offensive line that has several questionables. Denver will look to exploit Las Vegas’ porous 29.3 points‑allowed average.",
+   "Injury updates: LB Jonathon Cooper (ankle) and safety Taylor Rapp (personal) are listed as questionable for Denver. Caleb Lohner (TE) remains on IR with a foot injury, while Sai'vion Jones (DE) and Jonah Elliss (LB) are also on IR."
+  ]
+ },
+ "changes": [
+  "Extended one‑score win streak to 17 games",
+  "Improved to 10‑3 overall, 6‑0 at home",
+  "Defense recorded 37 sacks and 14 takeaways",
+  "Field‑goal accuracy rose to 85.2% (23/27)",
+  "Two straight victories (Jets, Raiders win last meeting)"
+ ],
+ "trivia": [
+  [
+   "23.5",
+   "average points per game scored"
+  ],
+  [
+   "20.7",
+   "average points allowed per game"
+  ],
+  [
+   "37",
+   "sacks recorded by the defense"
+  ],
+  [
+   "14",
+   "total takeaways (9 INT, 5 fumbles)"
+  ],
+  [
+   "85.2%",
+   "field‑goal success rate"
+  ],
+  [
+   "6‑0",
+   "home record"
+  ]
+ ],
+ "players": {
+  "Bo Nix": {
+   "note": "Thrown for 2,696 yards and 16 TDs; his 17 game‑winning drives are an NFL record for a three‑season span."
+  },
+  "Jonah Coleman": {
+   "note": "Rushed for 457 yards and eight touchdowns, including the go‑ahead score vs. the Jets."
+  },
+  "Jaylen Waddle": {
+   "note": "Led the team in receiving with 552 yards on 47 catches."
+  },
+  "Pat Bryant": {
+   "note": "Second‑leading receiver with 457 yards and 32 receptions."
+  },
+  "Zach Allen": {
+   "note": "Recorded 43 tackles and 6.5 sacks from defensive end."
+  },
+  "Nik Bonitto": {
+   "note": "Tied for most sacks on the team with seven."
+  },
+  "Alex Singleton": {
+   "note": "Led the linebacking corps with 150 tackles and four sacks."
+  },
+  "Jonathon Cooper": {
+   "inj": "ankle"
+  }
+ }
+}

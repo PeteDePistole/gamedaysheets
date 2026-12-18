@@ -1,0 +1,92 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:12:18.252Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Panthers explode for 52 points, keep NFC South lead",
+   "recap": [
+    "Bryce Young threw for 312 yards and a career‑high four touchdowns while handing the ball off 31 times to Chuba Hubbard, who rushed for 174 yards and three scores in the 52‑35 win over New Orleans.",
+    "Tommy Tremble added two touchdown receptions and Tetairoa McMillan caught a TD pass.",
+    "The victory gave Carolina a two‑game cushion atop the NFC South and improved their record to 7‑6, while the Saints fell to 3‑10 after a fifth straight loss."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Panthers aim to stay hot against Bengals in Week 15",
+  "text": [
+   "Carolina (7‑6) hosts Cincinnati (9‑4) at Bank of America Stadium. The Panthers will look to extend their two‑game lead in the NFC South while the Bengals try to solidify a top‑three AFC North spot.",
+   "Key matchups include Bryce Young versus Joe Burrow, though both quarterbacks carry injury questions (Burrow with ribs, Young healthy). The Panthers’ run game, led by Chuba Hubbard’s 1,254 yards, will test the Bengals’ stout 20.8 points‑allowed defense.",
+   "Injury updates: Panthers have Damien Lewis (ankle) and Derrick Brown (calf) listed as questionable, while the Bengals list Joe Burrow as questionable with ribs and Samaje Perine as a hip question mark."
+  ]
+ },
+ "changes": [
+  "Record improved to 7‑6 after beating the Saints",
+  "Panthers moved into a two‑game lead in the NFC South",
+  "Bryce Young posted a career‑high four TD passes",
+  "Chuba Hubbard reached 1,254 rushing yards, third‑most in team history",
+  "Damien Lewis moved to questionable (ankle) on the injury report"
+ ],
+ "trivia": [
+  [
+   "7‑6",
+   "current season record"
+  ],
+  [
+   "52",
+   "points scored, tying franchise single‑game record"
+  ],
+  [
+   "28",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (12 INT, 9 FR)"
+  ],
+  [
+   "90.9%",
+   "field‑goal success rate (20 of 22)"
+  ],
+  [
+   "4‑3",
+   "road record"
+  ]
+ ],
+ "players": {
+  "Bryce Young": {
+   "note": "threw for a career‑high four touchdowns and 312 yards vs. the Saints"
+  },
+  "Chuba Hubbard": {
+   "note": "rushed for 174 yards and three TDs, reaching 1,254 yards on the season"
+  },
+  "Tommy Tremble": {
+   "note": "caught two touchdown passes and had five receptions for 87 yards"
+  },
+  "Tetairoa McMillan": {
+   "note": "led the team with 973 receiving yards this season"
+  },
+  "Jalen Coker": {
+   "note": "added 702 receiving yards, 50 catches on the season"
+  },
+  "Derrick Brown": {
+   "note": "recorded 44 tackles and 2.0 sacks this year",
+   "inj": "calf"
+  },
+  "Damien Lewis": {
+   "note": "has been a key part of the interior line this season",
+   "inj": "ankle"
+  },
+  "Patrick Jones II": {
+   "note": "contributed 21 tackles and 2.0 sacks despite being listed questionable"
+  },
+  "Devin Lloyd": {
+   "note": "out with an injury after posting 84 tackles and 2.5 sacks"
+  },
+  "Jaelan Phillips": {
+   "note": "tallied 26 tackles and a team‑high 4.5 sacks"
+  }
+ }
+}

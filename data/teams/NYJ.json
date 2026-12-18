@@ -1,8 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Tyler Baron (DE) moved to Out with a knee injury",
+   "Max Mitchell (OT) placed on Injured Reserve (concussion)",
+   "Harrison Phillips (DT) listed as Questionable (ankle)",
+   "Blake Freeland (OT) placed on Injured Reserve (back)",
+   "Anez Cooper (G) placed on Injured Reserve (shoulder)",
+   "Jets fell to 4‑9 after loss to Denver"
+  ],
   "auto": true
  },
  "team": {
@@ -193,11 +200,12 @@
    "id": "401873112",
    "pf": 22,
    "pa": 24,
-   "head": "Geno Smith throws for 171 yards, 1 TD",
+   "head": "Broncos edge Jets 24-22 on last‑second Lutz field goal",
    "recap": [
-    "The New York Jets fell to the Denver Broncos 24–22 at MetLife Stadium.",
-    "Jets: Geno Smith 20/39, 171 yds, 1 TD; Braelon Allen 16 car, 62 yds; Mason Taylor 4 rec, 54 yds.",
-    "Record after the game: 4–9."
+    "Bo Nix led Denver on a dramatic comeback, finishing with a 39‑yard field goal by Wil Lutz as time expired to give the Broncos a 24‑22 win at MetLife Stadium. The Jets had taken a 22‑21 lead with 37 seconds left when Geno Smith connected with Adonai Mitchell for a 1‑yard touchdown.",
+    "Denver’s drive began with a 37‑yard pass to Troy Franklin that set up the final field goal. Earlier, Nix had a 21‑yard touchdown run by Jonah Coleman and a two‑point conversion to go up 21‑15 before the Jets’ late score.",
+    "New York’s defense, which has recorded 37 sacks this season, gave up a crucial roughing‑the‑passer penalty on Kingsley Enagbare that helped the Broncos get into field‑goal range. The loss snapped the Jets’ two‑game winning streak and left them 4‑9 overall.",
+    "Jason Sanders was perfect on the day, converting five field goals (46, 36, 55, 34 and 25 yards) for 15 points. The Jets’ offense finished with 22 points, matching their season average of 20.5 points per game."
    ]
   },
   {
@@ -207,11 +215,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T21:05Z",
    "upcoming": true,
-   "head": "at Arizona Cardinals (4–9)",
+   "head": "Jets travel to Arizona seeking first win of the season",
    "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
    "preview": [
-    "The New York Jets (4–9) visit the Arizona Cardinals (4–9) at State Farm Stadium.",
-    "New York Jets: 3rd in AFC East. Arizona Cardinals: 4th in NFC West."
+    "The New York Jets (4‑9) head to State Farm Stadium to face the Arizona Cardinals (4‑9) on Sunday. Both clubs sit near the bottom of their divisions, so a win could provide a morale boost and keep them in contention for a late‑season surge.",
+    "Key matchups include the Jets’ passing attack led by Geno Smith (2,816 yards, 17 TDs) against the Cardinals’ secondary, which features questionably available safety Wydett Williams Jr. Arizona’s quarterback Kedon Slovis will test New York’s pass rush anchored by David Bailey (12.5 sacks) and Kingsley Enagbare (4.5 sacks).",
+    "Injury updates: New York lists DE Tyler Baron out (knee), OT Max Mitchell on IR (concussion), DT Harrison Phillips questionable (ankle), OT Blake Freeland on IR (back) and G Anez Cooper on IR (shoulder). Arizona has several question marks on the defensive side, but the Jets will be without Baron’s edge pressure."
    ]
   },
   {
@@ -274,7 +283,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Cade Klubnik"
+   "bk": "Cade Klubnik",
+   "note": "2,816 passing yards and 17 TDs this season"
   },
   {
    "u": "off",
@@ -453,7 +463,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Isaiah Williams"
+   "bk": "Isaiah Williams",
+   "note": "812 receiving yards, team leader in receptions (62)"
   },
   {
    "u": "off",
@@ -483,7 +494,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Tim Patrick"
+   "bk": "Tim Patrick",
+   "note": "420 receiving yards, caught the game‑winning TD vs. Denver"
   },
   {
    "u": "off",
@@ -539,7 +551,8 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Joseph Ossai"
+   "bk": "Joseph Ossai",
+   "note": "12.5 sacks, leading the defense in quarterback hits"
   },
   {
    "u": "def",
@@ -604,7 +617,8 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Will McDonald IV"
+   "bk": "Will McDonald IV",
+   "note": "4.5 sacks and a roughing‑the‑passer penalty in the Denver game"
   },
   {
    "u": "def",
@@ -652,7 +666,8 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Jaden Keller"
+   "bk": "Jaden Keller",
+   "note": "107 tackles, team leader in total tackles"
   },
   {
    "u": "def",
@@ -751,7 +766,8 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "VJ Payne"
+   "bk": "VJ Payne",
+   "note": "71 tackles and 0.5 sacks from the free‑safety spot"
   },
   {
    "u": "def",
@@ -964,7 +980,7 @@
     "exp": 5,
     "col": "Louisiana",
     "st": [],
-    "inj": "Injured reserve (IR) · Concussion",
+    "inj": "Injured reserve (IR) · concussion",
     "desc": "LT"
    },
    {
@@ -1283,6 +1299,30 @@
  ],
  "trivia": [
   [
+   "35/40",
+   "field‑goal success rate, 87.5%"
+  ],
+  [
+   "37",
+   "sacks recorded by the defense this season"
+  ],
+  [
+   "15",
+   "total takeaways (5 INT, 10 fumble recoveries)"
+  ],
+  [
+   "-48",
+   "point differential (266 scored, 314 allowed)"
+  ],
+  [
+   "1‑5",
+   "home record"
+  ],
+  [
+   "3‑4",
+   "road record"
+  ],
+  [
    "-48",
    "point differential (266 scored, 314 allowed)"
   ],
@@ -1293,11 +1333,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "87.5%",
-   "field goals made (35 of 40)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

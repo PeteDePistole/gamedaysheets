@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Record improved to 7‑6 after beating the Saints",
+   "Panthers moved into a two‑game lead in the NFC South",
+   "Bryce Young posted a career‑high four TD passes",
+   "Chuba Hubbard reached 1,254 rushing yards, third‑most in team history",
+   "Damien Lewis moved to questionable (ankle) on the injury report"
+  ],
   "auto": true
  },
  "team": {
@@ -192,11 +198,11 @@
    "id": "401873115",
    "pf": 52,
    "pa": 35,
-   "head": "Bryce Young throws for 312 yards, 4 TDs",
+   "head": "Panthers explode for 52 points, keep NFC South lead",
    "recap": [
-    "The Carolina Panthers beat the New Orleans Saints 52–35 at Bank of America Stadium.",
-    "Panthers: Bryce Young 23/30, 312 yds, 4 TD; Chuba Hubbard 31 car, 174 yds, 3 TD; Jalen Coker 8 rec, 90 yds.",
-    "Record after the game: 7–6."
+    "Bryce Young threw for 312 yards and a career‑high four touchdowns while handing the ball off 31 times to Chuba Hubbard, who rushed for 174 yards and three scores in the 52‑35 win over New Orleans.",
+    "Tommy Tremble added two touchdown receptions and Tetairoa McMillan caught a TD pass.",
+    "The victory gave Carolina a two‑game cushion atop the NFC South and improved their record to 7‑6, while the Saints fell to 3‑10 after a fifth straight loss."
    ]
   },
   {
@@ -206,11 +212,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
-   "head": "vs. Cincinnati Bengals (9–4)",
+   "head": "Panthers aim to stay hot against Bengals in Week 15",
    "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
    "preview": [
-    "The Carolina Panthers (7–6) host the Cincinnati Bengals (9–4) at Bank of America Stadium.",
-    "Carolina Panthers: 4th in the NFC. Cincinnati Bengals: 3rd in the AFC."
+    "Carolina (7‑6) hosts Cincinnati (9‑4) at Bank of America Stadium. The Panthers will look to extend their two‑game lead in the NFC South while the Bengals try to solidify a top‑three AFC North spot.",
+    "Key matchups include Bryce Young versus Joe Burrow, though both quarterbacks carry injury questions (Burrow with ribs, Young healthy). The Panthers’ run game, led by Chuba Hubbard’s 1,254 yards, will test the Bengals’ stout 20.8 points‑allowed defense.",
+    "Injury updates: Panthers have Damien Lewis (ankle) and Derrick Brown (calf) listed as questionable, while the Bengals list Joe Burrow as questionable with ribs and Samaje Perine as a hip question mark."
    ]
   },
   {
@@ -273,7 +280,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Kenny Pickett"
+   "bk": "Kenny Pickett",
+   "note": "threw for a career‑high four touchdowns and 312 yards vs. the Saints"
   },
   {
    "u": "off",
@@ -307,7 +315,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Jonathon Brooks"
+   "bk": "Jonathon Brooks",
+   "note": "rushed for 174 yards and three TDs, reaching 1,254 yards on the season"
   },
   {
    "u": "off",
@@ -337,7 +346,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Darren Waller"
+   "bk": "Darren Waller",
+   "note": "caught two touchdown passes and had five receptions for 87 yards"
   },
   {
    "u": "off",
@@ -369,10 +379,11 @@
    "exp": 7,
    "col": "LSU",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 40,
    "y": 48,
-   "bk": "Torricelli Simpkins III"
+   "bk": "Torricelli Simpkins III",
+   "note": "has been a key part of the interior line this season"
   },
   {
    "u": "off",
@@ -453,7 +464,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "John Metchie III"
+   "bk": "John Metchie III",
+   "note": "led the team with 973 receiving yards this season"
   },
   {
    "u": "off",
@@ -483,7 +495,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Xavier Legette"
+   "bk": "Xavier Legette",
+   "note": "added 702 receiving yards, 50 catches on the season"
   },
   {
    "u": "off",
@@ -533,10 +546,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Calf",
+   "inj": "Questionable · calf",
    "x": 36,
    "y": 40,
-   "bk": "Aaron Hall"
+   "bk": "Aaron Hall",
+   "note": "recorded 44 tackles and 2.0 sacks this year"
   },
   {
    "u": "def",
@@ -611,7 +625,8 @@
    "inj": "Questionable",
    "x": 20,
    "y": 40,
-   "bk": "Trevis Gipson"
+   "bk": "Trevis Gipson",
+   "note": "contributed 21 tackles and 2.0 sacks despite being listed questionable"
   },
   {
    "u": "def",
@@ -642,7 +657,8 @@
    "inj": "Out",
    "x": 40,
    "y": 56,
-   "bk": "Jackson Kuwatch"
+   "bk": "Jackson Kuwatch",
+   "note": "out with an injury after posting 84 tackles and 2.5 sacks"
   },
   {
    "u": "def",
@@ -698,7 +714,8 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Princely Umanmielen"
+   "bk": "Princely Umanmielen",
+   "note": "tallied 26 tackles and a team‑high 4.5 sacks"
   },
   {
    "u": "def",
@@ -1309,6 +1326,30 @@
  ],
  "trivia": [
   [
+   "7‑6",
+   "current season record"
+  ],
+  [
+   "52",
+   "points scored, tying franchise single‑game record"
+  ],
+  [
+   "28",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (12 INT, 9 FR)"
+  ],
+  [
+   "90.9%",
+   "field‑goal success rate (20 of 22)"
+  ],
+  [
+   "4‑3",
+   "road record"
+  ],
+  [
    "+7",
    "point differential (361 scored, 354 allowed)"
   ],
@@ -1319,11 +1360,7 @@
   [
    "4–3",
    "on the road"
-  ],
-  [
-   "90.9%",
-   "field goals made (20 of 22)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

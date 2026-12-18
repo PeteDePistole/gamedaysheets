@@ -1,0 +1,95 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:18:43.507Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Jaguars dominate Steelers 27-9 in rainy Monday night",
+   "recap": [
+    "Jacksonville (9-4) used a balanced attack and a strong defense to beat Pittsburgh 27-9 on a wet Monday night, keeping the AFC South title within reach.",
+    "Bhayshul Tuten returned from a two‑game absence and added a 5‑yard touchdown run, while rookie J.K. Dobbins scored on an 8‑yard rush in his Jacksonville debut; the two combined for 126 rushing yards against the league’s top rushing defense.",
+    "Trevor Lawrence was efficient, completing 17 of 28 passes for 175 yards and a touchdown to Jakobi Meyers, despite a first‑quarter fumble and a late interception.",
+    "The defense forced three fourth‑down stops, recorded 25 sacks on the season and added a fourth‑quarter pick by Travis Hunter that set up the final scoring drive.",
+    "Travon Walker contributed two sacks, Josh Hines‑Allen added a third, and the unit limited Pittsburgh to 270 total yards."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Jaguars aim to clinch division at Houston",
+  "text": [
+   "Jacksonville (9-4) travels to Reliant Stadium to face the 5-8 Texans, a game that could clinch back‑to‑back AFC South titles for the first time since the late 1990s.",
+   "Key matchups include the Jaguars’ ground game with Tuten and Dobbins against a Texans rush that has struggled this season, and the secondary battle between Travis Hunter and Houston’s WR corps led by Marvin Harrison Jr.",
+   "Injury concerns for Jacksonville: Trevor Lawrence (questionable concussion), Bhayshul Tuten (questionable ankle), Antonio Johnson (questionable shoulder) and Dennis Gardeck (questionable neck) remain on the report."
+  ]
+ },
+ "changes": [
+  "Jaguars improved to 9-4, 6-1 at home after week 14 win",
+  "Trevor Lawrence listed as questionable with a concussion",
+  "Bhayshul Tuten listed as questionable with an ankle injury",
+  "Dennis Gardeck listed as questionable with a neck issue",
+  "Antonio Johnson listed as questionable with a shoulder injury",
+  "Travis Hunter added a fourth‑quarter interception in the win over Pittsburgh"
+ ],
+ "trivia": [
+  [
+   "9-4",
+   "current record after week 14"
+  ],
+  [
+   "27.7",
+   "average points per game scored"
+  ],
+  [
+   "17.2",
+   "average points allowed per game"
+  ],
+  [
+   "+137",
+   "point differential (360 scored, 223 allowed)"
+  ],
+  [
+   "25",
+   "sacks recorded by the defense"
+  ],
+  [
+   "18",
+   "total takeaways (13 INT, 5 fumble recoveries)"
+  ]
+ ],
+ "players": {
+  "Trevor Lawrence": {
+   "note": "Completed 17 of 28 passes for 175 yards and a TD against Pittsburgh",
+   "inj": "concussion"
+  },
+  "Bhayshul Tuten": {
+   "note": "Scored a rushing TD in his return from a two‑game absence",
+   "inj": "ankle"
+  },
+  "J.K. Dobbins": {
+   "note": "Rushed for 47 yards and a TD in his Jacksonville debut"
+  },
+  "Jakobi Meyers": {
+   "note": "Caught the game‑winning 5‑yard TD pass from Lawrence"
+  },
+  "Travis Hunter": {
+   "note": "Recorded a fourth‑quarter interception that set up the final score"
+  },
+  "Travon Walker": {
+   "note": "Posted two sacks in the win over the Steelers"
+  },
+  "Josh Hines-Allen": {
+   "note": "Added a sack for a total of three on the night"
+  },
+  "Dennis Gardeck": {
+   "inj": "neck"
+  },
+  "Antonio Johnson": {
+   "inj": "shoulder"
+  },
+  "Parker Washington": {
+   "note": "Led the team with 748 receiving yards this season"
+  }
+ }
+}

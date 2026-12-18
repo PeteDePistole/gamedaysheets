@@ -1,0 +1,98 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:11:31.184Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Ravens fall 33-32 to Buccaneers, 8th straight loss",
+   "recap": [
+    "Baltimore's offense moved the ball early and built a 30-21 lead in the fourth quarter, but Tampa Bay rallied behind Baker Mayfield's two touchdown passes in the final 4:31 to win 33-32.",
+    "Jacoby Brissett threw for 306 yards and two fourth‑quarter touchdowns, but his pass was tipped and intercepted with two minutes left, setting up the Bucs' game‑winning drive.",
+    "The Ravens sacked Mayfield six times and forced a fumble return for a touchdown, yet they could not generate a turnover of their own as the clock expired.",
+    "Defensive end Nnamdi Madubuike, listed as questionable with a hamstring injury, recorded two sacks in the loss.",
+    "Riley Patterson missed the opening extra point and the team finished the season at 4‑9, now 1‑5 at home and on an eight‑game losing streak."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Ravens aim to snap skid at Steelers",
+  "text": [
+   "Baltimore (4‑9) travels to Acrisure Stadium to face the 8‑5 Steelers, a game that could determine the final AFC North standings.",
+   "Key matchups include the Ravens' run game led by Derrick Henry (902 rushing yards, 12 TDs) against Pittsburgh's defense that has allowed just 18.7 points per game.",
+   "Watch the battle between the Ravens' pass rush—anchored by Roquan Smith and Travis Jones—and the Steelers' offensive line protecting Mason Rudolph.",
+   "Injury concerns: Baltimore lists Nnamdi Madubuike (DT), Mike Green (LB), Zay Flowers (WR) and Nate Wiggins (CB) as questionable, while Pittsburgh has Chris Boswell (K) and Zach Frazier (C) on the questionable list."
+  ]
+ },
+ "changes": [
+  "Eight straight losses after week 14 defeat",
+  "Record falls to 4‑9, 1‑5 at home",
+  "Jacoby Brissett threw for 306 yards in week 14",
+  "Nnamdi Madubuike listed as questionable with hamstring",
+  "Mike Green listed as questionable with foot injury",
+  "Zay Flowers listed as questionable with foot injury"
+ ],
+ "trivia": [
+  [
+   "8",
+   "consecutive losses, longest streak of the season"
+  ],
+  [
+   "21",
+   "field goals made out of 26 attempts (80.8%)"
+  ],
+  [
+   "36",
+   "sacks recorded by the defense so far"
+  ],
+  [
+   "5",
+   "interceptions forced this season"
+  ],
+  [
+   "6",
+   "fumble recoveries this season"
+  ],
+  [
+   "-56",
+   "point differential (297 scored, 353 allowed)"
+  ]
+ ],
+ "players": {
+  "Jacoby Brissett": {
+   "note": "Passed for 1,170 yards and five touchdowns this season."
+  },
+  "Derrick Henry": {
+   "note": "Leads the team with 902 rushing yards and 12 rushing touchdowns."
+  },
+  "Zay Flowers": {
+   "note": "Near 1,000 receiving yards (999) and 66 receptions.",
+   "inj": "– foot"
+  },
+  "Nnamdi Madubuike": {
+   "note": "Recorded two sacks in the week‑14 loss.",
+   "inj": "– hamstring"
+  },
+  "Mike Green": {
+   "note": "Has 10 sacks on the season.",
+   "inj": "– foot"
+  },
+  "Roquan Smith": {
+   "note": "Posted 104 tackles and 2.5 sacks this year."
+  },
+  "Travis Jones": {
+   "note": "Contributed 42 tackles and two sacks."
+  },
+  "Riley Patterson": {
+   "note": "Made 21 of 26 field goals (80.8%)."
+  },
+  "Mark Andrews": {
+   "note": "Collected 372 receiving yards on 45 catches."
+  },
+  "Nate Wiggins": {
+   "note": "Has 31 tackles this season.",
+   "inj": "– concussion"
+  }
+ }
+}

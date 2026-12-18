@@ -1,0 +1,91 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:22:43.215Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Bears edge Dolphins 29-23 in a late‑game showdown",
+   "recap": [
+    "Chicago held off Miami 29-23 on Sunday, extending the Bears' winning streak to eight games. Caleb Williams threw two touchdowns, including a 58‑yard strike to Luther Burden III that proved decisive.",
+    "Kyle McCord completed 24 of 44 passes for 315 yards and a touchdown, the most passing yards by a Dolphin quarterback since Tua Tagovailoa in 2025. He connected with Caleb Douglas on a 17‑yard TD pass in the third quarter.",
+    "Jaylen Wright added a 6‑yard rushing TD for Miami, but the Dolphins could not overcome the Bears' field‑goal barrage. The game marked Miami's seventh straight loss, leaving the team at 1‑12 overall.",
+    "The Dolphins played without Malik Willis (QB) and their top rushers, while Caleb Douglas led the team in receiving with 550 yards on the season."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Dolphins seek first win at Green Bay",
+  "text": [
+   "Miami (1‑12) travels to Lambeau Field to take on the 7‑6 Packers. Green Bay is fighting for a playoff spot, while the Dolphins are looking for their first victory of the season.",
+   "Key matchups include Kyle McCord versus Jordan Love and the Dolphins' receiving corps led by Caleb Douglas against the Packers' secondary. The battle in the trenches will feature Miami's offensive line—Patrick Paul, Kadyn Proctor, Aaron Brewer, Jonah Savaiinaea, and Austin Jackson—against Green Bay's defensive front.",
+   "Injuries: Miami enters the game without Malik Willis (IR, groin) and with Ollie Gordon II (questionable, ankle) and Greg Dulcich (questionable, ankle) listed as doubtful. Dante Trader Jr. (questionable, groin) also remains a question mark on defense."
+  ]
+ },
+ "changes": [
+  "Dolphins fell to 1‑12, extending losing streak to seven games",
+  "Record drops to 0‑6 at home, 1‑6 on the road",
+  "Field‑goal percentage now 78.6% (22 of 28)",
+  "Malik Willis placed on IR with a groin injury",
+  "Ollie Gordon II listed as questionable with an ankle issue"
+ ],
+ "trivia": [
+  [
+   "1‑12",
+   "current season record"
+  ],
+  [
+   "7",
+   "straight losses"
+  ],
+  [
+   "20",
+   "sacks recorded by the defense"
+  ],
+  [
+   "13",
+   "takeaways (10 INT, 3 fumble recoveries)"
+  ],
+  [
+   "15.5",
+   "points per game scored"
+  ],
+  [
+   "26.4",
+   "points per game allowed"
+  ]
+ ],
+ "players": {
+  "Kyle McCord": {
+   "note": "threw for 315 yards, the most by a Dolphin QB since 2025"
+  },
+  "Ollie Gordon II": {
+   "note": "rushed for 705 yards and 4 TDs, currently questionable with an ankle injury",
+   "inj": "ankle"
+  },
+  "Greg Dulcich": {
+   "note": "384 receiving yards on 39 catches, listed as questionable (ankle)",
+   "inj": "ankle"
+  },
+  "Caleb Douglas": {
+   "note": "team leader in receiving yards (550) and 17 receptions"
+  },
+  "Chop Robinson": {
+   "note": "recorded 7 sacks on the season"
+  },
+  "Josh Uche": {
+   "note": "tied for most tackles among defensive ends with 54"
+  },
+  "Jordyn Brooks": {
+   "note": "registered 115 tackles from the OLB spot"
+  },
+  "Jacob Rodriguez": {
+   "note": "led the defense with 122 tackles and 2 sacks"
+  },
+  "Dante Trader Jr.": {
+   "note": "recorded 53 tackles and an interception, listed as questionable (groin)",
+   "inj": "groin"
+  }
+ }
+}

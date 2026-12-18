@@ -1,0 +1,90 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:29:06.231Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Seahawks dominate Giants 38-10, Smith‑Njigba ties franchise TD record",
+   "recap": [
+    "Seattle rolled to a 38‑10 victory at Lumen Field, improving to 8‑5 and keeping the NFC wild‑card race alive. Sam Darnold was flawless, completing 14 of 18 passes for 234 yards and five touchdowns, matching the franchise mark for TD passes in a game.",
+    "Jaxon Smith‑Njigba was the offensive catalyst, hauling in seven receptions for 171 yards and three scores, including an 89‑yard strike that set a personal career long. His 14 touchdown catches now tie Doug Baldwin’s single‑season franchise record.",
+    "The defense forced six sacks on Giants quarterback J.J. McCarthy and added two interceptions, while Devon Witherspoon contributed his third sack of the season. Special teams sparked early with a blocked punt recovered for a touchdown and a 49‑yard kickoff return by Rashid Shaheed."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Seahawks travel to Philadelphia seeking fourth straight win",
+  "text": [
+   "Seattle (8‑5) heads to Lincoln Financial Field to face a struggling Eagles squad (4‑9). A win would give the Seahawks their fourth straight victory and solidify a shot at the final NFC wild‑card spot.",
+   "Key matchups include Darnold versus Eagles backup Joe Milton III and the battle between Smith‑Njigba and Philadelphia’s secondary, which has been missing several starters. The Seahawks’ defensive line, led by Byron Murphy II’s 7 sacks, will look to pressure the Eagles’ offense that has allowed 26.2 points per game.",
+   "Injuries to watch: Seattle’s Zach Charbonnet is questionable with a knee issue, and Jarran Reed remains a toe question. Philadelphia is without CB Kelee Ringo and TE Dallas Goedert, while CB Jonathan Jones is listed as questionable."
+  ]
+ },
+ "changes": [
+  "Record improved to 8‑5 after a 38‑10 win over the Giants",
+  "Two straight victories, extending winning streak to four games overall",
+  "Field‑goal accuracy now 87.5% (21 of 24) this season",
+  "Defensive takeaways up to 19 (13 INT, 6 FR)",
+  "Leonard Williams added a sack, bringing his total to 4 for the year"
+ ],
+ "trivia": [
+  [
+   "14",
+   "Smith‑Njigba’s touchdown receptions tie franchise single‑season record"
+  ],
+  [
+   "5",
+   "Darnold’s touchdown passes match the Seahawks’ single‑game record"
+  ],
+  [
+   "36",
+   "Total sacks recorded by Seattle’s defense"
+  ],
+  [
+   "99",
+   "Point differential (+99) after 13 games"
+  ],
+  [
+   "21",
+   "Field goals made this season"
+  ],
+  [
+   "2‑3",
+   "Seattle’s road record"
+  ]
+ ],
+ "players": {
+  "Sam Darnold": {
+   "note": "Completed 14 of 18 passes for 234 yards and five touchdowns, a perfect passer rating of 158.3."
+  },
+  "Zach Charbonnet": {
+   "note": "Rushed for 428 yards and two touchdowns this season; listed as questionable with a knee injury.",
+   "inj": "knee"
+  },
+  "Cooper Kupp": {
+   "note": "Recorded 324 receiving yards and a touchdown in the Giants win."
+  },
+  "Byron Murphy II": {
+   "note": "Posted 7 sacks on the season, including a sack in the Giants game."
+  },
+  "Ernest Jones IV": {
+   "note": "Tallied 123 tackles and three sacks this year."
+  },
+  "Devon Witherspoon": {
+   "note": "Added his third sack of the season and helped block a punt against New York."
+  },
+  "Leonard Williams": {
+   "note": "Recorded 34 tackles and four sacks."
+  },
+  "Jarran Reed": {
+   "note": "Has 20 tackles and one sack; listed as questionable with a toe injury.",
+   "inj": "toe"
+  },
+  "DeMarcus Lawrence": {
+   "note": "Out with a shoulder injury after posting 31 tackles and two sacks.",
+   "inj": "shoulder"
+  }
+ }
+}

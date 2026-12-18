@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Record fell to 5‑8 after loss to Seahawks",
+   "Defense gave up 33 sacks on the season",
+   "Field‑goal percentage at 78.6% (22 of 28) after recent miss",
+   "Jake Ferguson moved to questionable status with MCL injury",
+   "KaVontae Turpin listed as questionable with toe injury"
+  ],
   "auto": true
  },
  "team": {
@@ -189,11 +195,12 @@
    "id": "401873108",
    "pf": 10,
    "pa": 36,
-   "head": "Dak Prescott throws for 193 yards, 1 TD",
+   "head": "Cowboys crushed 36-10 by Seahawks in Seattle",
    "recap": [
-    "The Dallas Cowboys fell to the Seattle Seahawks 36–10 at Lumen Field.",
-    "Cowboys: Dak Prescott 16/24, 193 yds, 1 TD, 2 INT; Javonte Williams 14 car, 32 yds; CeeDee Lamb 5 rec, 99 yds, 1 TD.",
-    "Record after the game: 5–8."
+    "Dallas fell to 5-8 as Seattle dominated the night, forcing three turnovers and piling up 36 points on the ground. Zach Charbonnet rushed for 111 yards and two touchdowns while the Seahawks tallied 208 rushing yards, the most on the ground since 2014.",
+    "Dak Prescott threw a 67-yard touchdown to CeeDee Lamb on the opening drive, but the quarterback was intercepted twice and lost a fumble, each leading to Seattle scores. The Cowboys managed only a 29-yard field goal from Brandon Aubrey before halftime.",
+    "The defense could not stop the Seahawks' run game, giving up four rushing touchdowns. Dallas' lone score came early, and a 19‑play, 83‑yard drive in the fourth quarter ended with an interception by Devon Witherspoon, sealing the loss.",
+    "Owner Jerry Jones reiterated he will not fire head coach Brian Schottenheimer despite the defeat. The loss marks the Cowboys' third straight loss and drops them out of playoff contention."
    ]
   },
   {
@@ -207,11 +214,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
-   "head": "at Los Angeles Rams (7–6)",
+   "head": "Cowboys aim to rebound at Rams in SoFi showdown",
    "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
    "preview": [
-    "The Dallas Cowboys (5–8) visit the Los Angeles Rams (7–6) at SoFi Stadium.",
-    "Dallas Cowboys: 3rd in NFC East. Los Angeles Rams: 3rd in NFC West."
+    "Dallas (5‑8) travels to SoFi Stadium to face the Los Angeles Rams (7‑6) on Sunday. Both teams sit third in their divisions, and a win could keep the Cowboys alive for a wild‑card spot while the Rams look to solidify a playoff berth.",
+    "Key matchups include Dak Prescott versus Matthew Stafford and the Cowboys' receiving corps—CeeDee Lamb and George Pickens—against the Rams' secondary, which is dealing with injuries to CBs Trent McDuffie and Josh Wallace.",
+    "Injury concerns for Dallas: TE Jake Ferguson is questionable with an MCL sprain, and KR/PR KaVontae Turpin is questionable with a toe issue. The Rams also list several defensive players as questionable or doubtful, including OLB Myles Garrett."
    ]
   },
   {
@@ -274,7 +282,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Sam Howell"
+   "bk": "Sam Howell",
+   "note": "Threw for 3,533 yards and 28 TDs this season"
   },
   {
    "u": "off",
@@ -308,7 +317,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Tyler Goodson"
+   "bk": "Tyler Goodson",
+   "note": "Rushed for 892 yards and 12 TDs, team’s top rusher"
   },
   {
    "u": "off",
@@ -336,10 +346,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Left Knee - MCL",
+   "inj": "Questionable · MCL",
    "x": 80,
    "y": 48,
-   "bk": "Brevyn Spann-Ford"
+   "bk": "Brevyn Spann-Ford",
+   "note": "Has 136 receiving yards on 19 catches"
   },
   {
    "u": "off",
@@ -454,7 +465,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "KaVontae Turpin"
+   "bk": "KaVontae Turpin",
+   "note": "Leads the team with 1,341 receiving yards"
   },
   {
    "u": "off",
@@ -540,7 +552,8 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "LT Overton"
+   "bk": "LT Overton",
+   "note": "Recorded 64 tackles and 9.0 sacks"
   },
   {
    "u": "def",
@@ -618,7 +631,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Malachi Lawrence"
+   "bk": "Malachi Lawrence",
+   "note": "Posted 36 tackles and 3.0 sacks"
   },
   {
    "u": "def",
@@ -674,7 +688,8 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Justin Barron"
+   "bk": "Justin Barron",
+   "note": "Tallied 54 tackles and an interception"
   },
   {
    "u": "def",
@@ -700,7 +715,8 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "James Houston"
+   "bk": "James Houston",
+   "note": "Registered 40 tackles and 4.0 sacks"
   },
   {
    "u": "def",
@@ -843,7 +859,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made 22 of 28 field goals (78.6%)"
   },
   {
    "u": "st",
@@ -871,10 +888,11 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Left Toe",
+   "inj": "Questionable · Toe",
    "x": 50,
    "y": 14,
-   "bk": "Jonathan Mingo"
+   "bk": "Jonathan Mingo",
+   "note": "Contributed 80 receiving yards and 70 rushing yards"
   }
  ],
  "bench": {
@@ -1297,6 +1315,30 @@
  ],
  "trivia": [
   [
+   "5‑8",
+   "current overall record"
+  ],
+  [
+   "-2",
+   "point differential (385 scored, 387 allowed)"
+  ],
+  [
+   "33",
+   "sacks recorded by the defense"
+  ],
+  [
+   "10",
+   "total takeaways (5 interceptions, 5 fumble recoveries)"
+  ],
+  [
+   "2‑5",
+   "home record"
+  ],
+  [
+   "3‑3",
+   "road record"
+  ],
+  [
    "-2",
    "point differential (385 scored, 387 allowed)"
   ],
@@ -1307,15 +1349,7 @@
   [
    "3–3",
    "on the road"
-  ],
-  [
-   "2",
-   "straight losses"
-  ],
-  [
-   "78.6%",
-   "field goals made (22 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

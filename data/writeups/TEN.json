@@ -1,0 +1,87 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:31:31.269Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Lions edge Titans 31-24, Titans extend losing streak",
+   "recap": [
+    "The Detroit Lions defeated the Tennessee Titans 31-24 on Sunday, keeping the Titans winless in their last seven games and extending the NFL‑record streak of 71 games without back‑to‑back victories.",
+    "Cam Ward connected with rookie Carnell Tate for a 3‑yard TD pass in the second quarter, cutting the deficit to seven. The Titans answered later with a 4‑yard rushing TD by Tony Pollard, but Detroit responded with two scores by Jameson Williams, including an 8‑yard reception and a 3‑yard end‑around run, to build a 31‑10 lead.",
+    "Tennessee rallied late, scoring on a 4‑yard run by Pollard and a 4‑yard pass from Ward to Pollard, bringing the score to 24‑31 with under two minutes left, but the Lions recovered the onside kick and sealed the win."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Titans host Colts in final home game of the season",
+  "text": [
+   "The Titans (2‑11) will host the Indianapolis Colts (4‑9) on Sunday at Nissan Stadium. Both teams are fighting for better positioning in the AFC South, with Indianapolis looking to improve on a 20.6‑point offense and a stout 25.5‑point defense.",
+   "Key matchups include Titans quarterback Cam Ward versus Colts quarterback Anthony Richardson Sr., and a battle in the trenches between Titans linemen Dan Moore Jr. (questionable, biceps) and the Colts’ offensive line, while the Colts’ defense will test Tennessee’s run game led by Tony Pollard’s 980 rushing yards.",
+   "Injury updates: Tennessee lists Dan Moore Jr. (OT) and Truman Jones (DE) as questionable, while Indianapolis has several players on IR, including CB Sauce Gardner (neck) and WR Alec Pierce (heel)."
+  ]
+ },
+ "changes": [
+  "Titans fell to 2‑11, now 1‑5 at home and 1‑6 on the road",
+  "Field goal accuracy slipped to 92.0% (23/25) this season",
+  "Defense recorded 26 sacks and forced 13 takeaways (9 INT, 4 FR)",
+  "Cam Ward remains the passing leader with 2,756 yards and 15 TDs",
+  "Tony Pollard leads the rushing attack with 980 yards and 7 TDs"
+ ],
+ "trivia": [
+  [
+   "2‑11",
+   "current season record"
+  ],
+  [
+   "31‑24",
+   "margin of loss in the most recent game"
+  ],
+  [
+   "71",
+   "consecutive games without back‑to‑back wins, NFL record"
+  ],
+  [
+   "92.0%",
+   "field goal success rate (23 of 25)"
+  ],
+  [
+   "26",
+   "sacks recorded by the defense"
+  ],
+  [
+   "13",
+   "total takeaways (9 interceptions, 4 fumble recoveries)"
+  ]
+ ],
+ "players": {
+  "Cam Ward": {
+   "note": "Passed for 2,756 yards and 15 touchdowns, the team's leading passer."
+  },
+  "Tony Pollard": {
+   "note": "Rushed for 980 yards and 7 touchdowns, the Titans' top rusher."
+  },
+  "Carnell Tate": {
+   "note": "Recorded 911 receiving yards on 56 catches, the team's leading receiver."
+  },
+  "Elic Ayomanor": {
+   "note": "Caught 29 passes for 407 yards, the second‑leading receiver."
+  },
+  "Gunnar Helm": {
+   "note": "Tallied 285 yards on 34 receptions as the team's top tight end."
+  },
+  "Jacob Martin": {
+   "note": "Registered 22 tackles and 9.5 sacks, leading the defensive line."
+  },
+  "Jermaine Johnson II": {
+   "note": "Compiled 34 tackles and 4.0 sacks from defensive end."
+  },
+  "Cedric Gray": {
+   "note": "Recorded 81 tackles and 0.5 sacks at outside linebacker."
+  },
+  "Dan Moore Jr.": {
+   "inj": "biceps"
+  }
+ }
+}

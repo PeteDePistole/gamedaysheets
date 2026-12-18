@@ -1,8 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-18T15:09:17+02:00",
+  "updated": "2026-12-18T15:32:20+02:00",
   "status": "Before Week 15",
-  "changes": [],
+  "changes": [
+   "Ended a 12‑game home losing streak with the win over Philadelphia",
+   "Snapped a four‑game overall losing streak",
+   "Improved to 4‑9 overall, 1‑5 at home, 3‑4 on the road",
+   "Kedon Slovis earned his first career start and win",
+   "Earned a bye week after the victory"
+  ],
   "auto": true
  },
  "team": {
@@ -189,11 +195,11 @@
    "id": "401873104",
    "pf": 39,
    "pa": 38,
-   "head": "Kedon Slovis throws for 309 yards, 3 TDs",
+   "head": "Cardinals rally for dramatic 39-38 win over Eagles",
    "recap": [
-    "The Arizona Cardinals beat the Philadelphia Eagles 39–38 at State Farm Stadium.",
-    "Cardinals: Kedon Slovis 17/23, 309 yds, 3 TD, 1 INT; Tyler Allgeier 29 car, 141 yds, 1 TD; Reggie Virgil 2 rec, 114 yds, 2 TD.",
-    "Record after the game: 4–9."
+    "Arizona snapped a 12-game home losing streak and a four-game overall skid with a 39-38 comeback victory over Philadelphia. Kedon Slovis threw for 309 yards, three touchdowns and one interception in his first NFL start, becoming the sixth non‑replacement quarterback since 1950 to throw for 300+ yards with three TDs and win his debut.",
+    "Tyler Allgeier powered the ground game with 141 rushing yards and a touchdown, while Trey McBride added a 29‑yard touchdown catch. Reggie Virgil hauled in a 91‑yard touchdown pass, his second of the game, and caught a second touchdown earlier for 114 receiving yards total.",
+    "Mack Wilson Sr. sealed the win with two fourth‑quarter interceptions, the second setting up Chad Ryland’s go‑ahead 32‑yard field goal with 1:12 left. The Cardinals improved to 4‑9 and earned a bye week before facing the Jets."
    ]
   },
   {
@@ -207,11 +213,12 @@
    "label": "SUN 12/20",
    "kick": "2026-12-20T21:05Z",
    "upcoming": true,
-   "head": "vs. New York Jets (4–9)",
+   "head": "Cardinals host Jets in a battle for playoff hopes",
    "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
    "preview": [
-    "The Arizona Cardinals (4–9) host the New York Jets (4–9) at State Farm Stadium.",
-    "Arizona Cardinals: 4th in NFC West. New York Jets: 3rd in AFC East."
+    "Arizona (4‑9) will look to build momentum against the New York Jets (4‑9) at State Farm Stadium. Both clubs sit in the middle of their divisions, and a win keeps slim postseason hopes alive.",
+    "Key matchups include the Cardinals’ passing attack led by Slovis and McBride versus the Jets’ secondary anchored by Geno Smith’s receivers. On defense, Arizona’s pass rush, highlighted by Walter Nolen III and Zaven Collins, will test the Jets’ offensive line and rookie QB.",
+    "Injury concerns: safety Wydett Williams Jr. is questionable with a knee issue, running back Bam Knight is questionable with a back injury, and backup quarterback Carson Beck is also questionable with a back strain. The Jets list several players out, but the Cardinals must stay healthy to compete."
    ]
   },
   {
@@ -274,7 +281,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Carson Beck"
+   "bk": "Carson Beck",
+   "note": "threw for 309 yards, three TDs and one INT in his first NFL start"
   },
   {
    "u": "off",
@@ -308,7 +316,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Bam Knight"
+   "bk": "Bam Knight",
+   "note": "rushed for 141 yards and a touchdown in the win over the Eagles"
   },
   {
    "u": "off",
@@ -338,7 +347,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Elijah Higgins"
+   "bk": "Elijah Higgins",
+   "note": "caught a 29‑yard TD pass and finished the season with 820 receiving yards"
   },
   {
    "u": "off",
@@ -479,7 +489,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Michael Wilson"
+   "bk": "Michael Wilson",
+   "note": "had 114 receiving yards and two TD catches, including a 91‑yard score"
   },
   {
    "u": "off",
@@ -587,7 +598,8 @@
    ],
    "x": 58,
    "y": 40,
-   "bk": "L.J. Collier"
+   "bk": "L.J. Collier",
+   "note": "registered 33 tackles and three sacks on the defensive line"
   },
   {
    "u": "def",
@@ -665,7 +677,8 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Cody Simon"
+   "bk": "Cody Simon",
+   "note": "recorded two fourth‑quarter interceptions to secure the win"
   },
   {
    "u": "def",
@@ -691,7 +704,8 @@
    ],
    "x": 70,
    "y": 58,
-   "bk": "Karson Sharar"
+   "bk": "Karson Sharar",
+   "note": "posted 35 tackles and three sacks this season"
   },
   {
    "u": "def",
@@ -743,7 +757,8 @@
    ],
    "x": 64,
    "y": 76,
-   "bk": "Dadrion Taylor-Demerson"
+   "bk": "Dadrion Taylor-Demerson",
+   "note": "led the secondary with 88 tackles and 3.5 sacks"
   },
   {
    "u": "def",
@@ -763,7 +778,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 36,
    "y": 80,
    "bk": "Kitan Crawford"
@@ -891,7 +906,7 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Questionable · Back",
+    "inj": "Questionable · back",
     "desc": "QB · 108 pass yds"
    },
    {
@@ -920,7 +935,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Back",
+    "inj": "Questionable · back",
     "desc": "RB · 276 rush yds"
    },
    {
@@ -1178,7 +1193,7 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable · Shoulder",
+    "inj": "Questionable · shoulder",
     "desc": "MLB · 28 tackles"
    },
    {
@@ -1290,6 +1305,30 @@
  ],
  "trivia": [
   [
+   "309",
+   "passing yards by Slovis in his first start"
+  ],
+  [
+   "141",
+   "rushing yards by Allgeier in the win"
+  ],
+  [
+   "91",
+   "yard touchdown reception by Reggie Virgil"
+  ],
+  [
+   "24",
+   "sacks recorded by the Cardinals defense this season"
+  ],
+  [
+   "13",
+   "takeaways (7 INT, 6 fumble recoveries)"
+  ],
+  [
+   "93.1%",
+   "field goal percentage (27 of 29)"
+  ],
+  [
    "-141",
    "point differential (247 scored, 388 allowed)"
   ],
@@ -1300,11 +1339,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "93.1%",
-   "field goals made (27 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

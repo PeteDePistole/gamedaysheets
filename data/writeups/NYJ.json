@@ -1,0 +1,86 @@
+{
+ "season": 2026,
+ "written": "2026-12-18T13:26:42.815Z",
+ "model": "openai/gpt-oss-120b",
+ "forWeek": 15,
+ "games": {
+  "14": {
+   "head": "Broncos edge Jets 24-22 on last‑second Lutz field goal",
+   "recap": [
+    "Bo Nix led Denver on a dramatic comeback, finishing with a 39‑yard field goal by Wil Lutz as time expired to give the Broncos a 24‑22 win at MetLife Stadium. The Jets had taken a 22‑21 lead with 37 seconds left when Geno Smith connected with Adonai Mitchell for a 1‑yard touchdown.",
+    "Denver’s drive began with a 37‑yard pass to Troy Franklin that set up the final field goal. Earlier, Nix had a 21‑yard touchdown run by Jonah Coleman and a two‑point conversion to go up 21‑15 before the Jets’ late score.",
+    "New York’s defense, which has recorded 37 sacks this season, gave up a crucial roughing‑the‑passer penalty on Kingsley Enagbare that helped the Broncos get into field‑goal range. The loss snapped the Jets’ two‑game winning streak and left them 4‑9 overall.",
+    "Jason Sanders was perfect on the day, converting five field goals (46, 36, 55, 34 and 25 yards) for 15 points. The Jets’ offense finished with 22 points, matching their season average of 20.5 points per game."
+   ]
+  }
+ },
+ "preview": {
+  "wk": 15,
+  "head": "Jets travel to Arizona seeking first win of the season",
+  "text": [
+   "The New York Jets (4‑9) head to State Farm Stadium to face the Arizona Cardinals (4‑9) on Sunday. Both clubs sit near the bottom of their divisions, so a win could provide a morale boost and keep them in contention for a late‑season surge.",
+   "Key matchups include the Jets’ passing attack led by Geno Smith (2,816 yards, 17 TDs) against the Cardinals’ secondary, which features questionably available safety Wydett Williams Jr. Arizona’s quarterback Kedon Slovis will test New York’s pass rush anchored by David Bailey (12.5 sacks) and Kingsley Enagbare (4.5 sacks).",
+   "Injury updates: New York lists DE Tyler Baron out (knee), OT Max Mitchell on IR (concussion), DT Harrison Phillips questionable (ankle), OT Blake Freeland on IR (back) and G Anez Cooper on IR (shoulder). Arizona has several question marks on the defensive side, but the Jets will be without Baron’s edge pressure."
+  ]
+ },
+ "changes": [
+  "Tyler Baron (DE) moved to Out with a knee injury",
+  "Max Mitchell (OT) placed on Injured Reserve (concussion)",
+  "Harrison Phillips (DT) listed as Questionable (ankle)",
+  "Blake Freeland (OT) placed on Injured Reserve (back)",
+  "Anez Cooper (G) placed on Injured Reserve (shoulder)",
+  "Jets fell to 4‑9 after loss to Denver"
+ ],
+ "trivia": [
+  [
+   "35/40",
+   "field‑goal success rate, 87.5%"
+  ],
+  [
+   "37",
+   "sacks recorded by the defense this season"
+  ],
+  [
+   "15",
+   "total takeaways (5 INT, 10 fumble recoveries)"
+  ],
+  [
+   "-48",
+   "point differential (266 scored, 314 allowed)"
+  ],
+  [
+   "1‑5",
+   "home record"
+  ],
+  [
+   "3‑4",
+   "road record"
+  ]
+ ],
+ "players": {
+  "Geno Smith": {
+   "note": "2,816 passing yards and 17 TDs this season"
+  },
+  "Garrett Wilson": {
+   "note": "812 receiving yards, team leader in receptions (62)"
+  },
+  "Adonai Mitchell": {
+   "note": "420 receiving yards, caught the game‑winning TD vs. Denver"
+  },
+  "David Bailey": {
+   "note": "12.5 sacks, leading the defense in quarterback hits"
+  },
+  "Kingsley Enagbare": {
+   "note": "4.5 sacks and a roughing‑the‑passer penalty in the Denver game"
+  },
+  "Jamien Sherwood": {
+   "note": "107 tackles, team leader in total tackles"
+  },
+  "Minkah Fitzpatrick": {
+   "note": "71 tackles and 0.5 sacks from the free‑safety spot"
+  },
+  "Max Mitchell": {
+   "inj": "concussion"
+  }
+ }
+}
