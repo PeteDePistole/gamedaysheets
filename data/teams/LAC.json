@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T17:49:33+02:00",
+  "updated": "2026-12-18T21:00:38+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 2‑12, still 0‑7 at home",
@@ -366,20 +366,20 @@
   },
   {
    "u": "off",
-   "n": 69,
-   "name": "Cole Strange",
-   "short": "Strange",
+   "n": 65,
+   "name": "Logan Taylor",
+   "short": "Taylor",
    "pos": "LG",
    "role": "Left guard",
-   "age": 28,
-   "ht": "6'5",
-   "wt": 305,
-   "exp": 5,
-   "col": "Chattanooga",
+   "age": 24,
+   "ht": "6'7",
+   "wt": 312,
+   "exp": 0,
+   "col": "Boston College",
    "st": [],
    "x": 40,
    "y": 48,
-   "bk": "Logan Taylor"
+   "bk": "Cole Strange"
   },
   {
    "u": "off",
@@ -413,7 +413,7 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Alex Harkey"
+   "bk": "Cole Strange"
   },
   {
    "u": "off",
@@ -989,16 +989,16 @@
    },
    {
     "u": "off",
-    "n": 65,
-    "name": "Logan Taylor",
-    "short": "Taylor",
+    "n": 69,
+    "name": "Cole Strange",
+    "short": "Strange",
     "pos": "LG",
     "role": "Left guard",
-    "age": 24,
-    "ht": "6'7",
-    "wt": 312,
-    "exp": 0,
-    "col": "Boston College",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 305,
+    "exp": 5,
+    "col": "Chattanooga",
     "st": [],
     "desc": "LG"
    },
@@ -1016,22 +1016,6 @@
     "col": "Fresno State",
     "st": [],
     "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 73,
-    "name": "Alex Harkey",
-    "short": "Harkey",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 25,
-    "ht": "6'6",
-    "wt": 327,
-    "exp": 0,
-    "col": "Oregon",
-    "st": [],
-    "inj": "Out",
-    "desc": "RG"
    },
    {
     "u": "off",
@@ -1071,6 +1055,21 @@
      ]
     ],
     "desc": "WR · 126 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 87,
+    "name": "Luke Grimm",
+    "short": "Grimm",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 190,
+    "exp": 1,
+    "col": "Kansas",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [

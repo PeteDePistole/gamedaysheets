@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T17:49:33+02:00",
+  "updated": "2026-12-18T21:00:38+02:00",
   "status": "Before Week 15",
   "changes": [
    "Browns improved to 2 straight wins, now 6‑1 at home",
@@ -311,10 +311,10 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 62,
    "y": 71,
-   "bk": "Dylan Sampson",
+   "bk": "Raheim Sanders",
    "note": "Rushed for 522 yards and 4 TDs this season; listed as questionable with a concussion."
   },
   {
@@ -916,35 +916,35 @@
    },
    {
     "u": "off",
-    "n": 22,
-    "name": "Dylan Sampson",
-    "short": "Sampson",
+    "n": 23,
+    "name": "Raheim Sanders",
+    "short": "Sanders",
     "pos": "RB",
     "role": "Running back",
-    "age": 22,
-    "ht": "5'8",
-    "wt": 200,
+    "age": 24,
+    "ht": "6'0",
+    "wt": 230,
     "exp": 2,
-    "col": "Tennessee",
+    "col": "South Carolina",
     "st": [
      [
-      "160",
+      "163",
       "Rushing yards"
      ],
      [
-      "1",
+      "2",
       "Rushing TDs"
      ],
      [
-      "26",
+      "11",
       "Receptions"
      ],
      [
-      "234",
+      "74",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 160 rush yds"
+    "desc": "RB · 163 rush yds"
    },
    {
     "u": "off",
@@ -1135,7 +1135,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Out · Concussion",
     "desc": "DT · 10 tackles"
    },
    {
@@ -1230,7 +1230,7 @@
     "short": "Pride Jr.",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 22,
+    "age": 23,
     "ht": "5'10",
     "wt": 185,
     "exp": 0,

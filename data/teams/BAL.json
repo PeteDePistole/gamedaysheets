@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T17:49:33+02:00",
+  "updated": "2026-12-18T21:00:38+02:00",
   "status": "Before Week 15",
   "changes": [
    "Eight straight losses after week 14 defeat",
@@ -700,30 +700,29 @@
   },
   {
    "u": "def",
-   "n": 91,
-   "name": "Trey Hendrickson",
-   "short": "Hendrickson",
+   "n": 9,
+   "name": "Zion Young",
+   "short": "Young",
    "pos": "OLB",
    "role": "Outside linebacker / edge",
-   "age": 32,
-   "ht": "6'4",
-   "wt": 270,
-   "exp": 10,
-   "col": "Florida Atlantic",
+   "age": 22,
+   "ht": "6'5",
+   "wt": 262,
+   "exp": 0,
+   "col": "Missouri",
    "st": [
     [
-     "14",
+     "26",
      "Tackles"
     ],
     [
-     "3.0",
+     "1.5",
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 80,
    "y": 40,
-   "bk": "Zion Young"
+   "bk": "Trey Hendrickson"
   },
   {
    "u": "def",
@@ -743,7 +742,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · – concussion",
+   "inj": "Out · – concussion",
    "x": 7,
    "y": 44,
    "bk": "Chidobe Awuzie",
@@ -1066,7 +1065,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Knee",
+    "inj": "Questionable",
     "desc": "WR · 179 rec yds"
    }
   ],
@@ -1196,27 +1195,28 @@
    },
    {
     "u": "def",
-    "n": 9,
-    "name": "Zion Young",
-    "short": "Young",
+    "n": 91,
+    "name": "Trey Hendrickson",
+    "short": "Hendrickson",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 22,
-    "ht": "6'5",
-    "wt": 262,
-    "exp": 0,
-    "col": "Missouri",
+    "age": 32,
+    "ht": "6'4",
+    "wt": 270,
+    "exp": 10,
+    "col": "Florida Atlantic",
     "st": [
      [
-      "26",
+      "14",
       "Tackles"
      ],
      [
-      "1.5",
+      "3.0",
       "Sacks"
      ]
     ],
-    "desc": "OLB · 26 tackles"
+    "inj": "Injured reserve (IR) · Elbow",
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",

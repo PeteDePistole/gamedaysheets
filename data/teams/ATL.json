@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T17:49:33+02:00",
+  "updated": "2026-12-18T21:00:38+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 3-10 after loss at Cleveland",
@@ -342,7 +342,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Charlie Woerner",
@@ -517,7 +516,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · hamstring",
    "x": 19,
    "y": 54,
    "bk": "Beaux Collins",
@@ -571,7 +569,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 50,
    "y": 40,
    "bk": "Anterio Thompson"
@@ -598,7 +595,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "Zach Harrison"
@@ -625,7 +621,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Za'Darius Smith"
@@ -656,7 +651,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · achilles",
    "x": 40,
    "y": 56,
    "bk": "Josh Woods"
@@ -749,7 +743,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Foot",
    "x": 64,
    "y": 74,
    "bk": "Jammie Robinson"
@@ -802,7 +796,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · knee",
    "x": 93,
    "y": 44,
    "bk": "Mike Hughes"
@@ -1120,7 +1113,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "DE · 30 tackles"
    },
    {

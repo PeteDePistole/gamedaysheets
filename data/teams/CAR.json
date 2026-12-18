@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T17:49:33+02:00",
+  "updated": "2026-12-18T21:00:38+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record improved to 7‑6 after beating the Saints",
@@ -546,7 +546,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · calf",
    "x": 36,
    "y": 40,
    "bk": "Aaron Hall",
@@ -622,7 +621,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Ankle",
    "x": 20,
    "y": 40,
    "bk": "Trevis Gipson",
@@ -1081,7 +1080,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR) · Knee",
+    "inj": "Injured reserve (IR)",
     "desc": "WR · 64 rec yds"
    }
   ],
