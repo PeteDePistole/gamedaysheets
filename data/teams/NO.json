@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Spencer Rattler started at quarterback in place of injured Tyler Shough",
@@ -364,7 +364,6 @@
    "exp": 2,
    "col": "Texas",
    "st": [],
-   "inj": "Questionable · toe",
    "x": 30,
    "y": 48,
    "bk": "Asim Richards"
@@ -682,7 +681,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Hamstring",
    "x": 60,
    "y": 56,
    "bk": "Danny Stutsman"
@@ -806,7 +805,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Shin",
    "x": 93,
    "y": 44,
    "bk": "Quincy Riley"
@@ -857,7 +856,6 @@
    "wt": 210,
    "exp": 2,
    "st": [],
-   "inj": "Questionable · right hip",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -884,7 +882,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Left Knee",
    "x": 50,
    "y": 14,
    "bk": "Mason Tipton"

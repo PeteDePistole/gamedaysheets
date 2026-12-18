@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 7‑6 after loss to 49ers",
@@ -661,7 +661,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · Knee - MCL",
+   "inj": "Out · Knee - MCL",
    "x": 60,
    "y": 56,
    "bk": "Shaun Dolac",
@@ -689,7 +689,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Knee",
    "x": 80,
    "y": 40,
    "bk": "Wesley Bailey",
@@ -717,7 +717,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Hamstring",
+   "inj": "Out · Hamstring",
    "x": 7,
    "y": 44,
    "bk": "Emmanuel Forbes Jr.",
@@ -797,7 +797,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Ankle",
    "x": 93,
    "y": 44,
    "bk": "Cam Lampkin",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Eight straight losses after week 14 defeat",
@@ -466,7 +466,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · – foot",
    "x": 7,
    "y": 46,
    "bk": "Devontez Walker",
@@ -550,7 +549,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · – hamstring",
    "x": 36,
    "y": 40,
    "bk": "Broderick Washington Jr.",
@@ -854,21 +852,21 @@
   },
   {
    "u": "st",
-   "n": 35,
-   "name": "Riley Patterson",
-   "short": "Patterson",
+   "n": 33,
+   "name": "Tyler Loop",
+   "short": "Loop",
    "pos": "K",
    "role": "Kicker",
-   "age": 27,
-   "ht": "6'0",
-   "wt": 190,
-   "exp": 6,
-   "col": "Memphis",
+   "age": 25,
+   "ht": "5'11",
+   "wt": 191,
+   "exp": 2,
+   "col": "Arizona",
    "st": [],
+   "inj": "Injured reserve (IR) · Right Groin",
    "x": 40,
    "y": 86,
-   "bk": "Tyler Loop",
-   "note": "Made 21 of 26 field goals (80.8%)."
+   "bk": "Riley Patterson"
   },
   {
    "u": "st",
@@ -1036,7 +1034,6 @@
     "exp": 8,
     "col": "USC",
     "st": [],
-    "inj": "Questionable",
     "desc": "RG"
    },
    {
@@ -1065,7 +1062,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out · Knee",
     "desc": "WR · 179 rec yds"
    }
   ],

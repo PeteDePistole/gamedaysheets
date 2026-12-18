@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Dolphins fell to 1‑12, extending losing streak to seven games",
@@ -346,7 +346,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · ankle",
    "x": 80,
    "y": 48,
    "bk": "Will Kacmarek",
@@ -754,7 +753,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · groin",
+   "inj": "Doubtful · groin",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson",
@@ -961,7 +960,6 @@
       "Receptions"
      ]
     ],
-    "inj": "Questionable",
     "desc": "TE · 68 rec yds"
    },
    {
@@ -1225,6 +1223,7 @@
       "Interceptions"
      ]
     ],
+    "inj": "Questionable · Neck",
     "desc": "SS · 33 tackles"
    }
   ],

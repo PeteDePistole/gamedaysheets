@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Titans fell to 2‑11, now 1‑5 at home and 1‑6 on the road",
@@ -359,7 +359,6 @@
    "exp": 6,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Questionable · biceps",
    "x": 30,
    "y": 48,
    "bk": "James Hudson III"
@@ -428,7 +427,7 @@
    "exp": 3,
    "col": "Alabama",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Right Shoulder - AC Joint",
    "x": 70,
    "y": 48,
    "bk": "James Hudson III"

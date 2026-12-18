@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Jaguars improved to 9-4, 6-1 at home after week 14 win",
@@ -316,7 +316,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · ankle",
    "x": 62,
    "y": 71,
    "bk": "J.K. Dobbins",
@@ -705,7 +704,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · neck",
    "x": 70,
    "y": 58,
    "bk": "Jalen McLeod"
@@ -785,7 +783,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · shoulder",
    "x": 36,
    "y": 80,
    "bk": "Rayuan Lane III"
@@ -1212,7 +1209,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Out · Concussion",
     "desc": "OLB · 15 tackles"
    },
    {
@@ -1233,6 +1230,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Questionable · Foot",
     "desc": "SS · 16 tackles"
    }
   ],

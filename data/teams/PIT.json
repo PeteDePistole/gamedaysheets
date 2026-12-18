@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Chris Boswell listed as questionable (back) for week 15",
@@ -397,7 +397,6 @@
    "exp": 3,
    "col": "West Virginia",
    "st": [],
-   "inj": "Questionable · left knee",
    "x": 50,
    "y": 48,
    "bk": "Ryan McCollum"
@@ -1161,7 +1160,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · knee",
+    "inj": "Out · knee",
     "desc": "OLB · 23 tackles"
    },
    {

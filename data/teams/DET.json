@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Jahmyr Gibbs listed as questionable (ankle) after resting in week 14",
@@ -315,7 +315,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · ankle (questionable)",
    "x": 62,
    "y": 71,
    "bk": "Sione Vaki",
@@ -962,7 +961,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Out · Concussion",
     "desc": "RB · 267 rush yds"
    },
    {
@@ -1032,7 +1031,6 @@
     "exp": 1,
     "col": "Ohio State",
     "st": [],
-    "inj": "Questionable",
     "desc": "C"
    },
    {
@@ -1140,7 +1138,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out · Shoulder",
     "desc": "DE · 17 tackles"
    },
    {

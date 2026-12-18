@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Patriots fell to 7‑6 after a 10‑9 loss to Minnesota",
@@ -278,7 +278,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Chest",
    "x": 50,
    "y": 70,
    "bk": "Behren Morton",
@@ -577,7 +577,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 50,
    "y": 40,
    "bk": "Eric Gregory",
@@ -880,7 +879,6 @@
    "exp": 5,
    "col": "Houston",
    "st": [],
-   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Efton Chism III"
@@ -1169,7 +1167,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Shoulder",
+    "inj": "Questionable",
     "desc": "ILB · 26 tackles"
    },
    {

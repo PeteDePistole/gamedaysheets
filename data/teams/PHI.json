@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Eagles fell to 4‑9, first losing season under Sirianni",
@@ -526,7 +526,7 @@
    "inj": "Out · knee",
    "x": 19,
    "y": 54,
-   "bk": "Dontayvion Wicks",
+   "bk": "Erik Ezukanma",
    "note": "305 receiving yards before going out with a knee injury"
   },
   {
@@ -557,7 +557,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "–",
+   "bk": "Gabe Hall",
    "note": "8 sacks and 38 tackles from the defensive end position"
   },
   {
@@ -1047,35 +1047,41 @@
    },
    {
     "u": "off",
-    "n": 13,
-    "name": "Dontayvion Wicks",
-    "short": "Wicks",
+    "n": 82,
+    "name": "Erik Ezukanma",
+    "short": "Ezukanma",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 25,
-    "ht": "6'1",
+    "age": 26,
+    "ht": "6'2",
     "wt": 206,
     "exp": 4,
-    "col": "Virginia",
-    "st": [
-     [
-      "284",
-      "Receiving yards"
-     ],
-     [
-      "19",
-      "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 284 rec yds"
+    "col": "Texas Tech",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [
+   {
+    "u": "def",
+    "n": 96,
+    "name": "Gabe Hall",
+    "short": "Hall",
+    "pos": "DE",
+    "role": "Defensive end",
+    "age": 25,
+    "ht": "6'6",
+    "wt": 295,
+    "exp": 1,
+    "col": "Baylor",
+    "st": [
+     [
+      "1.0",
+      "Sacks"
+     ]
+    ],
+    "desc": "DE · 1.0 sacks"
+   },
    {
     "u": "def",
     "n": 95,
@@ -1210,22 +1216,6 @@
      ]
     ],
     "desc": "SS · 15 tackles"
-   },
-   {
-    "u": "def",
-    "n": 32,
-    "name": "Andre' Sam",
-    "short": "Sam",
-    "pos": "FS",
-    "role": "Free safety",
-    "age": 27,
-    "ht": "5'10",
-    "wt": 194,
-    "exp": 1,
-    "col": "LSU",
-    "st": [],
-    "inj": "Injured reserve (IR)",
-    "desc": "FS"
    }
   ],
   "st": []

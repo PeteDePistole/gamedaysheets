@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Browns improved to 2 straight wins, now 6‑1 at home",
@@ -343,7 +343,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · groin",
    "x": 80,
    "y": 48,
    "bk": "Blake Whiteheart",
@@ -396,7 +395,6 @@
    "exp": 8,
    "col": "Mississippi State",
    "st": [],
-   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Luke Wypler"
@@ -431,7 +429,6 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
-   "inj": "Questionable · knee",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones",
@@ -605,7 +602,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Mike Hall Jr."
@@ -1200,7 +1196,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Right Lower Leg",
     "desc": "MLB · 120 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Giants fell to 7‑5‑1 after two straight losses",
@@ -414,7 +414,7 @@
    "exp": 0,
    "col": "Miami",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Out · Shoulder",
    "x": 60,
    "y": 48,
    "bk": "Josh Sills"
@@ -520,7 +520,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · knee",
+   "inj": "Out · knee",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"

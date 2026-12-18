@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T21:00:38+02:00",
+  "updated": "2026-12-18T23:48:15+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after a second straight loss",
@@ -416,7 +416,7 @@
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Out · Ankle",
    "x": 60,
    "y": 48,
    "bk": "Wyatt Teller"
@@ -496,7 +496,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · hip",
    "x": 93,
    "y": 46,
    "bk": "Tank Dell",
@@ -969,7 +968,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Out · Concussion",
     "desc": "TE · 84 rec yds"
    },
    {
