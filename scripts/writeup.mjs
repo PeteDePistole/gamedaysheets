@@ -57,6 +57,9 @@ Write in American English for a knowledgeable fan, with US units and dates. Be s
 numbers and turning points from the facts given${SEARCHES ? " and from what you find with web search" : ""}. Never invent a stat, a
 quote or an injury. When the facts do not settle something, leave it out. Write your own sentences: do not copy
 sentences from the AP recap${SEARCHES ? " or from web pages" : ""}.
+State records exactly as given: a team with any loss is not unbeaten or perfect. Say nothing about the opponent
+beyond the opponent facts given: no guesses about its health, form or plans. "changes" are news since the
+previous week (the last result, streaks, standings, injury report moves, roster moves), never season totals.
 
 Reply with one JSON object and nothing else (no code fence), in exactly this shape:
 {
@@ -179,10 +182,15 @@ async function writeTeam(abbr, force) {
   if (!force && prev.written && prev.forWeek === (next ? next.wk : null)) return "skip";
 
   const [lf, nf] = await Promise.all([last ? gameFacts(last.id) : null, next ? gameFacts(next.id) : null]);
+  // The opponent, from its own file, so the preview does not have to guess.
+  let opp = null; try { opp = next && JSON.parse(fs.readFileSync(path.join(TEAMS, `${String(next.opp).replace(/^@/, "")}.json`), "utf8")); } catch {}
+  const oppBrief = opp ? `OPPONENT: ${opp.team.name}, ${opp.team.division}, record ${opp.team.record}, ${opp.team.ppg} points per game, ${opp.team.papg} allowed. Last results: ${(opp.games || []).filter(g => g.pf != null).slice(-3).map(g => `Wk${g.wk} ${g.opp} ${g.pf}-${g.pa}`).join("; ")}. Key players: ${(opp.players || []).filter(p => [ "QB", "RB", "WR", "TE" ].includes(p.pos) || p.inj).slice(0, SMALL ? 10 : 20).map(p => `${p.name} (${p.pos}${p.inj ? ", " + p.inj : ""})`).join("; ")}.` : "";
   const user = [
     teamBrief(d),
     last ? `LAST GAME (week ${last.wk}, ${last.opp}, ${last.pf}-${last.pa}). ESPN facts: ${JSON.stringify({ recap: lf && lf.recap, scoring: lf && lf.scoring })}` : "No game played yet: leave the recap empty.",
     next ? `NEXT GAME (week ${next.wk}, ${next.opp}, ${next.when || ""}). Current preview: ${JSON.stringify(next.preview)}. Injury report: ${JSON.stringify(nf && nf.injuries)}` : "No next game: leave the preview empty.",
+    oppBrief,
+    (d.meta.changes || []).length && prev.forWeek !== (next ? next.wk : null) ? `Changes found automatically since last week: ${d.meta.changes.join("; ")}.` : "",
     SEARCHES > 0 ? `Search the web for this week's news on the ${d.team.name} (injuries, roster moves, storylines, betting line for the next game) before writing.` : "",
   ].filter(Boolean).join("\n\n");
 
