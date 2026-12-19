@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Eagles fell to 4‑9, first losing season under Sirianni",
@@ -396,7 +396,6 @@
    "exp": 2,
    "col": "Boston College",
    "st": [],
-   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Willie Lampkin"
@@ -728,7 +727,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
    "x": 7,
    "y": 44,
    "bk": "Riq Woolen",

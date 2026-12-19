@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 3-10 after loss at Cleveland",
@@ -313,7 +313,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Khalil Herbert",
+   "bk": "Brian Robinson Jr.",
    "note": "rushed for 1,151 yards and 7 touchdowns, the team's leading rusher"
   },
   {
@@ -910,31 +910,35 @@
    },
    {
     "u": "off",
-    "n": 25,
-    "name": "Khalil Herbert",
-    "short": "Herbert",
+    "n": 15,
+    "name": "Brian Robinson Jr.",
+    "short": "Robinson Jr.",
     "pos": "RB",
     "role": "Running back",
-    "age": 28,
-    "ht": "5'9",
-    "wt": 212,
-    "exp": 6,
-    "col": "Virginia Tech",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 225,
+    "exp": 5,
+    "col": "Alabama",
     "st": [
      [
-      "28",
+      "211",
       "Rushing yards"
      ],
      [
-      "9",
+      "4",
+      "Rushing TDs"
+     ],
+     [
+      "5",
       "Receptions"
      ],
      [
-      "60",
+      "30",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 28 rush yds"
+    "desc": "RB · 211 rush yds"
    },
    {
     "u": "off",

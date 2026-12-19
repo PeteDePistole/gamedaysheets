@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after a second straight loss",
@@ -405,20 +405,21 @@
   },
   {
    "u": "off",
-   "n": 64,
-   "name": "Febechi Nwaiwu",
-   "short": "Nwaiwu",
+   "n": 69,
+   "name": "Ed Ingram",
+   "short": "Ingram",
    "pos": "RG",
    "role": "Right guard",
-   "age": 23,
-   "ht": "6'4",
-   "wt": 319,
-   "exp": 0,
-   "col": "Oklahoma",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 307,
+   "exp": 5,
+   "col": "LSU",
    "st": [],
+   "inj": "Out · Ankle",
    "x": 60,
    "y": 48,
-   "bk": "Wyatt Teller"
+   "bk": "Febechi Nwaiwu"
   },
   {
    "u": "off",
@@ -987,6 +988,21 @@
    },
    {
     "u": "off",
+    "n": 64,
+    "name": "Febechi Nwaiwu",
+    "short": "Nwaiwu",
+    "pos": "LG",
+    "role": "Left guard",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 319,
+    "exp": 0,
+    "col": "Oklahoma",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
     "n": 60,
     "name": "Jake Andrews",
     "short": "Andrews",
@@ -999,21 +1015,6 @@
     "col": "Troy",
     "st": [],
     "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 75,
-    "name": "Wyatt Teller",
-    "short": "Teller",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 32,
-    "ht": "6'4",
-    "wt": 315,
-    "exp": 9,
-    "col": "Virginia Tech",
-    "st": [],
-    "desc": "RG"
    },
    {
     "u": "off",

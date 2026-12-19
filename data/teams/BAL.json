@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Eight straight losses after week 14 defeat",
@@ -468,7 +468,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Devontez Walker",
+   "bk": "Elijah Sarratt",
    "note": "Near 1,000 receiving yards (999) and 66 receptions."
   },
   {
@@ -499,7 +499,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Elijah Sarratt"
+   "bk": "Devin Duvernay"
   },
   {
    "u": "off",
@@ -525,7 +525,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Gage Larvadain"
+   "bk": "Devontez Walker"
   },
   {
    "u": "def",
@@ -720,7 +720,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Trey Hendrickson"
+   "bk": "Adisa Isaac"
   },
   {
    "u": "def",
@@ -792,7 +792,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "–"
+   "bk": "Rayshawn Jenkins"
   },
   {
    "u": "def",
@@ -863,27 +863,35 @@
    "exp": 2,
    "col": "Arizona",
    "st": [],
-   "inj": "Injured reserve (IR)",
    "x": 40,
    "y": 86,
-   "bk": "Riley Patterson"
+   "bk": "–"
   },
   {
    "u": "st",
-   "n": 82,
-   "name": "Gage Larvadain",
-   "short": "Larvadain",
+   "n": 13,
+   "name": "Elijah Sarratt",
+   "short": "Sarratt",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
    "age": 23,
-   "ht": "5'8",
-   "wt": 171,
-   "exp": 2,
-   "col": "South Carolina",
-   "st": [],
+   "ht": "6'2",
+   "wt": 210,
+   "exp": 0,
+   "col": "Indiana",
+   "st": [
+    [
+     "13",
+     "Receiving yards"
+    ],
+    [
+     "1",
+     "Receptions"
+    ]
+   ],
    "x": 50,
    "y": 14,
-   "bk": "Elijah Sarratt"
+   "bk": "Devin Duvernay"
   }
  ],
  "bench": {
@@ -1038,32 +1046,18 @@
    },
    {
     "u": "off",
-    "n": 81,
-    "name": "Devontez Walker",
-    "short": "Walker",
+    "n": 0,
+    "name": "Devin Duvernay",
+    "short": "Duvernay",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 25,
-    "ht": "6'1",
-    "wt": 198,
-    "exp": 3,
-    "col": "North Carolina",
-    "st": [
-     [
-      "179",
-      "Receiving yards"
-     ],
-     [
-      "7",
-      "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
-     ]
-    ],
-    "inj": "Out · Knee",
-    "desc": "WR · 179 rec yds"
+    "age": 29,
+    "ht": "5'11",
+    "wt": 202,
+    "exp": 6,
+    "col": "Texas",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [
@@ -1192,28 +1186,18 @@
    },
    {
     "u": "def",
-    "n": 91,
-    "name": "Trey Hendrickson",
-    "short": "Hendrickson",
+    "n": 50,
+    "name": "Adisa Isaac",
+    "short": "Isaac",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 32,
+    "age": 25,
     "ht": "6'4",
-    "wt": 270,
-    "exp": 10,
-    "col": "Florida Atlantic",
-    "st": [
-     [
-      "14",
-      "Tackles"
-     ],
-     [
-      "3.0",
-      "Sacks"
-     ]
-    ],
-    "inj": "Injured reserve (IR) · Elbow",
-    "desc": "OLB · 14 tackles"
+    "wt": 253,
+    "exp": 3,
+    "col": "Penn State",
+    "st": [],
+    "desc": "OLB"
    },
    {
     "u": "def",

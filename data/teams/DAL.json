@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after loss to Seahawks",
@@ -317,7 +317,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Tyler Goodson",
+   "bk": "Jashaun Corbin",
    "note": "Rushed for 892 yards and 12 TDs, team’s top rusher"
   },
   {
@@ -919,32 +919,31 @@
    },
    {
     "u": "off",
-    "n": 32,
-    "name": "Tyler Goodson",
-    "short": "Goodson",
+    "n": 36,
+    "name": "Jashaun Corbin",
+    "short": "Corbin",
     "pos": "RB",
     "role": "Running back",
     "age": 26,
-    "ht": "5'9",
-    "wt": 197,
-    "exp": 4,
-    "col": "Iowa",
+    "ht": "5'11",
+    "wt": 203,
+    "exp": 2,
+    "col": "Florida State",
     "st": [
      [
-      "163",
+      "53",
       "Rushing yards"
      ],
      [
-      "4",
+      "1",
       "Receptions"
      ],
      [
-      "23",
+      "5",
       "Receiving yards"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "RB · 163 rush yds"
+    "desc": "RB · 53 rush yds"
    },
    {
     "u": "off",

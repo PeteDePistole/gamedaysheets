@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record improved to 6‑6‑1 after OT win over Houston",
@@ -460,7 +460,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Dyami Brown",
+   "bk": "Van Jefferson",
    "note": "Only Washington receiver with more than one catch in the win"
   },
   {
@@ -492,7 +492,7 @@
    "inj": "Questionable · right‑knee meniscus",
    "x": 93,
    "y": 46,
-   "bk": "Van Jefferson",
+   "bk": "Jaden Bradley",
    "note": "Led the team with 480 receiving yards; listed as questionable with a meniscus issue"
   },
   {
@@ -603,7 +603,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Javon Kinlaw"
+   "bk": "Daniel Ekuale"
   },
   {
    "u": "def",
@@ -1025,31 +1025,6 @@
    },
    {
     "u": "off",
-    "n": 6,
-    "name": "Dyami Brown",
-    "short": "Brown",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 27,
-    "ht": "6'0",
-    "wt": 195,
-    "exp": 6,
-    "col": "North Carolina",
-    "st": [
-     [
-      "129",
-      "Receiving yards"
-     ],
-     [
-      "10",
-      "Receptions"
-     ]
-    ],
-    "inj": "Out · Right Knee",
-    "desc": "WR · 129 rec yds"
-   },
-   {
-    "u": "off",
     "n": 12,
     "name": "Van Jefferson",
     "short": "Jefferson",
@@ -1075,6 +1050,30 @@
      ]
     ],
     "desc": "WR · 89 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Jaden Bradley",
+    "short": "Bradley",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 195,
+    "exp": 0,
+    "col": "UNLV",
+    "st": [
+     [
+      "12",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 12 rec yds"
    },
    {
     "u": "off",
@@ -1154,28 +1153,18 @@
    },
    {
     "u": "def",
-    "n": 99,
-    "name": "Javon Kinlaw",
-    "short": "Kinlaw",
+    "n": 0,
+    "name": "Daniel Ekuale",
+    "short": "Ekuale",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 29,
-    "ht": "6'5",
-    "wt": 319,
+    "age": 32,
+    "ht": "6'3",
+    "wt": 300,
     "exp": 7,
-    "col": "South Carolina",
-    "st": [
-     [
-      "13",
-      "Tackles"
-     ],
-     [
-      "1.0",
-      "Sacks"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "DE · 13 tackles"
+    "col": "Washington State",
+    "st": [],
+    "desc": "DE"
    },
    {
     "u": "def",

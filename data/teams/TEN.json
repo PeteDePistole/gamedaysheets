@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Titans fell to 2‑11, now 1‑5 at home and 1‑6 on the road",
@@ -365,20 +365,21 @@
   },
   {
    "u": "off",
-   "n": 76,
-   "name": "Chandler Zavala",
-   "short": "Zavala",
+   "n": 77,
+   "name": "Peter Skoronski",
+   "short": "Skoronski",
    "pos": "LG",
    "role": "Left guard",
-   "age": 27,
-   "ht": "6'5",
-   "wt": 330,
+   "age": 25,
+   "ht": "6'4",
+   "wt": 313,
    "exp": 4,
-   "col": "NC State",
+   "col": "Northwestern",
    "st": [],
+   "inj": "Questionable · Hamstring",
    "x": 40,
    "y": 48,
-   "bk": "Atonio Mafi"
+   "bk": "Chandler Zavala"
   },
   {
    "u": "off",
@@ -491,7 +492,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Wan'Dale Robinson",
+   "bk": "K.J. Osborn",
    "note": "Caught 29 passes for 407 yards, the second‑leading receiver."
   },
   {
@@ -518,7 +519,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Chimere Dike"
+   "bk": "Wan'Dale Robinson"
   },
   {
    "u": "def",
@@ -965,6 +966,21 @@
    },
    {
     "u": "off",
+    "n": 76,
+    "name": "Chandler Zavala",
+    "short": "Zavala",
+    "pos": "LG",
+    "role": "Left guard",
+    "age": 27,
+    "ht": "6'5",
+    "wt": 330,
+    "exp": 4,
+    "col": "NC State",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
     "n": 79,
     "name": "Pat Coogan",
     "short": "Coogan",
@@ -1020,35 +1036,6 @@
      ]
     ],
     "desc": "WR · 168 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 4,
-    "name": "Wan'Dale Robinson",
-    "short": "Robinson",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 25,
-    "ht": "5'8",
-    "wt": 185,
-    "exp": 5,
-    "col": "Kentucky",
-    "st": [
-     [
-      "272",
-      "Receiving yards"
-     ],
-     [
-      "38",
-      "Receptions"
-     ],
-     [
-      "3",
-      "Receiving TDs"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 272 rec yds"
    }
   ],
   "def": [

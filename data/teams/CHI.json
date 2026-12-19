@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Extended winning streak to eight games after beating Miami",
@@ -624,7 +624,7 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Dayo Odeyingbo"
+   "bk": "Jamree Kromah"
   },
   {
    "u": "def",
@@ -732,7 +732,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Josh Blackwell",
+   "bk": "Elijah Jones",
    "note": "recorded 45 tackles and 1 sack in the secondary"
   },
   {
@@ -1007,7 +1007,7 @@
     "exp": 2,
     "col": "Boston College",
     "st": [],
-    "inj": "Out · foot",
+    "inj": "Injured reserve (IR) · foot",
     "desc": "LT"
    },
    {
@@ -1152,28 +1152,18 @@
    },
    {
     "u": "def",
-    "n": 55,
-    "name": "Dayo Odeyingbo",
-    "short": "Odeyingbo",
+    "n": 59,
+    "name": "Jamree Kromah",
+    "short": "Kromah",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 27,
-    "ht": "6'5",
-    "wt": 282,
-    "exp": 6,
-    "col": "Vanderbilt",
-    "st": [
-     [
-      "9",
-      "Tackles"
-     ],
-     [
-      "3.0",
-      "Sacks"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "DE · 9 tackles"
+    "age": 26,
+    "ht": "6'3",
+    "wt": 268,
+    "exp": 1,
+    "col": "James Madison",
+    "st": [],
+    "desc": "DE"
    },
    {
     "u": "def",
@@ -1222,24 +1212,18 @@
    },
    {
     "u": "def",
-    "n": 39,
-    "name": "Josh Blackwell",
-    "short": "Blackwell",
+    "n": 37,
+    "name": "Elijah Jones",
+    "short": "Jones",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 27,
-    "ht": "5'11",
-    "wt": 179,
-    "exp": 5,
-    "col": "Duke",
-    "st": [
-     [
-      "8",
-      "Tackles"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "CB · 8 tackles"
+    "age": 26,
+    "ht": "6'1",
+    "wt": 185,
+    "exp": 3,
+    "col": "Boston College",
+    "st": [],
+    "desc": "CB"
    }
   ],
   "st": []

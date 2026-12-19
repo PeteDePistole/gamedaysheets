@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Jahmyr Gibbs listed as questionable (ankle) after resting in week 14",
@@ -400,7 +400,7 @@
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Seth McLaughlin"
+   "bk": "Cade Mays"
   },
   {
    "u": "off",
@@ -902,7 +902,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · questionable",
+   "inj": "Out · questionable",
    "x": 50,
    "y": 14,
    "bk": "Amon-Ra St. Brown",
@@ -1020,17 +1020,18 @@
    },
    {
     "u": "off",
-    "n": 65,
-    "name": "Seth McLaughlin",
-    "short": "McLaughlin",
+    "n": 64,
+    "name": "Cade Mays",
+    "short": "Mays",
     "pos": "C",
     "role": "Center",
-    "age": 25,
-    "ht": "6'4",
-    "wt": 304,
-    "exp": 1,
-    "col": "Ohio State",
+    "age": 27,
+    "ht": "6'6",
+    "wt": 325,
+    "exp": 5,
+    "col": "Tennessee",
     "st": [],
+    "inj": "Injured reserve (IR)",
     "desc": "C"
    },
    {

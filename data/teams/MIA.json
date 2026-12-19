@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Dolphins fell to 1‑12, extending losing streak to seven games",
@@ -577,7 +577,7 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Jordan Phillips"
+   "bk": "Junior Tafuna"
   },
   {
    "u": "def",
@@ -1104,24 +1104,18 @@
    },
    {
     "u": "def",
-    "n": 94,
-    "name": "Jordan Phillips",
-    "short": "Phillips",
+    "n": 0,
+    "name": "Junior Tafuna",
+    "short": "Tafuna",
     "pos": "DT",
     "role": "Defensive tackle",
-    "age": 22,
+    "age": 25,
     "ht": "6'3",
     "wt": 305,
-    "exp": 2,
-    "col": "Maryland",
-    "st": [
-     [
-      "28",
-      "Tackles"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "DT · 28 tackles"
+    "exp": 1,
+    "col": "Utah",
+    "st": [],
+    "desc": "DT"
    },
    {
     "u": "def",

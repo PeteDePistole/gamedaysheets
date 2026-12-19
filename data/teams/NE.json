@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:53:33+02:00",
+  "updated": "2026-12-19T23:44:46+02:00",
   "status": "Before Week 15",
   "changes": [
    "Patriots fell to 7‑6 after a 10‑9 loss to Minnesota",
@@ -314,7 +314,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · knee",
    "x": 62,
    "y": 71,
    "bk": "Corey Kiner",
@@ -364,7 +363,6 @@
    "exp": 2,
    "col": "LSU",
    "st": [],
-   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Caleb Lomu"
@@ -416,7 +414,6 @@
    "exp": 9,
    "col": "TCU",
    "st": [],
-   "inj": "Questionable · thumb",
    "x": 60,
    "y": 48,
    "bk": "Ben Brown",
@@ -435,7 +432,6 @@
    "exp": 13,
    "col": "Virginia",
    "st": [],
-   "inj": "Questionable · knee",
    "x": 70,
    "y": 48,
    "bk": "Caleb Lomu",
@@ -1167,7 +1163,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
     "desc": "ILB · 26 tackles"
    },
    {
