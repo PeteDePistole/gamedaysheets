@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T17:45:40+02:00",
+  "updated": "2026-12-19T20:53:33+02:00",
   "status": "Before Week 15",
   "changes": [
    "Colts snapped a two‑game losing streak with a 27‑0 win over Philadelphia",
@@ -347,7 +347,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Will Mallory",
+   "bk": "Drew Ogletree",
    "note": "Leads the team with 395 receiving yards and 50 receptions."
   },
   {
@@ -627,7 +627,7 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Carl Lawson"
+   "bk": "Micheal Clemons"
   },
   {
    "u": "def",
@@ -723,7 +723,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Sauce Gardner"
+   "bk": "Kenneth Harris"
   },
   {
    "u": "def",
@@ -930,28 +930,28 @@
    },
    {
     "u": "off",
-    "n": 86,
-    "name": "Will Mallory",
-    "short": "Mallory",
+    "n": 85,
+    "name": "Drew Ogletree",
+    "short": "Ogletree",
     "pos": "TE",
     "role": "Tight end",
-    "age": 27,
-    "ht": "6'4",
-    "wt": 239,
-    "exp": 4,
-    "col": "Miami",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 260,
+    "exp": 5,
+    "col": "Youngstown State",
     "st": [
      [
-      "20",
+      "21",
       "Receiving yards"
      ],
      [
-      "2",
+      "4",
       "Receptions"
      ]
     ],
-    "inj": "Out · Hamstring",
-    "desc": "TE · 20 rec yds"
+    "inj": "Out · Knee",
+    "desc": "TE · 21 rec yds"
    },
    {
     "u": "off",
@@ -1126,16 +1126,16 @@
    },
    {
     "u": "def",
-    "n": 96,
-    "name": "Carl Lawson",
-    "short": "Lawson",
+    "n": 72,
+    "name": "Micheal Clemons",
+    "short": "Clemons",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 31,
-    "ht": "6'2",
-    "wt": 260,
-    "exp": 9,
-    "col": "Auburn",
+    "age": 29,
+    "ht": "6'5",
+    "wt": 263,
+    "exp": 5,
+    "col": "Texas A&M",
     "st": [],
     "desc": "DE"
    },
@@ -1196,24 +1196,23 @@
    },
    {
     "u": "def",
-    "n": 1,
-    "name": "Sauce Gardner",
-    "short": "Gardner",
+    "n": 33,
+    "name": "Kenneth Harris",
+    "short": "Harris",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 25,
-    "ht": "6'3",
-    "wt": 190,
-    "exp": 5,
-    "col": "Cincinnati",
+    "age": 24,
+    "ht": "6'0",
+    "wt": 192,
+    "exp": 0,
+    "col": "Oklahoma State",
     "st": [
      [
-      "35",
+      "9",
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR) · neck",
-    "desc": "CB · 35 tackles"
+    "desc": "CB · 9 tackles"
    }
   ],
   "st": []

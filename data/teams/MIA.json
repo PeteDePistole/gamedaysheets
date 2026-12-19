@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T17:45:40+02:00",
+  "updated": "2026-12-19T20:53:33+02:00",
   "status": "Before Week 15",
   "changes": [
    "Dolphins fell to 1‑12, extending losing streak to seven games",
@@ -251,38 +251,37 @@
  "players": [
   {
    "u": "off",
-   "n": 14,
-   "name": "Kyle McCord",
-   "short": "McCord",
+   "n": 2,
+   "name": "Malik Willis",
+   "short": "Willis",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 24,
-   "ht": "6'3",
-   "wt": 218,
-   "exp": 1,
-   "col": "Syracuse",
+   "age": 27,
+   "ht": "6'1",
+   "wt": 225,
+   "exp": 5,
+   "col": "Liberty",
    "st": [
     [
-     "1,006",
+     "1,396",
      "Passing yards"
     ],
     [
-     "3",
+     "6",
      "Passing TDs"
     ],
     [
-     "3",
+     "6",
      "Interceptions"
     ],
     [
-     "42",
+     "232",
      "Rushing yards"
     ]
    ],
    "x": 50,
    "y": 70,
-   "bk": "Brady Cook",
-   "note": "threw for 315 yards, the most by a Dolphin QB since 2025"
+   "bk": "Kyle McCord"
   },
   {
    "u": "off",
@@ -893,18 +892,36 @@
   "off": [
    {
     "u": "off",
-    "n": 15,
-    "name": "Brady Cook",
-    "short": "Cook",
+    "n": 14,
+    "name": "Kyle McCord",
+    "short": "McCord",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 25,
-    "ht": "6'2",
-    "wt": 215,
-    "exp": 2,
-    "col": "Missouri",
-    "st": [],
-    "desc": "QB"
+    "age": 24,
+    "ht": "6'3",
+    "wt": 218,
+    "exp": 1,
+    "col": "Syracuse",
+    "st": [
+     [
+      "1,006",
+      "Passing yards"
+     ],
+     [
+      "3",
+      "Passing TDs"
+     ],
+     [
+      "3",
+      "Interceptions"
+     ],
+     [
+      "42",
+      "Rushing yards"
+     ]
+    ],
+    "desc": "QB · 1,006 pass yds",
+    "note": "threw for 315 yards, the most by a Dolphin QB since 2025"
    },
    {
     "u": "off",
