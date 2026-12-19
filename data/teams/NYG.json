@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T14:58:53+02:00",
+  "updated": "2026-12-19T17:45:40+02:00",
   "status": "Before Week 15",
   "changes": [
    "Giants fell to 7‑5‑1 after two straight losses",
@@ -403,21 +403,20 @@
   },
   {
    "u": "off",
-   "n": 65,
-   "name": "Francis Mauigoa",
-   "short": "Mauigoa",
+   "n": 67,
+   "name": "Josh Sills",
+   "short": "Sills",
    "pos": "RG",
    "role": "Right guard",
-   "age": 21,
+   "age": 27,
    "ht": "6'6",
-   "wt": 335,
-   "exp": 0,
-   "col": "Miami",
+   "wt": 325,
+   "exp": 3,
+   "col": "Oklahoma State",
    "st": [],
-   "inj": "Out · Shoulder",
    "x": 60,
    "y": 48,
-   "bk": "Josh Sills"
+   "bk": "Aaron Stinnie"
   },
   {
    "u": "off",
@@ -1031,21 +1030,6 @@
    },
    {
     "u": "off",
-    "n": 67,
-    "name": "Josh Sills",
-    "short": "Sills",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 27,
-    "ht": "6'6",
-    "wt": 325,
-    "exp": 3,
-    "col": "Oklahoma State",
-    "st": [],
-    "desc": "RG"
-   },
-   {
-    "u": "off",
     "n": 71,
     "name": "Marcus Mbow",
     "short": "Mbow",
@@ -1058,6 +1042,30 @@
     "col": "Purdue",
     "st": [],
     "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 81,
+    "name": "Jalin Hyatt",
+    "short": "Hyatt",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 185,
+    "exp": 4,
+    "col": "Tennessee",
+    "st": [
+     [
+      "4",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 4 rec yds"
    }
   ],
   "def": [

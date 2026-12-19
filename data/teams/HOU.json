@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T14:58:53+02:00",
+  "updated": "2026-12-19T17:45:40+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after a second straight loss",
@@ -405,18 +405,17 @@
   },
   {
    "u": "off",
-   "n": 69,
-   "name": "Ed Ingram",
-   "short": "Ingram",
+   "n": 64,
+   "name": "Febechi Nwaiwu",
+   "short": "Nwaiwu",
    "pos": "RG",
    "role": "Right guard",
-   "age": 27,
-   "ht": "6'3",
-   "wt": 307,
-   "exp": 5,
-   "col": "LSU",
+   "age": 23,
+   "ht": "6'4",
+   "wt": 319,
+   "exp": 0,
+   "col": "Oklahoma",
    "st": [],
-   "inj": "Out · Ankle",
    "x": 60,
    "y": 48,
    "bk": "Wyatt Teller"
@@ -988,21 +987,6 @@
    },
    {
     "u": "off",
-    "n": 64,
-    "name": "Febechi Nwaiwu",
-    "short": "Nwaiwu",
-    "pos": "LG",
-    "role": "Left guard",
-    "age": 23,
-    "ht": "6'4",
-    "wt": 319,
-    "exp": 0,
-    "col": "Oklahoma",
-    "st": [],
-    "desc": "LG"
-   },
-   {
-    "u": "off",
     "n": 60,
     "name": "Jake Andrews",
     "short": "Andrews",
@@ -1045,6 +1029,34 @@
     "col": "Auburn",
     "st": [],
     "desc": "RT"
+   },
+   {
+    "u": "off",
+    "n": 14,
+    "name": "Kayshon Boutte",
+    "short": "Boutte",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 24,
+    "ht": "6'0",
+    "wt": 197,
+    "exp": 4,
+    "col": "LSU",
+    "st": [
+     [
+      "359",
+      "Receiving yards"
+     ],
+     [
+      "21",
+      "Receptions"
+     ],
+     [
+      "3",
+      "Receiving TDs"
+     ]
+    ],
+    "desc": "WR · 359 rec yds"
    }
   ],
   "def": [
