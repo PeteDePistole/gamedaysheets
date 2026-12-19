@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T03:15:08+02:00",
+  "updated": "2026-12-19T05:54:13+02:00",
   "status": "Before Week 15",
   "changes": [
    "Packers fell to 7‑6, now a game behind Seattle for the final playoff spot",
@@ -545,7 +545,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out",
    "x": 36,
    "y": 40,
    "bk": "Warren Brinson",
@@ -1004,7 +1004,7 @@
     "exp": 6,
     "col": "Notre Dame",
     "st": [],
-    "inj": "Questionable",
+    "inj": "Questionable · Elbow",
     "desc": "LG"
    },
    {

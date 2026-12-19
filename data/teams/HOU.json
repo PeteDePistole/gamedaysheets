@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T03:15:08+02:00",
+  "updated": "2026-12-19T05:54:13+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after a second straight loss",
@@ -364,7 +364,7 @@
    "exp": 2,
    "col": "Minnesota",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Groin",
    "x": 30,
    "y": 48,
    "bk": "Nate Thomas"
@@ -434,7 +434,7 @@
    "exp": 12,
    "col": "Florida",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Finger",
    "x": 70,
    "y": 48,
    "bk": "Braden Smith"
@@ -968,7 +968,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Out",
     "desc": "TE · 84 rec yds"
    },
    {
