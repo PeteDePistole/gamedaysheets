@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T23:48:15+02:00",
+  "updated": "2026-12-19T03:15:08+02:00",
   "status": "Before Week 15",
   "changes": [
    "Giants fell to 7‑5‑1 after two straight losses",
@@ -432,7 +432,6 @@
    "exp": 10,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Questionable · chest",
    "x": 70,
    "y": 48,
    "bk": "Marcus Mbow"
@@ -783,7 +782,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · right shoulder AC joint",
    "x": 36,
    "y": 80,
    "bk": "Tyler Nubin"
@@ -891,7 +889,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · knee",
    "x": 50,
    "y": 14,
    "bk": "Jevon Holland"
@@ -1125,7 +1122,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Neck",
     "desc": "DE · 12 tackles"
    },
    {

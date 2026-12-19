@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T23:48:15+02:00",
+  "updated": "2026-12-19T03:15:08+02:00",
   "status": "Before Week 15",
   "changes": [
    "Raiders fell to 5-8 after a 41-18 loss at home to the Chargers",
@@ -343,7 +343,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · ankle",
    "x": 80,
    "y": 48,
    "bk": "Michael Mayer",
@@ -379,7 +378,6 @@
    "exp": 5,
    "col": "UTSA",
    "st": [],
-   "inj": "Questionable",
    "x": 40,
    "y": 48,
    "bk": "Bryce Cabeldue"
@@ -494,7 +492,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 93,
    "y": 46,
    "bk": "Malik Benson"

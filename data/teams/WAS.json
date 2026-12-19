@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T23:48:15+02:00",
+  "updated": "2026-12-19T03:15:08+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record improved to 6‑6‑1 after OT win over Houston",
@@ -393,7 +393,6 @@
    "exp": 10,
    "col": "Duke",
    "st": [],
-   "inj": "Questionable · knee",
    "x": 50,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -411,7 +410,7 @@
    "exp": 6,
    "col": "Texas",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Left Ankle",
    "x": 60,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -548,7 +547,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Calf",
    "x": 36,
    "y": 40,
    "bk": "Jer'Zhan Newton",
@@ -1046,7 +1045,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Right Knee",
     "desc": "WR · 129 rec yds"
    },
    {
@@ -1099,7 +1098,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Neck",
     "desc": "WR · 6 rec yds"
    }
   ],
@@ -1211,7 +1210,6 @@
     "exp": 3,
     "col": "Temple",
     "st": [],
-    "inj": "Questionable · Ankle",
     "desc": "ILB"
    },
    {
@@ -1264,7 +1262,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "OLB · 32 tackles"
    },
    {
