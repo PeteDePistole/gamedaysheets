@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T09:06:21+02:00",
+  "updated": "2026-12-20T11:47:36+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat PHI 25–17; now 9–5",
@@ -315,7 +315,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Emanuel Wilson",
@@ -626,7 +626,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Shoulder",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr.",
