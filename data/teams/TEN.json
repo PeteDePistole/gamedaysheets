@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Titans fell to 2‑11, now 1‑5 at home and 1‑6 on the road",
@@ -28,7 +28,7 @@
   "opp": "IND",
   "title": "Indianapolis Colts (4–9)",
   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -210,7 +210,7 @@
    "wk": 15,
    "opp": "IND",
    "id": "401873131",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Titans host Colts in final home game of the season",
@@ -376,10 +376,9 @@
    "exp": 4,
    "col": "Northwestern",
    "st": [],
-   "inj": "Questionable · Hamstring",
    "x": 40,
    "y": 48,
-   "bk": "Chandler Zavala"
+   "bk": "Atonio Mafi"
   },
   {
    "u": "off",
@@ -428,7 +427,6 @@
    "exp": 3,
    "col": "Alabama",
    "st": [],
-   "inj": "Questionable · Right Shoulder - AC Joint",
    "x": 70,
    "y": 48,
    "bk": "James Hudson III"
@@ -459,6 +457,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Ankle",
    "x": 7,
    "y": 46,
    "bk": "Calvin Ridley",
@@ -957,21 +956,6 @@
    },
    {
     "u": "off",
-    "n": 76,
-    "name": "Chandler Zavala",
-    "short": "Zavala",
-    "pos": "LG",
-    "role": "Left guard",
-    "age": 27,
-    "ht": "6'5",
-    "wt": 330,
-    "exp": 4,
-    "col": "NC State",
-    "st": [],
-    "desc": "LG"
-   },
-   {
-    "u": "off",
     "n": 79,
     "name": "Pat Coogan",
     "short": "Coogan",
@@ -1027,6 +1011,35 @@
      ]
     ],
     "desc": "WR · 168 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 4,
+    "name": "Wan'Dale Robinson",
+    "short": "Robinson",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 25,
+    "ht": "5'8",
+    "wt": 185,
+    "exp": 5,
+    "col": "Kentucky",
+    "st": [
+     [
+      "272",
+      "Receiving yards"
+     ],
+     [
+      "38",
+      "Receptions"
+     ],
+     [
+      "3",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 272 rec yds"
    }
   ],
   "def": [
@@ -1146,6 +1159,7 @@
     "exp": 3,
     "col": "Florida State",
     "st": [],
+    "inj": "Out",
     "desc": "MLB"
    },
    {
@@ -1161,7 +1175,7 @@
     "exp": 3,
     "col": "Miami",
     "st": [],
-    "inj": "Injured reserve (IR) · Groin",
+    "inj": "Injured reserve (IR)",
     "desc": "OLB"
    },
    {
@@ -1177,6 +1191,7 @@
     "exp": 2,
     "col": "Louisville",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "CB"
    }
   ],

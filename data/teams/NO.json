@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Spencer Rattler started at quarterback in place of injured Tyler Shough",
@@ -29,7 +29,7 @@
   "opp": "TB",
   "title": "Tampa Bay Buccaneers (5–8)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -213,7 +213,7 @@
    "wk": 15,
    "opp": "@TB",
    "id": "401873134",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Saints aim to snap skid at Tampa Bay",
@@ -282,7 +282,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Right Shoulder - AC Joint",
    "x": 50,
    "y": 70,
    "bk": "Spencer Rattler"
@@ -575,6 +575,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Out · Coach's Decision",
    "x": 50,
    "y": 40,
    "bk": "Khristian Boyd"
@@ -654,7 +655,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · hamstring",
    "x": 40,
    "y": 56,
    "bk": "Isaiah Stalbird"
@@ -805,7 +805,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Shin",
+   "inj": "Out",
    "x": 93,
    "y": 44,
    "bk": "Quincy Riley"
@@ -882,7 +882,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Left Knee",
+   "inj": "Out",
    "x": 50,
    "y": 14,
    "bk": "Jalen Moreno-Cropper"
@@ -996,6 +996,7 @@
     "exp": 4,
     "col": "North Carolina",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "LT"
    },
    {
@@ -1166,7 +1167,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Illness",
     "desc": "ILB · 16 tackles"
    },
    {

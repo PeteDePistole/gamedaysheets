@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Colts snapped a two‑game losing streak with a 27‑0 win over Philadelphia",
@@ -28,7 +28,7 @@
   "opp": "TEN",
   "title": "Tennessee Titans (2–11)",
   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -210,7 +210,7 @@
    "wk": 15,
    "opp": "@TEN",
    "id": "401873131",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Colts look to extend winning streak at Titans",
@@ -673,6 +673,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 58,
    "bk": "Jaylon Carlies"
@@ -1098,6 +1099,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "DT · 13 tackles"
    },
    {
@@ -1212,6 +1214,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out",
     "desc": "CB · 9 tackles"
    }
   ],

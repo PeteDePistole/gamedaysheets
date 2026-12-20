@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Packers fell to 7‑6, now a game behind Seattle for the final playoff spot",
@@ -29,7 +29,7 @@
   "opp": "MIA",
   "title": "Miami Dolphins (1–12)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -211,7 +211,7 @@
    "wk": 15,
    "opp": "MIA",
    "id": "401873133",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Packers look to bounce back vs. winless Dolphins",
@@ -880,7 +880,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · (ribs)",
    "x": 50,
    "y": 14,
    "bk": "Matthew Golden",
@@ -993,7 +992,7 @@
     "exp": 6,
     "col": "Notre Dame",
     "st": [],
-    "inj": "Questionable · Elbow",
+    "inj": "Out · Elbow",
     "desc": "LG"
    },
    {
@@ -1082,7 +1081,7 @@
     "exp": 2,
     "col": "Georgia",
     "st": [],
-    "inj": "Injured reserve (IR) · Groin",
+    "inj": "Injured reserve (IR)",
     "desc": "DE"
    },
    {

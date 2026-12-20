@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Browns improved to 2 straight wins, now 6‑1 at home",
@@ -28,7 +28,7 @@
   "opp": "NYG",
   "title": "New York Giants (7–5–1)",
   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -211,7 +211,7 @@
    "wk": 15,
    "opp": "@NYG",
    "id": "401873130",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Browns travel to MetLife to chase AFC playoff spot",
@@ -490,7 +490,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · concussion",
    "x": 93,
    "y": 46,
    "bk": "Malachi Corley",
@@ -524,7 +523,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Isaiah Bond"
+   "bk": "Dillon Bell"
   },
   {
    "u": "def",
@@ -686,20 +685,25 @@
   },
   {
    "u": "def",
-   "n": 17,
-   "name": "Justin Jefferson",
-   "short": "Jefferson",
+   "n": 59,
+   "name": "Winston Reid",
+   "short": "Reid",
    "pos": "OLB",
    "role": "Outside linebacker / edge",
-   "age": 23,
+   "age": 27,
    "ht": "6'0",
-   "wt": 223,
-   "exp": 0,
-   "col": "Alabama",
-   "st": [],
+   "wt": 225,
+   "exp": 3,
+   "col": "Weber State",
+   "st": [
+    [
+     "13",
+     "Tackles"
+    ]
+   ],
    "x": 70,
    "y": 58,
-   "bk": "Winston Reid"
+   "bk": "Justin Jefferson"
   },
   {
    "u": "def",
@@ -1041,27 +1045,18 @@
    },
    {
     "u": "off",
-    "n": 0,
-    "name": "Isaiah Bond",
-    "short": "Bond",
+    "n": 89,
+    "name": "Dillon Bell",
+    "short": "Bell",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 22,
-    "ht": "5'11",
-    "wt": 180,
-    "exp": 2,
-    "col": "Texas",
-    "st": [
-     [
-      "86",
-      "Receiving yards"
-     ],
-     [
-      "5",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 86 rec yds"
+    "age": 23,
+    "ht": "6'0",
+    "wt": 209,
+    "exp": 0,
+    "col": "Georgia",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [
@@ -1131,7 +1126,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Out",
     "desc": "DT · 10 tackles"
    },
    {
@@ -1191,23 +1186,19 @@
    },
    {
     "u": "def",
-    "n": 59,
-    "name": "Winston Reid",
-    "short": "Reid",
+    "n": 17,
+    "name": "Justin Jefferson",
+    "short": "Jefferson",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 27,
+    "age": 23,
     "ht": "6'0",
-    "wt": 225,
-    "exp": 3,
-    "col": "Weber State",
-    "st": [
-     [
-      "13",
-      "Tackles"
-     ]
-    ],
-    "desc": "OLB · 13 tackles"
+    "wt": 223,
+    "exp": 0,
+    "col": "Alabama",
+    "st": [],
+    "inj": "Out · Coach's Decision",
+    "desc": "OLB"
    },
    {
     "u": "def",
@@ -1222,6 +1213,7 @@
     "exp": 0,
     "col": "Missouri",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "CB"
    }
   ],

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record improved to 6‑6‑1 after OT win over Houston",
@@ -29,7 +29,7 @@
   "opp": "ATL",
   "title": "Atlanta Falcons (3–10)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -212,7 +212,7 @@
    "wk": 15,
    "opp": "ATL",
    "id": "401873127",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Commanders host Falcons, eye NFC East spot",
@@ -410,7 +410,6 @@
    "exp": 6,
    "col": "Texas",
    "st": [],
-   "inj": "Questionable · Left Ankle",
    "x": 60,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -489,7 +488,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · right‑knee meniscus",
    "x": 93,
    "y": 46,
    "bk": "Jaden Bradley",
@@ -896,7 +894,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · right‑knee meniscus",
    "x": 50,
    "y": 14,
    "bk": "Treylon Burks",
@@ -1097,7 +1094,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR) · Neck",
+    "inj": "Injured reserve (IR)",
     "desc": "WR · 6 rec yds"
    }
   ],

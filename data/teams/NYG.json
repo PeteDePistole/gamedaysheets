@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Giants fell to 7‑5‑1 after two straight losses",
@@ -28,7 +28,7 @@
   "opp": "CLE",
   "title": "Cleveland Browns (8–5)",
   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -211,7 +211,7 @@
    "wk": 15,
    "opp": "CLE",
    "id": "401873130",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Giants aim to rebound vs. Browns in battle for NFC East lead",
@@ -347,7 +347,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Thomas Fidone II",
+   "bk": "Chris Manhertz",
    "note": "Second‑leading receiver with 763 yards and 71 receptions."
   },
   {
@@ -365,7 +365,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "J.C. Davis"
+   "bk": "Marcus Mbow"
   },
   {
    "u": "off",
@@ -622,7 +622,7 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Von Miller"
+   "bk": "Trace Ford"
   },
   {
    "u": "def",
@@ -729,6 +729,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 7,
    "y": 44,
    "bk": "Korie Black"
@@ -962,40 +963,40 @@
    },
    {
     "u": "off",
-    "n": 86,
-    "name": "Thomas Fidone II",
-    "short": "Fidone II",
+    "n": 85,
+    "name": "Chris Manhertz",
+    "short": "Manhertz",
     "pos": "TE",
     "role": "Tight end",
-    "age": 24,
+    "age": 34,
     "ht": "6'6",
-    "wt": 255,
-    "exp": 2,
-    "col": "Nebraska",
+    "wt": 235,
+    "exp": 11,
+    "col": "Canisius",
     "st": [
      [
-      "37",
+      "14",
       "Receiving yards"
      ],
      [
-      "2",
+      "1",
       "Receptions"
      ]
     ],
-    "desc": "TE · 37 rec yds"
+    "desc": "TE · 14 rec yds"
    },
    {
     "u": "off",
-    "n": 74,
-    "name": "J.C. Davis",
-    "short": "Davis",
+    "n": 71,
+    "name": "Marcus Mbow",
+    "short": "Mbow",
     "pos": "LT",
     "role": "Left tackle",
     "age": 23,
-    "ht": "6'4",
-    "wt": 322,
-    "exp": 0,
-    "col": "Illinois",
+    "ht": "6'5",
+    "wt": 300,
+    "exp": 2,
+    "col": "Purdue",
     "st": [],
     "desc": "LT"
    },
@@ -1046,18 +1047,27 @@
    },
    {
     "u": "off",
-    "n": 71,
-    "name": "Marcus Mbow",
-    "short": "Mbow",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 23,
-    "ht": "6'5",
-    "wt": 300,
-    "exp": 2,
-    "col": "Purdue",
-    "st": [],
-    "desc": "RT"
+    "n": 81,
+    "name": "Jalin Hyatt",
+    "short": "Hyatt",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 185,
+    "exp": 4,
+    "col": "Tennessee",
+    "st": [
+     [
+      "4",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 4 rec yds"
    }
   ],
   "def": [
@@ -1122,28 +1132,28 @@
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR) · Neck",
+    "inj": "Injured reserve (IR)",
     "desc": "DE · 12 tackles"
    },
    {
     "u": "def",
-    "n": 38,
-    "name": "Von Miller",
-    "short": "Miller",
+    "n": 48,
+    "name": "Trace Ford",
+    "short": "Ford",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 37,
-    "ht": "6'3",
-    "wt": 245,
-    "exp": 16,
-    "col": "Texas A&M",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 252,
+    "exp": 1,
+    "col": "Oklahoma",
     "st": [
      [
-      "0.5",
-      "Sacks"
+      "15",
+      "Tackles"
      ]
     ],
-    "desc": "OLB · 0.5 sacks"
+    "desc": "OLB · 15 tackles"
    },
    {
     "u": "def",
@@ -1217,7 +1227,7 @@
     "exp": 2,
     "col": "Oklahoma State",
     "st": [],
-    "inj": "Injured reserve (IR) · Groin",
+    "inj": "Injured reserve (IR)",
     "desc": "CB"
    }
   ],
@@ -1252,6 +1262,10 @@
     628
    ],
    [
+    "Devin Singletary",
+    182
+   ],
+   [
     "J.J. McCarthy",
     157
    ],
@@ -1262,10 +1276,6 @@
    [
     "Tyrone Tracy Jr.",
     60
-   ],
-   [
-    "Xavier Gipson",
-    57
    ]
   ]
  },

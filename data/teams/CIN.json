@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Bengals improved to 9‑4 overall, 5‑1 at home",
@@ -28,7 +28,7 @@
   "opp": "CAR",
   "title": "Carolina Panthers (7–6)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -210,7 +210,7 @@
    "wk": 15,
    "opp": "@CAR",
    "id": "401873129",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Bengals travel to Panthers in late‑season showdown",
@@ -896,7 +896,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Tahj Brooks"
+   "bk": "Samaje Perine"
   }
  ],
  "bench": {
@@ -951,7 +951,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Hip",
     "desc": "RB · 314 rush yds"
    },
    {
@@ -1010,6 +1009,7 @@
     "exp": 1,
     "col": "Arkansas State",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "LG"
    },
    {
@@ -1205,7 +1205,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR) · Groin",
+    "inj": "Injured reserve (IR)",
     "desc": "OLB · 16 tackles"
    },
    {

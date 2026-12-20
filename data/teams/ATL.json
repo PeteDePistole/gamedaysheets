@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 3-10 after loss at Cleveland",
@@ -28,7 +28,7 @@
   "opp": "WAS",
   "title": "Washington Commanders (6–6–1)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -207,7 +207,7 @@
    "wk": 15,
    "opp": "@WAS",
    "id": "401873127",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Falcons aim to snap skid in Washington",
@@ -458,6 +458,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Chris Blair",
@@ -743,7 +744,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Foot",
    "x": 64,
    "y": 74,
    "bk": "Jammie Robinson"
@@ -873,6 +873,7 @@
      "Receptions"
     ]
    ],
+   "inj": "Out · Coach's Decision",
    "x": 50,
    "y": 14,
    "bk": "Zachariah Branch"
@@ -968,6 +969,7 @@
     "exp": 2,
     "col": "Texas",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "LT"
    },
    {
@@ -1063,7 +1065,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Hip",
     "desc": "DE · 41 tackles"
    },
    {
@@ -1148,7 +1149,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Back",
     "desc": "ILB · 22 tackles"
    },
    {

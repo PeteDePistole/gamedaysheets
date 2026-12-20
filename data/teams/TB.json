@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Improved to 5‑8 overall, two straight wins after a 33‑32 comeback",
@@ -28,7 +28,7 @@
   "opp": "NO",
   "title": "New Orleans Saints (3–10)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -211,7 +211,7 @@
    "wk": 15,
    "opp": "NO",
    "id": "401873134",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Bucs host Saints in a battle for NFC South positioning",
@@ -657,7 +657,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · ankle",
    "x": 40,
    "y": 56,
    "bk": "Christian Rozeboom",
@@ -1118,6 +1117,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "DE · 15 tackles"
    },
    {

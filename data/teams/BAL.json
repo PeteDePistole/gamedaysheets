@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Eight straight losses after week 14 defeat",
@@ -29,7 +29,7 @@
   "opp": "PIT",
   "title": "Pittsburgh Steelers (8–5)",
   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -214,7 +214,7 @@
    "wk": 15,
    "opp": "@PIT",
    "id": "401873128",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Ravens aim to snap skid at Steelers",
@@ -629,10 +629,9 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · – foot",
    "x": 20,
    "y": 40,
-   "bk": "Ethan Burke",
+   "bk": "Adisa Isaac",
    "note": "Has 10 sacks on the season."
   },
   {
@@ -720,7 +719,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Trey Hendrickson"
+   "bk": "Ethan Burke"
   },
   {
    "u": "def",
@@ -863,14 +862,13 @@
    "exp": 2,
    "col": "Arizona",
    "st": [],
-   "inj": "Questionable · Right Groin",
    "x": 40,
    "y": 86,
    "bk": "–"
   },
   {
    "u": "st",
-   "n": 0,
+   "n": 81,
    "name": "Devin Duvernay",
    "short": "Duvernay",
    "pos": "KR/PR",
@@ -878,7 +876,7 @@
    "age": 29,
    "ht": "5'11",
    "wt": 202,
-   "exp": 6,
+   "exp": 7,
    "col": "Texas",
    "st": [],
    "x": 50,
@@ -1004,6 +1002,7 @@
     "exp": 2,
     "col": "LSU",
     "st": [],
+    "inj": "Out",
     "desc": "LG"
    },
    {
@@ -1104,6 +1103,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out",
     "desc": "NT · 13 tackles"
    },
    {
@@ -1123,27 +1123,18 @@
    },
    {
     "u": "def",
-    "n": 97,
-    "name": "Ethan Burke",
-    "short": "Burke",
+    "n": 50,
+    "name": "Adisa Isaac",
+    "short": "Isaac",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 23,
-    "ht": "6'6",
-    "wt": 267,
-    "exp": 0,
-    "col": "Texas",
-    "st": [
-     [
-      "23",
-      "Tackles"
-     ],
-     [
-      "3.5",
-      "Sacks"
-     ]
-    ],
-    "desc": "OLB · 23 tackles"
+    "age": 25,
+    "ht": "6'4",
+    "wt": 253,
+    "exp": 3,
+    "col": "Penn State",
+    "st": [],
+    "desc": "OLB"
    },
    {
     "u": "def",
@@ -1187,28 +1178,27 @@
    },
    {
     "u": "def",
-    "n": 91,
-    "name": "Trey Hendrickson",
-    "short": "Hendrickson",
+    "n": 97,
+    "name": "Ethan Burke",
+    "short": "Burke",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 32,
-    "ht": "6'4",
-    "wt": 270,
-    "exp": 10,
-    "col": "Florida Atlantic",
+    "age": 23,
+    "ht": "6'6",
+    "wt": 267,
+    "exp": 0,
+    "col": "Texas",
     "st": [
      [
-      "14",
+      "23",
       "Tackles"
      ],
      [
-      "3.0",
+      "3.5",
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "OLB · 14 tackles"
+    "desc": "OLB · 23 tackles"
    },
    {
     "u": "def",

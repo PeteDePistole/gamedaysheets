@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Raiders fell to 5-8 after a 41-18 loss at home to the Chargers",
@@ -494,7 +494,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Malik Benson"
+   "bk": "Deven Thompkins"
   },
   {
    "u": "off",
@@ -525,7 +525,7 @@
    "inj": "Questionable · concussion",
    "x": 19,
    "y": 54,
-   "bk": "Dont'e Thornton Jr.",
+   "bk": "Malik Benson",
    "note": "Has 212 receiving yards on 19 catches this season"
   },
   {
@@ -1066,18 +1066,27 @@
    },
    {
     "u": "off",
-    "n": 10,
-    "name": "Dont'e Thornton Jr.",
-    "short": "Thornton Jr.",
+    "n": 83,
+    "name": "Deven Thompkins",
+    "short": "Thompkins",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 24,
-    "ht": "6'5",
-    "wt": 205,
-    "exp": 2,
-    "col": "Tennessee",
-    "st": [],
-    "desc": "WR"
+    "age": 26,
+    "ht": "5'8",
+    "wt": 155,
+    "exp": 5,
+    "col": "Utah State",
+    "st": [
+     [
+      "31",
+      "Receiving yards"
+     ],
+     [
+      "3",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 31 rec yds"
    }
   ],
   "def": [

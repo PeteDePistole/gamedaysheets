@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Dolphins fell to 1‑12, extending losing streak to seven games",
@@ -28,7 +28,7 @@
   "opp": "GB",
   "title": "Green Bay Packers (7–6)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -210,7 +210,7 @@
    "wk": 15,
    "opp": "@GB",
    "id": "401873133",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Dolphins seek first win at Green Bay",
@@ -279,7 +279,6 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Groin",
    "x": 50,
    "y": 70,
    "bk": "Kyle McCord"
@@ -314,7 +313,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · ankle",
+   "inj": "Out · ankle",
    "x": 62,
    "y": 71,
    "bk": "Jaylen Wright",
@@ -653,7 +652,7 @@
    ],
    "x": 30,
    "y": 58,
-   "bk": "Trey Moore",
+   "bk": "Liam Anderson",
    "note": "registered 115 tackles from the OLB spot"
   },
   {
@@ -753,7 +752,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Doubtful · groin",
+   "inj": "Out · groin",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson",
@@ -1155,18 +1154,17 @@
    },
    {
     "u": "def",
-    "n": 17,
-    "name": "Trey Moore",
-    "short": "Moore",
+    "n": 50,
+    "name": "Liam Anderson",
+    "short": "Anderson",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 23,
-    "ht": "6'2",
-    "wt": 243,
-    "exp": 0,
-    "col": "Texas",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 230,
+    "exp": 1,
+    "col": "Holy Cross",
     "st": [],
-    "inj": "Injured reserve (IR) · Ankle",
     "desc": "OLB"
    },
    {
@@ -1235,7 +1233,6 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable · Neck",
     "desc": "SS · 33 tackles"
    }
   ],

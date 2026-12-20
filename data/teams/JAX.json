@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Jaguars improved to 9-4, 6-1 at home after week 14 win",
@@ -29,7 +29,7 @@
   "opp": "HOU",
   "title": "Houston Texans (5–8)",
   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -212,7 +212,7 @@
    "wk": 15,
    "opp": "@HOU",
    "id": "401873132",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Jaguars aim to clinch division at Houston",
@@ -866,34 +866,29 @@
   },
   {
    "u": "st",
-   "n": 11,
-   "name": "Parker Washington",
-   "short": "Washington",
+   "n": 19,
+   "name": "Josh Cameron",
+   "short": "Cameron",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 24,
-   "ht": "5'10",
-   "wt": 204,
-   "exp": 4,
-   "col": "Penn State",
+   "age": 23,
+   "ht": "6'1",
+   "wt": 224,
+   "exp": 0,
+   "col": "Baylor",
    "st": [
     [
-     "748",
+     "356",
      "Receiving yards"
     ],
     [
-     "13",
-     "Rushing yards"
-    ],
-    [
-     "44",
+     "27",
      "Receptions"
     ]
    ],
    "x": 50,
    "y": 14,
-   "bk": "Ameer Abdullah",
-   "note": "Led the team with 748 receiving yards this season"
+   "bk": "Parker Washington"
   }
  ],
  "bench": {
@@ -1051,6 +1046,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "WR · 11 rec yds"
    }
   ],
@@ -1141,6 +1137,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "DE · 0.5 sacks"
    },
    {
@@ -1230,7 +1227,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Foot",
+    "inj": "Out · Foot",
     "desc": "SS · 16 tackles"
    }
   ],

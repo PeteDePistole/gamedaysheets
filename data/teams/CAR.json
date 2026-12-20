@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record improved to 7‑6 after beating the Saints",
@@ -28,7 +28,7 @@
   "opp": "CIN",
   "title": "Cincinnati Bengals (9–4)",
   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -209,7 +209,7 @@
    "wk": 15,
    "opp": "CIN",
    "id": "401873129",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Panthers aim to stay hot against Bengals in Week 15",
@@ -379,7 +379,6 @@
    "exp": 7,
    "col": "LSU",
    "st": [],
-   "inj": "Questionable · ankle",
    "x": 40,
    "y": 48,
    "bk": "Torricelli Simpkins III",
@@ -653,7 +652,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Groin",
    "x": 40,
    "y": 56,
    "bk": "Jackson Kuwatch",
@@ -982,7 +981,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Doubtful",
+    "inj": "Out",
     "desc": "TE · 410 rec yds"
    },
    {
@@ -1028,6 +1027,7 @@
     "exp": 0,
     "col": "Kansas State",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "C"
    },
    {
@@ -1137,6 +1137,7 @@
     "exp": 1,
     "col": "Illinois",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "DE"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T17:49:35+02:00",
+  "updated": "2026-12-20T20:59:10+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after a second straight loss",
@@ -28,7 +28,7 @@
   "opp": "JAX",
   "title": "Jacksonville Jaguars (9–4)",
   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T18:00Z"
  },
  "games": [
@@ -212,7 +212,7 @@
    "wk": 15,
    "opp": "JAX",
    "id": "401873132",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T18:00Z",
    "upcoming": true,
    "head": "Texans look to bounce back against Jaguars in Sunday showdown",
@@ -364,7 +364,6 @@
    "exp": 2,
    "col": "Minnesota",
    "st": [],
-   "inj": "Questionable · Groin",
    "x": 30,
    "y": 48,
    "bk": "Nate Thomas"
@@ -416,7 +415,7 @@
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Out · Ankle",
+   "inj": "Out",
    "x": 60,
    "y": 48,
    "bk": "Febechi Nwaiwu"
@@ -434,7 +433,6 @@
    "exp": 12,
    "col": "Florida",
    "st": [],
-   "inj": "Questionable · Finger",
    "x": 70,
    "y": 48,
    "bk": "Braden Smith"
@@ -467,7 +465,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Kayshon Boutte",
+   "bk": "Tank Dell",
    "note": "Leads the team with 736 receiving yards"
   },
   {
@@ -498,7 +496,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Tank Dell",
+   "bk": "Kayshon Boutte",
    "note": "Questionable with a hip injury; has 499 receiving yards"
   },
   {
@@ -593,7 +591,6 @@
    "exp": 6,
    "col": "Alabama",
    "st": [],
-   "inj": "Questionable · knee",
    "x": 58,
    "y": 40,
    "bk": "Sheldon Rankins"
@@ -650,7 +647,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Back",
    "x": 30,
    "y": 58,
    "bk": "Caleb Johnson"
@@ -677,7 +674,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · hand",
    "x": 50,
    "y": 58,
    "bk": "Kenneth Murray Jr."
@@ -1037,31 +1033,31 @@
    },
    {
     "u": "off",
-    "n": 14,
-    "name": "Kayshon Boutte",
-    "short": "Boutte",
+    "n": 1,
+    "name": "Tank Dell",
+    "short": "Dell",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 24,
-    "ht": "6'0",
-    "wt": 197,
+    "age": 27,
+    "ht": "5'10",
+    "wt": 165,
     "exp": 4,
-    "col": "LSU",
+    "col": "Houston",
     "st": [
      [
-      "359",
+      "315",
       "Receiving yards"
      ],
      [
-      "21",
+      "22",
       "Receptions"
      ],
      [
-      "3",
+      "1",
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 359 rec yds"
+    "desc": "WR · 315 rec yds"
    }
   ],
   "def": [
@@ -1083,6 +1079,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Questionable · Left Knee",
     "desc": "DE · 13 tackles"
    },
    {
