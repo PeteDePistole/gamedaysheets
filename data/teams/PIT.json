@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Chris Boswell listed as questionable (back) for week 15",
-   "Zach Frazier (center) listed as questionable with left knee",
-   "Jack Sawyer (linebacker) listed as questionable with knee",
-   "Steelers remain 6‑0 at home, 2‑5 on the road",
-   "Mason Rudolph now 1‑11 in road starts"
+   "Week 15: Tied BAL 13–13 in overtime; now 8–5–1"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "AFC North",
   "coach": "Mike McCarthy",
   "season": 2026,
-  "record": "8–5",
-  "ppg": "20.2",
-  "papg": "18.7",
+  "record": "8–5–1",
+  "ppg": "19.7",
+  "papg": "18.3",
   "color": "#000000",
   "color2": "#ffb612"
  },
  "next": {
-  "week": 15,
-  "opp": "BAL",
-  "title": "Baltimore Ravens (4–9)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "CAR",
+  "title": "Carolina Panthers (8–6)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -210,15 +206,14 @@
    "wk": 15,
    "opp": "BAL",
    "id": "401873128",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Steelers host Ravens in a battle for AFC North positioning",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "Pittsburgh (8‑5) will look to rebound at home against the Baltimore Ravens (4‑9) on Sunday. A win would keep the Steelers in sixth place in the AFC and preserve their perfect 6‑0 record at Acrisure Stadium.",
-    "Key matchups include T.J. Watt versus the Ravens’ pass rush, and DK Metcalf testing Baltimore’s secondary. The Steelers will need to protect Mason Rudolph, who has struggled on the road, and generate a balanced attack to avoid another low‑scoring outing.",
-    "Injury updates: Chris Boswell (kicker) and Zach Frazier (center) are listed as questionable, while Jack Sawyer (linebacker) remains a question‑mark with a knee issue. Baltimore also has several questionables, including Zay Flowers (wide receiver) and Nate Wiggins (cornerback)."
+   "pf": 13,
+   "pa": 13,
+   "ot": true,
+   "head": "Mason Rudolph throws for 209 yards",
+   "recap": [
+    "The Pittsburgh Steelers tied the Baltimore Ravens 13–13 in overtime at Acrisure Stadium.",
+    "Steelers: Mason Rudolph 26/43, 209 yds; Rico Dowdle 12 car, 38 yds; DK Metcalf 6 rec, 67 yds.",
+    "Record after the game: 8–5–1."
    ]
   },
   {
@@ -227,8 +222,13 @@
    "id": "401873144",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. Carolina Panthers (8–6)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Pittsburgh Steelers (8–5–1) host the Carolina Panthers (8–6) at Acrisure Stadium.",
+    "Pittsburgh Steelers: 6th in the AFC. Carolina Panthers: 4th in the NFC."
+   ]
   },
   {
    "wk": 17,
@@ -874,7 +874,7 @@
    "exp": 12,
    "col": "Rice",
    "st": [],
-   "inj": "Out · back",
+   "inj": "Out",
    "x": 40,
    "y": 86,
    "bk": "Michael Badgley"
@@ -1161,7 +1161,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out · knee",
+    "inj": "Out · Knee",
     "desc": "OLB · 23 tackles"
    },
    {
@@ -1317,41 +1317,21 @@
  ],
  "trivia": [
   [
-   "34",
-   "total sacks recorded by the defense"
-  ],
-  [
-   "20",
-   "takeaways (11 interceptions, 9 fumble recoveries)"
-  ],
-  [
-   "85.3%",
-   "field‑goal conversion rate (29 of 34)"
-  ],
-  [
-   "6‑0",
-   "record at home"
-  ],
-  [
-   "2‑5",
-   "record on the road"
-  ],
-  [
-   "20.2",
-   "average points scored per game"
-  ],
-  [
    "+20",
-   "point differential (263 scored, 243 allowed)"
+   "point differential (276 scored, 256 allowed)"
   ],
   [
-   "6–0",
+   "6–0–1",
    "at home"
   ],
   [
    "2–5",
    "on the road"
+  ],
+  [
+   "85.3%",
+   "field goals made (29 of 34)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

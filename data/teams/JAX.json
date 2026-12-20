@@ -1,14 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Jaguars improved to 9-4, 6-1 at home after week 14 win",
-   "Trevor Lawrence listed as questionable with a concussion",
-   "Bhayshul Tuten listed as questionable with an ankle injury",
-   "Dennis Gardeck listed as questionable with a neck issue",
-   "Antonio Johnson listed as questionable with a shoulder injury",
-   "Travis Hunter added a fourth‑quarter interception in the win over Pittsburgh"
+   "Week 15: Beat HOU 16–10; now 10–4",
+   "Cole Van Lanen (LT) now listed Questionable",
+   "Daniel Faalele (RT) now listed Questionable"
   ],
   "auto": true
  },
@@ -18,19 +15,19 @@
   "division": "AFC South",
   "coach": "Liam Coen",
   "season": 2026,
-  "record": "9–4",
-  "ppg": "27.7",
-  "papg": "17.2",
+  "record": "10–4",
+  "ppg": "26.9",
+  "papg": "16.6",
   "color": "#007487",
   "color2": "#d7a22a"
  },
  "next": {
-  "week": 15,
-  "opp": "HOU",
-  "title": "Houston Texans (5–8)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "DAL",
+  "title": "Dallas Cowboys (5–8)",
+  "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
+  "short": "SUN 12/27",
+  "kick": "2026-12-28T01:20Z"
  },
  "games": [
   {
@@ -212,15 +209,13 @@
    "wk": 15,
    "opp": "@HOU",
    "id": "401873132",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Jaguars aim to clinch division at Houston",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "Jacksonville (9-4) travels to Reliant Stadium to face the 5-8 Texans, a game that could clinch back‑to‑back AFC South titles for the first time since the late 1990s.",
-    "Key matchups include the Jaguars’ ground game with Tuten and Dobbins against a Texans rush that has struggled this season, and the secondary battle between Travis Hunter and Houston’s WR corps led by Marvin Harrison Jr.",
-    "Injury concerns for Jacksonville: Trevor Lawrence (questionable concussion), Bhayshul Tuten (questionable ankle), Antonio Johnson (questionable shoulder) and Dennis Gardeck (questionable neck) remain on the report."
+   "pf": 16,
+   "pa": 10,
+   "head": "Quinn Ewers throws for 80 yards",
+   "recap": [
+    "The Jacksonville Jaguars beat the Houston Texans 16–10 at Reliant Stadium.",
+    "Jaguars: Quinn Ewers 11/23, 80 yds, 1 INT; Bhayshul Tuten 21 car, 70 yds, 1 TD; Parker Washington 5 rec, 33 yds.",
+    "Record after the game: 10–4."
    ]
   },
   {
@@ -229,8 +224,13 @@
    "id": "401873154",
    "label": "SUN 12/27",
    "kick": "2026-12-28T01:20Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 8:20 PM ET · NBC"
+   "upcoming": true,
+   "head": "at Dallas Cowboys (5–8)",
+   "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
+   "preview": [
+    "The Jacksonville Jaguars (10–4) visit the Dallas Cowboys (5–8) at AT&T Stadium.",
+    "Jacksonville Jaguars: 3rd in the AFC. Dallas Cowboys: 3rd in NFC East."
+   ]
   },
   {
    "wk": 17,
@@ -280,7 +280,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out",
    "x": 50,
    "y": 70,
    "bk": "Quinn Ewers",
@@ -300,19 +300,19 @@
    "col": "Virginia Tech",
    "st": [
     [
-     "721",
+     "791",
      "Rushing yards"
     ],
     [
-     "6",
+     "7",
      "Rushing TDs"
     ],
     [
-     "21",
+     "22",
      "Receptions"
     ],
     [
-     "226",
+     "225",
      "Receiving yards"
     ]
    ],
@@ -335,11 +335,11 @@
    "col": "Penn State",
    "st": [
     [
-     "439",
+     "459",
      "Receiving yards"
     ],
     [
-     "40",
+     "42",
      "Receptions"
     ],
     [
@@ -364,9 +364,10 @@
    "exp": 6,
    "col": "Wisconsin",
    "st": [],
+   "inj": "Questionable · Ankle",
    "x": 30,
    "y": 48,
-   "bk": "Wyatt Milum"
+   "bk": "Patrick Mekari"
   },
   {
    "u": "off",
@@ -432,6 +433,7 @@
    "exp": 5,
    "col": "Minnesota",
    "st": [],
+   "inj": "Questionable · Ankle",
    "x": 70,
    "y": 48,
    "bk": "Wyatt Milum"
@@ -450,11 +452,11 @@
    "col": "Penn State",
    "st": [
     [
-     "748",
+     "781",
      "Receiving yards"
     ],
     [
-     "44",
+     "49",
      "Receptions"
     ],
     [
@@ -512,11 +514,11 @@
    "col": "Baylor",
    "st": [
     [
-     "356",
+     "381",
      "Receiving yards"
     ],
     [
-     "27",
+     "29",
      "Receptions"
     ],
     [
@@ -542,7 +544,7 @@
    "col": "Georgia",
    "st": [
     [
-     "37",
+     "38",
      "Tackles"
     ],
     [
@@ -569,7 +571,7 @@
    "col": "Oregon",
    "st": [
     [
-     "20",
+     "21",
      "Tackles"
     ],
     [
@@ -595,7 +597,7 @@
    "col": "Georgia",
    "st": [
     [
-     "0.5",
+     "1.5",
      "Sacks"
     ]
    ],
@@ -617,11 +619,11 @@
    "col": "Kentucky",
    "st": [
     [
-     "49",
+     "54",
      "Tackles"
     ],
     [
-     "5.5",
+     "6.5",
      "Sacks"
     ]
    ],
@@ -644,7 +646,7 @@
    "col": "Yale",
    "st": [
     [
-     "99",
+     "106",
      "Tackles"
     ],
     [
@@ -674,7 +676,7 @@
    "col": "Florida",
    "st": [
     [
-     "77",
+     "86",
      "Tackles"
     ],
     [
@@ -700,7 +702,7 @@
    "col": "Sioux Falls",
    "st": [
     [
-     "30",
+     "34",
      "Tackles"
     ]
    ],
@@ -722,11 +724,11 @@
    "col": "Colorado",
    "st": [
     [
-     "59",
+     "66",
      "Tackles"
     ],
     [
-     "4",
+     "5",
      "Interceptions"
     ]
    ],
@@ -749,7 +751,7 @@
    "col": "Wake Forest",
    "st": [
     [
-     "23",
+     "26",
      "Tackles"
     ],
     [
@@ -775,7 +777,7 @@
    "col": "Texas A&M",
    "st": [
     [
-     "61",
+     "64",
      "Tackles"
     ],
     [
@@ -801,11 +803,11 @@
    "col": "Arkansas",
    "st": [
     [
-     "35",
+     "39",
      "Tackles"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -878,11 +880,11 @@
    "col": "Baylor",
    "st": [
     [
-     "356",
+     "381",
      "Receiving yards"
     ],
     [
-     "27",
+     "29",
      "Receptions"
     ]
    ],
@@ -907,11 +909,19 @@
     "col": "Texas",
     "st": [
      [
-      "8",
+      "88",
       "Passing yards"
+     ],
+     [
+      "1",
+      "Interceptions"
+     ],
+     [
+      "7",
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 8 pass yds"
+    "desc": "QB · 88 pass yds"
    },
    {
     "u": "off",
@@ -927,15 +937,23 @@
     "col": "Ohio State",
     "st": [
      [
-      "47",
+      "100",
       "Rushing yards"
      ],
      [
       "1",
       "Rushing TDs"
+     ],
+     [
+      "1",
+      "Receptions"
+     ],
+     [
+      "3",
+      "Receiving yards"
      ]
     ],
-    "desc": "RB · 47 rush yds",
+    "desc": "RB · 100 rush yds",
     "note": "Rushed for 47 yards and a TD in his Jacksonville debut"
    },
    {
@@ -968,16 +986,16 @@
    },
    {
     "u": "off",
-    "n": 64,
-    "name": "Wyatt Milum",
-    "short": "Milum",
+    "n": 65,
+    "name": "Patrick Mekari",
+    "short": "Mekari",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 24,
-    "ht": "6'6",
-    "wt": 317,
-    "exp": 2,
-    "col": "West Virginia",
+    "age": 29,
+    "ht": "6'4",
+    "wt": 305,
+    "exp": 8,
+    "col": "California",
     "st": [],
     "desc": "LT"
    },
@@ -995,6 +1013,21 @@
     "col": "Notre Dame",
     "st": [],
     "desc": "C"
+   },
+   {
+    "u": "off",
+    "n": 64,
+    "name": "Wyatt Milum",
+    "short": "Milum",
+    "pos": "RG",
+    "role": "Right guard",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 317,
+    "exp": 2,
+    "col": "West Virginia",
+    "st": [],
+    "desc": "RG"
    },
    {
     "u": "off",
@@ -1089,7 +1122,7 @@
     "col": "Clemson",
     "st": [
      [
-      "19",
+      "20",
       "Tackles"
      ],
      [
@@ -1097,7 +1130,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 19 tackles"
+    "desc": "DT · 20 tackles"
    },
    {
     "u": "def",
@@ -1113,11 +1146,11 @@
     "col": "LSU",
     "st": [
      [
-      "12",
+      "13",
       "Tackles"
      ]
     ],
-    "desc": "DT · 12 tackles"
+    "desc": "DT · 13 tackles"
    },
    {
     "u": "def",
@@ -1137,7 +1170,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "DE · 0.5 sacks"
    },
    {
@@ -1154,11 +1187,11 @@
     "col": "Hawai'i",
     "st": [
      [
-      "22",
+      "23",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 22 tackles"
+    "desc": "OLB · 23 tackles"
    },
    {
     "u": "def",
@@ -1174,7 +1207,7 @@
     "col": "Wake Forest",
     "st": [
      [
-      "30",
+      "34",
       "Tackles"
      ],
      [
@@ -1186,7 +1219,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "MLB · 30 tackles"
+    "desc": "MLB · 34 tackles"
    },
    {
     "u": "def",
@@ -1206,7 +1239,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Out",
     "desc": "OLB · 15 tackles"
    },
    {
@@ -1237,7 +1270,7 @@
   "receiving": [
    [
     "Parker Washington",
-    748
+    781
    ],
    [
     "Jakobi Meyers",
@@ -1245,25 +1278,25 @@
    ],
    [
     "Brenton Strange",
-    439
+    459
    ],
    [
     "Josh Cameron",
-    356
+    381
    ],
    [
     "Bhayshul Tuten",
-    226
+    225
    ]
   ],
   "rushing": [
    [
     "Bhayshul Tuten",
-    721
+    791
    ],
    [
     "Chris Rodriguez Jr.",
-    316
+    331
    ],
    [
     "Ameer Abdullah",
@@ -1275,65 +1308,49 @@
    ],
    [
     "J.K. Dobbins",
-    47
+    100
    ]
   ]
  },
  "kpis": [
   [
-   "357.4",
+   "349.1",
    "passing yards per game"
   ],
   [
-   "113.2",
+   "116.6",
    "rushing yards per game"
   ],
   [
-   "25",
+   "27",
    "sacks by the defense"
   ],
   [
-   "18",
-   "takeaways (13 INT, 5 fumble recoveries)"
+   "21",
+   "takeaways (15 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "9-4",
-   "current record after week 14"
-  ],
-  [
-   "27.7",
-   "average points per game scored"
-  ],
-  [
-   "17.2",
-   "average points allowed per game"
-  ],
-  [
-   "+137",
-   "point differential (360 scored, 223 allowed)"
-  ],
-  [
-   "25",
-   "sacks recorded by the defense"
-  ],
-  [
-   "18",
-   "total takeaways (13 INT, 5 fumble recoveries)"
-  ],
-  [
-   "+137",
-   "point differential (360 scored, 223 allowed)"
+   "+143",
+   "point differential (376 scored, 233 allowed)"
   ],
   [
    "6–1",
    "at home"
   ],
   [
-   "3–3",
+   "4–3",
    "on the road"
+  ],
+  [
+   "2",
+   "straight wins"
+  ],
+  [
+   "93.9%",
+   "field goals made (31 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

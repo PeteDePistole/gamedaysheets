@@ -1,13 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Browns improved to 2 straight wins, now 6‑1 at home",
-   "Record fell to 8‑5, keeping them 6th in the AFC",
-   "Field‑goal accuracy rose to 90.0% (27 of 30)",
-   "Defense recorded 39 sacks and 15 takeaways this season",
-   "Quinshon Judkins listed as questionable with a concussion"
+   "Week 15: Lost to NYG 13–21; now 8–6",
+   "Tytus Howard (RT) now listed Questionable",
+   "Tyson Campbell (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +15,19 @@
   "division": "AFC North",
   "coach": "Todd Monken",
   "season": 2026,
-  "record": "8–5",
-  "ppg": "19.6",
-  "papg": "19.9",
+  "record": "8–6",
+  "ppg": "19.1",
+  "papg": "20.0",
   "color": "#472a08",
   "color2": "#ff3c00"
  },
  "next": {
-  "week": 15,
-  "opp": "NYG",
-  "title": "New York Giants (7–5–1)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "BAL",
+  "title": "Baltimore Ravens (4–9–1)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -211,15 +209,13 @@
    "wk": 15,
    "opp": "@NYG",
    "id": "401873130",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Browns travel to MetLife to chase AFC playoff spot",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "Cleveland (8‑5) visits the New York Giants (7‑5‑1) on Sunday. A win keeps the Browns in the top six of the AFC and could clinch a wild‑card berth with a loss by a rival.",
-    "Key matchups include Shedeur Sanders versus J.J. McCarthy and the Browns’ pass rush – led by Isaiah McGuire (33 tackles, 5 sacks) – against the Giants’ offensive line, which is missing Francis Mauigoa (questionable, chest).",
-    "Injuries to watch: Cleveland has several questionables – DT Mike Hall Jr. (concussion), TE Harold Fannin Jr. (groin), WR Denzel Boston (concussion), RB Quinshon Judkins (concussion) and OT Tytus Howard (knee). The Giants also have multiple questionables on the offensive line and at receiver."
+   "pf": 13,
+   "pa": 21,
+   "head": "Shedeur Sanders throws for 208 yards",
+   "recap": [
+    "The Cleveland Browns fell to the New York Giants 21–13 at MetLife Stadium.",
+    "Browns: Shedeur Sanders 15/25, 208 yds, 2 INT; Dylan Sampson 9 car, 48 yds; Harold Fannin Jr. 7 rec, 114 yds.",
+    "Record after the game: 8–6."
    ]
   },
   {
@@ -228,8 +224,13 @@
    "id": "401873149",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "at Baltimore Ravens (4–9–1)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Cleveland Browns (8–6) visit the Baltimore Ravens (4–9–1) at M&T Bank Stadium.",
+    "Cleveland Browns: 7th in the AFC. Baltimore Ravens: 11th in the AFC."
+   ]
   },
   {
    "wk": 17,
@@ -264,7 +265,7 @@
    "col": "Colorado",
    "st": [
     [
-     "743",
+     "951",
      "Passing yards"
     ],
     [
@@ -272,7 +273,11 @@
      "Passing TDs"
     ],
     [
-     "126",
+     "2",
+     "Interceptions"
+    ],
+    [
+     "148",
      "Rushing yards"
     ]
    ],
@@ -311,7 +316,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out",
    "x": 62,
    "y": 71,
    "bk": "Raheim Sanders",
@@ -331,11 +336,11 @@
    "col": "Bowling Green",
    "st": [
     [
-     "702",
+     "816",
      "Receiving yards"
     ],
     [
-     "61",
+     "68",
      "Receptions"
     ],
     [
@@ -429,6 +434,7 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
+   "inj": "Questionable · Right Knee",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones",
@@ -448,11 +454,11 @@
    "col": "Texas A&M",
    "st": [
     [
-     "683",
+     "719",
      "Receiving yards"
     ],
     [
-     "57",
+     "59",
      "Receptions"
     ],
     [
@@ -478,11 +484,11 @@
    "col": "Washington",
    "st": [
     [
-     "554",
+     "570",
      "Receiving yards"
     ],
     [
-     "36",
+     "37",
      "Receptions"
     ],
     [
@@ -509,11 +515,11 @@
    "col": "Alabama",
    "st": [
     [
-     "379",
+     "393",
      "Receiving yards"
     ],
     [
-     "31",
+     "32",
      "Receptions"
     ],
     [
@@ -539,7 +545,7 @@
    "col": "Missouri",
    "st": [
     [
-     "33",
+     "35",
      "Tackles"
     ],
     [
@@ -566,11 +572,11 @@
    "col": "Michigan",
    "st": [
     [
-     "33",
+     "35",
      "Tackles"
     ],
     [
-     "4.5",
+     "5.5",
      "Sacks"
     ]
    ],
@@ -593,7 +599,7 @@
    "col": "Nebraska",
    "st": [
     [
-     "27",
+     "29",
      "Tackles"
     ],
     [
@@ -619,7 +625,7 @@
    "col": "Florida State",
    "st": [
     [
-     "27",
+     "29",
      "Tackles"
     ],
     [
@@ -645,7 +651,7 @@
    "col": "Murray State",
    "st": [
     [
-     "89",
+     "98",
      "Tackles"
     ],
     [
@@ -671,7 +677,7 @@
    "col": "USC",
    "st": [
     [
-     "29",
+     "38",
      "Tackles"
     ],
     [
@@ -697,7 +703,7 @@
    "col": "Weber State",
    "st": [
     [
-     "13",
+     "15",
      "Tackles"
     ]
    ],
@@ -719,7 +725,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "48",
+     "53",
      "Tackles"
     ],
     [
@@ -746,7 +752,7 @@
    "col": "LSU",
    "st": [
     [
-     "58",
+     "63",
      "Tackles"
     ],
     [
@@ -776,7 +782,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "72",
+     "76",
      "Tackles"
     ],
     [
@@ -806,7 +812,7 @@
    "col": "Georgia",
    "st": [
     [
-     "54",
+     "55",
      "Tackles"
     ],
     [
@@ -814,6 +820,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Ankle",
    "x": 93,
    "y": 40,
    "bk": "Mekhi Blackmon"
@@ -928,23 +935,23 @@
     "col": "South Carolina",
     "st": [
      [
-      "163",
+      "191",
       "Rushing yards"
      ],
      [
-      "2",
+      "3",
       "Rushing TDs"
      ],
      [
-      "11",
+      "13",
       "Receptions"
      ],
      [
-      "74",
+      "88",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 163 rush yds"
+    "desc": "RB · 191 rush yds"
    },
    {
     "u": "off",
@@ -1094,7 +1101,7 @@
     "col": "Tulane",
     "st": [
      [
-      "25",
+      "27",
       "Tackles"
      ],
      [
@@ -1102,7 +1109,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 25 tackles"
+    "desc": "DT · 27 tackles"
    },
    {
     "u": "def",
@@ -1197,7 +1204,7 @@
     "exp": 0,
     "col": "Alabama",
     "st": [],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "OLB"
    },
    {
@@ -1223,23 +1230,23 @@
   "receiving": [
    [
     "Harold Fannin Jr.",
-    702
+    816
    ],
    [
     "KC Concepcion",
-    683
+    719
    ],
    [
     "Denzel Boston",
-    554
+    570
    ],
    [
     "Jerry Jeudy",
-    379
+    393
    ],
    [
     "Dylan Sampson",
-    234
+    248
    ]
   ],
   "rushing": [
@@ -1252,30 +1259,30 @@
     292
    ],
    [
-    "Raheim Sanders",
-    163
+    "Dylan Sampson",
+    208
    ],
    [
-    "Dylan Sampson",
-    160
+    "Raheim Sanders",
+    191
    ],
    [
     "Shedeur Sanders",
-    126
+    148
    ]
   ]
  },
  "kpis": [
   [
-   "348.3",
+   "345.3",
    "passing yards per game"
   ],
   [
-   "107.5",
+   "106.8",
    "rushing yards per game"
   ],
   [
-   "39",
+   "40",
    "sacks by the defense"
   ],
   [
@@ -1285,41 +1292,21 @@
  ],
  "trivia": [
   [
-   "90%",
-   "field‑goal success rate (27 of 30)"
-  ],
-  [
-   "39",
-   "sacks recorded by the defense"
-  ],
-  [
-   "15",
-   "total takeaways (8 INT, 7 FR)"
-  ],
-  [
-   "2‑0",
-   "record as a starter for Shedeur Sanders"
-  ],
-  [
-   "6‑1",
-   "home record"
-  ],
-  [
-   "2",
-   "consecutive wins entering week 15"
-  ],
-  [
-   "-4",
-   "point differential (255 scored, 259 allowed)"
+   "-12",
+   "point differential (268 scored, 280 allowed)"
   ],
   [
    "6–1",
    "at home"
   ],
   [
-   "2–4",
+   "2–5",
    "on the road"
+  ],
+  [
+   "90.6%",
+   "field goals made (29 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

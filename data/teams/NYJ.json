@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
+  "updated": "2026-12-20T23:57:05+02:00",
   "status": "Before Week 15",
   "changes": [
    "Tyler Baron (DE) moved to Out with a knee injury",
@@ -29,7 +29,7 @@
   "opp": "ARI",
   "title": "Arizona Cardinals (4–9)",
   "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T21:05Z"
  },
  "games": [
@@ -212,7 +212,7 @@
    "wk": 15,
    "opp": "@ARI",
    "id": "401873135",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T21:05Z",
    "upcoming": true,
    "head": "Jets travel to Arizona seeking first win of the season",
@@ -380,6 +380,7 @@
    "exp": 5,
    "col": "Memphis",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 40,
    "y": 48,
    "bk": "Jordan Meredith"
@@ -682,6 +683,7 @@
    "exp": 3,
    "col": "Kentucky",
    "st": [],
+   "inj": "Out · Coach's Decision",
    "x": 70,
    "y": 58,
    "bk": "Kiko Mauigoa"
@@ -736,7 +738,7 @@
    ],
    "x": 64,
    "y": 76,
-   "bk": "Malachi Moore"
+   "bk": "VJ Payne"
   },
   {
    "u": "def",
@@ -766,7 +768,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "VJ Payne",
+   "bk": "Malachi Moore",
    "note": "71 tackles and 0.5 sacks from the free‑safety spot"
   },
   {
@@ -980,7 +982,6 @@
     "exp": 5,
     "col": "Louisiana",
     "st": [],
-    "inj": "Questionable · concussion",
     "desc": "LT"
    },
    {
@@ -1063,6 +1064,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "WR · 46 rec yds"
    }
   ],
@@ -1197,6 +1199,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "MLB · 9 tackles"
    },
    {

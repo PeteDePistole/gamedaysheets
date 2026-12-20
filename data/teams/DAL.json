@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
+  "updated": "2026-12-20T23:57:05+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after loss to Seahawks",
@@ -28,7 +28,7 @@
   "opp": "LAR",
   "title": "Los Angeles Rams (7–6)",
   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T21:25Z"
  },
  "games": [
@@ -211,7 +211,7 @@
    "wk": 15,
    "opp": "@LAR",
    "id": "401873136",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
    "head": "Cowboys aim to rebound at Rams in SoFi showdown",
@@ -346,7 +346,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · MCL",
+   "inj": "Out · MCL",
    "x": 80,
    "y": 48,
    "bk": "Brevyn Spann-Ford",
@@ -888,7 +888,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Toe",
    "x": 50,
    "y": 14,
    "bk": "Jonathan Mingo",
@@ -1001,6 +1000,7 @@
     "exp": 3,
     "col": "UTEP",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "LG"
    },
    {
@@ -1081,7 +1081,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR) · Shoulder",
+    "inj": "Injured reserve (IR)",
     "desc": "DE · 16 tackles"
    },
    {
@@ -1198,6 +1198,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "ILB · 18 tackles"
    },
    {

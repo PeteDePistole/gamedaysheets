@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Record improved to 7‑6 after beating the Saints",
-   "Panthers moved into a two‑game lead in the NFC South",
-   "Bryce Young posted a career‑high four TD passes",
-   "Chuba Hubbard reached 1,254 rushing yards, third‑most in team history",
-   "Damien Lewis moved to questionable (ankle) on the injury report"
+   "Week 15: Beat CIN 45–20; now 8–6"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC South",
   "coach": "Dave Canales",
   "season": 2026,
-  "record": "7–6",
-  "ppg": "27.8",
-  "papg": "27.2",
+  "record": "8–6",
+  "ppg": "29.0",
+  "papg": "26.7",
   "color": "#0085ca",
   "color2": "#000000"
  },
  "next": {
-  "week": 15,
-  "opp": "CIN",
-  "title": "Cincinnati Bengals (9–4)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "PIT",
+  "title": "Pittsburgh Steelers (8–5–1)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -209,15 +205,13 @@
    "wk": 15,
    "opp": "CIN",
    "id": "401873129",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Panthers aim to stay hot against Bengals in Week 15",
-   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-   "preview": [
-    "Carolina (7‑6) hosts Cincinnati (9‑4) at Bank of America Stadium. The Panthers will look to extend their two‑game lead in the NFC South while the Bengals try to solidify a top‑three AFC North spot.",
-    "Key matchups include Bryce Young versus Joe Burrow, though both quarterbacks carry injury questions (Burrow with ribs, Young healthy). The Panthers’ run game, led by Chuba Hubbard’s 1,254 yards, will test the Bengals’ stout 20.8 points‑allowed defense.",
-    "Injury updates: Panthers have Damien Lewis (ankle) and Derrick Brown (calf) listed as questionable, while the Bengals list Joe Burrow as questionable with ribs and Samaje Perine as a hip question mark."
+   "pf": 45,
+   "pa": 20,
+   "head": "Bryce Young throws for 340 yards, 4 TDs",
+   "recap": [
+    "The Carolina Panthers beat the Cincinnati Bengals 45–20 at Bank of America Stadium.",
+    "Panthers: Bryce Young 23/31, 340 yds, 4 TD; Chuba Hubbard 19 car, 100 yds, 2 TD; Tetairoa McMillan 5 rec, 171 yds, 2 TD.",
+    "Record after the game: 8–6."
    ]
   },
   {
@@ -226,8 +220,13 @@
    "id": "401873144",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Pittsburgh Steelers (8–5–1)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Carolina Panthers (8–6) visit the Pittsburgh Steelers (8–5–1) at Acrisure Stadium.",
+    "Carolina Panthers: 4th in the NFC. Pittsburgh Steelers: 6th in the AFC."
+   ]
   },
   {
    "wk": 17,
@@ -262,11 +261,11 @@
    "col": "Alabama",
    "st": [
     [
-     "3,522",
+     "3,862",
      "Passing yards"
     ],
     [
-     "26",
+     "30",
      "Passing TDs"
     ],
     [
@@ -274,7 +273,7 @@
      "Interceptions"
     ],
     [
-     "43",
+     "52",
      "Rushing yards"
     ]
    ],
@@ -297,19 +296,19 @@
    "col": "Oklahoma State",
    "st": [
     [
-     "1,254",
+     "1,354",
      "Rushing yards"
     ],
     [
-     "15",
+     "17",
      "Rushing TDs"
     ],
     [
-     "41",
+     "44",
      "Receptions"
     ],
     [
-     "331",
+     "341",
      "Receiving yards"
     ]
    ],
@@ -332,15 +331,15 @@
    "col": "Notre Dame",
    "st": [
     [
-     "377",
+     "427",
      "Receiving yards"
     ],
     [
-     "36",
+     "42",
      "Receptions"
     ],
     [
-     "5",
+     "6",
      "Receiving TDs"
     ]
    ],
@@ -449,15 +448,15 @@
    "col": "Arizona",
    "st": [
     [
-     "973",
+     "1,144",
      "Receiving yards"
     ],
     [
-     "71",
+     "76",
      "Receptions"
     ],
     [
-     "6",
+     "8",
      "Receiving TDs"
     ]
    ],
@@ -480,11 +479,11 @@
    "col": "Holy Cross",
    "st": [
     [
-     "702",
+     "720",
      "Receiving yards"
     ],
     [
-     "50",
+     "53",
      "Receptions"
     ],
     [
@@ -511,11 +510,11 @@
    "col": "Stanford",
    "st": [
     [
-     "132",
+     "138",
      "Receiving yards"
     ],
     [
-     "8",
+     "9",
      "Receptions"
     ]
    ],
@@ -537,7 +536,7 @@
    "col": "Auburn",
    "st": [
     [
-     "44",
+     "46",
      "Tackles"
     ],
     [
@@ -586,7 +585,7 @@
    "col": "Missouri S&T",
    "st": [
     [
-     "22",
+     "25",
      "Tackles"
     ],
     [
@@ -672,7 +671,7 @@
    "col": "Stanford",
    "st": [
     [
-     "56",
+     "62",
      "Tackles"
     ],
     [
@@ -702,7 +701,7 @@
    "col": "Miami",
    "st": [
     [
-     "26",
+     "28",
      "Tackles"
     ],
     [
@@ -729,7 +728,7 @@
    "col": "Texas A&M",
    "st": [
     [
-     "61",
+     "69",
      "Tackles"
     ]
    ],
@@ -751,7 +750,7 @@
    "col": "TCU",
    "st": [
     [
-     "58",
+     "62",
      "Tackles"
     ],
     [
@@ -781,7 +780,7 @@
    "col": "Penn State",
    "st": [
     [
-     "60",
+     "66",
      "Tackles"
     ],
     [
@@ -807,7 +806,7 @@
    "col": "Miami",
    "st": [
     [
-     "21",
+     "22",
      "Tackles"
     ],
     [
@@ -888,7 +887,7 @@
      "Receiving yards"
     ],
     [
-     "42",
+     "43",
      "Rushing yards"
     ],
     [
@@ -917,15 +916,15 @@
     "col": "Pittsburgh",
     "st": [
      [
-      "47",
+      "64",
       "Passing yards"
      ],
      [
-      "35",
+      "33",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 47 pass yds"
+    "desc": "QB · 64 pass yds"
    },
    {
     "u": "off",
@@ -941,7 +940,7 @@
     "col": "Texas",
     "st": [
      [
-      "69",
+      "114",
       "Rushing yards"
      ],
      [
@@ -953,7 +952,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 69 rush yds"
+    "desc": "RB · 114 rush yds"
    },
    {
     "u": "off",
@@ -1044,19 +1043,19 @@
     "col": "Alabama",
     "st": [
      [
-      "190",
+      "273",
       "Receiving yards"
      ],
      [
-      "19",
+      "22",
       "Receptions"
      ],
      [
-      "1",
+      "2",
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 190 rec yds"
+    "desc": "WR · 273 rec yds"
    },
    {
     "u": "off",
@@ -1098,11 +1097,11 @@
     "col": "Duke",
     "st": [
      [
-      "21",
+      "22",
       "Tackles"
      ]
     ],
-    "desc": "DE · 21 tackles"
+    "desc": "DE · 22 tackles"
    },
    {
     "u": "def",
@@ -1116,13 +1115,8 @@
     "wt": 332,
     "exp": 6,
     "col": "Texas A&M",
-    "st": [
-     [
-      "11",
-      "Tackles"
-     ]
-    ],
-    "desc": "NT · 11 tackles"
+    "st": [],
+    "desc": "NT"
    },
    {
     "u": "def",
@@ -1178,11 +1172,11 @@
     "col": "Miami (OH)",
     "st": [
      [
-      "20",
+      "22",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 20 tackles"
+    "desc": "ILB · 22 tackles"
    },
    {
     "u": "def",
@@ -1198,7 +1192,7 @@
     "col": "Texas A&M",
     "st": [
      [
-      "51",
+      "56",
       "Tackles"
      ],
      [
@@ -1210,7 +1204,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "ILB · 51 tackles"
+    "desc": "ILB · 56 tackles"
    },
    {
     "u": "def",
@@ -1226,15 +1220,15 @@
     "col": "Ole Miss",
     "st": [
      [
-      "28",
+      "31",
       "Tackles"
      ],
      [
-      "6.5",
+      "7.5",
       "Sacks"
      ]
     ],
-    "desc": "OLB · 28 tackles"
+    "desc": "OLB · 31 tackles"
    },
    {
     "u": "def",
@@ -1263,103 +1257,87 @@
   "receiving": [
    [
     "Tetairoa McMillan",
-    973
+    1144
    ],
    [
     "Jalen Coker",
-    702
+    720
+   ],
+   [
+    "Tommy Tremble",
+    427
    ],
    [
     "Darren Waller",
     410
    ],
    [
-    "Tommy Tremble",
-    377
-   ],
-   [
     "Chuba Hubbard",
-    331
+    341
    ]
   ],
   "rushing": [
    [
     "Chuba Hubbard",
-    1254
+    1354
    ],
    [
     "Jonathon Brooks",
-    69
+    114
    ],
    [
     "Bryce Young",
-    43
+    52
    ],
    [
     "Trevor Etienne",
-    42
+    43
    ],
    [
     "Kenny Pickett",
-    35
+    33
    ]
   ]
  },
  "kpis": [
   [
-   "390.7",
+   "399.2",
    "passing yards per game"
   ],
   [
-   "116.2",
+   "118.8",
    "rushing yards per game"
   ],
   [
-   "28",
+   "29",
    "sacks by the defense"
   ],
   [
-   "21",
-   "takeaways (12 INT, 9 fumble recoveries)"
+   "22",
+   "takeaways (13 INT, 9 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "7‑6",
-   "current season record"
+   "+32",
+   "point differential (406 scored, 374 allowed)"
   ],
   [
-   "52",
-   "points scored, tying franchise single‑game record"
-  ],
-  [
-   "28",
-   "sacks recorded by the defense"
-  ],
-  [
-   "21",
-   "total takeaways (12 INT, 9 FR)"
-  ],
-  [
-   "90.9%",
-   "field‑goal success rate (20 of 22)"
-  ],
-  [
-   "4‑3",
-   "road record"
-  ],
-  [
-   "+7",
-   "point differential (361 scored, 354 allowed)"
-  ],
-  [
-   "3–3",
+   "4–3",
    "at home"
   ],
   [
    "4–3",
    "on the road"
+  ],
+  [
+   "2",
+   "straight wins"
+  ],
+  [
+   "91.3%",
+   "field goals made (21 of 23)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

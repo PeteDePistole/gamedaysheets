@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Giants fell to 7‑5‑1 after two straight losses",
-   "Defense allowed 24.2 points per game, up from 22.5 last week",
-   "Field‑goal percentage sits at 75.0% (24 of 32)",
-   "Francis Mauigoa (RG) listed as questionable",
-   "Arvell Reese recorded 113 tackles and 4.5 sacks this season"
+   "Week 15: Beat CLE 21–13; now 8–5–1"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC East",
   "coach": "John Harbaugh",
   "season": 2026,
-  "record": "7–5–1",
-  "ppg": "22.5",
-  "papg": "24.2",
+  "record": "8–5–1",
+  "ppg": "22.4",
+  "papg": "23.4",
   "color": "#003c7f",
   "color2": "#c9243f"
  },
  "next": {
-  "week": 15,
-  "opp": "CLE",
-  "title": "Cleveland Browns (8–5)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "DET",
+  "title": "Detroit Lions (10–3)",
+  "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
+  "short": "MON 12/28",
+  "kick": "2026-12-29T01:15Z"
  },
  "games": [
   {
@@ -211,15 +207,13 @@
    "wk": 15,
    "opp": "CLE",
    "id": "401873130",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Giants aim to rebound vs. Browns in battle for NFC East lead",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "New York (7‑5‑1) hosts Cleveland (8‑5) on Sunday. A win keeps the Giants atop the NFC East and preserves a one‑game cushion over Washington.",
-    "Key matchups: Malik Nabers (917 yards, 78 receptions) versus the Browns’ secondary, and the Giants’ pass rush—led by Ar'Darius Washington (54 tackles, 1 INT) and Abdul Carter (4.0 sacks)—against Cleveland’s offensive line, which has several questionables.",
-    "Injury updates: Jermaine Eluemunor (OT) is questionable with a chest issue; Jevon Holland (FS) remains questionable with a right‑shoulder AC joint injury; Darnell Mooney (WR) and Xavier Gipson (KR/PR) are both questionable with knee concerns."
+   "pf": 21,
+   "pa": 13,
+   "head": "J.J. McCarthy throws for 133 yards, 1 TD",
+   "recap": [
+    "The New York Giants beat the Cleveland Browns 21–13 at MetLife Stadium.",
+    "Giants: J.J. McCarthy 11/18, 133 yds, 1 TD; Cam Skattebo 18 car, 117 yds, 1 TD; Malik Nabers 6 rec, 94 yds, 1 TD.",
+    "Record after the game: 8–5–1."
    ]
   },
   {
@@ -228,8 +222,13 @@
    "id": "401873155",
    "label": "MON 12/28",
    "kick": "2026-12-29T01:15Z",
-   "future": true,
-   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN"
+   "upcoming": true,
+   "head": "at Detroit Lions (10–3)",
+   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
+   "preview": [
+    "The New York Giants (8–5–1) visit the Detroit Lions (10–3) at Ford Field.",
+    "New York Giants: 1st in NFC East. Detroit Lions: 5th in the NFC."
+   ]
   },
   {
    "wk": 17,
@@ -264,11 +263,11 @@
    "col": "Michigan",
    "st": [
     [
-     "1,760",
+     "1,893",
      "Passing yards"
     ],
     [
-     "7",
+     "8",
      "Passing TDs"
     ],
     [
@@ -276,7 +275,7 @@
      "Interceptions"
     ],
     [
-     "157",
+     "149",
      "Rushing yards"
     ]
    ],
@@ -298,19 +297,19 @@
    "col": "Arizona State",
    "st": [
     [
-     "628",
+     "745",
      "Rushing yards"
     ],
     [
-     "4",
+     "5",
      "Rushing TDs"
     ],
     [
-     "19",
+     "20",
      "Receptions"
     ],
     [
-     "151",
+     "156",
      "Receiving yards"
     ]
    ],
@@ -333,11 +332,11 @@
    "col": "Coastal Carolina",
    "st": [
     [
-     "763",
+     "783",
      "Receiving yards"
     ],
     [
-     "71",
+     "73",
      "Receptions"
     ],
     [
@@ -450,15 +449,15 @@
    "col": "LSU",
    "st": [
     [
-     "917",
+     "1,011",
      "Receiving yards"
     ],
     [
-     "78",
+     "84",
      "Receptions"
     ],
     [
-     "3",
+     "4",
      "Receiving TDs"
     ]
    ],
@@ -481,11 +480,11 @@
    "col": "Notre Dame",
    "st": [
     [
-     "539",
+     "544",
      "Receiving yards"
     ],
     [
-     "30",
+     "31",
      "Receptions"
     ],
     [
@@ -519,7 +518,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · knee",
+   "inj": "Out",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -538,7 +537,7 @@
    "col": "Illinois State",
    "st": [
     [
-     "28",
+     "30",
      "Tackles"
     ],
     [
@@ -564,7 +563,7 @@
    "col": "Clemson",
    "st": [
     [
-     "37",
+     "40",
      "Tackles"
     ],
     [
@@ -590,7 +589,7 @@
    "col": "Auburn",
    "st": [
     [
-     "21",
+     "23",
      "Tackles"
     ]
    ],
@@ -612,11 +611,11 @@
    "col": "Oregon",
    "st": [
     [
-     "41",
+     "44",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ]
    ],
@@ -638,7 +637,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "113",
+     "120",
      "Tackles"
     ],
     [
@@ -646,7 +645,7 @@
      "Sacks"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -669,7 +668,7 @@
    "col": "Indiana",
    "st": [
     [
-     "68",
+     "77",
      "Tackles"
     ],
     [
@@ -695,11 +694,11 @@
    "col": "Penn State",
    "st": [
     [
-     "33",
+     "43",
      "Tackles"
     ],
     [
-     "4.0",
+     "5.0",
      "Sacks"
     ]
    ],
@@ -721,7 +720,7 @@
    "col": "Maryland",
    "st": [
     [
-     "44",
+     "45",
      "Tackles"
     ],
     [
@@ -729,7 +728,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Concussion",
    "x": 7,
    "y": 44,
    "bk": "Korie Black"
@@ -748,7 +747,7 @@
    "col": "TCU",
    "st": [
     [
-     "54",
+     "57",
      "Tackles"
     ],
     [
@@ -775,7 +774,7 @@
    "col": "Oregon",
    "st": [
     [
-     "63",
+     "68",
      "Tackles"
     ],
     [
@@ -801,7 +800,7 @@
    "col": "Stanford",
    "st": [
     [
-     "24",
+     "31",
      "Tackles"
     ],
     [
@@ -923,7 +922,7 @@
       "Interceptions"
      ],
      [
-      "73",
+      "75",
       "Rushing yards"
      ]
     ],
@@ -943,23 +942,23 @@
     "col": "Purdue",
     "st": [
      [
-      "60",
+      "112",
       "Rushing yards"
      ],
      [
-      "2",
+      "3",
       "Rushing TDs"
      ],
      [
-      "6",
+      "7",
       "Receptions"
      ],
      [
-      "61",
+      "70",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 60 rush yds"
+    "desc": "RB · 112 rush yds"
    },
    {
     "u": "off",
@@ -1204,7 +1203,7 @@
     "col": "Illinois",
     "st": [
      [
-      "7",
+      "8",
       "Tackles"
      ],
      [
@@ -1212,7 +1211,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 7 tackles"
+    "desc": "OLB · 8 tackles"
    },
    {
     "u": "def",
@@ -1237,15 +1236,15 @@
   "receiving": [
    [
     "Malik Nabers",
-    917
+    1011
    ],
    [
     "Isaiah Likely",
-    763
+    783
    ],
    [
     "Malachi Fields",
-    539
+    544
    ],
    [
     "Darnell Mooney",
@@ -1253,13 +1252,13 @@
    ],
    [
     "Cam Skattebo",
-    151
+    156
    ]
   ],
   "rushing": [
    [
     "Cam Skattebo",
-    628
+    745
    ],
    [
     "Devin Singletary",
@@ -1267,73 +1266,53 @@
    ],
    [
     "J.J. McCarthy",
-    157
-   ],
-   [
-    "Jameis Winston",
-    73
+    149
    ],
    [
     "Tyrone Tracy Jr.",
-    60
+    112
+   ],
+   [
+    "Jameis Winston",
+    75
    ]
   ]
  },
  "kpis": [
   [
-   "340.4",
+   "337.2",
    "passing yards per game"
   ],
   [
-   "106.7",
+   "110.7",
    "rushing yards per game"
   ],
   [
-   "25",
+   "27",
    "sacks by the defense"
   ],
   [
-   "16",
-   "takeaways (11 INT, 5 fumble recoveries)"
+   "19",
+   "takeaways (13 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "22.5",
-   "average points scored per game"
+   "-14",
+   "point differential (314 scored, 328 allowed)"
   ],
   [
-   "24.2",
-   "average points allowed per game"
-  ],
-  [
-   "25",
-   "sacks recorded by the defense"
-  ],
-  [
-   "16",
-   "total takeaways (11 INT, 5 FR)"
-  ],
-  [
-   "75.0%",
-   "field‑goal success rate"
-  ],
-  [
-   "340.4",
-   "passing yards per game"
-  ],
-  [
-   "-22",
-   "point differential (293 scored, 315 allowed)"
-  ],
-  [
-   "4–3",
+   "5–3",
    "at home"
   ],
   [
    "3–2–1",
    "on the road"
+  ],
+  [
+   "72.7%",
+   "field goals made (24 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

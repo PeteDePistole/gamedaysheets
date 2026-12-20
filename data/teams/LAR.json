@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
+  "updated": "2026-12-20T23:57:05+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 7‑6 after loss to 49ers",
@@ -28,7 +28,7 @@
   "opp": "DAL",
   "title": "Dallas Cowboys (5–8)",
   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T21:25Z"
  },
  "games": [
@@ -210,7 +210,7 @@
    "wk": 15,
    "opp": "DAL",
    "id": "401873136",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
    "head": "Rams host Cowboys, fight for NFC West playoff spot",
@@ -689,7 +689,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 80,
    "y": 40,
    "bk": "Wesley Bailey",
@@ -1053,6 +1052,7 @@
     "exp": 1,
     "col": "Oklahoma State",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "WR"
    }
   ],

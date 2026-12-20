@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
+  "updated": "2026-12-20T23:57:05+02:00",
   "status": "Before Week 15",
   "changes": [
    "Raiders fell to 5-8 after a 41-18 loss at home to the Chargers",
@@ -28,7 +28,7 @@
   "opp": "DEN",
   "title": "Denver Broncos (10–3)",
   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T21:25Z"
  },
  "games": [
@@ -209,7 +209,7 @@
    "wk": 15,
    "opp": "DEN",
    "id": "401873137",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
    "head": "Raiders vs. Broncos: AFC West showdown at Allegiant",
@@ -522,7 +522,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 19,
    "y": 54,
    "bk": "Malik Benson",
@@ -769,7 +769,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Back",
    "x": 64,
    "y": 74,
    "bk": "Dalton Johnson"
@@ -1242,6 +1241,7 @@
     "exp": 0,
     "col": "Arizona",
     "st": [],
+    "inj": "Out",
     "desc": "SS"
    }
   ],

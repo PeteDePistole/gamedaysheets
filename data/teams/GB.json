@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Packers fell to 7‑6, now a game behind Seattle for the final playoff spot",
-   "Josh Jacobs listed as Questionable (finger)",
-   "Skyy Moore listed as Questionable (ribs)",
-   "Lukas Van Ness listed as Questionable (toe)",
-   "Tucker Kraft placed on IR (knee‑MCL)",
-   "Warren Brinson placed on IR (groin)"
+   "Week 15: Beat MIA 28–7; now 8–6"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "NFC North",
   "coach": "Matt LaFleur",
   "season": 2026,
-  "record": "7–6",
-  "ppg": "23.8",
-  "papg": "23.6",
+  "record": "8–6",
+  "ppg": "24.1",
+  "papg": "22.4",
   "color": "#204e32",
   "color2": "#ffb612"
  },
  "next": {
-  "week": 15,
-  "opp": "MIA",
-  "title": "Miami Dolphins (1–12)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "CHI",
+  "title": "Chicago Bears (11–3)",
+  "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
+  "short": "FRI 12/25",
+  "kick": "2026-12-25T18:00Z"
  },
  "games": [
   {
@@ -211,15 +206,13 @@
    "wk": 15,
    "opp": "MIA",
    "id": "401873133",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Packers look to bounce back vs. winless Dolphins",
-   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-   "preview": [
-    "Green Bay (7‑6) hosts the Miami Dolphins (1‑12) on Sunday at Lambeau Field. A win would keep the Packers within striking distance of the NFC’s seventh seed, while the Dolphins aim to avoid a winless season.",
-    "Key matchups include Jordan Love versus Miami’s rookie quarterback Kyle McCord and the Packers’ top receiving duo—Christian Watson (1,132 yards) and Matthew Golden (1,122 yards)—against a Dolphins secondary that has allowed 26.4 points per game.",
-    "Injury updates: Skyy Moore (WR) and Josh Jacobs (RB) are listed as Questionable (ribs and finger, respectively). Lukas Van Ness (DE) is Questionable with a toe injury, and Tucker Kraft (TE) remains on IR with a knee‑MCL issue."
+   "pf": 28,
+   "pa": 7,
+   "head": "Jordan Love throws for 215 yards, 2 TDs",
+   "recap": [
+    "The Green Bay Packers beat the Miami Dolphins 28–7 at Lambeau Field.",
+    "Packers: Jordan Love 21/31, 215 yds, 2 TD; Josh Jacobs 22 car, 82 yds, 1 TD; Savion Williams 5 rec, 62 yds.",
+    "Record after the game: 8–6."
    ]
   },
   {
@@ -228,8 +221,13 @@
    "id": "401873141",
    "label": "FRI 12/25",
    "kick": "2026-12-25T18:00Z",
-   "future": true,
-   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix"
+   "upcoming": true,
+   "head": "at Chicago Bears (11–3)",
+   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
+   "preview": [
+    "The Green Bay Packers (8–6) visit the Chicago Bears (11–3) at Soldier Field.",
+    "Green Bay Packers: 8th in the NFC. Chicago Bears: 2nd in the NFC."
+   ]
   },
   {
    "wk": 17,
@@ -264,11 +262,11 @@
    "col": "Utah State",
    "st": [
     [
-     "3,662",
+     "3,877",
      "Passing yards"
     ],
     [
-     "27",
+     "29",
      "Passing TDs"
     ],
     [
@@ -276,7 +274,7 @@
      "Interceptions"
     ],
     [
-     "30",
+     "77",
      "Rushing yards"
     ]
    ],
@@ -299,19 +297,19 @@
    "col": "Alabama",
    "st": [
     [
-     "225",
+     "307",
      "Rushing yards"
     ],
     [
-     "2",
+     "3",
      "Rushing TDs"
     ],
     [
-     "17",
+     "18",
      "Receptions"
     ],
     [
-     "91",
+     "114",
      "Receiving yards"
     ]
    ],
@@ -334,11 +332,11 @@
    "col": "Florida International",
    "st": [
     [
-     "94",
+     "107",
      "Receiving yards"
     ],
     [
-     "6",
+     "8",
      "Receptions"
     ]
    ],
@@ -445,15 +443,15 @@
    "col": "North Dakota State",
    "st": [
     [
-     "1,132",
+     "1,188",
      "Receiving yards"
     ],
     [
-     "66",
+     "72",
      "Receptions"
     ],
     [
-     "10",
+     "11",
      "Receiving TDs"
     ]
    ],
@@ -476,11 +474,11 @@
    "col": "Texas",
    "st": [
     [
-     "1,122",
+     "1,160",
      "Receiving yards"
     ],
     [
-     "69",
+     "73",
      "Receptions"
     ],
     [
@@ -507,11 +505,11 @@
    "col": "TCU",
    "st": [
     [
-     "192",
+     "254",
      "Receiving yards"
     ],
     [
-     "18",
+     "23",
      "Receptions"
     ],
     [
@@ -554,8 +552,12 @@
    "col": "Missouri",
    "st": [
     [
-     "32",
+     "38",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 50,
@@ -576,7 +578,7 @@
    "col": "Georgia",
    "st": [
     [
-     "30",
+     "33",
      "Tackles"
     ],
     [
@@ -602,11 +604,11 @@
    "col": "Iowa",
    "st": [
     [
-     "50",
+     "54",
      "Tackles"
     ],
     [
-     "6.0",
+     "8.0",
      "Sacks"
     ]
    ],
@@ -629,7 +631,7 @@
    "col": "Syracuse",
    "st": [
     [
-     "54",
+     "62",
      "Tackles"
     ]
    ],
@@ -651,11 +653,11 @@
    "col": "Boston College",
    "st": [
     [
-     "76",
+     "81",
      "Tackles"
     ],
     [
-     "1.0",
+     "1.5",
      "Sacks"
     ]
    ],
@@ -699,7 +701,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "76",
+     "79",
      "Tackles"
     ],
     [
@@ -730,7 +732,7 @@
    "col": "Oregon",
    "st": [
     [
-     "109",
+     "111",
      "Tackles"
     ],
     [
@@ -760,7 +762,7 @@
    "col": "Alabama",
    "st": [
     [
-     "62",
+     "63",
      "Tackles"
     ],
     [
@@ -902,7 +904,7 @@
     "col": "Virginia Tech",
     "st": [
      [
-      "3",
+      "14",
       "Passing yards"
      ],
      [
@@ -910,7 +912,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 3 pass yds"
+    "desc": "QB · 14 pass yds"
    },
    {
     "u": "off",
@@ -926,19 +928,19 @@
     "col": "BYU",
     "st": [
      [
-      "91",
+      "116",
       "Rushing yards"
      ],
      [
-      "12",
+      "15",
       "Receptions"
      ],
      [
-      "86",
+      "115",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 91 rush yds"
+    "desc": "RB · 116 rush yds"
    },
    {
     "u": "off",
@@ -1024,11 +1026,11 @@
     "col": "Rutgers",
     "st": [
      [
-      "69",
+      "74",
       "Receiving yards"
      ],
      [
-      "8",
+      "9",
       "Receptions"
      ],
      [
@@ -1036,7 +1038,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 69 rec yds"
+    "desc": "WR · 74 rec yds"
    },
    {
     "u": "off",
@@ -1118,7 +1120,7 @@
     "col": "Miami",
     "st": [
      [
-      "13",
+      "14",
       "Tackles"
      ],
      [
@@ -1126,7 +1128,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 13 tackles"
+    "desc": "DE · 14 tackles"
    },
    {
     "u": "def",
@@ -1142,7 +1144,7 @@
     "col": "Florida",
     "st": [
      [
-      "32",
+      "34",
       "Tackles"
      ],
      [
@@ -1150,7 +1152,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 32 tackles"
+    "desc": "OLB · 34 tackles"
    },
    {
     "u": "def",
@@ -1166,11 +1168,11 @@
     "col": "Iowa",
     "st": [
      [
-      "19",
+      "20",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 19 tackles"
+    "desc": "ILB · 20 tackles"
    },
    {
     "u": "def",
@@ -1186,7 +1188,7 @@
     "col": "Missouri",
     "st": [
      [
-      "54",
+      "57",
       "Tackles"
      ],
      [
@@ -1198,7 +1200,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "ILB · 54 tackles"
+    "desc": "ILB · 57 tackles"
    },
    {
     "u": "def",
@@ -1214,7 +1216,7 @@
     "col": "Texas",
     "st": [
      [
-      "40",
+      "45",
       "Tackles"
      ],
      [
@@ -1222,7 +1224,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 40 tackles"
+    "desc": "OLB · 45 tackles"
    },
    {
     "u": "def",
@@ -1246,11 +1248,11 @@
   "receiving": [
    [
     "Christian Watson",
-    1132
+    1188
    ],
    [
     "Matthew Golden",
-    1122
+    1160
    ],
    [
     "Tucker Kraft",
@@ -1258,47 +1260,47 @@
    ],
    [
     "Savion Williams",
-    192
+    254
    ],
    [
-    "MarShawn Lloyd",
-    111
+    "Chris Brooks",
+    115
    ]
   ],
   "rushing": [
    [
-    "Kaleb Johnson",
-    239
+    "Josh Jacobs",
+    307
    ],
    [
-    "Josh Jacobs",
-    225
+    "Kaleb Johnson",
+    242
    ],
    [
     "MarShawn Lloyd",
     172
    ],
    [
-    "Savion Williams",
-    92
+    "Chris Brooks",
+    116
    ],
    [
-    "Chris Brooks",
-    91
+    "Savion Williams",
+    92
    ]
   ]
  },
  "kpis": [
   [
-   "355.2",
+   "357.6",
    "passing yards per game"
   ],
   [
-   "73.3",
+   "79.7",
    "rushing yards per game"
   ],
   [
-   "34",
+   "38",
    "sacks by the defense"
   ],
   [
@@ -1308,41 +1310,21 @@
  ],
  "trivia": [
   [
-   "7-6",
-   "record after 13 weeks"
+   "+23",
+   "point differential (337 scored, 314 allowed)"
   ],
   [
-   "34",
-   "total sacks recorded by the defense"
-  ],
-  [
-   "26",
-   "total takeaways (17 INT, 9 FR)"
-  ],
-  [
-   "75.9%",
-   "field‑goal conversion rate (22 of 29)"
-  ],
-  [
-   "3-3",
-   "home record"
-  ],
-  [
-   "4-3",
-   "road record"
-  ],
-  [
-   "+2",
-   "point differential (309 scored, 307 allowed)"
-  ],
-  [
-   "3–3",
+   "4–3",
    "at home"
   ],
   [
    "4–3",
    "on the road"
+  ],
+  [
+   "75.9%",
+   "field goals made (22 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

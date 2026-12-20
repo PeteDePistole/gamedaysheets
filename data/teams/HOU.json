@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Record fell to 5‑8 after a second straight loss",
-   "Field‑goal accuracy sits at 90.6% (29 of 32)",
-   "Defense has recorded 38 sacks and 11 takeaways this season",
-   "Houston is 2‑4 at home and 3‑4 on the road",
-   "Two consecutive overtime games (weeks 13 and 14)"
+   "Week 15: Lost to JAX 10–16; now 5–9",
+   "Henry To'oTo'o (MLB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC South",
   "coach": "DeMeco Ryans",
   "season": 2026,
-  "record": "5–8",
-  "ppg": "24.2",
-  "papg": "21.5",
+  "record": "5–9",
+  "ppg": "23.1",
+  "papg": "21.1",
   "color": "#021018",
   "color2": "#eb0028"
  },
  "next": {
-  "week": 15,
-  "opp": "JAX",
-  "title": "Jacksonville Jaguars (9–4)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "PHI",
+  "title": "Philadelphia Eagles (4–10)",
+  "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
+  "short": "THU 12/24",
+  "kick": "2026-12-25T01:15Z"
  },
  "games": [
   {
@@ -212,15 +209,13 @@
    "wk": 15,
    "opp": "JAX",
    "id": "401873132",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Texans look to bounce back against Jaguars in Sunday showdown",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "Houston (5‑8) hosts Jacksonville (9‑4) at Reliant Stadium Sunday. The Jaguars sit third in the AFC and bring a potent offense that averages 27.7 points per game, while the Texans have struggled defensively, allowing 21.5 points per game.",
-    "Key matchups include the Texans’ pass rush led by Will Anderson Jr. (11.5 sacks) versus Jacksonville’s offensive line and the battle in the secondary between Derek Stingley Jr. and Jaguars receiver Parker Washington. Expect the Jaguars to test Houston’s secondary with their aerial attack.",
-    "Injury concerns for Houston: Henry To’oTo’o (LB) is questionable with a hand injury, Christian Barmore (DT) questionable with a knee, Xavier Hutchinson (WR) questionable with a hip, Tank Dell (WR) questionable with a shoulder, and Marlin Klein (TE) questionable with a concussion."
+   "pf": 10,
+   "pa": 16,
+   "head": "C.J. Stroud throws for 235 yards, 1 TD",
+   "recap": [
+    "The Houston Texans fell to the Jacksonville Jaguars 16–10 at Reliant Stadium.",
+    "Texans: C.J. Stroud 27/45, 235 yds, 1 TD, 2 INT; C.J. Stroud 3 car, 15 yds; Tank Dell 5 rec, 68 yds.",
+    "Record after the game: 5–9."
    ]
   },
   {
@@ -229,8 +224,13 @@
    "id": "401873140",
    "label": "THU 12/24",
    "kick": "2026-12-25T01:15Z",
-   "future": true,
-   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video"
+   "upcoming": true,
+   "head": "at Philadelphia Eagles (4–10)",
+   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
+   "preview": [
+    "The Houston Texans (5–9) visit the Philadelphia Eagles (4–10) at Lincoln Financial Field.",
+    "Houston Texans: 10th in the AFC. Philadelphia Eagles: 4th in NFC East."
+   ]
   },
   {
    "wk": 17,
@@ -265,19 +265,19 @@
    "col": "Ohio State",
    "st": [
     [
-     "3,494",
+     "3,729",
      "Passing yards"
     ],
     [
-     "26",
+     "27",
      "Passing TDs"
     ],
     [
-     "6",
+     "8",
      "Interceptions"
     ],
     [
-     "188",
+     "203",
      "Rushing yards"
     ]
    ],
@@ -300,7 +300,7 @@
    "col": "USC",
    "st": [
     [
-     "489",
+     "496",
      "Rushing yards"
     ],
     [
@@ -308,11 +308,11 @@
      "Rushing TDs"
     ],
     [
-     "25",
+     "28",
      "Receptions"
     ],
     [
-     "177",
+     "186",
      "Receiving yards"
     ]
    ],
@@ -334,11 +334,11 @@
    "col": "Stanford",
    "st": [
     [
-     "448",
+     "484",
      "Receiving yards"
     ],
     [
-     "44",
+     "49",
      "Receptions"
     ],
     [
@@ -451,11 +451,11 @@
    "col": "Michigan",
    "st": [
     [
-     "736",
+     "773",
      "Receiving yards"
     ],
     [
-     "56",
+     "61",
      "Receptions"
     ],
     [
@@ -482,11 +482,11 @@
    "col": "Iowa State",
    "st": [
     [
-     "499",
+     "523",
      "Receiving yards"
     ],
     [
-     "41",
+     "45",
      "Receptions"
     ],
     [
@@ -513,15 +513,15 @@
    "col": "Ohio State",
    "st": [
     [
-     "209",
+     "267",
      "Receiving yards"
     ],
     [
-     "19",
+     "23",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -543,7 +543,7 @@
    "col": "Alabama",
    "st": [
     [
-     "49",
+     "51",
      "Tackles"
     ],
     [
@@ -570,7 +570,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "65",
+     "67",
      "Tackles"
     ]
    ],
@@ -609,7 +609,7 @@
    "col": "LSU",
    "st": [
     [
-     "21",
+     "28",
      "Tackles"
     ],
     [
@@ -666,14 +666,15 @@
    "col": "Alabama",
    "st": [
     [
-     "58",
+     "65",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Shoulder",
    "x": 50,
    "y": 58,
    "bk": "Kenneth Murray Jr."
@@ -692,7 +693,7 @@
    "col": "Clemson",
    "st": [
     [
-     "17",
+     "26",
      "Tackles"
     ]
    ],
@@ -714,7 +715,7 @@
    "col": "LSU",
    "st": [
     [
-     "41",
+     "47",
      "Tackles"
     ],
     [
@@ -741,7 +742,7 @@
    "col": "Middle Tennessee",
    "st": [
     [
-     "77",
+     "84",
      "Tackles"
     ],
     [
@@ -767,11 +768,11 @@
    "col": "USC",
    "st": [
     [
-     "59",
+     "67",
      "Tackles"
     ],
     [
-     "2",
+     "3",
      "Interceptions"
     ]
    ],
@@ -793,7 +794,7 @@
    "col": "Georgia",
    "st": [
     [
-     "72",
+     "77",
      "Tackles"
     ],
     [
@@ -924,7 +925,7 @@
     "col": "Louisville",
     "st": [
      [
-      "72",
+      "79",
       "Rushing yards"
      ],
      [
@@ -932,15 +933,15 @@
       "Rushing TDs"
      ],
      [
-      "4",
+      "5",
       "Receptions"
      ],
      [
-      "14",
+      "17",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 72 rush yds"
+    "desc": "RB · 79 rush yds"
    },
    {
     "u": "off",
@@ -1045,11 +1046,11 @@
     "col": "Houston",
     "st": [
      [
-      "315",
+      "383",
       "Receiving yards"
      ],
      [
-      "22",
+      "27",
       "Receptions"
      ],
      [
@@ -1057,7 +1058,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 315 rec yds"
+    "desc": "WR · 383 rec yds"
    }
   ],
   "def": [
@@ -1096,11 +1097,11 @@
     "col": "Ohio State",
     "st": [
      [
-      "20",
+      "27",
       "Tackles"
      ]
     ],
-    "desc": "DT · 20 tackles"
+    "desc": "DT · 27 tackles"
    },
    {
     "u": "def",
@@ -1116,7 +1117,7 @@
     "col": "Louisville",
     "st": [
      [
-      "31",
+      "35",
       "Tackles"
      ],
      [
@@ -1124,7 +1125,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 31 tackles"
+    "desc": "DT · 35 tackles"
    },
    {
     "u": "def",
@@ -1140,7 +1141,7 @@
     "col": "South Carolina",
     "st": [
      [
-      "24",
+      "25",
       "Tackles"
      ],
      [
@@ -1148,7 +1149,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 24 tackles"
+    "desc": "DE · 25 tackles"
    },
    {
     "u": "def",
@@ -1222,29 +1223,29 @@
   "receiving": [
    [
     "Nico Collins",
-    736
+    773
    ],
    [
     "Xavier Hutchinson",
-    499
+    523
    ],
    [
     "Dalton Schultz",
-    448
+    484
+   ],
+   [
+    "Tank Dell",
+    383
    ],
    [
     "Kayshon Boutte",
     359
-   ],
-   [
-    "Jaylin Noel",
-    331
    ]
   ],
   "rushing": [
    [
     "Woody Marks",
-    489
+    496
    ],
    [
     "David Montgomery",
@@ -1252,11 +1253,11 @@
    ],
    [
     "C.J. Stroud",
-    188
+    203
    ],
    [
     "Jawhar Jordan",
-    72
+    79
    ],
    [
     "Emari Demercado",
@@ -1266,59 +1267,43 @@
  },
  "kpis": [
   [
-   "359.7",
+   "352.9",
    "passing yards per game"
   ],
   [
-   "89.6",
+   "85.3",
    "rushing yards per game"
   ],
   [
-   "38",
+   "39",
    "sacks by the defense"
   ],
   [
-   "11",
-   "takeaways (7 INT, 4 fumble recoveries)"
+   "12",
+   "takeaways (8 INT, 4 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "5‑8",
-   "current season record"
+   "+28",
+   "point differential (324 scored, 296 allowed)"
   ],
   [
-   "38",
-   "sacks recorded by the defense"
-  ],
-  [
-   "11",
-   "total takeaways (7 INT, 4 fumble recoveries)"
-  ],
-  [
-   "90.6%",
-   "field‑goal success rate"
-  ],
-  [
-   "+34",
-   "point differential (314 scored, 280 allowed)"
-  ],
-  [
-   "2‑4",
-   "home record"
-  ],
-  [
-   "+34",
-   "point differential (314 scored, 280 allowed)"
-  ],
-  [
-   "2–4",
+   "2–5",
    "at home"
   ],
   [
    "3–4",
    "on the road"
+  ],
+  [
+   "3",
+   "straight losses"
+  ],
+  [
+   "90.9%",
+   "field goals made (30 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

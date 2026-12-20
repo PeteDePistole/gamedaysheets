@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Titans fell to 2‑11, now 1‑5 at home and 1‑6 on the road",
-   "Field goal accuracy slipped to 92.0% (23/25) this season",
-   "Defense recorded 26 sacks and forced 13 takeaways (9 INT, 4 FR)",
-   "Cam Ward remains the passing leader with 2,756 yards and 15 TDs",
-   "Tony Pollard leads the rushing attack with 980 yards and 7 TDs"
+   "Week 15: Beat IND 20–14; now 3–11",
+   "John Franklin-Myers (DT) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC South",
   "coach": "Robert Saleh",
   "season": 2026,
-  "record": "2–11",
+  "record": "3–11",
   "ppg": "20.6",
-  "papg": "29.1",
+  "papg": "28.0",
   "color": "#4495d2",
   "color2": "#001532"
  },
  "next": {
-  "week": 15,
-  "opp": "IND",
-  "title": "Indianapolis Colts (4–9)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "LV",
+  "title": "Las Vegas Raiders (5–8)",
+  "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T21:05Z"
  },
  "games": [
   {
@@ -210,15 +207,13 @@
    "wk": 15,
    "opp": "IND",
    "id": "401873131",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Titans host Colts in final home game of the season",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "The Titans (2‑11) will host the Indianapolis Colts (4‑9) on Sunday at Nissan Stadium. Both teams are fighting for better positioning in the AFC South, with Indianapolis looking to improve on a 20.6‑point offense and a stout 25.5‑point defense.",
-    "Key matchups include Titans quarterback Cam Ward versus Colts quarterback Anthony Richardson Sr., and a battle in the trenches between Titans linemen Dan Moore Jr. (questionable, biceps) and the Colts’ offensive line, while the Colts’ defense will test Tennessee’s run game led by Tony Pollard’s 980 rushing yards.",
-    "Injury updates: Tennessee lists Dan Moore Jr. (OT) and Truman Jones (DE) as questionable, while Indianapolis has several players on IR, including CB Sauce Gardner (neck) and WR Alec Pierce (heel)."
+   "pf": 20,
+   "pa": 14,
+   "head": "Cam Ward throws for 249 yards, 2 TDs",
+   "recap": [
+    "The Tennessee Titans beat the Indianapolis Colts 20–14 at Nissan Stadium.",
+    "Titans: Cam Ward 25/37, 249 yds, 2 TD; Tony Pollard 25 car, 143 yds; Elic Ayomanor 6 rec, 70 yds, 1 TD.",
+    "Record after the game: 3–11."
    ]
   },
   {
@@ -227,8 +222,13 @@
    "id": "401873152",
    "label": "SUN 12/27",
    "kick": "2026-12-27T21:05Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 4:05 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Las Vegas Raiders (5–8)",
+   "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
+   "preview": [
+    "The Tennessee Titans (3–11) visit the Las Vegas Raiders (5–8) at Allegiant Stadium.",
+    "Tennessee Titans: 14th in the AFC. Las Vegas Raiders: 3rd in AFC West."
+   ]
   },
   {
    "wk": 17,
@@ -263,11 +263,11 @@
    "col": "Miami",
    "st": [
     [
-     "2,756",
+     "3,005",
      "Passing yards"
     ],
     [
-     "15",
+     "17",
      "Passing TDs"
     ],
     [
@@ -275,7 +275,7 @@
      "Interceptions"
     ],
     [
-     "237",
+     "245",
      "Rushing yards"
     ]
    ],
@@ -298,7 +298,7 @@
    "col": "Memphis",
    "st": [
     [
-     "980",
+     "1,123",
      "Rushing yards"
     ],
     [
@@ -306,11 +306,11 @@
      "Rushing TDs"
     ],
     [
-     "33",
+     "35",
      "Receptions"
     ],
     [
-     "171",
+     "186",
      "Receiving yards"
     ]
    ],
@@ -333,12 +333,16 @@
    "col": "Texas",
    "st": [
     [
-     "285",
+     "341",
      "Receiving yards"
     ],
     [
-     "34",
+     "38",
      "Receptions"
+    ],
+    [
+     "1",
+     "Receiving TDs"
     ]
    ],
    "x": 80,
@@ -445,11 +449,11 @@
    "col": "Ohio State",
    "st": [
     [
-     "911",
+     "932",
      "Receiving yards"
     ],
     [
-     "56",
+     "59",
      "Receptions"
     ],
     [
@@ -477,15 +481,15 @@
    "col": "Stanford",
    "st": [
     [
-     "407",
+     "477",
      "Receiving yards"
     ],
     [
-     "29",
+     "35",
      "Receptions"
     ],
     [
-     "3",
+     "4",
      "Receiving TDs"
     ]
    ],
@@ -508,11 +512,11 @@
    "col": "Miami",
    "st": [
     [
-     "111",
+     "177",
      "Receiving yards"
     ],
     [
-     "16",
+     "24",
      "Receptions"
     ]
    ],
@@ -534,7 +538,7 @@
    "col": "Temple",
    "st": [
     [
-     "22",
+     "25",
      "Tackles"
     ],
     [
@@ -561,7 +565,7 @@
    "col": "Stephen F. Austin",
    "st": [
     [
-     "21",
+     "22",
      "Tackles"
     ],
     [
@@ -569,6 +573,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Concussion",
    "x": 42,
    "y": 40,
    "bk": "Jackie Marshall"
@@ -587,7 +592,7 @@
    "col": "Stanford",
    "st": [
     [
-     "22",
+     "23",
      "Tackles"
     ]
    ],
@@ -609,11 +614,11 @@
    "col": "Florida State",
    "st": [
     [
-     "34",
+     "40",
      "Tackles"
     ],
     [
-     "4.0",
+     "5.0",
      "Sacks"
     ]
    ],
@@ -636,7 +641,7 @@
    "col": "North Carolina",
    "st": [
     [
-     "81",
+     "88",
      "Tackles"
     ],
     [
@@ -667,7 +672,7 @@
    "col": "Texas",
    "st": [
     [
-     "123",
+     "132",
      "Tackles"
     ],
     [
@@ -715,7 +720,7 @@
    "col": "Fayetteville State",
    "st": [
     [
-     "38",
+     "40",
      "Tackles"
     ]
    ],
@@ -737,7 +742,7 @@
    "col": "Illinois",
    "st": [
     [
-     "50",
+     "53",
      "Tackles"
     ],
     [
@@ -763,7 +768,7 @@
    "col": "Penn State",
    "st": [
     [
-     "76",
+     "80",
      "Tackles"
     ]
    ],
@@ -785,7 +790,7 @@
    "col": "LSU",
    "st": [
     [
-     "39",
+     "40",
      "Tackles"
     ],
     [
@@ -925,11 +930,11 @@
     "col": "San Diego State",
     "st": [
      [
-      "106",
+      "115",
       "Receiving yards"
      ],
      [
-      "17",
+      "18",
       "Receptions"
      ],
      [
@@ -937,7 +942,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 106 rec yds"
+    "desc": "TE · 115 rec yds"
    },
    {
     "u": "off",
@@ -998,11 +1003,11 @@
     "col": "Alabama",
     "st": [
      [
-      "168",
+      "180",
       "Receiving yards"
      ],
      [
-      "12",
+      "13",
       "Receptions"
      ],
      [
@@ -1010,7 +1015,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 168 rec yds"
+    "desc": "WR · 180 rec yds"
    },
    {
     "u": "off",
@@ -1057,15 +1062,15 @@
     "col": "Auburn",
     "st": [
      [
-      "16",
+      "20",
       "Tackles"
      ],
      [
-      "2.0",
+      "3.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 16 tackles"
+    "desc": "DE · 20 tackles"
    },
    {
     "u": "def",
@@ -1096,11 +1101,11 @@
     "col": "Georgia",
     "st": [
      [
-      "15",
+      "17",
       "Tackles"
      ]
     ],
-    "desc": "DT · 15 tackles"
+    "desc": "DT · 17 tackles"
    },
    {
     "u": "def",
@@ -1116,7 +1121,7 @@
     "col": "UCLA",
     "st": [
      [
-      "24",
+      "27",
       "Tackles"
      ],
      [
@@ -1124,7 +1129,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 24 tackles"
+    "desc": "DE · 27 tackles"
    },
    {
     "u": "def",
@@ -1140,11 +1145,11 @@
     "col": "Auburn",
     "st": [
      [
-      "12",
+      "13",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 12 tackles"
+    "desc": "OLB · 13 tackles"
    },
    {
     "u": "def",
@@ -1201,15 +1206,15 @@
   "receiving": [
    [
     "Carnell Tate",
-    911
+    932
    ],
    [
     "Elic Ayomanor",
-    407
+    477
    ],
    [
     "Gunnar Helm",
-    285
+    341
    ],
    [
     "Wan'Dale Robinson",
@@ -1223,11 +1228,11 @@
   "rushing": [
    [
     "Tony Pollard",
-    980
+    1123
    ],
    [
     "Cam Ward",
-    237
+    245
    ],
    [
     "Tyjae Spears",
@@ -1245,59 +1250,39 @@
  },
  "kpis": [
   [
-   "316.8",
+   "322.7",
    "passing yards per game"
   ],
   [
-   "104.8",
+   "108.1",
    "rushing yards per game"
   ],
   [
-   "26",
+   "28",
    "sacks by the defense"
   ],
   [
-   "13",
-   "takeaways (9 INT, 4 fumble recoveries)"
+   "14",
+   "takeaways (9 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "2‑11",
-   "current season record"
+   "-104",
+   "point differential (288 scored, 392 allowed)"
   ],
   [
-   "31‑24",
-   "margin of loss in the most recent game"
-  ],
-  [
-   "71",
-   "consecutive games without back‑to‑back wins, NFL record"
-  ],
-  [
-   "92.0%",
-   "field goal success rate (23 of 25)"
-  ],
-  [
-   "26",
-   "sacks recorded by the defense"
-  ],
-  [
-   "13",
-   "total takeaways (9 interceptions, 4 fumble recoveries)"
-  ],
-  [
-   "-110",
-   "point differential (268 scored, 378 allowed)"
-  ],
-  [
-   "1–5",
+   "2–5",
    "at home"
   ],
   [
    "1–6",
    "on the road"
+  ],
+  [
+   "92.6%",
+   "field goals made (25 of 27)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

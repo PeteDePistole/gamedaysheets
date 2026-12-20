@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Improved to 5‑8 overall, two straight wins after a 33‑32 comeback",
-   "Field goal accuracy now 92.3% (24 of 26) after recent success",
-   "Defense recorded 23 sacks and 27 takeaways (19 INT, 8 FR) this season",
-   "Offense averaging 22.8 points per game, up from previous week",
-   "Bucs now 2‑5 at home and 3‑3 on the road"
+   "Week 15: Lost to NO 20–32; now 5–9"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC South",
   "coach": "Todd Bowles",
   "season": 2026,
-  "record": "5–8",
-  "ppg": "22.8",
-  "papg": "22.4",
+  "record": "5–9",
+  "ppg": "22.6",
+  "papg": "23.1",
   "color": "#bd1c36",
   "color2": "#3e3a35"
  },
  "next": {
-  "week": 15,
-  "opp": "NO",
-  "title": "New Orleans Saints (3–10)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "ATL",
+  "title": "Atlanta Falcons (4–10)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -211,15 +207,13 @@
    "wk": 15,
    "opp": "NO",
    "id": "401873134",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Bucs host Saints in a battle for NFC South positioning",
-   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-   "preview": [
-    "The Buccaneers (5‑8) will try to keep their two‑game winning streak alive when they host the New Orleans Saints (3‑10) on Sunday at Raymond James Stadium. Both teams are fighting for the last spots in the division, and a win could move Tampa Bay into a tie for third place.",
-    "Key matchups include Mayfield versus the Saints' backup quarterback situation and the Bucs' receiving corps led by Emeka Egbuka (466 yards) and Cade Otton (402 yards) against New Orleans' deep threat Chris Olave. The defensive battle will feature Tampa Bay's pass rush with Yaya Diaby (4.5 sacks) and the Saints' secondary, which is dealing with several questionable starters.",
-    "Injury concerns for Tampa Bay remain: Tykee Smith (SS), Bucky Irving (RB), Antoine Winfield Jr. (FS) and Alex Anzalone (ILB) are all listed as questionable with ankle issues, and Justin Skule (OT) is questionable with a calf strain. New Orleans also has several questionables, including WR Juwan Johnson and RB Alvin Kamara."
+   "pf": 20,
+   "pa": 32,
+   "head": "Baker Mayfield throws for 167 yards",
+   "recap": [
+    "The Tampa Bay Buccaneers fell to the New Orleans Saints 32–20 at Raymond James Stadium.",
+    "Buccaneers: Baker Mayfield 17/34, 167 yds, 2 INT; Sean Tucker 21 car, 93 yds, 2 TD; Josh Williams 4 rec, 35 yds.",
+    "Record after the game: 5–9."
    ]
   },
   {
@@ -228,8 +222,13 @@
    "id": "401873146",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "at Atlanta Falcons (4–10)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Tampa Bay Buccaneers (5–9) visit the Atlanta Falcons (4–10) at Mercedes-Benz Stadium.",
+    "Tampa Bay Buccaneers: 12th in the NFC. Atlanta Falcons: 14th in the NFC."
+   ]
   },
   {
    "wk": 17,
@@ -263,7 +262,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "1,972",
+     "2,139",
      "Passing yards"
     ],
     [
@@ -271,11 +270,11 @@
      "Passing TDs"
     ],
     [
-     "7",
+     "9",
      "Interceptions"
     ],
     [
-     "156",
+     "188",
      "Rushing yards"
     ]
    ],
@@ -314,7 +313,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 62,
    "y": 71,
    "bk": "Sean Tucker",
@@ -334,11 +333,11 @@
    "col": "Washington",
    "st": [
     [
-     "402",
+     "434",
      "Receiving yards"
     ],
     [
-     "42",
+     "44",
      "Receptions"
     ],
     [
@@ -450,11 +449,11 @@
    "col": "Ohio State",
    "st": [
     [
-     "466",
+     "487",
      "Receiving yards"
     ],
     [
-     "50",
+     "52",
      "Receptions"
     ],
     [
@@ -507,11 +506,11 @@
    "col": "Georgia State",
    "st": [
     [
-     "382",
+     "411",
      "Receiving yards"
     ],
     [
-     "27",
+     "30",
      "Receptions"
     ],
     [
@@ -537,7 +536,7 @@
    "col": "Pittsburgh",
    "st": [
     [
-     "21",
+     "25",
      "Tackles"
     ],
     [
@@ -563,11 +562,11 @@
    "col": "Washington",
    "st": [
     [
-     "23",
+     "26",
      "Tackles"
     ],
     [
-     "1.5",
+     "2.5",
      "Sacks"
     ]
    ],
@@ -589,7 +588,7 @@
    "col": "Alabama",
    "st": [
     [
-     "29",
+     "30",
      "Tackles"
     ],
     [
@@ -619,7 +618,7 @@
    "col": "Miami",
    "st": [
     [
-     "13",
+     "15",
      "Tackles"
     ],
     [
@@ -645,7 +644,7 @@
    "col": "Florida",
    "st": [
     [
-     "66",
+     "74",
      "Tackles"
     ],
     [
@@ -676,7 +675,7 @@
    "col": "Missouri",
    "st": [
     [
-     "116",
+     "130",
      "Tackles"
     ],
     [
@@ -706,11 +705,11 @@
    "col": "Louisville",
    "st": [
     [
-     "26",
+     "32",
      "Tackles"
     ],
     [
-     "4.5",
+     "6.5",
      "Sacks"
     ],
     [
@@ -737,7 +736,7 @@
    "col": "Sam Houston",
    "st": [
     [
-     "54",
+     "58",
      "Tackles"
     ],
     [
@@ -764,8 +763,12 @@
    "col": "Georgia",
    "st": [
     [
-     "83",
+     "91",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ],
     [
      "3",
@@ -795,7 +798,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out · Ankle",
    "x": 36,
    "y": 80,
    "bk": "Ifeatu Melifonwu",
@@ -815,11 +818,11 @@
    "col": "Kansas State",
    "st": [
     [
-     "55",
+     "57",
      "Tackles"
     ],
     [
-     "2",
+     "3",
      "Interceptions"
     ]
    ],
@@ -893,15 +896,15 @@
    "col": "Oregon",
    "st": [
     [
-     "308",
+     "324",
      "Receiving yards"
     ],
     [
-     "11",
+     "18",
      "Rushing yards"
     ],
     [
-     "16",
+     "18",
      "Receptions"
     ]
    ],
@@ -958,11 +961,11 @@
     "col": "Syracuse",
     "st": [
      [
-      "104",
+      "197",
       "Rushing yards"
      ],
      [
-      "2",
+      "4",
       "Rushing TDs"
      ],
      [
@@ -974,7 +977,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 104 rush yds"
+    "desc": "RB · 197 rush yds"
    },
    {
     "u": "off",
@@ -990,15 +993,15 @@
     "col": "LSU",
     "st": [
      [
-      "100",
+      "104",
       "Receiving yards"
      ],
      [
-      "7",
+      "8",
       "Receptions"
      ]
     ],
-    "desc": "TE · 100 rec yds"
+    "desc": "TE · 104 rec yds"
    },
    {
     "u": "off",
@@ -1059,11 +1062,11 @@
     "col": "Washington",
     "st": [
      [
-      "22",
+      "47",
       "Receiving yards"
      ],
      [
-      "3",
+      "5",
       "Receptions"
      ],
      [
@@ -1071,7 +1074,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 22 rec yds"
+    "desc": "WR · 47 rec yds"
    },
    {
     "u": "off",
@@ -1095,6 +1098,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Questionable · Left Ankle",
     "desc": "WR · 3 rec yds"
    }
   ],
@@ -1169,7 +1173,7 @@
     "col": "Miami",
     "st": [
      [
-      "11",
+      "12",
       "Tackles"
      ],
      [
@@ -1181,7 +1185,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "OLB · 11 tackles"
+    "desc": "OLB · 12 tackles"
    },
    {
     "u": "def",
@@ -1197,11 +1201,11 @@
     "col": "South Dakota State",
     "st": [
      [
-      "20",
+      "21",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 20 tackles"
+    "desc": "ILB · 21 tackles"
    },
    {
     "u": "def",
@@ -1237,7 +1241,7 @@
     "col": "Central Arkansas",
     "st": [
      [
-      "32",
+      "34",
       "Tackles"
      ],
      [
@@ -1245,7 +1249,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 32 tackles"
+    "desc": "OLB · 34 tackles"
    },
    {
     "u": "def",
@@ -1261,11 +1265,11 @@
     "col": "Florida State",
     "st": [
      [
-      "20",
+      "21",
       "Tackles"
      ]
     ],
-    "desc": "CB · 20 tackles"
+    "desc": "CB · 21 tackles"
    }
   ],
   "st": []
@@ -1274,15 +1278,15 @@
   "receiving": [
    [
     "Emeka Egbuka",
-    466
+    487
    ],
    [
     "Cade Otton",
-    402
+    434
    ],
    [
     "Ted Hurst III",
-    382
+    411
    ],
    [
     "Chris Godwin Jr.",
@@ -1290,7 +1294,7 @@
    ],
    [
     "Tez Johnson",
-    308
+    324
    ]
   ],
   "rushing": [
@@ -1303,74 +1307,54 @@
     321
    ],
    [
+    "Sean Tucker",
+    197
+   ],
+   [
     "Baker Mayfield",
-    156
+    188
    ],
    [
     "Jalon Daniels",
     123
-   ],
-   [
-    "Sean Tucker",
-    104
    ]
   ]
  },
  "kpis": [
   [
-   "338.5",
+   "336.1",
    "passing yards per game"
   ],
   [
-   "148.2",
+   "147.6",
    "rushing yards per game"
   ],
   [
-   "23",
+   "27",
    "sacks by the defense"
   ],
   [
-   "27",
-   "takeaways (19 INT, 8 fumble recoveries)"
+   "28",
+   "takeaways (20 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "5‑8",
-   "current season record"
+   "-7",
+   "point differential (316 scored, 323 allowed)"
   ],
   [
-   "22.8",
-   "points per game scored"
-  ],
-  [
-   "22.4",
-   "points per game allowed"
-  ],
-  [
-   "23",
-   "sacks recorded by the defense"
-  ],
-  [
-   "27",
-   "total takeaways (19 INT, 8 fumble recoveries)"
-  ],
-  [
-   "92.3%",
-   "field goal success rate (24/26)"
-  ],
-  [
-   "+5",
-   "point differential (296 scored, 291 allowed)"
-  ],
-  [
-   "2–5",
+   "2–6",
    "at home"
   ],
   [
    "3–3",
    "on the road"
+  ],
+  [
+   "92.9%",
+   "field goals made (26 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

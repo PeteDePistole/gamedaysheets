@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Dolphins fell to 1‑12, extending losing streak to seven games",
-   "Record drops to 0‑6 at home, 1‑6 on the road",
-   "Field‑goal percentage now 78.6% (22 of 28)",
-   "Malik Willis placed on IR with a groin injury",
-   "Ollie Gordon II listed as questionable with an ankle issue"
+   "Week 15: Lost to GB 7–28; now 1–13",
+   "Jonah Savaiinaea (RG) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC East",
   "coach": "Jeff Hafley",
   "season": 2026,
-  "record": "1–12",
-  "ppg": "15.5",
-  "papg": "26.4",
+  "record": "1–13",
+  "ppg": "14.9",
+  "papg": "26.5",
   "color": "#008e97",
   "color2": "#fc4c02"
  },
  "next": {
-  "week": 15,
-  "opp": "GB",
-  "title": "Green Bay Packers (7–6)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "LAC",
+  "title": "Los Angeles Chargers (2–12)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -210,15 +207,13 @@
    "wk": 15,
    "opp": "@GB",
    "id": "401873133",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Dolphins seek first win at Green Bay",
-   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-   "preview": [
-    "Miami (1‑12) travels to Lambeau Field to take on the 7‑6 Packers. Green Bay is fighting for a playoff spot, while the Dolphins are looking for their first victory of the season.",
-    "Key matchups include Kyle McCord versus Jordan Love and the Dolphins' receiving corps led by Caleb Douglas against the Packers' secondary. The battle in the trenches will feature Miami's offensive line—Patrick Paul, Kadyn Proctor, Aaron Brewer, Jonah Savaiinaea, and Austin Jackson—against Green Bay's defensive front.",
-    "Injuries: Miami enters the game without Malik Willis (IR, groin) and with Ollie Gordon II (questionable, ankle) and Greg Dulcich (questionable, ankle) listed as doubtful. Dante Trader Jr. (questionable, groin) also remains a question mark on defense."
+   "pf": 7,
+   "pa": 28,
+   "head": "Malik Willis throws for 110 yards, 1 TD",
+   "recap": [
+    "The Miami Dolphins fell to the Green Bay Packers 28–7 at Lambeau Field.",
+    "Dolphins: Malik Willis 9/15, 110 yds, 1 TD; Malik Willis 5 car, 38 yds; Kevin Coleman Jr. 2 rec, 43 yds, 1 TD.",
+    "Record after the game: 1–13."
    ]
   },
   {
@@ -227,8 +222,13 @@
    "id": "401873150",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. Los Angeles Chargers (2–12)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Miami Dolphins (1–13) host the Los Angeles Chargers (2–12) at Hard Rock Stadium.",
+    "Miami Dolphins: 4th in AFC East. Los Angeles Chargers: 4th in AFC West."
+   ]
   },
   {
    "wk": 17,
@@ -263,11 +263,11 @@
    "col": "Liberty",
    "st": [
     [
-     "1,396",
+     "1,506",
      "Passing yards"
     ],
     [
-     "6",
+     "7",
      "Passing TDs"
     ],
     [
@@ -275,7 +275,7 @@
      "Interceptions"
     ],
     [
-     "232",
+     "270",
      "Rushing yards"
     ]
    ],
@@ -313,7 +313,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 62,
    "y": 71,
    "bk": "Jaylen Wright",
@@ -333,11 +333,11 @@
    "col": "UCLA",
    "st": [
     [
-     "384",
+     "406",
      "Receiving yards"
     ],
     [
-     "39",
+     "42",
      "Receptions"
     ],
     [
@@ -414,6 +414,7 @@
    "exp": 2,
    "col": "Arizona",
    "st": [],
+   "inj": "Questionable · Ankle",
    "x": 60,
    "y": 48,
    "bk": "Jarrett Kingston"
@@ -449,11 +450,11 @@
    "col": "Texas Tech",
    "st": [
     [
-     "550",
+     "576",
      "Receiving yards"
     ],
     [
-     "34",
+     "35",
      "Receptions"
     ],
     [
@@ -480,11 +481,11 @@
    "col": "Louisville",
    "st": [
     [
-     "249",
+     "268",
      "Receiving yards"
     ],
     [
-     "20",
+     "23",
      "Receptions"
     ],
     [
@@ -510,15 +511,15 @@
    "col": "Missouri",
    "st": [
     [
-     "177",
+     "220",
      "Receiving yards"
     ],
     [
-     "15",
+     "17",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -540,7 +541,7 @@
    "col": "Penn State",
    "st": [
     [
-     "36",
+     "41",
      "Tackles"
     ],
     [
@@ -567,7 +568,7 @@
    "col": "Houston",
    "st": [
     [
-     "17",
+     "20",
      "Tackles"
     ],
     [
@@ -593,7 +594,7 @@
    "col": "Michigan",
    "st": [
     [
-     "16",
+     "20",
      "Tackles"
     ]
    ],
@@ -615,11 +616,11 @@
    "col": "Michigan",
    "st": [
     [
-     "54",
+     "58",
      "Tackles"
     ],
     [
-     "4.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -642,7 +643,7 @@
    "col": "Texas Tech",
    "st": [
     [
-     "115",
+     "124",
      "Tackles"
     ],
     [
@@ -669,7 +670,7 @@
    "col": "Texas Tech",
    "st": [
     [
-     "122",
+     "136",
      "Tackles"
     ],
     [
@@ -722,7 +723,7 @@
    "col": "Florida",
    "st": [
     [
-     "42",
+     "48",
      "Tackles"
     ]
    ],
@@ -752,7 +753,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · groin",
+   "inj": "Out · Groin",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson",
@@ -772,7 +773,7 @@
    "col": "Texas",
    "st": [
     [
-     "72",
+     "80",
      "Tackles"
     ],
     [
@@ -798,7 +799,7 @@
    "col": "Kansas State",
    "st": [
     [
-     "40",
+     "43",
      "Tackles"
     ]
    ],
@@ -871,7 +872,7 @@
    "col": "Missouri",
    "st": [
     [
-     "177",
+     "220",
      "Receiving yards"
     ],
     [
@@ -879,7 +880,7 @@
      "Rushing yards"
     ],
     [
-     "15",
+     "17",
      "Receptions"
     ]
    ],
@@ -937,7 +938,7 @@
     "col": "Tennessee",
     "st": [
      [
-      "71",
+      "107",
       "Rushing yards"
      ],
      [
@@ -953,7 +954,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 71 rush yds"
+    "desc": "RB · 107 rush yds"
    },
    {
     "u": "off",
@@ -1074,6 +1075,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Questionable · Groin",
     "desc": "WR · 6 rec yds"
    }
   ],
@@ -1092,7 +1094,7 @@
     "col": "Georgia",
     "st": [
      [
-      "14",
+      "16",
       "Tackles"
      ],
      [
@@ -1100,7 +1102,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 14 tackles"
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1181,11 +1183,11 @@
     "col": "UNLV",
     "st": [
      [
-      "18",
+      "19",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 18 tackles"
+    "desc": "OLB · 19 tackles"
    },
    {
     "u": "def",
@@ -1221,7 +1223,7 @@
     "col": "BYU",
     "st": [
      [
-      "33",
+      "40",
       "Tackles"
      ],
      [
@@ -1233,7 +1235,8 @@
       "Interceptions"
      ]
     ],
-    "desc": "SS · 33 tackles"
+    "inj": "Questionable · Concussion",
+    "desc": "SS · 40 tackles"
    }
   ],
   "st": []
@@ -1242,7 +1245,7 @@
   "receiving": [
    [
     "Caleb Douglas",
-    550
+    576
    ],
    [
     "Malik Washington",
@@ -1250,15 +1253,15 @@
    ],
    [
     "Greg Dulcich",
-    384
+    406
    ],
    [
     "Chris Bell",
-    249
+    268
    ],
    [
     "Kevin Coleman Jr.",
-    177
+    220
    ]
   ],
   "rushing": [
@@ -1268,33 +1271,33 @@
    ],
    [
     "Malik Willis",
-    232
+    270
    ],
    [
     "De'Von Achane",
     127
    ],
    [
-    "Kaytron Allen",
-    74
+    "Jaylen Wright",
+    107
    ],
    [
-    "Jaylen Wright",
-    71
+    "Kaytron Allen",
+    81
    ]
   ]
  },
  "kpis": [
   [
-   "294.2",
+   "286.9",
    "passing yards per game"
   ],
   [
-   "103.3",
+   "101.7",
    "rushing yards per game"
   ],
   [
-   "20",
+   "22",
    "sacks by the defense"
   ],
   [
@@ -1304,41 +1307,25 @@
  ],
  "trivia": [
   [
-   "1‑12",
-   "current season record"
-  ],
-  [
-   "7",
-   "straight losses"
-  ],
-  [
-   "20",
-   "sacks recorded by the defense"
-  ],
-  [
-   "13",
-   "takeaways (10 INT, 3 fumble recoveries)"
-  ],
-  [
-   "15.5",
-   "points per game scored"
-  ],
-  [
-   "26.4",
-   "points per game allowed"
-  ],
-  [
-   "-141",
-   "point differential (202 scored, 343 allowed)"
+   "-162",
+   "point differential (209 scored, 371 allowed)"
   ],
   [
    "0–6",
    "at home"
   ],
   [
-   "1–6",
+   "1–7",
    "on the road"
+  ],
+  [
+   "8",
+   "straight losses"
+  ],
+  [
+   "78.6%",
+   "field goals made (22 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

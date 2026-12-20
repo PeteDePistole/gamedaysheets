@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
+  "updated": "2026-12-20T23:57:05+02:00",
   "status": "Before Week 15",
   "changes": [
    "Extended one‑score win streak to 17 games",
@@ -28,7 +28,7 @@
   "opp": "LV",
   "title": "Las Vegas Raiders (5–8)",
   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T21:25Z"
  },
  "games": [
@@ -210,7 +210,7 @@
    "wk": 15,
    "opp": "@LV",
    "id": "401873137",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T21:25Z",
    "upcoming": true,
    "head": "Broncos aim to stay atop AFC West at Raiders",
@@ -620,7 +620,7 @@
    "inj": "Out · ankle",
    "x": 20,
    "y": 40,
-   "bk": "Dondrea Tillman"
+   "bk": "Que Robinson"
   },
   {
    "u": "def",
@@ -699,7 +699,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Que Robinson",
+   "bk": "Dondrea Tillman",
    "note": "Tied for most sacks on the team with seven."
   },
   {
@@ -1065,6 +1065,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "WR · 23 rec yds"
    }
   ],
@@ -1087,7 +1088,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR) · Hamstring",
+    "inj": "Injured reserve (IR)",
     "desc": "DE · 1.0 sacks"
    },
    {
@@ -1136,23 +1137,27 @@
    },
    {
     "u": "def",
-    "n": 92,
-    "name": "Dondrea Tillman",
-    "short": "Tillman",
+    "n": 51,
+    "name": "Que Robinson",
+    "short": "Robinson",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 28,
+    "age": 25,
     "ht": "6'4",
-    "wt": 247,
-    "exp": 3,
-    "col": "IU Pennsylvania",
+    "wt": 243,
+    "exp": 2,
+    "col": "Alabama",
     "st": [
      [
-      "30",
+      "36",
       "Tackles"
+     ],
+     [
+      "3.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 30 tackles"
+    "desc": "OLB · 36 tackles"
    },
    {
     "u": "def",
@@ -1192,27 +1197,23 @@
    },
    {
     "u": "def",
-    "n": 51,
-    "name": "Que Robinson",
-    "short": "Robinson",
+    "n": 92,
+    "name": "Dondrea Tillman",
+    "short": "Tillman",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 25,
+    "age": 28,
     "ht": "6'4",
-    "wt": 243,
-    "exp": 2,
-    "col": "Alabama",
+    "wt": 247,
+    "exp": 3,
+    "col": "IU Pennsylvania",
     "st": [
      [
-      "36",
+      "30",
       "Tackles"
-     ],
-     [
-      "3.0",
-      "Sacks"
      ]
     ],
-    "desc": "OLB · 36 tackles"
+    "desc": "OLB · 30 tackles"
    },
    {
     "u": "def",

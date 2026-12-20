@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Colts snapped a two‑game losing streak with a 27‑0 win over Philadelphia",
-   "Record improved to 4‑9, still 2‑4 at home and 2‑5 on the road",
-   "Anthony Richardson posted his first three‑TD game as a starter",
-   "Jonathan Taylor reached 1,000 rushing yards for the season",
-   "Defensive takeaways remain at 11 despite the recent shutout"
+   "Week 15: Lost to TEN 14–20; now 4–10",
+   "Grover Stewart (DT) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC South",
   "coach": "Shane Steichen",
   "season": 2026,
-  "record": "4–9",
-  "ppg": "20.6",
-  "papg": "25.5",
+  "record": "4–10",
+  "ppg": "20.1",
+  "papg": "25.1",
   "color": "#003b75",
   "color2": "#ffffff"
  },
  "next": {
-  "week": 15,
-  "opp": "TEN",
-  "title": "Tennessee Titans (2–11)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "CIN",
+  "title": "Cincinnati Bengals (9–5)",
+  "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
+  "short": "SAT 12/26",
+  "kick": "2026-12-26T21:30Z"
  },
  "games": [
   {
@@ -210,15 +207,13 @@
    "wk": 15,
    "opp": "@TEN",
    "id": "401873131",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Colts look to extend winning streak at Titans",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "The 4‑9 Colts travel to Nissan Stadium to face the 2‑11 Titans. Both clubs sit near the bottom of the AFC, so a win could improve Indianapolis' standing in the AFC South and keep the Titans from slipping further.",
-    "Key matchups include Richardson versus Titans' QB Cam Ward and the ground battle between Jonathan Taylor and Tony Pollard. The Colts will also test the Titans' secondary with Tyler Warren and Laquon Treadwell.",
-    "Injury updates: Indianapolis is without CB Sauce Gardner (neck) and has Arden Key (ankle) listed as questionable. Tennessee is missing several starters on the line, including OT Dan Moore Jr. (biceps) and DE Truman Jones (hamstring)."
+   "pf": 14,
+   "pa": 20,
+   "head": "Anthony Richardson Sr. throws for 145 yards",
+   "recap": [
+    "The Indianapolis Colts fell to the Tennessee Titans 20–14 at Nissan Stadium.",
+    "Colts: Anthony Richardson Sr. 18/32, 145 yds; Seth McGowan 4 car, 55 yds, 1 TD; Tyler Warren 8 rec, 65 yds.",
+    "Record after the game: 4–10."
    ]
   },
   {
@@ -227,8 +222,13 @@
    "id": "401873145",
    "label": "SAT 12/26",
    "kick": "2026-12-26T21:30Z",
-   "future": true,
-   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net"
+   "upcoming": true,
+   "head": "vs. Cincinnati Bengals (9–5)",
+   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
+   "preview": [
+    "The Indianapolis Colts (4–10) host the Cincinnati Bengals (9–5) at Lucas Oil Stadium.",
+    "Indianapolis Colts: 13th in the AFC. Cincinnati Bengals: 4th in the AFC."
+   ]
   },
   {
    "wk": 17,
@@ -263,7 +263,7 @@
    "col": "Florida",
    "st": [
     [
-     "416",
+     "561",
      "Passing yards"
     ],
     [
@@ -275,7 +275,7 @@
      "Interceptions"
     ],
     [
-     "120",
+     "166",
      "Rushing yards"
     ]
    ],
@@ -298,7 +298,7 @@
    "col": "Wisconsin",
    "st": [
     [
-     "1,000",
+     "1,016",
      "Rushing yards"
     ],
     [
@@ -306,11 +306,11 @@
      "Rushing TDs"
     ],
     [
-     "39",
+     "44",
      "Receptions"
     ],
     [
-     "320",
+     "350",
      "Receiving yards"
     ]
    ],
@@ -333,11 +333,11 @@
    "col": "Penn State",
    "st": [
     [
-     "395",
+     "460",
      "Receiving yards"
     ],
     [
-     "50",
+     "58",
      "Receptions"
     ],
     [
@@ -449,11 +449,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "307",
+     "319",
      "Receiving yards"
     ],
     [
-     "25",
+     "26",
      "Receptions"
     ],
     [
@@ -480,11 +480,11 @@
    "col": "Oregon State",
    "st": [
     [
-     "177",
+     "203",
      "Receiving yards"
     ],
     [
-     "9",
+     "11",
      "Receptions"
     ],
     [
@@ -510,11 +510,11 @@
    "col": "Oklahoma",
    "st": [
     [
-     "90",
+     "95",
      "Receiving yards"
     ],
     [
-     "8",
+     "9",
      "Receptions"
     ]
    ],
@@ -544,7 +544,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 26,
    "y": 40,
    "bk": "Jaylahn Tuimoloau",
@@ -564,14 +564,15 @@
    "col": "Albany State",
    "st": [
     [
-     "46",
+     "48",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Calf",
    "x": 42,
    "y": 40,
    "bk": "Tim Smith"
@@ -590,7 +591,7 @@
    "col": "Northwestern",
    "st": [
     [
-     "37",
+     "38",
      "Tackles"
     ],
     [
@@ -617,11 +618,11 @@
    "col": "UCLA",
    "st": [
     [
-     "30",
+     "36",
      "Tackles"
     ],
     [
-     "5.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -643,7 +644,7 @@
    "col": "UNLV",
    "st": [
     [
-     "37",
+     "38",
      "Tackles"
     ]
    ],
@@ -665,7 +666,7 @@
    "col": "Georgia",
    "st": [
     [
-     "62",
+     "66",
      "Tackles"
     ],
     [
@@ -673,7 +674,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Right Hamstring",
    "x": 50,
    "y": 58,
    "bk": "Jaylon Carlies"
@@ -692,7 +693,7 @@
    "col": "Oregon",
    "st": [
     [
-     "70",
+     "78",
      "Tackles"
     ]
    ],
@@ -714,11 +715,11 @@
    "col": "Nebraska",
    "st": [
     [
-     "18",
+     "23",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ]
    ],
@@ -740,7 +741,7 @@
    "col": "LSU",
    "st": [
     [
-     "60",
+     "69",
      "Tackles"
     ],
     [
@@ -767,7 +768,7 @@
    "col": "California",
    "st": [
     [
-     "45",
+     "51",
      "Tackles"
     ],
     [
@@ -793,7 +794,7 @@
    "col": "Middle Tennessee",
    "st": [
     [
-     "35",
+     "38",
      "Tackles"
     ]
    ],
@@ -867,11 +868,15 @@
    "col": "Oregon State",
    "st": [
     [
-     "177",
+     "203",
      "Receiving yards"
     ],
     [
-     "9",
+     "4",
+     "Rushing yards"
+    ],
+    [
+     "11",
      "Receptions"
     ]
    ],
@@ -911,11 +916,11 @@
     "col": "Kentucky",
     "st": [
      [
-      "292",
+      "347",
       "Rushing yards"
      ],
      [
-      "2",
+      "3",
       "Rushing TDs"
      ],
      [
@@ -927,7 +932,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 292 rush yds"
+    "desc": "RB · 347 rush yds"
    },
    {
     "u": "off",
@@ -951,7 +956,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Out · Knee",
+    "inj": "Out",
     "desc": "TE · 21 rec yds"
    },
    {
@@ -1013,11 +1018,11 @@
     "col": "Malone",
     "st": [
      [
-      "153",
+      "160",
       "Receiving yards"
      ],
      [
-      "8",
+      "9",
       "Receptions"
      ],
      [
@@ -1025,7 +1030,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 153 rec yds"
+    "desc": "WR · 160 rec yds"
    },
    {
     "u": "off",
@@ -1116,7 +1121,7 @@
     "col": "Notre Dame",
     "st": [
      [
-      "18",
+      "19",
       "Tackles"
      ],
      [
@@ -1124,7 +1129,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 18 tackles"
+    "desc": "DT · 19 tackles"
    },
    {
     "u": "def",
@@ -1138,8 +1143,13 @@
     "wt": 263,
     "exp": 5,
     "col": "Texas A&M",
-    "st": [],
-    "desc": "DE"
+    "st": [
+     [
+      "1.0",
+      "Sacks"
+     ]
+    ],
+    "desc": "DE · 1.0 sacks"
    },
    {
     "u": "def",
@@ -1224,37 +1234,37 @@
   "receiving": [
    [
     "Tyler Warren",
-    395
+    460
    ],
    [
     "Jonathan Taylor",
-    320
+    350
    ],
    [
     "Laquon Treadwell",
-    307
+    319
    ],
    [
     "Anthony Gould",
-    177
+    203
    ],
    [
     "Ashton Dulin",
-    153
+    160
    ]
   ],
   "rushing": [
    [
     "Jonathan Taylor",
-    1000
+    1016
    ],
    [
     "Seth McGowan",
-    292
+    347
    ],
    [
     "Anthony Richardson Sr.",
-    120
+    166
    ],
    [
     "DJ Giddens",
@@ -1268,15 +1278,15 @@
  },
  "kpis": [
   [
-   "308.8",
+   "305.8",
    "passing yards per game"
   ],
   [
-   "125.0",
+   "124.7",
    "rushing yards per game"
   ],
   [
-   "31",
+   "35",
    "sacks by the defense"
   ],
   [
@@ -1286,41 +1296,21 @@
  ],
  "trivia": [
   [
-   "27‑0",
-   "largest margin of victory for the Colts this season"
-  ],
-  [
-   "31",
-   "sacks recorded by the Indianapolis defense"
-  ],
-  [
-   "11",
-   "total takeaways (5 INT, 6 fumble recoveries)"
-  ],
-  [
-   "82.9%",
-   "field goal conversion rate (29 of 35)"
-  ],
-  [
-   "4‑9",
-   "current record after week 14"
-  ],
-  [
-   "308.8",
-   "average passing yards per game"
-  ],
-  [
-   "-63",
-   "point differential (268 scored, 331 allowed)"
+   "-69",
+   "point differential (282 scored, 351 allowed)"
   ],
   [
    "2–4",
    "at home"
   ],
   [
-   "2–5",
+   "2–6",
    "on the road"
+  ],
+  [
+   "82.9%",
+   "field goals made (29 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

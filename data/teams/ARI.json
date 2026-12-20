@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
+  "updated": "2026-12-20T23:57:05+02:00",
   "status": "Before Week 15",
   "changes": [
    "Ended a 12‑game home losing streak with the win over Philadelphia",
@@ -28,7 +28,7 @@
   "opp": "NYJ",
   "title": "New York Jets (4–9)",
   "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-20T21:05Z"
  },
  "games": [
@@ -210,7 +210,7 @@
    "wk": 15,
    "opp": "NYJ",
    "id": "401873135",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-20T21:05Z",
    "upcoming": true,
    "head": "Cardinals host Jets in a battle for playoff hopes",
@@ -397,6 +397,7 @@
    "exp": 8,
    "col": "Arkansas",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 48,
    "bk": "Jon Gaines II"
@@ -778,10 +779,10 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · knee",
+   "inj": "Out · knee",
    "x": 36,
    "y": 80,
-   "bk": "Kitan Crawford"
+   "bk": "Garrett Williams"
   },
   {
    "u": "def",
@@ -906,7 +907,6 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Questionable · back",
     "desc": "QB · 108 pass yds"
    },
    {
@@ -978,6 +978,7 @@
     "exp": 2,
     "col": "Texas",
     "st": [],
+    "inj": "Out",
     "desc": "LG"
    },
    {
@@ -1084,6 +1085,7 @@
     "exp": 2,
     "col": "SMU",
     "st": [],
+    "inj": "Out",
     "desc": "DT"
    },
    {

@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Eight straight losses after week 14 defeat",
-   "Record falls to 4‑9, 1‑5 at home",
-   "Jacoby Brissett threw for 306 yards in week 14",
-   "Nnamdi Madubuike listed as questionable with hamstring",
-   "Mike Green listed as questionable with foot injury",
-   "Zay Flowers listed as questionable with foot injury"
+   "Week 15: Tied PIT 13–13 in overtime; now 4–9–1"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "AFC North",
   "coach": "Jesse Minter",
   "season": 2026,
-  "record": "4–9",
-  "ppg": "22.8",
-  "papg": "27.2",
+  "record": "4–9–1",
+  "ppg": "22.1",
+  "papg": "26.1",
   "color": "#29126f",
   "color2": "#000000"
  },
  "next": {
-  "week": 15,
-  "opp": "PIT",
-  "title": "Pittsburgh Steelers (8–5)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "CLE",
+  "title": "Cleveland Browns (8–6)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -214,16 +209,14 @@
    "wk": 15,
    "opp": "@PIT",
    "id": "401873128",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Ravens aim to snap skid at Steelers",
-   "when": "Sun, Dec 20 · 1:00 PM ET · CBS",
-   "preview": [
-    "Baltimore (4‑9) travels to Acrisure Stadium to face the 8‑5 Steelers, a game that could determine the final AFC North standings.",
-    "Key matchups include the Ravens' run game led by Derrick Henry (902 rushing yards, 12 TDs) against Pittsburgh's defense that has allowed just 18.7 points per game.",
-    "Watch the battle between the Ravens' pass rush—anchored by Roquan Smith and Travis Jones—and the Steelers' offensive line protecting Mason Rudolph.",
-    "Injury concerns: Baltimore lists Nnamdi Madubuike (DT), Mike Green (LB), Zay Flowers (WR) and Nate Wiggins (CB) as questionable, while Pittsburgh has Chris Boswell (K) and Zach Frazier (C) on the questionable list."
+   "pf": 13,
+   "pa": 13,
+   "ot": true,
+   "head": "Jacoby Brissett throws for 181 yards",
+   "recap": [
+    "The Baltimore Ravens tied the Pittsburgh Steelers 13–13 in overtime at Acrisure Stadium.",
+    "Ravens: Jacoby Brissett 23/37, 181 yds, 1 INT; Derrick Henry 10 car, 40 yds, 1 TD; Ja'Kobi Lane 4 rec, 63 yds.",
+    "Record after the game: 4–9–1."
    ]
   },
   {
@@ -232,8 +225,13 @@
    "id": "401873149",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "vs. Cleveland Browns (8–6)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Baltimore Ravens (4–9–1) host the Cleveland Browns (8–6) at M&T Bank Stadium.",
+    "Baltimore Ravens: 11th in the AFC. Cleveland Browns: 7th in the AFC."
+   ]
   },
   {
    "wk": 17,
@@ -268,7 +266,7 @@
    "col": "NC State",
    "st": [
     [
-     "1,170",
+     "1,351",
      "Passing yards"
     ],
     [
@@ -276,11 +274,11 @@
      "Passing TDs"
     ],
     [
-     "3",
+     "4",
      "Interceptions"
     ],
     [
-     "7",
+     "8",
      "Rushing yards"
     ]
    ],
@@ -303,19 +301,19 @@
    "col": "Alabama",
    "st": [
     [
-     "902",
+     "942",
      "Rushing yards"
     ],
     [
-     "12",
+     "13",
      "Rushing TDs"
     ],
     [
-     "22",
+     "25",
      "Receptions"
     ],
     [
-     "105",
+     "109",
      "Receiving yards"
     ]
    ],
@@ -338,11 +336,11 @@
    "col": "Oklahoma",
    "st": [
     [
-     "372",
+     "395",
      "Receiving yards"
     ],
     [
-     "45",
+     "48",
      "Receptions"
     ],
     [
@@ -454,11 +452,11 @@
    "col": "Boston College",
    "st": [
     [
-     "999",
+     "1,043",
      "Receiving yards"
     ],
     [
-     "66",
+     "72",
      "Receptions"
     ],
     [
@@ -473,11 +471,37 @@
   },
   {
    "u": "off",
+   "n": 6,
+   "name": "Ja'Kobi Lane",
+   "short": "Lane",
+   "pos": "WR",
+   "role": "Wide receiver (Z)",
+   "age": 22,
+   "ht": "6'4",
+   "wt": 200,
+   "exp": 0,
+   "col": "USC",
+   "st": [
+    [
+     "293",
+     "Receiving yards"
+    ],
+    [
+     "19",
+     "Receptions"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Devin Duvernay"
+  },
+  {
+   "u": "off",
    "n": 7,
    "name": "Rashod Bateman",
    "short": "Bateman",
    "pos": "WR",
-   "role": "Wide receiver (Z)",
+   "role": "Wide receiver (slot)",
    "age": 27,
    "ht": "6'1",
    "wt": 193,
@@ -495,32 +519,6 @@
     [
      "2",
      "Receiving TDs"
-    ]
-   ],
-   "x": 93,
-   "y": 46,
-   "bk": "Devin Duvernay"
-  },
-  {
-   "u": "off",
-   "n": 6,
-   "name": "Ja'Kobi Lane",
-   "short": "Lane",
-   "pos": "WR",
-   "role": "Wide receiver (slot)",
-   "age": 22,
-   "ht": "6'4",
-   "wt": 200,
-   "exp": 0,
-   "col": "USC",
-   "st": [
-    [
-     "230",
-     "Receiving yards"
-    ],
-    [
-     "15",
-     "Receptions"
     ]
    ],
    "x": 19,
@@ -541,7 +539,7 @@
    "col": "Texas A&M",
    "st": [
     [
-     "26",
+     "31",
      "Tackles"
     ],
     [
@@ -568,7 +566,7 @@
    "col": "UConn",
    "st": [
     [
-     "42",
+     "45",
      "Tackles"
     ],
     [
@@ -595,7 +593,7 @@
    "col": "Miami",
    "st": [
     [
-     "19",
+     "22",
      "Tackles"
     ],
     [
@@ -621,7 +619,7 @@
    "col": "Marshall",
    "st": [
     [
-     "46",
+     "47",
      "Tackles"
     ],
     [
@@ -648,7 +646,7 @@
    "col": "Georgia",
    "st": [
     [
-     "104",
+     "113",
      "Tackles"
     ],
     [
@@ -679,7 +677,7 @@
    "col": "Clemson",
    "st": [
     [
-     "89",
+     "96",
      "Tackles"
     ],
     [
@@ -709,11 +707,11 @@
    "col": "Missouri",
    "st": [
     [
-     "26",
+     "30",
      "Tackles"
     ],
     [
-     "1.5",
+     "2.0",
      "Sacks"
     ]
    ],
@@ -739,7 +737,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · – concussion",
+   "inj": "Out · Concussion",
    "x": 7,
    "y": 44,
    "bk": "Chidobe Awuzie",
@@ -759,7 +757,7 @@
    "col": "California",
    "st": [
     [
-     "37",
+     "43",
      "Tackles"
     ]
    ],
@@ -781,7 +779,7 @@
    "col": "Georgia",
    "st": [
     [
-     "81",
+     "88",
      "Tackles"
     ],
     [
@@ -807,7 +805,7 @@
    "col": "Alabama",
    "st": [
     [
-     "46",
+     "55",
      "Tackles"
     ]
    ],
@@ -928,7 +926,7 @@
     "col": "Oklahoma State",
     "st": [
      [
-      "438",
+      "469",
       "Rushing yards"
      ],
      [
@@ -936,15 +934,15 @@
       "Rushing TDs"
      ],
      [
-      "34",
+      "40",
       "Receptions"
      ],
      [
-      "211",
+      "250",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 438 rush yds"
+    "desc": "RB · 469 rush yds"
    },
    {
     "u": "off",
@@ -960,11 +958,11 @@
     "col": "SMU",
     "st": [
      [
-      "171",
+      "179",
       "Receiving yards"
      ],
      [
-      "12",
+      "13",
       "Receptions"
      ],
      [
@@ -972,7 +970,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 171 rec yds"
+    "desc": "TE · 179 rec yds"
    },
    {
     "u": "off",
@@ -1075,7 +1073,7 @@
     "col": "Texas Tech",
     "st": [
      [
-      "19",
+      "22",
       "Tackles"
      ],
      [
@@ -1083,7 +1081,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "DE · 19 tackles"
+    "desc": "DE · 22 tackles"
    },
    {
     "u": "def",
@@ -1150,11 +1148,11 @@
     "col": "Iowa",
     "st": [
      [
-      "10",
+      "13",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 10 tackles"
+    "desc": "ILB · 13 tackles"
    },
    {
     "u": "def",
@@ -1170,11 +1168,11 @@
     "col": "California",
     "st": [
      [
-      "21",
+      "23",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 21 tackles"
+    "desc": "ILB · 23 tackles"
    },
    {
     "u": "def",
@@ -1190,15 +1188,15 @@
     "col": "Texas",
     "st": [
      [
-      "23",
+      "30",
       "Tackles"
      ],
      [
-      "3.5",
+      "4.0",
       "Sacks"
      ]
     ],
-    "desc": "OLB · 23 tackles"
+    "desc": "OLB · 30 tackles"
    },
    {
     "u": "def",
@@ -1214,11 +1212,11 @@
     "col": "Colorado",
     "st": [
      [
-      "15",
+      "17",
       "Tackles"
      ]
     ],
-    "desc": "CB · 15 tackles"
+    "desc": "CB · 17 tackles"
    }
   ],
   "st": []
@@ -1227,7 +1225,7 @@
   "receiving": [
    [
     "Zay Flowers",
-    999
+    1043
    ],
    [
     "Rashod Bateman",
@@ -1235,25 +1233,25 @@
    ],
    [
     "Mark Andrews",
-    372
+    395
    ],
    [
     "Ja'Kobi Lane",
-    230
+    293
    ],
    [
     "Justice Hill",
-    211
+    250
    ]
   ],
   "rushing": [
    [
     "Derrick Henry",
-    902
+    942
    ],
    [
     "Justice Hill",
-    438
+    469
    ],
    [
     "Lamar Jackson",
@@ -1271,59 +1269,39 @@
  },
  "kpis": [
   [
-   "358.6",
+   "351.1",
    "passing yards per game"
   ],
   [
-   "126.9",
+   "123.0",
    "rushing yards per game"
   ],
   [
-   "36",
+   "37",
    "sacks by the defense"
   ],
   [
-   "11",
-   "takeaways (5 INT, 6 fumble recoveries)"
+   "13",
+   "takeaways (5 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "8",
-   "consecutive losses, longest streak of the season"
-  ],
-  [
-   "21",
-   "field goals made out of 26 attempts (80.8%)"
-  ],
-  [
-   "36",
-   "sacks recorded by the defense so far"
-  ],
-  [
-   "5",
-   "interceptions forced this season"
-  ],
-  [
-   "6",
-   "fumble recoveries this season"
-  ],
-  [
    "-56",
-   "point differential (297 scored, 353 allowed)"
-  ],
-  [
-   "-56",
-   "point differential (297 scored, 353 allowed)"
+   "point differential (310 scored, 366 allowed)"
   ],
   [
    "1–5",
    "at home"
   ],
   [
-   "3–4",
+   "3–4–1",
    "on the road"
+  ],
+  [
+   "82.1%",
+   "field goals made (23 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

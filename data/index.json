@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:59:10+02:00",
+ "updated": "2026-12-20T23:57:05+02:00",
  "season": 2026,
  "teams": [
   {
@@ -19,8 +19,8 @@
    "short": "Falcons",
    "location": "Atlanta",
    "division": "NFC South",
-   "record": "3–10",
-   "standing": "15th in National Football Conference",
+   "record": "4–10",
+   "standing": "14th in National Football Conference",
    "color": "#a71930",
    "color2": "#000000"
   },
@@ -30,7 +30,7 @@
    "short": "Ravens",
    "location": "Baltimore",
    "division": "AFC North",
-   "record": "4–9",
+   "record": "4–9–1",
    "standing": "11th in American Football Conference",
    "color": "#29126f",
    "color2": "#000000"
@@ -53,7 +53,7 @@
    "short": "Panthers",
    "location": "Carolina",
    "division": "NFC South",
-   "record": "7–6",
+   "record": "8–6",
    "standing": "4th in National Football Conference",
    "color": "#0085ca",
    "color2": "#000000"
@@ -75,8 +75,8 @@
    "short": "Bengals",
    "location": "Cincinnati",
    "division": "AFC North",
-   "record": "9–4",
-   "standing": "3rd in American Football Conference",
+   "record": "9–5",
+   "standing": "4th in American Football Conference",
    "color": "#fb4f14",
    "color2": "#000000"
   },
@@ -86,8 +86,8 @@
    "short": "Browns",
    "location": "Cleveland",
    "division": "AFC North",
-   "record": "8–5",
-   "standing": "6th in American Football Conference",
+   "record": "8–6",
+   "standing": "7th in American Football Conference",
    "color": "#472a08",
    "color2": "#ff3c00"
   },
@@ -130,7 +130,7 @@
    "short": "Packers",
    "location": "Green Bay",
    "division": "NFC North",
-   "record": "7–6",
+   "record": "8–6",
    "standing": "8th in National Football Conference",
    "color": "#204e32",
    "color2": "#ffb612"
@@ -141,8 +141,8 @@
    "short": "Texans",
    "location": "Houston",
    "division": "AFC South",
-   "record": "5–8",
-   "standing": "9th in American Football Conference",
+   "record": "5–9",
+   "standing": "10th in American Football Conference",
    "color": "#021018",
    "color2": "#eb0028"
   },
@@ -152,8 +152,8 @@
    "short": "Colts",
    "location": "Indianapolis",
    "division": "AFC South",
-   "record": "4–9",
-   "standing": "11th in American Football Conference",
+   "record": "4–10",
+   "standing": "13th in American Football Conference",
    "color": "#003b75",
    "color2": "#ffffff"
   },
@@ -163,7 +163,7 @@
    "short": "Jaguars",
    "location": "Jacksonville",
    "division": "AFC South",
-   "record": "9–4",
+   "record": "10–4",
    "standing": "3rd in American Football Conference",
    "color": "#007487",
    "color2": "#d7a22a"
@@ -218,7 +218,7 @@
    "short": "Dolphins",
    "location": "Miami",
    "division": "AFC East",
-   "record": "1–12",
+   "record": "1–13",
    "standing": "4th in AFC East",
    "color": "#008e97",
    "color2": "#fc4c02"
@@ -251,8 +251,8 @@
    "short": "Saints",
    "location": "New Orleans",
    "division": "NFC South",
-   "record": "3–10",
-   "standing": "15th in National Football Conference",
+   "record": "4–10",
+   "standing": "14th in National Football Conference",
    "color": "#d3bc8d",
    "color2": "#000000"
   },
@@ -262,7 +262,7 @@
    "short": "Giants",
    "location": "New York",
    "division": "NFC East",
-   "record": "7–5–1",
+   "record": "8–5–1",
    "standing": "1st in NFC East",
    "color": "#003c7f",
    "color2": "#c9243f"
@@ -295,7 +295,7 @@
    "short": "Steelers",
    "location": "Pittsburgh",
    "division": "AFC North",
-   "record": "8–5",
+   "record": "8–5–1",
    "standing": "6th in American Football Conference",
    "color": "#000000",
    "color2": "#ffb612"
@@ -328,8 +328,8 @@
    "short": "Buccaneers",
    "location": "Tampa Bay",
    "division": "NFC South",
-   "record": "5–8",
-   "standing": "11th in National Football Conference",
+   "record": "5–9",
+   "standing": "12th in National Football Conference",
    "color": "#bd1c36",
    "color2": "#3e3a35"
   },
@@ -339,7 +339,7 @@
    "short": "Titans",
    "location": "Tennessee",
    "division": "AFC South",
-   "record": "2–11",
+   "record": "3–11",
    "standing": "14th in American Football Conference",
    "color": "#4495d2",
    "color2": "#001532"
@@ -350,7 +350,7 @@
    "short": "Commanders",
    "location": "Washington",
    "division": "NFC East",
-   "record": "6–6–1",
+   "record": "6–7–1",
    "standing": "2nd in NFC East",
    "color": "#5a1414",
    "color2": "#ffb612"
@@ -396,101 +396,110 @@
     "home": "GB",
     "away": "MIA",
     "tv": "Fox",
-    "state": "in",
-    "hs": 7,
+    "state": "post",
+    "hs": 28,
     "as": 7,
-    "detail": "9:18 - 2nd"
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T18:00Z",
     "home": "TEN",
     "away": "IND",
     "tv": "CBS",
-    "state": "in",
-    "hs": 17,
-    "as": 0,
-    "detail": "14:27 - 2nd"
+    "state": "post",
+    "hs": 20,
+    "as": 14,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T18:00Z",
     "home": "NYG",
     "away": "CLE",
     "tv": "CBS",
-    "state": "in",
-    "hs": 0,
-    "as": 10,
-    "detail": "8:27 - 2nd"
+    "state": "post",
+    "hs": 21,
+    "as": 13,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T18:00Z",
     "home": "PIT",
     "away": "BAL",
     "tv": "CBS",
-    "state": "in",
-    "hs": 0,
-    "as": 0,
-    "detail": "11:09 - 2nd"
+    "state": "post",
+    "hs": 13,
+    "as": 13,
+    "detail": "Final/OT"
    },
    {
     "date": "2026-12-20T18:00Z",
     "home": "TB",
     "away": "NO",
     "tv": "Fox",
-    "state": "in",
-    "hs": 7,
-    "as": 3,
-    "detail": "7:12 - 2nd"
+    "state": "post",
+    "hs": 20,
+    "as": 32,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T18:00Z",
     "home": "WAS",
     "away": "ATL",
     "tv": "Fox",
-    "state": "in",
-    "hs": 7,
-    "as": 0,
-    "detail": "4:40 - 2nd"
+    "state": "post",
+    "hs": 21,
+    "as": 22,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T18:00Z",
     "home": "CAR",
     "away": "CIN",
     "tv": "Fox",
-    "state": "in",
-    "hs": 17,
-    "as": 10,
-    "detail": "11:03 - 2nd"
+    "state": "post",
+    "hs": 45,
+    "as": 20,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T18:00Z",
     "home": "HOU",
     "away": "JAX",
     "tv": "CBS",
-    "state": "in",
-    "hs": 0,
-    "as": 3,
-    "detail": "11:59 - 2nd"
+    "state": "post",
+    "hs": 10,
+    "as": 16,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T21:05Z",
     "home": "ARI",
     "away": "NYJ",
     "tv": "Fox",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 10,
+    "detail": "11:23 - 2nd"
    },
    {
     "date": "2026-12-20T21:25Z",
     "home": "LV",
     "away": "DEN",
     "tv": "CBS",
-    "state": "pre"
+    "state": "in",
+    "hs": 3,
+    "as": 3,
+    "detail": "15:00 - 2nd"
    },
    {
     "date": "2026-12-20T21:25Z",
     "home": "LAR",
     "away": "DAL",
     "tv": "CBS",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 0,
+    "detail": "15:00 - 2nd"
    },
    {
     "date": "2026-12-21T01:20Z",

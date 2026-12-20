@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T20:59:10+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T23:57:05+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Record improved to 6‑6‑1 after OT win over Houston",
-   "Moved into second place in the NFC East",
-   "Defense recorded 24 sacks on the season",
-   "Field‑goal percentage rose to 87.9% (29 of 33)",
-   "Offensive line dealt multiple questionable injuries (Patrick, Cosmi)",
-   "Sonny Styles' first career interception returned for a score"
+   "Week 15: Lost to ATL 21–22; now 6–7–1"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "NFC East",
   "coach": "Dan Quinn",
   "season": 2026,
-  "record": "6–6–1",
-  "ppg": "22.1",
-  "papg": "23.5",
+  "record": "6–7–1",
+  "ppg": "22.0",
+  "papg": "23.4",
   "color": "#5a1414",
   "color2": "#ffb612"
  },
  "next": {
-  "week": 15,
-  "opp": "ATL",
-  "title": "Atlanta Falcons (3–10)",
-  "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-20T18:00Z"
+  "week": 16,
+  "opp": "MIN",
+  "title": "Minnesota Vikings (10–3)",
+  "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
+  "short": "SAT 12/26",
+  "kick": "2026-12-27T01:00Z"
  },
  "games": [
   {
@@ -212,15 +207,13 @@
    "wk": 15,
    "opp": "ATL",
    "id": "401873127",
-   "label": "LIVE",
-   "kick": "2026-12-20T18:00Z",
-   "upcoming": true,
-   "head": "Commanders host Falcons, eye NFC East spot",
-   "when": "Sun, Dec 20 · 1:00 PM ET · Fox",
-   "preview": [
-    "Washington (6‑6‑1) stays in second place in the NFC East as it welcomes the Atlanta Falcons (3‑10) to Northwest Stadium. A win would keep the Commanders in the hunt for a wild‑card berth, while a loss could drop them out of the playoff picture.",
-    "Key matchups include the Commanders’ ground game versus Atlanta’s run‑heavy attack led by Bijan Robinson. Jayden Daniels will look to balance his passing with more rushing, and Jacory Croskey‑Merritt will aim to repeat his 130‑yard performance from week 14.",
-    "Injury concerns for Washington: CB Amik Robertson (ankle), WR Antonio Williams (right‑knee meniscus), TE Colson Yankoff (neck), G Lucas Patrick (knee) and LB Jordan Magee (ankle) are all listed as questionable. Atlanta also deals with several questionables, including CB C.J. Henderson and TE Kyle Pitts Sr."
+   "pf": 21,
+   "pa": 22,
+   "head": "Jayden Daniels throws for 192 yards, 2 TDs",
+   "recap": [
+    "The Washington Commanders fell to the Atlanta Falcons 22–21 at Northwest Stadium.",
+    "Commanders: Jayden Daniels 15/22, 192 yds, 2 TD, 2 INT; Jacory Croskey-Merritt 12 car, 34 yds; Stefon Diggs 5 rec, 74 yds.",
+    "Record after the game: 6–7–1."
    ]
   },
   {
@@ -229,8 +222,13 @@
    "id": "401873147",
    "label": "SAT 12/26",
    "kick": "2026-12-27T01:00Z",
-   "future": true,
-   "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net"
+   "upcoming": true,
+   "head": "at Minnesota Vikings (10–3)",
+   "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
+   "preview": [
+    "The Washington Commanders (6–7–1) visit the Minnesota Vikings (10–3) at U.S. Bank Stadium.",
+    "Washington Commanders: 2nd in NFC East. Minnesota Vikings: 5th in the NFC."
+   ]
   },
   {
    "wk": 17,
@@ -264,19 +262,19 @@
    "col": "LSU",
    "st": [
     [
-     "2,027",
+     "2,219",
      "Passing yards"
     ],
     [
-     "11",
+     "13",
      "Passing TDs"
     ],
     [
-     "3",
+     "5",
      "Interceptions"
     ],
     [
-     "441",
+     "462",
      "Rushing yards"
     ]
    ],
@@ -299,7 +297,7 @@
    "col": "Arizona",
    "st": [
     [
-     "482",
+     "516",
      "Rushing yards"
     ],
     [
@@ -333,11 +331,11 @@
    "col": "Maryland",
    "st": [
     [
-     "381",
+     "390",
      "Receiving yards"
     ],
     [
-     "40",
+     "41",
      "Receptions"
     ]
    ],
@@ -445,11 +443,11 @@
    "col": "Maryland",
    "st": [
     [
-     "575",
+     "649",
      "Receiving yards"
     ],
     [
-     "54",
+     "59",
      "Receptions"
     ],
     [
@@ -476,15 +474,15 @@
    "col": "Clemson",
    "st": [
     [
-     "480",
+     "526",
      "Receiving yards"
     ],
     [
-     "41",
+     "45",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -507,15 +505,15 @@
    "col": "Arkansas",
    "st": [
     [
-     "384",
+     "428",
      "Receiving yards"
     ],
     [
-     "19",
+     "22",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -565,11 +563,11 @@
    "col": "Virginia Tech",
    "st": [
     [
-     "25",
+     "26",
      "Tackles"
     ],
     [
-     "2.0",
+     "3.0",
      "Sacks"
     ]
    ],
@@ -591,7 +589,7 @@
    "col": "Tennessee",
    "st": [
     [
-     "38",
+     "39",
      "Tackles"
     ],
     [
@@ -617,7 +615,7 @@
    "col": "Penn State",
    "st": [
     [
-     "33",
+     "34",
      "Tackles"
     ],
     [
@@ -644,7 +642,7 @@
    "col": "Washington State",
    "st": [
     [
-     "84",
+     "96",
      "Tackles"
     ],
     [
@@ -671,7 +669,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "110",
+     "130",
      "Tackles"
     ],
     [
@@ -702,11 +700,11 @@
    "col": "Kansas",
    "st": [
     [
-     "24",
+     "25",
      "Tackles"
     ],
     [
-     "1.5",
+     "2.5",
      "Sacks"
     ]
    ],
@@ -728,7 +726,7 @@
    "col": "West Virginia",
    "st": [
     [
-     "43",
+     "44",
      "Tackles"
     ],
     [
@@ -755,7 +753,7 @@
    "col": "Maryland",
    "st": [
     [
-     "57",
+     "63",
      "Tackles"
     ],
     [
@@ -786,7 +784,7 @@
    "col": "South Alabama",
    "st": [
     [
-     "100",
+     "108",
      "Tackles"
     ],
     [
@@ -812,7 +810,7 @@
    "col": "Ole Miss",
    "st": [
     [
-     "36",
+     "43",
      "Tackles"
     ]
    ],
@@ -886,11 +884,11 @@
    "col": "Clemson",
    "st": [
     [
-     "480",
+     "526",
      "Receiving yards"
     ],
     [
-     "41",
+     "45",
      "Receptions"
     ]
    ],
@@ -916,7 +914,7 @@
     "col": "Oregon",
     "st": [
      [
-      "580",
+      "603",
       "Passing yards"
      ],
      [
@@ -928,7 +926,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 580 pass yds"
+    "desc": "QB · 603 pass yds"
    },
    {
     "u": "off",
@@ -944,7 +942,7 @@
     "col": "Western Colorado",
     "st": [
      [
-      "211",
+      "236",
       "Rushing yards"
      ],
      [
@@ -960,7 +958,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 211 rush yds"
+    "desc": "RB · 236 rush yds"
    },
    {
     "u": "off",
@@ -1062,15 +1060,15 @@
     "col": "UNLV",
     "st": [
      [
-      "12",
+      "20",
       "Receiving yards"
      ],
      [
-      "1",
+      "2",
       "Receptions"
      ]
     ],
-    "desc": "WR · 12 rec yds"
+    "desc": "WR · 20 rec yds"
    },
    {
     "u": "off",
@@ -1113,7 +1111,7 @@
     "col": "Illinois",
     "st": [
      [
-      "13",
+      "15",
       "Tackles"
      ],
      [
@@ -1121,7 +1119,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 13 tackles"
+    "desc": "DE · 15 tackles"
    },
    {
     "u": "def",
@@ -1177,11 +1175,11 @@
     "col": "Tennessee",
     "st": [
      [
-      "15",
+      "16",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 15 tackles"
+    "desc": "OLB · 16 tackles"
    },
    {
     "u": "def",
@@ -1212,7 +1210,7 @@
     "col": "UCLA",
     "st": [
      [
-      "17",
+      "18",
       "Tackles"
      ],
      [
@@ -1224,7 +1222,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "ILB · 17 tackles"
+    "desc": "ILB · 18 tackles"
    },
    {
     "u": "def",
@@ -1240,7 +1238,7 @@
     "col": "LSU",
     "st": [
      [
-      "32",
+      "34",
       "Tackles"
      ],
      [
@@ -1248,7 +1246,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 32 tackles"
+    "desc": "OLB · 34 tackles"
    },
    {
     "u": "def",
@@ -1277,19 +1275,19 @@
   "receiving": [
    [
     "Stefon Diggs",
-    575
+    649
    ],
    [
     "Antonio Williams",
-    480
+    526
    ],
    [
     "Treylon Burks",
-    384
+    428
    ],
    [
     "Chig Okonkwo",
-    381
+    390
    ],
    [
     "Terry McLaurin",
@@ -1299,11 +1297,11 @@
   "rushing": [
    [
     "Jacory Croskey-Merritt",
-    482
+    516
    ],
    [
     "Jayden Daniels",
-    441
+    462
    ],
    [
     "Rachaad White",
@@ -1311,7 +1309,7 @@
    ],
    [
     "Austin Ekeler",
-    211
+    236
    ],
    [
     "Marcus Mariota",
@@ -1321,59 +1319,39 @@
  },
  "kpis": [
   [
-   "341.5",
+   "338.1",
    "passing yards per game"
   ],
   [
-   "126.6",
+   "123.3",
    "rushing yards per game"
   ],
   [
-   "24",
+   "26",
    "sacks by the defense"
   ],
   [
-   "21",
-   "takeaways (11 INT, 10 fumble recoveries)"
+   "23",
+   "takeaways (12 INT, 11 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "6‑6‑1",
-   "current record after week 14"
+   "-20",
+   "point differential (308 scored, 328 allowed)"
   ],
   [
-   "22.1",
-   "average points scored per game"
-  ],
-  [
-   "24",
-   "sacks recorded by the defense"
-  ],
-  [
-   "21",
-   "total takeaways (11 INT, 10 fumble recoveries)"
-  ],
-  [
-   "87.9%",
-   "field‑goal success rate"
-  ],
-  [
-   "4‑2‑1",
-   "home record"
-  ],
-  [
-   "-19",
-   "point differential (287 scored, 306 allowed)"
-  ],
-  [
-   "4–2–1",
+   "4–3–1",
    "at home"
   ],
   [
    "2–4",
    "on the road"
+  ],
+  [
+   "85.3%",
+   "field goals made (29 of 34)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

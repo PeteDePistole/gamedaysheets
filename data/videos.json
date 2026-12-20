@@ -139,7 +139,9 @@
     "highlights": "KFD5SqnV2Aw"
    },
    "15": {
-    "preview": "vo9CM05vZBY"
+    "preview": "vo9CM05vZBY",
+    "hlRank": 3,
+    "highlights": "qI6R5ZwvhF0"
    }
   },
   "ARI": {
@@ -350,7 +352,9 @@
     "highlights": "VXcRodg7YOE"
    },
    "15": {
-    "preview": "n2HN9toSQ5k"
+    "preview": "n2HN9toSQ5k",
+    "hlRank": 3,
+    "highlights": "c3ZTkL1XTfw"
    }
   },
   "PHI": {
@@ -767,7 +771,9 @@
     "highlights": "AMUhLubvI1o"
    },
    "15": {
-    "preview": "G4BwXyRB55Q"
+    "preview": "G4BwXyRB55Q",
+    "hlRank": 3,
+    "highlights": "J7BMtjDnn74"
    }
   },
   "CIN": {
@@ -837,7 +843,9 @@
     "highlights": "iV5xpvlL5TA"
    },
    "15": {
-    "preview": "1-XZS3m4_IQ"
+    "preview": "1-XZS3m4_IQ",
+    "hlRank": 3,
+    "highlights": "dypMzlJo25k"
    }
   },
   "NYJ": {
@@ -976,7 +984,9 @@
     "highlights": "RgB7X4e9k64"
    },
    "15": {
-    "preview": "sXPXvGBeSMo"
+    "preview": "sXPXvGBeSMo",
+    "hlRank": 3,
+    "highlights": "NC6fuHhQTbs"
    }
   },
   "NO": {
@@ -1043,7 +1053,9 @@
     "highlights": "VaFE-c6bhEA"
    },
    "15": {
-    "preview": "G4BwXyRB55Q"
+    "preview": "G4BwXyRB55Q",
+    "hlRank": 3,
+    "highlights": "J7BMtjDnn74"
    }
   },
   "DET": {
@@ -1181,7 +1193,9 @@
     "highlights": "cQYWD4QweFY"
    },
    "15": {
-    "preview": "vo9CM05vZBY"
+    "preview": "vo9CM05vZBY",
+    "hlRank": 3,
+    "highlights": "qI6R5ZwvhF0"
    }
   },
   "JAX": {
@@ -1251,7 +1265,9 @@
     "highlights": "6G8pZ_RmFJI"
    },
    "15": {
-    "preview": "pgdiqo39-IU"
+    "preview": "pgdiqo39-IU",
+    "hlRank": 3,
+    "highlights": "7sLxoapGr04"
    }
   },
   "CHI": {
@@ -1393,7 +1409,9 @@
     "highlights": "VaFE-c6bhEA"
    },
    "15": {
-    "preview": "1-XZS3m4_IQ"
+    "preview": "1-XZS3m4_IQ",
+    "hlRank": 3,
+    "highlights": "dypMzlJo25k"
    }
   },
   "BUF": {
@@ -1535,7 +1553,9 @@
     "highlights": "VXcRodg7YOE"
    },
    "15": {
-    "preview": "pgdiqo39-IU"
+    "preview": "pgdiqo39-IU",
+    "hlRank": 3,
+    "highlights": "7sLxoapGr04"
    }
   },
   "SF": {
@@ -1747,7 +1767,9 @@
     "highlights": "cQYWD4QweFY"
    },
    "15": {
-    "preview": "n2HN9toSQ5k"
+    "preview": "n2HN9toSQ5k",
+    "hlRank": 3,
+    "highlights": "c3ZTkL1XTfw"
    }
   },
   "PIT": {
@@ -1817,7 +1839,9 @@
     "highlights": "6G8pZ_RmFJI"
    },
    "15": {
-    "preview": "DbUCb6MMoXo"
+    "preview": "DbUCb6MMoXo",
+    "hlRank": 3,
+    "highlights": "HAmST8frwbQ"
    }
   },
   "MIA": {
@@ -1887,7 +1911,9 @@
     "highlights": "zYtbvkhUhps"
    },
    "15": {
-    "preview": "hdIqDKYuQGU"
+    "preview": "hdIqDKYuQGU",
+    "hlRank": 3,
+    "highlights": "Oy1MzTjWU7M"
    }
   },
   "LV": {
@@ -2025,7 +2051,9 @@
     "highlights": "AMUhLubvI1o"
    },
    "15": {
-    "preview": "DbUCb6MMoXo"
+    "preview": "DbUCb6MMoXo",
+    "hlRank": 3,
+    "highlights": "HAmST8frwbQ"
    }
   },
   "IND": {
@@ -2093,7 +2121,9 @@
     "preview": "y3GStpeJeY8"
    },
    "15": {
-    "preview": "sXPXvGBeSMo"
+    "preview": "sXPXvGBeSMo",
+    "hlRank": 3,
+    "highlights": "NC6fuHhQTbs"
    }
   },
   "GB": {
@@ -2163,7 +2193,9 @@
     "highlights": "sQO1lJJYIYc"
    },
    "15": {
-    "preview": "hdIqDKYuQGU"
+    "preview": "hdIqDKYuQGU",
+    "hlRank": 3,
+    "highlights": "Oy1MzTjWU7M"
    }
   },
   "MIN": {
@@ -2235,6 +2267,6 @@
    }
   }
  },
- "scanned": "2026-12-20T18:57:59Z",
+ "scanned": "2026-12-20T21:54:30Z",
  "full": true
 }
