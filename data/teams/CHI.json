@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T15:02:09+02:00",
+  "updated": "2026-12-20T17:49:35+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to BUF 28–34; now 11–3",
@@ -360,7 +360,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Ozzy Trapilo"
+   "bk": "Braxton Jones"
   },
   {
    "u": "off",
@@ -997,18 +997,18 @@
    },
    {
     "u": "off",
-    "n": 75,
-    "name": "Ozzy Trapilo",
-    "short": "Trapilo",
+    "n": 70,
+    "name": "Braxton Jones",
+    "short": "Jones",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 25,
-    "ht": "6'8",
-    "wt": 312,
-    "exp": 2,
-    "col": "Boston College",
+    "age": 27,
+    "ht": "6'5",
+    "wt": 303,
+    "exp": 5,
+    "col": "Southern Utah",
     "st": [],
-    "inj": "Injured reserve (IR) · Foot",
+    "inj": "Injured reserve (IR)",
     "desc": "LT"
    },
    {

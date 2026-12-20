@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T15:02:09+02:00",
+  "updated": "2026-12-20T17:49:35+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to SEA 17–25; now 4–10",
@@ -351,7 +351,7 @@
    "inj": "Out",
    "x": 80,
    "y": 48,
-   "bk": "Zach Ertz",
+   "bk": "Eli Stowers",
    "note": "355 receiving yards, 33 receptions"
   },
   {
@@ -966,19 +966,19 @@
    },
    {
     "u": "off",
-    "n": 86,
-    "name": "Zach Ertz",
-    "short": "Ertz",
+    "n": 87,
+    "name": "Eli Stowers",
+    "short": "Stowers",
     "pos": "TE",
     "role": "Tight end",
-    "age": 36,
-    "ht": "6'5",
-    "wt": 250,
-    "exp": 14,
-    "col": "Stanford",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 239,
+    "exp": 0,
+    "col": "Vanderbilt",
     "st": [
      [
-      "64",
+      "108",
       "Receiving yards"
      ],
      [
@@ -986,7 +986,7 @@
       "Receptions"
      ]
     ],
-    "desc": "TE · 64 rec yds"
+    "desc": "TE · 108 rec yds"
    },
    {
     "u": "off",
