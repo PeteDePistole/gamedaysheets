@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T03:12:20+02:00",
+  "updated": "2026-12-20T05:53:50+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat PHI 25–17; now 9–5",
@@ -833,7 +833,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · Knee - MCL",
    "x": 93,
    "y": 44,
    "bk": "Trevon Diggs"
@@ -1320,20 +1320,20 @@
  },
  "kpis": [
   [
-   "347.2",
+   "347.3",
    "passing yards per game"
   ],
   [
-   "123.2",
+   "123.6",
    "rushing yards per game"
   ],
   [
-   "36",
+   "40",
    "sacks by the defense"
   ],
   [
-   "19",
-   "takeaways (13 INT, 6 fumble recoveries)"
+   "20",
+   "takeaways (14 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
@@ -1354,8 +1354,8 @@
    "straight wins"
   ],
   [
-   "87.5%",
-   "field goals made (21 of 24)"
+   "89.3%",
+   "field goals made (25 of 28)"
   ]
  ],
  "sources": "ESPN public API (updated automatically)."

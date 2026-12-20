@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T03:12:20+02:00",
+  "updated": "2026-12-20T05:53:50+02:00",
   "status": "Before Week 15",
   "changes": [
    "Extended winning streak to eight games after beating Miami",
@@ -28,7 +28,7 @@
   "opp": "BUF",
   "title": "Buffalo Bills (11–2)",
   "when": "Sat, Dec 19 · 8:20 PM ET · CBS",
-  "short": "SAT 12/19",
+  "short": "LIVE",
   "kick": "2026-12-20T01:20Z"
  },
  "games": [
@@ -205,7 +205,7 @@
    "wk": 15,
    "opp": "@BUF",
    "id": "401873126",
-   "label": "SAT 12/19",
+   "label": "LIVE",
    "kick": "2026-12-20T01:20Z",
    "upcoming": true,
    "head": "Bears aim to clinch NFC North at Buffalo",
@@ -428,7 +428,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Ozzy Trapilo"
+   "bk": "–"
   },
   {
    "u": "off",
@@ -761,6 +761,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Out · Concussion",
    "x": 64,
    "y": 76,
    "bk": "Skyler Thomas"

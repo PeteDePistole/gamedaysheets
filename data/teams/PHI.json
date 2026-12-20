@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T03:12:20+02:00",
+  "updated": "2026-12-20T05:53:50+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to SEA 17–25; now 4–10",
@@ -1280,15 +1280,15 @@
  },
  "kpis": [
   [
-   "280.2",
+   "287.7",
    "passing yards per game"
   ],
   [
-   "89.2",
+   "92.2",
    "rushing yards per game"
   ],
   [
-   "30",
+   "32",
    "sacks by the defense"
   ],
   [
@@ -1314,8 +1314,8 @@
    "straight losses"
   ],
   [
-   "93.3%",
-   "field goals made (14 of 15)"
+   "93.8%",
+   "field goals made (15 of 16)"
   ]
  ],
  "sources": "ESPN public API (updated automatically)."

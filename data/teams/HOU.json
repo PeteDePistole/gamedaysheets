@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T03:12:20+02:00",
+  "updated": "2026-12-20T05:53:50+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 5‑8 after a second straight loss",
@@ -318,7 +318,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Emari Demercado"
+   "bk": "Jawhar Jordan"
   },
   {
    "u": "off",
@@ -916,31 +916,35 @@
    },
    {
     "u": "off",
-    "n": 21,
-    "name": "Emari Demercado",
-    "short": "Demercado",
+    "n": 25,
+    "name": "Jawhar Jordan",
+    "short": "Jordan",
     "pos": "RB",
     "role": "Running back",
     "age": 27,
-    "ht": "5'9",
-    "wt": 215,
-    "exp": 4,
-    "col": "TCU",
+    "ht": "5'10",
+    "wt": 185,
+    "exp": 1,
+    "col": "Louisville",
     "st": [
      [
-      "65",
+      "72",
       "Rushing yards"
+     ],
+     [
+      "1",
+      "Rushing TDs"
      ],
      [
       "4",
       "Receptions"
      ],
      [
-      "3",
+      "14",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 65 rush yds"
+    "desc": "RB · 72 rush yds"
    },
    {
     "u": "off",

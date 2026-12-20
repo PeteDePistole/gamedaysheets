@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T03:12:20+02:00",
+  "updated": "2026-12-20T05:53:50+02:00",
   "status": "Before Week 15",
   "changes": [
    "Eight straight losses after week 14 defeat",
@@ -720,7 +720,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Adisa Isaac"
+   "bk": "Trey Hendrickson"
   },
   {
    "u": "def",
@@ -870,29 +870,20 @@
   },
   {
    "u": "st",
-   "n": 13,
-   "name": "Elijah Sarratt",
-   "short": "Sarratt",
+   "n": 0,
+   "name": "Devin Duvernay",
+   "short": "Duvernay",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 23,
-   "ht": "6'2",
-   "wt": 210,
-   "exp": 0,
-   "col": "Indiana",
-   "st": [
-    [
-     "13",
-     "Receiving yards"
-    ],
-    [
-     "1",
-     "Receptions"
-    ]
-   ],
+   "age": 29,
+   "ht": "5'11",
+   "wt": 202,
+   "exp": 6,
+   "col": "Texas",
+   "st": [],
    "x": 50,
    "y": 14,
-   "bk": "Devin Duvernay"
+   "bk": "Elijah Sarratt"
   }
  ],
  "bench": {
@@ -1047,18 +1038,27 @@
    },
    {
     "u": "off",
-    "n": 0,
-    "name": "Devin Duvernay",
-    "short": "Duvernay",
+    "n": 13,
+    "name": "Elijah Sarratt",
+    "short": "Sarratt",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 29,
-    "ht": "5'11",
-    "wt": 202,
-    "exp": 6,
-    "col": "Texas",
-    "st": [],
-    "desc": "WR"
+    "age": 23,
+    "ht": "6'2",
+    "wt": 210,
+    "exp": 0,
+    "col": "Indiana",
+    "st": [
+     [
+      "13",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 13 rec yds"
    }
   ],
   "def": [
@@ -1187,18 +1187,28 @@
    },
    {
     "u": "def",
-    "n": 50,
-    "name": "Adisa Isaac",
-    "short": "Isaac",
+    "n": 91,
+    "name": "Trey Hendrickson",
+    "short": "Hendrickson",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 25,
+    "age": 32,
     "ht": "6'4",
-    "wt": 253,
-    "exp": 3,
-    "col": "Penn State",
-    "st": [],
-    "desc": "OLB"
+    "wt": 270,
+    "exp": 10,
+    "col": "Florida Atlantic",
+    "st": [
+     [
+      "14",
+      "Tackles"
+     ],
+     [
+      "3.0",
+      "Sacks"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T03:12:20+02:00",
+  "updated": "2026-12-20T05:53:50+02:00",
   "status": "Before Week 15",
   "changes": [
    "Titans fell to 2‑11, now 1‑5 at home and 1‑6 on the road",
@@ -851,29 +851,20 @@
   },
   {
    "u": "st",
-   "n": 87,
-   "name": "Xavier Restrepo",
-   "short": "Restrepo",
+   "n": 85,
+   "name": "K.J. Osborn",
+   "short": "Osborn",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 24,
-   "ht": "5'10",
-   "wt": 202,
-   "exp": 1,
+   "age": 29,
+   "ht": "5'11",
+   "wt": 203,
+   "exp": 6,
    "col": "Miami",
-   "st": [
-    [
-     "111",
-     "Receiving yards"
-    ],
-    [
-     "16",
-     "Receptions"
-    ]
-   ],
+   "st": [],
    "x": 50,
    "y": 14,
-   "bk": "Micah Robinson"
+   "bk": "Xavier Restrepo"
   }
  ],
  "bench": {
