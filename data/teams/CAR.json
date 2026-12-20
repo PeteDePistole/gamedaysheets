@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:44:46+02:00",
+  "updated": "2026-12-20T03:12:20+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record improved to 7‑6 after beating the Saints",
@@ -495,7 +495,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Xavier Legette",
+   "bk": "David Moore",
    "note": "added 702 receiving yards, 50 catches on the season"
   },
   {
@@ -522,7 +522,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Chris Brazzell II"
+   "bk": "Xavier Legette"
   },
   {
    "u": "def",
@@ -899,7 +899,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Jalen Coker"
+   "bk": "David Moore"
   }
  ],
  "bench": {
@@ -1060,28 +1060,27 @@
    },
    {
     "u": "off",
-    "n": 17,
-    "name": "Xavier Legette",
-    "short": "Legette",
+    "n": 83,
+    "name": "David Moore",
+    "short": "Moore",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 25,
-    "ht": "6'3",
-    "wt": 227,
-    "exp": 3,
-    "col": "South Carolina",
+    "age": 31,
+    "ht": "6'0",
+    "wt": 220,
+    "exp": 8,
+    "col": "East Central",
     "st": [
      [
-      "64",
+      "27",
       "Receiving yards"
      ],
      [
-      "2",
+      "1",
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 64 rec yds"
+    "desc": "WR · 27 rec yds"
    }
   ],
   "def": [

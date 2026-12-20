@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:44:46+02:00",
+ "updated": "2026-12-20T03:12:20+02:00",
  "season": 2026,
  "teams": [
   {
@@ -284,7 +284,7 @@
    "short": "Eagles",
    "location": "Philadelphia",
    "division": "NFC East",
-   "record": "4–9",
+   "record": "4–10",
    "standing": "4th in NFC East",
    "color": "#06424d",
    "color2": "#000000"
@@ -317,7 +317,7 @@
    "short": "Seahawks",
    "location": "Seattle",
    "division": "NFC West",
-   "record": "8–5",
+   "record": "9–5",
    "standing": "2nd in NFC West",
    "color": "#002a5c",
    "color2": "#69be28"
@@ -376,7 +376,10 @@
     "home": "PHI",
     "away": "SEA",
     "tv": "Fox",
-    "state": "pre"
+    "state": "post",
+    "hs": 17,
+    "as": 25,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T01:20Z",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:44:46+02:00",
+  "updated": "2026-12-20T03:12:20+02:00",
   "status": "Before Week 15",
   "changes": [
    "Ended a 12‑game home losing streak with the win over Philadelphia",
@@ -459,7 +459,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Ke'Shawn Williams"
+   "bk": "Phillip Dorsett II"
   },
   {
    "u": "off",
@@ -489,7 +489,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Michael Wilson",
+   "bk": "Ke'Shawn Williams",
    "note": "had 114 receiving yards and two TD catches, including a 91‑yard score"
   },
   {
@@ -520,7 +520,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Kendrick Bourne"
+   "bk": "Michael Wilson"
   },
   {
    "u": "def",
@@ -1012,6 +1012,21 @@
    },
    {
     "u": "off",
+    "n": 23,
+    "name": "Phillip Dorsett II",
+    "short": "Dorsett II",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 33,
+    "ht": "5'10",
+    "wt": 185,
+    "exp": 9,
+    "col": "Miami",
+    "st": [],
+    "desc": "WR"
+   },
+   {
+    "u": "off",
     "n": 14,
     "name": "Michael Wilson",
     "short": "Wilson",
@@ -1038,31 +1053,6 @@
     ],
     "inj": "Injured reserve (IR)",
     "desc": "WR · 546 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 17,
-    "name": "Kendrick Bourne",
-    "short": "Bourne",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 31,
-    "ht": "6'1",
-    "wt": 205,
-    "exp": 10,
-    "col": "Eastern Washington",
-    "st": [
-     [
-      "263",
-      "Receiving yards"
-     ],
-     [
-      "26",
-      "Receptions"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 263 rec yds"
    }
   ],
   "def": [

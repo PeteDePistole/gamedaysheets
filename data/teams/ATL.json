@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:44:46+02:00",
+  "updated": "2026-12-20T03:12:20+02:00",
   "status": "Before Week 15",
   "changes": [
    "Record fell to 3-10 after loss at Cleveland",
@@ -278,7 +278,7 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Jack Strand",
+   "bk": "Daniel Jones",
    "note": "has thrown for 503 yards and 3 passing touchdowns this season"
   },
   {
@@ -882,31 +882,18 @@
   "off": [
    {
     "u": "off",
-    "n": 18,
-    "name": "Jack Strand",
-    "short": "Strand",
+    "n": 6,
+    "name": "Daniel Jones",
+    "short": "Jones",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 22,
+    "age": 29,
     "ht": "6'5",
-    "wt": 240,
-    "exp": 0,
-    "col": "Minnesota St Moorhead",
-    "st": [
-     [
-      "59",
-      "Passing yards"
-     ],
-     [
-      "1",
-      "Interceptions"
-     ],
-     [
-      "16",
-      "Rushing yards"
-     ]
-    ],
-    "desc": "QB · 59 pass yds"
+    "wt": 230,
+    "exp": 8,
+    "col": "Duke",
+    "st": [],
+    "desc": "QB"
    },
    {
     "u": "off",

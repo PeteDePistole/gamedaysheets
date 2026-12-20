@@ -1,13 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:44:46+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T03:12:20+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Eagles fell to 4‑9, first losing season under Sirianni",
-   "Joe Milton threw three TDs in Thanksgiving win, then was intercepted and fumbled vs. Colts",
-   "Dallas Goedert listed as out with right shoulder injury",
-   "Darius Cooper out with knee injury after Week 13",
-   "Jalen Carter posted 8 sacks, tying for team lead"
+   "Week 15: Lost to SEA 17–25; now 4–10",
+   "Joe Milton III (QB) now listed Questionable",
+   "Saquon Barkley (RB) now listed Questionable",
+   "Nolan Smith Jr. (OLB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +16,19 @@
   "division": "NFC East",
   "coach": "Nick Sirianni",
   "season": 2026,
-  "record": "4–9",
-  "ppg": "18.8",
-  "papg": "26.2",
+  "record": "4–10",
+  "ppg": "18.6",
+  "papg": "26.1",
   "color": "#06424d",
   "color2": "#000000"
  },
  "next": {
-  "week": 15,
-  "opp": "SEA",
-  "title": "Seattle Seahawks (8–5)",
-  "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
-  "short": "SAT 12/19",
-  "kick": "2026-12-19T22:00Z"
+  "week": 16,
+  "opp": "HOU",
+  "title": "Houston Texans (5–8)",
+  "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
+  "short": "THU 12/24",
+  "kick": "2026-12-25T01:15Z"
  },
  "games": [
   {
@@ -209,15 +208,13 @@
    "wk": 15,
    "opp": "SEA",
    "id": "401873125",
-   "label": "SAT 12/19",
-   "kick": "2026-12-19T22:00Z",
-   "upcoming": true,
-   "head": "Eagles aim to rebound vs. Seahawks in Seattle showdown",
-   "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
-   "preview": [
-    "Philadelphia (4‑9) hosts Seattle (8‑5) on Saturday night. The Seahawks come in hot after three straight wins, while the Eagles look to avoid a third straight loss and keep any playoff hopes alive.",
-    "Key matchups: Eagles’ pass rush, led by Jalen Carter (8 sacks) and Nolan Smith Jr. (8 sacks), will test Seattle’s offensive line and Sam Darnold’s protection. On the other side, DeVonta Smith (611 receiving yards) and Makai Lemon (434 yards) will look to exploit a Seahawks secondary that has lost CBs Kelee Ringo and Riq Woolen.",
-    "Injury updates: Philadelphia lists CB Jonathan Jones as questionable, TE Dallas Goedert out with a shoulder issue, and WR Darius Cooper out with a knee injury. Seattle’s CB Nehemiah Pritchett is out, and DE Jarran Reed is questionable with a toe injury."
+   "pf": 17,
+   "pa": 25,
+   "head": "Joe Milton III throws for 235 yards, 1 TD",
+   "recap": [
+    "The Philadelphia Eagles fell to the Seattle Seahawks 25–17 at Lincoln Financial Field.",
+    "Eagles: Joe Milton III 16/24, 235 yds, 1 TD; Saquon Barkley 11 car, 37 yds; DeVonta Smith 4 rec, 99 yds, 1 TD.",
+    "Record after the game: 4–10."
    ]
   },
   {
@@ -226,8 +223,13 @@
    "id": "401873140",
    "label": "THU 12/24",
    "kick": "2026-12-25T01:15Z",
-   "future": true,
-   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video"
+   "upcoming": true,
+   "head": "vs. Houston Texans (5–8)",
+   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
+   "preview": [
+    "The Philadelphia Eagles (4–10) host the Houston Texans (5–8) at Lincoln Financial Field.",
+    "Philadelphia Eagles: 4th in NFC East. Houston Texans: 9th in the AFC."
+   ]
   },
   {
    "wk": 17,
@@ -262,11 +264,11 @@
    "col": "Tennessee",
    "st": [
     [
-     "865",
+     "1,100",
      "Passing yards"
     ],
     [
-     "5",
+     "6",
      "Passing TDs"
     ],
     [
@@ -274,10 +276,11 @@
      "Interceptions"
     ],
     [
-     "94",
+     "128",
      "Rushing yards"
     ]
    ],
+   "inj": "Questionable · Left Ankle",
    "x": 50,
    "y": 70,
    "bk": "Tanner McKee",
@@ -297,7 +300,7 @@
    "col": "Penn State",
    "st": [
     [
-     "521",
+     "558",
      "Rushing yards"
     ],
     [
@@ -305,17 +308,18 @@
      "Rushing TDs"
     ],
     [
-     "9",
+     "11",
      "Receptions"
     ],
     [
-     "57",
+     "76",
      "Receiving yards"
     ]
    ],
+   "inj": "Questionable · Shoulder",
    "x": 62,
    "y": 71,
-   "bk": "Tank Bigsby",
+   "bk": "Will Shipley",
    "note": "521 rushing yards and six rushing TDs"
   },
   {
@@ -344,7 +348,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · shoulder",
+   "inj": "Out",
    "x": 80,
    "y": 48,
    "bk": "Zach Ertz",
@@ -448,15 +452,15 @@
    "col": "Alabama",
    "st": [
     [
-     "611",
+     "710",
      "Receiving yards"
     ],
     [
-     "46",
+     "50",
      "Receptions"
     ],
     [
-     "5",
+     "6",
      "Receiving TDs"
     ]
    ],
@@ -479,11 +483,11 @@
    "col": "USC",
    "st": [
     [
-     "434",
+     "498",
      "Receiving yards"
     ],
     [
-     "50",
+     "54",
      "Receptions"
     ],
     [
@@ -522,7 +526,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · knee",
+   "inj": "Out",
    "x": 19,
    "y": 54,
    "bk": "Erik Ezukanma",
@@ -542,7 +546,7 @@
    "col": "Georgia",
    "st": [
     [
-     "38",
+     "41",
      "Tackles"
     ],
     [
@@ -573,7 +577,7 @@
    "col": "Alabama",
    "st": [
     [
-     "40",
+     "41",
      "Tackles"
     ],
     [
@@ -599,8 +603,12 @@
    "col": "Texas",
    "st": [
     [
-     "33",
+     "37",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 64,
@@ -621,7 +629,7 @@
    "col": "Georgia",
    "st": [
     [
-     "34",
+     "35",
      "Tackles"
     ],
     [
@@ -629,6 +637,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Elbow",
    "x": 20,
    "y": 40,
    "bk": "Mason Reiger",
@@ -648,7 +657,7 @@
    "col": "Clemson",
    "st": [
     [
-     "79",
+     "95",
      "Tackles"
     ],
     [
@@ -675,7 +684,7 @@
    "col": "Alabama",
    "st": [
     [
-     "89",
+     "98",
      "Tackles"
     ],
     [
@@ -723,7 +732,7 @@
    "col": "Auburn",
    "st": [
     [
-     "11",
+     "13",
      "Tackles"
     ]
    ],
@@ -768,7 +777,7 @@
    "col": "Texas",
    "st": [
     [
-     "70",
+     "74",
      "Tackles"
     ],
     [
@@ -794,7 +803,7 @@
    "col": "Toledo",
    "st": [
     [
-     "52",
+     "61",
      "Tackles"
     ],
     [
@@ -875,6 +884,10 @@
      "Receiving yards"
     ],
     [
+     "11",
+     "Rushing yards"
+    ],
+    [
      "3",
      "Receptions"
     ]
@@ -900,7 +913,7 @@
     "col": "Stanford",
     "st": [
      [
-      "685",
+      "704",
       "Passing yards"
      ],
      [
@@ -908,31 +921,31 @@
       "Passing TDs"
      ],
      [
-      "2",
+      "3",
       "Interceptions"
      ],
      [
-      "26",
+      "46",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 685 pass yds"
+    "desc": "QB · 704 pass yds"
    },
    {
     "u": "off",
-    "n": 8,
-    "name": "Tank Bigsby",
-    "short": "Bigsby",
+    "n": 28,
+    "name": "Will Shipley",
+    "short": "Shipley",
     "pos": "RB",
     "role": "Running back",
     "age": 24,
     "ht": "5'11",
-    "wt": 215,
-    "exp": 4,
-    "col": "Auburn",
+    "wt": 209,
+    "exp": 3,
+    "col": "Clemson",
     "st": [
      [
-      "96",
+      "160",
       "Rushing yards"
      ],
      [
@@ -940,15 +953,16 @@
       "Rushing TDs"
      ],
      [
-      "3",
+      "5",
       "Receptions"
      ],
      [
-      "10",
+      "31",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 96 rush yds"
+    "inj": "Questionable · Oblique",
+    "desc": "RB · 160 rush yds"
    },
    {
     "u": "off",
@@ -964,15 +978,15 @@
     "col": "Stanford",
     "st": [
      [
-      "52",
+      "64",
       "Receiving yards"
      ],
      [
-      "8",
+      "10",
       "Receptions"
      ]
     ],
-    "desc": "TE · 52 rec yds"
+    "desc": "TE · 64 rec yds"
    },
    {
     "u": "off",
@@ -1033,15 +1047,15 @@
     "col": "Ole Miss",
     "st": [
      [
-      "74",
+      "96",
       "Receiving yards"
      ],
      [
-      "7",
+      "9",
       "Receptions"
      ]
     ],
-    "desc": "WR · 74 rec yds"
+    "desc": "WR · 96 rec yds"
    },
    {
     "u": "off",
@@ -1074,11 +1088,11 @@
     "col": "Baylor",
     "st": [
      [
-      "1.0",
+      "2.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 1.0 sacks"
+    "desc": "DE · 2.0 sacks"
    },
    {
     "u": "def",
@@ -1168,11 +1182,11 @@
     "col": "Iowa",
     "st": [
      [
-      "7",
+      "8",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 7 tackles"
+    "desc": "OLB · 8 tackles"
    },
    {
     "u": "def",
@@ -1192,7 +1206,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Quadriceps",
+    "inj": "Out",
     "desc": "CB · 41 tackles"
    },
    {
@@ -1209,11 +1223,11 @@
     "col": "Texas Tech",
     "st": [
      [
-      "15",
+      "16",
       "Tackles"
      ]
     ],
-    "desc": "SS · 15 tackles"
+    "desc": "SS · 16 tackles"
    }
   ],
   "st": []
@@ -1222,11 +1236,11 @@
   "receiving": [
    [
     "DeVonta Smith",
-    611
+    710
    ],
    [
     "Makai Lemon",
-    434
+    498
    ],
    [
     "Dallas Goedert",
@@ -1244,23 +1258,23 @@
   "rushing": [
    [
     "Saquon Barkley",
-    521
+    558
    ],
    [
     "Will Shipley",
-    143
+    160
+   ],
+   [
+    "Joe Milton III",
+    128
+   ],
+   [
+    "Tank Bigsby",
+    109
    ],
    [
     "Jalen Hurts",
     107
-   ],
-   [
-    "Tank Bigsby",
-    96
-   ],
-   [
-    "Joe Milton III",
-    94
    ]
   ]
  },
@@ -1284,41 +1298,25 @@
  ],
  "trivia": [
   [
-   "30",
-   "total sacks recorded by the defense"
+   "-105",
+   "point differential (261 scored, 366 allowed)"
   ],
   [
-   "10",
-   "total takeaways (5 INT, 5 fumble recoveries)"
-  ],
-  [
-   "-97",
-   "point differential (244 scored, 341 allowed)"
-  ],
-  [
-   "93.3%",
-   "field goal success rate (14 of 15)"
-  ],
-  [
-   "2‑5",
-   "home record"
-  ],
-  [
-   "2‑4",
-   "road record"
-  ],
-  [
-   "-97",
-   "point differential (244 scored, 341 allowed)"
-  ],
-  [
-   "2–5",
+   "2–6",
    "at home"
   ],
   [
    "2–4",
    "on the road"
+  ],
+  [
+   "3",
+   "straight losses"
+  ],
+  [
+   "93.3%",
+   "field goals made (14 of 15)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

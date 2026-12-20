@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:44:46+02:00",
+  "updated": "2026-12-20T03:12:20+02:00",
   "status": "Before Week 15",
   "changes": [
    "Packers fell to 7‑6, now a game behind Seattle for the final playoff spot",
@@ -525,31 +525,20 @@
   },
   {
    "u": "def",
-   "n": 94,
-   "name": "Karl Brooks",
-   "short": "Brooks",
+   "n": 63,
+   "name": "Mazi Smith",
+   "short": "Smith",
    "pos": "DE",
    "role": "Defensive end",
-   "age": 26,
+   "age": 25,
    "ht": "6'3",
-   "wt": 296,
-   "exp": 4,
-   "col": "Bowling Green",
-   "st": [
-    [
-     "28",
-     "Tackles"
-    ],
-    [
-     "3.0",
-     "Sacks"
-    ]
-   ],
-   "inj": "Injured reserve (IR) · Knee",
+   "wt": 337,
+   "exp": 5,
+   "col": "Michigan",
+   "st": [],
    "x": 36,
    "y": 40,
-   "bk": "Warren Brinson",
-   "note": "28 tackles and 3.0 sacks"
+   "bk": "Warren Brinson"
   },
   {
    "u": "def",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:44:46+02:00",
+  "updated": "2026-12-20T03:12:20+02:00",
   "status": "Before Week 15",
   "changes": [
    "Jahmyr Gibbs listed as questionable (ankle) after resting in week 14",
@@ -400,7 +400,7 @@
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Cade Mays"
+   "bk": "Jimmy Morrissey"
   },
   {
    "u": "off",
@@ -525,7 +525,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Tom Kennedy"
+   "bk": "Cedrick Wilson Jr."
   },
   {
    "u": "def",
@@ -1020,18 +1020,17 @@
    },
    {
     "u": "off",
-    "n": 64,
-    "name": "Cade Mays",
-    "short": "Mays",
+    "n": 67,
+    "name": "Jimmy Morrissey",
+    "short": "Morrissey",
     "pos": "C",
     "role": "Center",
-    "age": 27,
-    "ht": "6'6",
-    "wt": 325,
-    "exp": 5,
-    "col": "Tennessee",
+    "age": 28,
+    "ht": "6'4",
+    "wt": 305,
+    "exp": 3,
+    "col": "Pittsburgh",
     "st": [],
-    "inj": "Injured reserve (IR)",
     "desc": "C"
    },
    {
@@ -1060,18 +1059,17 @@
    },
    {
     "u": "off",
-    "n": 85,
-    "name": "Tom Kennedy",
-    "short": "Kennedy",
+    "n": 86,
+    "name": "Cedrick Wilson Jr.",
+    "short": "Wilson Jr.",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 30,
-    "ht": "5'10",
-    "wt": 195,
-    "exp": 4,
-    "col": "Bryant",
+    "age": 31,
+    "ht": "6'2",
+    "wt": 205,
+    "exp": 9,
+    "col": "Boise State",
     "st": [],
-    "inj": "Injured reserve (IR)",
     "desc": "WR"
    }
   ],

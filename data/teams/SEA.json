@@ -1,13 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:44:46+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T03:12:20+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Record improved to 8‑5 after a 38‑10 win over the Giants",
-   "Two straight victories, extending winning streak to four games overall",
-   "Field‑goal accuracy now 87.5% (21 of 24) this season",
-   "Defensive takeaways up to 19 (13 INT, 6 FR)",
-   "Leonard Williams added a sack, bringing his total to 4 for the year"
+   "Week 15: Beat PHI 25–17; now 9–5",
+   "Zach Charbonnet (RB) now listed Questionable",
+   "Josh Jobe (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +15,19 @@
   "division": "NFC West",
   "coach": "Mike Macdonald",
   "season": 2026,
-  "record": "8–5",
+  "record": "9–5",
   "ppg": "24.2",
-  "papg": "16.5",
+  "papg": "16.6",
   "color": "#002a5c",
   "color2": "#69be28"
  },
  "next": {
-  "week": 15,
-  "opp": "PHI",
-  "title": "Philadelphia Eagles (4–9)",
-  "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
-  "short": "SAT 12/19",
-  "kick": "2026-12-19T22:00Z"
+  "week": 16,
+  "opp": "LAR",
+  "title": "Los Angeles Rams (7–6)",
+  "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
+  "short": "FRI 12/25",
+  "kick": "2026-12-26T01:15Z"
  },
  "games": [
   {
@@ -210,15 +208,13 @@
    "wk": 15,
    "opp": "@PHI",
    "id": "401873125",
-   "label": "SAT 12/19",
-   "kick": "2026-12-19T22:00Z",
-   "upcoming": true,
-   "head": "Seahawks travel to Philadelphia seeking fourth straight win",
-   "when": "Sat, Dec 19 · 5:00 PM ET · Fox",
-   "preview": [
-    "Seattle (8‑5) heads to Lincoln Financial Field to face a struggling Eagles squad (4‑9). A win would give the Seahawks their fourth straight victory and solidify a shot at the final NFC wild‑card spot.",
-    "Key matchups include Darnold versus Eagles backup Joe Milton III and the battle between Smith‑Njigba and Philadelphia’s secondary, which has been missing several starters. The Seahawks’ defensive line, led by Byron Murphy II’s 7 sacks, will look to pressure the Eagles’ offense that has allowed 26.2 points per game.",
-    "Injuries to watch: Seattle’s Zach Charbonnet is questionable with a knee issue, and Jarran Reed remains a toe question. Philadelphia is without CB Kelee Ringo and TE Dallas Goedert, while CB Jonathan Jones is listed as questionable."
+   "pf": 25,
+   "pa": 17,
+   "head": "Sam Darnold throws for 221 yards, 2 TDs",
+   "recap": [
+    "The Seattle Seahawks beat the Philadelphia Eagles 25–17 at Lincoln Financial Field.",
+    "Seahawks: Sam Darnold 21/28, 221 yds, 2 TD; Zach Charbonnet 15 car, 60 yds; Jaxon Smith-Njigba 5 rec, 65 yds, 1 TD.",
+    "Record after the game: 9–5."
    ]
   },
   {
@@ -227,8 +223,13 @@
    "id": "401873143",
    "label": "FRI 12/25",
    "kick": "2026-12-26T01:15Z",
-   "future": true,
-   "when": "Fri, Dec 25 · 8:15 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. Los Angeles Rams (7–6)",
+   "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
+   "preview": [
+    "The Seattle Seahawks (9–5) host the Los Angeles Rams (7–6) at Lumen Field.",
+    "Seattle Seahawks: 2nd in NFC West. Los Angeles Rams: 3rd in NFC West."
+   ]
   },
   {
    "wk": 17,
@@ -263,11 +264,11 @@
    "col": "USC",
    "st": [
     [
-     "2,060",
+     "2,281",
      "Passing yards"
     ],
     [
-     "17",
+     "19",
      "Passing TDs"
     ],
     [
@@ -275,7 +276,7 @@
      "Interceptions"
     ],
     [
-     "106",
+     "105",
      "Rushing yards"
     ]
    ],
@@ -298,7 +299,7 @@
    "col": "UCLA",
    "st": [
     [
-     "428",
+     "488",
      "Rushing yards"
     ],
     [
@@ -306,14 +307,15 @@
      "Rushing TDs"
     ],
     [
-     "11",
+     "12",
      "Receptions"
     ],
     [
-     "65",
+     "72",
      "Receiving yards"
     ]
    ],
+   "inj": "Questionable · Concussion",
    "x": 62,
    "y": 71,
    "bk": "Emanuel Wilson",
@@ -333,11 +335,11 @@
    "col": "Michigan",
    "st": [
     [
-     "289",
+     "337",
      "Receiving yards"
     ],
     [
-     "32",
+     "35",
      "Receptions"
     ],
     [
@@ -448,15 +450,15 @@
    "col": "Ohio State",
    "st": [
     [
-     "1,548",
+     "1,613",
      "Receiving yards"
     ],
     [
-     "95",
+     "100",
      "Receptions"
     ],
     [
-     "14",
+     "15",
      "Receiving TDs"
     ]
    ],
@@ -504,15 +506,15 @@
    "col": "Eastern Washington",
    "st": [
     [
-     "324",
+     "370",
      "Receiving yards"
     ],
     [
-     "29",
+     "35",
      "Receptions"
     ],
     [
-     "5",
+     "6",
      "Receiving TDs"
     ]
    ],
@@ -535,7 +537,7 @@
    "col": "USC",
    "st": [
     [
-     "34",
+     "38",
      "Tackles"
     ],
     [
@@ -562,11 +564,11 @@
    "col": "Texas",
    "st": [
     [
-     "51",
+     "58",
      "Tackles"
     ],
     [
-     "7.0",
+     "9.0",
      "Sacks"
     ]
    ],
@@ -589,7 +591,7 @@
    "col": "Alabama",
    "st": [
     [
-     "20",
+     "21",
      "Tackles"
     ],
     [
@@ -624,7 +626,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · shoulder",
+   "inj": "Out",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr.",
@@ -644,7 +646,7 @@
    "col": "NC State",
    "st": [
     [
-     "68",
+     "77",
      "Tackles"
     ],
     [
@@ -674,7 +676,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "123",
+     "129",
      "Tackles"
     ],
     [
@@ -705,11 +707,11 @@
    "col": "USC",
    "st": [
     [
-     "18",
+     "22",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ],
     [
@@ -735,11 +737,11 @@
    "col": "Illinois",
    "st": [
     [
-     "72",
+     "77",
      "Tackles"
     ],
     [
-     "3.0",
+     "4.0",
      "Sacks"
     ],
     [
@@ -774,7 +776,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out",
    "x": 64,
    "y": 74,
    "bk": "Rodney Thomas II"
@@ -793,7 +795,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "60",
+     "66",
      "Tackles"
     ],
     [
@@ -823,7 +825,7 @@
    "col": "Alabama",
    "st": [
     [
-     "54",
+     "55",
      "Tackles"
     ],
     [
@@ -831,6 +833,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 93,
    "y": 44,
    "bk": "Trevon Diggs"
@@ -904,7 +907,7 @@
      "Receiving yards"
     ],
     [
-     "39",
+     "57",
      "Rushing yards"
     ],
     [
@@ -948,7 +951,7 @@
     "col": "Fort Valley State",
     "st": [
      [
-      "562",
+      "611",
       "Rushing yards"
      ],
      [
@@ -956,15 +959,15 @@
       "Rushing TDs"
      ],
      [
-      "7",
+      "10",
       "Receptions"
      ],
      [
-      "80",
+      "117",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 562 rush yds"
+    "desc": "RB · 611 rush yds"
    },
    {
     "u": "off",
@@ -980,11 +983,11 @@
     "col": "Drake",
     "st": [
      [
-      "30",
+      "32",
       "Receiving yards"
      ],
      [
-      "4",
+      "5",
       "Receptions"
      ],
      [
@@ -992,7 +995,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 30 rec yds"
+    "desc": "TE · 32 rec yds"
    },
    {
     "u": "off",
@@ -1053,11 +1056,11 @@
     "col": "Colorado State",
     "st": [
      [
-      "115",
+      "124",
       "Receiving yards"
      ],
      [
-      "10",
+      "11",
       "Receptions"
      ],
      [
@@ -1065,7 +1068,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 115 rec yds"
+    "desc": "WR · 124 rec yds"
    },
    {
     "u": "off",
@@ -1098,7 +1101,7 @@
     "col": "Michigan",
     "st": [
      [
-      "17",
+      "18",
       "Tackles"
      ],
      [
@@ -1106,7 +1109,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 17 tackles"
+    "desc": "DE · 18 tackles"
    },
    {
     "u": "def",
@@ -1166,7 +1169,7 @@
     "col": "Florida",
     "st": [
      [
-      "12",
+      "13",
       "Tackles"
      ],
      [
@@ -1174,7 +1177,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 12 tackles"
+    "desc": "OLB · 13 tackles"
    },
    {
     "u": "def",
@@ -1190,11 +1193,12 @@
     "col": "UTEP",
     "st": [
      [
-      "22",
+      "23",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 22 tackles"
+    "inj": "Questionable · Ankle",
+    "desc": "ILB · 23 tackles"
    },
    {
     "u": "def",
@@ -1230,7 +1234,7 @@
     "col": "Auburn",
     "st": [
      [
-      "33",
+      "34",
       "Tackles"
      ],
      [
@@ -1238,7 +1242,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 33 tackles"
+    "desc": "OLB · 34 tackles"
    },
    {
     "u": "def",
@@ -1272,15 +1276,15 @@
   "receiving": [
    [
     "Jaxon Smith-Njigba",
-    1548
+    1613
    ],
    [
     "Cooper Kupp",
-    324
+    370
    ],
    [
     "AJ Barner",
-    289
+    337
    ],
    [
     "Rashid Shaheed",
@@ -1288,17 +1292,17 @@
    ],
    [
     "Tory Horton",
-    115
+    124
    ]
   ],
   "rushing": [
    [
     "Emanuel Wilson",
-    562
+    611
    ],
    [
     "Zach Charbonnet",
-    428
+    488
    ],
    [
     "Jadarian Price",
@@ -1310,7 +1314,7 @@
    ],
    [
     "Sam Darnold",
-    106
+    105
    ]
   ]
  },
@@ -1334,41 +1338,25 @@
  ],
  "trivia": [
   [
-   "14",
-   "Smith‑Njigba’s touchdown receptions tie franchise single‑season record"
-  ],
-  [
-   "5",
-   "Darnold’s touchdown passes match the Seahawks’ single‑game record"
-  ],
-  [
-   "36",
-   "Total sacks recorded by Seattle’s defense"
-  ],
-  [
-   "99",
-   "Point differential (+99) after 13 games"
-  ],
-  [
-   "21",
-   "Field goals made this season"
-  ],
-  [
-   "2‑3",
-   "Seattle’s road record"
-  ],
-  [
-   "+99",
-   "point differential (314 scored, 215 allowed)"
+   "+107",
+   "point differential (339 scored, 232 allowed)"
   ],
   [
    "6–2",
    "at home"
   ],
   [
-   "2–3",
+   "3–3",
    "on the road"
+  ],
+  [
+   "3",
+   "straight wins"
+  ],
+  [
+   "87.5%",
+   "field goals made (21 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }
