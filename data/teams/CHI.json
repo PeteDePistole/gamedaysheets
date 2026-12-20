@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-20T05:53:50+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-20T09:06:21+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Extended winning streak to eight games after beating Miami",
-   "Improved to 11‑2, tied for best record in the league",
-   "Defense now totals 37 sacks and 20 takeaways this season",
-   "Safety Coby Bryant placed on IR with a knee injury",
-   "Tight end Colston Loveland listed as out with an ankle injury"
+   "Week 15: Lost to BUF 28–34; now 11–3",
+   "Dillon Thieneman (SS) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "NFC North",
   "coach": "Ben Johnson",
   "season": 2026,
-  "record": "11–2",
+  "record": "11–3",
   "ppg": "27.5",
-  "papg": "20.3",
+  "papg": "21.3",
   "color": "#0b1c3a",
   "color2": "#e64100"
  },
  "next": {
-  "week": 15,
-  "opp": "BUF",
-  "title": "Buffalo Bills (11–2)",
-  "when": "Sat, Dec 19 · 8:20 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T01:20Z"
+  "week": 16,
+  "opp": "GB",
+  "title": "Green Bay Packers (7–6)",
+  "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
+  "short": "FRI 12/25",
+  "kick": "2026-12-25T18:00Z"
  },
  "games": [
   {
@@ -205,15 +202,13 @@
    "wk": 15,
    "opp": "@BUF",
    "id": "401873126",
-   "label": "LIVE",
-   "kick": "2026-12-20T01:20Z",
-   "upcoming": true,
-   "head": "Bears aim to clinch NFC North at Buffalo",
-   "when": "Sat, Dec 19 · 8:20 PM ET · CBS",
-   "preview": [
-    "A win would give the Bears a chance to clinch the NFC North and keep pace with Buffalo for the top seed in the conference.",
-    "Key matchups include Williams versus Bills quarterback Josh Allen and the Bears secondary—Jaylon Johnson and Malik Muhammad II—testing Buffalo’s potent passing attack. On the line, Theo Benedet and D’Andre Swift will look to sustain Chicago’s 389.8 passing yards per game and 136.5 rushing yards per game averages.",
-    "Injury updates: The Bears enter without safety Coby Bryant (knee), cornerback Cam Lewis (ankle), offensive tackle Ozzy Trapilo (foot) and tight end Hayden Large (abdomen). Buffalo lists several players on IR, but the Bills are at full strength on offense."
+   "pf": 28,
+   "pa": 34,
+   "head": "Caleb Williams throws for 391 yards, 1 TD",
+   "recap": [
+    "The Chicago Bears fell to the Buffalo Bills 34–28 at Highmark Stadium.",
+    "Bears: Caleb Williams 26/36, 391 yds, 1 TD; Caleb Williams 5 car, 48 yds, 1 TD; Rome Odunze 5 rec, 102 yds.",
+    "Record after the game: 11–3."
    ]
   },
   {
@@ -222,8 +217,13 @@
    "id": "401873141",
    "label": "FRI 12/25",
    "kick": "2026-12-25T18:00Z",
-   "future": true,
-   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix"
+   "upcoming": true,
+   "head": "vs. Green Bay Packers (7–6)",
+   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
+   "preview": [
+    "The Chicago Bears (11–3) host the Green Bay Packers (7–6) at Soldier Field.",
+    "Chicago Bears: 2nd in the NFC. Green Bay Packers: 8th in the NFC."
+   ]
   },
   {
    "wk": 17,
@@ -258,11 +258,11 @@
    "col": "USC",
    "st": [
     [
-     "2,528",
+     "2,919",
      "Passing yards"
     ],
     [
-     "17",
+     "18",
      "Passing TDs"
     ],
     [
@@ -270,7 +270,7 @@
      "Interceptions"
     ],
     [
-     "189",
+     "237",
      "Rushing yards"
     ]
    ],
@@ -293,19 +293,19 @@
    "col": "Georgia",
    "st": [
     [
-     "727",
+     "752",
      "Rushing yards"
     ],
     [
-     "11",
+     "12",
      "Rushing TDs"
     ],
     [
-     "33",
+     "37",
      "Receptions"
     ],
     [
-     "267",
+     "307",
      "Receiving yards"
     ]
    ],
@@ -340,7 +340,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 80,
    "y": 48,
    "bk": "Sam Roush"
@@ -444,11 +444,11 @@
    "col": "Washington",
    "st": [
     [
-     "852",
+     "954",
      "Receiving yards"
     ],
     [
-     "51",
+     "56",
      "Receptions"
     ],
     [
@@ -475,15 +475,15 @@
    "col": "Missouri",
    "st": [
     [
-     "794",
+     "886",
      "Receiving yards"
     ],
     [
-     "61",
+     "67",
      "Receptions"
     ],
     [
-     "5",
+     "6",
      "Receiving TDs"
     ]
    ],
@@ -506,11 +506,11 @@
    "col": "Holy Cross",
    "st": [
     [
-     "387",
+     "433",
      "Receiving yards"
     ],
     [
-     "42",
+     "45",
      "Receptions"
     ],
     [
@@ -536,11 +536,11 @@
    "col": "Mississippi State",
    "st": [
     [
-     "24",
+     "27",
      "Tackles"
     ],
     [
-     "4.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -562,11 +562,11 @@
    "col": "Clemson",
    "st": [
     [
-     "30",
+     "34",
      "Tackles"
     ],
     [
-     "0.5",
+     "1.5",
      "Sacks"
     ]
    ],
@@ -588,7 +588,7 @@
    "col": "Mississippi State",
    "st": [
     [
-     "23",
+     "26",
      "Tackles"
     ],
     [
@@ -614,7 +614,7 @@
    "col": "Baylor",
    "st": [
     [
-     "28",
+     "31",
      "Tackles"
     ],
     [
@@ -640,7 +640,7 @@
    "col": "App State",
    "st": [
     [
-     "29",
+     "36",
      "Tackles"
     ],
     [
@@ -666,7 +666,7 @@
    "col": "Wisconsin",
    "st": [
     [
-     "48",
+     "53",
      "Tackles"
     ],
     [
@@ -692,7 +692,7 @@
    "col": "Oregon",
    "st": [
     [
-     "32",
+     "34",
      "Tackles"
     ],
     [
@@ -718,7 +718,7 @@
    "col": "Utah",
    "st": [
     [
-     "45",
+     "47",
      "Tackles"
     ],
     [
@@ -749,7 +749,7 @@
    "col": "Oregon",
    "st": [
     [
-     "92",
+     "97",
      "Tackles"
     ],
     [
@@ -757,11 +757,11 @@
      "Sacks"
     ],
     [
-     "3",
+     "4",
      "Interceptions"
     ]
    ],
-   "inj": "Out · Concussion",
+   "inj": "Questionable · Concussion",
    "x": 64,
    "y": 76,
    "bk": "Skyler Thomas"
@@ -792,7 +792,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 36,
    "y": 80,
    "bk": "Elijah Hicks"
@@ -811,7 +811,7 @@
    "col": "Texas",
    "st": [
     [
-     "36",
+     "39",
      "Tackles"
     ],
     [
@@ -892,7 +892,7 @@
    "col": "Holy Cross",
    "st": [
     [
-     "387",
+     "433",
      "Receiving yards"
     ],
     [
@@ -900,7 +900,7 @@
      "Rushing yards"
     ],
     [
-     "42",
+     "45",
      "Receptions"
     ]
    ],
@@ -953,23 +953,23 @@
     "col": "Rutgers",
     "st": [
      [
-      "494",
+      "536",
       "Rushing yards"
      ],
      [
-      "6",
+      "7",
       "Rushing TDs"
      ],
      [
-      "8",
+      "9",
       "Receptions"
      ],
      [
-      "76",
+      "93",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 494 rush yds"
+    "desc": "RB · 536 rush yds"
    },
    {
     "u": "off",
@@ -985,15 +985,15 @@
     "col": "Stanford",
     "st": [
      [
-      "134",
+      "156",
       "Receiving yards"
      ],
      [
-      "12",
+      "15",
       "Receptions"
      ]
     ],
-    "desc": "TE · 134 rec yds"
+    "desc": "TE · 156 rec yds"
    },
    {
     "u": "off",
@@ -1008,7 +1008,7 @@
     "exp": 2,
     "col": "Boston College",
     "st": [],
-    "inj": "Injured reserve (IR) · foot",
+    "inj": "Injured reserve (IR) · Foot",
     "desc": "LT"
    },
    {
@@ -1070,11 +1070,11 @@
     "col": "LSU",
     "st": [
      [
-      "149",
+      "155",
       "Receiving yards"
      ],
      [
-      "11",
+      "12",
       "Receptions"
      ],
      [
@@ -1082,7 +1082,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 149 rec yds"
+    "desc": "WR · 155 rec yds"
    }
   ],
   "def": [
@@ -1108,7 +1108,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out · Oblique",
+    "inj": "Out",
     "desc": "DE · 40 tackles"
    },
    {
@@ -1125,11 +1125,11 @@
     "col": "Oklahoma",
     "st": [
      [
-      "11",
+      "12",
       "Tackles"
      ]
     ],
-    "desc": "DT · 11 tackles"
+    "desc": "DT · 12 tackles"
    },
    {
     "u": "def",
@@ -1233,37 +1233,37 @@
   "receiving": [
    [
     "Rome Odunze",
-    852
+    954
    ],
    [
     "Luther Burden III",
-    794
+    886
+   ],
+   [
+    "Kalif Raymond",
+    433
    ],
    [
     "Colston Loveland",
     397
    ],
    [
-    "Kalif Raymond",
-    387
-   ],
-   [
     "D'Andre Swift",
-    267
+    307
    ]
   ],
   "rushing": [
    [
     "D'Andre Swift",
-    727
+    752
    ],
    [
     "Kyle Monangai",
-    494
+    536
    ],
    [
     "Caleb Williams",
-    189
+    237
    ],
    [
     "Salvon Ahmed",
@@ -1277,59 +1277,39 @@
  },
  "kpis": [
   [
-   "389.8",
+   "398.1",
    "passing yards per game"
   ],
   [
-   "136.5",
+   "135.0",
    "rushing yards per game"
   ],
   [
-   "37",
+   "40",
    "sacks by the defense"
   ],
   [
-   "20",
-   "takeaways (12 INT, 8 fumble recoveries)"
+   "21",
+   "takeaways (13 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "8",
-   "consecutive wins entering Week 15"
-  ],
-  [
-   "389.8",
-   "average passing yards per game"
-  ],
-  [
-   "136.5",
-   "average rushing yards per game"
-  ],
-  [
-   "37",
-   "sacks recorded by the defense"
-  ],
-  [
-   "20",
-   "total takeaways (12 INT, 8 FR)"
-  ],
-  [
-   "+93",
-   "point differential (357 scored, 264 allowed)"
+   "+87",
+   "point differential (385 scored, 298 allowed)"
   ],
   [
    "6–1",
    "at home"
   ],
   [
-   "5–1",
+   "5–2",
    "on the road"
   ],
   [
-   "8",
-   "straight wins"
+   "79.3%",
+   "field goals made (23 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

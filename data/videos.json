@@ -1321,7 +1321,9 @@
     "highlights": "zYtbvkhUhps"
    },
    "15": {
-    "preview": "R7RTp4kDBBQ"
+    "preview": "R7RTp4kDBBQ",
+    "hlRank": 3,
+    "highlights": "V1hrKd8DQQU"
    }
   },
   "CAR": {
@@ -1461,7 +1463,9 @@
     "highlights": "sQO1lJJYIYc"
    },
    "15": {
-    "preview": "R7RTp4kDBBQ"
+    "preview": "R7RTp4kDBBQ",
+    "hlRank": 3,
+    "highlights": "V1hrKd8DQQU"
    }
   },
   "HOU": {
@@ -2231,6 +2235,6 @@
    }
   }
  },
- "scanned": "2026-12-20T03:45:31Z",
+ "scanned": "2026-12-20T05:09:17Z",
  "full": true
 }
