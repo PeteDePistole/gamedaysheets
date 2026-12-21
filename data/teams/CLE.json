@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T12:12:26+02:00",
+  "updated": "2026-12-21T15:18:58+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to NYG 13–21; now 8–6",
@@ -319,7 +319,7 @@
    "inj": "Out",
    "x": 62,
    "y": 71,
-   "bk": "Raheim Sanders",
+   "bk": "Dylan Sampson",
    "note": "Rushed for 522 yards and 4 TDs this season; listed as questionable with a concussion."
   },
   {
@@ -468,7 +468,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Tylan Wallace"
+   "bk": "Malachi Corley"
   },
   {
    "u": "off",
@@ -498,7 +498,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Malachi Corley",
+   "bk": "Tylan Wallace",
    "note": "Fourth‑leading receiver at 554 yards; questionable with a concussion."
   },
   {
@@ -923,35 +923,35 @@
    },
    {
     "u": "off",
-    "n": 23,
-    "name": "Raheim Sanders",
-    "short": "Sanders",
+    "n": 22,
+    "name": "Dylan Sampson",
+    "short": "Sampson",
     "pos": "RB",
     "role": "Running back",
-    "age": 24,
-    "ht": "6'0",
-    "wt": 230,
+    "age": 22,
+    "ht": "5'8",
+    "wt": 200,
     "exp": 2,
-    "col": "South Carolina",
+    "col": "Tennessee",
     "st": [
      [
-      "191",
+      "208",
       "Rushing yards"
      ],
      [
-      "3",
+      "1",
       "Rushing TDs"
      ],
      [
-      "13",
+      "28",
       "Receptions"
      ],
      [
-      "88",
+      "248",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 191 rush yds"
+    "desc": "RB · 208 rush yds"
    },
    {
     "u": "off",

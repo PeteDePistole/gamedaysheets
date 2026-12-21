@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T12:12:26+02:00",
+  "updated": "2026-12-21T15:18:58+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to TEN 14–20; now 4–10",
@@ -463,7 +463,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Ashton Dulin",
+   "bk": "Deion Burks",
    "note": "Fourth‑leading receiver with 307 yards and 25 catches."
   },
   {
@@ -498,24 +498,28 @@
   },
   {
    "u": "off",
-   "n": 80,
-   "name": "Deion Burks",
-   "short": "Burks",
+   "n": 16,
+   "name": "Ashton Dulin",
+   "short": "Dulin",
    "pos": "WR",
    "role": "Wide receiver (slot)",
-   "age": 23,
-   "ht": "5'9",
-   "wt": 180,
-   "exp": 0,
-   "col": "Oklahoma",
+   "age": 29,
+   "ht": "6'2",
+   "wt": 215,
+   "exp": 8,
+   "col": "Malone",
    "st": [
     [
-     "95",
+     "160",
      "Receiving yards"
     ],
     [
      "9",
      "Receptions"
+    ],
+    [
+     "1",
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -1006,31 +1010,27 @@
    },
    {
     "u": "off",
-    "n": 16,
-    "name": "Ashton Dulin",
-    "short": "Dulin",
+    "n": 80,
+    "name": "Deion Burks",
+    "short": "Burks",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 29,
-    "ht": "6'2",
-    "wt": 215,
-    "exp": 8,
-    "col": "Malone",
+    "age": 23,
+    "ht": "5'9",
+    "wt": 180,
+    "exp": 0,
+    "col": "Oklahoma",
     "st": [
      [
-      "160",
+      "95",
       "Receiving yards"
      ],
      [
       "9",
       "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 160 rec yds"
+    "desc": "WR · 95 rec yds"
    },
    {
     "u": "off",
