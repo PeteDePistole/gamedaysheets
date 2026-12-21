@@ -1,9 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-21T21:01:47+02:00",
+  "updated": "2026-12-21T23:53:11+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to DET 24–27; now 10–4"
+   "Week 15: Lost to DET 24–27; now 10–4",
+   "Kyle Van Noy (OLB) now listed Doubtful",
+   "James Pierre (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -621,6 +623,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Doubtful · Hamstring",
    "x": 20,
    "y": 40,
    "bk": "Jake Golday"
@@ -810,6 +813,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Concussion",
    "x": 93,
    "y": 44,
    "bk": "Zemaiah Vaughn",

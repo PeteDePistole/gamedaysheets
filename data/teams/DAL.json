@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T21:01:47+02:00",
+  "updated": "2026-12-21T23:53:11+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to LAR 23–30; now 5–9",
@@ -738,7 +738,7 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Shavon Revel Jr."
+   "bk": "Ameer Speed"
   },
   {
    "u": "def",
@@ -809,7 +809,7 @@
    "inj": "Questionable · Concussion",
    "x": 93,
    "y": 44,
-   "bk": "Ameer Speed"
+   "bk": "Shavon Revel Jr."
   },
   {
    "u": "st",
@@ -1226,23 +1226,23 @@
    },
    {
     "u": "def",
-    "n": 28,
-    "name": "Shavon Revel Jr.",
-    "short": "Revel Jr.",
+    "n": 23,
+    "name": "Ameer Speed",
+    "short": "Speed",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 25,
-    "ht": "6'1",
-    "wt": 198,
-    "exp": 2,
-    "col": "East Carolina",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 215,
+    "exp": 3,
+    "col": "Michigan State",
     "st": [
      [
-      "31",
+      "21",
       "Tackles"
      ]
     ],
-    "desc": "CB · 31 tackles"
+    "desc": "CB · 21 tackles"
    }
   ],
   "st": []

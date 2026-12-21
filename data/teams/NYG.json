@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T21:01:47+02:00",
+  "updated": "2026-12-21T23:53:11+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat CLE 21–13; now 8–5–1",
@@ -383,7 +383,7 @@
    "inj": "Questionable · Left Ankle",
    "x": 40,
    "y": 48,
-   "bk": "Aaron Stinnie"
+   "bk": "Josh Sills"
   },
   {
    "u": "off",
@@ -1003,16 +1003,16 @@
    },
    {
     "u": "off",
-    "n": 64,
-    "name": "Aaron Stinnie",
-    "short": "Stinnie",
+    "n": 67,
+    "name": "Josh Sills",
+    "short": "Sills",
     "pos": "LG",
     "role": "Left guard",
-    "age": 32,
-    "ht": "6'3",
-    "wt": 312,
-    "exp": 9,
-    "col": "James Madison",
+    "age": 27,
+    "ht": "6'6",
+    "wt": 325,
+    "exp": 3,
+    "col": "Oklahoma State",
     "st": [],
     "desc": "LG"
    },
@@ -1030,21 +1030,6 @@
     "col": "Illinois",
     "st": [],
     "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 67,
-    "name": "Josh Sills",
-    "short": "Sills",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 27,
-    "ht": "6'6",
-    "wt": 325,
-    "exp": 3,
-    "col": "Oklahoma State",
-    "st": [],
-    "desc": "RG"
    },
    {
     "u": "off",
@@ -1069,6 +1054,22 @@
      ]
     ],
     "desc": "WR · 4 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 82,
+    "name": "Calvin Austin III",
+    "short": "Austin III",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 27,
+    "ht": "5'9",
+    "wt": 162,
+    "exp": 5,
+    "col": "Memphis",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR"
    }
   ],
   "def": [

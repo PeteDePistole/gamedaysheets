@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T21:01:47+02:00",
+  "updated": "2026-12-21T23:53:11+02:00",
   "status": "Before Week 15",
   "changes": [
    "Chiefs fell to 9-4 after a 30-20 loss at Cincinnati",
@@ -733,7 +733,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Chris Roland-Wallace"
+   "bk": "Jadon Canady"
   },
   {
    "u": "def",
@@ -1201,23 +1201,23 @@
    },
    {
     "u": "def",
-    "n": 30,
-    "name": "Chris Roland-Wallace",
-    "short": "Roland-Wallace",
+    "n": 22,
+    "name": "Jadon Canady",
+    "short": "Canady",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 25,
+    "age": 23,
     "ht": "5'11",
-    "wt": 202,
-    "exp": 3,
-    "col": "USC",
+    "wt": 185,
+    "exp": 0,
+    "col": "Oregon",
     "st": [
      [
-      "42",
+      "15",
       "Tackles"
      ]
     ],
-    "desc": "CB · 42 tackles"
+    "desc": "CB · 15 tackles"
    },
    {
     "u": "def",

@@ -1,9 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-21T21:01:47+02:00",
+  "updated": "2026-12-21T23:53:11+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to ATL 21–22; now 6–7–1"
+   "Week 15: Lost to ATL 21–22; now 6–7–1",
+   "Treylon Burks (WR) now listed Doubtful",
+   "Drew Stevens (K) now listed Out"
   ],
   "auto": true
  },
@@ -517,6 +519,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Doubtful · Quadriceps",
    "x": 19,
    "y": 54,
    "bk": "Luke McCaffrey"
@@ -866,6 +869,7 @@
    "exp": 0,
    "col": "Iowa",
    "st": [],
+   "inj": "Out · Hamstring",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -1092,7 +1096,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR) · Neck",
+    "inj": "Injured reserve (IR)",
     "desc": "WR · 6 rec yds"
    }
   ],
