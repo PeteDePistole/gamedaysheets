@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:08:04+02:00",
+ "updated": "2026-12-21T09:39:45+02:00",
  "season": 2026,
  "teams": [
   {
@@ -119,7 +119,7 @@
    "short": "Lions",
    "location": "Detroit",
    "division": "NFC North",
-   "record": "10–3",
+   "record": "11–3",
    "standing": "5th in National Football Conference",
    "color": "#0076b6",
    "color2": "#bbbbbb"
@@ -229,8 +229,8 @@
    "short": "Vikings",
    "location": "Minnesota",
    "division": "NFC North",
-   "record": "10–3",
-   "standing": "5th in National Football Conference",
+   "record": "10–4",
+   "standing": "6th in National Football Conference",
    "color": "#4f2683",
    "color2": "#ffc62f"
   },
@@ -506,10 +506,10 @@
     "home": "MIN",
     "away": "DET",
     "tv": "NBC",
-    "state": "in",
+    "state": "post",
     "hs": 24,
     "as": 27,
-    "detail": "2:00 - 4th"
+    "detail": "Final"
    },
    {
     "date": "2026-12-22T01:15Z",

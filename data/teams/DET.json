@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-21T06:08:04+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-21T09:39:45+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Jahmyr Gibbs listed as questionable (ankle) after resting in week 14",
-   "Isiah Pacheco listed as questionable (ankle)",
-   "Sione Vaki listed as questionable (concussion)",
-   "Giovanni Manu moved to out (knee) after injury in week 14",
-   "Safety Chuck Clark remains suspended"
+   "Week 15: Beat MIN 27–24; now 11–3",
+   "Amon-Ra St. Brown (WR) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "NFC North",
   "coach": "Dan Campbell",
   "season": 2026,
-  "record": "10–3",
-  "ppg": "28.8",
-  "papg": "22.7",
+  "record": "11–3",
+  "ppg": "28.6",
+  "papg": "22.8",
   "color": "#0076b6",
   "color2": "#bbbbbb"
  },
  "next": {
-  "week": 15,
-  "opp": "MIN",
-  "title": "Minnesota Vikings (10–3)",
-  "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
-  "short": "LIVE",
-  "kick": "2026-12-21T01:20Z"
+  "week": 16,
+  "opp": "NYG",
+  "title": "New York Giants (8–5–1)",
+  "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
+  "short": "MON 12/28",
+  "kick": "2026-12-29T01:15Z"
  },
  "games": [
   {
@@ -211,15 +208,13 @@
    "wk": 15,
    "opp": "@MIN",
    "id": "401873138",
-   "label": "LIVE",
-   "kick": "2026-12-21T01:20Z",
-   "upcoming": true,
-   "head": "Lions visit Vikings in battle for NFC North lead",
-   "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
-   "preview": [
-    "Both Detroit (10‑3) and Minnesota (10‑3) arrive at U.S. Bank Stadium with the division lead on the line. A win for the Lions would give them a chance to overtake the Vikings, while a Vikings victory would put them atop the NFC North.",
-    "Key matchups: Jared Goff versus Kirk Cousins in the aerial battle, and Detroit’s pass rush—anchored by DJ Wonnum (9 sacks) and Derrick Moore (7.5 sacks)—against the Vikings’ offensive line. Watch Amon‑Ra St. Brown and Jameson Williams test the secondary led by Roger McCreary.",
-    "Injury concerns: The Lions have three backs listed as questionable (Jahmyr Gibbs, Isiah Pacheco, Sione Vaki) and OT Giovanni Manu is out with a knee injury. Safety Chuck Clark remains suspended. Minnesota is dealing with question marks at WR Myles Price (groin) and TE T.J. Hockenson (illness)."
+   "pf": 27,
+   "pa": 24,
+   "head": "Jared Goff throws for 167 yards",
+   "recap": [
+    "The Detroit Lions beat the Minnesota Vikings 27–24 at U.S. Bank Stadium.",
+    "Lions: Jared Goff 19/26, 167 yds; Jahmyr Gibbs 26 car, 133 yds, 2 TD; Jameson Williams 6 rec, 78 yds.",
+    "Record after the game: 11–3."
    ]
   },
   {
@@ -228,8 +223,13 @@
    "id": "401873155",
    "label": "MON 12/28",
    "kick": "2026-12-29T01:15Z",
-   "future": true,
-   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN"
+   "upcoming": true,
+   "head": "vs. New York Giants (8–5–1)",
+   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
+   "preview": [
+    "The Detroit Lions (11–3) host the New York Giants (8–5–1) at Ford Field.",
+    "Detroit Lions: 5th in the NFC. New York Giants: 1st in NFC East."
+   ]
   },
   {
    "wk": 17,
@@ -264,7 +264,7 @@
    "col": "California",
    "st": [
     [
-     "3,573",
+     "3,740",
      "Passing yards"
     ],
     [
@@ -276,7 +276,7 @@
      "Interceptions"
     ],
     [
-     "59",
+     "58",
      "Rushing yards"
     ]
    ],
@@ -299,19 +299,19 @@
    "col": "Alabama",
    "st": [
     [
-     "1,337",
+     "1,470",
      "Rushing yards"
     ],
     [
-     "17",
+     "19",
      "Rushing TDs"
     ],
     [
-     "55",
+     "58",
      "Receptions"
     ],
     [
-     "542",
+     "561",
      "Receiving yards"
     ]
    ],
@@ -334,11 +334,11 @@
    "col": "Iowa",
    "st": [
     [
-     "572",
+     "585",
      "Receiving yards"
     ],
     [
-     "49",
+     "54",
      "Receptions"
     ],
     [
@@ -450,11 +450,11 @@
    "col": "USC",
    "st": [
     [
-     "1,091",
+     "1,125",
      "Receiving yards"
     ],
     [
-     "93",
+     "96",
      "Receptions"
     ],
     [
@@ -462,7 +462,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Right Ribs",
+   "inj": "Questionable · Right Ribs",
    "x": 7,
    "y": 46,
    "bk": "Tay Martin"
@@ -481,11 +481,11 @@
    "col": "Alabama",
    "st": [
     [
-     "839",
+     "917",
      "Receiving yards"
     ],
     [
-     "49",
+     "55",
      "Receptions"
     ],
     [
@@ -512,11 +512,11 @@
    "col": "Arkansas",
    "st": [
     [
-     "265",
+     "273",
      "Receiving yards"
     ],
     [
-     "15",
+     "16",
      "Receptions"
     ],
     [
@@ -542,7 +542,7 @@
    "col": "Michigan",
    "st": [
     [
-     "17",
+     "20",
      "Tackles"
     ],
     [
@@ -569,11 +569,11 @@
    "col": "NC State",
    "st": [
     [
-     "23",
+     "24",
      "Tackles"
     ],
     [
-     "7.5",
+     "8.5",
      "Sacks"
     ]
    ],
@@ -595,7 +595,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "34",
+     "35",
      "Tackles"
     ]
    ],
@@ -617,7 +617,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "29",
+     "33",
      "Tackles"
     ],
     [
@@ -644,11 +644,11 @@
    "col": "Purdue",
    "st": [
     [
-     "59",
+     "66",
      "Tackles"
     ],
     [
-     "3.0",
+     "5.0",
      "Sacks"
     ],
     [
@@ -674,11 +674,11 @@
    "col": "LSU",
    "st": [
     [
-     "25",
+     "35",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ],
     [
@@ -704,11 +704,11 @@
    "col": "Saginaw Valley State",
    "st": [
     [
-     "40",
+     "42",
      "Tackles"
     ],
     [
-     "1.0",
+     "1.5",
      "Sacks"
     ]
    ],
@@ -730,7 +730,7 @@
    "col": "Auburn",
    "st": [
     [
-     "62",
+     "70",
      "Tackles"
     ],
     [
@@ -772,7 +772,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Suspended · suspended",
+   "inj": "Suspended",
    "x": 64,
    "y": 76,
    "bk": "Brian Branch",
@@ -792,7 +792,7 @@
    "col": "Illinois",
    "st": [
     [
-     "21",
+     "24",
      "Tackles"
     ],
     [
@@ -822,7 +822,7 @@
    "col": "Temple",
    "st": [
     [
-     "39",
+     "47",
      "Tackles"
     ]
    ],
@@ -903,7 +903,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · questionable",
+   "inj": "Out",
    "x": 50,
    "y": 14,
    "bk": "Amon-Ra St. Brown",
@@ -1087,8 +1087,13 @@
     "wt": 275,
     "exp": 1,
     "col": "Boise State",
-    "st": [],
-    "desc": "DE"
+    "st": [
+     [
+      "0.5",
+      "Sacks"
+     ]
+    ],
+    "desc": "DE · 0.5 sacks"
    },
    {
     "u": "def",
@@ -1102,8 +1107,13 @@
     "wt": 282,
     "exp": 3,
     "col": "LSU",
-    "st": [],
-    "desc": "DT"
+    "st": [
+     [
+      "1.0",
+      "Sacks"
+     ]
+    ],
+    "desc": "DT · 1.0 sacks"
    },
    {
     "u": "def",
@@ -1205,15 +1215,15 @@
     "col": "Kansas State",
     "st": [
      [
-      "50",
+      "54",
       "Tackles"
      ],
      [
-      "1",
+      "2",
       "Interceptions"
      ]
     ],
-    "desc": "CB · 50 tackles"
+    "desc": "CB · 54 tackles"
    }
   ],
   "st": []
@@ -1222,29 +1232,29 @@
   "receiving": [
    [
     "Amon-Ra St. Brown",
-    1091
+    1125
    ],
    [
     "Jameson Williams",
-    839
+    917
    ],
    [
     "Sam LaPorta",
-    572
+    585
    ],
    [
     "Jahmyr Gibbs",
-    542
+    561
    ],
    [
     "Isaac TeSlaa",
-    265
+    273
    ]
   ],
   "rushing": [
    [
     "Jahmyr Gibbs",
-    1337
+    1470
    ],
    [
     "Sione Vaki",
@@ -1252,7 +1262,7 @@
    ],
    [
     "Jared Goff",
-    59
+    58
    ],
    [
     "Isiah Pacheco",
@@ -1266,7 +1276,7 @@
  },
  "kpis": [
   [
-   "412.3",
+   "404.4",
    "passing yards per game"
   ],
   [
@@ -1274,51 +1284,35 @@
    "rushing yards per game"
   ],
   [
-   "45",
+   "52",
    "sacks by the defense"
   ],
   [
-   "12",
-   "takeaways (9 INT, 3 fumble recoveries)"
+   "14",
+   "takeaways (11 INT, 3 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "31.0",
-   "average points per game, 2nd in the league"
-  ],
-  [
-   "22.7",
-   "points allowed per game, top‑5 defense"
-  ],
-  [
-   "45",
-   "sacks recorded by the defense so far"
-  ],
-  [
-   "12",
-   "takeaways (9 INT, 3 fumble recoveries)"
-  ],
-  [
-   "7‑1",
-   "home record"
-  ],
-  [
-   "88.0%",
-   "field‑goal success rate (22 of 25)"
-  ],
-  [
-   "+79",
-   "point differential (374 scored, 295 allowed)"
+   "+82",
+   "point differential (401 scored, 319 allowed)"
   ],
   [
    "7–1",
    "at home"
   ],
   [
-   "3–2",
+   "4–2",
    "on the road"
+  ],
+  [
+   "3",
+   "straight wins"
+  ],
+  [
+   "88.9%",
+   "field goals made (24 of 27)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

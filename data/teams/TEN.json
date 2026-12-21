@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T06:08:04+02:00",
+  "updated": "2026-12-21T09:39:45+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat IND 20–14; now 3–11",
@@ -585,7 +585,7 @@
    "short": "Thomas",
    "pos": "DT",
    "role": "Defensive tackle",
-   "age": 30,
+   "age": 31,
    "ht": "6'2",
    "wt": 285,
    "exp": 10,
@@ -996,7 +996,7 @@
     "short": "Ridley",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 31,
+    "age": 32,
     "ht": "6'1",
     "wt": 190,
     "exp": 8,
