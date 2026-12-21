@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat HOU 16–10; now 10–4",
@@ -280,7 +280,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Concussion",
    "x": 50,
    "y": 70,
    "bk": "Quinn Ewers",
@@ -353,21 +353,20 @@
   },
   {
    "u": "off",
-   "n": 70,
-   "name": "Cole Van Lanen",
-   "short": "Van Lanen",
+   "n": 65,
+   "name": "Patrick Mekari",
+   "short": "Mekari",
    "pos": "LT",
    "role": "Left tackle",
-   "age": 28,
-   "ht": "6'5",
-   "wt": 312,
-   "exp": 6,
-   "col": "Wisconsin",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 305,
+   "exp": 8,
+   "col": "California",
    "st": [],
-   "inj": "Questionable · Ankle",
    "x": 30,
    "y": 48,
-   "bk": "Patrick Mekari"
+   "bk": "Wyatt Milum"
   },
   {
    "u": "off",
@@ -986,16 +985,16 @@
    },
    {
     "u": "off",
-    "n": 65,
-    "name": "Patrick Mekari",
-    "short": "Mekari",
+    "n": 64,
+    "name": "Wyatt Milum",
+    "short": "Milum",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 29,
-    "ht": "6'4",
-    "wt": 305,
-    "exp": 8,
-    "col": "California",
+    "age": 24,
+    "ht": "6'6",
+    "wt": 317,
+    "exp": 2,
+    "col": "West Virginia",
     "st": [],
     "desc": "LT"
    },
@@ -1013,21 +1012,6 @@
     "col": "Notre Dame",
     "st": [],
     "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 64,
-    "name": "Wyatt Milum",
-    "short": "Milum",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 24,
-    "ht": "6'6",
-    "wt": 317,
-    "exp": 2,
-    "col": "West Virginia",
-    "st": [],
-    "desc": "RG"
    },
    {
     "u": "off",
@@ -1051,7 +1035,6 @@
       "Receptions"
      ]
     ],
-    "inj": "Out · Coach's Decision",
     "desc": "WR · 11 rec yds"
    }
   ],
@@ -1142,7 +1125,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Out",
     "desc": "DE · 0.5 sacks"
    },
    {
@@ -1211,7 +1193,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Concussion",
     "desc": "OLB · 15 tackles"
    },
    {

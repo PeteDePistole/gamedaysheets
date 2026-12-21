@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Tied BAL 13–13 in overtime; now 8–5–1",
@@ -876,7 +876,7 @@
    "exp": 12,
    "col": "Rice",
    "st": [],
-   "inj": "Out",
+   "inj": "Out · Back",
    "x": 40,
    "y": 86,
    "bk": "Michael Badgley"
@@ -1071,7 +1071,6 @@
     "exp": 0,
     "col": "Iowa",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "WR"
    }
   ],
@@ -1163,7 +1162,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Knee",
     "desc": "OLB · 23 tackles"
    },
    {

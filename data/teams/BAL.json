@@ -1,9 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Tied PIT 13–13 in overtime; now 4–9–1"
+   "Week 15: Tied PIT 13–13 in overtime; now 4–9–1",
+   "Roger Rosengarten (RT) now listed Questionable"
   ],
   "auto": true
  },
@@ -434,6 +435,7 @@
    "exp": 3,
    "col": "Washington",
    "st": [],
+   "inj": "Questionable · Concussion",
    "x": 70,
    "y": 48,
    "bk": "Carson Vinson"
@@ -1000,7 +1002,6 @@
     "exp": 2,
     "col": "LSU",
     "st": [],
-    "inj": "Out",
     "desc": "LG"
    },
    {
@@ -1101,7 +1102,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
     "desc": "NT · 13 tackles"
    },
    {

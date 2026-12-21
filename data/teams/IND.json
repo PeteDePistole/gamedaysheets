@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to TEN 14–20; now 4–10",
@@ -548,7 +548,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Ankle",
    "x": 26,
    "y": 40,
    "bk": "Jaylahn Tuimoloau",
@@ -960,7 +960,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Knee",
     "desc": "TE · 21 rec yds"
    },
    {
@@ -1104,7 +1104,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Coach's Decision",
     "desc": "DT · 13 tackles"
    },
    {
@@ -1224,7 +1223,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
     "desc": "CB · 9 tackles"
    }
   ],

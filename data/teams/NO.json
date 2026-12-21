@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat TB 32–20; now 4–10",
-   "Kaden Elliss (ILB) now listed Questionable"
+   "Kaden Elliss (ILB) now listed Questionable",
+   "Nathan Shepherd (NT) off the injury report"
   ],
   "auto": true
  },
@@ -281,7 +282,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Right Shoulder - AC Joint",
    "x": 50,
    "y": 70,
    "bk": "Spencer Rattler"
@@ -574,7 +575,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Coach's Decision",
    "x": 50,
    "y": 40,
    "bk": "Khristian Boyd"
@@ -813,7 +813,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Shin",
    "x": 93,
    "y": 44,
    "bk": "Quincy Riley"
@@ -890,7 +890,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Left Knee",
    "x": 50,
    "y": 14,
    "bk": "Jalen Moreno-Cropper"
@@ -1086,7 +1086,6 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · Coach's Decision",
     "desc": "WR · 78 rec yds"
    }
   ],

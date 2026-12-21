@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat DAL 30–23; now 8–6"
@@ -1023,7 +1023,6 @@
     "exp": 1,
     "col": "Oklahoma State",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "WR"
    },
    {
@@ -1052,7 +1051,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Left Hamstring",
     "desc": "WR · 480 rec yds"
    }
   ],

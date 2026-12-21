@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to NYJ 14–35; now 4–10",
@@ -991,7 +991,6 @@
     "exp": 2,
     "col": "Texas",
     "st": [],
-    "inj": "Out",
     "desc": "LG"
    },
    {
@@ -1107,7 +1106,6 @@
     "exp": 2,
     "col": "SMU",
     "st": [],
-    "inj": "Out",
     "desc": "DT"
    },
    {

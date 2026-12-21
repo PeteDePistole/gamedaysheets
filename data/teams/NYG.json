@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat CLE 21–13; now 8–5–1",
@@ -380,7 +380,7 @@
    "exp": 7,
    "col": "Michigan",
    "st": [],
-   "inj": "Questionable · Left Lower Leg",
+   "inj": "Questionable · Left Ankle",
    "x": 40,
    "y": 48,
    "bk": "Aaron Stinnie"
@@ -415,7 +415,7 @@
    "exp": 0,
    "col": "Miami",
    "st": [],
-   "inj": "Out",
+   "inj": "Out · Shoulder",
    "x": 60,
    "y": 48,
    "bk": "Josh Sills"
@@ -520,7 +520,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Knee",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -1228,7 +1228,7 @@
     "exp": 2,
     "col": "Oklahoma State",
     "st": [],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Groin",
     "desc": "CB"
    }
   ],

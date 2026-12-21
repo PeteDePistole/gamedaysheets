@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to SEA 17–25; now 4–10",
@@ -317,7 +317,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Shoulder",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Will Shipley",
@@ -349,7 +349,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Right Shoulder",
    "x": 80,
    "y": 48,
    "bk": "Eli Stowers",
@@ -527,7 +527,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Knee",
    "x": 19,
    "y": 54,
    "bk": "Erik Ezukanma",
@@ -638,7 +638,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Elbow",
+   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Mason Reiger",
@@ -962,7 +962,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Oblique",
+    "inj": "Questionable",
     "desc": "RB · 160 rush yds"
    },
    {
@@ -1207,7 +1207,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Quadriceps",
     "desc": "CB · 41 tackles"
    },
    {

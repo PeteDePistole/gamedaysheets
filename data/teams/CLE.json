@@ -1,11 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:59:17+02:00",
+  "updated": "2026-12-21T21:01:47+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to NYG 13–21; now 8–6",
    "Tytus Howard (RT) now listed Questionable",
-   "Tyson Campbell (CB) now listed Questionable"
+   "Tyson Campbell (CB) now listed Questionable",
+   "Quincy Williams (OLB) now listed Questionable"
   ],
   "auto": true
  },
@@ -316,7 +317,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Concussion",
    "x": 62,
    "y": 71,
    "bk": "Dylan Sampson",
@@ -659,6 +660,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Concussion",
    "x": 30,
    "y": 58,
    "bk": "Jeremiah Owusu-Koramoah"
@@ -1133,7 +1135,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Concussion",
     "desc": "DT · 10 tackles"
    },
    {
@@ -1204,7 +1206,6 @@
     "exp": 0,
     "col": "Alabama",
     "st": [],
-    "inj": "Out",
     "desc": "OLB"
    },
    {
@@ -1220,7 +1221,6 @@
     "exp": 0,
     "col": "Missouri",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "CB"
    }
   ],
