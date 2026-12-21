@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to CAR 20–45; now 9–5",
@@ -385,7 +385,7 @@
    "st": [],
    "x": 40,
    "y": 48,
-   "bk": "Jacob Bayer"
+   "bk": "Jalen Rivers"
   },
   {
    "u": "off",
@@ -466,7 +466,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Andrei Iosivas",
+   "bk": "Colbie Young",
    "note": "led the team with 1,176 receiving yards"
   },
   {
@@ -502,28 +502,24 @@
   },
   {
    "u": "off",
-   "n": 86,
-   "name": "Colbie Young",
-   "short": "Young",
+   "n": 80,
+   "name": "Andrei Iosivas",
+   "short": "Iosivas",
    "pos": "WR",
    "role": "Wide receiver (slot)",
-   "age": 24,
+   "age": 27,
    "ht": "6'3",
-   "wt": 218,
-   "exp": 0,
-   "col": "Georgia",
+   "wt": 210,
+   "exp": 4,
+   "col": "Princeton",
    "st": [
     [
-     "49",
+     "127",
      "Receiving yards"
     ],
     [
-     "7",
+     "9",
      "Receptions"
-    ],
-    [
-     "2",
-     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -1003,18 +999,17 @@
    },
    {
     "u": "off",
-    "n": 69,
-    "name": "Jacob Bayer",
-    "short": "Bayer",
+    "n": 74,
+    "name": "Jalen Rivers",
+    "short": "Rivers",
     "pos": "LG",
     "role": "Left guard",
     "age": 24,
-    "ht": "6'3",
-    "wt": 310,
-    "exp": 1,
-    "col": "Arkansas State",
+    "ht": "6'5",
+    "wt": 319,
+    "exp": 2,
+    "col": "Miami",
     "st": [],
-    "inj": "Out",
     "desc": "LG"
    },
    {
@@ -1034,42 +1029,56 @@
    },
    {
     "u": "off",
-    "n": 74,
-    "name": "Jalen Rivers",
-    "short": "Rivers",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 24,
-    "ht": "6'5",
-    "wt": 319,
-    "exp": 2,
-    "col": "Miami",
-    "st": [],
-    "desc": "RG"
-   },
-   {
-    "u": "off",
-    "n": 80,
-    "name": "Andrei Iosivas",
-    "short": "Iosivas",
+    "n": 86,
+    "name": "Colbie Young",
+    "short": "Young",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 27,
+    "age": 24,
     "ht": "6'3",
-    "wt": 210,
-    "exp": 4,
-    "col": "Princeton",
+    "wt": 218,
+    "exp": 0,
+    "col": "Georgia",
     "st": [
      [
-      "127",
+      "49",
       "Receiving yards"
      ],
      [
-      "9",
+      "7",
+      "Receptions"
+     ],
+     [
+      "2",
+      "Receiving TDs"
+     ]
+    ],
+    "desc": "WR · 49 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 82,
+    "name": "Mitchell Tinsley",
+    "short": "Tinsley",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 205,
+    "exp": 3,
+    "col": "Penn State",
+    "st": [
+     [
+      "60",
+      "Receiving yards"
+     ],
+     [
+      "5",
       "Receptions"
      ]
     ],
-    "desc": "WR · 127 rec yds"
+    "inj": "Out · Coach's Decision",
+    "desc": "WR · 60 rec yds"
    }
   ],
   "def": [

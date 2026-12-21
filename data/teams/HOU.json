@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to JAX 10–16; now 5–9",
@@ -366,7 +366,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Nate Thomas"
+   "bk": "Trent Brown"
   },
   {
    "u": "off",
@@ -422,20 +422,20 @@
   },
   {
    "u": "off",
-   "n": 77,
-   "name": "Trent Brown",
-   "short": "Brown",
+   "n": 71,
+   "name": "Braden Smith",
+   "short": "Smith",
    "pos": "RT",
    "role": "Right tackle",
-   "age": 33,
-   "ht": "6'8",
-   "wt": 380,
-   "exp": 12,
-   "col": "Florida",
+   "age": 30,
+   "ht": "6'6",
+   "wt": 312,
+   "exp": 9,
+   "col": "Auburn",
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Braden Smith"
+   "bk": "Trent Brown"
   },
   {
    "u": "off",
@@ -974,16 +974,16 @@
    },
    {
     "u": "off",
-    "n": 78,
-    "name": "Nate Thomas",
-    "short": "Thomas",
+    "n": 77,
+    "name": "Trent Brown",
+    "short": "Brown",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 25,
-    "ht": "6'5",
-    "wt": 330,
-    "exp": 3,
-    "col": "Louisiana",
+    "age": 33,
+    "ht": "6'8",
+    "wt": 380,
+    "exp": 12,
+    "col": "Florida",
     "st": [],
     "desc": "LT"
    },
@@ -1019,21 +1019,6 @@
    },
    {
     "u": "off",
-    "n": 71,
-    "name": "Braden Smith",
-    "short": "Smith",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 30,
-    "ht": "6'6",
-    "wt": 312,
-    "exp": 9,
-    "col": "Auburn",
-    "st": [],
-    "desc": "RT"
-   },
-   {
-    "u": "off",
     "n": 1,
     "name": "Tank Dell",
     "short": "Dell",
@@ -1059,6 +1044,35 @@
      ]
     ],
     "desc": "WR · 383 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 14,
+    "name": "Kayshon Boutte",
+    "short": "Boutte",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 24,
+    "ht": "6'0",
+    "wt": 197,
+    "exp": 4,
+    "col": "LSU",
+    "st": [
+     [
+      "359",
+      "Receiving yards"
+     ],
+     [
+      "21",
+      "Receptions"
+     ],
+     [
+      "3",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Out · Coach's Decision",
+    "desc": "WR · 359 rec yds"
    }
   ],
   "def": [

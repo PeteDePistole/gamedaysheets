@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to DET 24–27; now 10–4"
@@ -461,7 +461,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Myles Price",
+   "bk": "Cody White",
    "note": "league leader with 929 receiving yards and 75 catches"
   },
   {
@@ -492,33 +492,38 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Cody White"
+   "bk": "Tai Felton"
   },
   {
    "u": "off",
-   "n": 13,
-   "name": "Tai Felton",
-   "short": "Felton",
+   "n": 4,
+   "name": "Myles Price",
+   "short": "Price",
    "pos": "WR",
    "role": "Wide receiver (slot)",
-   "age": 23,
-   "ht": "6'1",
-   "wt": 186,
+   "age": 25,
+   "ht": "5'9",
+   "wt": 183,
    "exp": 2,
-   "col": "Maryland",
+   "col": "Indiana",
    "st": [
     [
-     "155",
+     "127",
      "Receiving yards"
     ],
     [
-     "16",
+     "17",
      "Receptions"
+    ],
+    [
+     "1",
+     "Receiving TDs"
     ]
    ],
    "x": 19,
    "y": 54,
-   "bk": "Jeshaun Jones"
+   "bk": "Jeshaun Jones",
+   "note": "questionable with a groin issue; contributed 107 receiving yards on KR/PR duties"
   },
   {
    "u": "def",
@@ -1055,28 +1060,27 @@
    },
    {
     "u": "off",
-    "n": 82,
-    "name": "Jeshaun Jones",
-    "short": "Jones",
+    "n": 13,
+    "name": "Tai Felton",
+    "short": "Felton",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 26,
+    "age": 23,
     "ht": "6'1",
-    "wt": 188,
-    "exp": 1,
+    "wt": 186,
+    "exp": 2,
     "col": "Maryland",
     "st": [
      [
-      "40",
+      "155",
       "Receiving yards"
      ],
      [
-      "2",
+      "16",
       "Receptions"
      ]
     ],
-    "inj": "Out · Coach's Decision",
-    "desc": "WR · 40 rec yds"
+    "desc": "WR · 155 rec yds"
    }
   ],
   "def": [

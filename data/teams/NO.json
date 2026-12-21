@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat TB 32–20; now 4–10",
@@ -365,7 +365,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Asim Richards"
+   "bk": "Mason Murphy"
   },
   {
    "u": "off",
@@ -993,18 +993,17 @@
    },
    {
     "u": "off",
-    "n": 72,
-    "name": "Asim Richards",
-    "short": "Richards",
+    "n": 74,
+    "name": "Mason Murphy",
+    "short": "Murphy",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 26,
-    "ht": "6'4",
-    "wt": 307,
-    "exp": 4,
-    "col": "North Carolina",
+    "age": 24,
+    "ht": "6'5",
+    "wt": 315,
+    "exp": 0,
+    "col": "Auburn",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "LT"
    },
    {
@@ -1039,21 +1038,6 @@
    },
    {
     "u": "off",
-    "n": 74,
-    "name": "Mason Murphy",
-    "short": "Murphy",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 24,
-    "ht": "6'5",
-    "wt": 315,
-    "exp": 0,
-    "col": "Auburn",
-    "st": [],
-    "desc": "RT"
-   },
-   {
-    "u": "off",
     "n": 13,
     "name": "Cedric Tillman",
     "short": "Tillman",
@@ -1075,6 +1059,35 @@
      ]
     ],
     "desc": "WR · 2 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 18,
+    "name": "Bryce Lance",
+    "short": "Lance",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 204,
+    "exp": 0,
+    "col": "North Dakota State",
+    "st": [
+     [
+      "78",
+      "Receiving yards"
+     ],
+     [
+      "9",
+      "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Out · Coach's Decision",
+    "desc": "WR · 78 rec yds"
    }
   ],
   "def": [

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to NO 20–32; now 5–9"
@@ -347,7 +347,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Bauer Sharp",
+   "bk": "Payne Durham",
    "note": "Caught the walk‑off 10‑yard TD, finishing the season with 402 receiving yards"
   },
   {
@@ -463,34 +463,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Jalen McMillan",
+   "bk": "Tez Johnson",
    "note": "Team leader in receiving yards with 466 and 50 catches"
-  },
-  {
-   "u": "off",
-   "n": 14,
-   "name": "Chris Godwin Jr.",
-   "short": "Godwin Jr.",
-   "pos": "WR",
-   "role": "Wide receiver (Z)",
-   "age": 30,
-   "ht": "6'1",
-   "wt": 209,
-   "exp": 10,
-   "col": "Penn State",
-   "st": [
-    [
-     "345",
-     "Receiving yards"
-    ],
-    [
-     "41",
-     "Receptions"
-    ]
-   ],
-   "x": 93,
-   "y": 46,
-   "bk": "Tez Johnson"
   },
   {
    "u": "off",
@@ -498,7 +472,7 @@
    "name": "Ted Hurst III",
    "short": "Hurst III",
    "pos": "WR",
-   "role": "Wide receiver (slot)",
+   "role": "Wide receiver (Z)",
    "age": 22,
    "ht": "6'3",
    "wt": 185,
@@ -515,6 +489,36 @@
     ],
     [
      "5",
+     "Receiving TDs"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Chris Godwin Jr."
+  },
+  {
+   "u": "off",
+   "n": 11,
+   "name": "Jalen McMillan",
+   "short": "McMillan",
+   "pos": "WR",
+   "role": "Wide receiver (slot)",
+   "age": 25,
+   "ht": "6'1",
+   "wt": 192,
+   "exp": 3,
+   "col": "Washington",
+   "st": [
+    [
+     "47",
+     "Receiving yards"
+    ],
+    [
+     "5",
+     "Receptions"
+    ],
+    [
+     "1",
      "Receiving TDs"
     ]
    ],
@@ -981,27 +985,27 @@
    },
    {
     "u": "off",
-    "n": 84,
-    "name": "Bauer Sharp",
-    "short": "Sharp",
+    "n": 87,
+    "name": "Payne Durham",
+    "short": "Durham",
     "pos": "TE",
     "role": "Tight end",
-    "age": 23,
-    "ht": "6'4",
-    "wt": 246,
-    "exp": 0,
-    "col": "LSU",
+    "age": 26,
+    "ht": "6'5",
+    "wt": 255,
+    "exp": 4,
+    "col": "Purdue",
     "st": [
      [
-      "104",
+      "16",
       "Receiving yards"
      ],
      [
-      "8",
+      "3",
       "Receptions"
      ]
     ],
-    "desc": "TE · 104 rec yds"
+    "desc": "TE · 16 rec yds"
    },
    {
     "u": "off",
@@ -1050,31 +1054,27 @@
    },
    {
     "u": "off",
-    "n": 11,
-    "name": "Jalen McMillan",
-    "short": "McMillan",
+    "n": 14,
+    "name": "Chris Godwin Jr.",
+    "short": "Godwin Jr.",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 25,
+    "age": 30,
     "ht": "6'1",
-    "wt": 192,
-    "exp": 3,
-    "col": "Washington",
+    "wt": 209,
+    "exp": 10,
+    "col": "Penn State",
     "st": [
      [
-      "47",
+      "345",
       "Receiving yards"
      ],
      [
-      "5",
+      "41",
       "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 47 rec yds"
+    "desc": "WR · 345 rec yds"
    },
    {
     "u": "off",

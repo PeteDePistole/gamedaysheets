@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to ATL 21–22; now 6–7–1"
@@ -457,7 +457,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Van Jefferson",
+   "bk": "Jaden Bradley",
    "note": "Only Washington receiver with more than one catch in the win"
   },
   {
@@ -488,7 +488,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Jaden Bradley",
+   "bk": "Van Jefferson",
    "note": "Led the team with 480 receiving yards; listed as questionable with a meniscus issue"
   },
   {
@@ -1020,6 +1020,30 @@
    },
    {
     "u": "off",
+    "n": 86,
+    "name": "Jaden Bradley",
+    "short": "Bradley",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 195,
+    "exp": 0,
+    "col": "UNLV",
+    "st": [
+     [
+      "20",
+      "Receiving yards"
+     ],
+     [
+      "2",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 20 rec yds"
+   },
+   {
+    "u": "off",
     "n": 12,
     "name": "Van Jefferson",
     "short": "Jefferson",
@@ -1045,30 +1069,6 @@
      ]
     ],
     "desc": "WR · 89 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 86,
-    "name": "Jaden Bradley",
-    "short": "Bradley",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 23,
-    "ht": "6'4",
-    "wt": 195,
-    "exp": 0,
-    "col": "UNLV",
-    "st": [
-     [
-      "20",
-      "Receiving yards"
-     ],
-     [
-      "2",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 20 rec yds"
    },
    {
     "u": "off",

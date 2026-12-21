@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to SEA 17–25; now 4–10",
@@ -390,20 +390,20 @@
   },
   {
    "u": "off",
-   "n": 66,
-   "name": "Drew Kendall",
-   "short": "Kendall",
+   "n": 61,
+   "name": "Willie Lampkin",
+   "short": "Lampkin",
    "pos": "C",
    "role": "Center",
-   "age": 25,
-   "ht": "6'4",
-   "wt": 308,
+   "age": 24,
+   "ht": "5'11",
+   "wt": 290,
    "exp": 2,
-   "col": "Boston College",
+   "col": "North Carolina",
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Willie Lampkin"
+   "bk": "Drew Kendall"
   },
   {
    "u": "off",
@@ -1006,18 +1006,18 @@
    },
    {
     "u": "off",
-    "n": 61,
-    "name": "Willie Lampkin",
-    "short": "Lampkin",
-    "pos": "LG",
-    "role": "Left guard",
-    "age": 24,
-    "ht": "5'11",
-    "wt": 290,
+    "n": 66,
+    "name": "Drew Kendall",
+    "short": "Kendall",
+    "pos": "C",
+    "role": "Center",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 308,
     "exp": 2,
-    "col": "North Carolina",
+    "col": "Boston College",
     "st": [],
-    "desc": "LG"
+    "desc": "C"
    },
    {
     "u": "off",

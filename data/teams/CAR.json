@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat CIN 45–20; now 8–6"
@@ -367,21 +367,20 @@
   },
   {
    "u": "off",
-   "n": 68,
-   "name": "Damien Lewis",
-   "short": "Lewis",
+   "n": 50,
+   "name": "Robert Hunt",
+   "short": "Hunt",
    "pos": "LG",
    "role": "Left guard",
-   "age": 29,
-   "ht": "6'2",
-   "wt": 327,
+   "age": 30,
+   "ht": "6'6",
+   "wt": 323,
    "exp": 7,
-   "col": "LSU",
+   "col": "Louisiana",
    "st": [],
    "x": 40,
    "y": 48,
-   "bk": "Torricelli Simpkins III",
-   "note": "has been a key part of the interior line this season"
+   "bk": "Torricelli Simpkins III"
   },
   {
    "u": "off",
@@ -398,24 +397,25 @@
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Sam Hecht"
+   "bk": "Torricelli Simpkins III"
   },
   {
    "u": "off",
-   "n": 50,
-   "name": "Robert Hunt",
-   "short": "Hunt",
+   "n": 68,
+   "name": "Damien Lewis",
+   "short": "Lewis",
    "pos": "RG",
    "role": "Right guard",
-   "age": 30,
-   "ht": "6'6",
-   "wt": 323,
+   "age": 29,
+   "ht": "6'2",
+   "wt": 327,
    "exp": 7,
-   "col": "Louisiana",
+   "col": "LSU",
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Torricelli Simpkins III"
+   "bk": "Torricelli Simpkins III",
+   "note": "has been a key part of the interior line this season"
   },
   {
    "u": "off",
@@ -462,7 +462,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "John Metchie III",
+   "bk": "Brycen Tremayne",
    "note": "led the team with 973 receiving yards this season"
   },
   {
@@ -498,24 +498,28 @@
   },
   {
    "u": "off",
-   "n": 87,
-   "name": "Brycen Tremayne",
-   "short": "Tremayne",
+   "n": 13,
+   "name": "John Metchie III",
+   "short": "Metchie III",
    "pos": "WR",
    "role": "Wide receiver (slot)",
-   "age": 27,
-   "ht": "6'4",
-   "wt": 212,
-   "exp": 2,
-   "col": "Stanford",
+   "age": 26,
+   "ht": "5'11",
+   "wt": 187,
+   "exp": 4,
+   "col": "Alabama",
    "st": [
     [
-     "138",
+     "273",
      "Receiving yards"
     ],
     [
-     "9",
+     "22",
      "Receptions"
+    ],
+    [
+     "2",
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -1015,47 +1019,27 @@
    },
    {
     "u": "off",
-    "n": 75,
-    "name": "Sam Hecht",
-    "short": "Hecht",
-    "pos": "C",
-    "role": "Center",
-    "age": 23,
-    "ht": "6'4",
-    "wt": 303,
-    "exp": 0,
-    "col": "Kansas State",
-    "st": [],
-    "inj": "Out · Coach's Decision",
-    "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 13,
-    "name": "John Metchie III",
-    "short": "Metchie III",
+    "n": 87,
+    "name": "Brycen Tremayne",
+    "short": "Tremayne",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 26,
-    "ht": "5'11",
-    "wt": 187,
-    "exp": 4,
-    "col": "Alabama",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 212,
+    "exp": 2,
+    "col": "Stanford",
     "st": [
      [
-      "273",
+      "138",
       "Receiving yards"
      ],
      [
-      "22",
+      "9",
       "Receptions"
-     ],
-     [
-      "2",
-      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 273 rec yds"
+    "desc": "WR · 138 rec yds"
    },
    {
     "u": "off",
@@ -1080,6 +1064,31 @@
      ]
     ],
     "desc": "WR · 27 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Xavier Legette",
+    "short": "Legette",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 227,
+    "exp": 3,
+    "col": "South Carolina",
+    "st": [
+     [
+      "64",
+      "Receiving yards"
+     ],
+     [
+      "2",
+      "Receptions"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 64 rec yds"
    }
   ],
   "def": [

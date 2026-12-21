@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat HOU 16–10; now 10–4",
@@ -466,7 +466,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Brian Thomas Jr.",
+   "bk": "Josh Cameron",
    "note": "Led the team with 748 receiving yards this season"
   },
   {
@@ -502,23 +502,23 @@
   },
   {
    "u": "off",
-   "n": 19,
-   "name": "Josh Cameron",
-   "short": "Cameron",
+   "n": 7,
+   "name": "Brian Thomas Jr.",
+   "short": "Thomas Jr.",
    "pos": "WR",
    "role": "Wide receiver (slot)",
-   "age": 23,
-   "ht": "6'1",
-   "wt": 224,
-   "exp": 0,
-   "col": "Baylor",
+   "age": 24,
+   "ht": "6'2",
+   "wt": 209,
+   "exp": 3,
+   "col": "LSU",
    "st": [
     [
-     "381",
+     "181",
      "Receiving yards"
     ],
     [
-     "29",
+     "16",
      "Receptions"
     ],
     [
@@ -1028,34 +1028,6 @@
     "col": "West Virginia",
     "st": [],
     "desc": "RG"
-   },
-   {
-    "u": "off",
-    "n": 7,
-    "name": "Brian Thomas Jr.",
-    "short": "Thomas Jr.",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 24,
-    "ht": "6'2",
-    "wt": 209,
-    "exp": 3,
-    "col": "LSU",
-    "st": [
-     [
-      "181",
-      "Receiving yards"
-     ],
-     [
-      "16",
-      "Receptions"
-     ],
-     [
-      "3",
-      "Receiving TDs"
-     ]
-    ],
-    "desc": "WR · 181 rec yds"
    },
    {
     "u": "off",

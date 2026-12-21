@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:18:58+02:00",
+  "updated": "2026-12-21T17:59:17+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat DAL 30–23; now 8–6"
@@ -319,19 +319,19 @@
   },
   {
    "u": "off",
-   "n": 89,
-   "name": "Tyler Higbee",
-   "short": "Higbee",
+   "n": 84,
+   "name": "Colby Parkinson",
+   "short": "Parkinson",
    "pos": "TE",
    "role": "Tight end",
-   "age": 33,
-   "ht": "6'6",
-   "wt": 253,
-   "exp": 11,
-   "col": "Western Kentucky",
+   "age": 27,
+   "ht": "6'7",
+   "wt": 266,
+   "exp": 7,
+   "col": "Stanford",
    "st": [
     [
-     "392",
+     "269",
      "Receiving yards"
     ],
     [
@@ -339,13 +339,13 @@
      "Receptions"
     ],
     [
-     "2",
+     "1",
      "Receiving TDs"
     ]
    ],
    "x": 80,
    "y": 48,
-   "bk": "Colby Parkinson"
+   "bk": "Tyler Higbee"
   },
   {
    "u": "off",
@@ -460,37 +460,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "CJ Daniels"
-  },
-  {
-   "u": "off",
-   "n": 14,
-   "name": "Xavier Smith",
-   "short": "Smith",
-   "pos": "WR",
-   "role": "Wide receiver (Z)",
-   "age": 29,
-   "ht": "5'9",
-   "wt": 180,
-   "exp": 3,
-   "col": "Florida A&M",
-   "st": [
-    [
-     "59",
-     "Receiving yards"
-    ],
-    [
-     "6",
-     "Receptions"
-    ],
-    [
-     "1",
-     "Receiving TDs"
-    ]
-   ],
-   "x": 93,
-   "y": 46,
-   "bk": "Brennan Presley"
+   "bk": "Xavier Smith"
   },
   {
    "u": "off",
@@ -498,7 +468,7 @@
    "name": "Tutu Atwell",
    "short": "Atwell",
    "pos": "WR",
-   "role": "Wide receiver (slot)",
+   "role": "Wide receiver (Z)",
    "age": 27,
    "ht": "5'9",
    "wt": 165,
@@ -511,6 +481,32 @@
     ],
     [
      "12",
+     "Receptions"
+    ]
+   ],
+   "x": 93,
+   "y": 46,
+   "bk": "Brennan Presley"
+  },
+  {
+   "u": "off",
+   "n": 6,
+   "name": "CJ Daniels",
+   "short": "Daniels",
+   "pos": "WR",
+   "role": "Wide receiver (slot)",
+   "age": 24,
+   "ht": "6'2",
+   "wt": 202,
+   "exp": 0,
+   "col": "Miami",
+   "st": [
+    [
+     "54",
+     "Receiving yards"
+    ],
+    [
+     "3",
      "Receptions"
     ]
    ],
@@ -943,19 +939,19 @@
    },
    {
     "u": "off",
-    "n": 84,
-    "name": "Colby Parkinson",
-    "short": "Parkinson",
+    "n": 89,
+    "name": "Tyler Higbee",
+    "short": "Higbee",
     "pos": "TE",
     "role": "Tight end",
-    "age": 27,
-    "ht": "6'7",
-    "wt": 266,
-    "exp": 7,
-    "col": "Stanford",
+    "age": 33,
+    "ht": "6'6",
+    "wt": 253,
+    "exp": 11,
+    "col": "Western Kentucky",
     "st": [
      [
-      "269",
+      "392",
       "Receiving yards"
      ],
      [
@@ -963,11 +959,11 @@
       "Receptions"
      ],
      [
-      "1",
+      "2",
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 269 rec yds"
+    "desc": "TE · 392 rec yds"
    },
    {
     "u": "off",
@@ -1016,30 +1012,6 @@
    },
    {
     "u": "off",
-    "n": 6,
-    "name": "CJ Daniels",
-    "short": "Daniels",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 24,
-    "ht": "6'2",
-    "wt": 202,
-    "exp": 0,
-    "col": "Miami",
-    "st": [
-     [
-      "54",
-      "Receiving yards"
-     ],
-     [
-      "3",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 54 rec yds"
-   },
-   {
-    "u": "off",
     "n": 81,
     "name": "Brennan Presley",
     "short": "Presley",
@@ -1053,6 +1025,35 @@
     "st": [],
     "inj": "Out · Coach's Decision",
     "desc": "WR"
+   },
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Davante Adams",
+    "short": "Adams",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 33,
+    "ht": "6'1",
+    "wt": 204,
+    "exp": 13,
+    "col": "Fresno State",
+    "st": [
+     [
+      "480",
+      "Receiving yards"
+     ],
+     [
+      "30",
+      "Receptions"
+     ],
+     [
+      "4",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 480 rec yds"
    }
   ],
   "def": [
