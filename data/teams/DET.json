@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T03:43:03+02:00",
+  "updated": "2026-12-21T06:08:04+02:00",
   "status": "Before Week 15",
   "changes": [
    "Jahmyr Gibbs listed as questionable (ankle) after resting in week 14",
@@ -462,6 +462,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Out · Right Ribs",
    "x": 7,
    "y": 46,
    "bk": "Tay Martin"
@@ -1137,7 +1138,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Shoulder",
+    "inj": "Out",
     "desc": "DE · 17 tackles"
    },
    {
