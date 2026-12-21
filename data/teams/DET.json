@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
+  "updated": "2026-12-21T03:43:03+02:00",
   "status": "Before Week 15",
   "changes": [
    "Jahmyr Gibbs listed as questionable (ankle) after resting in week 14",
@@ -28,7 +28,7 @@
   "opp": "MIN",
   "title": "Minnesota Vikings (10–3)",
   "when": "Sun, Dec 20 · 8:20 PM ET · NBC",
-  "short": "SUN 12/20",
+  "short": "LIVE",
   "kick": "2026-12-21T01:20Z"
  },
  "games": [
@@ -211,7 +211,7 @@
    "wk": 15,
    "opp": "@MIN",
    "id": "401873138",
-   "label": "SUN 12/20",
+   "label": "LIVE",
    "kick": "2026-12-21T01:20Z",
    "upcoming": true,
    "head": "Lions visit Vikings in battle for NFC North lead",
@@ -961,7 +961,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Concussion",
     "desc": "RB · 267 rush yds"
    },
    {

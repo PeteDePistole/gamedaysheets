@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-21T03:43:03+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Raiders fell to 5-8 after a 41-18 loss at home to the Chargers",
-   "Offensive line has three players listed as questionable (Spencer Burford, Trey Zuhn III, Jack Bech)",
-   "Brock Bowers returned from ankle injury but is now questionable again",
-   "Defensive sack total remains at 29, with Maxx Crosby leading at 5.5",
-   "Field goal accuracy improved to 90.6% (29 of 32) this season"
+   "Week 15: Lost to DEN 30–31; now 5–9"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "AFC West",
   "coach": "Klint Kubiak",
   "season": 2026,
-  "record": "5–8",
-  "ppg": "23.8",
-  "papg": "29.3",
+  "record": "5–9",
+  "ppg": "24.2",
+  "papg": "29.4",
   "color": "#000000",
   "color2": "#a5acaf"
  },
  "next": {
-  "week": 15,
-  "opp": "DEN",
-  "title": "Denver Broncos (10–3)",
-  "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T21:25Z"
+  "week": 16,
+  "opp": "TEN",
+  "title": "Tennessee Titans (3–11)",
+  "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T21:05Z"
  },
  "games": [
   {
@@ -209,15 +205,13 @@
    "wk": 15,
    "opp": "DEN",
    "id": "401873137",
-   "label": "LIVE",
-   "kick": "2026-12-20T21:25Z",
-   "upcoming": true,
-   "head": "Raiders vs. Broncos: AFC West showdown at Allegiant",
-   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-   "preview": [
-    "The Las Vegas Raiders (5-8) host the Denver Broncos (10-3) on Sunday. Both teams are fighting for AFC West positioning, with Denver sitting atop the division and Las Vegas looking to climb out of the bottom half.",
-    "Key matchups include the Raiders' struggling offensive line versus Denver's pass rush anchored by OLB Jonathon Cooper (questionable, ankle). Watch rookie QB Fernando Mendoza's ability to avoid the five sacks he took last week, and whether TE Brock Bowers can stay healthy and provide a reliable target.",
-    "Injury concerns for Las Vegas: Brock Bowers (ankle), Jack Bech (concussion), Trey Zuhn III (illness) and Jalen Nailor (knee) are all listed as questionable. Denver will be without TE Caleb Lohner (foot) and DE Sai'vion Jones (hamstring) on IR."
+   "pf": 30,
+   "pa": 31,
+   "head": "Fernando Mendoza throws for 224 yards, 2 TDs",
+   "recap": [
+    "The Las Vegas Raiders fell to the Denver Broncos 31–30 at Allegiant Stadium.",
+    "Raiders: Fernando Mendoza 17/24, 224 yds, 2 TD, 1 INT; Fernando Mendoza 4 car, 70 yds, 1 TD; Brock Bowers 9 rec, 110 yds.",
+    "Record after the game: 5–9."
    ]
   },
   {
@@ -226,8 +220,13 @@
    "id": "401873152",
    "label": "SUN 12/27",
    "kick": "2026-12-27T21:05Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 4:05 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. Tennessee Titans (3–11)",
+   "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
+   "preview": [
+    "The Las Vegas Raiders (5–9) host the Tennessee Titans (3–11) at Allegiant Stadium.",
+    "Las Vegas Raiders: 3rd in AFC West. Tennessee Titans: 14th in the AFC."
+   ]
   },
   {
    "wk": 17,
@@ -262,19 +261,19 @@
    "col": "Indiana",
    "st": [
     [
-     "843",
+     "1,067",
      "Passing yards"
     ],
     [
-     "4",
+     "6",
      "Passing TDs"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ],
     [
-     "76",
+     "146",
      "Rushing yards"
     ]
    ],
@@ -297,7 +296,7 @@
    "col": "Boise State",
    "st": [
     [
-     "555",
+     "594",
      "Rushing yards"
     ],
     [
@@ -305,11 +304,11 @@
      "Rushing TDs"
     ],
     [
-     "58",
+     "62",
      "Receptions"
     ],
     [
-     "602",
+     "688",
      "Receiving yards"
     ]
    ],
@@ -331,11 +330,11 @@
    "col": "Georgia",
    "st": [
     [
-     "731",
+     "841",
      "Receiving yards"
     ],
     [
-     "53",
+     "62",
      "Receptions"
     ],
     [
@@ -412,10 +411,10 @@
    "exp": 0,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Questionable · illness",
+   "inj": "Questionable · Illness",
    "x": 60,
    "y": 48,
-   "bk": "Caleb Rogers",
+   "bk": "Bryce Cabeldue",
    "note": "Starting right guard listed as questionable with an illness"
   },
   {
@@ -449,15 +448,15 @@
    "col": "Cincinnati",
    "st": [
     [
-     "699",
+     "709",
      "Receiving yards"
     ],
     [
-     "42",
+     "44",
      "Receptions"
     ],
     [
-     "5",
+     "6",
      "Receiving TDs"
     ]
    ],
@@ -522,7 +521,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out · Concussion",
    "x": 19,
    "y": 54,
    "bk": "Malik Benson",
@@ -542,7 +541,7 @@
    "col": "UConn",
    "st": [
     [
-     "25",
+     "26",
      "Tackles"
     ],
     [
@@ -568,7 +567,7 @@
    "col": "Vanderbilt",
    "st": [
     [
-     "24",
+     "26",
      "Tackles"
     ],
     [
@@ -594,7 +593,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "20",
+     "24",
      "Tackles"
     ],
     [
@@ -620,7 +619,7 @@
    "col": "Eastern Michigan",
    "st": [
     [
-     "37",
+     "42",
      "Tackles"
     ],
     [
@@ -647,7 +646,7 @@
    "col": "Georgia",
    "st": [
     [
-     "139",
+     "148",
      "Tackles"
     ],
     [
@@ -678,7 +677,7 @@
    "col": "Georgia",
    "st": [
     [
-     "102",
+     "109",
      "Tackles"
     ],
     [
@@ -704,7 +703,7 @@
    "col": "Michigan",
    "st": [
     [
-     "36",
+     "38",
      "Tackles"
     ],
     [
@@ -731,7 +730,7 @@
    "col": "Georgia",
    "st": [
     [
-     "52",
+     "54",
      "Tackles"
     ],
     [
@@ -757,7 +756,7 @@
    "col": "Southern Illinois",
    "st": [
     [
-     "90",
+     "91",
      "Tackles"
     ],
     [
@@ -787,7 +786,7 @@
    "col": "Arizona",
    "st": [
     [
-     "58",
+     "61",
      "Tackles"
     ],
     [
@@ -813,11 +812,11 @@
    "col": "Tennessee",
    "st": [
     [
-     "16",
+     "21",
      "Tackles"
     ],
     [
-     "1",
+     "3",
      "Interceptions"
     ]
    ],
@@ -948,7 +947,7 @@
     "col": "Arkansas",
     "st": [
      [
-      "417",
+      "481",
       "Rushing yards"
      ],
      [
@@ -964,7 +963,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 417 rush yds"
+    "desc": "RB · 481 rush yds"
    },
    {
     "u": "off",
@@ -980,11 +979,11 @@
     "col": "Notre Dame",
     "st": [
      [
-      "508",
+      "526",
       "Receiving yards"
      ],
      [
-      "50",
+      "52",
       "Receptions"
      ],
      [
@@ -992,7 +991,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 508 rec yds"
+    "desc": "TE · 526 rec yds"
    },
    {
     "u": "off",
@@ -1022,22 +1021,8 @@
     "exp": 2,
     "col": "Kansas",
     "st": [],
+    "inj": "Questionable · Undisclosed",
     "desc": "LG"
-   },
-   {
-    "u": "off",
-    "n": 76,
-    "name": "Caleb Rogers",
-    "short": "Rogers",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 25,
-    "ht": "6'4",
-    "wt": 312,
-    "exp": 2,
-    "col": "Texas Tech",
-    "st": [],
-    "desc": "RG"
    },
    {
     "u": "off",
@@ -1143,7 +1128,7 @@
     "col": "Buffalo",
     "st": [
      [
-      "14",
+      "16",
       "Tackles"
      ],
      [
@@ -1151,7 +1136,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 14 tackles"
+    "desc": "OLB · 16 tackles"
    },
    {
     "u": "def",
@@ -1167,11 +1152,11 @@
     "col": "Ohio State",
     "st": [
      [
-      "29",
+      "33",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 29 tackles"
+    "desc": "ILB · 33 tackles"
    },
    {
     "u": "def",
@@ -1187,11 +1172,11 @@
     "col": "Minnesota",
     "st": [
      [
-      "11",
+      "13",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 11 tackles"
+    "desc": "ILB · 13 tackles"
    },
    {
     "u": "def",
@@ -1251,19 +1236,19 @@
   "receiving": [
    [
     "Brock Bowers",
-    731
+    841
    ],
    [
     "Tre Tucker",
-    699
+    709
    ],
    [
     "Ashton Jeanty",
-    602
+    688
    ],
    [
     "Michael Mayer",
-    508
+    526
    ],
    [
     "Jack Bech",
@@ -1273,15 +1258,15 @@
   "rushing": [
    [
     "Ashton Jeanty",
-    555
+    594
    ],
    [
     "Mike Washington Jr.",
-    417
+    481
    ],
    [
     "Fernando Mendoza",
-    76
+    146
    ],
    [
     "Dylan Laube",
@@ -1295,11 +1280,11 @@
  },
  "kpis": [
   [
-   "334.5",
+   "339.4",
    "passing yards per game"
   ],
   [
-   "81.2",
+   "88.1",
    "rushing yards per game"
   ],
   [
@@ -1307,47 +1292,31 @@
    "sacks by the defense"
   ],
   [
-   "19",
-   "takeaways (9 INT, 10 fumble recoveries)"
+   "21",
+   "takeaways (11 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "5-8",
-   "current record after week 14"
+   "-73",
+   "point differential (339 scored, 412 allowed)"
   ],
   [
-   "-72",
-   "point differential (points scored minus allowed)"
-  ],
-  [
-   "1–5",
-   "home record"
-  ],
-  [
-   "4–3",
-   "road record"
-  ],
-  [
-   "29",
-   "total sacks recorded by the defense"
-  ],
-  [
-   "19",
-   "total takeaways (9 INT, 10 fumble recoveries)"
-  ],
-  [
-   "-72",
-   "point differential (309 scored, 381 allowed)"
-  ],
-  [
-   "1–5",
+   "1–6",
    "at home"
   ],
   [
    "4–3",
    "on the road"
+  ],
+  [
+   "2",
+   "straight losses"
+  ],
+  [
+   "91.4%",
+   "field goals made (32 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

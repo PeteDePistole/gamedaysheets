@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
+  "updated": "2026-12-21T03:43:03+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat PHI 25–17; now 9–5",
@@ -24,7 +24,7 @@
  "next": {
   "week": 16,
   "opp": "LAR",
-  "title": "Los Angeles Rams (7–6)",
+  "title": "Los Angeles Rams (8–6)",
   "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
   "short": "FRI 12/25",
   "kick": "2026-12-26T01:15Z"
@@ -224,10 +224,10 @@
    "label": "FRI 12/25",
    "kick": "2026-12-26T01:15Z",
    "upcoming": true,
-   "head": "vs. Los Angeles Rams (7–6)",
+   "head": "vs. Los Angeles Rams (8–6)",
    "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
    "preview": [
-    "The Seattle Seahawks (9–5) host the Los Angeles Rams (7–6) at Lumen Field.",
+    "The Seattle Seahawks (9–5) host the Los Angeles Rams (8–6) at Lumen Field.",
     "Seattle Seahawks: 2nd in NFC West. Los Angeles Rams: 3rd in NFC West."
    ]
   },

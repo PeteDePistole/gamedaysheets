@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
+  "updated": "2026-12-21T03:43:03+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Tied BAL 13–13 in overtime; now 8–5–1"
@@ -263,7 +263,7 @@
    "col": "Oklahoma State",
    "st": [
     [
-     "661",
+     "870",
      "Passing yards"
     ],
     [
@@ -275,7 +275,7 @@
      "Interceptions"
     ],
     [
-     "18",
+     "37",
      "Rushing yards"
     ]
    ],
@@ -298,7 +298,7 @@
    "col": "Oklahoma State",
    "st": [
     [
-     "898",
+     "917",
      "Rushing yards"
     ],
     [
@@ -306,11 +306,11 @@
      "Rushing TDs"
     ],
     [
-     "39",
+     "41",
      "Receptions"
     ],
     [
-     "367",
+     "377",
      "Receiving yards"
     ]
    ],
@@ -333,11 +333,11 @@
    "col": "Penn State",
    "st": [
     [
-     "390",
+     "432",
      "Receiving yards"
     ],
     [
-     "41",
+     "46",
      "Receptions"
     ],
     [
@@ -449,11 +449,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "620",
+     "687",
      "Receiving yards"
     ],
     [
-     "46",
+     "52",
      "Receptions"
     ],
     [
@@ -480,11 +480,11 @@
    "col": "Alabama",
    "st": [
     [
-     "415",
+     "461",
      "Receiving yards"
     ],
     [
-     "43",
+     "49",
      "Receptions"
     ],
     [
@@ -510,11 +510,11 @@
    "col": "USC",
    "st": [
     [
-     "132",
+     "131",
      "Receiving yards"
     ],
     [
-     "11",
+     "12",
      "Receptions"
     ]
    ],
@@ -536,7 +536,7 @@
    "col": "Iowa",
    "st": [
     [
-     "33",
+     "34",
      "Tackles"
     ],
     [
@@ -562,7 +562,7 @@
    "col": "Wisconsin",
    "st": [
     [
-     "32",
+     "33",
      "Tackles"
     ],
     [
@@ -588,7 +588,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "44",
+     "46",
      "Tackles"
     ],
     [
@@ -619,11 +619,11 @@
    "col": "Wisconsin",
    "st": [
     [
-     "35",
+     "39",
      "Tackles"
     ],
     [
-     "8.5",
+     "11.5",
      "Sacks"
     ],
     [
@@ -650,7 +650,7 @@
    "col": "NC State",
    "st": [
     [
-     "118",
+     "129",
      "Tackles"
     ],
     [
@@ -680,7 +680,7 @@
    "col": "LSU",
    "st": [
     [
-     "96",
+     "105",
      "Tackles"
     ],
     [
@@ -710,7 +710,7 @@
    "col": "Charlotte",
    "st": [
     [
-     "24",
+     "26",
      "Tackles"
     ],
     [
@@ -736,7 +736,7 @@
    "col": "Georgia",
    "st": [
     [
-     "43",
+     "44",
      "Tackles"
     ],
     [
@@ -763,7 +763,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "52",
+     "56",
      "Tackles"
     ],
     [
@@ -789,11 +789,11 @@
    "col": "Penn State",
    "st": [
     [
-     "81",
+     "88",
      "Tackles"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -815,7 +815,7 @@
    "col": "Auburn",
    "st": [
     [
-     "56",
+     "61",
      "Tackles"
     ],
     [
@@ -893,11 +893,11 @@
    "col": "Notre Dame",
    "st": [
     [
-     "117",
+     "128",
      "Receiving yards"
     ],
     [
-     "8",
+     "9",
      "Receptions"
     ]
    ],
@@ -937,7 +937,7 @@
     "col": "South Carolina",
     "st": [
      [
-      "294",
+      "332",
       "Rushing yards"
      ],
      [
@@ -945,15 +945,15 @@
       "Rushing TDs"
      ],
      [
-      "24",
+      "27",
       "Receptions"
      ],
      [
-      "112",
+      "132",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 294 rush yds"
+    "desc": "RB · 332 rush yds"
    },
    {
     "u": "off",
@@ -969,11 +969,11 @@
     "col": "Georgia",
     "st": [
      [
-      "341",
+      "351",
       "Receiving yards"
      ],
      [
-      "25",
+      "26",
       "Receptions"
      ],
      [
@@ -981,7 +981,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 341 rec yds"
+    "desc": "TE · 351 rec yds"
    },
    {
     "u": "off",
@@ -1133,11 +1133,11 @@
     "col": "Notre Dame",
     "st": [
      [
-      "7",
+      "9",
       "Tackles"
      ]
     ],
-    "desc": "DE · 7 tackles"
+    "desc": "DE · 9 tackles"
    },
    {
     "u": "def",
@@ -1242,11 +1242,11 @@
     "col": "Florida State",
     "st": [
      [
-      "34",
+      "35",
       "Tackles"
      ]
     ],
-    "desc": "CB · 34 tackles"
+    "desc": "CB · 35 tackles"
    }
   ],
   "st": []
@@ -1255,33 +1255,33 @@
   "receiving": [
    [
     "DK Metcalf",
-    620
+    687
    ],
    [
     "Germie Bernard",
-    415
+    461
    ],
    [
     "Pat Freiermuth",
-    390
+    432
    ],
    [
     "Jaylen Warren",
-    367
+    377
    ],
    [
     "Darnell Washington",
-    341
+    351
    ]
   ],
   "rushing": [
    [
     "Jaylen Warren",
-    898
+    917
    ],
    [
     "Rico Dowdle",
-    294
+    332
    ],
    [
     "Lew Nichols",
@@ -1289,7 +1289,7 @@
    ],
    [
     "Mason Rudolph",
-    18
+    37
    ],
    [
     "Travis Homer",
@@ -1299,20 +1299,20 @@
  },
  "kpis": [
   [
-   "327.5",
+   "324.6",
    "passing yards per game"
   ],
   [
-   "104.2",
+   "102.4",
    "rushing yards per game"
   ],
   [
-   "34",
+   "37",
    "sacks by the defense"
   ],
   [
-   "20",
-   "takeaways (11 INT, 9 fumble recoveries)"
+   "21",
+   "takeaways (12 INT, 9 fumble recoveries)"
   ]
  ],
  "trivia": [
@@ -1329,8 +1329,8 @@
    "on the road"
   ],
   [
-   "85.3%",
-   "field goals made (29 of 34)"
+   "86.1%",
+   "field goals made (31 of 36)"
   ]
  ],
  "sources": "ESPN public API (updated automatically)."

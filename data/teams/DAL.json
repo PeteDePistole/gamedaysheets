@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-21T03:43:03+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Record fell to 5‑8 after loss to Seahawks",
-   "Defense gave up 33 sacks on the season",
-   "Field‑goal percentage at 78.6% (22 of 28) after recent miss",
-   "Jake Ferguson moved to questionable status with MCL injury",
-   "KaVontae Turpin listed as questionable with toe injury"
+   "Week 15: Lost to LAR 23–30; now 5–9",
+   "Cobie Durant (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "NFC East",
   "coach": "Brian Schottenheimer",
   "season": 2026,
-  "record": "5–8",
-  "ppg": "29.6",
+  "record": "5–9",
+  "ppg": "29.1",
   "papg": "29.8",
   "color": "#002a5c",
   "color2": "#b0b7bc"
  },
  "next": {
-  "week": 15,
-  "opp": "LAR",
-  "title": "Los Angeles Rams (7–6)",
-  "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T21:25Z"
+  "week": 16,
+  "opp": "JAX",
+  "title": "Jacksonville Jaguars (10–4)",
+  "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
+  "short": "SUN 12/27",
+  "kick": "2026-12-28T01:20Z"
  },
  "games": [
   {
@@ -211,15 +208,13 @@
    "wk": 15,
    "opp": "@LAR",
    "id": "401873136",
-   "label": "LIVE",
-   "kick": "2026-12-20T21:25Z",
-   "upcoming": true,
-   "head": "Cowboys aim to rebound at Rams in SoFi showdown",
-   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-   "preview": [
-    "Dallas (5‑8) travels to SoFi Stadium to face the Los Angeles Rams (7‑6) on Sunday. Both teams sit third in their divisions, and a win could keep the Cowboys alive for a wild‑card spot while the Rams look to solidify a playoff berth.",
-    "Key matchups include Dak Prescott versus Matthew Stafford and the Cowboys' receiving corps—CeeDee Lamb and George Pickens—against the Rams' secondary, which is dealing with injuries to CBs Trent McDuffie and Josh Wallace.",
-    "Injury concerns for Dallas: TE Jake Ferguson is questionable with an MCL sprain, and KR/PR KaVontae Turpin is questionable with a toe issue. The Rams also list several defensive players as questionable or doubtful, including OLB Myles Garrett."
+   "pf": 23,
+   "pa": 30,
+   "head": "Dak Prescott throws for 181 yards",
+   "recap": [
+    "The Dallas Cowboys fell to the Los Angeles Rams 30–23 at SoFi Stadium.",
+    "Cowboys: Dak Prescott 15/25, 181 yds; Javonte Williams 15 car, 65 yds; George Pickens 5 rec, 90 yds.",
+    "Record after the game: 5–9."
    ]
   },
   {
@@ -228,8 +223,13 @@
    "id": "401873154",
    "label": "SUN 12/27",
    "kick": "2026-12-28T01:20Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 8:20 PM ET · NBC"
+   "upcoming": true,
+   "head": "vs. Jacksonville Jaguars (10–4)",
+   "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
+   "preview": [
+    "The Dallas Cowboys (5–9) host the Jacksonville Jaguars (10–4) at AT&T Stadium.",
+    "Dallas Cowboys: 3rd in NFC East. Jacksonville Jaguars: 3rd in the AFC."
+   ]
   },
   {
    "wk": 17,
@@ -264,7 +264,7 @@
    "col": "Mississippi State",
    "st": [
     [
-     "3,533",
+     "3,714",
      "Passing yards"
     ],
     [
@@ -276,7 +276,7 @@
      "Interceptions"
     ],
     [
-     "158",
+     "206",
      "Rushing yards"
     ]
    ],
@@ -299,7 +299,7 @@
    "col": "North Carolina",
    "st": [
     [
-     "892",
+     "957",
      "Rushing yards"
     ],
     [
@@ -307,11 +307,11 @@
      "Rushing TDs"
     ],
     [
-     "34",
+     "36",
      "Receptions"
     ],
     [
-     "191",
+     "204",
      "Receiving yards"
     ]
    ],
@@ -346,7 +346,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · MCL",
+   "inj": "Out",
    "x": 80,
    "y": 48,
    "bk": "Brevyn Spann-Ford",
@@ -451,11 +451,11 @@
    "col": "Oklahoma",
    "st": [
     [
-     "1,341",
+     "1,362",
      "Receiving yards"
     ],
     [
-     "100",
+     "102",
      "Receptions"
     ],
     [
@@ -482,11 +482,11 @@
    "col": "Georgia",
    "st": [
     [
-     "870",
+     "960",
      "Receiving yards"
     ],
     [
-     "65",
+     "70",
      "Receptions"
     ],
     [
@@ -512,11 +512,11 @@
    "col": "Southeast Missouri State",
    "st": [
     [
-     "510",
+     "542",
      "Receiving yards"
     ],
     [
-     "43",
+     "48",
      "Receptions"
     ],
     [
@@ -542,7 +542,7 @@
    "col": "Alabama",
    "st": [
     [
-     "64",
+     "69",
      "Tackles"
     ],
     [
@@ -569,7 +569,7 @@
    "col": "UCLA",
    "st": [
     [
-     "34",
+     "35",
      "Tackles"
     ],
     [
@@ -595,7 +595,7 @@
    "col": "UCLA",
    "st": [
     [
-     "26",
+     "29",
      "Tackles"
     ],
     [
@@ -621,7 +621,7 @@
    "col": "Michigan",
    "st": [
     [
-     "36",
+     "37",
      "Tackles"
     ],
     [
@@ -648,7 +648,7 @@
    "col": "Florida",
    "st": [
     [
-     "55",
+     "63",
      "Tackles"
     ],
     [
@@ -678,7 +678,7 @@
    "col": "TCU",
    "st": [
     [
-     "54",
+     "57",
      "Tackles"
     ],
     [
@@ -705,7 +705,7 @@
    "col": "Boston College",
    "st": [
     [
-     "40",
+     "41",
      "Tackles"
     ],
     [
@@ -732,7 +732,7 @@
    "col": "Penn State",
    "st": [
     [
-     "16",
+     "21",
      "Tackles"
     ]
    ],
@@ -754,7 +754,7 @@
    "col": "Washington State",
    "st": [
     [
-     "26",
+     "36",
      "Tackles"
     ]
    ],
@@ -776,7 +776,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "41",
+     "44",
      "Tackles"
     ]
    ],
@@ -798,7 +798,7 @@
    "col": "South Carolina State",
    "st": [
     [
-     "28",
+     "32",
      "Tackles"
     ],
     [
@@ -806,6 +806,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Concussion",
    "x": 93,
    "y": 44,
    "bk": "Ameer Speed"
@@ -880,7 +881,7 @@
      "Receiving yards"
     ],
     [
-     "70",
+     "72",
      "Rushing yards"
     ],
     [
@@ -958,11 +959,11 @@
     "col": "Minnesota",
     "st": [
      [
-      "201",
+      "226",
       "Receiving yards"
      ],
      [
-      "21",
+      "22",
       "Receptions"
      ],
      [
@@ -970,7 +971,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 201 rec yds"
+    "desc": "TE · 226 rec yds"
    },
    {
     "u": "off",
@@ -1118,7 +1119,7 @@
     "col": "Rice",
     "st": [
      [
-      "23",
+      "24",
       "Tackles"
      ],
      [
@@ -1126,7 +1127,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 23 tackles"
+    "desc": "DE · 24 tackles"
    },
    {
     "u": "def",
@@ -1142,7 +1143,7 @@
     "col": "UCF",
     "st": [
      [
-      "16",
+      "18",
       "Tackles"
      ],
      [
@@ -1150,7 +1151,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 16 tackles"
+    "desc": "OLB · 18 tackles"
    },
    {
     "u": "def",
@@ -1166,7 +1167,7 @@
     "col": "Texas",
     "st": [
      [
-      "41",
+      "44",
       "Tackles"
      ],
      [
@@ -1178,7 +1179,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "ILB · 41 tackles"
+    "desc": "ILB · 44 tackles"
    },
    {
     "u": "def",
@@ -1215,7 +1216,7 @@
     "col": "Jackson State",
     "st": [
      [
-      "20",
+      "21",
       "Tackles"
      ],
      [
@@ -1223,7 +1224,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 20 tackles"
+    "desc": "OLB · 21 tackles"
    },
    {
     "u": "def",
@@ -1239,11 +1240,11 @@
     "col": "East Carolina",
     "st": [
      [
-      "24",
+      "31",
       "Tackles"
      ]
     ],
-    "desc": "CB · 24 tackles"
+    "desc": "CB · 31 tackles"
    }
   ],
   "st": []
@@ -1252,41 +1253,41 @@
   "receiving": [
    [
     "CeeDee Lamb",
-    1341
+    1362
    ],
    [
     "George Pickens",
-    870
+    960
    ],
    [
     "Ryan Flournoy",
-    510
+    542
    ],
    [
     "Brevyn Spann-Ford",
-    201
+    226
    ],
    [
     "Javonte Williams",
-    191
+    204
    ]
   ],
   "rushing": [
    [
     "Javonte Williams",
-    892
+    957
+   ],
+   [
+    "Dak Prescott",
+    206
    ],
    [
     "Tyler Goodson",
     163
    ],
    [
-    "Dak Prescott",
-    158
-   ],
-   [
     "KaVontae Turpin",
-    70
+    72
    ],
    [
     "Jashaun Corbin",
@@ -1296,11 +1297,11 @@
  },
  "kpis": [
   [
-   "381.8",
+   "375.6",
    "passing yards per game"
   ],
   [
-   "108.5",
+   "108.9",
    "rushing yards per game"
   ],
   [
@@ -1314,41 +1315,25 @@
  ],
  "trivia": [
   [
-   "5‑8",
-   "current overall record"
-  ],
-  [
-   "-2",
-   "point differential (385 scored, 387 allowed)"
-  ],
-  [
-   "33",
-   "sacks recorded by the defense"
-  ],
-  [
-   "10",
-   "total takeaways (5 interceptions, 5 fumble recoveries)"
-  ],
-  [
-   "2‑5",
-   "home record"
-  ],
-  [
-   "3‑3",
-   "road record"
-  ],
-  [
-   "-2",
-   "point differential (385 scored, 387 allowed)"
+   "-9",
+   "point differential (408 scored, 417 allowed)"
   ],
   [
    "2–5",
    "at home"
   ],
   [
-   "3–3",
+   "3–4",
    "on the road"
+  ],
+  [
+   "3",
+   "straight losses"
+  ],
+  [
+   "79.3%",
+   "field goals made (23 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

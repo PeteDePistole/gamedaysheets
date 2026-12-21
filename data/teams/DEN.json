@@ -1,13 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-21T03:43:03+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Extended one‑score win streak to 17 games",
-   "Improved to 10‑3 overall, 6‑0 at home",
-   "Defense recorded 37 sacks and 14 takeaways",
-   "Field‑goal accuracy rose to 85.2% (23/27)",
-   "Two straight victories (Jets, Raiders win last meeting)"
+   "Week 15: Beat LV 31–30; now 11–3",
+   "Mike McGlinchey (RT) now listed Questionable",
+   "Alex Singleton (ILB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +15,19 @@
   "division": "AFC West",
   "coach": "Sean Payton",
   "season": 2026,
-  "record": "10–3",
-  "ppg": "23.5",
-  "papg": "20.7",
+  "record": "11–3",
+  "ppg": "24.1",
+  "papg": "21.4",
   "color": "#0a2343",
   "color2": "#fc4c02"
  },
  "next": {
-  "week": 15,
-  "opp": "LV",
-  "title": "Las Vegas Raiders (5–8)",
-  "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T21:25Z"
+  "week": 16,
+  "opp": "BUF",
+  "title": "Buffalo Bills (12–2)",
+  "when": "Fri, Dec 25 · 4:30 PM ET · Netflix",
+  "short": "FRI 12/25",
+  "kick": "2026-12-25T21:30Z"
  },
  "games": [
   {
@@ -210,15 +208,13 @@
    "wk": 15,
    "opp": "@LV",
    "id": "401873137",
-   "label": "LIVE",
-   "kick": "2026-12-20T21:25Z",
-   "upcoming": true,
-   "head": "Broncos aim to stay atop AFC West at Raiders",
-   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-   "preview": [
-    "Denver (10‑3) travels to Allegiant Stadium to face the Las Vegas Raiders (5‑8) in a crucial AFC West showdown. A win would clinch at least a division title and keep the Broncos on pace for a top‑seed playoff berth.",
-    "Key matchups include Bo Nix versus rookie quarterback Fernando Mendoza and the Broncos’ pass rush anchored by Zach Allen and Nik Bonitto against a Raiders offensive line that has several questionables. Denver will look to exploit Las Vegas’ porous 29.3 points‑allowed average.",
-    "Injury updates: LB Jonathon Cooper (ankle) and safety Taylor Rapp (personal) are listed as questionable for Denver. Caleb Lohner (TE) remains on IR with a foot injury, while Sai'vion Jones (DE) and Jonah Elliss (LB) are also on IR."
+   "pf": 31,
+   "pa": 30,
+   "head": "Bo Nix throws for 326 yards, 3 TDs",
+   "recap": [
+    "The Denver Broncos beat the Las Vegas Raiders 31–30 at Allegiant Stadium.",
+    "Broncos: Bo Nix 30/42, 326 yds, 3 TD, 2 INT; Jonah Coleman 10 car, 48 yds, 1 TD; Pat Bryant 7 rec, 84 yds, 1 TD.",
+    "Record after the game: 11–3."
    ]
   },
   {
@@ -227,8 +223,13 @@
    "id": "401873142",
    "label": "FRI 12/25",
    "kick": "2026-12-25T21:30Z",
-   "future": true,
-   "when": "Fri, Dec 25 · 4:30 PM ET · Netflix"
+   "upcoming": true,
+   "head": "vs. Buffalo Bills (12–2)",
+   "when": "Fri, Dec 25 · 4:30 PM ET · Netflix",
+   "preview": [
+    "The Denver Broncos (11–3) host the Buffalo Bills (12–2) at Empower Field at Mile High.",
+    "Denver Broncos: 1st in AFC West. Buffalo Bills: 1st in AFC East."
+   ]
   },
   {
    "wk": 17,
@@ -262,15 +263,15 @@
    "col": "Oregon",
    "st": [
     [
-     "2,696",
+     "3,022",
      "Passing yards"
     ],
     [
-     "16",
+     "19",
      "Passing TDs"
     ],
     [
-     "8",
+     "10",
      "Interceptions"
     ],
     [
@@ -297,19 +298,19 @@
    "col": "Washington",
    "st": [
     [
-     "457",
+     "505",
      "Rushing yards"
     ],
     [
-     "8",
+     "9",
      "Rushing TDs"
     ],
     [
-     "27",
+     "31",
      "Receptions"
     ],
     [
-     "195",
+     "229",
      "Receiving yards"
     ]
    ],
@@ -332,11 +333,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "270",
+     "300",
      "Receiving yards"
     ],
     [
-     "24",
+     "26",
      "Receptions"
     ],
     [
@@ -429,6 +430,7 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
+   "inj": "Questionable · Ankle",
    "x": 70,
    "y": 48,
    "bk": "Alex Palczewski"
@@ -447,15 +449,15 @@
    "col": "Illinois",
    "st": [
     [
-     "457",
+     "541",
      "Receiving yards"
     ],
     [
-     "32",
+     "39",
      "Receptions"
     ],
     [
-     "5",
+     "6",
      "Receiving TDs"
     ]
    ],
@@ -478,15 +480,15 @@
    "col": "Alabama",
    "st": [
     [
-     "552",
+     "566",
      "Receiving yards"
     ],
     [
-     "47",
+     "50",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -509,11 +511,11 @@
    "col": "SMU",
    "st": [
     [
-     "285",
+     "311",
      "Receiving yards"
     ],
     [
-     "28",
+     "29",
      "Receptions"
     ],
     [
@@ -539,7 +541,7 @@
    "col": "Boston College",
    "st": [
     [
-     "43",
+     "46",
      "Tackles"
     ],
     [
@@ -566,11 +568,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "29",
+     "30",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ]
    ],
@@ -617,7 +619,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 20,
    "y": 40,
    "bk": "Que Robinson"
@@ -636,7 +638,7 @@
    "col": "Montana State",
    "st": [
     [
-     "150",
+     "155",
      "Tackles"
     ],
     [
@@ -644,6 +646,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Ankle",
    "x": 40,
    "y": 56,
    "bk": "Jordan Turner",
@@ -663,7 +666,7 @@
    "col": "Wake Forest",
    "st": [
     [
-     "61",
+     "68",
      "Tackles"
     ],
     [
@@ -689,11 +692,11 @@
    "col": "Oklahoma",
    "st": [
     [
-     "28",
+     "31",
      "Tackles"
     ],
     [
-     "7.0",
+     "8.0",
      "Sacks"
     ]
    ],
@@ -716,7 +719,7 @@
    "col": "Alabama",
    "st": [
     [
-     "40",
+     "45",
      "Tackles"
     ]
    ],
@@ -738,7 +741,7 @@
    "col": "USC",
    "st": [
     [
-     "43",
+     "47",
      "Tackles"
     ],
     [
@@ -768,7 +771,7 @@
    "col": "Texas",
    "st": [
     [
-     "74",
+     "78",
      "Tackles"
     ],
     [
@@ -794,11 +797,11 @@
    "col": "Iowa",
    "st": [
     [
-     "41",
+     "45",
      "Tackles"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -928,7 +931,7 @@
     "col": "UCF",
     "st": [
      [
-      "119",
+      "137",
       "Rushing yards"
      ],
      [
@@ -936,15 +939,15 @@
       "Rushing TDs"
      ],
      [
-      "37",
+      "43",
       "Receptions"
      ],
      [
-      "332",
+      "371",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 119 rush yds"
+    "desc": "RB · 137 rush yds"
    },
    {
     "u": "off",
@@ -960,11 +963,11 @@
     "col": "Dayton",
     "st": [
      [
-      "102",
+      "155",
       "Receiving yards"
      ],
      [
-      "12",
+      "15",
       "Receptions"
      ],
      [
@@ -972,7 +975,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 102 rec yds"
+    "desc": "TE · 155 rec yds"
    },
    {
     "u": "off",
@@ -1033,15 +1036,19 @@
     "col": "Oregon",
     "st": [
      [
-      "152",
+      "198",
       "Receiving yards"
      ],
      [
-      "12",
+      "16",
       "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 152 rec yds"
+    "desc": "WR · 198 rec yds"
    },
    {
     "u": "off",
@@ -1105,11 +1112,11 @@
     "col": "Air Force",
     "st": [
      [
-      "10",
+      "11",
       "Tackles"
      ]
     ],
-    "desc": "NT · 10 tackles"
+    "desc": "NT · 11 tackles"
    },
    {
     "u": "def",
@@ -1125,15 +1132,15 @@
     "col": "Texas",
     "st": [
      [
-      "33",
+      "40",
       "Tackles"
      ],
      [
-      "5.0",
+      "6.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 33 tackles"
+    "desc": "DE · 40 tackles"
    },
    {
     "u": "def",
@@ -1149,7 +1156,7 @@
     "col": "Alabama",
     "st": [
      [
-      "36",
+      "42",
       "Tackles"
      ],
      [
@@ -1157,7 +1164,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 36 tackles"
+    "desc": "OLB · 42 tackles"
    },
    {
     "u": "def",
@@ -1173,11 +1180,11 @@
     "col": "Michigan State",
     "st": [
      [
-      "13",
+      "17",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 13 tackles"
+    "desc": "ILB · 17 tackles"
    },
    {
     "u": "def",
@@ -1209,11 +1216,15 @@
     "col": "IU Pennsylvania",
     "st": [
      [
-      "30",
+      "36",
       "Tackles"
+     ],
+     [
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "OLB · 30 tackles"
+    "desc": "OLB · 36 tackles"
    },
    {
     "u": "def",
@@ -1229,11 +1240,11 @@
     "col": "Texas",
     "st": [
      [
-      "37",
+      "38",
       "Tackles"
      ]
     ],
-    "desc": "CB · 37 tackles"
+    "desc": "CB · 38 tackles"
    }
   ],
   "st": []
@@ -1242,37 +1253,37 @@
   "receiving": [
    [
     "Jaylen Waddle",
-    552
+    566
    ],
    [
     "Pat Bryant",
-    457
+    541
    ],
    [
     "RJ Harvey",
-    332
+    371
    ],
    [
     "Courtland Sutton",
-    285
+    311
    ],
    [
     "Evan Engram",
-    270
+    300
    ]
   ],
   "rushing": [
    [
     "Jonah Coleman",
-    457
+    505
+   ],
+   [
+    "RJ Harvey",
+    137
    ],
    [
     "Bo Nix",
     135
-   ],
-   [
-    "RJ Harvey",
-    119
    ],
    [
     "Tyler Badie",
@@ -1286,59 +1297,43 @@
  },
  "kpis": [
   [
-   "302.5",
+   "309.3",
    "passing yards per game"
   ],
   [
-   "94.0",
+   "92.4",
    "rushing yards per game"
   ],
   [
-   "37",
+   "42",
    "sacks by the defense"
   ],
   [
-   "14",
-   "takeaways (9 INT, 5 fumble recoveries)"
+   "15",
+   "takeaways (10 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "23.5",
-   "average points per game scored"
-  ],
-  [
-   "20.7",
-   "average points allowed per game"
-  ],
-  [
-   "37",
-   "sacks recorded by the defense"
-  ],
-  [
-   "14",
-   "total takeaways (9 INT, 5 fumbles)"
-  ],
-  [
-   "85.2%",
-   "field‑goal success rate"
-  ],
-  [
-   "6‑0",
-   "home record"
-  ],
-  [
-   "+37",
-   "point differential (306 scored, 269 allowed)"
+   "+38",
+   "point differential (337 scored, 299 allowed)"
   ],
   [
    "6–0",
    "at home"
   ],
   [
-   "4–3",
+   "5–3",
    "on the road"
+  ],
+  [
+   "3",
+   "straight wins"
+  ],
+  [
+   "85.7%",
+   "field goals made (24 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

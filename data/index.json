@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:57:05+02:00",
+ "updated": "2026-12-21T03:43:03+02:00",
  "season": 2026,
  "teams": [
   {
@@ -8,7 +8,7 @@
    "short": "Cardinals",
    "location": "Arizona",
    "division": "NFC West",
-   "record": "4–9",
+   "record": "4–10",
    "standing": "4th in NFC West",
    "color": "#a40227",
    "color2": "#ffffff"
@@ -20,7 +20,7 @@
    "location": "Atlanta",
    "division": "NFC South",
    "record": "4–10",
-   "standing": "14th in National Football Conference",
+   "standing": "13th in National Football Conference",
    "color": "#a71930",
    "color2": "#000000"
   },
@@ -31,7 +31,7 @@
    "location": "Baltimore",
    "division": "AFC North",
    "record": "4–9–1",
-   "standing": "11th in American Football Conference",
+   "standing": "12th in American Football Conference",
    "color": "#29126f",
    "color2": "#000000"
   },
@@ -97,7 +97,7 @@
    "short": "Cowboys",
    "location": "Dallas",
    "division": "NFC East",
-   "record": "5–8",
+   "record": "5–9",
    "standing": "3rd in NFC East",
    "color": "#002a5c",
    "color2": "#b0b7bc"
@@ -108,7 +108,7 @@
    "short": "Broncos",
    "location": "Denver",
    "division": "AFC West",
-   "record": "10–3",
+   "record": "11–3",
    "standing": "1st in AFC West",
    "color": "#0a2343",
    "color2": "#fc4c02"
@@ -142,7 +142,7 @@
    "location": "Houston",
    "division": "AFC South",
    "record": "5–9",
-   "standing": "10th in American Football Conference",
+   "standing": "9th in American Football Conference",
    "color": "#021018",
    "color2": "#eb0028"
   },
@@ -185,7 +185,7 @@
    "short": "Raiders",
    "location": "Las Vegas",
    "division": "AFC West",
-   "record": "5–8",
+   "record": "5–9",
    "standing": "3rd in AFC West",
    "color": "#000000",
    "color2": "#a5acaf"
@@ -207,7 +207,7 @@
    "short": "Rams",
    "location": "Los Angeles",
    "division": "NFC West",
-   "record": "7–6",
+   "record": "8–6",
    "standing": "3rd in NFC West",
    "color": "#003594",
    "color2": "#ffd100"
@@ -252,7 +252,7 @@
    "location": "New Orleans",
    "division": "NFC South",
    "record": "4–10",
-   "standing": "14th in National Football Conference",
+   "standing": "13th in National Football Conference",
    "color": "#d3bc8d",
    "color2": "#000000"
   },
@@ -273,7 +273,7 @@
    "short": "Jets",
    "location": "New York",
    "division": "AFC East",
-   "record": "4–9",
+   "record": "5–9",
    "standing": "3rd in AFC East",
    "color": "#115740",
    "color2": "#ffffff"
@@ -329,7 +329,7 @@
    "location": "Tampa Bay",
    "division": "NFC South",
    "record": "5–9",
-   "standing": "12th in National Football Conference",
+   "standing": "11th in National Football Conference",
    "color": "#bd1c36",
    "color2": "#3e3a35"
   },
@@ -476,37 +476,40 @@
     "home": "ARI",
     "away": "NYJ",
     "tv": "Fox",
-    "state": "in",
-    "hs": 0,
-    "as": 10,
-    "detail": "11:23 - 2nd"
+    "state": "post",
+    "hs": 14,
+    "as": 35,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T21:25Z",
     "home": "LV",
     "away": "DEN",
     "tv": "CBS",
-    "state": "in",
-    "hs": 3,
-    "as": 3,
-    "detail": "15:00 - 2nd"
+    "state": "post",
+    "hs": 30,
+    "as": 31,
+    "detail": "Final"
    },
    {
     "date": "2026-12-20T21:25Z",
     "home": "LAR",
     "away": "DAL",
     "tv": "CBS",
-    "state": "in",
-    "hs": 0,
-    "as": 0,
-    "detail": "15:00 - 2nd"
+    "state": "post",
+    "hs": 30,
+    "as": 23,
+    "detail": "Final"
    },
    {
     "date": "2026-12-21T01:20Z",
     "home": "MIN",
     "away": "DET",
     "tv": "NBC",
-    "state": "pre"
+    "state": "in",
+    "hs": 7,
+    "as": 3,
+    "detail": "3:27 - 1st"
    },
    {
     "date": "2026-12-22T01:15Z",

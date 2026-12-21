@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
+  "updated": "2026-12-21T03:43:03+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat TB 32–20; now 4–10",
@@ -23,7 +23,7 @@
  "next": {
   "week": 16,
   "opp": "ARI",
-  "title": "Arizona Cardinals (4–9)",
+  "title": "Arizona Cardinals (4–10)",
   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
   "short": "SUN 12/27",
   "kick": "2026-12-27T18:00Z"
@@ -225,11 +225,11 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "vs. Arizona Cardinals (4–9)",
+   "head": "vs. Arizona Cardinals (4–10)",
    "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
    "preview": [
-    "The New Orleans Saints (4–10) host the Arizona Cardinals (4–9) at Caesars Superdome.",
-    "New Orleans Saints: 14th in the NFC. Arizona Cardinals: 4th in NFC West."
+    "The New Orleans Saints (4–10) host the Arizona Cardinals (4–10) at Caesars Superdome.",
+    "New Orleans Saints: 13th in the NFC. Arizona Cardinals: 4th in NFC West."
    ]
   },
   {

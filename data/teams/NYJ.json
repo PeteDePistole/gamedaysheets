@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-21T03:43:03+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Tyler Baron (DE) moved to Out with a knee injury",
-   "Max Mitchell (OT) placed on Injured Reserve (concussion)",
-   "Harrison Phillips (DT) listed as Questionable (ankle)",
-   "Blake Freeland (OT) placed on Injured Reserve (back)",
-   "Anez Cooper (G) placed on Injured Reserve (shoulder)",
-   "Jets fell to 4‑9 after loss to Denver"
+   "Week 15: Beat ARI 35–14; now 5–9"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "AFC East",
   "coach": "Aaron Glenn",
   "season": 2026,
-  "record": "4–9",
-  "ppg": "20.5",
-  "papg": "24.2",
+  "record": "5–9",
+  "ppg": "21.5",
+  "papg": "23.4",
   "color": "#115740",
   "color2": "#ffffff"
  },
  "next": {
-  "week": 15,
-  "opp": "ARI",
-  "title": "Arizona Cardinals (4–9)",
-  "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-20T21:05Z"
+  "week": 16,
+  "opp": "NE",
+  "title": "New England Patriots (7–6)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -212,15 +207,13 @@
    "wk": 15,
    "opp": "@ARI",
    "id": "401873135",
-   "label": "LIVE",
-   "kick": "2026-12-20T21:05Z",
-   "upcoming": true,
-   "head": "Jets travel to Arizona seeking first win of the season",
-   "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
-   "preview": [
-    "The New York Jets (4‑9) head to State Farm Stadium to face the Arizona Cardinals (4‑9) on Sunday. Both clubs sit near the bottom of their divisions, so a win could provide a morale boost and keep them in contention for a late‑season surge.",
-    "Key matchups include the Jets’ passing attack led by Geno Smith (2,816 yards, 17 TDs) against the Cardinals’ secondary, which features questionably available safety Wydett Williams Jr. Arizona’s quarterback Kedon Slovis will test New York’s pass rush anchored by David Bailey (12.5 sacks) and Kingsley Enagbare (4.5 sacks).",
-    "Injury updates: New York lists DE Tyler Baron out (knee), OT Max Mitchell on IR (concussion), DT Harrison Phillips questionable (ankle), OT Blake Freeland on IR (back) and G Anez Cooper on IR (shoulder). Arizona has several question marks on the defensive side, but the Jets will be without Baron’s edge pressure."
+   "pf": 35,
+   "pa": 14,
+   "head": "Geno Smith throws for 261 yards, 2 TDs",
+   "recap": [
+    "The New York Jets beat the Arizona Cardinals 35–14 at State Farm Stadium.",
+    "Jets: Geno Smith 18/23, 261 yds, 2 TD, 1 INT; Braelon Allen 24 car, 86 yds, 1 TD; Garrett Wilson 4 rec, 77 yds, 1 TD.",
+    "Record after the game: 5–9."
    ]
   },
   {
@@ -229,8 +222,13 @@
    "id": "401873151",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "vs. New England Patriots (7–6)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+   "preview": [
+    "The New York Jets (5–9) host the New England Patriots (7–6) at MetLife Stadium.",
+    "New York Jets: 3rd in AFC East. New England Patriots: 2nd in AFC East."
+   ]
   },
   {
    "wk": 17,
@@ -265,19 +263,19 @@
    "col": "West Virginia",
    "st": [
     [
-     "2,816",
+     "3,077",
      "Passing yards"
     ],
     [
-     "17",
+     "19",
      "Passing TDs"
     ],
     [
-     "3",
+     "4",
      "Interceptions"
     ],
     [
-     "82",
+     "81",
      "Rushing yards"
     ]
    ],
@@ -300,7 +298,7 @@
    "col": "Iowa State",
    "st": [
     [
-     "415",
+     "455",
      "Rushing yards"
     ],
     [
@@ -308,11 +306,11 @@
      "Rushing TDs"
     ],
     [
-     "23",
+     "24",
      "Receptions"
     ],
     [
-     "224",
+     "233",
      "Receiving yards"
     ]
    ],
@@ -334,15 +332,15 @@
    "col": "LSU",
    "st": [
     [
-     "296",
+     "343",
      "Receiving yards"
     ],
     [
-     "31",
+     "34",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -450,15 +448,15 @@
    "col": "Ohio State",
    "st": [
     [
-     "812",
+     "889",
      "Receiving yards"
     ],
     [
-     "62",
+     "66",
      "Receptions"
     ],
     [
-     "3",
+     "4",
      "Receiving TDs"
     ]
    ],
@@ -481,11 +479,11 @@
    "col": "Texas",
    "st": [
     [
-     "420",
+     "469",
      "Receiving yards"
     ],
     [
-     "25",
+     "27",
      "Receptions"
     ],
     [
@@ -512,11 +510,11 @@
    "col": "Indiana",
    "st": [
     [
-     "325",
+     "339",
      "Receiving yards"
     ],
     [
-     "23",
+     "24",
      "Receptions"
     ],
     [
@@ -542,11 +540,11 @@
    "col": "Texas Tech",
    "st": [
     [
-     "60",
+     "61",
      "Tackles"
     ],
     [
-     "12.5",
+     "13.0",
      "Sacks"
     ]
    ],
@@ -569,7 +567,7 @@
    "col": "Texas",
    "st": [
     [
-     "21",
+     "23",
      "Tackles"
     ]
    ],
@@ -608,7 +606,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "33",
+     "34",
      "Tackles"
     ],
     [
@@ -635,7 +633,7 @@
    "col": "Arkansas State",
    "st": [
     [
-     "86",
+     "91",
      "Tackles"
     ],
     [
@@ -661,7 +659,7 @@
    "col": "Auburn",
    "st": [
     [
-     "107",
+     "118",
      "Tackles"
     ]
    ],
@@ -702,11 +700,11 @@
    "col": "Florida State",
    "st": [
     [
-     "60",
+     "63",
      "Tackles"
     ],
     [
-     "2",
+     "3",
      "Interceptions"
     ]
    ],
@@ -728,7 +726,7 @@
    "col": "Iowa",
    "st": [
     [
-     "102",
+     "110",
      "Tackles"
     ],
     [
@@ -754,7 +752,7 @@
    "col": "Alabama",
    "st": [
     [
-     "71",
+     "79",
      "Tackles"
     ],
     [
@@ -762,7 +760,7 @@
      "Sacks"
     ],
     [
-     "2",
+     "3",
      "Interceptions"
     ]
    ],
@@ -785,7 +783,7 @@
    "col": "SMU",
    "st": [
     [
-     "43",
+     "44",
      "Tackles"
     ],
     [
@@ -895,8 +893,12 @@
     "col": "Clemson",
     "st": [
      [
-      "137",
+      "179",
       "Passing yards"
+     ],
+     [
+      "1",
+      "Passing TDs"
      ],
      [
       "1",
@@ -907,7 +909,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 137 pass yds"
+    "desc": "QB · 179 pass yds"
    },
    {
     "u": "off",
@@ -923,23 +925,23 @@
     "col": "Wisconsin",
     "st": [
      [
-      "829",
+      "915",
       "Rushing yards"
      ],
      [
-      "3",
+      "4",
       "Rushing TDs"
      ],
      [
-      "23",
+      "26",
       "Receptions"
      ],
      [
-      "148",
+      "158",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 829 rush yds"
+    "desc": "RB · 915 rush yds"
    },
    {
     "u": "off",
@@ -955,19 +957,19 @@
     "col": "Oregon",
     "st": [
      [
-      "301",
+      "349",
       "Receiving yards"
      ],
      [
-      "29",
+      "33",
       "Receptions"
      ],
      [
-      "1",
+      "2",
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 301 rec yds"
+    "desc": "TE · 349 rec yds"
    },
    {
     "u": "off",
@@ -1083,11 +1085,11 @@
     "col": "Texas",
     "st": [
      [
-      "12",
+      "13",
       "Tackles"
      ]
     ],
-    "desc": "DE · 12 tackles"
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
@@ -1103,15 +1105,15 @@
     "col": "Florida State",
     "st": [
      [
-      "41",
+      "45",
       "Tackles"
      ],
      [
-      "1.5",
+      "2.5",
       "Sacks"
      ]
     ],
-    "desc": "DT · 41 tackles"
+    "desc": "DT · 45 tackles"
    },
    {
     "u": "def",
@@ -1151,7 +1153,7 @@
     "col": "Iowa State",
     "st": [
      [
-      "21",
+      "22",
       "Tackles"
      ],
      [
@@ -1159,7 +1161,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 21 tackles"
+    "desc": "DE · 22 tackles"
    },
    {
     "u": "def",
@@ -1175,11 +1177,11 @@
     "col": "Delaware",
     "st": [
      [
-      "7",
+      "11",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 7 tackles"
+    "desc": "OLB · 11 tackles"
    },
    {
     "u": "def",
@@ -1240,37 +1242,37 @@
   "receiving": [
    [
     "Garrett Wilson",
-    812
+    889
    ],
    [
     "Adonai Mitchell",
-    420
-   ],
-   [
-    "Omar Cooper Jr.",
-    325
+    469
    ],
    [
     "Kenyon Sadiq",
-    301
+    349
    ],
    [
     "Mason Taylor",
-    296
+    343
+   ],
+   [
+    "Omar Cooper Jr.",
+    339
    ]
   ],
   "rushing": [
    [
     "Braelon Allen",
-    829
+    915
    ],
    [
     "Breece Hall",
-    415
+    455
    ],
    [
     "Geno Smith",
-    82
+    81
    ],
    [
     "Isaiah Davis",
@@ -1284,59 +1286,39 @@
  },
  "kpis": [
   [
-   "336.8",
+   "343.4",
    "passing yards per game"
   ],
   [
-   "109.6",
+   "110.9",
    "rushing yards per game"
   ],
   [
-   "37",
+   "39",
    "sacks by the defense"
   ],
   [
-   "15",
-   "takeaways (5 INT, 10 fumble recoveries)"
+   "18",
+   "takeaways (7 INT, 11 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "35/40",
-   "field‑goal success rate, 87.5%"
-  ],
-  [
-   "37",
-   "sacks recorded by the defense this season"
-  ],
-  [
-   "15",
-   "total takeaways (5 INT, 10 fumble recoveries)"
-  ],
-  [
-   "-48",
-   "point differential (266 scored, 314 allowed)"
-  ],
-  [
-   "1‑5",
-   "home record"
-  ],
-  [
-   "3‑4",
-   "road record"
-  ],
-  [
-   "-48",
-   "point differential (266 scored, 314 allowed)"
+   "-27",
+   "point differential (301 scored, 328 allowed)"
   ],
   [
    "1–5",
    "at home"
   ],
   [
-   "3–4",
+   "4–4",
    "on the road"
+  ],
+  [
+   "88.1%",
+   "field goals made (37 of 42)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

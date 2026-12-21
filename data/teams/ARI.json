@@ -1,13 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-21T03:43:03+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Ended a 12‑game home losing streak with the win over Philadelphia",
-   "Snapped a four‑game overall losing streak",
-   "Improved to 4‑9 overall, 1‑5 at home, 3‑4 on the road",
-   "Kedon Slovis earned his first career start and win",
-   "Earned a bye week after the victory"
+   "Week 15: Lost to NYJ 14–35; now 4–10",
+   "Kedon Slovis (QB) now listed Questionable",
+   "Isaac Seumalo (LG) now listed Questionable",
+   "Jayden Williams (RT) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +16,19 @@
   "division": "NFC West",
   "coach": "Mike LaFleur",
   "season": 2026,
-  "record": "4–9",
-  "ppg": "19.0",
-  "papg": "29.8",
+  "record": "4–10",
+  "ppg": "18.6",
+  "papg": "30.2",
   "color": "#a40227",
   "color2": "#ffffff"
  },
  "next": {
-  "week": 15,
-  "opp": "NYJ",
-  "title": "New York Jets (4–9)",
-  "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-20T21:05Z"
+  "week": 16,
+  "opp": "NO",
+  "title": "New Orleans Saints (4–10)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -210,15 +209,13 @@
    "wk": 15,
    "opp": "NYJ",
    "id": "401873135",
-   "label": "LIVE",
-   "kick": "2026-12-20T21:05Z",
-   "upcoming": true,
-   "head": "Cardinals host Jets in a battle for playoff hopes",
-   "when": "Sun, Dec 20 · 4:05 PM ET · Fox",
-   "preview": [
-    "Arizona (4‑9) will look to build momentum against the New York Jets (4‑9) at State Farm Stadium. Both clubs sit in the middle of their divisions, and a win keeps slim postseason hopes alive.",
-    "Key matchups include the Cardinals’ passing attack led by Slovis and McBride versus the Jets’ secondary anchored by Geno Smith’s receivers. On defense, Arizona’s pass rush, highlighted by Walter Nolen III and Zaven Collins, will test the Jets’ offensive line and rookie QB.",
-    "Injury concerns: safety Wydett Williams Jr. is questionable with a knee issue, running back Bam Knight is questionable with a back injury, and backup quarterback Carson Beck is also questionable with a back strain. The Jets list several players out, but the Cardinals must stay healthy to compete."
+   "pf": 14,
+   "pa": 35,
+   "head": "Carson Beck throws for 151 yards, 2 TDs",
+   "recap": [
+    "The Arizona Cardinals fell to the New York Jets 35–14 at State Farm Stadium.",
+    "Cardinals: Carson Beck 13/22, 151 yds, 2 TD, 1 INT; Tyler Allgeier 14 car, 48 yds; Harrison Wallace III 5 rec, 84 yds, 1 TD.",
+    "Record after the game: 4–10."
    ]
   },
   {
@@ -227,8 +224,13 @@
    "id": "401873148",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "at New Orleans Saints (4–10)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Arizona Cardinals (4–10) visit the New Orleans Saints (4–10) at Caesars Superdome.",
+    "Arizona Cardinals: 4th in NFC West. New Orleans Saints: 13th in the NFC."
+   ]
   },
   {
    "wk": 17,
@@ -263,7 +265,7 @@
    "col": "BYU",
    "st": [
     [
-     "407",
+     "524",
      "Passing yards"
     ],
     [
@@ -271,7 +273,7 @@
      "Passing TDs"
     ],
     [
-     "2",
+     "3",
      "Interceptions"
     ],
     [
@@ -279,6 +281,7 @@
      "Rushing yards"
     ]
    ],
+   "inj": "Questionable · Abdomen",
    "x": 50,
    "y": 70,
    "bk": "Carson Beck",
@@ -298,7 +301,7 @@
    "col": "BYU",
    "st": [
     [
-     "630",
+     "678",
      "Rushing yards"
     ],
     [
@@ -306,11 +309,11 @@
      "Rushing TDs"
     ],
     [
-     "25",
+     "26",
      "Receptions"
     ],
     [
-     "148",
+     "154",
      "Receiving yards"
     ]
    ],
@@ -333,11 +336,11 @@
    "col": "Colorado State",
    "st": [
     [
-     "820",
+     "891",
      "Receiving yards"
     ],
     [
-     "96",
+     "102",
      "Receptions"
     ],
     [
@@ -380,6 +383,7 @@
    "exp": 11,
    "col": "Oregon State",
    "st": [],
+   "inj": "Questionable · Shoulder",
    "x": 40,
    "y": 48,
    "bk": "Hayden Conner"
@@ -397,7 +401,7 @@
    "exp": 8,
    "col": "Arkansas",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Jon Gaines II"
@@ -432,6 +436,7 @@
    "exp": 0,
    "col": "Ole Miss",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 70,
    "y": 48,
    "bk": "Elijah Wilkinson"
@@ -450,12 +455,16 @@
    "col": "Ole Miss",
    "st": [
     [
-     "209",
+     "293",
      "Receiving yards"
     ],
     [
-     "18",
+     "23",
      "Receptions"
+    ],
+    [
+     "1",
+     "Receiving TDs"
     ]
    ],
    "x": 7,
@@ -476,15 +485,15 @@
    "col": "Texas Tech",
    "st": [
     [
-     "168",
+     "247",
      "Receiving yards"
     ],
     [
-     "5",
+     "10",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -507,11 +516,11 @@
    "col": "Stanford",
    "st": [
     [
-     "95",
+     "117",
      "Receiving yards"
     ],
     [
-     "8",
+     "10",
      "Receptions"
     ],
     [
@@ -537,7 +546,7 @@
    "col": "Florida State",
    "st": [
     [
-     "33",
+     "37",
      "Tackles"
     ],
     [
@@ -563,7 +572,7 @@
    "col": "Arizona",
    "st": [
     [
-     "37",
+     "38",
      "Tackles"
     ],
     [
@@ -589,7 +598,7 @@
    "col": "Ole Miss",
    "st": [
     [
-     "33",
+     "36",
      "Tackles"
     ],
     [
@@ -616,7 +625,7 @@
    "col": "West Virginia",
    "st": [
     [
-     "34",
+     "37",
      "Tackles"
     ],
     [
@@ -642,7 +651,7 @@
    "col": "Minnesota",
    "st": [
     [
-     "86",
+     "100",
      "Tackles"
     ],
     [
@@ -668,7 +677,7 @@
    "col": "Alabama",
    "st": [
     [
-     "92",
+     "100",
      "Tackles"
     ],
     [
@@ -695,11 +704,11 @@
    "col": "Tulsa",
    "st": [
     [
-     "35",
+     "37",
      "Tackles"
     ],
     [
-     "3.0",
+     "4.0",
      "Sacks"
     ]
    ],
@@ -722,7 +731,7 @@
    "col": "Penn State",
    "st": [
     [
-     "30",
+     "31",
      "Tackles"
     ]
    ],
@@ -744,7 +753,7 @@
    "col": "Washington",
    "st": [
     [
-     "88",
+     "99",
      "Tackles"
     ],
     [
@@ -779,7 +788,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · knee",
+   "inj": "Out",
    "x": 36,
    "y": 80,
    "bk": "Garrett Williams"
@@ -798,7 +807,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "44",
+     "48",
      "Tackles"
     ],
     [
@@ -895,19 +904,23 @@
     "col": "Miami",
     "st": [
      [
-      "108",
+      "259",
       "Passing yards"
      ],
      [
       "2",
+      "Passing TDs"
+     ],
+     [
+      "3",
       "Interceptions"
      ],
      [
-      "1",
+      "6",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 108 pass yds"
+    "desc": "QB · 259 pass yds"
    },
    {
     "u": "off",
@@ -923,19 +936,19 @@
     "col": "NC State",
     "st": [
      [
-      "276",
+      "294",
       "Rushing yards"
      ],
      [
-      "7",
+      "8",
       "Receptions"
      ],
      [
-      "53",
+      "59",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 276 rush yds"
+    "desc": "RB · 294 rush yds"
    },
    {
     "u": "off",
@@ -951,11 +964,11 @@
     "col": "Stanford",
     "st": [
      [
-      "166",
+      "189",
       "Receiving yards"
      ],
      [
-      "19",
+      "20",
       "Receptions"
      ],
      [
@@ -963,7 +976,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 166 rec yds"
+    "desc": "TE · 189 rec yds"
    },
    {
     "u": "off",
@@ -1069,8 +1082,17 @@
     "wt": 257,
     "exp": 2,
     "col": "Auburn",
-    "st": [],
-    "desc": "DE"
+    "st": [
+     [
+      "12",
+      "Tackles"
+     ],
+     [
+      "1.0",
+      "Sacks"
+     ]
+    ],
+    "desc": "DE · 12 tackles"
    },
    {
     "u": "def",
@@ -1102,7 +1124,7 @@
     "col": "TCU",
     "st": [
      [
-      "22",
+      "24",
       "Tackles"
      ],
      [
@@ -1110,7 +1132,8 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 22 tackles"
+    "inj": "Questionable · Knee",
+    "desc": "DT · 24 tackles"
    },
    {
     "u": "def",
@@ -1126,7 +1149,7 @@
     "col": "Missouri",
     "st": [
      [
-      "36",
+      "41",
       "Tackles"
      ],
      [
@@ -1134,7 +1157,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 36 tackles"
+    "desc": "DE · 41 tackles"
    },
    {
     "u": "def",
@@ -1150,7 +1173,7 @@
     "col": "Ohio State",
     "st": [
      [
-      "25",
+      "26",
       "Tackles"
      ],
      [
@@ -1158,7 +1181,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 25 tackles"
+    "desc": "OLB · 26 tackles"
    },
    {
     "u": "def",
@@ -1174,7 +1197,7 @@
     "col": "Ohio State",
     "st": [
      [
-      "28",
+      "29",
       "Tackles"
      ],
      [
@@ -1182,7 +1205,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "MLB · 28 tackles"
+    "desc": "MLB · 29 tackles"
    },
    {
     "u": "def",
@@ -1198,11 +1221,12 @@
     "col": "Iowa",
     "st": [
      [
-      "10",
+      "11",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 10 tackles"
+    "inj": "Questionable · Concussion",
+    "desc": "OLB · 11 tackles"
    },
    {
     "u": "def",
@@ -1218,11 +1242,15 @@
     "col": "Syracuse",
     "st": [
      [
-      "14",
+      "18",
       "Tackles"
+     ],
+     [
+      "1",
+      "Interceptions"
      ]
     ],
-    "desc": "CB · 14 tackles"
+    "desc": "CB · 18 tackles"
    }
   ],
   "st": []
@@ -1231,33 +1259,33 @@
   "receiving": [
    [
     "Trey McBride",
-    820
+    891
    ],
    [
     "Michael Wilson",
     546
    ],
    [
+    "Harrison Wallace III",
+    293
+   ],
+   [
     "Kendrick Bourne",
     263
    ],
    [
-    "Harrison Wallace III",
-    209
-   ],
-   [
     "Reggie Virgil",
-    168
+    247
    ]
   ],
   "rushing": [
    [
     "Tyler Allgeier",
-    630
+    678
    ],
    [
     "Bam Knight",
-    276
+    294
    ],
    [
     "Jeremiyah Love",
@@ -1268,66 +1296,46 @@
     28
    ],
    [
-    "Kedon Slovis",
-    19
+    "Evan Hull",
+    21
    ]
   ]
  },
  "kpis": [
   [
-   "321.5",
+   "324.7",
    "passing yards per game"
   ],
   [
-   "104.5",
+   "102.4",
    "rushing yards per game"
   ],
   [
-   "24",
+   "26",
    "sacks by the defense"
   ],
   [
-   "13",
-   "takeaways (7 INT, 6 fumble recoveries)"
+   "16",
+   "takeaways (8 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "309",
-   "passing yards by Slovis in his first start"
+   "-162",
+   "point differential (261 scored, 423 allowed)"
   ],
   [
-   "141",
-   "rushing yards by Allgeier in the win"
-  ],
-  [
-   "91",
-   "yard touchdown reception by Reggie Virgil"
-  ],
-  [
-   "24",
-   "sacks recorded by the Cardinals defense this season"
-  ],
-  [
-   "13",
-   "takeaways (7 INT, 6 fumble recoveries)"
-  ],
-  [
-   "93.1%",
-   "field goal percentage (27 of 29)"
-  ],
-  [
-   "-141",
-   "point differential (247 scored, 388 allowed)"
-  ],
-  [
-   "1–5",
+   "1–6",
    "at home"
   ],
   [
    "3–4",
    "on the road"
+  ],
+  [
+   "90.0%",
+   "field goals made (27 of 30)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

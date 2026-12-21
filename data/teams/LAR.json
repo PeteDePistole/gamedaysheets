@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-20T23:57:05+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-21T03:43:03+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Record fell to 7‑6 after loss to 49ers",
-   "Two straight losses, now 2‑0 in last two games",
-   "Field‑goal percentage at 80.0% (20 of 25)",
-   "Defense has 23 sacks and 17 takeaways this season",
-   "Home record 3‑4, road record improved to 4‑2"
+   "Week 15: Beat DAL 30–23; now 8–6"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC West",
   "coach": "Sean McVay",
   "season": 2026,
-  "record": "7–6",
-  "ppg": "22.8",
-  "papg": "18.8",
+  "record": "8–6",
+  "ppg": "23.3",
+  "papg": "19.1",
   "color": "#003594",
   "color2": "#ffd100"
  },
  "next": {
-  "week": 15,
-  "opp": "DAL",
-  "title": "Dallas Cowboys (5–8)",
-  "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-20T21:25Z"
+  "week": 16,
+  "opp": "SEA",
+  "title": "Seattle Seahawks (9–5)",
+  "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
+  "short": "FRI 12/25",
+  "kick": "2026-12-26T01:15Z"
  },
  "games": [
   {
@@ -210,15 +206,13 @@
    "wk": 15,
    "opp": "DAL",
    "id": "401873136",
-   "label": "LIVE",
-   "kick": "2026-12-20T21:25Z",
-   "upcoming": true,
-   "head": "Rams host Cowboys, fight for NFC West playoff spot",
-   "when": "Sun, Dec 20 · 4:25 PM ET · CBS",
-   "preview": [
-    "The Rams (7‑6) welcome the Dallas Cowboys (5‑8) at SoFi Stadium on Sunday. A win keeps Los Angeles within striking distance of the NFC West’s final playoff berth, while Dallas looks to climb out of the bottom of the NFC East.",
-    "Key matchups include Matthew Stafford versus Dak Prescott and the Rams’ pass rush—anchored by Aaron Donald and Byron Young—against the Cowboys’ offensive line. Byron Young leads the team with 6.5 sacks, and the defense has recorded 23 sacks overall.",
-    "Injury updates: Trent McDuffie (CB) is questionable with an ankle injury, Josh Wallace (CB) is questionable with a hamstring, and veteran wideout Davante Adams remains on IR with a hamstring. Dallas lists TE Jake Ferguson as questionable (MCL) and WR KaVontae Turpin as questionable (toe)."
+   "pf": 30,
+   "pa": 23,
+   "head": "Matthew Stafford throws for 180 yards, 2 TDs",
+   "recap": [
+    "The Los Angeles Rams beat the Dallas Cowboys 30–23 at SoFi Stadium.",
+    "Rams: Matthew Stafford 24/28, 180 yds, 2 TD; Blake Corum 27 car, 149 yds, 1 TD; Colby Parkinson 8 rec, 71 yds.",
+    "Record after the game: 8–6."
    ]
   },
   {
@@ -227,8 +221,13 @@
    "id": "401873143",
    "label": "FRI 12/25",
    "kick": "2026-12-26T01:15Z",
-   "future": true,
-   "when": "Fri, Dec 25 · 8:15 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Seattle Seahawks (9–5)",
+   "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
+   "preview": [
+    "The Los Angeles Rams (8–6) visit the Seattle Seahawks (9–5) at Lumen Field.",
+    "Los Angeles Rams: 3rd in NFC West. Seattle Seahawks: 2nd in NFC West."
+   ]
   },
   {
    "wk": 17,
@@ -262,11 +261,11 @@
    "col": "Georgia",
    "st": [
     [
-     "3,125",
+     "3,305",
      "Passing yards"
     ],
     [
-     "20",
+     "22",
      "Passing TDs"
     ],
     [
@@ -274,7 +273,7 @@
      "Interceptions"
     ],
     [
-     "25",
+     "23",
      "Rushing yards"
     ]
    ],
@@ -297,19 +296,19 @@
    "col": "Michigan",
    "st": [
     [
-     "931",
+     "1,080",
      "Rushing yards"
     ],
     [
-     "6",
+     "7",
      "Rushing TDs"
     ],
     [
-     "18",
+     "20",
      "Receptions"
     ],
     [
-     "160",
+     "165",
      "Receiving yards"
     ]
    ],
@@ -332,11 +331,11 @@
    "col": "Western Kentucky",
    "st": [
     [
-     "388",
+     "392",
      "Receiving yards"
     ],
     [
-     "37",
+     "38",
      "Receptions"
     ],
     [
@@ -447,15 +446,15 @@
    "col": "Pittsburgh",
    "st": [
     [
-     "392",
+     "437",
      "Receiving yards"
     ],
     [
-     "26",
+     "32",
      "Receptions"
     ],
     [
-     "1",
+     "2",
      "Receiving TDs"
     ]
    ],
@@ -477,11 +476,11 @@
    "col": "Florida A&M",
    "st": [
     [
-     "56",
+     "59",
      "Receiving yards"
     ],
     [
-     "5",
+     "6",
      "Receptions"
     ],
     [
@@ -555,7 +554,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "14",
+     "15",
      "Tackles"
     ]
    ],
@@ -604,7 +603,7 @@
    "col": "Tennessee",
    "st": [
     [
-     "48",
+     "49",
      "Tackles"
     ],
     [
@@ -631,7 +630,7 @@
    "col": "Colorado",
    "st": [
     [
-     "87",
+     "92",
      "Tackles"
     ]
    ],
@@ -681,11 +680,11 @@
    "col": "Texas A&M",
    "st": [
     [
-     "7",
+     "10",
      "Tackles"
     ],
     [
-     "3.0",
+     "5.0",
      "Sacks"
     ]
    ],
@@ -736,7 +735,7 @@
    "col": "Arkansas",
    "st": [
     [
-     "67",
+     "74",
      "Tackles"
     ]
    ],
@@ -758,7 +757,7 @@
    "col": "Miami",
    "st": [
     [
-     "48",
+     "53",
      "Tackles"
     ],
     [
@@ -788,7 +787,7 @@
    "col": "Washington",
    "st": [
     [
-     "37",
+     "40",
      "Tackles"
     ],
     [
@@ -867,15 +866,15 @@
    "col": "Florida A&M",
    "st": [
     [
-     "56",
+     "59",
      "Receiving yards"
     ],
     [
-     "14",
+     "19",
      "Rushing yards"
     ],
     [
-     "5",
+     "6",
      "Receptions"
     ]
    ],
@@ -924,7 +923,7 @@
     "col": "Notre Dame",
     "st": [
      [
-      "711",
+      "745",
       "Rushing yards"
      ],
      [
@@ -932,15 +931,15 @@
       "Rushing TDs"
      ],
      [
-      "43",
+      "46",
       "Receptions"
      ],
      [
-      "287",
+      "302",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 711 rush yds"
+    "desc": "RB · 745 rush yds"
    },
    {
     "u": "off",
@@ -956,11 +955,11 @@
     "col": "Stanford",
     "st": [
      [
-      "198",
+      "269",
       "Receiving yards"
      ],
      [
-      "30",
+      "38",
       "Receptions"
      ],
      [
@@ -968,7 +967,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 198 rec yds"
+    "desc": "TE · 269 rec yds"
    },
    {
     "u": "off",
@@ -1029,15 +1028,15 @@
     "col": "Miami",
     "st": [
      [
-      "42",
+      "54",
       "Receiving yards"
      ],
      [
-      "2",
+      "3",
       "Receptions"
      ]
     ],
-    "desc": "WR · 42 rec yds"
+    "desc": "WR · 54 rec yds"
    },
    {
     "u": "off",
@@ -1071,15 +1070,15 @@
     "col": "Florida State",
     "st": [
      [
-      "32",
+      "34",
       "Tackles"
      ],
      [
-      "2.5",
+      "3.5",
       "Sacks"
      ]
     ],
-    "desc": "DE · 32 tackles"
+    "desc": "DE · 34 tackles"
    },
    {
     "u": "def",
@@ -1140,7 +1139,7 @@
     "col": "Michigan",
     "st": [
      [
-      "31",
+      "34",
       "Tackles"
      ],
      [
@@ -1148,7 +1147,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 31 tackles"
+    "desc": "OLB · 34 tackles"
    },
    {
     "u": "def",
@@ -1184,7 +1183,7 @@
     "col": "Buffalo",
     "st": [
      [
-      "26",
+      "30",
       "Tackles"
      ],
      [
@@ -1192,7 +1191,7 @@
       "Sacks"
      ]
     ],
-    "desc": "ILB · 26 tackles"
+    "desc": "ILB · 30 tackles"
    },
    {
     "u": "def",
@@ -1236,7 +1235,7 @@
     "col": "Mississippi State",
     "st": [
      [
-      "26",
+      "30",
       "Tackles"
      ],
      [
@@ -1244,7 +1243,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "CB · 26 tackles"
+    "desc": "CB · 30 tackles"
    }
   ],
   "st": []
@@ -1261,25 +1260,25 @@
    ],
    [
     "Konata Mumpfield",
-    392
+    437
    ],
    [
     "Tyler Higbee",
-    388
+    392
    ],
    [
     "Kyren Williams",
-    287
+    302
    ]
   ],
   "rushing": [
    [
     "Blake Corum",
-    931
+    1080
    ],
    [
     "Kyren Williams",
-    711
+    745
    ],
    [
     "Ronnie Rivers",
@@ -1291,65 +1290,45 @@
    ],
    [
     "Matthew Stafford",
-    25
+    23
    ]
   ]
  },
  "kpis": [
   [
-   "382.2",
+   "381.4",
    "passing yards per game"
   ],
   [
-   "140.8",
+   "144.4",
    "rushing yards per game"
   ],
   [
-   "23",
+   "26",
    "sacks by the defense"
   ],
   [
-   "17",
-   "takeaways (13 INT, 4 fumble recoveries)"
+   "18",
+   "takeaways (13 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "22.8",
-   "average points per game scored"
+   "+59",
+   "point differential (326 scored, 267 allowed)"
   ],
   [
-   "18.8",
-   "average points per game allowed"
-  ],
-  [
-   "23",
-   "sacks recorded by the defense"
-  ],
-  [
-   "17",
-   "total takeaways (13 INT, 4 FR)"
-  ],
-  [
-   "80.0%",
-   "field‑goal success rate"
-  ],
-  [
-   "+52",
-   "point differential (296‑244)"
-  ],
-  [
-   "+52",
-   "point differential (296 scored, 244 allowed)"
-  ],
-  [
-   "3–4",
+   "4–4",
    "at home"
   ],
   [
    "4–2",
    "on the road"
+  ],
+  [
+   "80.8%",
+   "field goals made (21 of 26)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }
