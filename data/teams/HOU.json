@@ -1,10 +1,16 @@
 {
  "meta": {
-  "updated": "2026-12-21T23:53:11+02:00",
+  "updated": "2026-12-22T03:19:50+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to JAX 10–16; now 5–9",
-   "Henry To'oTo'o (MLB) now listed Questionable"
+   "Henry To'oTo'o (MLB) now listed Questionable",
+   "Xavier Hutchinson (WR) now listed Questionable",
+   "Will Anderson Jr. (DE) now listed Questionable",
+   "Tommy Togiai (DT) now listed Questionable",
+   "Jake Hansen (OLB) off the injury report",
+   "Derek Stingley Jr. (CB) now listed Questionable",
+   "Reed Blankenship (SS) now listed Questionable"
   ],
   "auto": true
  },
@@ -415,7 +421,7 @@
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Out · Ankle",
+   "inj": "Out",
    "x": 60,
    "y": 48,
    "bk": "Febechi Nwaiwu"
@@ -494,6 +500,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Hip",
    "x": 93,
    "y": 46,
    "bk": "Kayshon Boutte",
@@ -551,6 +558,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 26,
    "y": 40,
    "bk": "Dominique Robinson",
@@ -574,6 +582,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable",
    "x": 42,
    "y": 40,
    "bk": "Kayden McDonald"
@@ -647,7 +656,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out",
    "x": 30,
    "y": 58,
    "bk": "Caleb Johnson"
@@ -674,7 +682,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Shoulder",
+   "inj": "Questionable",
    "x": 50,
    "y": 58,
    "bk": "Kenneth Murray Jr."
@@ -723,6 +731,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 7,
    "y": 40,
    "bk": "Jaylin Smith",
@@ -750,6 +759,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "M.J. Stewart"
@@ -1043,6 +1053,7 @@
       "Receiving TDs"
      ]
     ],
+    "inj": "Questionable · Abdomen",
     "desc": "WR · 383 rec yds"
    },
    {
@@ -1093,7 +1104,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Left Knee",
+    "inj": "Injured reserve (IR) · Left Knee",
     "desc": "DE · 13 tackles"
    },
    {
@@ -1162,6 +1173,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable",
     "desc": "DE · 25 tackles"
    },
    {

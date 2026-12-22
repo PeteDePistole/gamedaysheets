@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T23:53:11+02:00",
+  "updated": "2026-12-22T03:19:50+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to NYJ 14–35; now 4–10",
@@ -254,23 +254,23 @@
  "players": [
   {
    "u": "off",
-   "n": 15,
-   "name": "Kedon Slovis",
-   "short": "Slovis",
+   "n": 19,
+   "name": "Carson Beck",
+   "short": "Beck",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 25,
-   "ht": "6'2",
-   "wt": 223,
-   "exp": 2,
-   "col": "BYU",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 220,
+   "exp": 0,
+   "col": "Miami",
    "st": [
     [
-     "524",
+     "259",
      "Passing yards"
     ],
     [
-     "4",
+     "2",
      "Passing TDs"
     ],
     [
@@ -278,15 +278,13 @@
      "Interceptions"
     ],
     [
-     "19",
+     "6",
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Abdomen",
    "x": 50,
    "y": 70,
-   "bk": "Carson Beck",
-   "note": "threw for 309 yards, three TDs and one INT in his first NFL start"
+   "bk": "Kedon Slovis"
   },
   {
    "u": "off",
@@ -369,7 +367,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Jayden Williams"
+   "bk": "Jedrick Wills Jr."
   },
   {
    "u": "off",
@@ -391,21 +389,20 @@
   },
   {
    "u": "off",
-   "n": 72,
-   "name": "Hjalte Froholdt",
-   "short": "Froholdt",
+   "n": 71,
+   "name": "Jon Gaines II",
+   "short": "Gaines II",
    "pos": "C",
    "role": "Center",
-   "age": 30,
-   "ht": "6'5",
-   "wt": 310,
-   "exp": 8,
-   "col": "Arkansas",
+   "age": 27,
+   "ht": "6'4",
+   "wt": 320,
+   "exp": 4,
+   "col": "UCLA",
    "st": [],
-   "inj": "Out",
    "x": 50,
    "y": 48,
-   "bk": "Jon Gaines II"
+   "bk": "Hayden Conner"
   },
   {
    "u": "off",
@@ -422,25 +419,24 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Jon Gaines II"
+   "bk": "Hayden Conner"
   },
   {
    "u": "off",
-   "n": 66,
-   "name": "Jayden Williams",
-   "short": "Williams",
+   "n": 65,
+   "name": "Elijah Wilkinson",
+   "short": "Wilkinson",
    "pos": "RT",
    "role": "Right tackle",
-   "age": 23,
-   "ht": "6'4",
-   "wt": 307,
-   "exp": 0,
-   "col": "Ole Miss",
+   "age": 31,
+   "ht": "6'6",
+   "wt": 315,
+   "exp": 10,
+   "col": "Massachusetts",
    "st": [],
-   "inj": "Questionable · Knee",
    "x": 70,
    "y": 48,
-   "bk": "Elijah Wilkinson"
+   "bk": "Jedrick Wills Jr."
   },
   {
    "u": "off",
@@ -609,7 +605,7 @@
    ],
    "x": 58,
    "y": 40,
-   "bk": "L.J. Collier",
+   "bk": "Zachary Carter",
    "note": "registered 33 tackles and three sacks on the defensive line"
   },
   {
@@ -893,23 +889,23 @@
   "off": [
    {
     "u": "off",
-    "n": 19,
-    "name": "Carson Beck",
-    "short": "Beck",
+    "n": 15,
+    "name": "Kedon Slovis",
+    "short": "Slovis",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 24,
-    "ht": "6'4",
-    "wt": 220,
-    "exp": 0,
-    "col": "Miami",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 223,
+    "exp": 2,
+    "col": "BYU",
     "st": [
      [
-      "259",
+      "524",
       "Passing yards"
      ],
      [
-      "2",
+      "4",
       "Passing TDs"
      ],
      [
@@ -917,11 +913,13 @@
       "Interceptions"
      ],
      [
-      "6",
+      "19",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 259 pass yds"
+    "inj": "Questionable · Abdomen",
+    "desc": "QB · 524 pass yds",
+    "note": "threw for 309 yards, three TDs and one INT in his first NFL start"
    },
    {
     "u": "off",
@@ -981,6 +979,21 @@
    },
    {
     "u": "off",
+    "n": 79,
+    "name": "Jedrick Wills Jr.",
+    "short": "Wills Jr.",
+    "pos": "LT",
+    "role": "Left tackle",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 312,
+    "exp": 6,
+    "col": "Alabama",
+    "st": [],
+    "desc": "LT"
+   },
+   {
+    "u": "off",
     "n": 58,
     "name": "Hayden Conner",
     "short": "Conner",
@@ -993,36 +1006,6 @@
     "col": "Texas",
     "st": [],
     "desc": "LG"
-   },
-   {
-    "u": "off",
-    "n": 71,
-    "name": "Jon Gaines II",
-    "short": "Gaines II",
-    "pos": "C",
-    "role": "Center",
-    "age": 27,
-    "ht": "6'4",
-    "wt": 320,
-    "exp": 4,
-    "col": "UCLA",
-    "st": [],
-    "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 65,
-    "name": "Elijah Wilkinson",
-    "short": "Wilkinson",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 31,
-    "ht": "6'6",
-    "wt": 315,
-    "exp": 10,
-    "col": "Massachusetts",
-    "st": [],
-    "desc": "RT"
    },
    {
     "u": "off",
@@ -1111,28 +1094,18 @@
    },
    {
     "u": "def",
-    "n": 91,
-    "name": "L.J. Collier",
-    "short": "Collier",
+    "n": 90,
+    "name": "Zachary Carter",
+    "short": "Carter",
     "pos": "DT",
     "role": "Defensive tackle",
-    "age": 31,
-    "ht": "6'2",
-    "wt": 300,
-    "exp": 8,
-    "col": "TCU",
-    "st": [
-     [
-      "24",
-      "Tackles"
-     ],
-     [
-      "2.0",
-      "Sacks"
-     ]
-    ],
-    "inj": "Out · Knee",
-    "desc": "DT · 24 tackles"
+    "age": 27,
+    "ht": "6'4",
+    "wt": 301,
+    "exp": 4,
+    "col": "Florida",
+    "st": [],
+    "desc": "DT"
    },
    {
     "u": "def",

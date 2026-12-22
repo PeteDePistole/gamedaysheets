@@ -1,13 +1,16 @@
 {
  "meta": {
-  "updated": "2026-12-21T23:53:11+02:00",
+  "updated": "2026-12-22T03:19:50+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to SEA 17–25; now 4–10",
-   "Joe Milton III (QB) now listed Questionable",
-   "Saquon Barkley (RB) now listed Questionable",
-   "Nolan Smith Jr. (OLB) now listed Questionable",
-   "Joe Milton III (QB) now listed Doubtful"
+   "Joe Milton III (QB) now listed Doubtful",
+   "Landon Dickerson (LG) now listed Questionable",
+   "DeVonta Smith (WR) now listed Questionable",
+   "Jalen Carter (DE) now listed Questionable",
+   "Byron Young (NT) now listed Questionable",
+   "Jeremiah Trotter Jr. (ILB) now listed Questionable",
+   "Jihaad Campbell (ILB) now listed Questionable",
+   "Jonathan Jones (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -281,7 +284,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Doubtful · Left Ankle",
+   "inj": "Doubtful",
    "x": 50,
    "y": 70,
    "bk": "Tanner McKee",
@@ -349,7 +352,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Right Shoulder",
+   "inj": "Out",
    "x": 80,
    "y": 48,
    "bk": "Eli Stowers",
@@ -384,6 +387,7 @@
    "exp": 6,
    "col": "Alabama",
    "st": [],
+   "inj": "Questionable",
    "x": 40,
    "y": 48,
    "bk": "Willie Lampkin"
@@ -465,6 +469,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Elijah Moore",
@@ -559,6 +564,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 36,
    "y": 40,
    "bk": "Gabe Hall",
@@ -586,6 +592,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 40,
    "bk": "–"
@@ -666,6 +673,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 40,
    "y": 56,
    "bk": "Smael Mondon Jr.",
@@ -693,6 +701,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Hip",
    "x": 60,
    "y": 56,
    "bk": "Chance Campbell"
@@ -737,6 +746,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable",
    "x": 7,
    "y": 44,
    "bk": "Riq Woolen",
@@ -962,7 +972,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Oblique",
     "desc": "RB · 160 rush yds"
    },
    {
@@ -987,6 +997,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Questionable · Ankle",
     "desc": "TE · 108 rec yds"
    },
    {
@@ -1017,6 +1028,7 @@
     "exp": 2,
     "col": "Boston College",
     "st": [],
+    "inj": "Questionable",
     "desc": "C"
    },
    {
@@ -1207,7 +1219,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Quadriceps",
+    "inj": "Out",
     "desc": "CB · 41 tackles"
    },
    {
