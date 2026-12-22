@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Giants improved to 8‑5‑1 after beating the Browns",
@@ -816,6 +816,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Shoulder",
    "x": 93,
    "y": 44,
    "bk": "Colton Hood"
@@ -1235,7 +1236,7 @@
     "exp": 2,
     "col": "Oklahoma State",
     "st": [],
-    "inj": "Injured reserve (IR) · Groin",
+    "inj": "Injured reserve (IR)",
     "desc": "CB"
    }
   ],

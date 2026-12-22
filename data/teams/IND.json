@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
@@ -559,31 +559,29 @@
   },
   {
    "u": "def",
-   "n": 90,
-   "name": "Grover Stewart",
-   "short": "Stewart",
+   "n": 94,
+   "name": "Jerry Tillery",
+   "short": "Tillery",
    "pos": "DT",
    "role": "Defensive tackle",
-   "age": 33,
-   "ht": "6'4",
-   "wt": 314,
-   "exp": 10,
-   "col": "Albany State",
+   "age": 30,
+   "ht": "6'6",
+   "wt": 295,
+   "exp": 8,
+   "col": "Notre Dame",
    "st": [
     [
-     "48",
+     "19",
      "Tackles"
     ],
     [
-     "2.0",
+     "1.0",
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · calf",
    "x": 42,
    "y": 40,
-   "bk": "Tim Smith",
-   "note": "48 tackles and two sacks this season, listed doubtful with a calf issue"
+   "bk": "Kevin Givens"
   },
   {
    "u": "def",
@@ -609,7 +607,7 @@
    ],
    "x": 58,
    "y": 40,
-   "bk": "Jerry Tillery"
+   "bk": "Tim Smith"
   },
   {
    "u": "def",
@@ -662,39 +660,11 @@
   },
   {
    "u": "def",
-   "n": 53,
-   "name": "CJ Allen",
-   "short": "Allen",
-   "pos": "MLB",
-   "role": "Middle linebacker",
-   "age": 21,
-   "ht": "6'0",
-   "wt": 230,
-   "exp": 0,
-   "col": "Georgia",
-   "st": [
-    [
-     "66",
-     "Tackles"
-    ],
-    [
-     "3.5",
-     "Sacks"
-    ]
-   ],
-   "inj": "Doubtful · right hamstring",
-   "x": 50,
-   "y": 58,
-   "bk": "Jaylon Carlies",
-   "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain"
-  },
-  {
-   "u": "def",
    "n": 50,
    "name": "Bryce Boettcher",
    "short": "Boettcher",
-   "pos": "OLB",
-   "role": "Outside linebacker / edge",
+   "pos": "MLB",
+   "role": "Middle linebacker",
    "age": 24,
    "ht": "6'1",
    "wt": 230,
@@ -706,9 +676,26 @@
      "Tackles"
     ]
    ],
+   "x": 50,
+   "y": 58,
+   "bk": "CJ Allen"
+  },
+  {
+   "u": "def",
+   "n": 47,
+   "name": "West Weeks",
+   "short": "Weeks",
+   "pos": "OLB",
+   "role": "Outside linebacker / edge",
+   "age": 24,
+   "ht": "6'2",
+   "wt": 230,
+   "exp": 0,
+   "col": "LSU",
+   "st": [],
    "x": 70,
    "y": 58,
-   "bk": "West Weeks"
+   "bk": "Jaylon Carlies"
   },
   {
    "u": "def",
@@ -1094,6 +1081,21 @@
    },
    {
     "u": "def",
+    "n": 74,
+    "name": "Kevin Givens",
+    "short": "Givens",
+    "pos": "DT",
+    "role": "Defensive tackle",
+    "age": 29,
+    "ht": "6'1",
+    "wt": 285,
+    "exp": 7,
+    "col": "Penn State",
+    "st": [],
+    "desc": "DT"
+   },
+   {
+    "u": "def",
     "n": 93,
     "name": "Tim Smith",
     "short": "Smith",
@@ -1111,30 +1113,6 @@
      ]
     ],
     "desc": "DT · 13 tackles"
-   },
-   {
-    "u": "def",
-    "n": 94,
-    "name": "Jerry Tillery",
-    "short": "Tillery",
-    "pos": "DT",
-    "role": "Defensive tackle",
-    "age": 30,
-    "ht": "6'6",
-    "wt": 295,
-    "exp": 8,
-    "col": "Notre Dame",
-    "st": [
-     [
-      "19",
-      "Tackles"
-     ],
-     [
-      "1.0",
-      "Sacks"
-     ]
-    ],
-    "desc": "DT · 19 tackles"
    },
    {
     "u": "def",
@@ -1173,11 +1151,37 @@
    },
    {
     "u": "def",
+    "n": 53,
+    "name": "CJ Allen",
+    "short": "Allen",
+    "pos": "MLB",
+    "role": "Middle linebacker",
+    "age": 21,
+    "ht": "6'0",
+    "wt": 230,
+    "exp": 0,
+    "col": "Georgia",
+    "st": [
+     [
+      "66",
+      "Tackles"
+     ],
+     [
+      "3.5",
+      "Sacks"
+     ]
+    ],
+    "inj": "Injured reserve (IR) · right hamstring",
+    "desc": "MLB · 66 tackles",
+    "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain"
+   },
+   {
+    "u": "def",
     "n": 57,
     "name": "Jaylon Carlies",
     "short": "Carlies",
-    "pos": "MLB",
-    "role": "Middle linebacker",
+    "pos": "OLB",
+    "role": "Outside linebacker / edge",
     "age": 25,
     "ht": "6'3",
     "wt": 227,
@@ -1194,22 +1198,7 @@
      ]
     ],
     "inj": "Injured reserve (IR)",
-    "desc": "MLB · 19 tackles"
-   },
-   {
-    "u": "def",
-    "n": 47,
-    "name": "West Weeks",
-    "short": "Weeks",
-    "pos": "OLB",
-    "role": "Outside linebacker / edge",
-    "age": 24,
-    "ht": "6'2",
-    "wt": 230,
-    "exp": 0,
-    "col": "LSU",
-    "st": [],
-    "desc": "OLB"
+    "desc": "OLB · 19 tackles"
    },
    {
     "u": "def",

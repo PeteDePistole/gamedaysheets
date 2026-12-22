@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Improved to 8‑6 after beating Dallas 30‑23",
@@ -240,8 +240,9 @@
    "opp": "@TB",
    "id": "401873159",
    "label": "SUN 1/3",
+   "kick": "2027-01-03T18:00Z",
    "future": true,
-   "when": "Sun, Jan 3 · Time TBD"
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
   },
   {
    "wk": 18,

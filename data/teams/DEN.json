@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Las Vegas 31‑30 to improve to 11‑3",
@@ -241,8 +241,9 @@
    "opp": "@NE",
    "id": "401873157",
    "label": "SUN 1/3",
+   "kick": "2027-01-04T01:20Z",
    "future": true,
-   "when": "Sun, Jan 3 · Time TBD"
+   "when": "Sun, Jan 3 · 8:20 PM ET · NBC"
   },
   {
    "wk": 18,

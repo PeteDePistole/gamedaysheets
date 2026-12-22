@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Carolina drops record to 9-5",
@@ -285,6 +285,7 @@
      "Rushing yards"
     ]
    ],
+   "inj": "Questionable · Undisclosed",
    "x": 50,
    "y": 70,
    "bk": "Joe Flacco",
@@ -708,7 +709,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · neck",
+   "inj": "Out · neck",
    "x": 70,
    "y": 58,
    "bk": "Oren Burks"

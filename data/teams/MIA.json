@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Loss to Green Bay 7‑28 drops Miami to 1‑13",
@@ -659,7 +659,7 @@
    ],
    "x": 30,
    "y": 58,
-   "bk": "Liam Anderson"
+   "bk": "Trey Moore"
   },
   {
    "u": "def",
@@ -1167,17 +1167,18 @@
    },
    {
     "u": "def",
-    "n": 50,
-    "name": "Liam Anderson",
-    "short": "Anderson",
+    "n": 17,
+    "name": "Trey Moore",
+    "short": "Moore",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 26,
-    "ht": "6'3",
-    "wt": 230,
-    "exp": 1,
-    "col": "Holy Cross",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 243,
+    "exp": 0,
+    "col": "Texas",
     "st": [],
+    "inj": "Injured reserve (IR)",
     "desc": "OLB"
    },
    {

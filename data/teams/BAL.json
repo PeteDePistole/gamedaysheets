@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
@@ -472,7 +472,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Elijah Sarratt",
+   "bk": "Devin Duvernay",
    "note": "Top receiver with 1,043 yards and 72 catches."
   },
   {
@@ -499,38 +499,33 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Devin Duvernay"
+   "bk": "Rashod Bateman"
   },
   {
    "u": "off",
-   "n": 7,
-   "name": "Rashod Bateman",
-   "short": "Bateman",
+   "n": 13,
+   "name": "Elijah Sarratt",
+   "short": "Sarratt",
    "pos": "WR",
    "role": "Wide receiver (slot)",
-   "age": 27,
-   "ht": "6'1",
-   "wt": 193,
-   "exp": 6,
-   "col": "Minnesota",
+   "age": 23,
+   "ht": "6'2",
+   "wt": 210,
+   "exp": 0,
+   "col": "Indiana",
    "st": [
     [
-     "403",
+     "13",
      "Receiving yards"
     ],
     [
-     "25",
+     "1",
      "Receptions"
-    ],
-    [
-     "2",
-     "Receiving TDs"
     ]
    ],
    "x": 19,
    "y": 54,
-   "bk": "Devontez Walker",
-   "note": "Second‑leading receiver with 403 yards on 25 catches."
+   "bk": "Devontez Walker"
   },
   {
    "u": "def",
@@ -1039,27 +1034,33 @@
    },
    {
     "u": "off",
-    "n": 13,
-    "name": "Elijah Sarratt",
-    "short": "Sarratt",
+    "n": 7,
+    "name": "Rashod Bateman",
+    "short": "Bateman",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 23,
-    "ht": "6'2",
-    "wt": 210,
-    "exp": 0,
-    "col": "Indiana",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 193,
+    "exp": 6,
+    "col": "Minnesota",
     "st": [
      [
-      "13",
+      "403",
       "Receiving yards"
      ],
      [
-      "1",
+      "25",
       "Receptions"
+     ],
+     [
+      "2",
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 13 rec yds"
+    "inj": "Out · Personal",
+    "desc": "WR · 403 rec yds",
+    "note": "Second‑leading receiver with 403 yards on 25 catches."
    }
   ],
   "def": [

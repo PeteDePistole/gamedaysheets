@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -239,9 +239,10 @@
    "wk": 17,
    "opp": "@JAX",
    "id": "401873160",
-   "label": "SUN 1/3",
+   "label": "SAT 1/2",
+   "kick": "2027-01-02T21:30Z",
    "future": true,
-   "when": "Sun, Jan 3 · Time TBD"
+   "when": "Sat, Jan 2 · 4:30 PM ET · NBC"
   },
   {
    "wk": 18,

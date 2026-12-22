@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T17:59:25+02:00",
+  "updated": "2026-12-22T21:07:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Falcons beat Washington 22‑21 to improve to 4‑10",
@@ -253,38 +253,20 @@
  "players": [
   {
    "u": "off",
-   "n": 13,
-   "name": "Andy Dalton",
-   "short": "Dalton",
+   "n": 6,
+   "name": "Daniel Jones",
+   "short": "Jones",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 39,
-   "ht": "6'2",
-   "wt": 220,
-   "exp": 16,
-   "col": "TCU",
-   "st": [
-    [
-     "812",
-     "Passing yards"
-    ],
-    [
-     "6",
-     "Passing TDs"
-    ],
-    [
-     "3",
-     "Interceptions"
-    ],
-    [
-     "2",
-     "Rushing yards"
-    ]
-   ],
+   "age": 29,
+   "ht": "6'5",
+   "wt": 230,
+   "exp": 8,
+   "col": "Duke",
+   "st": [],
    "x": 50,
    "y": 70,
-   "bk": "Jack Strand",
-   "note": "Completed 24 of 37 passes for 309 yards, three TDs and one INT in the win over Washington."
+   "bk": "Andy Dalton"
   },
   {
    "u": "off",
@@ -905,31 +887,36 @@
   "off": [
    {
     "u": "off",
-    "n": 18,
-    "name": "Jack Strand",
-    "short": "Strand",
+    "n": 13,
+    "name": "Andy Dalton",
+    "short": "Dalton",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 22,
-    "ht": "6'5",
-    "wt": 240,
-    "exp": 0,
-    "col": "Minnesota St Moorhead",
+    "age": 39,
+    "ht": "6'2",
+    "wt": 220,
+    "exp": 16,
+    "col": "TCU",
     "st": [
      [
-      "59",
+      "812",
       "Passing yards"
      ],
      [
-      "1",
+      "6",
+      "Passing TDs"
+     ],
+     [
+      "3",
       "Interceptions"
      ],
      [
-      "16",
+      "2",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 59 pass yds"
+    "desc": "QB · 812 pass yds",
+    "note": "Completed 24 of 37 passes for 309 yards, three TDs and one INT in the win over Washington."
    },
    {
     "u": "off",
