@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to NYG 13–21; now 8–6",
@@ -689,7 +689,7 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Krys Barnes"
+   "bk": "Carson Schwesinger"
   },
   {
    "u": "def",
@@ -1180,18 +1180,28 @@
    },
    {
     "u": "def",
-    "n": 43,
-    "name": "Krys Barnes",
-    "short": "Barnes",
+    "n": 49,
+    "name": "Carson Schwesinger",
+    "short": "Schwesinger",
     "pos": "MLB",
     "role": "Middle linebacker",
-    "age": 28,
-    "ht": "6'2",
-    "wt": 229,
-    "exp": 7,
+    "age": 23,
+    "ht": "6'3",
+    "wt": 242,
+    "exp": 2,
     "col": "UCLA",
-    "st": [],
-    "desc": "MLB"
+    "st": [
+     [
+      "120",
+      "Tackles"
+     ],
+     [
+      "5.0",
+      "Sacks"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "MLB · 120 tackles"
    },
    {
     "u": "def",

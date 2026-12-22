@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to BUF 28–34; now 11–3",
@@ -624,7 +624,7 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Jamree Kromah"
+   "bk": "Dayo Odeyingbo"
   },
   {
    "u": "def",
@@ -732,7 +732,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Elijah Jones",
+   "bk": "Josh Blackwell",
    "note": "recorded 45 tackles and 1 sack in the secondary"
   },
   {
@@ -1153,18 +1153,28 @@
    },
    {
     "u": "def",
-    "n": 59,
-    "name": "Jamree Kromah",
-    "short": "Kromah",
+    "n": 55,
+    "name": "Dayo Odeyingbo",
+    "short": "Odeyingbo",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 26,
-    "ht": "6'3",
-    "wt": 268,
-    "exp": 1,
-    "col": "James Madison",
-    "st": [],
-    "desc": "DE"
+    "age": 27,
+    "ht": "6'5",
+    "wt": 282,
+    "exp": 6,
+    "col": "Vanderbilt",
+    "st": [
+     [
+      "9",
+      "Tackles"
+     ],
+     [
+      "3.0",
+      "Sacks"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "DE · 9 tackles"
    },
    {
     "u": "def",
@@ -1213,18 +1223,24 @@
    },
    {
     "u": "def",
-    "n": 37,
-    "name": "Elijah Jones",
-    "short": "Jones",
+    "n": 39,
+    "name": "Josh Blackwell",
+    "short": "Blackwell",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 26,
-    "ht": "6'1",
-    "wt": 185,
-    "exp": 3,
-    "col": "Boston College",
-    "st": [],
-    "desc": "CB"
+    "age": 27,
+    "ht": "5'11",
+    "wt": 179,
+    "exp": 5,
+    "col": "Duke",
+    "st": [
+     [
+      "8",
+      "Tackles"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "CB · 8 tackles"
    }
   ],
   "st": []

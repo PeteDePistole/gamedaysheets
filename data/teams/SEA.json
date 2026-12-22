@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat PHI 25–17; now 9–5",
@@ -809,7 +809,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Maxen Hook"
+   "bk": "–"
   },
   {
    "u": "def",
@@ -1197,7 +1197,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Ankle",
+    "inj": "Questionable",
     "desc": "ILB · 23 tackles"
    },
    {

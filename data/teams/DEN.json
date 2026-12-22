@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat LV 31–30; now 11–3",
@@ -525,7 +525,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Lil'Jordan Humphrey"
+   "bk": "–"
   },
   {
    "u": "def",
@@ -1049,30 +1049,6 @@
      ]
     ],
     "desc": "WR · 198 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 5,
-    "name": "Lil'Jordan Humphrey",
-    "short": "Humphrey",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 28,
-    "ht": "6'4",
-    "wt": 225,
-    "exp": 7,
-    "col": "Texas",
-    "st": [
-     [
-      "23",
-      "Receiving yards"
-     ],
-     [
-      "3",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 23 rec yds"
    }
   ],
   "def": [

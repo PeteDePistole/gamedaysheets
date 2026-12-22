@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat WAS 22–21; now 4–10",
@@ -278,7 +278,7 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Daniel Jones",
+   "bk": "Jack Strand",
    "note": "has thrown for 503 yards and 3 passing touchdowns this season"
   },
   {
@@ -896,18 +896,31 @@
   "off": [
    {
     "u": "off",
-    "n": 6,
-    "name": "Daniel Jones",
-    "short": "Jones",
+    "n": 18,
+    "name": "Jack Strand",
+    "short": "Strand",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 29,
+    "age": 22,
     "ht": "6'5",
-    "wt": 230,
-    "exp": 8,
-    "col": "Duke",
-    "st": [],
-    "desc": "QB"
+    "wt": 240,
+    "exp": 0,
+    "col": "Minnesota St Moorhead",
+    "st": [
+     [
+      "59",
+      "Passing yards"
+     ],
+     [
+      "1",
+      "Interceptions"
+     ],
+     [
+      "16",
+      "Rushing yards"
+     ]
+    ],
+    "desc": "QB · 59 pass yds"
    },
    {
     "u": "off",

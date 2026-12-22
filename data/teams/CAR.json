@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat CIN 45–20; now 8–6"
@@ -493,7 +493,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "David Moore",
+   "bk": "Xavier Legette",
    "note": "added 702 receiving yards, 50 catches on the season"
   },
   {
@@ -524,7 +524,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Xavier Legette"
+   "bk": "Chris Brazzell II"
   },
   {
    "u": "def",
@@ -901,7 +901,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "David Moore"
+   "bk": "Jalen Coker"
   }
  ],
  "bench": {
@@ -1043,30 +1043,6 @@
    },
    {
     "u": "off",
-    "n": 83,
-    "name": "David Moore",
-    "short": "Moore",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 31,
-    "ht": "6'0",
-    "wt": 220,
-    "exp": 8,
-    "col": "East Central",
-    "st": [
-     [
-      "27",
-      "Receiving yards"
-     ],
-     [
-      "1",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 27 rec yds"
-   },
-   {
-    "u": "off",
     "n": 17,
     "name": "Xavier Legette",
     "short": "Legette",
@@ -1089,6 +1065,22 @@
     ],
     "inj": "Injured reserve (IR)",
     "desc": "WR · 64 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 19,
+    "name": "Chris Brazzell II",
+    "short": "Brazzell II",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 198,
+    "exp": 0,
+    "col": "Tennessee",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR"
    }
   ],
   "def": [

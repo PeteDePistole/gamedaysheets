@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Beat MIN 27–24; now 11–3",
-   "Amon-Ra St. Brown (WR) now listed Questionable"
+   "Amon-Ra St. Brown (WR) now listed Questionable",
+   "Chuck Clark (SS) off the injury report"
   ],
   "auto": true
  },
@@ -526,7 +527,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Cedrick Wilson Jr."
+   "bk": "Tom Kennedy"
   },
   {
    "u": "def",
@@ -772,7 +773,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Suspended",
    "x": 64,
    "y": 76,
    "bk": "Brian Branch",
@@ -1060,17 +1060,18 @@
    },
    {
     "u": "off",
-    "n": 86,
-    "name": "Cedrick Wilson Jr.",
-    "short": "Wilson Jr.",
+    "n": 85,
+    "name": "Tom Kennedy",
+    "short": "Kennedy",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 31,
-    "ht": "6'2",
-    "wt": 205,
-    "exp": 9,
-    "col": "Boise State",
+    "age": 30,
+    "ht": "5'10",
+    "wt": 195,
+    "exp": 4,
+    "col": "Bryant",
     "st": [],
+    "inj": "Injured reserve (IR)",
     "desc": "WR"
    }
   ],

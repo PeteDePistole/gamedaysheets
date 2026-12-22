@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to GB 7–28; now 1–13",
@@ -578,7 +578,7 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Junior Tafuna"
+   "bk": "Jordan Phillips"
   },
   {
    "u": "def",
@@ -1107,18 +1107,24 @@
    },
    {
     "u": "def",
-    "n": 0,
-    "name": "Junior Tafuna",
-    "short": "Tafuna",
+    "n": 94,
+    "name": "Jordan Phillips",
+    "short": "Phillips",
     "pos": "DT",
     "role": "Defensive tackle",
-    "age": 25,
+    "age": 22,
     "ht": "6'3",
     "wt": 305,
-    "exp": 1,
-    "col": "Utah",
-    "st": [],
-    "desc": "DT"
+    "exp": 2,
+    "col": "Maryland",
+    "st": [
+     [
+      "28",
+      "Tackles"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "DT · 28 tackles"
    },
    {
     "u": "def",

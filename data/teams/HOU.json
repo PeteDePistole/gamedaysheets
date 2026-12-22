@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to JAX 10–16; now 5–9",
@@ -324,7 +324,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Jawhar Jordan"
+   "bk": "Emari Demercado"
   },
   {
    "u": "off",
@@ -923,35 +923,31 @@
    },
    {
     "u": "off",
-    "n": 25,
-    "name": "Jawhar Jordan",
-    "short": "Jordan",
+    "n": 21,
+    "name": "Emari Demercado",
+    "short": "Demercado",
     "pos": "RB",
     "role": "Running back",
     "age": 27,
-    "ht": "5'10",
-    "wt": 185,
-    "exp": 1,
-    "col": "Louisville",
+    "ht": "5'9",
+    "wt": 215,
+    "exp": 4,
+    "col": "TCU",
     "st": [
      [
-      "79",
+      "65",
       "Rushing yards"
      ],
      [
-      "1",
-      "Rushing TDs"
-     ],
-     [
-      "5",
+      "4",
       "Receptions"
      ],
      [
-      "17",
+      "3",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 79 rush yds"
+    "desc": "RB · 65 rush yds"
    },
    {
     "u": "off",

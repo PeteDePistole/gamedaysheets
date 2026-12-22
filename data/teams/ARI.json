@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to NYJ 14–35; now 4–10",
@@ -382,7 +382,7 @@
    "exp": 11,
    "col": "Oregon State",
    "st": [],
-   "inj": "Questionable · Shoulder",
+   "inj": "Questionable",
    "x": 40,
    "y": 48,
    "bk": "Hayden Conner"
@@ -466,7 +466,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Phillip Dorsett II"
+   "bk": "Ke'Shawn Williams"
   },
   {
    "u": "off",
@@ -496,7 +496,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Ke'Shawn Williams",
+   "bk": "Michael Wilson",
    "note": "had 114 receiving yards and two TD catches, including a 91‑yard score"
   },
   {
@@ -527,7 +527,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Michael Wilson"
+   "bk": "Kendrick Bourne"
   },
   {
    "u": "def",
@@ -1009,21 +1009,6 @@
    },
    {
     "u": "off",
-    "n": 23,
-    "name": "Phillip Dorsett II",
-    "short": "Dorsett II",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 33,
-    "ht": "5'10",
-    "wt": 185,
-    "exp": 9,
-    "col": "Miami",
-    "st": [],
-    "desc": "WR"
-   },
-   {
-    "u": "off",
     "n": 14,
     "name": "Michael Wilson",
     "short": "Wilson",
@@ -1050,6 +1035,31 @@
     ],
     "inj": "Injured reserve (IR)",
     "desc": "WR · 546 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Kendrick Bourne",
+    "short": "Bourne",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 31,
+    "ht": "6'1",
+    "wt": 205,
+    "exp": 10,
+    "col": "Eastern Washington",
+    "st": [
+     [
+      "263",
+      "Receiving yards"
+     ],
+     [
+      "26",
+      "Receptions"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 263 rec yds"
    }
   ],
   "def": [
@@ -1197,7 +1207,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Questionable",
     "desc": "OLB · 11 tackles"
    },
    {

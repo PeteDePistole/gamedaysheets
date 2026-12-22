@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to DEN 30–31; now 5–9",
@@ -494,7 +494,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Deven Thompkins"
+   "bk": "Malik Benson"
   },
   {
    "u": "off",
@@ -525,7 +525,7 @@
    "inj": "Out · Concussion",
    "x": 19,
    "y": 54,
-   "bk": "Malik Benson",
+   "bk": "Dont'e Thornton Jr.",
    "note": "Has 212 receiving yards on 19 catches this season"
   },
   {
@@ -1052,27 +1052,18 @@
    },
    {
     "u": "off",
-    "n": 83,
-    "name": "Deven Thompkins",
-    "short": "Thompkins",
+    "n": 10,
+    "name": "Dont'e Thornton Jr.",
+    "short": "Thornton Jr.",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 26,
-    "ht": "5'8",
-    "wt": 155,
-    "exp": 5,
-    "col": "Utah State",
-    "st": [
-     [
-      "31",
-      "Receiving yards"
-     ],
-     [
-      "3",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 31 rec yds"
+    "age": 24,
+    "ht": "6'5",
+    "wt": 205,
+    "exp": 2,
+    "col": "Tennessee",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T03:19:50+02:00",
+  "updated": "2026-12-22T06:00:27+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15: Lost to ATL 21–22; now 6–7–1",
@@ -603,7 +603,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Daniel Ekuale"
+   "bk": "Javon Kinlaw"
   },
   {
    "u": "def",
@@ -1153,18 +1153,28 @@
    },
    {
     "u": "def",
-    "n": 93,
-    "name": "Daniel Ekuale",
-    "short": "Ekuale",
+    "n": 99,
+    "name": "Javon Kinlaw",
+    "short": "Kinlaw",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 32,
-    "ht": "6'3",
-    "wt": 300,
+    "age": 29,
+    "ht": "6'5",
+    "wt": 319,
     "exp": 7,
-    "col": "Washington State",
-    "st": [],
-    "desc": "DE"
+    "col": "South Carolina",
+    "st": [
+     [
+      "13",
+      "Tackles"
+     ],
+     [
+      "1.0",
+      "Sacks"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "DE · 13 tackles"
    },
    {
     "u": "def",
