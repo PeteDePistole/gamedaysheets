@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:24:18.749Z",
+ "written": "2026-12-22T08:58:35.440Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Patriots fall 10-9 to Vikings in defensive battle",
@@ -12,84 +12,76 @@
     "New England forced three turnovers – two interceptions by Christian Gonzalez and a fumble recovery by Kevin Byard – but managed only five of 15 third‑down conversions and 11 first downs overall.",
     "The Vikings' defense, second‑best in fewest yards allowed and league‑leading in sacks, limited the Patriots and secured a 10-9 victory, leaving New England at 7‑6."
    ]
+  },
+  "15": {
+   "head": "Patriots rally past Chiefs 23-20 on last‑second Henry TD",
+   "recap": [
+    "New England survived a late‑game deficit in Kansas City, turning a 20-16 hole into a 23-20 win. After Andy Borregales nailed a 56‑yard field goal to pull within four, backup quarterback Tommy DeVito orchestrated a decisive drive, finishing with a nine‑yard touchdown pass to tight end Hunter Henry with eight seconds left.",
+    "The Patriots’ defense held firm on a crucial fourth‑down stop and later forced a turnover that was overturned on review, giving DeVito another chance. The drive continued with a clutch fourth‑down pass to DeMario Douglas before the go‑ahead score.",
+    "DeVito finished with 255 yards passing and two touchdowns. Rhamondre Stevenson added 81 rushing yards, and Borregales was perfect on three field‑goal attempts, including the 56‑yard kicker that set up the win."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Patriots aim to snap skid at Chiefs",
+  "wk": 16,
+  "head": "Patriots seek wild‑card push at Jets in season‑ending divisional clash",
   "text": [
-   "New England (7‑6) travels to Arrowhead to face the 9‑4 Chiefs, a game that could determine AFC East seeding and keep the Patriots in the playoff hunt.",
-   "Key matchups include DeVito versus Patrick Mahomes and the Patriots' run game with Rhamondre Stevenson against Kansas City’s stout defensive line anchored by Jeffrey Bassa (questionable, ankle).",
-   "Injury concerns for New England: DeMario Douglas (WR, ankle), Stevenson (RB, knee), Matt Pryor (OT, thumb) and Morgan Moses (OT, knee) are all listed as questionable."
+   "New England (8‑6) travels to MetLife Stadium to face the New York Jets (5‑9). Both teams are fighting for AFC East positioning and a final wild‑card berth, making the matchup a must‑win for the Patriots.",
+   "Key matchups include Patriots quarterback Tommy DeVito versus Jets quarterback Geno Smith, and the battle in the trenches with New England’s offensive line—Will Campbell, Alijah Vera‑Tucker, Jared Wilson, Matt Pryor, and Morgan Moses—against a Jets front seven missing several starters.",
+   "Injury updates: New England lists FB Reggie Gilliam as questionable with a wrist issue, OT Caleb Lomu on IR (knee), CB Karon Prunty out by coach’s decision, QB Drake Maye out (lower leg), and CB Channing Canada also out by coach’s decision. The Jets have multiple linemen questionable or out, but their offense remains led by Smith, Breece Hall, and WR Garrett Wilson."
   ]
  },
  "changes": [
-  "Patriots fell to 7‑6 after a 10‑9 loss to Minnesota",
-  "Andy Borregales improved field‑goal percentage to 85.7% (18/21)",
-  "Rhamondre Stevenson listed as questionable with a knee issue",
-  "DeMario Douglas moved to questionable with an ankle injury",
-  "Matt Pryor and Morgan Moses added to the injury report"
+  "Week 15 win at Kansas City moves Patriots to 8‑6",
+  "Patriots now sit second in the AFC East",
+  "Field‑goal accuracy improved to 87.5% (21/24) this season",
+  "Defensive takeaways total 17 (11 INT, 6 FR)",
+  "Rushing attack remains 114.4 yards per game"
  ],
  "trivia": [
   [
-   "7‑6",
-   "current record after week 14"
-  ],
-  [
-   "5",
-   "point differential (+5) for the season"
-  ],
-  [
-   "31",
-   "sacks recorded by the defense"
+   "33",
+   "sacks recorded by the Patriots defense"
   ],
   [
    "17",
-   "total takeaways (11 INT, 6 FR)"
+   "total takeaways (11 interceptions, 6 fumble recoveries)"
   ],
   [
-   "85.7%",
-   "field‑goal success rate"
+   "8",
+   "point differential (+8) after 14 games"
+  ],
+  [
+   "21",
+   "field goals made this season"
   ],
   [
    "4‑2",
    "home record"
+  ],
+  [
+   "4‑4",
+   "road record"
   ]
  ],
  "players": {
   "Tommy DeVito": {
-   "note": "Completed 16 of 33 passes for 163 yards but threw a game‑ending interception."
-  },
-  "Rhamondre Stevenson": {
-   "note": "Rushed for 638 yards and five touchdowns this season.",
-   "inj": "knee"
-  },
-  "Andy Borregales": {
-   "note": "Made three field goals (47, 60, 29 yards) to score all Patriots points."
-  },
-  "Christian Gonzalez": {
-   "note": "Recorded an interception that set up a Patriots field goal."
-  },
-  "Kevin Byard": {
-   "note": "Recovered a fumble against Minnesota, contributing to three takeaways."
-  },
-  "DeMario Douglas": {
-   "note": "Leads the team with 583 receiving yards on 42 catches.",
-   "inj": "ankle"
+   "note": "Threw for 255 yards and two touchdowns in the comeback win over Kansas City"
   },
   "Hunter Henry": {
-   "note": "Top tight end with 497 yards and 44 receptions."
+   "note": "Caught the game‑winning nine‑yard TD pass with eight seconds left"
   },
-  "Morgan Moses": {
-   "note": "Starting right tackle listed as questionable with a knee injury.",
-   "inj": "knee"
+  "Rhamondre Stevenson": {
+   "note": "Rushed for 719 yards and five touchdowns this season"
   },
-  "Matt Pryor": {
-   "note": "Right guard on the injury report with a thumb issue.",
-   "inj": "thumb"
+  "DeMario Douglas": {
+   "note": "Leads the team with 608 receiving yards"
   },
-  "Cory Durden": {
-   "note": "Recorded 30 tackles and 1.5 sacks from the interior line."
+  "Andy Borregales": {
+   "note": "Perfect on three field‑goal attempts, including a 56‑yard kick"
+  },
+  "Christian Elliss": {
+   "note": "Recorded 112 tackles and 1.5 sacks"
   }
  }
 }

@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat DAL 30–23; now 8–6"
+   "Improved to 8‑6 after beating Dallas 30‑23",
+   "Myles Garrett recorded two forced fumbles in the win",
+   "Sean McVay became the third‑youngest coach with 100 regular‑season wins",
+   "Rams now need to beat Seattle twice to clinch the wild‑card",
+   "Defense remains strong with 26 sacks and 18 takeaways"
   ],
   "auto": true
  },
@@ -208,11 +212,12 @@
    "id": "401873136",
    "pf": 30,
    "pa": 23,
-   "head": "Matthew Stafford throws for 180 yards, 2 TDs",
+   "head": "Rams beat Cowboys 30-23, keep wild‑card hopes alive",
    "recap": [
-    "The Los Angeles Rams beat the Dallas Cowboys 30–23 at SoFi Stadium.",
-    "Rams: Matthew Stafford 24/28, 180 yds, 2 TD; Blake Corum 27 car, 149 yds, 1 TD; Colby Parkinson 8 rec, 71 yds.",
-    "Record after the game: 8–6."
+    "Los Angeles stopped Dallas 30‑23 on Sunday, improving to 8‑6 and staying in the NFC wild‑card race. Blake Corum powered the ground game with 150 rushing yards and a touchdown, while Matthew Stafford added 180 passing yards and connected with Kyren Williams and Konata Mumpfield for scores in the second half.",
+    "Defensive end Myles Garrett was the difference maker, forcing two fumbles that led to a Rams touchdown and a field‑goal drive. One of those forced fumbles was recovered by cornerback Trent McDuffie, setting up Xavier Smith’s go‑ahead rush TD.",
+    "The Rams scored on each of their first four drives after halftime, building a 30‑13 lead before Dallas narrowed it to 30‑23. Sean McVay praised the effort, noting the win was the sixth of eight overall after snapping a two‑game skid and that the next test is Seattle.",
+    "Dallas’ Dak Prescott ran for three short TDs but threw for just 181 yards, and the Cowboys fell to 5‑9, missing the playoffs for the third straight season."
    ]
   },
   {
@@ -222,11 +227,12 @@
    "label": "FRI 12/25",
    "kick": "2026-12-26T01:15Z",
    "upcoming": true,
-   "head": "at Seattle Seahawks (9–5)",
+   "head": "Rams travel to Seattle for must‑win wild‑card showdown",
    "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
    "preview": [
-    "The Los Angeles Rams (8–6) visit the Seattle Seahawks (9–5) at Lumen Field.",
-    "Los Angeles Rams: 3rd in NFC West. Seattle Seahawks: 2nd in NFC West."
+    "Los Angeles (8‑6) heads to Lumen Field on Christmas night to face the Seahawks (9‑5). Both teams are fighting for the final NFC wild‑card spot, and a win for the Rams would put them a game ahead of Seattle in the West.",
+    "Key matchups include the Rams’ run game led by Blake Corum against Seattle’s front line, and the passing battle between Matthew Stafford and Seahawks quarterback Sam Darnold. Expect the Rams to lean on their defense, which has forced 18 takeaways all season.",
+    "Injury updates: Los Angeles enters without LB Omar Speights (knee‑MCL) and CB Josh Wallace (hamstring). Wideout Davante Adams and rookie Puka Nacua are also listed on IR. Seattle is missing OLB DeMarcus Lawrence (shoulder) and safety Ty Okada (knee)."
    ]
   },
   {
@@ -280,7 +286,7 @@
    "x": 50,
    "y": 70,
    "bk": "Stetson Bennett IV",
-   "note": "Thrown for 3,125 yards and 20 TDs this season"
+   "note": "threw for 180 yards and two second‑half TD passes vs. Dallas"
   },
   {
    "u": "off",
@@ -315,7 +321,7 @@
    "x": 62,
    "y": 71,
    "bk": "Kyren Williams",
-   "note": "Rushed for 931 yards and 6 touchdowns"
+   "note": "rushed for 150 yards and a score in the win over Dallas"
   },
   {
    "u": "off",
@@ -534,7 +540,8 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "Braden Fiske"
+   "bk": "Braden Fiske",
+   "note": "registered 29 tackles as a defensive end this season"
   },
   {
    "u": "def",
@@ -582,8 +589,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Tyler Davis",
-   "note": "Recorded 23 tackles and 1.5 sacks"
+   "bk": "Tyler Davis"
   },
   {
    "u": "def",
@@ -609,8 +615,7 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Josaiah Stewart",
-   "note": "Leads team with 6.5 sacks"
+   "bk": "Josaiah Stewart"
   },
   {
    "u": "def",
@@ -632,7 +637,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Grant Stuard"
+   "bk": "Grant Stuard",
+   "note": "led the team with 92 tackles"
   },
   {
    "u": "def",
@@ -656,11 +662,10 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Knee - MCL",
+   "inj": "Out · knee - MCL",
    "x": 60,
    "y": 56,
-   "bk": "Shaun Dolac",
-   "note": "Recorded 53 tackles and 2 sacks"
+   "bk": "Shaun Dolac"
   },
   {
    "u": "def",
@@ -687,7 +692,7 @@
    "x": 80,
    "y": 40,
    "bk": "Wesley Bailey",
-   "note": "Has 3 sacks on the season"
+   "note": "forced two fumbles that led to Rams points against the Cowboys"
   },
   {
    "u": "def",
@@ -711,11 +716,10 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Hamstring",
+   "inj": "Out · hamstring",
    "x": 7,
    "y": 44,
-   "bk": "Emmanuel Forbes Jr.",
-   "note": "43 tackles and 1 interception"
+   "bk": "Emmanuel Forbes Jr."
   },
   {
    "u": "def",
@@ -794,7 +798,7 @@
    "x": 93,
    "y": 44,
    "bk": "Cam Lampkin",
-   "note": "Has 2 interceptions and 37 tackles"
+   "note": "recovered a forced fumble that set up a Rams TD vs. Dallas"
   },
   {
    "u": "st",
@@ -845,8 +849,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "Joshua Karty",
-   "note": "Made 20 of 25 field goals (80%)"
+   "bk": "Joshua Karty"
   },
   {
    "u": "st",
@@ -1051,7 +1054,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Injured reserve (IR) · Left Hamstring",
+    "inj": "Injured reserve (IR) · hamstring",
     "desc": "WR · 480 rec yds"
    }
   ],
@@ -1314,6 +1317,30 @@
  ],
  "trivia": [
   [
+   "30‑23",
+   "final score vs. Cowboys"
+  ],
+  [
+   "8‑6",
+   "current record entering Seattle game"
+  ],
+  [
+   "26",
+   "sacks recorded by the defense"
+  ],
+  [
+   "18",
+   "total takeaways (13 INT, 5 FR)"
+  ],
+  [
+   "+59",
+   "point differential through 14 games"
+  ],
+  [
+   "80.8%",
+   "field‑goal success rate (21/26)"
+  ],
+  [
    "+59",
    "point differential (326 scored, 267 allowed)"
   ],
@@ -1324,11 +1351,7 @@
   [
    "4–2",
    "on the road"
-  ],
-  [
-   "80.8%",
-   "field goals made (21 of 26)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

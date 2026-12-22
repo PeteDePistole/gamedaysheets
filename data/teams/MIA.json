@@ -1,10 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to GB 7–28; now 1–13",
-   "Jonah Savaiinaea (RG) now listed Questionable"
+   "Loss to Green Bay 7‑28 drops Miami to 1‑13",
+   "Home record stays winless at 0‑6",
+   "Jonah Savaiinaea moved to questionable (ankle)",
+   "Ollie Gordon II remains out (left ankle)",
+   "Dante Trader Jr. continues out (groin)",
+   "Eight‑game losing streak extended"
   ],
   "auto": true
  },
@@ -209,11 +213,11 @@
    "id": "401873133",
    "pf": 7,
    "pa": 28,
-   "head": "Malik Willis throws for 110 yards, 1 TD",
+   "head": "Packers dominate Dolphins 28-7, Miami falls to 1-13",
    "recap": [
-    "The Miami Dolphins fell to the Green Bay Packers 28–7 at Lambeau Field.",
-    "Dolphins: Malik Willis 9/15, 110 yds, 1 TD; Malik Willis 5 car, 38 yds; Kevin Coleman Jr. 2 rec, 43 yds, 1 TD.",
-    "Record after the game: 1–13."
+    "Green Bay rolled to a 28-7 victory over Miami, handing the Dolphins their eighth straight loss and dropping them to 1-13. Jordan Love accounted for three touchdowns – two through the air and one on the ground – while the Packers rushed for a season‑high 163 yards.",
+    "Miami’s only score came when Malik Willis connected with Kevin Coleman Jr. on a 38‑yard pass to tie the game at 7‑7 in the second quarter. Willis finished 9‑of‑15 for 110 yards and a touchdown, and added 38 rushing yards, but the Dolphins were shut out the rest of the way.",
+    "The loss extended Miami’s skid to eight games, matching the longest single‑season losing streak in franchise history (1967). The Dolphins remain winless at home (0‑6) and have been outscored by a 162‑point margin this season."
    ]
   },
   {
@@ -223,11 +227,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "vs. Los Angeles Chargers (2–12)",
+   "head": "Dolphins seek first win vs Chargers at home",
    "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
    "preview": [
-    "The Miami Dolphins (1–13) host the Los Angeles Chargers (2–12) at Hard Rock Stadium.",
-    "Miami Dolphins: 4th in AFC East. Los Angeles Chargers: 4th in AFC West."
+    "Miami (1‑13) will host the Los Angeles Chargers (2‑12) on Sunday at Hard Rock Stadium. Both clubs sit near the bottom of their divisions, and a victory would give each their first win of the year.",
+    "Key matchups include Malik Willis versus a Chargers secondary that has allowed 18.0 points per game, and the Dolphins’ rushing attack led by Ollie Gordon II (out with a left ankle injury) against a Los Angeles line that struggled against the run in recent weeks.",
+    "Injury notes: Jonah Savaiinaea (RG) is listed questionable with an ankle issue, and Dante Trader Jr. (SS) remains out with a groin injury. The Chargers will be without WR Tre' Harris (back) and RB Kimani Vidal (knee)."
    ]
   },
   {
@@ -281,7 +286,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Kyle McCord"
+   "bk": "Kyle McCord",
+   "note": "Finished 9‑of‑15 for 110 yards and a touchdown, also rushed for 38 yards."
   },
   {
    "u": "off",
@@ -313,11 +319,10 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · Left Ankle",
+   "inj": "Out · left ankle",
    "x": 62,
    "y": 71,
-   "bk": "Jaylen Wright",
-   "note": "rushed for 705 yards and 4 TDs, currently questionable with an ankle injury"
+   "bk": "Jaylen Wright"
   },
   {
    "u": "off",
@@ -348,7 +353,7 @@
    "x": 80,
    "y": 48,
    "bk": "Will Kacmarek",
-   "note": "384 receiving yards on 39 catches, listed as questionable (ankle)"
+   "note": "Led team with 406 receiving yards on 42 catches."
   },
   {
    "u": "off",
@@ -414,7 +419,7 @@
    "exp": 2,
    "col": "Arizona",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 60,
    "y": 48,
    "bk": "Jarrett Kingston"
@@ -465,7 +470,7 @@
    "x": 7,
    "y": 46,
    "bk": "Jalen Tolbert",
-   "note": "team leader in receiving yards (550) and 17 receptions"
+   "note": "Top receiver with 576 yards on 35 catches."
   },
   {
    "u": "off",
@@ -525,7 +530,8 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Malik Washington"
+   "bk": "Malik Washington",
+   "note": "Caught the game‑tying 38‑yard TD pass from Willis."
   },
   {
    "u": "def",
@@ -552,7 +558,7 @@
    "x": 26,
    "y": 40,
    "bk": "Malik Herring",
-   "note": "recorded 7 sacks on the season"
+   "note": "Compiled 41 tackles and 7.0 sacks from the defensive end position."
   },
   {
    "u": "def",
@@ -627,7 +633,7 @@
    "x": 74,
    "y": 40,
    "bk": "Eric Watts",
-   "note": "tied for most tackles among defensive ends with 54"
+   "note": "Recorded 58 tackles and 6.0 sacks this season."
   },
   {
    "u": "def",
@@ -653,8 +659,7 @@
    ],
    "x": 30,
    "y": 58,
-   "bk": "Liam Anderson",
-   "note": "registered 115 tackles from the OLB spot"
+   "bk": "Liam Anderson"
   },
   {
    "u": "def",
@@ -685,7 +690,7 @@
    "x": 50,
    "y": 58,
    "bk": "–",
-   "note": "led the defense with 122 tackles and 2 sacks"
+   "note": "Led the defense with 136 tackles and 2.0 sacks."
   },
   {
    "u": "def",
@@ -753,11 +758,10 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Groin",
+   "inj": "Out · groin",
    "x": 64,
    "y": 76,
-   "bk": "Zayne Anderson",
-   "note": "recorded 53 tackles and an interception, listed as questionable (groin)"
+   "bk": "Zayne Anderson"
   },
   {
    "u": "def",
@@ -886,7 +890,8 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Malik Washington"
+   "bk": "Malik Washington",
+   "note": "Caught the game‑tying 38‑yard TD pass from Willis."
   }
  ],
  "bench": {
@@ -921,8 +926,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 1,006 pass yds",
-    "note": "threw for 315 yards, the most by a Dolphin QB since 2025"
+    "desc": "QB · 1,006 pass yds"
    },
    {
     "u": "off",
@@ -1313,6 +1317,30 @@
  ],
  "trivia": [
   [
+   "14.9",
+   "average points per game, lowest in the league"
+  ],
+  [
+   "0‑6",
+   "home record"
+  ],
+  [
+   "22",
+   "sacks recorded by the defense"
+  ],
+  [
+   "13",
+   "total takeaways (10 INT, 3 fumble recoveries)"
+  ],
+  [
+   "8",
+   "consecutive losses, second‑longest in franchise history"
+  ],
+  [
+   "209",
+   "points scored this season"
+  ],
+  [
    "-162",
    "point differential (209 scored, 371 allowed)"
   ],
@@ -1323,15 +1351,7 @@
   [
    "1–7",
    "on the road"
-  ],
-  [
-   "8",
-   "straight losses"
-  ],
-  [
-   "78.6%",
-   "field goals made (22 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

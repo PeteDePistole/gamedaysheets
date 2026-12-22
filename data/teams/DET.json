@@ -1,11 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat MIN 27–24; now 11–3",
-   "Amon-Ra St. Brown (WR) now listed Questionable",
-   "Chuck Clark (SS) off the injury report"
+   "Lions improved to 11-3 after beating Minnesota 27-24",
+   "Amon‑Ra St. Brown moved to questionable with rib injury",
+   "Chuck Clark removed from injury report",
+   "Jahmyr Gibbs returned from sprained ankle and posted 133 rushing yards"
   ],
   "auto": true
  },
@@ -211,11 +212,13 @@
    "id": "401873138",
    "pf": 27,
    "pa": 24,
-   "head": "Jared Goff throws for 167 yards",
+   "head": "Lions defense clinches 27-24 win over Vikings, tie for division lead",
    "recap": [
-    "The Detroit Lions beat the Minnesota Vikings 27–24 at U.S. Bank Stadium.",
-    "Lions: Jared Goff 19/26, 167 yds; Jahmyr Gibbs 26 car, 133 yds, 2 TD; Jameson Williams 6 rec, 78 yds.",
-    "Record after the game: 11–3."
+    "Detroit held off a late comeback by Minnesota to earn a 27-24 victory on the road, moving to 11-3 and tying Chicago for first in the NFC North.",
+    "The defense recorded a season‑high seven sacks and forced two turnovers, including D.J. Reed’s 32‑yard pick‑six that gave the Lions a 24-17 lead in the fourth quarter.",
+    "Jahmyr Gibbs returned from a sprained ankle and rushed for 133 yards and two touchdowns, his 19th rushing TD of the year, while Jared Goff managed the game with 167 passing yards and no turnovers.",
+    "Amon‑Ra St. Brown left in the second quarter with a rib injury and is listed questionable, and the Lions’ offensive line continued to be shorthanded with Penei Sewell and Blake Miller out.",
+    "The win marked Detroit’s third straight victory and extended its home record to 7-1 while keeping the defense among the league’s best with 52 sacks on the season."
    ]
   },
   {
@@ -225,11 +228,12 @@
    "label": "MON 12/28",
    "kick": "2026-12-29T01:15Z",
    "upcoming": true,
-   "head": "vs. New York Giants (8–5–1)",
+   "head": "Lions aim to extend streak vs Giants in week 16 showdown",
    "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
    "preview": [
-    "The Detroit Lions (11–3) host the New York Giants (8–5–1) at Ford Field.",
-    "Detroit Lions: 5th in the NFC. New York Giants: 1st in NFC East."
+    "Detroit (11-3) hosts the New York Giants (8-5-1) on Monday night, looking to improve to four straight wins and solidify its hold on the NFC North.",
+    "Key matchups include the Lions’ pass rush versus the Giants’ offensive line, and the battle for the middle of the field between Amon‑Ra St. Brown (questionable with ribs) and Giants receiver Malik Nabers.",
+    "Detroit’s defense will try to replicate its late‑game heroics, while the Lions’ offense hopes Jared Goff can stay healthy and keep the ball moving against a Giants secondary that has given up 22.4 points per game."
    ]
   },
   {
@@ -284,7 +288,7 @@
    "x": 50,
    "y": 70,
    "bk": "Joshua Dobbs",
-   "note": "Completed 24 of 33 passes for 286 yards, 2 TDs and a rushing TD vs. Titans"
+   "note": "threw for 167 yards with no turnovers in the win over the Vikings"
   },
   {
    "u": "off",
@@ -319,7 +323,7 @@
    "x": 62,
    "y": 71,
    "bk": "Sione Vaki",
-   "note": "Rushed for 1,337 yards and 17 TDs this season"
+   "note": "rushed for 133 yards and two touchdowns, his 19th rushing TD of the season"
   },
   {
    "u": "off",
@@ -349,8 +353,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Brock Wright",
-   "note": "Recorded 572 receiving yards on 49 catches"
+   "bk": "Brock Wright"
   },
   {
    "u": "off",
@@ -463,10 +466,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Right Ribs",
+   "inj": "Questionable · right ribs",
    "x": 7,
    "y": 46,
-   "bk": "Tay Martin"
+   "bk": "Tay Martin",
+   "note": "questionable after exiting the Vikings game with right rib injury"
   },
   {
    "u": "off",
@@ -497,7 +501,7 @@
    "x": 93,
    "y": 46,
    "bk": "DeAndre Carter",
-   "note": "Season‑high 132 receiving yards and a rushing TD in the win over Tennessee"
+   "note": "has 55 receptions for 917 receiving yards this season"
   },
   {
    "u": "off",
@@ -553,8 +557,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Ahmed Hassanein",
-   "note": "Has 7.5 sacks, second‑most on the team"
+   "bk": "Ahmed Hassanein"
   },
   {
    "u": "def",
@@ -628,8 +631,7 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Tyler Lacy",
-   "note": "Leads the Lions with 9 sacks on the season"
+   "bk": "Tyler Lacy"
   },
   {
    "u": "def",
@@ -775,8 +777,7 @@
    ],
    "x": 64,
    "y": 76,
-   "bk": "Brian Branch",
-   "note": "Accumulated 68 tackles and 2 sacks before suspension"
+   "bk": "Brian Branch"
   },
   {
    "u": "def",
@@ -906,8 +907,7 @@
    "inj": "Out",
    "x": 50,
    "y": 14,
-   "bk": "Amon-Ra St. Brown",
-   "note": "Listed as questionable on special teams"
+   "bk": "Amon-Ra St. Brown"
   }
  ],
  "bench": {
@@ -1224,7 +1224,8 @@
       "Interceptions"
      ]
     ],
-    "desc": "CB · 54 tackles"
+    "desc": "CB · 54 tackles",
+    "note": "interception return of 32 yards for the go‑ahead score in the fourth quarter"
    }
   ],
   "st": []
@@ -1295,6 +1296,30 @@
  ],
  "trivia": [
   [
+   "11-3",
+   "record after week 15"
+  ],
+  [
+   "+82",
+   "point differential (401 scored, 319 allowed)"
+  ],
+  [
+   "7-1",
+   "home record"
+  ],
+  [
+   "52",
+   "sacks recorded by the defense"
+  ],
+  [
+   "88.9%",
+   "field goal percentage (24 of 27)"
+  ],
+  [
+   "3",
+   "consecutive wins entering week 16"
+  ],
+  [
    "+82",
    "point differential (401 scored, 319 allowed)"
   ],
@@ -1305,15 +1330,7 @@
   [
    "4–2",
    "on the road"
-  ],
-  [
-   "3",
-   "straight wins"
-  ],
-  [
-   "88.9%",
-   "field goals made (24 of 27)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

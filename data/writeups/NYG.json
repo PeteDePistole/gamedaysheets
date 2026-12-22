@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:25:55.376Z",
+ "written": "2026-12-22T09:00:10.833Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Giants stifled by Seahawks, fall 38-10 at Lumen Field",
@@ -11,77 +11,89 @@
     "McCarthy was sacked six times and threw an interception before being replaced by Jameis Winston, who also threw a pick in the end zone. The Giants’ defense could not contain Sam Darnold, who threw five touchdowns, three to Jaxon Smith‑Njigba.",
     "The loss marks the Giants' second straight defeat, dropping their record to 7‑5‑1 and shrinking their NFC East lead to a single game over Washington."
    ]
+  },
+  "15": {
+   "head": "Giants rally past Browns 21-13 behind Carter, Nabers and Skattebo",
+   "recap": [
+    "The Giants erased a 10‑point halftime deficit to beat Cleveland 21‑13, improving to 8‑5‑1 and extending their lead in the NFC East to two games.",
+    "Abdul Carter was the defensive catalyst, forcing a fumble, recording 10 tackles and a sack, while rookie Arvell Reese added an interception that set up the comeback.",
+    "Offensively, Malik Nabers caught six passes for 91 yards and a touchdown, and Cam Skattebo powered a 71‑yard drive with a rushing TD, followed by a short‑yard run by Tyrone Tracy Jr. that gave New York the lead with 12:48 left.",
+    "J.J. McCarthy capped the rally with a 18‑yard TD pass to Nabers, and the defense held the Browns to just 13 points despite a late field goal."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Giants aim to rebound vs. Browns in battle for NFC East lead",
+  "wk": 16,
+  "head": "Giants head to Detroit to test Lions’ 11‑3 surge",
   "text": [
-   "New York (7‑5‑1) hosts Cleveland (8‑5) on Sunday. A win keeps the Giants atop the NFC East and preserves a one‑game cushion over Washington.",
-   "Key matchups: Malik Nabers (917 yards, 78 receptions) versus the Browns’ secondary, and the Giants’ pass rush—led by Ar'Darius Washington (54 tackles, 1 INT) and Abdul Carter (4.0 sacks)—against Cleveland’s offensive line, which has several questionables.",
-   "Injury updates: Jermaine Eluemunor (OT) is questionable with a chest issue; Jevon Holland (FS) remains questionable with a right‑shoulder AC joint injury; Darnell Mooney (WR) and Xavier Gipson (KR/PR) are both questionable with knee concerns."
+   "New York (8‑5‑1) visits Ford Field to face an 11‑3 Lions squad that sits fifth in the NFC. A win would clinch the NFC East and keep the Giants in the playoff picture.",
+   "Key matchups include Abdul Carter and the Giants’ pass rush against Jared Goff and Detroit’s offensive line, and Malik Nabers versus Amon‑Ra St. Brown, who is listed questionable with rib concerns.",
+   "Injuries to watch: Giants left guard Jon Runyan is questionable with an ankle, Francis Mauigoa remains out with a shoulder injury, and Darnell Mooney is out with a knee injury. Detroit also lists several starters out, but the Giants will need to stay healthy to secure the division."
   ]
  },
  "changes": [
-  "Giants fell to 7‑5‑1 after two straight losses",
-  "Defense allowed 24.2 points per game, up from 22.5 last week",
-  "Field‑goal percentage sits at 75.0% (24 of 32)",
-  "Francis Mauigoa (RG) listed as questionable",
-  "Arvell Reese recorded 113 tackles and 4.5 sacks this season"
+  "Giants improved to 8‑5‑1 after beating the Browns",
+  "Giants now lead the NFC East by two games",
+  "Jon Runyan (LG) moved to Questionable with an ankle injury",
+  "Abdul Carter earned a game ball for his defensive performance",
+  "Giants’ home record sits at 5‑3"
  ],
  "trivia": [
   [
-   "22.5",
+   "8‑5‑1",
+   "current record after week 15"
+  ],
+  [
+   "22.4 ppg",
    "average points scored per game"
   ],
   [
-   "24.2",
-   "average points allowed per game"
-  ],
-  [
-   "25",
+   "27",
    "sacks recorded by the defense"
   ],
   [
-   "16",
-   "total takeaways (11 INT, 5 FR)"
+   "19",
+   "total takeaways (13 INT, 6 FR)"
   ],
   [
-   "75.0%",
-   "field‑goal success rate"
+   "1011",
+   "receiving yards for Malik Nabers"
   ],
   [
-   "340.4",
-   "passing yards per game"
+   "73",
+   "receptions for Isaiah Likely"
   ]
  ],
  "players": {
-  "Malik Nabers": {
-   "note": "Leads the team with 917 receiving yards and 78 catches."
+  "J.J. McCarthy": {
+   "note": "threw the game‑winning TD to Malik Nabers in the fourth quarter"
   },
-  "Isaiah Likely": {
-   "note": "Second‑leading receiver with 763 yards and 71 receptions."
+  "Malik Nabers": {
+   "note": "finished the season with 1,011 receiving yards, eclipsing 1,000 for the first time"
+  },
+  "Abdul Carter": {
+   "note": "recorded 10 tackles, a forced fumble and a sack in the Browns win"
   },
   "Cam Skattebo": {
-   "note": "Top rusher with 628 yards and four rushing touchdowns."
+   "note": "rushed for 745 yards and five TDs, including the go‑ahead score vs Cleveland"
   },
-  "Ar'Darius Washington": {
-   "note": "Safety with 54 tackles and an interception."
+  "Isaiah Likely": {
+   "note": "led the team with 783 receiving yards on 73 catches"
   },
-  "Jevon Holland": {
-   "inj": "right shoulder AC joint"
+  "Jon Runyan": {
+   "inj": "ankle"
   },
-  "Jermaine Eluemunor": {
-   "inj": "chest"
+  "Francis Mauigoa": {
+   "inj": "shoulder"
   },
   "Darnell Mooney": {
    "inj": "knee"
   },
-  "Xavier Gipson": {
-   "inj": "knee"
+  "Deonte Banks": {
+   "inj": "concussion"
   },
-  "Arvell Reese": {
-   "note": "ILB with 113 tackles and 4.5 sacks this season."
+  "Ar'Darius Washington": {
+   "note": "recorded 57 tackles and an interception this season"
   }
  }
 }

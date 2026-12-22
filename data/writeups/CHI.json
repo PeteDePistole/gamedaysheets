@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:08:01.543Z",
+ "written": "2026-12-22T08:46:44.995Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Williams' 58‑yard miracle lift Bears past Dolphins 29‑23",
@@ -11,69 +11,82 @@
     "Kalif Raymond added a scoring catch and Kyle Monangai punched in a short rushing TD, while the Bears’ defense forced 20 takeaways all season and recorded 37 sacks, keeping the Dolphins’ offense in check despite Miami’s late‑game field goals.",
     "Miami lost linebacker Devin Bush to a knee injury in the third quarter, and Chicago’s safety Cam Lewis remained out with an ankle injury, but the Bears held on as the Dolphins, the league’s worst team, tried to close the gap in the fourth quarter."
    ]
+  },
+  "15": {
+   "head": "Bears fall 34-28 to Bills, streak snapped",
+   "recap": [
+    "The Chicago Bears saw their eight‑game winning streak end at Soldier Field as the Buffalo Bills rallied from a 14‑0 early deficit to win 34‑28. Caleb Williams threw for a career‑high 391 yards and added a 24‑yard rushing TD, but penalties and miscues kept Chicago off the board after the first quarter.",
+    "The Bills struck first with a DJ Moore touchdown and never looked back, scoring 24 unanswered points after Chicago’s early lead. Josh Allen threw four TD passes and added a two‑point conversion, while Tyler Bass hit a 45‑yard field goal late to seal the win.",
+    "Chicago’s offense still moved the ball well, with D’Andre Swift and Kyle Monangai each finding the end zone, and Luther Burden III catching a 7‑yard TD pass. The loss drops the Bears to 11‑3 and leaves them needing help from Green Bay to clinch a playoff spot."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Bears aim to clinch NFC North at Buffalo",
+  "wk": 16,
+  "head": "Bears aim to bounce back vs. Packers in holiday showdown",
   "text": [
-   "A win would give the Bears a chance to clinch the NFC North and keep pace with Buffalo for the top seed in the conference.",
-   "Key matchups include Williams versus Bills quarterback Josh Allen and the Bears secondary—Jaylon Johnson and Malik Muhammad II—testing Buffalo’s potent passing attack. On the line, Theo Benedet and D’Andre Swift will look to sustain Chicago’s 389.8 passing yards per game and 136.5 rushing yards per game averages.",
-   "Injury updates: The Bears enter without safety Coby Bryant (knee), cornerback Cam Lewis (ankle), offensive tackle Ozzy Trapilo (foot) and tight end Hayden Large (abdomen). Buffalo lists several players on IR, but the Bills are at full strength on offense."
+   "Chicago (11‑3) hosts Green Bay (8‑6) on Dec. 25 at Soldier Field. Both teams are fighting for NFC North positioning, with the Bears looking to lock a playoff berth and the Packers trying to stay in the race.",
+   "Key matchups include Caleb Williams versus Jordan Love, and the Bears’ receiving corps—Rome Odunze, Luther Burden III and Kalif Raymond—testing the Packers’ secondary anchored by Brandon Cisse (out). The defensive line battle pits Montez Sweat against Warren Brinson (IR).",
+   "Injury updates: CB Kyler Gordon is doubtful with a hamstring strain, CB Clark Phillips III is out with a knee injury, and TE Colston Loveland remains out with an MCL sprain. Bears safety Dillon Thieneman is listed as questionable."
   ]
  },
  "changes": [
-  "Extended winning streak to eight games after beating Miami",
-  "Improved to 11‑2, tied for best record in the league",
-  "Defense now totals 37 sacks and 20 takeaways this season",
-  "Safety Coby Bryant placed on IR with a knee injury",
-  "Tight end Colston Loveland listed as out with an ankle injury"
+  "Lost to Buffalo 28‑34, dropping to 11‑3",
+  "Dillon Thieneman (SS) now listed as Questionable",
+  "Caleb Williams posted a career‑high 391 passing yards",
+  "Defense recorded 40 sacks on the season",
+  "Field‑goal accuracy improved to 79.3%"
  ],
  "trivia": [
   [
-   "8",
-   "consecutive wins entering Week 15"
+   "11-3",
+   "current win‑loss record"
   ],
   [
-   "389.8",
-   "average passing yards per game"
+   "+87",
+   "point differential (385 scored, 298 allowed)"
   ],
   [
-   "136.5",
-   "average rushing yards per game"
-  ],
-  [
-   "37",
+   "40",
    "sacks recorded by the defense"
   ],
   [
-   "20",
-   "total takeaways (12 INT, 8 FR)"
+   "21",
+   "total takeaways (13 INT, 8 FR)"
+  ],
+  [
+   "79.3%",
+   "field‑goal success rate (23 of 29)"
+  ],
+  [
+   "6-1",
+   "home record"
   ]
  ],
  "players": {
   "Caleb Williams": {
-   "note": "threw a 58‑yard TD to Luther Burden III after evading a sack"
+   "note": "threw for a career‑high 391 yards and a 7‑yard TD pass to Luther Burden III"
   },
   "D'Andre Swift": {
-   "note": "led the team with 727 rushing yards and 11 rushing TDs"
+   "note": "rushed for 752 yards and 12 TDs this season, added a rushing TD in the Bills game"
   },
   "Rome Odunze": {
-   "note": "team leader in receiving yards with 852"
+   "note": "team leader in receiving yards with 954 and 56 catches"
   },
   "Luther Burden III": {
-   "note": "caught the 58‑yard miracle TD against Miami"
+   "note": "caught a 7‑yard TD pass in the loss to Buffalo"
+  },
+  "Montez Sweat": {
+   "note": "recorded 27 tackles and 6 sacks on the season"
   },
   "Jaylon Johnson": {
-   "note": "recorded 45 tackles and 1 sack in the secondary"
-  },
-  "Cam Lewis": {
-   "inj": "ankle"
-  },
-  "Ozzy Trapilo": {
-   "inj": "foot"
+   "note": "registered 47 tackles and a sack, anchoring the secondary"
   },
   "Colston Loveland": {
+   "note": "out with a left‑knee MCL injury after Week 15",
+   "inj": "left knee - MCL"
+  },
+  "Cam Lewis": {
    "inj": "ankle"
   }
  }

@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:30:43.172Z",
+ "written": "2026-12-22T09:04:07.203Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Mayfield's last‑second TD pass to Otton lifts Bucs 33‑32 over Ravens",
@@ -12,84 +12,92 @@
     "Bucky Irving was limited to 48 rushing yards, the first time in seven games he failed to reach 100 yards from scrimmage. Tampa Bay improved to 5‑8, staying within two games of first place in the NFC South and extending their winning streak to two.",
     "The game featured a defensive two‑point conversion by the Ravens after a blocked extra point, but the Bucs answered with a fourth‑down conversion and the decisive touchdown on the final play."
    ]
+  },
+  "15": {
+   "head": "Bucs fall 32-20 to Saints, playoff hopes end",
+   "recap": [
+    "The New Orleans Saints rallied from an 11‑point deficit to beat Tampa Bay 32‑20, eliminating the Buccaneers from postseason contention. Spencer Rattler connected with Chris Olave on a 65‑yard touchdown pass, and Chase Young forced three takeaways, including a strip‑sack of Baker Mayfield.",
+    "Mayfield finished 17‑of‑34 for 167 yards, throwing two interceptions and losing a fumble that led to a Young strip‑sack. Sean Tucker stepped in for the absent Bucky Irving and rushed for 93 yards on 21 carries.",
+    "Tampa Bay played without 1,000‑yard rusher Bucky Irving, who was out for personal reasons and an ankle issue. The defense recorded 27 sacks on the season but gave up 23.1 points per game, a differential of –7."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Bucs host Saints in a battle for NFC South positioning",
+  "wk": 16,
+  "head": "Bucs aim to bounce back at Falcons",
   "text": [
-   "The Buccaneers (5‑8) will try to keep their two‑game winning streak alive when they host the New Orleans Saints (3‑10) on Sunday at Raymond James Stadium. Both teams are fighting for the last spots in the division, and a win could move Tampa Bay into a tie for third place.",
-   "Key matchups include Mayfield versus the Saints' backup quarterback situation and the Bucs' receiving corps led by Emeka Egbuka (466 yards) and Cade Otton (402 yards) against New Orleans' deep threat Chris Olave. The defensive battle will feature Tampa Bay's pass rush with Yaya Diaby (4.5 sacks) and the Saints' secondary, which is dealing with several questionable starters.",
-   "Injury concerns for Tampa Bay remain: Tykee Smith (SS), Bucky Irving (RB), Antoine Winfield Jr. (FS) and Alex Anzalone (ILB) are all listed as questionable with ankle issues, and Justin Skule (OT) is questionable with a calf strain. New Orleans also has several questionables, including WR Juwan Johnson and RB Alvin Kamara."
+   "Tampa Bay (5‑9) travels to Mercedes‑Benz Stadium to face the Atlanta Falcons (4‑10). Both clubs are out of the playoff race, so the game is a chance to finish the season on a positive note.",
+   "Key matchups include Baker Mayfield versus Andy Dalton and the Buccaneers' pass rush anchored by Yaya Diaby (6.5 sacks) against Atlanta's offensive line. Watch Emeka Egbuka and Cade Otton as the primary receiving threats.",
+   "Injury updates: Tristan Wirfs (LT) is questionable with a knee issue, Bucky Irving remains out for personal reasons, and Antoine Winfield Jr. is out with an ankle injury. Atlanta lists Drake London and Bijan Robinson as questionable."
   ]
  },
  "changes": [
-  "Improved to 5‑8 overall, two straight wins after a 33‑32 comeback",
-  "Field goal accuracy now 92.3% (24 of 26) after recent success",
-  "Defense recorded 23 sacks and 27 takeaways (19 INT, 8 FR) this season",
-  "Offense averaging 22.8 points per game, up from previous week",
-  "Bucs now 2‑5 at home and 3‑3 on the road"
+  "Record fell to 5‑9 after loss to Saints",
+  "Tristan Wirfs (LT) now listed Questionable (knee)",
+  "Bucky Irving (RB) out (personal)",
+  "Antoine Winfield Jr. (S) out (ankle)",
+  "Justin Skule (OT) out (calf)",
+  "Home record remains 2‑6"
  ],
  "trivia": [
   [
-   "5‑8",
-   "current season record"
+   "22.6",
+   "average points scored per game"
   ],
   [
-   "22.8",
-   "points per game scored"
-  ],
-  [
-   "22.4",
-   "points per game allowed"
-  ],
-  [
-   "23",
-   "sacks recorded by the defense"
+   "23.1",
+   "average points allowed per game"
   ],
   [
    "27",
-   "total takeaways (19 INT, 8 fumble recoveries)"
+   "sacks recorded by the defense"
   ],
   [
-   "92.3%",
-   "field goal success rate (24/26)"
+   "28",
+   "total takeaways (20 INT, 8 FR)"
+  ],
+  [
+   "92.9%",
+   "field goal percentage (26 of 28)"
+  ],
+  [
+   "2‑6",
+   "home record"
   ]
  ],
  "players": {
   "Baker Mayfield": {
-   "note": "Threw for 306 yards and four TDs, including the game‑winning pass to Otton"
-  },
-  "Cade Otton": {
-   "note": "Caught the walk‑off 10‑yard TD, finishing the season with 402 receiving yards"
-  },
-  "Emeka Egbuka": {
-   "note": "Team leader in receiving yards with 466 and 50 catches"
+   "note": "Threw for 2,139 yards and 11 TDs this season"
   },
   "Bucky Irving": {
-   "note": "Rushed for 1,170 yards and 10 TDs this season; held to 48 yards vs. BAL",
-   "inj": "ankle"
+   "note": "Rushed for 1,170 yards and 10 TDs before exiting the team",
+   "inj": "personal"
+  },
+  "Emeka Egbuka": {
+   "note": "Leads the team with 487 receiving yards"
   },
   "Yaya Diaby": {
-   "note": "Recorded 4.5 sacks, the most on the Bucs defense"
+   "note": "Recorded 6.5 sacks, the most on the defense"
   },
-  "Alex Anzalone": {
-   "note": "Logged 66 tackles and a sack; listed as questionable with an ankle injury",
-   "inj": "ankle"
+  "Josiah Trotter": {
+   "note": "Tallied 130 tackles and 2 sacks this season"
   },
-  "Tykee Smith": {
-   "note": "Contributed 83 tackles and three interceptions from safety",
-   "inj": "ankle"
+  "Tristan Wirfs": {
+   "note": "Starting left tackle, now questionable with a knee issue",
+   "inj": "knee"
   },
   "Antoine Winfield Jr.": {
-   "note": "Added 35 tackles from free safety before being listed as questionable",
+   "note": "Starting free safety, out with an ankle injury",
    "inj": "ankle"
   },
-  "Zyon McCollum": {
-   "note": "Returned a fumble 67 yards for a touchdown in the win over Baltimore"
+  "Cade Otton": {
+   "note": "Second‑leading receiver with 434 yards on 44 catches"
   },
-  "Chase McLaughlin": {
-   "note": "Made 24 of 26 field goals this season, 92.3% accuracy"
+  "Zyon McCollum": {
+   "note": "Recorded 4 interceptions and 58 tackles"
+  },
+  "Tez Johnson": {
+   "note": "Contributed 324 receiving yards and 18 rushing yards on returns"
   }
  }
 }

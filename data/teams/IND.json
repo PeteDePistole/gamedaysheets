@@ -1,12 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to TEN 14–20; now 4–10",
-   "Grover Stewart (DT) now listed Questionable",
-   "Grover Stewart (DT) now listed Doubtful",
-   "CJ Allen (MLB) now listed Doubtful"
+   "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
+   "CJ Allen now listed doubtful (right hamstring)",
+   "Arden Key remains out (ankle)",
+   "Drew Ogletree (TE) out (knee)",
+   "Justin Walley (CB) listed questionable (concussion)"
   ],
   "auto": true
  },
@@ -211,11 +212,11 @@
    "id": "401873131",
    "pf": 14,
    "pa": 20,
-   "head": "Anthony Richardson Sr. throws for 145 yards",
+   "head": "Titans hold off late Colts rally for 20-14 win, AFC South sweep",
    "recap": [
-    "The Indianapolis Colts fell to the Tennessee Titans 20–14 at Nissan Stadium.",
-    "Colts: Anthony Richardson Sr. 18/32, 145 yds; Seth McGowan 4 car, 55 yds, 1 TD; Tyler Warren 8 rec, 65 yds.",
-    "Record after the game: 4–10."
+    "The Tennessee Titans (3‑11) completed a rare AFC South sweep by beating the Indianapolis Colts 20‑14 on Sunday. Cam Ward threw for 249 yards and two touchdowns, while Tony Pollard rushed for a season‑high 143 yards.",
+    "Indianapolis fought back after a 20‑0 deficit, scoring 14 unanswered points. Anthony Richardson Sr. scrambled for a 2‑yard TD before halftime and rookie Seth McGowan added a 57‑yard rushing TD in the third quarter to pull within one score.",
+    "The Colts had a chance to win on the final drive, but Richardson’s fourth‑and‑18 pass fell incomplete with 17 seconds left. The loss dropped Indianapolis to 4‑10, leaving them 2‑4 at home and 2‑6 on the road."
    ]
   },
   {
@@ -225,11 +226,12 @@
    "label": "SAT 12/26",
    "kick": "2026-12-26T21:30Z",
    "upcoming": true,
-   "head": "vs. Cincinnati Bengals (9–5)",
+   "head": "Colts host playoff‑bound Bengals in season finale",
    "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
    "preview": [
-    "The Indianapolis Colts (4–10) host the Cincinnati Bengals (9–5) at Lucas Oil Stadium.",
-    "Indianapolis Colts: 13th in the AFC. Cincinnati Bengals: 4th in the AFC."
+    "The Colts (4‑10) will close the regular season at home against the Cincinnati Bengals (9‑5), who sit fourth in the AFC and are eyeing a postseason berth. A win would give Indianapolis a final home victory and a chance to finish the year on a high note.",
+    "Key matchups include Jonathan Taylor versus the Bengals’ front seven, where his 1,016 rushing yards this season will test the likes of Swayze Bozeman (questionable, neck). On the other side, the Colts’ defense will look to pressure Joe Burrow, who has been efficient against a 22.6‑point‑per‑game Bengals defense.",
+    "Injury updates: Indianapolis enters the game with Grover Stewart (DT) listed doubtful (calf) and CJ Allen (MLB) doubtful (right hamstring). Arden Key remains out (ankle). Cincinnati has several questionables, notably Chase Brown (RB) with a left ankle issue and Jordan Battle (SS) with a neck concern."
    ]
   },
   {
@@ -284,7 +286,7 @@
    "x": 50,
    "y": 70,
    "bk": "Riley Leonard",
-   "note": "Threw for 210 yards and three touchdowns in the shutout win over the Eagles."
+   "note": "passed for 561 yards and three TDs while also rushing for 166 yards this season"
   },
   {
    "u": "off",
@@ -319,7 +321,7 @@
    "x": 62,
    "y": 71,
    "bk": "Seth McGowan",
-   "note": "Rushed for 107 yards and caught a 2‑yard TD pass, reaching 1,000 rushing yards on the season."
+   "note": "rushed for 1,016 yards and 10 TDs, leading the team in both categories"
   },
   {
    "u": "off",
@@ -350,7 +352,7 @@
    "x": 80,
    "y": 48,
    "bk": "Drew Ogletree",
-   "note": "Leads the team with 395 receiving yards and 50 receptions."
+   "note": "tight end with 460 receiving yards on 58 catches, the team’s top receiver by yards"
   },
   {
    "u": "off",
@@ -465,8 +467,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Deion Burks",
-   "note": "Fourth‑leading receiver with 307 yards and 25 catches."
+   "bk": "Deion Burks"
   },
   {
    "u": "off",
@@ -550,11 +551,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 26,
    "y": 40,
    "bk": "Jaylahn Tuimoloau",
-   "note": "Recorded 15 tackles and 1 sack this season."
+   "note": "recorded 15 tackles and a sack before going out with an ankle injury"
   },
   {
    "u": "def",
@@ -578,10 +579,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · Calf",
+   "inj": "Doubtful · calf",
    "x": 42,
    "y": 40,
-   "bk": "Tim Smith"
+   "bk": "Tim Smith",
+   "note": "48 tackles and two sacks this season, listed doubtful with a calf issue"
   },
   {
    "u": "def",
@@ -607,8 +609,7 @@
    ],
    "x": 58,
    "y": 40,
-   "bk": "Jerry Tillery",
-   "note": "Registered 7 sacks on the defensive line."
+   "bk": "Jerry Tillery"
   },
   {
    "u": "def",
@@ -634,7 +635,8 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Micheal Clemons"
+   "bk": "Micheal Clemons",
+   "note": "defensive end with 36 tackles and six sacks"
   },
   {
    "u": "def",
@@ -680,10 +682,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · Right Hamstring",
+   "inj": "Doubtful · right hamstring",
    "x": 50,
    "y": 58,
-   "bk": "Jaylon Carlies"
+   "bk": "Jaylon Carlies",
+   "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain"
   },
   {
    "u": "def",
@@ -731,7 +734,8 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Kenneth Harris"
+   "bk": "Kenneth Harris",
+   "note": "cornerback contributed 23 tackles and two sacks"
   },
   {
    "u": "def",
@@ -758,7 +762,7 @@
    "x": 64,
    "y": 76,
    "bk": "Hunter Wohler",
-   "note": "Safety with 60 tackles and three interceptions."
+   "note": "strong safety posted 69 tackles and three interceptions"
   },
   {
    "u": "def",
@@ -858,7 +862,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "Perfect on the day with field goals of 36 and 23 yards."
+   "note": "kicker made 29 of 35 field‑goal attempts (82.9%)"
   },
   {
    "u": "st",
@@ -1296,6 +1300,30 @@
  ],
  "trivia": [
   [
+   "4‑10",
+   "current season record"
+  ],
+  [
+   "-69",
+   "point differential (scored 282, allowed 351)"
+  ],
+  [
+   "35",
+   "sacks recorded by the defense"
+  ],
+  [
+   "11",
+   "total takeaways (5 INT, 6 FR)"
+  ],
+  [
+   "82.9%",
+   "field‑goal success rate (29 of 35)"
+  ],
+  [
+   "30‑13",
+   "largest margin of victory this season (Week 4 at Washington)"
+  ],
+  [
    "-69",
    "point differential (282 scored, 351 allowed)"
   ],
@@ -1306,11 +1334,7 @@
   [
    "2–6",
    "on the road"
-  ],
-  [
-   "82.9%",
-   "field goals made (29 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

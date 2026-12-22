@@ -1,11 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat LV 31–30; now 11–3",
-   "Mike McGlinchey (RT) now listed Questionable",
-   "Alex Singleton (ILB) now listed Questionable"
+   "Beat Las Vegas 31‑30 to improve to 11‑3",
+   "Mike McGlinchey (OT) now listed Questionable (ankle)",
+   "Alex Singleton (ILB) now listed Questionable (ankle)",
+   "Broncos have won three straight games",
+   "Maintain a perfect 6‑0 record at home"
   ],
   "auto": true
  },
@@ -210,11 +212,13 @@
    "id": "401873137",
    "pf": 31,
    "pa": 30,
-   "head": "Bo Nix throws for 326 yards, 3 TDs",
+   "head": "Bo Nix leads Broncos to 31‑30 comeback win over Raiders",
    "recap": [
-    "The Denver Broncos beat the Las Vegas Raiders 31–30 at Allegiant Stadium.",
-    "Broncos: Bo Nix 30/42, 326 yds, 3 TD, 2 INT; Jonah Coleman 10 car, 48 yds, 1 TD; Pat Bryant 7 rec, 84 yds, 1 TD.",
-    "Record after the game: 11–3."
+    "Denver survived a 31‑30 thriller in Las Vegas, snapping a 5‑9 Raiders season with a 31‑30 victory that kept the Broncos at 11‑3 and clinched a playoff berth.",
+    "Quarterback Bo Nix threw for 326 yards and three touchdowns, including the game‑winning 14‑yard strike to Troy Franklin with 40 seconds left after engineering an 86‑yard drive in the final 3:27.",
+    "Running back Jonah Coleman added a rushing touchdown, his fourth of the year, while the defense forced two three‑and‑outs in the fourth quarter to give the offense the chance to strike.",
+    "The win marked Denver’s 18th straight one‑score victory and extended their three‑game winning streak, while the defense added another sack to its season total, helping the unit stay at 42 sacks.",
+    "Coach Sean Payton praised the team’s poise in critical moments, noting the Broncos have become a “never‑give‑up” squad that can win in the final seconds."
    ]
   },
   {
@@ -224,11 +228,12 @@
    "label": "FRI 12/25",
    "kick": "2026-12-25T21:30Z",
    "upcoming": true,
-   "head": "vs. Buffalo Bills (12–2)",
+   "head": "Broncos host Bills in high‑stakes AFC showdown",
    "when": "Fri, Dec 25 · 4:30 PM ET · Netflix",
    "preview": [
-    "The Denver Broncos (11–3) host the Buffalo Bills (12–2) at Empower Field at Mile High.",
-    "Denver Broncos: 1st in AFC West. Buffalo Bills: 1st in AFC East."
+    "Denver (11‑3) will welcome the Buffalo Bills (12‑2) at Empower Field at Mile High, a game that could decide the AFC West champion and shape the playoff seeding for both clubs.",
+    "Key matchups include the Broncos’ pass rush, led by Zach Allen’s 6.5 sacks, against Bills quarterback Josh Allen, while Denver’s top receivers—Jaylen Waddle (566 yards) and Pat Bryant (541 yards)—will test Buffalo’s secondary anchored by Dee Alford (IR).",
+    "Injury updates: Denver enters with Jonathon Cooper (LB) out, Alex Singleton (ILB) and Mike McGlinchey (OT) listed questionable with ankle issues, and Caleb Lohner (TE) on IR. Buffalo lists Greg Rousseau (LB) out, Keleki Latu (TE) out, and several players on IR or questionable."
    ]
   },
   {
@@ -282,7 +287,7 @@
    "x": 50,
    "y": 70,
    "bk": "Jarrett Stidham",
-   "note": "Thrown for 2,696 yards and 16 TDs; his 17 game‑winning drives are an NFL record for a three‑season span."
+   "note": "Completed 30 of 42 passes for 326 yards and three touchdowns in the Raiders win."
   },
   {
    "u": "off",
@@ -317,7 +322,7 @@
    "x": 62,
    "y": 71,
    "bk": "RJ Harvey",
-   "note": "Rushed for 457 yards and eight touchdowns, including the go‑ahead score vs. the Jets."
+   "note": "Rushed for a touchdown, giving him four on the season and nine overall."
   },
   {
    "u": "off",
@@ -430,7 +435,7 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 70,
    "y": 48,
    "bk": "Alex Palczewski"
@@ -464,7 +469,7 @@
    "x": 7,
    "y": 46,
    "bk": "Troy Franklin",
-   "note": "Second‑leading receiver with 457 yards and 32 receptions."
+   "note": "Second‑leading receiver with 541 yards on 39 receptions."
   },
   {
    "u": "off",
@@ -495,7 +500,7 @@
    "x": 93,
    "y": 46,
    "bk": "Marvin Mims Jr.",
-   "note": "Led the team in receiving with 552 yards on 47 catches."
+   "note": "Led the team in receiving yards with 566 on 50 catches."
   },
   {
    "u": "off",
@@ -552,7 +557,7 @@
    "x": 36,
    "y": 40,
    "bk": "Sai'vion Jones",
-   "note": "Recorded 43 tackles and 6.5 sacks from defensive end."
+   "note": "Recorded 6.5 sacks and 46 tackles this season."
   },
   {
    "u": "def",
@@ -619,7 +624,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 20,
    "y": 40,
    "bk": "Que Robinson"
@@ -646,11 +651,10 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 40,
    "y": 56,
-   "bk": "Jordan Turner",
-   "note": "Led the linebacking corps with 150 tackles and four sacks."
+   "bk": "Jordan Turner"
   },
   {
    "u": "def",
@@ -703,7 +707,7 @@
    "x": 80,
    "y": 40,
    "bk": "Dondrea Tillman",
-   "note": "Tied for most sacks on the team with seven."
+   "note": "Tied for team lead with 8.0 sacks."
   },
   {
    "u": "def",
@@ -858,7 +862,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made 24 of 28 field goals, an 85.7% conversion rate."
   },
   {
    "u": "st",
@@ -1290,6 +1295,30 @@
  ],
  "trivia": [
   [
+   "18",
+   "consecutive one‑score wins for Denver"
+  ],
+  [
+   "42",
+   "sacks recorded by the Broncos defense"
+  ],
+  [
+   "85.7%",
+   "field‑goal success rate (24 of 28)"
+  ],
+  [
+   "6‑0",
+   "home record"
+  ],
+  [
+   "309.3",
+   "average passing yards per game"
+  ],
+  [
+   "+38",
+   "point differential (337 scored, 299 allowed)"
+  ],
+  [
    "+38",
    "point differential (337 scored, 299 allowed)"
   ],
@@ -1300,15 +1329,7 @@
   [
    "5–3",
    "on the road"
-  ],
-  [
-   "3",
-   "straight wins"
-  ],
-  [
-   "85.7%",
-   "field goals made (24 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

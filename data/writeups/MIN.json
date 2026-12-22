@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:23:30.645Z",
+ "written": "2026-12-22T08:57:48.047Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Vikings edge Patriots 10-9 in defensive showdown",
@@ -11,82 +11,89 @@
     "The Vikings’ defense, second‑fewest yards allowed per game (286.7) and league‑leading in sacks (44), forced three turnovers and limited the Patriots to 54 rushing yards on 23 attempts.",
     "Kirk Cousins threw for 163 yards with two interceptions, while Jordan Mason added a short rushing TD. T.J. Hockenson was listed as questionable with an illness and did not record a catch."
    ]
+  },
+  "15": {
+   "head": "Lions edge Vikings 27-24, push Minnesota to wild‑card race",
+   "recap": [
+    "The Detroit Lions used a season‑high seven sacks and two interceptions to defeat the Minnesota Vikings 27‑24 on Sunday, handing the Vikings their fourth loss and dropping them to 10‑4.",
+    "Kirk Cousins threw for 262 yards and three touchdowns, but his first pass of the fourth quarter was intercepted by D.J. Reed and returned 32 yards for the go‑ahead score. A second interception by Andre Cisco with 33 seconds left sealed the win.",
+    "Justin Jefferson caught a 7‑yard touchdown to tie the game at 17 in the third quarter, but the Vikings could not sustain momentum, going three‑and‑out on four of their next five possessions.",
+    "Detroit’s Jahmyr Gibbs rushed for 133 yards and two touchdowns, including a 57‑yard run that gave the Lions a 17‑10 lead. The loss moves Minnesota into the wild‑card picture as the Lions clinch a tie for first in the NFC North."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Vikings host Lions in NFC North showdown",
+  "wk": 16,
+  "head": "Vikings aim to rebound vs. Commanders in season finale",
   "text": [
-   "Both teams sit at 10‑3 and are tied for fifth in the NFC, making this week‑15 clash a de facto tiebreaker for the division lead.",
-   "Watch Kirk Cousins and Justin Jefferson, who leads the Vikings with 929 receiving yards, against Jared Goff and Amon‑Ra St. Brown, who have been moving the ball well for Detroit.",
-   "Minnesota enters with T.J. Hockenson and Myles Price listed as questionable, while Detroit lists Jahmyr Gibbs and Sione Vaki as questionable on offense."
+   "Minnesota (10‑4) hosts Washington (6‑7‑1) on Saturday night at U.S. Bank Stadium. A win would keep the Vikings in the wild‑card hunt and give them a chance to finish the season on a high note.",
+   "Key matchups include Kirk Cousins versus Commanders quarterback Jayden Daniels, and a battle in the trenches between the Vikings’ defensive line (Levi Drake Rodriguez, Jalen Redmond) and Washington’s pass rush led by Charles Omenihu, who is listed out.",
+   "Injury concerns for Minnesota: Kyle Van Noy is doubtful with a hamstring issue and James Pierre is questionable after a concussion. Carson Wentz remains out with a back injury. Washington also deals with several absences, including Treylon Burks (quadriceps) and kicker Drew Stevens (hamstring)."
   ]
  },
  "changes": [
-  "T.J. Hockenson moved to questionable (illness) after week 14 game",
-  "Myles Price listed as questionable (groin) on injury report",
-  "Gavin Bartholomew placed on IR (knee‑MCL)",
-  "Andrew Van Ginkel placed on IR (shoulder)",
-  "Josh Oliver placed on IR (biceps)"
+  "Week 15 loss to Detroit drops Vikings to 10‑4",
+  "Kyle Van Noy moved to doubtful (hamstring)",
+  "James Pierre listed as questionable (concussion)",
+  "Carson Wentz remains out (back)",
+  "Gavin Bartholomew placed on IR (knee‑MCL)"
  ],
  "trivia": [
   [
-   "10-9",
-   "final score of the Vikings' win over New England"
+   "10-4",
+   "current record after week 15"
   ],
   [
-   "47",
-   "total sacks recorded by the Vikings defense this season"
+   "19.9 ppg",
+   "average points scored per game"
+  ],
+  [
+   "48",
+   "sacks recorded by the defense"
   ],
   [
    "23",
-   "takeaways (15 INT, 8 fumble recoveries) recorded by Minnesota"
+   "total takeaways (15 INT, 8 FR)"
   ],
   [
-   "84.8%",
-   "field‑goal conversion rate (28 of 33)"
+   "+50",
+   "point differential (278‑228)"
   ],
   [
-   "5‑1",
-   "home record entering week 15"
-  ],
-  [
-   "3",
-   "straight wins heading into the Lions game"
+   "85.3%",
+   "field goal percentage (29 of 34)"
   ]
  ],
  "players": {
   "Kirk Cousins": {
-   "note": "threw for 163 yards with two interceptions in the win at New England"
+   "note": "Completed 35 of 44 passes for 262 yards and three TDs in the loss to Detroit."
   },
   "Justin Jefferson": {
-   "note": "league leader with 929 receiving yards and 75 catches"
-  },
-  "Jordan Mason": {
-   "note": "rushed for 430 yards and four TDs; scored a rushing TD vs. Patriots"
+   "note": "Had a 7‑yard touchdown catch that tied the game at 17 in the third quarter."
   },
   "T.J. Hockenson": {
-   "note": "questionable with illness; 572 receiving yards and 55 receptions this season",
-   "inj": "illness"
+   "note": "Caught a 1‑yard TD pass in the fourth quarter, the Vikings’ final score."
   },
-  "Myles Price": {
-   "note": "questionable with a groin issue; contributed 107 receiving yards on KR/PR duties",
-   "inj": "groin"
+  "Jordan Mason": {
+   "note": "Rushed for 456 yards and four touchdowns on the season."
   },
-  "Dallas Turner": {
-   "note": "led the defense with 8.5 sacks"
-  },
-  "Blake Cashman": {
-   "note": "recorded 93 tackles and 5.5 sacks from inside linebacker"
-  },
-  "Will Reichard": {
-   "note": "kicker who hit the game‑winning 57‑yard field goal against New England"
+  "Kyle Van Noy": {
+   "inj": "hamstring"
   },
   "James Pierre": {
-   "note": "tied for team lead with three interceptions"
+   "inj": "concussion"
+  },
+  "Blake Cashman": {
+   "note": "Recorded 103 tackles and 5.5 sacks this season."
+  },
+  "Dallas Turner": {
+   "note": "Led the team with 8.5 sacks."
   },
   "Eric Wilson": {
-   "note": "contributed 74 tackles and six sacks from outside linebacker"
+   "note": "Posted 79 tackles and 6.5 sacks from inside linebacker."
+  },
+  "Will Reichard": {
+   "note": "Made a 49‑yard field goal in the Detroit game."
   }
  }
 }

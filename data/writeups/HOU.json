@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:17:08.620Z",
+ "written": "2026-12-22T08:52:16.498Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Commanders rally in OT, beat Texans 22-19 on the road",
@@ -11,78 +11,89 @@
     "C.J. Stroud threw for 254 yards and a touchdown, but a late interception by rookie linebacker Sonny Styles set up Washington’s go‑ahead score. Houston’s only touchdown came on a 6‑yard pass to an unnamed receiver early in the first quarter.",
     "Ka’imi Fairbairn was perfect on the day, converting four field goals, but the Texans could not stop the run in the fourth quarter and overtime, falling to 5‑8 and ending any playoff hopes."
    ]
+  },
+  "15": {
+   "head": "Jaguars edge Texans 16-10, snap Houston's three-game skid",
+   "recap": [
+    "Jacksonville held Houston to just one third‑down conversion (1 of 13) and forced three turnovers, including a strip‑sack by Josh Hines‑Allen that set up a 4‑yard touchdown run by Bhayshul Tuten.",
+    "C.J. Stroud finished 27‑of‑45 for 235 yards, one touchdown and two interceptions; his only score came on a 27‑yard pass to Marvin Harrison Jr. late in the third quarter.",
+    "The Texans’ rushing attack was stifled, managing only 29 yards on the ground, and the defense could not contain the Jaguars, who added three field goals to seal a 16‑10 win."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Texans look to bounce back against Jaguars in Sunday showdown",
+  "wk": 16,
+  "head": "Texans aim to rebound at Eagles in season finale",
   "text": [
-   "Houston (5‑8) hosts Jacksonville (9‑4) at Reliant Stadium Sunday. The Jaguars sit third in the AFC and bring a potent offense that averages 27.7 points per game, while the Texans have struggled defensively, allowing 21.5 points per game.",
-   "Key matchups include the Texans’ pass rush led by Will Anderson Jr. (11.5 sacks) versus Jacksonville’s offensive line and the battle in the secondary between Derek Stingley Jr. and Jaguars receiver Parker Washington. Expect the Jaguars to test Houston’s secondary with their aerial attack.",
-   "Injury concerns for Houston: Henry To’oTo’o (LB) is questionable with a hand injury, Christian Barmore (DT) questionable with a knee, Xavier Hutchinson (WR) questionable with a hip, Tank Dell (WR) questionable with a shoulder, and Marlin Klein (TE) questionable with a concussion."
+   "Houston (5‑9) travels to Lincoln Financial Field to close the season against a struggling Philadelphia squad (4‑10). Both teams are fighting for pride as the final week approaches.",
+   "Key matchups: Stroud vs. Eagles secondary and the battle in the trenches between Houston’s offensive line (Aireontae Ersery, Keylan Rutledge) and Philadelphia’s front seven, which includes Jalen Carter (questionable) and Byron Young (questionable).",
+   "Injury notes: Xavier Hutchinson (hip) and Derek Stingley Jr. (knee) remain questionable for Houston, while the Eagles list several skill players as out or questionable, including Saquon Barkley (hip) and Dallas Goedert (out)."
   ]
  },
  "changes": [
-  "Record fell to 5‑8 after a second straight loss",
-  "Field‑goal accuracy sits at 90.6% (29 of 32)",
-  "Defense has recorded 38 sacks and 11 takeaways this season",
-  "Houston is 2‑4 at home and 3‑4 on the road",
-  "Two consecutive overtime games (weeks 13 and 14)"
+  "Will Anderson Jr. now listed as Questionable",
+  "Tommy Togiai now listed as Questionable",
+  "Henry To'oTo'o now listed as Questionable",
+  "Xavier Hutchinson now listed as Questionable",
+  "Derek Stingley Jr. now listed as Questionable",
+  "Jake Hansen removed from injury report"
  ],
  "trivia": [
   [
-   "5‑8",
-   "current season record"
+   "5‑9",
+   "current record"
   ],
   [
-   "38",
+   "+28",
+   "point differential (324‑296)"
+  ],
+  [
+   "39",
    "sacks recorded by the defense"
   ],
   [
-   "11",
-   "total takeaways (7 INT, 4 fumble recoveries)"
+   "12",
+   "total takeaways (8 INT, 4 FR)"
   ],
   [
-   "90.6%",
-   "field‑goal success rate"
+   "90.9%",
+   "field‑goal success rate (30 of 33)"
   ],
   [
-   "+34",
-   "point differential (314 scored, 280 allowed)"
-  ],
-  [
-   "2‑4",
+   "2‑5",
    "home record"
   ]
  ],
  "players": {
   "C.J. Stroud": {
-   "note": "Threw for 254 yards and a touchdown in the overtime loss to Washington"
-  },
-  "Will Anderson Jr.": {
-   "note": "Led the defense with 11.5 sacks this season"
-  },
-  "Ka'imi Fairbairn": {
-   "note": "Made four field goals, including a 55‑yard attempt, against Washington"
+   "note": "Threw for 235 yards, 1 TD and 2 INTs in the loss to Jacksonville."
   },
   "Nico Collins": {
-   "note": "Leads the team with 736 receiving yards"
+   "note": "Leads the team with 773 receiving yards and 61 catches."
   },
-  "Xavier Hutchinson": {
-   "note": "Questionable with a hip injury; has 499 receiving yards",
-   "inj": "hip"
-  },
-  "Dalton Schultz": {
-   "note": "Top tight end with 448 receiving yards"
+  "Will Anderson Jr.": {
+   "note": "Recorded 11.5 sacks on the season; now listed as Questionable."
   },
   "Derek Stingley Jr.": {
-   "note": "Recorded 41 tackles and an interception this season"
+   "note": "Intercepted a pass in week 15; now listed as Questionable."
   },
   "Henry To'oTo'o": {
-   "inj": "hand"
+   "note": "Posted 65 tackles and 2 sacks this year; now listed as Questionable."
   },
-  "Christian Barmore": {
-   "inj": "knee"
+  "Xavier Hutchinson": {
+   "note": "Second‑leading receiver with 523 yards; now listed as Questionable."
+  },
+  "Marvin Harrison Jr.": {
+   "note": "Caught the go‑ahead 27‑yard TD pass in week 15."
+  },
+  "Dalton Schultz": {
+   "note": "Tallied 484 receiving yards on 49 catches this season."
+  },
+  "Woody Marks": {
+   "note": "Leads the rushing attack with 496 yards and 2 TDs."
+  },
+  "Ka'imi Fairbairn": {
+   "note": "Made a 59‑yard field goal in the week 15 loss."
   }
  }
 }

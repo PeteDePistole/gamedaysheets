@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat KC 23–20; now 8–6"
+   "Week 15 win at Kansas City moves Patriots to 8‑6",
+   "Patriots now sit second in the AFC East",
+   "Field‑goal accuracy improved to 87.5% (21/24) this season",
+   "Defensive takeaways total 17 (11 INT, 6 FR)",
+   "Rushing attack remains 114.4 yards per game"
   ],
   "auto": true
  },
@@ -208,11 +212,11 @@
    "id": "401873139",
    "pf": 23,
    "pa": 20,
-   "head": "Tommy DeVito throws for 255 yards, 2 TDs",
+   "head": "Patriots rally past Chiefs 23-20 on last‑second Henry TD",
    "recap": [
-    "The New England Patriots beat the Kansas City Chiefs 23–20 at Arrowhead Stadium.",
-    "Patriots: Tommy DeVito 23/36, 255 yds, 2 TD; Rhamondre Stevenson 23 car, 81 yds; Eli Raridon 3 rec, 75 yds, 1 TD.",
-    "Record after the game: 8–6."
+    "New England survived a late‑game deficit in Kansas City, turning a 20-16 hole into a 23-20 win. After Andy Borregales nailed a 56‑yard field goal to pull within four, backup quarterback Tommy DeVito orchestrated a decisive drive, finishing with a nine‑yard touchdown pass to tight end Hunter Henry with eight seconds left.",
+    "The Patriots’ defense held firm on a crucial fourth‑down stop and later forced a turnover that was overturned on review, giving DeVito another chance. The drive continued with a clutch fourth‑down pass to DeMario Douglas before the go‑ahead score.",
+    "DeVito finished with 255 yards passing and two touchdowns. Rhamondre Stevenson added 81 rushing yards, and Borregales was perfect on three field‑goal attempts, including the 56‑yard kicker that set up the win."
    ]
   },
   {
@@ -222,11 +226,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "at New York Jets (5–9)",
+   "head": "Patriots seek wild‑card push at Jets in season‑ending divisional clash",
    "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
    "preview": [
-    "The New England Patriots (8–6) visit the New York Jets (5–9) at MetLife Stadium.",
-    "New England Patriots: 2nd in AFC East. New York Jets: 3rd in AFC East."
+    "New England (8‑6) travels to MetLife Stadium to face the New York Jets (5‑9). Both teams are fighting for AFC East positioning and a final wild‑card berth, making the matchup a must‑win for the Patriots.",
+    "Key matchups include Patriots quarterback Tommy DeVito versus Jets quarterback Geno Smith, and the battle in the trenches with New England’s offensive line—Will Campbell, Alijah Vera‑Tucker, Jared Wilson, Matt Pryor, and Morgan Moses—against a Jets front seven missing several starters.",
+    "Injury updates: New England lists FB Reggie Gilliam as questionable with a wrist issue, OT Caleb Lomu on IR (knee), CB Karon Prunty out by coach’s decision, QB Drake Maye out (lower leg), and CB Channing Canada also out by coach’s decision. The Jets have multiple linemen questionable or out, but their offense remains led by Smith, Breece Hall, and WR Garrett Wilson."
    ]
   },
   {
@@ -280,7 +285,7 @@
    "x": 50,
    "y": 70,
    "bk": "Behren Morton",
-   "note": "Completed 16 of 33 passes for 163 yards but threw a game‑ending interception."
+   "note": "Threw for 255 yards and two touchdowns in the comeback win over Kansas City"
   },
   {
    "u": "off",
@@ -315,7 +320,7 @@
    "x": 62,
    "y": 71,
    "bk": "Corey Kiner",
-   "note": "Rushed for 638 yards and five touchdowns this season."
+   "note": "Rushed for 719 yards and five touchdowns this season"
   },
   {
    "u": "off",
@@ -346,7 +351,7 @@
    "x": 80,
    "y": 48,
    "bk": "Eli Raridon",
-   "note": "Top tight end with 497 yards and 44 receptions."
+   "note": "Caught the game‑winning nine‑yard TD pass with eight seconds left"
   },
   {
    "u": "off",
@@ -414,8 +419,7 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Ben Brown",
-   "note": "Right guard on the injury report with a thumb issue."
+   "bk": "Ben Brown"
   },
   {
    "u": "off",
@@ -432,8 +436,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Marcus Bryant",
-   "note": "Starting right tackle listed as questionable with a knee injury."
+   "bk": "Marcus Bryant"
   },
   {
    "u": "off",
@@ -524,7 +527,7 @@
    "x": 19,
    "y": 54,
    "bk": "A.J. Brown",
-   "note": "Leads the team with 583 receiving yards on 42 catches."
+   "note": "Leads the team with 608 receiving yards"
   },
   {
    "u": "def",
@@ -572,8 +575,7 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "Eric Gregory",
-   "note": "Recorded 30 tackles and 1.5 sacks from the interior line."
+   "bk": "Eric Gregory"
   },
   {
    "u": "def",
@@ -651,7 +653,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Darius Muasau"
+   "bk": "Darius Muasau",
+   "note": "Recorded 112 tackles and 1.5 sacks"
   },
   {
    "u": "def",
@@ -777,8 +780,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Mike Brown",
-   "note": "Recovered a fumble against Minnesota, contributing to three takeaways."
+   "bk": "Mike Brown"
   },
   {
    "u": "def",
@@ -804,8 +806,7 @@
    ],
    "x": 93,
    "y": 44,
-   "bk": "Channing Canada",
-   "note": "Recorded an interception that set up a Patriots field goal."
+   "bk": "Channing Canada"
   },
   {
    "u": "st",
@@ -857,7 +858,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "Made three field goals (47, 60, 29 yards) to score all Patriots points."
+   "note": "Perfect on three field‑goal attempts, including a 56‑yard kick"
   },
   {
    "u": "st",
@@ -1290,6 +1291,30 @@
  ],
  "trivia": [
   [
+   "33",
+   "sacks recorded by the Patriots defense"
+  ],
+  [
+   "17",
+   "total takeaways (11 interceptions, 6 fumble recoveries)"
+  ],
+  [
+   "8",
+   "point differential (+8) after 14 games"
+  ],
+  [
+   "21",
+   "field goals made this season"
+  ],
+  [
+   "4‑2",
+   "home record"
+  ],
+  [
+   "4‑4",
+   "road record"
+  ],
+  [
    "+8",
    "point differential (314 scored, 306 allowed)"
   ],
@@ -1300,11 +1325,7 @@
   [
    "4–4",
    "on the road"
-  ],
-  [
-   "87.5%",
-   "field goals made (21 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

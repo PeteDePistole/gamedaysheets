@@ -1,12 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to NYG 13–21; now 8–6",
-   "Tytus Howard (RT) now listed Questionable",
-   "Tyson Campbell (CB) now listed Questionable",
-   "Quincy Williams (OLB) now listed Questionable"
+   "Lost to Giants 13-21, record now 8-6",
+   "Tytus Howard (OT) now listed Questionable – knee",
+   "Tyson Campbell (CB) now listed Questionable – knee",
+   "Quincy Williams (OLB) now listed Questionable – concussion",
+   "Quinshon Judkins (RB) out – concussion"
   ],
   "auto": true
  },
@@ -212,11 +213,11 @@
    "id": "401873130",
    "pf": 13,
    "pa": 21,
-   "head": "Shedeur Sanders throws for 208 yards",
+   "head": "Giants rally past Browns 21-13",
    "recap": [
-    "The Cleveland Browns fell to the New York Giants 21–13 at MetLife Stadium.",
-    "Browns: Shedeur Sanders 15/25, 208 yds, 2 INT; Dylan Sampson 9 car, 48 yds; Harold Fannin Jr. 7 rec, 114 yds.",
-    "Record after the game: 8–6."
+    "The Browns fell 21-13 at MetLife Stadium, dropping to 8-6. After a 10-0 first‑quarter lead, New York erased the deficit and pulled ahead in the second half.",
+    "Giants linebacker Abdul Carter forced a fumble and recorded 10 tackles, while rookie Malik Nabers caught six passes for 91 yards and a touchdown. The defense sacked Shedeur Sanders five times, including a pressure that led to an intentional grounding penalty.",
+    "Cleveland managed only a field goal in the fourth quarter after a late drive, and the offense never found a rhythm, finishing with 13 points on 3 field goals and a 1‑yard rushing TD by Raheim Sanders."
    ]
   },
   {
@@ -226,11 +227,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "at Baltimore Ravens (4–9–1)",
+   "head": "Browns seek bounce‑back at Ravens",
    "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
    "preview": [
-    "The Cleveland Browns (8–6) visit the Baltimore Ravens (4–9–1) at M&T Bank Stadium.",
-    "Cleveland Browns: 7th in the AFC. Baltimore Ravens: 12th in the AFC."
+    "Cleveland (8-6) travels to Baltimore to face a struggling Ravens squad (4-9-1). A win would keep the Browns in the AFC playoff hunt and could move them up a spot in the AFC North.",
+    "Key matchups include the Browns' offensive line, with Tytus Howard listed questionable at right tackle, against a Ravens front line anchored by Roger Rosengarten (questionable). The secondary will be tested as Tyson Campbell (CB) and Quincy Williams (OLB) are also questionable for Cleveland.",
+    "Baltimore's offense leans on Jacoby Brissett and Derrick Henry, while the Browns will look to Shedeur Sanders and the passing duo of Harold Fannin Jr. and KC Concepcion to exploit any gaps in the Ravens' 26.1 points‑allowed average."
    ]
   },
   {
@@ -285,7 +287,7 @@
    "x": 50,
    "y": 70,
    "bk": "Dillon Gabriel",
-   "note": "Completed 30 of 33 passes for 235 yards and a TD, 90.9% completion rate, second‑best in franchise history."
+   "note": "951 passing yards and 5 TDs through week 15"
   },
   {
    "u": "off",
@@ -317,11 +319,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · Concussion",
+   "inj": "Out · – concussion",
    "x": 62,
    "y": 71,
    "bk": "Dylan Sampson",
-   "note": "Rushed for 522 yards and 4 TDs this season; listed as questionable with a concussion."
+   "note": "522 rushing yards and 4 TDs before concussion"
   },
   {
    "u": "off",
@@ -352,7 +354,7 @@
    "x": 80,
    "y": 48,
    "bk": "Blake Whiteheart",
-   "note": "Top receiver with 702 yards and 61 catches; questionable with a groin issue."
+   "note": "816 receiving yards on 68 catches, team leader"
   },
   {
    "u": "off",
@@ -435,11 +437,10 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
-   "inj": "Questionable · Right Knee",
+   "inj": "Questionable · – knee",
    "x": 70,
    "y": 48,
-   "bk": "Dawand Jones",
-   "note": "Starting right tackle; questionable with a knee injury."
+   "bk": "Dawand Jones"
   },
   {
    "u": "off",
@@ -469,7 +470,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Malachi Corley"
+   "bk": "Malachi Corley",
+   "note": "719 receiving yards, second‑most on the team"
   },
   {
    "u": "off",
@@ -499,8 +501,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Tylan Wallace",
-   "note": "Fourth‑leading receiver at 554 yards; questionable with a concussion."
+   "bk": "Tylan Wallace"
   },
   {
    "u": "off",
@@ -557,7 +558,7 @@
    "x": 26,
    "y": 40,
    "bk": "Derek Barnett",
-   "note": "Defensive end with 33 tackles and 5.0 sacks this season."
+   "note": "5.0 sacks and 35 tackles from the defensive end spot"
   },
   {
    "u": "def",
@@ -584,7 +585,7 @@
    "x": 42,
    "y": 40,
    "bk": "Adin Huntington",
-   "note": "Defensive tackle posted 33 tackles and 4.5 sacks."
+   "note": "5.5 sacks and 35 tackles as a defensive tackle"
   },
   {
    "u": "def",
@@ -660,7 +661,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · – concussion",
    "x": 30,
    "y": 58,
    "bk": "Jeremiah Owusu-Koramoah"
@@ -737,8 +738,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Toriano Pride Jr.",
-   "note": "Cornerback recorded 48 tackles and 4 interceptions."
+   "bk": "Toriano Pride Jr."
   },
   {
    "u": "def",
@@ -822,7 +822,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · – knee",
    "x": 93,
    "y": 40,
    "bk": "Mekhi Blackmon"
@@ -876,8 +876,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–",
-   "note": "Kicker made 27 of 30 field goals, 90% accuracy."
+   "bk": "–"
   },
   {
    "u": "st",
@@ -1302,6 +1301,30 @@
  ],
  "trivia": [
   [
+   "19.1",
+   "average points scored per game"
+  ],
+  [
+   "20.0",
+   "average points allowed per game"
+  ],
+  [
+   "6‑1",
+   "home record"
+  ],
+  [
+   "2‑5",
+   "road record"
+  ],
+  [
+   "90.6%",
+   "field goal percentage (29/32)"
+  ],
+  [
+   "40",
+   "team sacks recorded"
+  ],
+  [
    "-12",
    "point differential (268 scored, 280 allowed)"
   ],
@@ -1312,11 +1335,7 @@
   [
    "2–5",
    "on the road"
-  ],
-  [
-   "90.6%",
-   "field goals made (29 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

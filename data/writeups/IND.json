@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:17:55.607Z",
+ "written": "2026-12-22T08:53:04.068Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Richardson throws 3 TDs as Colts shut out Eagles 27-0",
@@ -11,78 +11,91 @@
     "Jonathan Taylor added 107 rushing yards and a 2‑yard touchdown reception, giving the Colts 268 total points on the season while keeping their defense at 31 sacks and 11 takeaways.",
     "Spencer Shrader was perfect on the day, converting a 36‑yard and a 23‑yard field goal, while the defense forced two turnovers and held the Eagles to just 69 passing yards."
    ]
+  },
+  "15": {
+   "head": "Titans hold off late Colts rally for 20-14 win, AFC South sweep",
+   "recap": [
+    "The Tennessee Titans (3‑11) completed a rare AFC South sweep by beating the Indianapolis Colts 20‑14 on Sunday. Cam Ward threw for 249 yards and two touchdowns, while Tony Pollard rushed for a season‑high 143 yards.",
+    "Indianapolis fought back after a 20‑0 deficit, scoring 14 unanswered points. Anthony Richardson Sr. scrambled for a 2‑yard TD before halftime and rookie Seth McGowan added a 57‑yard rushing TD in the third quarter to pull within one score.",
+    "The Colts had a chance to win on the final drive, but Richardson’s fourth‑and‑18 pass fell incomplete with 17 seconds left. The loss dropped Indianapolis to 4‑10, leaving them 2‑4 at home and 2‑6 on the road."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Colts look to extend winning streak at Titans",
+  "wk": 16,
+  "head": "Colts host playoff‑bound Bengals in season finale",
   "text": [
-   "The 4‑9 Colts travel to Nissan Stadium to face the 2‑11 Titans. Both clubs sit near the bottom of the AFC, so a win could improve Indianapolis' standing in the AFC South and keep the Titans from slipping further.",
-   "Key matchups include Richardson versus Titans' QB Cam Ward and the ground battle between Jonathan Taylor and Tony Pollard. The Colts will also test the Titans' secondary with Tyler Warren and Laquon Treadwell.",
-   "Injury updates: Indianapolis is without CB Sauce Gardner (neck) and has Arden Key (ankle) listed as questionable. Tennessee is missing several starters on the line, including OT Dan Moore Jr. (biceps) and DE Truman Jones (hamstring)."
+   "The Colts (4‑10) will close the regular season at home against the Cincinnati Bengals (9‑5), who sit fourth in the AFC and are eyeing a postseason berth. A win would give Indianapolis a final home victory and a chance to finish the year on a high note.",
+   "Key matchups include Jonathan Taylor versus the Bengals’ front seven, where his 1,016 rushing yards this season will test the likes of Swayze Bozeman (questionable, neck). On the other side, the Colts’ defense will look to pressure Joe Burrow, who has been efficient against a 22.6‑point‑per‑game Bengals defense.",
+   "Injury updates: Indianapolis enters the game with Grover Stewart (DT) listed doubtful (calf) and CJ Allen (MLB) doubtful (right hamstring). Arden Key remains out (ankle). Cincinnati has several questionables, notably Chase Brown (RB) with a left ankle issue and Jordan Battle (SS) with a neck concern."
   ]
  },
  "changes": [
-  "Colts snapped a two‑game losing streak with a 27‑0 win over Philadelphia",
-  "Record improved to 4‑9, still 2‑4 at home and 2‑5 on the road",
-  "Anthony Richardson posted his first three‑TD game as a starter",
-  "Jonathan Taylor reached 1,000 rushing yards for the season",
-  "Defensive takeaways remain at 11 despite the recent shutout"
+  "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
+  "CJ Allen now listed doubtful (right hamstring)",
+  "Arden Key remains out (ankle)",
+  "Drew Ogletree (TE) out (knee)",
+  "Justin Walley (CB) listed questionable (concussion)"
  ],
  "trivia": [
   [
-   "27‑0",
-   "largest margin of victory for the Colts this season"
+   "4‑10",
+   "current season record"
   ],
   [
-   "31",
-   "sacks recorded by the Indianapolis defense"
+   "-69",
+   "point differential (scored 282, allowed 351)"
+  ],
+  [
+   "35",
+   "sacks recorded by the defense"
   ],
   [
    "11",
-   "total takeaways (5 INT, 6 fumble recoveries)"
+   "total takeaways (5 INT, 6 FR)"
   ],
   [
    "82.9%",
-   "field goal conversion rate (29 of 35)"
+   "field‑goal success rate (29 of 35)"
   ],
   [
-   "4‑9",
-   "current record after week 14"
-  ],
-  [
-   "308.8",
-   "average passing yards per game"
+   "30‑13",
+   "largest margin of victory this season (Week 4 at Washington)"
   ]
  ],
  "players": {
   "Anthony Richardson Sr.": {
-   "note": "Threw for 210 yards and three touchdowns in the shutout win over the Eagles."
+   "note": "passed for 561 yards and three TDs while also rushing for 166 yards this season"
   },
   "Jonathan Taylor": {
-   "note": "Rushed for 107 yards and caught a 2‑yard TD pass, reaching 1,000 rushing yards on the season."
+   "note": "rushed for 1,016 yards and 10 TDs, leading the team in both categories"
   },
   "Tyler Warren": {
-   "note": "Leads the team with 395 receiving yards and 50 receptions."
+   "note": "tight end with 460 receiving yards on 58 catches, the team’s top receiver by yards"
   },
   "Arden Key": {
-   "note": "Recorded 15 tackles and 1 sack this season.",
+   "note": "recorded 15 tackles and a sack before going out with an ankle injury",
    "inj": "ankle"
   },
+  "Grover Stewart": {
+   "note": "48 tackles and two sacks this season, listed doubtful with a calf issue",
+   "inj": "calf"
+  },
+  "CJ Allen": {
+   "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain",
+   "inj": "right hamstring"
+  },
+  "Laiatu Latu": {
+   "note": "defensive end with 36 tackles and six sacks"
+  },
+  "Cam Taylor-Britt": {
+   "note": "cornerback contributed 23 tackles and two sacks"
+  },
   "A.J. Haulcy": {
-   "note": "Safety with 60 tackles and three interceptions."
+   "note": "strong safety posted 69 tackles and three interceptions"
   },
   "Spencer Shrader": {
-   "note": "Perfect on the day with field goals of 36 and 23 yards."
-  },
-  "Sauce Gardner": {
-   "inj": "neck"
-  },
-  "Laquon Treadwell": {
-   "note": "Fourth‑leading receiver with 307 yards and 25 catches."
-  },
-  "Adetomiwa Adebawore": {
-   "note": "Registered 7 sacks on the defensive line."
+   "note": "kicker made 29 of 35 field‑goal attempts (82.9%)"
   }
  }
 }

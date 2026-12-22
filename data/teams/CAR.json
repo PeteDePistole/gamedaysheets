@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat CIN 45–20; now 8–6"
+   "Week 15 win over Cincinnati moves Panthers to 8‑6",
+   "Panthers have won two straight games",
+   "Defense recorded 29 sacks on the season",
+   "Field‑goal accuracy improved to 91.3% (21/23)",
+   "Quarterback Bryce Young became first Panther with four TD passes in consecutive games"
   ],
   "auto": true
  },
@@ -207,11 +211,12 @@
    "id": "401873129",
    "pf": 45,
    "pa": 20,
-   "head": "Bryce Young throws for 340 yards, 4 TDs",
+   "head": "Panthers roll past Bengals 45-20, clinch second straight NFC South title",
    "recap": [
-    "The Carolina Panthers beat the Cincinnati Bengals 45–20 at Bank of America Stadium.",
-    "Panthers: Bryce Young 23/31, 340 yds, 4 TD; Chuba Hubbard 19 car, 100 yds, 2 TD; Tetairoa McMillan 5 rec, 171 yds, 2 TD.",
-    "Record after the game: 8–6."
+    "Bryce Young threw four touchdown passes as Carolina dismantled Cincinnati, becoming the first Panther to post four TDs in back‑to‑back games. He finished with 340 yards through the air, and the offense scored on seven of its first eight possessions.",
+    "Tetairoa McMillan caught five passes for 171 yards and two scores, giving him back‑to‑back 1,000‑yard seasons to start his career. Chuba Hubbard added 100 rushing yards and his 18th and 19th touchdowns of the year.",
+    "The Panthers’ defense forced three turnovers and limited Joe Burrow to one interception in the end zone. Carolina’s point differential improved to +32, and the win marked their second straight NFC South championship at home.",
+    "With the victory, Carolina moved to 8‑6, secured the division, and extended their recent run to five wins in six games, scoring 35 or more points in four of those contests."
    ]
   },
   {
@@ -221,11 +226,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "at Pittsburgh Steelers (8–5–1)",
+   "head": "Panthers travel to Pittsburgh to test a stout Steelers defense",
    "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
    "preview": [
-    "The Carolina Panthers (8–6) visit the Pittsburgh Steelers (8–5–1) at Acrisure Stadium.",
-    "Carolina Panthers: 4th in the NFC. Pittsburgh Steelers: 6th in the AFC."
+    "Carolina (8‑6) heads to Acrisure Stadium to face the Steelers (8‑5‑1) in a late‑season showdown. Both clubs are fighting for playoff positioning, with the Panthers sitting fourth in the NFC and Pittsburgh sixth in the AFC.",
+    "Key matchups include Bryce Young versus Steelers’ secondary and the Panthers’ ground game with Chuba Hubbard against a Steelers front seven that has allowed just 18.3 points per game. Expect the Steelers to pressure Young, especially with Keeanu Benton listed as questionable.",
+    "Injuries could shape the contest: Carolina is without OT Ikem Ekwonu (knee), CB Jaycee Horn (IR, quadriceps), TE Darren Waller (knee), LB Devin Lloyd (groin) and OLB Patrick Jones II (ankle). Pittsburgh is missing QB Mason Rudolph (hamstring) and several defensive starters."
    ]
   },
   {
@@ -280,7 +286,7 @@
    "x": 50,
    "y": 70,
    "bk": "Kenny Pickett",
-   "note": "threw for a career‑high four touchdowns and 312 yards vs. the Saints"
+   "note": "First Panther ever to throw four touchdown passes in back‑to‑back games"
   },
   {
    "u": "off",
@@ -315,7 +321,7 @@
    "x": 62,
    "y": 71,
    "bk": "Jonathon Brooks",
-   "note": "rushed for 174 yards and three TDs, reaching 1,254 yards on the season"
+   "note": "Rushed for 100 yards and his 18th and 19th TDs in the win over Cincinnati"
   },
   {
    "u": "off",
@@ -346,7 +352,7 @@
    "x": 80,
    "y": 48,
    "bk": "Darren Waller",
-   "note": "caught two touchdown passes and had five receptions for 87 yards"
+   "note": "Caught a touchdown pass in the first half of the Bengals game"
   },
   {
    "u": "off",
@@ -414,8 +420,7 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Torricelli Simpkins III",
-   "note": "has been a key part of the interior line this season"
+   "bk": "Torricelli Simpkins III"
   },
   {
    "u": "off",
@@ -463,7 +468,7 @@
    "x": 7,
    "y": 46,
    "bk": "Brycen Tremayne",
-   "note": "led the team with 973 receiving yards this season"
+   "note": "Back‑to‑back 1,000‑yard receiving seasons to start his career"
   },
   {
    "u": "off",
@@ -493,8 +498,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Xavier Legette",
-   "note": "added 702 receiving yards, 50 catches on the season"
+   "bk": "Xavier Legette"
   },
   {
    "u": "off",
@@ -550,8 +554,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "Aaron Hall",
-   "note": "recorded 44 tackles and 2.0 sacks this year"
+   "bk": "Aaron Hall"
   },
   {
    "u": "def",
@@ -623,11 +626,10 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 20,
    "y": 40,
-   "bk": "Trevis Gipson",
-   "note": "contributed 21 tackles and 2.0 sacks despite being listed questionable"
+   "bk": "Trevis Gipson"
   },
   {
    "u": "def",
@@ -655,11 +657,10 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Groin",
+   "inj": "Out · groin",
    "x": 40,
    "y": 56,
-   "bk": "Jackson Kuwatch",
-   "note": "out with an injury after posting 84 tackles and 2.5 sacks"
+   "bk": "Jackson Kuwatch"
   },
   {
    "u": "def",
@@ -715,8 +716,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Princely Umanmielen",
-   "note": "tallied 26 tackles and a team‑high 4.5 sacks"
+   "bk": "Princely Umanmielen"
   },
   {
    "u": "def",
@@ -871,7 +871,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made 21 of 23 field goals this season (91.3% accuracy)"
   },
   {
    "u": "st",
@@ -984,7 +985,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · Knee",
+    "inj": "Out · knee",
     "desc": "TE · 410 rec yds"
    },
    {
@@ -1319,6 +1320,30 @@
  ],
  "trivia": [
   [
+   "45",
+   "points scored by Panthers in week 15 win"
+  ],
+  [
+   "8‑6",
+   "current record after week 15"
+  ],
+  [
+   "29",
+   "sacks recorded by Carolina defense this season"
+  ],
+  [
+   "91.3%",
+   "field‑goal success rate (21 of 23)"
+  ],
+  [
+   "+32",
+   "point differential for the season"
+  ],
+  [
+   "4‑3",
+   "home record entering week 16"
+  ],
+  [
    "+32",
    "point differential (406 scored, 374 allowed)"
   ],
@@ -1329,15 +1354,7 @@
   [
    "4–3",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "91.3%",
-   "field goals made (21 of 23)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

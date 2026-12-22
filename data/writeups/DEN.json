@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:15:30.576Z",
+ "written": "2026-12-22T08:49:54.599Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Broncos rally late, Lutz boots winner past Jets 24-22",
@@ -11,74 +11,90 @@
     "Jonah Coleman punched it in from four yards out, and Nix completed a two‑point conversion to Courtland Sutton, giving the Broncos a 21-15 edge. The Jets answered with a one‑yard touchdown pass from Geno Smith to Adonai Mitchell, but Wil Lutz nailed a 39‑yard field goal as time expired to seal the victory.",
     "The win extended Denver’s streak of one‑score victories to 17 games, the longest run of its kind dating back to last season."
    ]
+  },
+  "15": {
+   "head": "Bo Nix leads Broncos to 31‑30 comeback win over Raiders",
+   "recap": [
+    "Denver survived a 31‑30 thriller in Las Vegas, snapping a 5‑9 Raiders season with a 31‑30 victory that kept the Broncos at 11‑3 and clinched a playoff berth.",
+    "Quarterback Bo Nix threw for 326 yards and three touchdowns, including the game‑winning 14‑yard strike to Troy Franklin with 40 seconds left after engineering an 86‑yard drive in the final 3:27.",
+    "Running back Jonah Coleman added a rushing touchdown, his fourth of the year, while the defense forced two three‑and‑outs in the fourth quarter to give the offense the chance to strike.",
+    "The win marked Denver’s 18th straight one‑score victory and extended their three‑game winning streak, while the defense added another sack to its season total, helping the unit stay at 42 sacks.",
+    "Coach Sean Payton praised the team’s poise in critical moments, noting the Broncos have become a “never‑give‑up” squad that can win in the final seconds."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Broncos aim to stay atop AFC West at Raiders",
+  "wk": 16,
+  "head": "Broncos host Bills in high‑stakes AFC showdown",
   "text": [
-   "Denver (10‑3) travels to Allegiant Stadium to face the Las Vegas Raiders (5‑8) in a crucial AFC West showdown. A win would clinch at least a division title and keep the Broncos on pace for a top‑seed playoff berth.",
-   "Key matchups include Bo Nix versus rookie quarterback Fernando Mendoza and the Broncos’ pass rush anchored by Zach Allen and Nik Bonitto against a Raiders offensive line that has several questionables. Denver will look to exploit Las Vegas’ porous 29.3 points‑allowed average.",
-   "Injury updates: LB Jonathon Cooper (ankle) and safety Taylor Rapp (personal) are listed as questionable for Denver. Caleb Lohner (TE) remains on IR with a foot injury, while Sai'vion Jones (DE) and Jonah Elliss (LB) are also on IR."
+   "Denver (11‑3) will welcome the Buffalo Bills (12‑2) at Empower Field at Mile High, a game that could decide the AFC West champion and shape the playoff seeding for both clubs.",
+   "Key matchups include the Broncos’ pass rush, led by Zach Allen’s 6.5 sacks, against Bills quarterback Josh Allen, while Denver’s top receivers—Jaylen Waddle (566 yards) and Pat Bryant (541 yards)—will test Buffalo’s secondary anchored by Dee Alford (IR).",
+   "Injury updates: Denver enters with Jonathon Cooper (LB) out, Alex Singleton (ILB) and Mike McGlinchey (OT) listed questionable with ankle issues, and Caleb Lohner (TE) on IR. Buffalo lists Greg Rousseau (LB) out, Keleki Latu (TE) out, and several players on IR or questionable."
   ]
  },
  "changes": [
-  "Extended one‑score win streak to 17 games",
-  "Improved to 10‑3 overall, 6‑0 at home",
-  "Defense recorded 37 sacks and 14 takeaways",
-  "Field‑goal accuracy rose to 85.2% (23/27)",
-  "Two straight victories (Jets, Raiders win last meeting)"
+  "Beat Las Vegas 31‑30 to improve to 11‑3",
+  "Mike McGlinchey (OT) now listed Questionable (ankle)",
+  "Alex Singleton (ILB) now listed Questionable (ankle)",
+  "Broncos have won three straight games",
+  "Maintain a perfect 6‑0 record at home"
  ],
  "trivia": [
   [
-   "23.5",
-   "average points per game scored"
+   "18",
+   "consecutive one‑score wins for Denver"
   ],
   [
-   "20.7",
-   "average points allowed per game"
+   "42",
+   "sacks recorded by the Broncos defense"
   ],
   [
-   "37",
-   "sacks recorded by the defense"
-  ],
-  [
-   "14",
-   "total takeaways (9 INT, 5 fumbles)"
-  ],
-  [
-   "85.2%",
-   "field‑goal success rate"
+   "85.7%",
+   "field‑goal success rate (24 of 28)"
   ],
   [
    "6‑0",
    "home record"
+  ],
+  [
+   "309.3",
+   "average passing yards per game"
+  ],
+  [
+   "+38",
+   "point differential (337 scored, 299 allowed)"
   ]
  ],
  "players": {
   "Bo Nix": {
-   "note": "Thrown for 2,696 yards and 16 TDs; his 17 game‑winning drives are an NFL record for a three‑season span."
+   "note": "Completed 30 of 42 passes for 326 yards and three touchdowns in the Raiders win."
   },
   "Jonah Coleman": {
-   "note": "Rushed for 457 yards and eight touchdowns, including the go‑ahead score vs. the Jets."
+   "note": "Rushed for a touchdown, giving him four on the season and nine overall."
   },
   "Jaylen Waddle": {
-   "note": "Led the team in receiving with 552 yards on 47 catches."
+   "note": "Led the team in receiving yards with 566 on 50 catches."
   },
   "Pat Bryant": {
-   "note": "Second‑leading receiver with 457 yards and 32 receptions."
+   "note": "Second‑leading receiver with 541 yards on 39 receptions."
   },
   "Zach Allen": {
-   "note": "Recorded 43 tackles and 6.5 sacks from defensive end."
-  },
-  "Nik Bonitto": {
-   "note": "Tied for most sacks on the team with seven."
+   "note": "Recorded 6.5 sacks and 46 tackles this season."
   },
   "Alex Singleton": {
-   "note": "Led the linebacking corps with 150 tackles and four sacks."
+   "inj": "ankle"
+  },
+  "Mike McGlinchey": {
+   "inj": "ankle"
   },
   "Jonathon Cooper": {
    "inj": "ankle"
+  },
+  "Nik Bonitto": {
+   "note": "Tied for team lead with 8.0 sacks."
+  },
+  "Wil Lutz": {
+   "note": "Made 24 of 28 field goals, an 85.7% conversion rate."
   }
  }
 }

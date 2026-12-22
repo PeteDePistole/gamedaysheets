@@ -1,10 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat WAS 22–21; now 4–10",
-   "Bijan Robinson (RB) now listed Questionable"
+   "Falcons beat Washington 22‑21 to improve to 4‑10",
+   "Bijan Robinson now listed as Questionable (knee)",
+   "Drake London listed as Questionable (concussion)",
+   "Billy Bowman Jr. out (hamstring)",
+   "Michael Penix Jr. placed on IR (shoulder – AC joint)",
+   "Divine Deablo on IR (hamstring)"
   ],
   "auto": true
  },
@@ -206,11 +210,11 @@
    "id": "401873127",
    "pf": 22,
    "pa": 21,
-   "head": "Andy Dalton throws for 309 yards, 3 TDs",
+   "head": "Dalton’s late TD and 2‑pt conversion lift Falcons 22‑21 over Commanders",
    "recap": [
-    "The Atlanta Falcons beat the Washington Commanders 22–21 at Northwest Stadium.",
-    "Falcons: Andy Dalton 24/37, 309 yds, 3 TD, 1 INT; Bijan Robinson 23 car, 68 yds; Zachariah Branch 3 rec, 81 yds, 1 TD.",
-    "Record after the game: 4–10."
+    "Andy Dalton threw a 29‑yard touchdown to rookie Zachariah Branch with 25 seconds left and completed a two‑point conversion to Chris Blair, giving Atlanta a 22‑21 win at Washington after trailing most of the game.",
+    "Dalton finished 24‑of‑37 for 309 yards, three TDs and one interception. The Falcons moved to 4‑10, snapping a six‑game losing streak, while playing without star RB Bijan Robinson (knee) and top receiver Drake London (concussion).",
+    "Defensive back DeMarcco Hellams sealed the victory with an interception on Washington’s final drive. The win improves Atlanta’s road record to 3‑4 but they remain 1‑6 at home."
    ]
   },
   {
@@ -220,11 +224,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "vs. Tampa Bay Buccaneers (5–9)",
+   "head": "Falcons host Buccaneers in a late‑season NFC South showdown",
    "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
    "preview": [
-    "The Atlanta Falcons (4–10) host the Tampa Bay Buccaneers (5–9) at Mercedes-Benz Stadium.",
-    "Atlanta Falcons: 13th in the NFC. Tampa Bay Buccaneers: 11th in the NFC."
+    "Atlanta (4‑10) will try to build momentum against Tampa Bay (5‑9) at Mercedes‑Benz Stadium on Dec. 27. Both clubs sit in the bottom half of the NFC, with the Falcons 13th and the Buccaneers 11th in the conference.",
+    "Key matchups: Dalton vs. Baker Mayfield, Bijan Robinson (questionable, knee) vs. Bucky Irving (out, personal), and the Falcons’ receiving corps—Drake London (questionable, concussion) and Jahan Dotson—against the Buccaneers’ trio of Emeka Egbuka, Ted Hurst III and Jalen McMillan.",
+    "Defensive notes: Atlanta’s line, anchored by Maason Smith and Gervon Dexter, will look to pressure Mayfield, while Tampa Bay’s secondary misses Antoine Winfield Jr. (out, ankle)."
    ]
   },
   {
@@ -279,7 +284,7 @@
    "x": 50,
    "y": 70,
    "bk": "Jack Strand",
-   "note": "has thrown for 503 yards and 3 passing touchdowns this season"
+   "note": "Completed 24 of 37 passes for 309 yards, three TDs and one INT in the win over Washington."
   },
   {
    "u": "off",
@@ -311,11 +316,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 62,
    "y": 71,
    "bk": "Brian Robinson Jr.",
-   "note": "rushed for 1,151 yards and 7 touchdowns, the team's leading rusher"
+   "note": "Rushed for 1,219 yards and seven TDs this season; left the week‑15 game with a knee injury."
   },
   {
    "u": "off",
@@ -346,7 +351,7 @@
    "x": 80,
    "y": 48,
    "bk": "Charlie Woerner",
-   "note": "has 361 receiving yards on 39 receptions"
+   "note": "Led the team with 418 receiving yards and 45 receptions."
   },
   {
    "u": "off",
@@ -459,11 +464,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 7,
    "y": 46,
    "bk": "Chris Blair",
-   "note": "leads the team with 1,123 receiving yards on 72 catches"
+   "note": "Recorded 1,123 receiving yards and 72 catches; suffered a concussion in week 15."
   },
   {
    "u": "off",
@@ -494,7 +499,7 @@
    "x": 93,
    "y": 46,
    "bk": "Olamide Zaccheaus",
-   "note": "has 423 receiving yards on 20 catches"
+   "note": "Had 503 receiving yards on 24 catches; connected on a 15‑yard TD in week 15."
   },
   {
    "u": "off",
@@ -525,7 +530,7 @@
    "x": 19,
    "y": 54,
    "bk": "–",
-   "note": "has 100 receiving yards on 15 catches"
+   "note": "Caught his first career TD on a 29‑yard pass in the week‑15 comeback win."
   },
   {
    "u": "def",
@@ -551,7 +556,8 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "LaCale London"
+   "bk": "LaCale London",
+   "note": "Registered 34 tackles and two sacks on the defensive line."
   },
   {
    "u": "def",
@@ -577,7 +583,8 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "Anterio Thompson"
+   "bk": "Anterio Thompson",
+   "note": "Contributed 37 tackles and three sacks from the interior line."
   },
   {
    "u": "def",
@@ -659,7 +666,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Josh Woods"
+   "bk": "Josh Woods",
+   "note": "Led the linebacking corps with 95 tackles and 1.5 sacks."
   },
   {
    "u": "def",
@@ -755,7 +763,8 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Jammie Robinson"
+   "bk": "Jammie Robinson",
+   "note": "Recorded two interceptions this season, including the game‑sealing pick vs. Washington."
   },
   {
    "u": "def",
@@ -889,7 +898,7 @@
    "x": 50,
    "y": 14,
    "bk": "Olamide Zaccheaus",
-   "note": "has 100 receiving yards on 15 catches"
+   "note": "Caught his first career TD on a 29‑yard pass in the week‑15 comeback win."
   }
  ],
  "bench": {
@@ -1300,6 +1309,30 @@
  ],
  "trivia": [
   [
+   "4‑10",
+   "current record after week 15"
+  ],
+  [
+   "18.7 ppg",
+   "average points scored per game"
+  ],
+  [
+   "25.3 ppg",
+   "average points allowed per game"
+  ],
+  [
+   "1‑6",
+   "home record"
+  ],
+  [
+   "3‑4",
+   "road record"
+  ],
+  [
+   "14",
+   "total takeaways (6 INT, 8 FR)"
+  ],
+  [
    "-92",
    "point differential (262 scored, 354 allowed)"
   ],
@@ -1310,11 +1343,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "72.7%",
-   "field goals made (16 of 22)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

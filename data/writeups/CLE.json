@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:13:54.364Z",
+ "written": "2026-12-22T08:48:19.699Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Browns dominate Falcons 27-13 to stay in AFC playoff hunt",
@@ -12,81 +12,86 @@
     "KC Concepcion led the receiving corps with nine catches for 79 yards, while TE Harold Fannin Jr. added a 4‑yard touchdown; the defense forced three turnovers and limited Atlanta to just 13 points.",
     "Coach Todd Monken praised the ball‑control approach, noting the Browns held the ball for nearly 42 minutes and kept the Falcons’ run game off the field for most of the contest."
    ]
+  },
+  "15": {
+   "head": "Giants rally past Browns 21-13",
+   "recap": [
+    "The Browns fell 21-13 at MetLife Stadium, dropping to 8-6. After a 10-0 first‑quarter lead, New York erased the deficit and pulled ahead in the second half.",
+    "Giants linebacker Abdul Carter forced a fumble and recorded 10 tackles, while rookie Malik Nabers caught six passes for 91 yards and a touchdown. The defense sacked Shedeur Sanders five times, including a pressure that led to an intentional grounding penalty.",
+    "Cleveland managed only a field goal in the fourth quarter after a late drive, and the offense never found a rhythm, finishing with 13 points on 3 field goals and a 1‑yard rushing TD by Raheim Sanders."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Browns travel to MetLife to chase AFC playoff spot",
+  "wk": 16,
+  "head": "Browns seek bounce‑back at Ravens",
   "text": [
-   "Cleveland (8‑5) visits the New York Giants (7‑5‑1) on Sunday. A win keeps the Browns in the top six of the AFC and could clinch a wild‑card berth with a loss by a rival.",
-   "Key matchups include Shedeur Sanders versus J.J. McCarthy and the Browns’ pass rush – led by Isaiah McGuire (33 tackles, 5 sacks) – against the Giants’ offensive line, which is missing Francis Mauigoa (questionable, chest).",
-   "Injuries to watch: Cleveland has several questionables – DT Mike Hall Jr. (concussion), TE Harold Fannin Jr. (groin), WR Denzel Boston (concussion), RB Quinshon Judkins (concussion) and OT Tytus Howard (knee). The Giants also have multiple questionables on the offensive line and at receiver."
+   "Cleveland (8-6) travels to Baltimore to face a struggling Ravens squad (4-9-1). A win would keep the Browns in the AFC playoff hunt and could move them up a spot in the AFC North.",
+   "Key matchups include the Browns' offensive line, with Tytus Howard listed questionable at right tackle, against a Ravens front line anchored by Roger Rosengarten (questionable). The secondary will be tested as Tyson Campbell (CB) and Quincy Williams (OLB) are also questionable for Cleveland.",
+   "Baltimore's offense leans on Jacoby Brissett and Derrick Henry, while the Browns will look to Shedeur Sanders and the passing duo of Harold Fannin Jr. and KC Concepcion to exploit any gaps in the Ravens' 26.1 points‑allowed average."
   ]
  },
  "changes": [
-  "Browns improved to 2 straight wins, now 6‑1 at home",
-  "Record fell to 8‑5, keeping them 6th in the AFC",
-  "Field‑goal accuracy rose to 90.0% (27 of 30)",
-  "Defense recorded 39 sacks and 15 takeaways this season",
-  "Quinshon Judkins listed as questionable with a concussion"
+  "Lost to Giants 13-21, record now 8-6",
+  "Tytus Howard (OT) now listed Questionable – knee",
+  "Tyson Campbell (CB) now listed Questionable – knee",
+  "Quincy Williams (OLB) now listed Questionable – concussion",
+  "Quinshon Judkins (RB) out – concussion"
  ],
  "trivia": [
   [
-   "90%",
-   "field‑goal success rate (27 of 30)"
+   "19.1",
+   "average points scored per game"
   ],
   [
-   "39",
-   "sacks recorded by the defense"
-  ],
-  [
-   "15",
-   "total takeaways (8 INT, 7 FR)"
-  ],
-  [
-   "2‑0",
-   "record as a starter for Shedeur Sanders"
+   "20.0",
+   "average points allowed per game"
   ],
   [
    "6‑1",
    "home record"
   ],
   [
-   "2",
-   "consecutive wins entering week 15"
+   "2‑5",
+   "road record"
+  ],
+  [
+   "90.6%",
+   "field goal percentage (29/32)"
+  ],
+  [
+   "40",
+   "team sacks recorded"
   ]
  ],
  "players": {
   "Shedeur Sanders": {
-   "note": "Completed 30 of 33 passes for 235 yards and a TD, 90.9% completion rate, second‑best in franchise history."
-  },
-  "Quinshon Judkins": {
-   "note": "Rushed for 522 yards and 4 TDs this season; listed as questionable with a concussion.",
-   "inj": "concussion"
+   "note": "951 passing yards and 5 TDs through week 15"
   },
   "Harold Fannin Jr.": {
-   "note": "Top receiver with 702 yards and 61 catches; questionable with a groin issue.",
-   "inj": "groin"
+   "note": "816 receiving yards on 68 catches, team leader"
   },
-  "Denzel Boston": {
-   "note": "Fourth‑leading receiver at 554 yards; questionable with a concussion.",
-   "inj": "concussion"
-  },
-  "Tytus Howard": {
-   "note": "Starting right tackle; questionable with a knee injury.",
-   "inj": "knee"
+  "KC Concepcion": {
+   "note": "719 receiving yards, second‑most on the team"
   },
   "Isaiah McGuire": {
-   "note": "Defensive end with 33 tackles and 5.0 sacks this season."
+   "note": "5.0 sacks and 35 tackles from the defensive end spot"
   },
   "Mason Graham": {
-   "note": "Defensive tackle posted 33 tackles and 4.5 sacks."
+   "note": "5.5 sacks and 35 tackles as a defensive tackle"
   },
-  "Denzel Ward": {
-   "note": "Cornerback recorded 48 tackles and 4 interceptions."
+  "Quinshon Judkins": {
+   "note": "522 rushing yards and 4 TDs before concussion",
+   "inj": "– concussion"
   },
-  "Andre Szmyt": {
-   "note": "Kicker made 27 of 30 field goals, 90% accuracy."
+  "Tytus Howard": {
+   "inj": "– knee"
+  },
+  "Tyson Campbell": {
+   "inj": "– knee"
+  },
+  "Quincy Williams": {
+   "inj": "– concussion"
   }
  }
 }

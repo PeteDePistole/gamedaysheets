@@ -1,11 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to DET 24–27; now 10–4",
-   "Kyle Van Noy (OLB) now listed Doubtful",
-   "James Pierre (CB) now listed Questionable"
+   "Week 15 loss to Detroit drops Vikings to 10‑4",
+   "Kyle Van Noy moved to doubtful (hamstring)",
+   "James Pierre listed as questionable (concussion)",
+   "Carson Wentz remains out (back)",
+   "Gavin Bartholomew placed on IR (knee‑MCL)"
   ],
   "auto": true
  },
@@ -209,11 +211,12 @@
    "id": "401873138",
    "pf": 24,
    "pa": 27,
-   "head": "Kirk Cousins throws for 262 yards, 3 TDs",
+   "head": "Lions edge Vikings 27-24, push Minnesota to wild‑card race",
    "recap": [
-    "The Minnesota Vikings fell to the Detroit Lions 27–24 at U.S. Bank Stadium.",
-    "Vikings: Kirk Cousins 35/44, 262 yds, 3 TD, 2 INT; Aaron Jones Sr. 8 car, 32 yds; Jordan Addison 7 rec, 91 yds, 1 TD.",
-    "Record after the game: 10–4."
+    "The Detroit Lions used a season‑high seven sacks and two interceptions to defeat the Minnesota Vikings 27‑24 on Sunday, handing the Vikings their fourth loss and dropping them to 10‑4.",
+    "Kirk Cousins threw for 262 yards and three touchdowns, but his first pass of the fourth quarter was intercepted by D.J. Reed and returned 32 yards for the go‑ahead score. A second interception by Andre Cisco with 33 seconds left sealed the win.",
+    "Justin Jefferson caught a 7‑yard touchdown to tie the game at 17 in the third quarter, but the Vikings could not sustain momentum, going three‑and‑out on four of their next five possessions.",
+    "Detroit’s Jahmyr Gibbs rushed for 133 yards and two touchdowns, including a 57‑yard run that gave the Lions a 17‑10 lead. The loss moves Minnesota into the wild‑card picture as the Lions clinch a tie for first in the NFC North."
    ]
   },
   {
@@ -223,11 +226,12 @@
    "label": "SAT 12/26",
    "kick": "2026-12-27T01:00Z",
    "upcoming": true,
-   "head": "vs. Washington Commanders (6–7–1)",
+   "head": "Vikings aim to rebound vs. Commanders in season finale",
    "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
    "preview": [
-    "The Minnesota Vikings (10–4) host the Washington Commanders (6–7–1) at U.S. Bank Stadium.",
-    "Minnesota Vikings: 6th in the NFC. Washington Commanders: 2nd in NFC East."
+    "Minnesota (10‑4) hosts Washington (6‑7‑1) on Saturday night at U.S. Bank Stadium. A win would keep the Vikings in the wild‑card hunt and give them a chance to finish the season on a high note.",
+    "Key matchups include Kirk Cousins versus Commanders quarterback Jayden Daniels, and a battle in the trenches between the Vikings’ defensive line (Levi Drake Rodriguez, Jalen Redmond) and Washington’s pass rush led by Charles Omenihu, who is listed out.",
+    "Injury concerns for Minnesota: Kyle Van Noy is doubtful with a hamstring issue and James Pierre is questionable after a concussion. Carson Wentz remains out with a back injury. Washington also deals with several absences, including Treylon Burks (quadriceps) and kicker Drew Stevens (hamstring)."
    ]
   },
   {
@@ -282,7 +286,7 @@
    "x": 50,
    "y": 70,
    "bk": "Kyler Murray",
-   "note": "threw for 163 yards with two interceptions in the win at New England"
+   "note": "Completed 35 of 44 passes for 262 yards and three TDs in the loss to Detroit."
   },
   {
    "u": "off",
@@ -317,7 +321,7 @@
    "x": 62,
    "y": 71,
    "bk": "Aaron Jones Sr.",
-   "note": "rushed for 430 yards and four TDs; scored a rushing TD vs. Patriots"
+   "note": "Rushed for 456 yards and four touchdowns on the season."
   },
   {
    "u": "off",
@@ -348,7 +352,7 @@
    "x": 80,
    "y": 48,
    "bk": "Ben Yurosek",
-   "note": "questionable with illness; 572 receiving yards and 55 receptions this season"
+   "note": "Caught a 1‑yard TD pass in the fourth quarter, the Vikings’ final score."
   },
   {
    "u": "off",
@@ -464,7 +468,7 @@
    "x": 7,
    "y": 46,
    "bk": "Cody White",
-   "note": "league leader with 929 receiving yards and 75 catches"
+   "note": "Had a 7‑yard touchdown catch that tied the game at 17 in the third quarter."
   },
   {
    "u": "off",
@@ -524,8 +528,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Jeshaun Jones",
-   "note": "questionable with a groin issue; contributed 107 receiving yards on KR/PR duties"
+   "bk": "Jeshaun Jones"
   },
   {
    "u": "def",
@@ -623,7 +626,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · Hamstring",
+   "inj": "Doubtful · hamstring",
    "x": 20,
    "y": 40,
    "bk": "Jake Golday"
@@ -653,7 +656,7 @@
    "x": 40,
    "y": 56,
    "bk": "Ivan Pace Jr.",
-   "note": "contributed 74 tackles and six sacks from outside linebacker"
+   "note": "Posted 79 tackles and 6.5 sacks from inside linebacker."
   },
   {
    "u": "def",
@@ -680,7 +683,7 @@
    "x": 60,
    "y": 56,
    "bk": "Josh Ross",
-   "note": "recorded 93 tackles and 5.5 sacks from inside linebacker"
+   "note": "Recorded 103 tackles and 5.5 sacks this season."
   },
   {
    "u": "def",
@@ -707,7 +710,7 @@
    "x": 80,
    "y": 40,
    "bk": "Chaz Chambliss",
-   "note": "led the defense with 8.5 sacks"
+   "note": "Led the team with 8.5 sacks."
   },
   {
    "u": "def",
@@ -813,11 +816,10 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 93,
    "y": 44,
-   "bk": "Zemaiah Vaughn",
-   "note": "tied for team lead with three interceptions"
+   "bk": "Zemaiah Vaughn"
   },
   {
    "u": "st",
@@ -869,7 +871,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "kicker who hit the game‑winning 57‑yard field goal against New England"
+   "note": "Made a 49‑yard field goal in the Detroit game."
   },
   {
    "u": "st",
@@ -899,8 +901,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Tai Felton",
-   "note": "questionable with a groin issue; contributed 107 receiving yards on KR/PR duties"
+   "bk": "Tai Felton"
   }
  ],
  "bench": {
@@ -1324,6 +1325,30 @@
  ],
  "trivia": [
   [
+   "10-4",
+   "current record after week 15"
+  ],
+  [
+   "19.9 ppg",
+   "average points scored per game"
+  ],
+  [
+   "48",
+   "sacks recorded by the defense"
+  ],
+  [
+   "23",
+   "total takeaways (15 INT, 8 FR)"
+  ],
+  [
+   "+50",
+   "point differential (278‑228)"
+  ],
+  [
+   "85.3%",
+   "field goal percentage (29 of 34)"
+  ],
+  [
    "+50",
    "point differential (278 scored, 228 allowed)"
   ],
@@ -1334,11 +1359,7 @@
   [
    "5–2",
    "on the road"
-  ],
-  [
-   "85.3%",
-   "field goals made (29 of 34)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

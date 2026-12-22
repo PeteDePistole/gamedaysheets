@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:29:06.231Z",
+ "written": "2026-12-22T09:03:19.574Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Seahawks dominate Giants 38-10, Smith‑Njigba ties franchise TD record",
@@ -11,79 +11,82 @@
     "Jaxon Smith‑Njigba was the offensive catalyst, hauling in seven receptions for 171 yards and three scores, including an 89‑yard strike that set a personal career long. His 14 touchdown catches now tie Doug Baldwin’s single‑season franchise record.",
     "The defense forced six sacks on Giants quarterback J.J. McCarthy and added two interceptions, while Devon Witherspoon contributed his third sack of the season. Special teams sparked early with a blocked punt recovered for a touchdown and a 49‑yard kickoff return by Rashid Shaheed."
    ]
+  },
+  "15": {
+   "head": "Seahawks rally past Eagles 25-17 to stay alive for a wild‑card",
+   "recap": [
+    "Seattle (9‑5) snapped a three‑game losing streak with a 25‑17 win at Philadelphia, improving to within a game of the NFC wild‑card. Sam Darnold was efficient, completing 21 of 28 passes for 221 yards and two touchdowns to Jaxon Smith‑Njigba and Cooper Kupp.",
+    "The defense recovered after allowing a 77‑yard touchdown to DeVonta Smith, tightening up in the second half and forcing the Eagles to settle for just 82 yards after halftime. Byron Murphy II added pressure with a sack and a tackle for loss.",
+    "Jason Myers was perfect on the day, converting three field goals, including a 44‑yard effort in the third quarter that gave Seattle a 9‑10 edge, and a 25‑yard kick in the fourth to seal the win."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Seahawks travel to Philadelphia seeking fourth straight win",
+  "wk": 16,
+  "head": "Seahawks host Rams in a pivotal NFC West showdown",
   "text": [
-   "Seattle (8‑5) heads to Lincoln Financial Field to face a struggling Eagles squad (4‑9). A win would give the Seahawks their fourth straight victory and solidify a shot at the final NFC wild‑card spot.",
-   "Key matchups include Darnold versus Eagles backup Joe Milton III and the battle between Smith‑Njigba and Philadelphia’s secondary, which has been missing several starters. The Seahawks’ defensive line, led by Byron Murphy II’s 7 sacks, will look to pressure the Eagles’ offense that has allowed 26.2 points per game.",
-   "Injuries to watch: Seattle’s Zach Charbonnet is questionable with a knee issue, and Jarran Reed remains a toe question. Philadelphia is without CB Kelee Ringo and TE Dallas Goedert, while CB Jonathan Jones is listed as questionable."
+   "Seattle (9‑5) stays home for a Christmas‑day clash with the Los Angeles Rams (8‑6). Both teams are fighting for the final NFC wild‑card spot, and a win keeps the Seahawks in the driver's seat in the West.",
+   "Key matchups: Darnold versus Matthew Stafford will test the secondary, while the battle at the line of scrimmage pits Seattle’s stout defensive front—Byron Murphy II (9 sacks) and Leonard Williams—against the Rams’ run game led by Blake Corum.",
+   "Injury notes: Seattle’s starting safety Ty Okada is out with a knee injury, and Julian Neal is on IR. The Rams will be without CB Josh Wallace (hamstring) and ILB Omar Speights (knee)."
   ]
  },
  "changes": [
-  "Record improved to 8‑5 after a 38‑10 win over the Giants",
-  "Two straight victories, extending winning streak to four games overall",
-  "Field‑goal accuracy now 87.5% (21 of 24) this season",
-  "Defensive takeaways up to 19 (13 INT, 6 FR)",
-  "Leonard Williams added a sack, bringing his total to 4 for the year"
+  "Week 15 win over Philadelphia moves Seattle to 9‑5",
+  "Zach Charbonnet listed as Questionable after concussion",
+  "Josh Jobe listed as Questionable with knee issue",
+  "DeMarcus Lawrence remains out (shoulder)",
+  "Ty Okada out (knee)"
  ],
  "trivia": [
   [
-   "14",
-   "Smith‑Njigba’s touchdown receptions tie franchise single‑season record"
+   "3",
+   "straight wins entering week 16"
   ],
   [
-   "5",
-   "Darnold’s touchdown passes match the Seahawks’ single‑game record"
+   "40",
+   "sacks recorded by the defense this season"
   ],
   [
-   "36",
-   "Total sacks recorded by Seattle’s defense"
+   "20",
+   "takeaways (14 INT, 6 fumble recoveries)"
   ],
   [
-   "99",
-   "Point differential (+99) after 13 games"
+   "89.3%",
+   "field‑goal conversion rate (25 of 28)"
   ],
   [
-   "21",
-   "Field goals made this season"
+   "+107",
+   "point differential (339 scored, 232 allowed)"
   ],
   [
-   "2‑3",
-   "Seattle’s road record"
+   "6‑2",
+   "home record"
   ]
  ],
  "players": {
   "Sam Darnold": {
-   "note": "Completed 14 of 18 passes for 234 yards and five touchdowns, a perfect passer rating of 158.3."
-  },
-  "Zach Charbonnet": {
-   "note": "Rushed for 428 yards and two touchdowns this season; listed as questionable with a knee injury.",
-   "inj": "knee"
+   "note": "threw for 221 yards and two TDs against Philadelphia"
   },
   "Cooper Kupp": {
-   "note": "Recorded 324 receiving yards and a touchdown in the Giants win."
+   "note": "caught a crucial fourth‑quarter TD in the win over the Eagles"
   },
   "Byron Murphy II": {
-   "note": "Posted 7 sacks on the season, including a sack in the Giants game."
-  },
-  "Ernest Jones IV": {
-   "note": "Tallied 123 tackles and three sacks this year."
-  },
-  "Devon Witherspoon": {
-   "note": "Added his third sack of the season and helped block a punt against New York."
+   "note": "recorded 9 sacks and a key sack in the second half vs. PHI"
   },
   "Leonard Williams": {
-   "note": "Recorded 34 tackles and four sacks."
+   "note": "posted 38 tackles and 4 sacks this season"
   },
-  "Jarran Reed": {
-   "note": "Has 20 tackles and one sack; listed as questionable with a toe injury.",
-   "inj": "toe"
+  "Ty Okada": {
+   "inj": "knee"
+  },
+  "Zach Charbonnet": {
+   "note": "has 488 rushing yards and 2 TDs; listed Questionable",
+   "inj": "concussion"
+  },
+  "Josh Jobe": {
+   "inj": "knee"
   },
   "DeMarcus Lawrence": {
-   "note": "Out with a shoulder injury after posting 31 tackles and two sacks.",
    "inj": "shoulder"
   }
  }

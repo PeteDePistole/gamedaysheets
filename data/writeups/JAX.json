@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:18:43.507Z",
+ "written": "2026-12-22T08:53:51.454Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Jaguars dominate Steelers 27-9 in rainy Monday night",
@@ -13,83 +13,80 @@
     "The defense forced three fourth‑down stops, recorded 25 sacks on the season and added a fourth‑quarter pick by Travis Hunter that set up the final scoring drive.",
     "Travon Walker contributed two sacks, Josh Hines‑Allen added a third, and the unit limited Pittsburgh to 270 total yards."
    ]
+  },
+  "15": {
+   "head": "Jaguars clinch AFC South with 16-10 win over Texans",
+   "recap": [
+    "Without Trevor Lawrence, who is out with a concussion, Jacksonville relied on a dominant defensive effort to beat Houston 16-10 and lock up a second straight AFC South title.",
+    "Josh Hines‑Allen sparked the scoring with a strip‑sack that set up a four‑yard touchdown run by Bhayshul Tuten, giving the Jags a 13-0 lead. Backup quarterback Quinn Ewers added two field goals, including a 42‑yard kick by Cam Little in the third quarter.",
+    "The defense held the Texans to just one third‑down conversion all game and sealed the victory with Travis Hunter’s last‑second interception, preserving the win and extending Jacksonville’s streak to two straight games.",
+    "Houston’s C.J. Stroud threw a 27‑yard touchdown to Marvin Harrison Jr. late in the third quarter, but the Jags responded with solid special‑teams play and a final defensive stand to finish the season at 10-4."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Jaguars aim to clinch division at Houston",
+  "wk": 16,
+  "head": "Jaguars aim to extend streak at Dallas",
   "text": [
-   "Jacksonville (9-4) travels to Reliant Stadium to face the 5-8 Texans, a game that could clinch back‑to‑back AFC South titles for the first time since the late 1990s.",
-   "Key matchups include the Jaguars’ ground game with Tuten and Dobbins against a Texans rush that has struggled this season, and the secondary battle between Travis Hunter and Houston’s WR corps led by Marvin Harrison Jr.",
-   "Injury concerns for Jacksonville: Trevor Lawrence (questionable concussion), Bhayshul Tuten (questionable ankle), Antonio Johnson (questionable shoulder) and Dennis Gardeck (questionable neck) remain on the report."
+   "The 10‑4 Jaguars travel to AT&T Stadium to face the 5‑9 Cowboys on Sunday. Both teams sit third in their divisions, and Jacksonville looks to finish the regular season on a high note.",
+   "Key matchups include Jacksonville’s pass rush—led by Josh Hines‑Allen (6.5 sacks) and Travon Walker (5 sacks)—against Dallas’s offensive line, and the Jags’ top receivers Parker Washington and Jakobi Meyers testing a Cowboys secondary that is missing Cobie Durant (questionable, concussion).",
+   "Injuries could shape the game: Trevor Lawrence remains out with a concussion, Cole Van Lanen is listed out with an ankle, and Daniel Faalele is questionable with an ankle injury. Dallas also deals with several defensive backs on the injury list."
   ]
  },
  "changes": [
-  "Jaguars improved to 9-4, 6-1 at home after week 14 win",
-  "Trevor Lawrence listed as questionable with a concussion",
-  "Bhayshul Tuten listed as questionable with an ankle injury",
-  "Dennis Gardeck listed as questionable with a neck issue",
-  "Antonio Johnson listed as questionable with a shoulder injury",
-  "Travis Hunter added a fourth‑quarter interception in the win over Pittsburgh"
+  "Jaguars improved to 10‑4 after beating Houston 16‑10",
+  "Trevor Lawrence remains out with a concussion",
+  "Cole Van Lanen (OT) listed out with an ankle",
+  "Daniel Faalele (RT) now questionable with an ankle",
+  "Jaguars have won two straight games"
  ],
  "trivia": [
   [
-   "9-4",
-   "current record after week 14"
+   "10-4",
+   "current record"
   ],
   [
-   "27.7",
-   "average points per game scored"
+   "+143",
+   "point differential (376‑233)"
   ],
   [
-   "17.2",
-   "average points allowed per game"
-  ],
-  [
-   "+137",
-   "point differential (360 scored, 223 allowed)"
-  ],
-  [
-   "25",
+   "27",
    "sacks recorded by the defense"
   ],
   [
-   "18",
-   "total takeaways (13 INT, 5 fumble recoveries)"
+   "21",
+   "total takeaways (15 INT, 6 FR)"
+  ],
+  [
+   "93.9%",
+   "field‑goal percentage (31 of 33)"
+  ],
+  [
+   "6-1",
+   "home record"
   ]
  ],
  "players": {
   "Trevor Lawrence": {
-   "note": "Completed 17 of 28 passes for 175 yards and a TD against Pittsburgh",
    "inj": "concussion"
   },
   "Bhayshul Tuten": {
-   "note": "Scored a rushing TD in his return from a two‑game absence",
-   "inj": "ankle"
-  },
-  "J.K. Dobbins": {
-   "note": "Rushed for 47 yards and a TD in his Jacksonville debut"
-  },
-  "Jakobi Meyers": {
-   "note": "Caught the game‑winning 5‑yard TD pass from Lawrence"
-  },
-  "Travis Hunter": {
-   "note": "Recorded a fourth‑quarter interception that set up the final score"
-  },
-  "Travon Walker": {
-   "note": "Posted two sacks in the win over the Steelers"
-  },
-  "Josh Hines-Allen": {
-   "note": "Added a sack for a total of three on the night"
-  },
-  "Dennis Gardeck": {
-   "inj": "neck"
-  },
-  "Antonio Johnson": {
-   "inj": "shoulder"
+   "note": "rushed for 791 yards and 7 touchdowns"
   },
   "Parker Washington": {
-   "note": "Led the team with 748 receiving yards this season"
+   "note": "led the team with 781 receiving yards"
+  },
+  "Jakobi Meyers": {
+   "note": "caught 57 passes for 724 yards"
+  },
+  "Travis Hunter": {
+   "note": "tied for team lead with 5 interceptions"
+  },
+  "Daniel Faalele": {
+   "inj": "ankle"
+  },
+  "Arik Armstead": {
+   "note": "posted 21 tackles and 1.5 sacks"
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:11:31.184Z",
+ "written": "2026-12-22T08:45:10.394Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Ravens fall 33-32 to Buccaneers, 8th straight loss",
@@ -13,86 +13,84 @@
     "Defensive end Nnamdi Madubuike, listed as questionable with a hamstring injury, recorded two sacks in the loss.",
     "Riley Patterson missed the opening extra point and the team finished the season at 4‑9, now 1‑5 at home and on an eight‑game losing streak."
    ]
+  },
+  "15": {
+   "head": "Ravens settle for 13-13 OT tie at Steelers, season ends",
+   "recap": [
+    "Jacoby Brissett led a scrappy Baltimore offense that managed only 235 total yards against Pittsburgh, matching the Steelers' 13 points in a game that went to overtime.",
+    "The Ravens' only scoring came from a Derrick Henry 12‑yard rush in the second quarter and two field goals by Tyler Loop, one from 49 yards and another from 43 yards in the fourth quarter.",
+    "A critical 10th‑and‑final penalty erased Brissett's apparent overtime first down, sealing a tie that eliminated Baltimore from playoff contention and extended their losing streak to nine games.",
+    "Defensively, the Ravens forced five turnovers all season but could not contain the Steelers, who held them to just 13 points despite 37 sacks on the year."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Ravens aim to snap skid at Steelers",
+  "wk": 16,
+  "head": "Ravens host Browns in final home game, fight for pride",
   "text": [
-   "Baltimore (4‑9) travels to Acrisure Stadium to face the 8‑5 Steelers, a game that could determine the final AFC North standings.",
-   "Key matchups include the Ravens' run game led by Derrick Henry (902 rushing yards, 12 TDs) against Pittsburgh's defense that has allowed just 18.7 points per game.",
-   "Watch the battle between the Ravens' pass rush—anchored by Roquan Smith and Travis Jones—and the Steelers' offensive line protecting Mason Rudolph.",
-   "Injury concerns: Baltimore lists Nnamdi Madubuike (DT), Mike Green (LB), Zay Flowers (WR) and Nate Wiggins (CB) as questionable, while Pittsburgh has Chris Boswell (K) and Zach Frazier (C) on the questionable list."
+   "Baltimore (4‑9‑1) will try to finish the season strong against Cleveland (8‑6) at M&T Bank Stadium. Both teams sit in the AFC North, but the Ravens are looking to avoid another loss as the Browns chase a playoff spot.",
+   "Key matchups include the Ravens' run game with Derrick Henry versus the Browns' defense anchored by Quincy Williams, who is listed as questionable with a concussion. Watch Zay Flowers and Rashod Bateman as they attempt to exploit the Browns' secondary, which has several players listed as questionable or out.",
+   "Injury updates: Roger Rosengarten (OT) is questionable with a concussion, and Nate Wiggins (CB) remains out with a concussion. On the Browns' side, Tytus Howard (OT) and Tyson Campbell (CB) are questionables."
   ]
  },
  "changes": [
-  "Eight straight losses after week 14 defeat",
-  "Record falls to 4‑9, 1‑5 at home",
-  "Jacoby Brissett threw for 306 yards in week 14",
-  "Nnamdi Madubuike listed as questionable with hamstring",
-  "Mike Green listed as questionable with foot injury",
-  "Zay Flowers listed as questionable with foot injury"
+  "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
+  "Roger Rosengarten (RT) moved to Questionable (concussion) on the injury report",
+  "Nate Wiggins (CB) remains Out (concussion)",
+  "Team record remains 4‑9‑1, still 1‑5 at home"
  ],
  "trivia": [
   [
-   "8",
-   "consecutive losses, longest streak of the season"
+   "13‑13",
+   "final score of the week 15 tie with Pittsburgh"
   ],
   [
-   "21",
-   "field goals made out of 26 attempts (80.8%)"
+   "31",
+   "total sacks recorded by the Ravens defense this season"
   ],
   [
-   "36",
-   "sacks recorded by the defense so far"
-  ],
-  [
-   "5",
-   "interceptions forced this season"
-  ],
-  [
-   "6",
-   "fumble recoveries this season"
+   "23 of 28",
+   "field goal percentage (82.1%) for Baltimore"
   ],
   [
    "-56",
-   "point differential (297 scored, 353 allowed)"
+   "point differential (310 scored, 366 allowed)"
+  ],
+  [
+   "4‑9‑1",
+   "current season record after week 15"
   ]
  ],
  "players": {
   "Jacoby Brissett": {
-   "note": "Passed for 1,170 yards and five touchdowns this season."
+   "note": "Threw for 1,351 yards and five touchdowns this season."
   },
   "Derrick Henry": {
-   "note": "Leads the team with 902 rushing yards and 12 rushing touchdowns."
+   "note": "Rushed for 942 yards and 13 touchdowns, leading the team."
   },
   "Zay Flowers": {
-   "note": "Near 1,000 receiving yards (999) and 66 receptions.",
-   "inj": "– foot"
+   "note": "Top receiver with 1,043 yards and 72 catches."
   },
-  "Nnamdi Madubuike": {
-   "note": "Recorded two sacks in the week‑14 loss.",
-   "inj": "– hamstring"
+  "Rashod Bateman": {
+   "note": "Second‑leading receiver with 403 yards on 25 catches."
   },
   "Mike Green": {
-   "note": "Has 10 sacks on the season.",
-   "inj": "– foot"
+   "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
   },
   "Roquan Smith": {
-   "note": "Posted 104 tackles and 2.5 sacks this year."
+   "note": "Led the linebacking corps with 113 tackles."
   },
-  "Travis Jones": {
-   "note": "Contributed 42 tackles and two sacks."
-  },
-  "Riley Patterson": {
-   "note": "Made 21 of 26 field goals (80.8%)."
-  },
-  "Mark Andrews": {
-   "note": "Collected 372 receiving yards on 45 catches."
+  "Roger Rosengarten": {
+   "inj": "concussion"
   },
   "Nate Wiggins": {
-   "note": "Has 31 tackles this season.",
-   "inj": "– concussion"
+   "inj": "concussion"
+  },
+  "Tyler Loop": {
+   "note": "Made three field goals, including a 49‑yard kick."
+  },
+  "Mark Andrews": {
+   "note": "Caught 48 passes for 395 yards as the team's top tight end."
   }
  }
 }

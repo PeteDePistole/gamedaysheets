@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:05:50.204Z",
+ "written": "2026-12-22T08:50:42.057Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Lions beat Titans 31-24, tie for second in NFC North",
@@ -12,77 +12,75 @@
     "Jameson Williams rebounded from a dropped pass early, finishing with six catches for a season‑high 132 yards, a receiving TD and a rushing TD. The Lions’ defense forced three turnovers and recorded 45 sacks on the season.",
     "Detroit was without star RB Jahmyr Gibbs, who rested an ankle injury, and lost rookie OT Blake Miller to a knee injury early. Safety Chuck Clark was suspended after a first‑half ejection."
    ]
+  },
+  "15": {
+   "head": "Lions defense clinches 27-24 win over Vikings, tie for division lead",
+   "recap": [
+    "Detroit held off a late comeback by Minnesota to earn a 27-24 victory on the road, moving to 11-3 and tying Chicago for first in the NFC North.",
+    "The defense recorded a season‑high seven sacks and forced two turnovers, including D.J. Reed’s 32‑yard pick‑six that gave the Lions a 24-17 lead in the fourth quarter.",
+    "Jahmyr Gibbs returned from a sprained ankle and rushed for 133 yards and two touchdowns, his 19th rushing TD of the year, while Jared Goff managed the game with 167 passing yards and no turnovers.",
+    "Amon‑Ra St. Brown left in the second quarter with a rib injury and is listed questionable, and the Lions’ offensive line continued to be shorthanded with Penei Sewell and Blake Miller out.",
+    "The win marked Detroit’s third straight victory and extended its home record to 7-1 while keeping the defense among the league’s best with 52 sacks on the season."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Lions visit Vikings in battle for NFC North lead",
+  "wk": 16,
+  "head": "Lions aim to extend streak vs Giants in week 16 showdown",
   "text": [
-   "Both Detroit (10‑3) and Minnesota (10‑3) arrive at U.S. Bank Stadium with the division lead on the line. A win for the Lions would give them a chance to overtake the Vikings, while a Vikings victory would put them atop the NFC North.",
-   "Key matchups: Jared Goff versus Kirk Cousins in the aerial battle, and Detroit’s pass rush—anchored by DJ Wonnum (9 sacks) and Derrick Moore (7.5 sacks)—against the Vikings’ offensive line. Watch Amon‑Ra St. Brown and Jameson Williams test the secondary led by Roger McCreary.",
-   "Injury concerns: The Lions have three backs listed as questionable (Jahmyr Gibbs, Isiah Pacheco, Sione Vaki) and OT Giovanni Manu is out with a knee injury. Safety Chuck Clark remains suspended. Minnesota is dealing with question marks at WR Myles Price (groin) and TE T.J. Hockenson (illness)."
+   "Detroit (11-3) hosts the New York Giants (8-5-1) on Monday night, looking to improve to four straight wins and solidify its hold on the NFC North.",
+   "Key matchups include the Lions’ pass rush versus the Giants’ offensive line, and the battle for the middle of the field between Amon‑Ra St. Brown (questionable with ribs) and Giants receiver Malik Nabers.",
+   "Detroit’s defense will try to replicate its late‑game heroics, while the Lions’ offense hopes Jared Goff can stay healthy and keep the ball moving against a Giants secondary that has given up 22.4 points per game."
   ]
  },
  "changes": [
-  "Jahmyr Gibbs listed as questionable (ankle) after resting in week 14",
-  "Isiah Pacheco listed as questionable (ankle)",
-  "Sione Vaki listed as questionable (concussion)",
-  "Giovanni Manu moved to out (knee) after injury in week 14",
-  "Safety Chuck Clark remains suspended"
+  "Lions improved to 11-3 after beating Minnesota 27-24",
+  "Amon‑Ra St. Brown moved to questionable with rib injury",
+  "Chuck Clark removed from injury report",
+  "Jahmyr Gibbs returned from sprained ankle and posted 133 rushing yards"
  ],
  "trivia": [
   [
-   "31.0",
-   "average points per game, 2nd in the league"
+   "11-3",
+   "record after week 15"
   ],
   [
-   "22.7",
-   "points allowed per game, top‑5 defense"
+   "+82",
+   "point differential (401 scored, 319 allowed)"
   ],
   [
-   "45",
-   "sacks recorded by the defense so far"
-  ],
-  [
-   "12",
-   "takeaways (9 INT, 3 fumble recoveries)"
-  ],
-  [
-   "7‑1",
+   "7-1",
    "home record"
   ],
   [
-   "88.0%",
-   "field‑goal success rate (22 of 25)"
+   "52",
+   "sacks recorded by the defense"
+  ],
+  [
+   "88.9%",
+   "field goal percentage (24 of 27)"
+  ],
+  [
+   "3",
+   "consecutive wins entering week 16"
   ]
  ],
  "players": {
   "Jared Goff": {
-   "note": "Completed 24 of 33 passes for 286 yards, 2 TDs and a rushing TD vs. Titans"
-  },
-  "Jameson Williams": {
-   "note": "Season‑high 132 receiving yards and a rushing TD in the win over Tennessee"
-  },
-  "DJ Wonnum": {
-   "note": "Leads the Lions with 9 sacks on the season"
-  },
-  "Derrick Moore": {
-   "note": "Has 7.5 sacks, second‑most on the team"
+   "note": "threw for 167 yards with no turnovers in the win over the Vikings"
   },
   "Jahmyr Gibbs": {
-   "note": "Rushed for 1,337 yards and 17 TDs this season",
-   "inj": "ankle (questionable)"
+   "note": "rushed for 133 yards and two touchdowns, his 19th rushing TD of the season"
   },
-  "Sam LaPorta": {
-   "note": "Recorded 572 receiving yards on 49 catches"
+  "Amon-Ra St. Brown": {
+   "note": "questionable after exiting the Vikings game with right rib injury",
+   "inj": "right ribs"
   },
-  "Chuck Clark": {
-   "note": "Accumulated 68 tackles and 2 sacks before suspension",
-   "inj": "suspended"
+  "Jameson Williams": {
+   "note": "has 55 receptions for 917 receiving yards this season"
   },
-  "DeAndre Carter": {
-   "note": "Listed as questionable on special teams",
-   "inj": "questionable"
+  "D.J. Reed": {
+   "note": "interception return of 32 yards for the go‑ahead score in the fourth quarter"
   }
  }
 }

@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat CLE 21–13; now 8–5–1",
-   "Jon Runyan (LG) now listed Questionable"
+   "Giants improved to 8‑5‑1 after beating the Browns",
+   "Giants now lead the NFC East by two games",
+   "Jon Runyan (LG) moved to Questionable with an ankle injury",
+   "Abdul Carter earned a game ball for his defensive performance",
+   "Giants’ home record sits at 5‑3"
   ],
   "auto": true
  },
@@ -210,11 +213,12 @@
    "id": "401873130",
    "pf": 21,
    "pa": 13,
-   "head": "J.J. McCarthy throws for 133 yards, 1 TD",
+   "head": "Giants rally past Browns 21-13 behind Carter, Nabers and Skattebo",
    "recap": [
-    "The New York Giants beat the Cleveland Browns 21–13 at MetLife Stadium.",
-    "Giants: J.J. McCarthy 11/18, 133 yds, 1 TD; Cam Skattebo 18 car, 117 yds, 1 TD; Malik Nabers 6 rec, 94 yds, 1 TD.",
-    "Record after the game: 8–5–1."
+    "The Giants erased a 10‑point halftime deficit to beat Cleveland 21‑13, improving to 8‑5‑1 and extending their lead in the NFC East to two games.",
+    "Abdul Carter was the defensive catalyst, forcing a fumble, recording 10 tackles and a sack, while rookie Arvell Reese added an interception that set up the comeback.",
+    "Offensively, Malik Nabers caught six passes for 91 yards and a touchdown, and Cam Skattebo powered a 71‑yard drive with a rushing TD, followed by a short‑yard run by Tyrone Tracy Jr. that gave New York the lead with 12:48 left.",
+    "J.J. McCarthy capped the rally with a 18‑yard TD pass to Nabers, and the defense held the Browns to just 13 points despite a late field goal."
    ]
   },
   {
@@ -224,11 +228,12 @@
    "label": "MON 12/28",
    "kick": "2026-12-29T01:15Z",
    "upcoming": true,
-   "head": "at Detroit Lions (11–3)",
+   "head": "Giants head to Detroit to test Lions’ 11‑3 surge",
    "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
    "preview": [
-    "The New York Giants (8–5–1) visit the Detroit Lions (11–3) at Ford Field.",
-    "New York Giants: 1st in NFC East. Detroit Lions: 5th in the NFC."
+    "New York (8‑5‑1) visits Ford Field to face an 11‑3 Lions squad that sits fifth in the NFC. A win would clinch the NFC East and keep the Giants in the playoff picture.",
+    "Key matchups include Abdul Carter and the Giants’ pass rush against Jared Goff and Detroit’s offensive line, and Malik Nabers versus Amon‑Ra St. Brown, who is listed questionable with rib concerns.",
+    "Injuries to watch: Giants left guard Jon Runyan is questionable with an ankle, Francis Mauigoa remains out with a shoulder injury, and Darnell Mooney is out with a knee injury. Detroit also lists several starters out, but the Giants will need to stay healthy to secure the division."
    ]
   },
   {
@@ -282,7 +287,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Jameis Winston"
+   "bk": "Jameis Winston",
+   "note": "threw the game‑winning TD to Malik Nabers in the fourth quarter"
   },
   {
    "u": "off",
@@ -317,7 +323,7 @@
    "x": 62,
    "y": 71,
    "bk": "Tyrone Tracy Jr.",
-   "note": "Top rusher with 628 yards and four rushing touchdowns."
+   "note": "rushed for 745 yards and five TDs, including the go‑ahead score vs Cleveland"
   },
   {
    "u": "off",
@@ -348,7 +354,7 @@
    "x": 80,
    "y": 48,
    "bk": "Chris Manhertz",
-   "note": "Second‑leading receiver with 763 yards and 71 receptions."
+   "note": "led the team with 783 receiving yards on 73 catches"
   },
   {
    "u": "off",
@@ -380,7 +386,7 @@
    "exp": 7,
    "col": "Michigan",
    "st": [],
-   "inj": "Questionable · Left Ankle",
+   "inj": "Questionable · ankle",
    "x": 40,
    "y": 48,
    "bk": "Josh Sills"
@@ -415,7 +421,7 @@
    "exp": 0,
    "col": "Miami",
    "st": [],
-   "inj": "Out · Shoulder",
+   "inj": "Out · shoulder",
    "x": 60,
    "y": 48,
    "bk": "Josh Sills"
@@ -466,7 +472,7 @@
    "x": 7,
    "y": 46,
    "bk": "Jalin Hyatt",
-   "note": "Leads the team with 917 receiving yards and 78 catches."
+   "note": "finished the season with 1,011 receiving yards, eclipsing 1,000 for the first time"
   },
   {
    "u": "off",
@@ -520,7 +526,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -653,8 +659,7 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Jack Kelly",
-   "note": "ILB with 113 tackles and 4.5 sacks this season."
+   "bk": "Jack Kelly"
   },
   {
    "u": "def",
@@ -706,7 +711,8 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Dawuane Smoot"
+   "bk": "Dawuane Smoot",
+   "note": "recorded 10 tackles, a forced fumble and a sack in the Browns win"
   },
   {
    "u": "def",
@@ -730,7 +736,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 7,
    "y": 44,
    "bk": "Korie Black"
@@ -760,7 +766,7 @@
    "x": 64,
    "y": 74,
    "bk": "Elijah Campbell",
-   "note": "Safety with 54 tackles and an interception."
+   "note": "recorded 57 tackles and an interception this season"
   },
   {
    "u": "def",
@@ -1301,6 +1307,30 @@
  ],
  "trivia": [
   [
+   "8‑5‑1",
+   "current record after week 15"
+  ],
+  [
+   "22.4 ppg",
+   "average points scored per game"
+  ],
+  [
+   "27",
+   "sacks recorded by the defense"
+  ],
+  [
+   "19",
+   "total takeaways (13 INT, 6 FR)"
+  ],
+  [
+   "1011",
+   "receiving yards for Malik Nabers"
+  ],
+  [
+   "73",
+   "receptions for Isaiah Likely"
+  ],
+  [
    "-14",
    "point differential (314 scored, 328 allowed)"
   ],
@@ -1311,11 +1341,7 @@
   [
    "3–2–1",
    "on the road"
-  ],
-  [
-   "72.7%",
-   "field goals made (24 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

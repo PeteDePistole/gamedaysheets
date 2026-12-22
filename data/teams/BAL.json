@@ -1,10 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Tied PIT 13–13 in overtime; now 4–9–1",
-   "Roger Rosengarten (RT) now listed Questionable"
+   "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
+   "Roger Rosengarten (RT) moved to Questionable (concussion) on the injury report",
+   "Nate Wiggins (CB) remains Out (concussion)",
+   "Team record remains 4‑9‑1, still 1‑5 at home"
   ],
   "auto": true
  },
@@ -213,11 +215,12 @@
    "pf": 13,
    "pa": 13,
    "ot": true,
-   "head": "Jacoby Brissett throws for 181 yards",
+   "head": "Ravens settle for 13-13 OT tie at Steelers, season ends",
    "recap": [
-    "The Baltimore Ravens tied the Pittsburgh Steelers 13–13 in overtime at Acrisure Stadium.",
-    "Ravens: Jacoby Brissett 23/37, 181 yds, 1 INT; Derrick Henry 10 car, 40 yds, 1 TD; Ja'Kobi Lane 4 rec, 63 yds.",
-    "Record after the game: 4–9–1."
+    "Jacoby Brissett led a scrappy Baltimore offense that managed only 235 total yards against Pittsburgh, matching the Steelers' 13 points in a game that went to overtime.",
+    "The Ravens' only scoring came from a Derrick Henry 12‑yard rush in the second quarter and two field goals by Tyler Loop, one from 49 yards and another from 43 yards in the fourth quarter.",
+    "A critical 10th‑and‑final penalty erased Brissett's apparent overtime first down, sealing a tie that eliminated Baltimore from playoff contention and extended their losing streak to nine games.",
+    "Defensively, the Ravens forced five turnovers all season but could not contain the Steelers, who held them to just 13 points despite 37 sacks on the year."
    ]
   },
   {
@@ -227,11 +230,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "vs. Cleveland Browns (8–6)",
+   "head": "Ravens host Browns in final home game, fight for pride",
    "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
    "preview": [
-    "The Baltimore Ravens (4–9–1) host the Cleveland Browns (8–6) at M&T Bank Stadium.",
-    "Baltimore Ravens: 12th in the AFC. Cleveland Browns: 7th in the AFC."
+    "Baltimore (4‑9‑1) will try to finish the season strong against Cleveland (8‑6) at M&T Bank Stadium. Both teams sit in the AFC North, but the Ravens are looking to avoid another loss as the Browns chase a playoff spot.",
+    "Key matchups include the Ravens' run game with Derrick Henry versus the Browns' defense anchored by Quincy Williams, who is listed as questionable with a concussion. Watch Zay Flowers and Rashod Bateman as they attempt to exploit the Browns' secondary, which has several players listed as questionable or out.",
+    "Injury updates: Roger Rosengarten (OT) is questionable with a concussion, and Nate Wiggins (CB) remains out with a concussion. On the Browns' side, Tytus Howard (OT) and Tyson Campbell (CB) are questionables."
    ]
   },
   {
@@ -286,7 +290,7 @@
    "x": 50,
    "y": 70,
    "bk": "Joe Fagnano",
-   "note": "Passed for 1,170 yards and five touchdowns this season."
+   "note": "Threw for 1,351 yards and five touchdowns this season."
   },
   {
    "u": "off",
@@ -321,7 +325,7 @@
    "x": 62,
    "y": 71,
    "bk": "Justice Hill",
-   "note": "Leads the team with 902 rushing yards and 12 rushing touchdowns."
+   "note": "Rushed for 942 yards and 13 touchdowns, leading the team."
   },
   {
    "u": "off",
@@ -352,7 +356,7 @@
    "x": 80,
    "y": 48,
    "bk": "Matt Hibner",
-   "note": "Collected 372 receiving yards on 45 catches."
+   "note": "Caught 48 passes for 395 yards as the team's top tight end."
   },
   {
    "u": "off",
@@ -435,7 +439,7 @@
    "exp": 3,
    "col": "Washington",
    "st": [],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 70,
    "y": 48,
    "bk": "Carson Vinson"
@@ -469,7 +473,7 @@
    "x": 7,
    "y": 46,
    "bk": "Elijah Sarratt",
-   "note": "Near 1,000 receiving yards (999) and 66 receptions."
+   "note": "Top receiver with 1,043 yards and 72 catches."
   },
   {
    "u": "off",
@@ -525,7 +529,8 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Devontez Walker"
+   "bk": "Devontez Walker",
+   "note": "Second‑leading receiver with 403 yards on 25 catches."
   },
   {
    "u": "def",
@@ -551,8 +556,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "Broderick Washington Jr.",
-   "note": "Recorded two sacks in the week‑14 loss."
+   "bk": "Broderick Washington Jr."
   },
   {
    "u": "def",
@@ -578,8 +582,7 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "John Jenkins",
-   "note": "Contributed 42 tackles and two sacks."
+   "bk": "John Jenkins"
   },
   {
    "u": "def",
@@ -632,7 +635,7 @@
    "x": 20,
    "y": 40,
    "bk": "Adisa Isaac",
-   "note": "Has 10 sacks on the season."
+   "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
   },
   {
    "u": "def",
@@ -663,7 +666,7 @@
    "x": 40,
    "y": 56,
    "bk": "Jay Higgins IV",
-   "note": "Posted 104 tackles and 2.5 sacks this year."
+   "note": "Led the linebacking corps with 113 tackles."
   },
   {
    "u": "def",
@@ -739,11 +742,10 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Concussion",
+   "inj": "Out · concussion",
    "x": 7,
    "y": 44,
-   "bk": "Chidobe Awuzie",
-   "note": "Has 31 tackles this season."
+   "bk": "Chidobe Awuzie"
   },
   {
    "u": "def",
@@ -864,7 +866,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made three field goals, including a 49‑yard kick."
   },
   {
    "u": "st",
@@ -1287,6 +1290,26 @@
  ],
  "trivia": [
   [
+   "13‑13",
+   "final score of the week 15 tie with Pittsburgh"
+  ],
+  [
+   "31",
+   "total sacks recorded by the Ravens defense this season"
+  ],
+  [
+   "23 of 28",
+   "field goal percentage (82.1%) for Baltimore"
+  ],
+  [
+   "-56",
+   "point differential (310 scored, 366 allowed)"
+  ],
+  [
+   "4‑9‑1",
+   "current season record after week 15"
+  ],
+  [
    "-56",
    "point differential (310 scored, 366 allowed)"
   ],
@@ -1303,5 +1326,5 @@
    "field goals made (23 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

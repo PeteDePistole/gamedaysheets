@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:25:07.188Z",
+ "written": "2026-12-22T08:59:22.607Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Panthers roll past Saints 52-35 in week 14 showdown",
@@ -12,72 +12,87 @@
     "Chris Olave was the Saints’ bright spot, hauling in seven catches for 146 yards and a touchdown. The defense forced six turnovers all season but could not stop the Panthers’ early lead, falling behind 14-0 in the first five minutes.",
     "New Orleans’ offense never recovered, managing only 35 points and falling behind for the entire game. The loss extended the Saints’ skid to five straight and kept them winless at home this season (1‑6)."
    ]
+  },
+  "15": {
+   "head": "Saints rally past Buccaneers 32-20 to snap four-game skid",
+   "recap": [
+    "Trailing by 11 at halftime, New Orleans answered with a 65‑yard touchdown pass from Spencer Rattler to Chris Olave and a short rushing TD by Travis Etienne Jr., taking a 25‑17 lead late in the third quarter.",
+    "Edge rusher Chase Young forced two fumbles and intercepted Baker Mayfield, returning the pick 38 yards to the Bucs' 2‑yard line and setting up another Saints touchdown.",
+    "Audric Estime capped the comeback with a 2‑yard rush in the fourth quarter, giving the Saints a 32‑20 victory and ending a four‑game losing streak.",
+    "The win moved the Saints to 4‑10, keeping them second in the NFC South but out of playoff contention."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Saints aim to snap skid at Tampa Bay",
+  "wk": 16,
+  "head": "Saints host Cardinals in NFC South showdown",
   "text": [
-   "New Orleans (3‑10) travels to Raymond James Stadium to face the Buccaneers (5‑8). Both teams sit in the lower half of the NFC South, and a win would give the Saints a chance to avoid a winless finish while keeping Tampa Bay within striking distance of a playoff spot.",
-   "Key matchups include the Saints’ pass rush led by Carl Granderson (10.5 sacks) and Chase Young (9 sacks) against Baker Mayfield and the Buccaneers’ offensive line. Watch Chris Olave, who posted 146 yards last week, as he battles the Bucs’ secondary anchored by Tykee Smith and Antoine Winfield Jr., both listed as questionable.",
-   "Injury updates: New Orleans enters the game with Jalen Moreno‑Cropper, Kelvin Banks Jr., Kaden Elliss, Charlie Smyth and Alvin Kamara all listed as questionable. Tampa Bay also has several players on the doubt list, including Bucky Irving and Alex Anzalone."
+   "Both teams sit at 4‑10, so the matchup is essentially a battle for pride and a chance to finish the season on a high note. New Orleans will look to extend its recent surge while Arizona hopes to bounce back after a three‑game losing streak.",
+   "Key matchups include Saints quarterback Spencer Rattler versus Cardinals quarterback Carson Beck, and the Saints' pass rush anchored by Chase Young against Arizona's offensive line, which is missing L.J. Collier and Jayden Williams.",
+   "Injury concerns: New Orleans enters with Tyler Shough out (shoulder AC joint), Pete Werner out (hamstring), Barion Brown out (knee), Martin Emerson Jr. out (shin) and Kaden Elliss listed questionable (knee). Arizona lists several starters on the IR, including quarterback Kedon Slovis (questionable abdomen)."
   ]
  },
  "changes": [
-  "Spencer Rattler started at quarterback in place of injured Tyler Shough",
-  "Tyler Shough listed as out for the season",
-  "Kelvin Banks Jr. (OT) moved to questionable with a toe injury",
-  "Kaden Elliss (ILB) listed as questionable with a hamstring issue",
-  "Charlie Smyth (K) listed as questionable with a right hip injury",
-  "Alvin Kamara (RB) listed as questionable due to illness"
+  "Beat Tampa Bay 32‑20 to snap a four‑game skid",
+  "Kaden Elliss now listed as questionable (knee)",
+  "Nathan Shepherd removed from injury report",
+  "Tyler Shough remains out (shoulder AC joint)",
+  "Pete Werner out (hamstring)",
+  "Barion Brown out (left knee)"
  ],
  "trivia": [
+  [
+   "4‑10",
+   "current record"
+  ],
+  [
+   "22.2 ppg",
+   "points scored per game"
+  ],
+  [
+   "27.2 ppg",
+   "points allowed per game"
+  ],
   [
    "1‑6",
    "home record"
   ],
   [
-   "5",
-   "straight losses"
+   "37",
+   "team sacks this season"
   ],
   [
-   "34",
-   "sacks recorded by the defense"
-  ],
-  [
-   "12",
-   "total takeaways (6 INT, 6 fumble recoveries)"
-  ],
-  [
-   "73.9%",
-   "field‑goal percentage (17 of 23)"
-  ],
-  [
-   "-82",
-   "point differential"
+   "17",
+   "total takeaways (8 INT, 9 FR)"
   ]
  ],
  "players": {
   "Chris Olave": {
-   "note": "Recorded 146 receiving yards and a touchdown in the week‑14 loss to Carolina"
-  },
-  "Spencer Rattler": {
-   "note": "Threw for 327 yards, two passing TDs, two interceptions and added two rushing scores"
-  },
-  "Carl Granderson": {
-   "note": "Leads the team with 10.5 sacks this season"
+   "note": "Led the team with 1,254 receiving yards and caught a 65‑yard TD in the win over Tampa Bay."
   },
   "Chase Young": {
-   "note": "Posted nine sacks, second‑most on the defense"
+   "note": "Recorded three takeaways, including a pick‑6 and two forced fumbles in the Buccaneers victory."
   },
-  "Kaden Elliss": {
+  "Travis Etienne Jr.": {
+   "note": "Rushed for 451 yards this season and scored a short TD in the comeback win."
+  },
+  "Audric Estime": {
+   "note": "Scored two rushing touchdowns in the win over Tampa Bay, including the game‑closing score."
+  },
+  "Tyler Shough": {
+   "inj": "shoulder - AC joint"
+  },
+  "Pete Werner": {
    "inj": "hamstring"
   },
-  "Kelvin Banks Jr.": {
-   "inj": "toe"
+  "Barion Brown": {
+   "inj": "left knee"
   },
-  "Charlie Smyth": {
-   "inj": "right hip"
+  "Martin Emerson Jr.": {
+   "inj": "shin"
+  },
+  "Kaden Elliss": {
+   "inj": "knee"
   }
  }
 }

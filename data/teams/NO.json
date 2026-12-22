@@ -1,11 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat TB 32–20; now 4–10",
-   "Kaden Elliss (ILB) now listed Questionable",
-   "Nathan Shepherd (NT) off the injury report"
+   "Beat Tampa Bay 32‑20 to snap a four‑game skid",
+   "Kaden Elliss now listed as questionable (knee)",
+   "Nathan Shepherd removed from injury report",
+   "Tyler Shough remains out (shoulder AC joint)",
+   "Pete Werner out (hamstring)",
+   "Barion Brown out (left knee)"
   ],
   "auto": true
  },
@@ -212,11 +215,12 @@
    "id": "401873134",
    "pf": 32,
    "pa": 20,
-   "head": "Spencer Rattler throws for 241 yards, 1 TD",
+   "head": "Saints rally past Buccaneers 32-20 to snap four-game skid",
    "recap": [
-    "The New Orleans Saints beat the Tampa Bay Buccaneers 32–20 at Raymond James Stadium.",
-    "Saints: Spencer Rattler 24/35, 241 yds, 1 TD, 1 INT; Audric Estime 5 car, 57 yds, 2 TD; Chris Olave 3 rec, 104 yds, 1 TD.",
-    "Record after the game: 4–10."
+    "Trailing by 11 at halftime, New Orleans answered with a 65‑yard touchdown pass from Spencer Rattler to Chris Olave and a short rushing TD by Travis Etienne Jr., taking a 25‑17 lead late in the third quarter.",
+    "Edge rusher Chase Young forced two fumbles and intercepted Baker Mayfield, returning the pick 38 yards to the Bucs' 2‑yard line and setting up another Saints touchdown.",
+    "Audric Estime capped the comeback with a 2‑yard rush in the fourth quarter, giving the Saints a 32‑20 victory and ending a four‑game losing streak.",
+    "The win moved the Saints to 4‑10, keeping them second in the NFC South but out of playoff contention."
    ]
   },
   {
@@ -226,11 +230,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "vs. Arizona Cardinals (4–10)",
+   "head": "Saints host Cardinals in NFC South showdown",
    "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
    "preview": [
-    "The New Orleans Saints (4–10) host the Arizona Cardinals (4–10) at Caesars Superdome.",
-    "New Orleans Saints: 13th in the NFC. Arizona Cardinals: 4th in NFC West."
+    "Both teams sit at 4‑10, so the matchup is essentially a battle for pride and a chance to finish the season on a high note. New Orleans will look to extend its recent surge while Arizona hopes to bounce back after a three‑game losing streak.",
+    "Key matchups include Saints quarterback Spencer Rattler versus Cardinals quarterback Carson Beck, and the Saints' pass rush anchored by Chase Young against Arizona's offensive line, which is missing L.J. Collier and Jayden Williams.",
+    "Injury concerns: New Orleans enters with Tyler Shough out (shoulder AC joint), Pete Werner out (hamstring), Barion Brown out (knee), Martin Emerson Jr. out (shin) and Kaden Elliss listed questionable (knee). Arizona lists several starters on the IR, including quarterback Kedon Slovis (questionable abdomen)."
    ]
   },
   {
@@ -282,7 +287,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out · Right Shoulder - AC Joint",
+   "inj": "Out · shoulder - AC joint",
    "x": 50,
    "y": 70,
    "bk": "Spencer Rattler"
@@ -319,7 +324,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Audric Estime"
+   "bk": "Audric Estime",
+   "note": "Rushed for 451 yards this season and scored a short TD in the comeback win."
   },
   {
    "u": "off",
@@ -465,7 +471,7 @@
    "x": 7,
    "y": 46,
    "bk": "Barion Brown",
-   "note": "Recorded 146 receiving yards and a touchdown in the week‑14 loss to Carolina"
+   "note": "Led the team with 1,254 receiving yards and caught a 65‑yard TD in the win over Tampa Bay."
   },
   {
    "u": "off",
@@ -629,8 +635,7 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Anfernee Jennings",
-   "note": "Leads the team with 10.5 sacks this season"
+   "bk": "Anfernee Jennings"
   },
   {
    "u": "def",
@@ -654,7 +659,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 40,
    "y": 56,
    "bk": "Jaylan Ford"
@@ -681,7 +686,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Hamstring",
+   "inj": "Out · hamstring",
    "x": 60,
    "y": 56,
    "bk": "Danny Stutsman"
@@ -715,7 +720,7 @@
    "x": 80,
    "y": 40,
    "bk": "–",
-   "note": "Posted nine sacks, second‑most on the defense"
+   "note": "Recorded three takeaways, including a pick‑6 and two forced fumbles in the Buccaneers victory."
   },
   {
    "u": "def",
@@ -813,7 +818,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Shin",
+   "inj": "Out · shin",
    "x": 93,
    "y": 44,
    "bk": "Quincy Riley"
@@ -890,7 +895,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Left Knee",
+   "inj": "Out · left knee",
    "x": 50,
    "y": 14,
    "bk": "Mason Tipton"
@@ -928,8 +933,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 682 pass yds",
-    "note": "Threw for 327 yards, two passing TDs, two interceptions and added two rushing scores"
+    "desc": "QB · 682 pass yds"
    },
    {
     "u": "off",
@@ -961,7 +965,8 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 270 rush yds"
+    "desc": "RB · 270 rush yds",
+    "note": "Scored two rushing touchdowns in the win over Tampa Bay, including the game‑closing score."
    },
    {
     "u": "off",
@@ -1325,6 +1330,30 @@
  ],
  "trivia": [
   [
+   "4‑10",
+   "current record"
+  ],
+  [
+   "22.2 ppg",
+   "points scored per game"
+  ],
+  [
+   "27.2 ppg",
+   "points allowed per game"
+  ],
+  [
+   "1‑6",
+   "home record"
+  ],
+  [
+   "37",
+   "team sacks this season"
+  ],
+  [
+   "17",
+   "total takeaways (8 INT, 9 FR)"
+  ],
+  [
    "-70",
    "point differential (311 scored, 381 allowed)"
   ],
@@ -1335,11 +1364,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "70.4%",
-   "field goals made (19 of 27)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

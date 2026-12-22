@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:31:31.269Z",
+ "written": "2026-12-22T09:04:54.449Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Lions edge Titans 31-24, Titans extend losing streak",
@@ -11,77 +11,92 @@
     "Cam Ward connected with rookie Carnell Tate for a 3‑yard TD pass in the second quarter, cutting the deficit to seven. The Titans answered later with a 4‑yard rushing TD by Tony Pollard, but Detroit responded with two scores by Jameson Williams, including an 8‑yard reception and a 3‑yard end‑around run, to build a 31‑10 lead.",
     "Tennessee rallied late, scoring on a 4‑yard run by Pollard and a 4‑yard pass from Ward to Pollard, bringing the score to 24‑31 with under two minutes left, but the Lions recovered the onside kick and sealed the win."
    ]
+  },
+  "15": {
+   "head": "Titans hold off Colts 20-14 for rare AFC South sweep",
+   "recap": [
+    "Robert Saleh’s Titans finally swept an AFC South rival, beating Indianapolis 20-14 to improve to 3‑11 and earn back‑to‑back home wins for the first time since 2023.",
+    "Cam Ward threw for 249 yards and two touchdowns, extending his streak of multiple‑TD games to seven straight, while Tony Pollard ran for a season‑high 143 yards, marking his fifth straight 1,000‑yard rushing season.",
+    "Rookie wide receiver Carnell Tate left the game with a left ankle injury in the first quarter after posting 911 receiving yards in 11 games; he is listed as questionable for the next outing.",
+    "The defense forced two sacks on the Colts’ final drive and rookie Anthony Hill Jr. recorded a forced fumble, helping preserve the win after Indianapolis scored 14 unanswered points in the second half.",
+    "The victory gave Tennessee its first AFC South sweep since 2022 and moved the team to 14th in the AFC."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Titans host Colts in final home game of the season",
+  "wk": 16,
+  "head": "Titans travel to Las Vegas to chase playoff‑parity win",
   "text": [
-   "The Titans (2‑11) will host the Indianapolis Colts (4‑9) on Sunday at Nissan Stadium. Both teams are fighting for better positioning in the AFC South, with Indianapolis looking to improve on a 20.6‑point offense and a stout 25.5‑point defense.",
-   "Key matchups include Titans quarterback Cam Ward versus Colts quarterback Anthony Richardson Sr., and a battle in the trenches between Titans linemen Dan Moore Jr. (questionable, biceps) and the Colts’ offensive line, while the Colts’ defense will test Tennessee’s run game led by Tony Pollard’s 980 rushing yards.",
-   "Injury updates: Tennessee lists Dan Moore Jr. (OT) and Truman Jones (DE) as questionable, while Indianapolis has several players on IR, including CB Sauce Gardner (neck) and WR Alec Pierce (heel)."
+   "Tennessee (3‑11) heads to Allegiant Stadium to face the 5‑9 Raiders, a game that could keep the Titans in the AFC’s bottom tier but also offers a chance to finish the season with a third straight win.",
+   "Key matchups include Cam Ward versus rookie QB Fernando Mendoza and the run game with Tony Pollard testing the Raiders’ front line anchored by questionable OLB Maxx Crosby.",
+   "Titans injury updates: Carnell Tate remains questionable with an ankle injury, John Franklin‑Myers is listed as questionable with a concussion, and Truman Jones is out with a hamstring strain."
   ]
  },
  "changes": [
-  "Titans fell to 2‑11, now 1‑5 at home and 1‑6 on the road",
-  "Field goal accuracy slipped to 92.0% (23/25) this season",
-  "Defense recorded 26 sacks and forced 13 takeaways (9 INT, 4 FR)",
-  "Cam Ward remains the passing leader with 2,756 yards and 15 TDs",
-  "Tony Pollard leads the rushing attack with 980 yards and 7 TDs"
+  "Beat Indianapolis 20‑14 to improve to 3‑11",
+  "First back‑to‑back home wins since 2023",
+  "First AFC South sweep since 2022",
+  "John Franklin‑Myers moved to questionable (concussion)",
+  "Carnell Tate listed as questionable (ankle)"
  ],
  "trivia": [
   [
-   "2‑11",
-   "current season record"
+   "20.6",
+   "average points scored per game"
   ],
   [
-   "31‑24",
-   "margin of loss in the most recent game"
+   "28.0",
+   "average points allowed per game"
   ],
   [
-   "71",
-   "consecutive games without back‑to‑back wins, NFL record"
+   "92.6%",
+   "field‑goal success rate (25 of 27)"
   ],
   [
-   "92.0%",
-   "field goal success rate (23 of 25)"
+   "14",
+   "total takeaways (9 INT, 5 fumble recoveries)"
   ],
   [
-   "26",
-   "sacks recorded by the defense"
+   "-104",
+   "point differential (288 scored, 392 allowed)"
   ],
   [
-   "13",
-   "total takeaways (9 interceptions, 4 fumble recoveries)"
+   "2‑5",
+   "home record"
   ]
  ],
  "players": {
   "Cam Ward": {
-   "note": "Passed for 2,756 yards and 15 touchdowns, the team's leading passer."
+   "note": "Has thrown multiple touchdowns in seven straight games, the longest active streak in the NFL."
   },
   "Tony Pollard": {
-   "note": "Rushed for 980 yards and 7 touchdowns, the Titans' top rusher."
+   "note": "Ran for a season‑high 143 yards, his fifth straight 1,000‑yard rushing season."
   },
   "Carnell Tate": {
-   "note": "Recorded 911 receiving yards on 56 catches, the team's leading receiver."
+   "note": "Rookie receiver led all rookies with 911 yards in 11 games before exiting with an ankle injury.",
+   "inj": "ankle"
   },
-  "Elic Ayomanor": {
-   "note": "Caught 29 passes for 407 yards, the second‑leading receiver."
-  },
-  "Gunnar Helm": {
-   "note": "Tallied 285 yards on 34 receptions as the team's top tight end."
+  "John Franklin-Myers": {
+   "note": "Recorded 22 tackles and 1.5 sacks this season; now listed as questionable with a concussion.",
+   "inj": "concussion"
   },
   "Jacob Martin": {
-   "note": "Registered 22 tackles and 9.5 sacks, leading the defensive line."
+   "note": "Led the defensive line with 9.5 sacks and 25 tackles."
   },
   "Jermaine Johnson II": {
-   "note": "Compiled 34 tackles and 4.0 sacks from defensive end."
+   "note": "Posted 5.0 sacks and 40 tackles from the edge."
   },
-  "Cedric Gray": {
-   "note": "Recorded 81 tackles and 0.5 sacks at outside linebacker."
+  "Anthony Hill Jr.": {
+   "note": "Rookie linebacker forced a fumble in the win over Indianapolis."
   },
-  "Dan Moore Jr.": {
-   "inj": "biceps"
+  "Kevin Winston Jr.": {
+   "note": "Led the secondary with 80 tackles this season."
+  },
+  "Joey Slye": {
+   "note": "Made two field goals in the first half, extending the lead to 20‑0."
+  },
+  "Gunnar Helm": {
+   "note": "Caught two early touchdown passes, giving the Titans a 14‑0 lead."
   }
  }
 }

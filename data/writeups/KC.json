@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:19:31.092Z",
+ "written": "2026-12-22T08:54:38.781Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Chiefs fall 30-20 to Bengals in AFC showdown",
@@ -11,77 +11,85 @@
     "Mahomes was 19 of 34 passing and became the first quarterback since 2021 to throw multiple interceptions in consecutive games. Kenneth Walker III was stopped for a 2-yard loss on first down and nearly threw a pick‑6 that would have tied the game at 98‑0.",
     "The defeat dropped Kansas City to 9-4, leaving the Chiefs a game behind the division leader and snapping their perfect home record. The defense recorded 27 sacks on the season and forced 16 takeaways, but the Bengals' defense made the key plays when it mattered most."
    ]
+  },
+  "15": {
+   "head": "Patriots rally past Chiefs 23-20 on late DeVito-to-Henry TD",
+   "recap": [
+    "New England snapped Kansas City’s three‑game winning streak with a 23‑20 comeback in Kansas City. After trailing 20‑16 late, Patriots kicker Andy Borregales nailed a 56‑yard field goal to give New England a 20‑16 edge, but a missed 68‑yard try by Justin Tucker at the end sealed the loss for the Chiefs.",
+    "Patrick Mahomes finished with a career‑low 109 passing yards on 13‑of‑27 attempts and was held to just one touchdown. Kenneth Walker III rushed for 113 yards and two scores, but the offense could not overcome the late‑game defensive stops.",
+    "Travis Kelce was the Chiefs’ top receiver with 62 yards, becoming the first player in NFL history with at least 800 receiving yards in his first 13 seasons. The defeat marked the Chiefs’ third loss in four games, dropping them to 9‑5."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Chiefs host Patriots in a battle for AFC West positioning",
+  "wk": 16,
+  "head": "Chiefs host 49ers in AFC West showdown at Arrowhead",
   "text": [
-   "Kansas City (9-4) stays second in the AFC West as they welcome New England (7-6) at Arrowhead. A win would keep the Chiefs within one game of the division lead and solidify their playoff seeding.",
-   "Key matchups include Mahomes versus Patriots safety Kyle Dugger and Travis Kelce testing New England’s secondary. The Chiefs’ defensive line, led by George Karlaftis (9.5 sacks), will look to pressure the questionable Patriots quarterback Tommy DeVito.",
-   "Injury updates: Chiefs linebacker Jeffrey Bassa is listed as questionable with an ankle injury, while the Patriots have several questionables on offense, including RB Rhamondre Stevenson (knee) and WR DeMario Douglas (ankle)."
+   "Kansas City (9‑5) will try to rebound against a 49ers squad that sits at 13‑1 and leads the NFC West. The matchup pits Andy Reid’s high‑octane offense against Kyle Shanahan’s balanced attack, with both teams fighting for playoff positioning.",
+   "Key battles include Mahomes versus the 49ers’ defensive line and the Chiefs’ run game led by Kenneth Walker III against San Francisco’s stout front seven. Expect a test of the Chiefs’ secondary with Rashee Rice and Xavier Worthy matching up against the 49ers’ passing threats.",
+   "Injury updates: Felix Anudike‑Uzomah (DE) is listed doubtful with an elbow issue, and left tackle Jaylon Moore remains out with an ankle injury. The 49ers will be without CB Deommodore Lenoir (knee) and have question marks at WR Deebo Samuel Sr. (shoulder) and Mike Evans (Achilles)."
   ]
  },
  "changes": [
-  "Chiefs fell to 9-4 after a 30-20 loss at Cincinnati",
-  "Home record remains perfect at 5-0",
-  "Road record sits at 4-4 after the recent road defeat",
-  "Defense has accumulated 27 sacks and 16 takeaways this season",
-  "Mahomes threw multiple interceptions in consecutive games for the first time since 2021"
+  "Chiefs fell to 9‑5 after a 20‑23 loss to New England",
+  "Felix Anudike‑Uzomah (DE) moved to doubtful with an elbow injury",
+  "Jaylon Moore (OT) remains out with an ankle injury",
+  "Chiefs have lost two straight games",
+  "Chiefs are 5‑1 at home, 4‑4 on the road"
  ],
  "trivia": [
   [
-   "9-4",
-   "current overall record"
+   "9‑5",
+   "current record after week 15"
   ],
   [
-   "5-0",
-   "perfect home record"
+   "+99",
+   "point differential (338 scored, 239 allowed)"
   ],
   [
-   "27",
-   "sacks recorded by the defense"
+   "31",
+   "total sacks recorded by the defense"
   ],
   [
-   "16",
-   "total takeaways (9 INT, 7 fumbles)"
+   "17.1",
+   "average points allowed per game"
   ],
   [
-   "+102",
-   "point differential (318 scored, 216 allowed)"
+   "68.8%",
+   "field goal percentage (22 of 32)"
   ],
   [
-   "69.0%",
-   "field goal success rate (20 of 29)"
+   "2",
+   "straight losses entering week 16"
   ]
  ],
  "players": {
   "Patrick Mahomes": {
-   "note": "243 yards, 2 TDs, 2 INTs in the loss to Cincinnati"
+   "note": "Finished with 109 passing yards, his fewest ever in a game."
   },
   "Kenneth Walker III": {
-   "note": "991 rushing yards, 8 TDs season total"
+   "note": "Rushed for 113 yards and two touchdowns against New England."
   },
   "Travis Kelce": {
-   "note": "771 receiving yards, 55 receptions"
+   "note": "Recorded 62 receiving yards, becoming the first player with 800+ yards in his first 13 seasons."
+  },
+  "Jaylon Moore": {
+   "inj": "ankle"
   },
   "Rashee Rice": {
-   "note": "523 receiving yards, 45 receptions"
+   "note": "Leads the team in receiving yards with 530."
   },
   "Xavier Worthy": {
-   "note": "371 receiving yards, 38 receptions"
+   "note": "Fourth‑most receiving yards on the team with 381."
   },
   "George Karlaftis": {
-   "note": "49 tackles, 9.5 sacks"
-  },
-  "Chris Jones": {
-   "note": "27 tackles, 5.5 sacks"
+   "note": "Recorded 9.5 sacks, leading the defensive line."
   },
   "Nick Bolton": {
-   "note": "128 tackles, 1 sack"
+   "note": "Led the defense with 139 tackles."
   },
-  "Jeffrey Bassa": {
-   "inj": "ankle"
+  "Justin Tucker": {
+   "note": "Missed a 68‑yard field goal as time expired."
   }
  }
 }

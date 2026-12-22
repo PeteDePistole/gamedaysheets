@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:27:30.538Z",
+ "written": "2026-12-22T09:01:45.216Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Eagles shut out 27-0 by Colts, first blank in nine years",
@@ -11,81 +11,81 @@
     "The Eagles managed only 69 passing yards, with starter Joe Milton completing a woeful effort that included an interception and a fumble that led to a Colts touchdown. The offense never found a rhythm, converting just two first downs in the first half.",
     "Defensively, Philadelphia recorded 30 sacks on the season but could not generate a turnover, allowing ten takeaways total. The loss dropped the Eagles to 4‑9 and cemented their first losing record in Nick Sirianni’s six‑year tenure."
    ]
+  },
+  "15": {
+   "head": "Seahawks rally past Eagles 25-17, ending Philly’s playoff hopes",
+   "recap": [
+    "Seattle overcame an early 7-0 deficit and a 77-yard Joe Milton to DeVonta Smith strike to pull ahead in the second half. Sam Darnold threw two touchdown passes, to Jaxon Smith‑Njigba and Cooper Kupp, while the defense tightened up after giving up big plays early.",
+    "The Eagles managed only 82 total yards after halftime and could not answer the Seahawks’ 60‑ and 64‑yard touchdown drives. Milton left the game late with a left‑ankle injury and was replaced by Tanner McKee.",
+    "The loss dropped Philadelphia to 4‑10, eliminating them from playoff contention. Seattle improved to 9‑5 and kept its wild‑card hopes alive."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Eagles aim to rebound vs. Seahawks in Seattle showdown",
+  "wk": 16,
+  "head": "Eagles aim to bounce back vs. Texans in season finale",
   "text": [
-   "Philadelphia (4‑9) hosts Seattle (8‑5) on Saturday night. The Seahawks come in hot after three straight wins, while the Eagles look to avoid a third straight loss and keep any playoff hopes alive.",
-   "Key matchups: Eagles’ pass rush, led by Jalen Carter (8 sacks) and Nolan Smith Jr. (8 sacks), will test Seattle’s offensive line and Sam Darnold’s protection. On the other side, DeVonta Smith (611 receiving yards) and Makai Lemon (434 yards) will look to exploit a Seahawks secondary that has lost CBs Kelee Ringo and Riq Woolen.",
-   "Injury updates: Philadelphia lists CB Jonathan Jones as questionable, TE Dallas Goedert out with a shoulder issue, and WR Darius Cooper out with a knee injury. Seattle’s CB Nehemiah Pritchett is out, and DE Jarran Reed is questionable with a toe injury."
+   "Philadelphia (4‑10) hosts Houston (5‑9) on Thursday night, looking to finish the season on a positive note and avoid a winless December.",
+   "Key matchups include the Eagles’ passing attack led by Joe Milton III, who is now listed doubtful with a left‑ankle issue, against C.J. Stroud and a Texans defense that has allowed just 21.1 points per game.",
+   "Injuries to watch: DeVonta Smith, Landon Dickerson, Jalen Carter, Byron Young, Jeremiah Trotter Jr., Jihaad Campbell and Jonathan Jones are all listed as questionable for Philadelphia, while the Texans have several questionables on offense and defense."
   ]
  },
  "changes": [
-  "Eagles fell to 4‑9, first losing season under Sirianni",
-  "Joe Milton threw three TDs in Thanksgiving win, then was intercepted and fumbled vs. Colts",
-  "Dallas Goedert listed as out with right shoulder injury",
-  "Darius Cooper out with knee injury after Week 13",
-  "Jalen Carter posted 8 sacks, tying for team lead"
+  "QB Joe Milton III moved to doubtful with a left‑ankle injury",
+  "LG Landon Dickerson now listed questionable",
+  "WR DeVonta Smith now listed questionable",
+  "DE Jalen Carter now listed questionable",
+  "NT Byron Young now listed questionable",
+  "ILB Jeremiah Trotter Jr. now listed questionable"
  ],
  "trivia": [
   [
-   "30",
-   "total sacks recorded by the defense"
+   "4‑10",
+   "current season record"
+  ],
+  [
+   "-105",
+   "point differential (scored minus allowed)"
+  ],
+  [
+   "32",
+   "sacks recorded by the defense"
   ],
   [
    "10",
    "total takeaways (5 INT, 5 fumble recoveries)"
   ],
   [
-   "-97",
-   "point differential (244 scored, 341 allowed)"
-  ],
-  [
-   "93.3%",
-   "field goal success rate (14 of 15)"
-  ],
-  [
-   "2‑5",
-   "home record"
-  ],
-  [
-   "2‑4",
-   "road record"
+   "93.8%",
+   "field‑goal success rate (15 of 16)"
   ]
  ],
  "players": {
   "Joe Milton III": {
-   "note": "865 passing yards and five TDs through 14 weeks"
+   "note": "1,100 passing yards and 6 TDs this season",
+   "inj": "left ankle"
   },
   "Saquon Barkley": {
-   "note": "521 rushing yards and six rushing TDs"
+   "note": "558 rushing yards and 6 rushing TDs"
   },
   "DeVonta Smith": {
-   "note": "Team leader in receiving yards with 611"
-  },
-  "Makai Lemon": {
-   "note": "434 receiving yards on 50 catches"
-  },
-  "Dallas Goedert": {
-   "note": "355 receiving yards, 33 receptions",
-   "inj": "shoulder"
+   "note": "team leader with 710 receiving yards"
   },
   "Jalen Carter": {
-   "note": "8 sacks and 38 tackles from the defensive end position"
+   "note": "41 tackles and 8.0 sacks"
   },
-  "Nolan Smith Jr.": {
-   "note": "8 sacks and 34 tackles as an OLB"
+  "Byron Young": {
+   "note": "41 tackles, 2.0 sacks"
   },
   "Jeremiah Trotter Jr.": {
-   "note": "79 tackles and 1.5 sacks from inside linebacker"
+   "note": "95 tackles and 1.5 sacks",
+   "inj": "knee"
   },
   "Jonathan Jones": {
-   "note": "11 tackles as a CB, listed as questionable"
+   "note": "13 tackles"
   },
   "Darius Cooper": {
-   "note": "305 receiving yards before going out with a knee injury",
+   "note": "305 receiving yards, 22 receptions",
    "inj": "knee"
   }
  }

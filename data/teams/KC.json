@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to NE 20–23; now 9–5",
-   "Felix Anudike-Uzomah (DE) now listed Doubtful"
+   "Chiefs fell to 9‑5 after a 20‑23 loss to New England",
+   "Felix Anudike‑Uzomah (DE) moved to doubtful with an elbow injury",
+   "Jaylon Moore (OT) remains out with an ankle injury",
+   "Chiefs have lost two straight games",
+   "Chiefs are 5‑1 at home, 4‑4 on the road"
   ],
   "auto": true
  },
@@ -209,11 +212,11 @@
    "id": "401873139",
    "pf": 20,
    "pa": 23,
-   "head": "Kenneth Walker III runs for 113 yards, 2 TDs",
+   "head": "Patriots rally past Chiefs 23-20 on late DeVito-to-Henry TD",
    "recap": [
-    "The Kansas City Chiefs fell to the New England Patriots 23–20 at Arrowhead Stadium.",
-    "Chiefs: Patrick Mahomes 13/27, 109 yds; Kenneth Walker III 25 car, 113 yds, 2 TD; Travis Kelce 5 rec, 62 yds.",
-    "Record after the game: 9–5."
+    "New England snapped Kansas City’s three‑game winning streak with a 23‑20 comeback in Kansas City. After trailing 20‑16 late, Patriots kicker Andy Borregales nailed a 56‑yard field goal to give New England a 20‑16 edge, but a missed 68‑yard try by Justin Tucker at the end sealed the loss for the Chiefs.",
+    "Patrick Mahomes finished with a career‑low 109 passing yards on 13‑of‑27 attempts and was held to just one touchdown. Kenneth Walker III rushed for 113 yards and two scores, but the offense could not overcome the late‑game defensive stops.",
+    "Travis Kelce was the Chiefs’ top receiver with 62 yards, becoming the first player in NFL history with at least 800 receiving yards in his first 13 seasons. The defeat marked the Chiefs’ third loss in four games, dropping them to 9‑5."
    ]
   },
   {
@@ -223,11 +226,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T21:25Z",
    "upcoming": true,
-   "head": "vs. San Francisco 49ers (13–1)",
+   "head": "Chiefs host 49ers in AFC West showdown at Arrowhead",
    "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
    "preview": [
-    "The Kansas City Chiefs (9–5) host the San Francisco 49ers (13–1) at Arrowhead Stadium.",
-    "Kansas City Chiefs: 2nd in AFC West. San Francisco 49ers: 1st in NFC West."
+    "Kansas City (9‑5) will try to rebound against a 49ers squad that sits at 13‑1 and leads the NFC West. The matchup pits Andy Reid’s high‑octane offense against Kyle Shanahan’s balanced attack, with both teams fighting for playoff positioning.",
+    "Key battles include Mahomes versus the 49ers’ defensive line and the Chiefs’ run game led by Kenneth Walker III against San Francisco’s stout front seven. Expect a test of the Chiefs’ secondary with Rashee Rice and Xavier Worthy matching up against the 49ers’ passing threats.",
+    "Injury updates: Felix Anudike‑Uzomah (DE) is listed doubtful with an elbow issue, and left tackle Jaylon Moore remains out with an ankle injury. The 49ers will be without CB Deommodore Lenoir (knee) and have question marks at WR Deebo Samuel Sr. (shoulder) and Mike Evans (Achilles)."
    ]
   },
   {
@@ -281,7 +285,7 @@
    "x": 50,
    "y": 70,
    "bk": "Justin Fields",
-   "note": "243 yards, 2 TDs, 2 INTs in the loss to Cincinnati"
+   "note": "Finished with 109 passing yards, his fewest ever in a game."
   },
   {
    "u": "off",
@@ -316,7 +320,7 @@
    "x": 62,
    "y": 71,
    "bk": "Emmett Johnson",
-   "note": "991 rushing yards, 8 TDs season total"
+   "note": "Rushed for 113 yards and two touchdowns against New England."
   },
   {
    "u": "off",
@@ -347,7 +351,7 @@
    "x": 80,
    "y": 48,
    "bk": "Noah Gray",
-   "note": "771 receiving yards, 55 receptions"
+   "note": "Recorded 62 receiving yards, becoming the first player with 800+ yards in his first 13 seasons."
   },
   {
    "u": "off",
@@ -362,7 +366,7 @@
    "exp": 6,
    "col": "Western Michigan",
    "st": [],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 30,
    "y": 48,
    "bk": "Kahlil Benson"
@@ -464,7 +468,7 @@
    "x": 7,
    "y": 46,
    "bk": "Cyrus Allen",
-   "note": "523 receiving yards, 45 receptions"
+   "note": "Leads the team in receiving yards with 530."
   },
   {
    "u": "off",
@@ -525,7 +529,7 @@
    "x": 19,
    "y": 54,
    "bk": "Jalen Royals",
-   "note": "371 receiving yards, 38 receptions"
+   "note": "Fourth‑most receiving yards on the team with 381."
   },
   {
    "u": "def",
@@ -556,7 +560,7 @@
    "x": 26,
    "y": 40,
    "bk": "Ashton Gillotte",
-   "note": "49 tackles, 9.5 sacks"
+   "note": "Recorded 9.5 sacks, leading the defensive line."
   },
   {
    "u": "def",
@@ -582,8 +586,7 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Peter Woods",
-   "note": "27 tackles, 5.5 sacks"
+   "bk": "Peter Woods"
   },
   {
    "u": "def",
@@ -685,7 +688,7 @@
    "x": 50,
    "y": 58,
    "bk": "Jack Cochrane",
-   "note": "128 tackles, 1 sack"
+   "note": "Led the defense with 139 tackles."
   },
   {
    "u": "def",
@@ -870,7 +873,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "Harrison Butker"
+   "bk": "Harrison Butker",
+   "note": "Missed a 68‑yard field goal as time expired."
   },
   {
    "u": "st",
@@ -1312,6 +1316,30 @@
  ],
  "trivia": [
   [
+   "9‑5",
+   "current record after week 15"
+  ],
+  [
+   "+99",
+   "point differential (338 scored, 239 allowed)"
+  ],
+  [
+   "31",
+   "total sacks recorded by the defense"
+  ],
+  [
+   "17.1",
+   "average points allowed per game"
+  ],
+  [
+   "68.8%",
+   "field goal percentage (22 of 32)"
+  ],
+  [
+   "2",
+   "straight losses entering week 16"
+  ],
+  [
    "+99",
    "point differential (338 scored, 239 allowed)"
   ],
@@ -1322,15 +1350,7 @@
   [
    "4–4",
    "on the road"
-  ],
-  [
-   "2",
-   "straight losses"
-  ],
-  [
-   "68.8%",
-   "field goals made (22 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:16:19.463Z",
+ "written": "2026-12-22T08:51:29.189Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Bills rally past Packers 40-37 after 17-point comeback",
@@ -11,78 +11,91 @@
     "Jordan Love threw three touchdown passes but also threw an interception that gave the Bills a short field. The Packers’ defense forced 17 turnovers all season but allowed 40 points, matching the most points they have ever given up in a home game while scoring 37.",
     "Packers safety Xavier McKinney recorded his league‑leading eighth interception of the year. Green Bay fell to 7‑6, a game behind Seattle for the final NFC playoff spot, and must win out to keep their postseason hopes alive."
    ]
+  },
+  "15": {
+   "head": "Love throws 2 TDs, runs for 1 as Packers crush Dolphins 28-7",
+   "recap": [
+    "Jordan Love led Green Bay to a 28-7 victory over Miami, throwing two touchdown passes and adding a 12-yard rushing score. The Packers rushed for a season‑high 163 yards, finally shaking off their NFL‑low 73.3 yards per game average.",
+    "Josh Jacobs posted a season‑best 82 yards on 22 carries despite battling flu‑like symptoms, while Love contributed a career‑best 47 rushing yards. Christian Watson and Chris Brooks each caught a touchdown pass, giving Love three scores in total.",
+    "The defense held Miami to just seven points, its lowest total of the season, and linebacker Ty'Ron Hopper played through losing two front teeth. Green Bay improves to 8‑6 and stays one game behind Seattle for the final NFC playoff spot."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Packers look to bounce back vs. winless Dolphins",
+  "wk": 16,
+  "head": "Packers head to Soldier Field for showdown with 11‑3 Bears",
   "text": [
-   "Green Bay (7‑6) hosts the Miami Dolphins (1‑12) on Sunday at Lambeau Field. A win would keep the Packers within striking distance of the NFC’s seventh seed, while the Dolphins aim to avoid a winless season.",
-   "Key matchups include Jordan Love versus Miami’s rookie quarterback Kyle McCord and the Packers’ top receiving duo—Christian Watson (1,132 yards) and Matthew Golden (1,122 yards)—against a Dolphins secondary that has allowed 26.4 points per game.",
-   "Injury updates: Skyy Moore (WR) and Josh Jacobs (RB) are listed as Questionable (ribs and finger, respectively). Lukas Van Ness (DE) is Questionable with a toe injury, and Tucker Kraft (TE) remains on IR with a knee‑MCL issue."
+   "Green Bay (8‑6) travels to Chicago on Dec. 25 to face a Bears squad that sits at 11‑3 and holds the No. 2 seed in the NFC. A win would keep the Packers alive in the hunt for the seventh playoff spot.",
+   "Key matchups include Love versus Bears secondary and the Packers' revamped rushing attack against Chicago's run‑heavy defense anchored by D'Andre Swift. Watch the battle between veteran O‑line trio Jordan Morgan, Laken Tomlinson and Kevin Zeitler and the Bears' defensive front.",
+   "Injuries: Brandon Cisse is out with a left ankle injury, and Josh Jacobs is listed questionable with illness. Chicago lists several defensive backs as doubtful or out, but their offense remains healthy."
   ]
  },
  "changes": [
-  "Packers fell to 7‑6, now a game behind Seattle for the final playoff spot",
-  "Josh Jacobs listed as Questionable (finger)",
-  "Skyy Moore listed as Questionable (ribs)",
-  "Lukas Van Ness listed as Questionable (toe)",
-  "Tucker Kraft placed on IR (knee‑MCL)",
-  "Warren Brinson placed on IR (groin)"
+  "Packers beat Miami 28‑7 to improve to 8‑6",
+  "Josh Jacobs moved to questionable (illness)",
+  "Brandon Cisse remains out (left ankle)",
+  "Aaron Banks out (elbow)",
+  "Karl Brooks placed on IR (knee)",
+  "Collin Oliver on IR (calf)"
  ],
  "trivia": [
   [
-   "7-6",
-   "record after 13 weeks"
+   "8‑6",
+   "current record after week 15"
   ],
   [
-   "34",
+   "+23",
+   "point differential (337 scored, 314 allowed)"
+  ],
+  [
+   "38",
    "total sacks recorded by the defense"
   ],
   [
    "26",
-   "total takeaways (17 INT, 9 FR)"
+   "takeaways (17 INT, 9 FR)"
   ],
   [
    "75.9%",
-   "field‑goal conversion rate (22 of 29)"
+   "field‑goal percentage (22 of 29)"
   ],
   [
-   "3-3",
-   "home record"
-  ],
-  [
-   "4-3",
-   "road record"
+   "163",
+   "season‑high rushing yards in a game (vs. MIA)"
   ]
  ],
  "players": {
   "Jordan Love": {
-   "note": "threw three touchdown passes in the loss to Buffalo"
-  },
-  "Christian Watson": {
-   "note": "1,132 receiving yards and 66 receptions"
-  },
-  "Matthew Golden": {
-   "note": "1,122 receiving yards and 69 receptions"
+   "note": "Threw two TD passes and ran for a 12‑yard score in the win over Miami."
   },
   "Josh Jacobs": {
-   "note": "225 rushing yards and 2 rushing touchdowns",
-   "inj": "(finger)"
+   "note": "Rushed for a season‑best 82 yards on 22 carries despite illness.",
+   "inj": "illness"
   },
-  "Skyy Moore": {
-   "note": "52 receiving yards and 8 receptions on special teams",
-   "inj": "(ribs)"
+  "Christian Watson": {
+   "note": "Finished the season with 1,188 receiving yards and 72 catches."
   },
-  "Karl Brooks": {
-   "note": "28 tackles and 3.0 sacks"
+  "Matthew Golden": {
+   "note": "Second‑leading receiver with 1,160 yards and 73 receptions."
   },
   "Lukas Van Ness": {
-   "note": "50 tackles and 6.0 sacks",
-   "inj": "(toe)"
+   "note": "Recorded 8 sacks and 54 tackles this season."
+  },
+  "Brandon Cisse": {
+   "note": "Out with a left ankle injury.",
+   "inj": "left ankle"
+  },
+  "Warren Brinson": {
+   "note": "On injured reserve as a defensive end."
+  },
+  "Trey Smack": {
+   "note": "Made all extra‑point attempts, including the game‑winning kick vs. Miami."
+  },
+  "Chris McClellan": {
+   "note": "Led the defensive line with 38 tackles and a sack."
   },
   "Keisean Nixon": {
-   "note": "76 tackles and 0.5 sacks from cornerback"
+   "note": "Contributed 79 tackles and half a sack from cornerback."
   }
  }
 }

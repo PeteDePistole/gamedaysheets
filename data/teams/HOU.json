@@ -1,16 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to JAX 10–16; now 5–9",
-   "Henry To'oTo'o (MLB) now listed Questionable",
-   "Xavier Hutchinson (WR) now listed Questionable",
-   "Will Anderson Jr. (DE) now listed Questionable",
-   "Tommy Togiai (DT) now listed Questionable",
-   "Jake Hansen (OLB) off the injury report",
-   "Derek Stingley Jr. (CB) now listed Questionable",
-   "Reed Blankenship (SS) now listed Questionable"
+   "Will Anderson Jr. now listed as Questionable",
+   "Tommy Togiai now listed as Questionable",
+   "Henry To'oTo'o now listed as Questionable",
+   "Xavier Hutchinson now listed as Questionable",
+   "Derek Stingley Jr. now listed as Questionable",
+   "Jake Hansen removed from injury report"
   ],
   "auto": true
  },
@@ -217,11 +215,11 @@
    "id": "401873132",
    "pf": 10,
    "pa": 16,
-   "head": "C.J. Stroud throws for 235 yards, 1 TD",
+   "head": "Jaguars edge Texans 16-10, snap Houston's three-game skid",
    "recap": [
-    "The Houston Texans fell to the Jacksonville Jaguars 16–10 at Reliant Stadium.",
-    "Texans: C.J. Stroud 27/45, 235 yds, 1 TD, 2 INT; C.J. Stroud 3 car, 15 yds; Tank Dell 5 rec, 68 yds.",
-    "Record after the game: 5–9."
+    "Jacksonville held Houston to just one third‑down conversion (1 of 13) and forced three turnovers, including a strip‑sack by Josh Hines‑Allen that set up a 4‑yard touchdown run by Bhayshul Tuten.",
+    "C.J. Stroud finished 27‑of‑45 for 235 yards, one touchdown and two interceptions; his only score came on a 27‑yard pass to Marvin Harrison Jr. late in the third quarter.",
+    "The Texans’ rushing attack was stifled, managing only 29 yards on the ground, and the defense could not contain the Jaguars, who added three field goals to seal a 16‑10 win."
    ]
   },
   {
@@ -231,11 +229,12 @@
    "label": "THU 12/24",
    "kick": "2026-12-25T01:15Z",
    "upcoming": true,
-   "head": "at Philadelphia Eagles (4–10)",
+   "head": "Texans aim to rebound at Eagles in season finale",
    "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
    "preview": [
-    "The Houston Texans (5–9) visit the Philadelphia Eagles (4–10) at Lincoln Financial Field.",
-    "Houston Texans: 9th in the AFC. Philadelphia Eagles: 4th in NFC East."
+    "Houston (5‑9) travels to Lincoln Financial Field to close the season against a struggling Philadelphia squad (4‑10). Both teams are fighting for pride as the final week approaches.",
+    "Key matchups: Stroud vs. Eagles secondary and the battle in the trenches between Houston’s offensive line (Aireontae Ersery, Keylan Rutledge) and Philadelphia’s front seven, which includes Jalen Carter (questionable) and Byron Young (questionable).",
+    "Injury notes: Xavier Hutchinson (hip) and Derek Stingley Jr. (knee) remain questionable for Houston, while the Eagles list several skill players as out or questionable, including Saquon Barkley (hip) and Dallas Goedert (out)."
    ]
   },
   {
@@ -290,7 +289,7 @@
    "x": 50,
    "y": 70,
    "bk": "Davis Mills",
-   "note": "Threw for 254 yards and a touchdown in the overtime loss to Washington"
+   "note": "Threw for 235 yards, 1 TD and 2 INTs in the loss to Jacksonville."
   },
   {
    "u": "off",
@@ -324,7 +323,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Emari Demercado"
+   "bk": "Emari Demercado",
+   "note": "Leads the rushing attack with 496 yards and 2 TDs."
   },
   {
    "u": "off",
@@ -355,7 +355,7 @@
    "x": 80,
    "y": 48,
    "bk": "Marlin Klein",
-   "note": "Top tight end with 448 receiving yards"
+   "note": "Tallied 484 receiving yards on 49 catches this season."
   },
   {
    "u": "off",
@@ -472,7 +472,7 @@
    "x": 7,
    "y": 46,
    "bk": "Tank Dell",
-   "note": "Leads the team with 736 receiving yards"
+   "note": "Leads the team with 773 receiving yards and 61 catches."
   },
   {
    "u": "off",
@@ -504,7 +504,7 @@
    "x": 93,
    "y": 46,
    "bk": "Kayshon Boutte",
-   "note": "Questionable with a hip injury; has 499 receiving yards"
+   "note": "Second‑leading receiver with 523 yards; now listed as Questionable."
   },
   {
    "u": "off",
@@ -534,7 +534,8 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Nikko Remigio"
+   "bk": "Nikko Remigio",
+   "note": "Caught the go‑ahead 27‑yard TD pass in week 15."
   },
   {
    "u": "def",
@@ -562,7 +563,7 @@
    "x": 26,
    "y": 40,
    "bk": "Dominique Robinson",
-   "note": "Led the defense with 11.5 sacks this season"
+   "note": "Recorded 11.5 sacks on the season; now listed as Questionable."
   },
   {
    "u": "def",
@@ -685,7 +686,8 @@
    "inj": "Questionable",
    "x": 50,
    "y": 58,
-   "bk": "Kenneth Murray Jr."
+   "bk": "Kenneth Murray Jr.",
+   "note": "Posted 65 tackles and 2 sacks this year; now listed as Questionable."
   },
   {
    "u": "def",
@@ -735,7 +737,7 @@
    "x": 7,
    "y": 40,
    "bk": "Jaylin Smith",
-   "note": "Recorded 41 tackles and an interception this season"
+   "note": "Intercepted a pass in week 15; now listed as Questionable."
   },
   {
    "u": "def",
@@ -870,7 +872,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "Made four field goals, including a 55‑yard attempt, against Washington"
+   "note": "Made a 59‑yard field goal in the week 15 loss."
   },
   {
    "u": "st",
@@ -1306,6 +1308,30 @@
  ],
  "trivia": [
   [
+   "5‑9",
+   "current record"
+  ],
+  [
+   "+28",
+   "point differential (324‑296)"
+  ],
+  [
+   "39",
+   "sacks recorded by the defense"
+  ],
+  [
+   "12",
+   "total takeaways (8 INT, 4 FR)"
+  ],
+  [
+   "90.9%",
+   "field‑goal success rate (30 of 33)"
+  ],
+  [
+   "2‑5",
+   "home record"
+  ],
+  [
    "+28",
    "point differential (324 scored, 296 allowed)"
   ],
@@ -1316,15 +1342,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "3",
-   "straight losses"
-  ],
-  [
-   "90.9%",
-   "field goals made (30 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

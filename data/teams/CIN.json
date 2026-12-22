@@ -1,12 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to CAR 20–45; now 9–5",
-   "Chase Brown (RB) now listed Questionable",
-   "Swayze Bozeman (OLB) now listed Questionable",
-   "Jordan Battle (SS) now listed Questionable"
+   "Week 15 loss to Carolina drops record to 9-5",
+   "Chase Brown listed as Questionable (ankle)",
+   "Jordan Battle listed as Questionable (neck)",
+   "Swayze Bozeman listed as Questionable (neck)",
+   "Bengals remain first in AFC North after Steelers tie"
   ],
   "auto": true
  },
@@ -211,11 +212,13 @@
    "id": "401873129",
    "pf": 20,
    "pa": 45,
-   "head": "Joe Burrow throws for 257 yards, 2 TDs",
+   "head": "Panthers dismantle Bengals 45-20, Burrow throws two TDs",
    "recap": [
-    "The Cincinnati Bengals fell to the Carolina Panthers 45–20 at Bank of America Stadium.",
-    "Bengals: Joe Burrow 22/37, 257 yds, 2 TD, 1 INT; Chase Brown 13 car, 88 yds; Ja'Marr Chase 9 rec, 121 yds, 1 TD.",
-    "Record after the game: 9–5."
+    "The Bengals fell 45-20 at Charlotte, dropping to 9-5 after a rough outing against a surging Carolina defense. Bryce Young threw four touchdowns, while the Panthers built a 45-13 lead before the Bengals could answer.",
+    "Joe Burrow finished with 257 yards, two touchdowns and an interception in the end zone. Ja’Marr Chase caught nine passes for 121 yards and a late score, but the effort wasn’t enough to close the gap.",
+    "Cincinnati’s defense, which has recorded 36 sacks this season, struggled to contain the Panthers’ balanced attack, allowing 45 points – the most they have given up all year.",
+    "Despite the loss, the Bengals remain sole owners of first place in the AFC North, a half‑game ahead of Pittsburgh after the Steelers tied Baltimore.",
+    "Zac Taylor called the performance “embarrassing” and vowed the team will learn from the defeat as they prepare for a week‑16 road game."
    ]
   },
   {
@@ -225,11 +228,12 @@
    "label": "SAT 12/26",
    "kick": "2026-12-26T21:30Z",
    "upcoming": true,
-   "head": "at Indianapolis Colts (4–10)",
+   "head": "Bengals aim to bounce back at Colts",
    "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
    "preview": [
-    "The Cincinnati Bengals (9–5) visit the Indianapolis Colts (4–10) at Lucas Oil Stadium.",
-    "Cincinnati Bengals: 4th in the AFC. Indianapolis Colts: 13th in the AFC."
+    "Cincinnati (9-5) travels to Lucas Oil Stadium to face the 4-10 Colts. A win would keep the Bengals atop the AFC North and give them momentum heading into the final stretch.",
+    "Key matchups include Joe Burrow versus rookie QB Anthony Richardson Sr., and the Bengals’ top receivers Ja’Marr Chase and Tee Higgins testing Indianapolis secondary stars Laquon Treadwell and Anthony Gould.",
+    "Injuries to watch: RB Chase Brown (questionable, ankle) and defensive backs Jordan Battle (questionable, neck) and Swayze Bozeman (questionable, neck) could limit depth on both sides of the ball."
    ]
   },
   {
@@ -284,7 +288,7 @@
    "x": 50,
    "y": 70,
    "bk": "Joe Flacco",
-   "note": "completed 20 of 31 passes for 217 yards and added a 1‑yard rushing TD"
+   "note": "Threw for 257 yards, two TDs and one interception in the loss to Carolina."
   },
   {
    "u": "off",
@@ -316,11 +320,10 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Left Ankle",
+   "inj": "Questionable · ankle",
    "x": 62,
    "y": 71,
-   "bk": "Samaje Perine",
-   "note": "tied a season‑high with 80 rushing yards and scored his second TD"
+   "bk": "Samaje Perine"
   },
   {
    "u": "off",
@@ -350,8 +353,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Drew Sample",
-   "note": "caught 29 passes for 400 yards this season"
+   "bk": "Drew Sample"
   },
   {
    "u": "off",
@@ -467,7 +469,7 @@
    "x": 7,
    "y": 46,
    "bk": "Colbie Young",
-   "note": "led the team with 1,176 receiving yards"
+   "note": "Caught nine passes for 121 yards and a touchdown despite the defeat."
   },
   {
    "u": "off",
@@ -498,7 +500,7 @@
    "x": 93,
    "y": 46,
    "bk": "Dohnte Meyers",
-   "note": "second‑leading receiver with 913 yards"
+   "note": "Recorded a 42‑yard TD reception in the first quarter against the Panthers."
   },
   {
    "u": "off",
@@ -551,7 +553,7 @@
    "x": 26,
    "y": 40,
    "bk": "Cedric Johnson",
-   "note": "registered 13.5 sacks, the most on the team"
+   "note": "Posted 48 tackles and 13.5 sacks this season, leading the defensive line."
   },
   {
    "u": "def",
@@ -578,7 +580,7 @@
    "x": 42,
    "y": 40,
    "bk": "T.J. Slaton Jr.",
-   "note": "scored his first defensive touchdown on a fumble recovery"
+   "note": "Compiled 37 tackles and six sacks as a key interior defender."
   },
   {
    "u": "def",
@@ -706,7 +708,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Neck",
+   "inj": "Questionable · neck",
    "x": 70,
    "y": 58,
    "bk": "Oren Burks"
@@ -759,7 +761,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Neck",
+   "inj": "Questionable · neck",
    "x": 64,
    "y": 76,
    "bk": "Kyle Dugger"
@@ -792,8 +794,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "PJ Jules",
-   "note": "made the game‑saving interception in the end zone"
+   "bk": "PJ Jules"
   },
   {
    "u": "def",
@@ -866,8 +867,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–",
-   "note": "hit three field goals, including a 48‑yard kick"
+   "bk": "–"
   },
   {
    "u": "st",
@@ -1315,6 +1315,30 @@
  ],
  "trivia": [
   [
+   "9-5",
+   "current record after week 15"
+  ],
+  [
+   "26.9 ppg",
+   "average points scored per game"
+  ],
+  [
+   "36",
+   "sacks recorded by the defense"
+  ],
+  [
+   "95.8%",
+   "field goal percentage (23 of 24)"
+  ],
+  [
+   "5-1",
+   "home record"
+  ],
+  [
+   "4-4",
+   "road record"
+  ],
+  [
    "+61",
    "point differential (377 scored, 316 allowed)"
   ],
@@ -1325,11 +1349,7 @@
   [
    "4–4",
    "on the road"
-  ],
-  [
-   "95.8%",
-   "field goals made (23 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

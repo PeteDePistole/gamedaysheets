@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:22:43.215Z",
+ "written": "2026-12-22T08:57:00.722Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Bears edge Dolphins 29-23 in a late‑game showdown",
@@ -12,80 +12,89 @@
     "Jaylen Wright added a 6‑yard rushing TD for Miami, but the Dolphins could not overcome the Bears' field‑goal barrage. The game marked Miami's seventh straight loss, leaving the team at 1‑12 overall.",
     "The Dolphins played without Malik Willis (QB) and their top rushers, while Caleb Douglas led the team in receiving with 550 yards on the season."
    ]
+  },
+  "15": {
+   "head": "Packers dominate Dolphins 28-7, Miami falls to 1-13",
+   "recap": [
+    "Green Bay rolled to a 28-7 victory over Miami, handing the Dolphins their eighth straight loss and dropping them to 1-13. Jordan Love accounted for three touchdowns – two through the air and one on the ground – while the Packers rushed for a season‑high 163 yards.",
+    "Miami’s only score came when Malik Willis connected with Kevin Coleman Jr. on a 38‑yard pass to tie the game at 7‑7 in the second quarter. Willis finished 9‑of‑15 for 110 yards and a touchdown, and added 38 rushing yards, but the Dolphins were shut out the rest of the way.",
+    "The loss extended Miami’s skid to eight games, matching the longest single‑season losing streak in franchise history (1967). The Dolphins remain winless at home (0‑6) and have been outscored by a 162‑point margin this season."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Dolphins seek first win at Green Bay",
+  "wk": 16,
+  "head": "Dolphins seek first win vs Chargers at home",
   "text": [
-   "Miami (1‑12) travels to Lambeau Field to take on the 7‑6 Packers. Green Bay is fighting for a playoff spot, while the Dolphins are looking for their first victory of the season.",
-   "Key matchups include Kyle McCord versus Jordan Love and the Dolphins' receiving corps led by Caleb Douglas against the Packers' secondary. The battle in the trenches will feature Miami's offensive line—Patrick Paul, Kadyn Proctor, Aaron Brewer, Jonah Savaiinaea, and Austin Jackson—against Green Bay's defensive front.",
-   "Injuries: Miami enters the game without Malik Willis (IR, groin) and with Ollie Gordon II (questionable, ankle) and Greg Dulcich (questionable, ankle) listed as doubtful. Dante Trader Jr. (questionable, groin) also remains a question mark on defense."
+   "Miami (1‑13) will host the Los Angeles Chargers (2‑12) on Sunday at Hard Rock Stadium. Both clubs sit near the bottom of their divisions, and a victory would give each their first win of the year.",
+   "Key matchups include Malik Willis versus a Chargers secondary that has allowed 18.0 points per game, and the Dolphins’ rushing attack led by Ollie Gordon II (out with a left ankle injury) against a Los Angeles line that struggled against the run in recent weeks.",
+   "Injury notes: Jonah Savaiinaea (RG) is listed questionable with an ankle issue, and Dante Trader Jr. (SS) remains out with a groin injury. The Chargers will be without WR Tre' Harris (back) and RB Kimani Vidal (knee)."
   ]
  },
  "changes": [
-  "Dolphins fell to 1‑12, extending losing streak to seven games",
-  "Record drops to 0‑6 at home, 1‑6 on the road",
-  "Field‑goal percentage now 78.6% (22 of 28)",
-  "Malik Willis placed on IR with a groin injury",
-  "Ollie Gordon II listed as questionable with an ankle issue"
+  "Loss to Green Bay 7‑28 drops Miami to 1‑13",
+  "Home record stays winless at 0‑6",
+  "Jonah Savaiinaea moved to questionable (ankle)",
+  "Ollie Gordon II remains out (left ankle)",
+  "Dante Trader Jr. continues out (groin)",
+  "Eight‑game losing streak extended"
  ],
  "trivia": [
   [
-   "1‑12",
-   "current season record"
+   "14.9",
+   "average points per game, lowest in the league"
   ],
   [
-   "7",
-   "straight losses"
+   "0‑6",
+   "home record"
   ],
   [
-   "20",
+   "22",
    "sacks recorded by the defense"
   ],
   [
    "13",
-   "takeaways (10 INT, 3 fumble recoveries)"
+   "total takeaways (10 INT, 3 fumble recoveries)"
   ],
   [
-   "15.5",
-   "points per game scored"
+   "8",
+   "consecutive losses, second‑longest in franchise history"
   ],
   [
-   "26.4",
-   "points per game allowed"
+   "209",
+   "points scored this season"
   ]
  ],
  "players": {
-  "Kyle McCord": {
-   "note": "threw for 315 yards, the most by a Dolphin QB since 2025"
+  "Malik Willis": {
+   "note": "Finished 9‑of‑15 for 110 yards and a touchdown, also rushed for 38 yards."
   },
   "Ollie Gordon II": {
-   "note": "rushed for 705 yards and 4 TDs, currently questionable with an ankle injury",
-   "inj": "ankle"
+   "inj": "left ankle"
   },
   "Greg Dulcich": {
-   "note": "384 receiving yards on 39 catches, listed as questionable (ankle)",
+   "note": "Led team with 406 receiving yards on 42 catches."
+  },
+  "Josh Uche": {
+   "note": "Recorded 58 tackles and 6.0 sacks this season."
+  },
+  "Jacob Rodriguez": {
+   "note": "Led the defense with 136 tackles and 2.0 sacks."
+  },
+  "Dante Trader Jr.": {
+   "inj": "groin"
+  },
+  "Jonah Savaiinaea": {
    "inj": "ankle"
   },
   "Caleb Douglas": {
-   "note": "team leader in receiving yards (550) and 17 receptions"
+   "note": "Top receiver with 576 yards on 35 catches."
+  },
+  "Kevin Coleman Jr.": {
+   "note": "Caught the game‑tying 38‑yard TD pass from Willis."
   },
   "Chop Robinson": {
-   "note": "recorded 7 sacks on the season"
-  },
-  "Josh Uche": {
-   "note": "tied for most tackles among defensive ends with 54"
-  },
-  "Jordyn Brooks": {
-   "note": "registered 115 tackles from the OLB spot"
-  },
-  "Jacob Rodriguez": {
-   "note": "led the defense with 122 tackles and 2 sacks"
-  },
-  "Dante Trader Jr.": {
-   "note": "recorded 53 tackles and an interception, listed as questionable (groin)",
-   "inj": "groin"
+   "note": "Compiled 41 tackles and 7.0 sacks from the defensive end position."
   }
  }
 }

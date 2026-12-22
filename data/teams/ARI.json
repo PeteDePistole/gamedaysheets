@@ -1,13 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to NYJ 14–35; now 4–10",
-   "Kedon Slovis (QB) now listed Questionable",
-   "Isaac Seumalo (LG) now listed Questionable",
-   "Jayden Williams (RT) now listed Questionable",
-   "Hjalte Froholdt (C) now listed Out"
+   "Record fell to 4‑10 after the Jets loss",
+   "Kedon Slovis moved to Questionable (abdomen)",
+   "Isaac Seumalo listed as Questionable (LG)",
+   "Jayden Williams listed as Questionable (RT)",
+   "Hjalte Froholdt moved to Out (C)",
+   "L.J. Collier out (DE, knee)"
   ],
   "auto": true
  },
@@ -212,11 +213,12 @@
    "id": "401873135",
    "pf": 14,
    "pa": 35,
-   "head": "Carson Beck throws for 151 yards, 2 TDs",
+   "head": "Jets crush Cardinals 35-14 in New York",
    "recap": [
-    "The Arizona Cardinals fell to the New York Jets 35–14 at State Farm Stadium.",
-    "Cardinals: Carson Beck 13/22, 151 yds, 2 TD, 1 INT; Tyler Allgeier 14 car, 48 yds; Harrison Wallace III 5 rec, 84 yds, 1 TD.",
-    "Record after the game: 4–10."
+    "The New York Jets rolled past the Arizona Cardinals 35-14 on Sunday, posting a season‑high 35 points while Arizona managed just two touchdowns.",
+    "Carson Beck stepped in for the injured Kedon Slovis and threw for 151 yards, two touchdowns and an interception. The Cardinals were outgained 242‑146 and turned the ball over three times, including a fumble on a snap and a blocked field‑goal attempt before halftime.",
+    "Trey McBride recorded six catches for 71 yards, giving him 102 receiving yards on the season and making him the first tight end with at least 100 receptions in three consecutive seasons. The loss was Arizona's fifth in its last six games and 13th defeat in 14 home contests.",
+    "Coach Mike LaFleur called the performance “disappointing” and blamed a lack of energy on both players and coaches. The Cardinals fall to 4‑10."
    ]
   },
   {
@@ -226,11 +228,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "at New Orleans Saints (4–10)",
+   "head": "Cardinals aim to rebound at Saints",
    "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
    "preview": [
-    "The Arizona Cardinals (4–10) visit the New Orleans Saints (4–10) at Caesars Superdome.",
-    "Arizona Cardinals: 4th in NFC West. New Orleans Saints: 13th in the NFC."
+    "Arizona (4‑10) travels to the Caesars Superdome to face the New Orleans Saints (4‑10) on Sunday. Both clubs sit near the bottom of their divisions and will be fighting for the final draft‑order spots.",
+    "Key matchups include Carson Beck versus a Saints secondary missing CB Martin Emerson Jr., and the battle in the trenches as the Cardinals’ offensive line deals with injuries to L.J. Collier (DE), Jayden Williams (OT) and Hjalte Froholdt (C).",
+    "Arizona’s defense will look to improve its 30.2 points‑allowed average, relying on pass‑rushers Zaven Collins (4.0 sacks) and Walter Nolen III (3.0 sacks) to pressure the out‑of‑practice quarterback Tyler Shough, who is listed out with a shoulder injury."
    ]
   },
   {
@@ -284,7 +287,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Kedon Slovis"
+   "bk": "Kedon Slovis",
+   "note": "Completed 13 of 22 passes for 151 yards, two TDs and an INT in the Jets loss."
   },
   {
    "u": "off",
@@ -319,7 +323,7 @@
    "x": 62,
    "y": 71,
    "bk": "Bam Knight",
-   "note": "rushed for 141 yards and a touchdown in the win over the Eagles"
+   "note": "Lead rusher with 678 yards and three touchdowns on the season."
   },
   {
    "u": "off",
@@ -350,7 +354,7 @@
    "x": 80,
    "y": 48,
    "bk": "Elijah Higgins",
-   "note": "caught a 29‑yard TD pass and finished the season with 820 receiving yards"
+   "note": "Six catches for 71 yards vs. Jets, reaching 102 receiving yards this season."
   },
   {
    "u": "off",
@@ -382,7 +386,7 @@
    "exp": 11,
    "col": "Oregon State",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · (LG)",
    "x": 40,
    "y": 48,
    "bk": "Hayden Conner"
@@ -496,8 +500,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Michael Wilson",
-   "note": "had 114 receiving yards and two TD catches, including a 91‑yard score"
+   "bk": "Michael Wilson"
   },
   {
    "u": "off",
@@ -605,8 +608,7 @@
    ],
    "x": 58,
    "y": 40,
-   "bk": "Zachary Carter",
-   "note": "registered 33 tackles and three sacks on the defensive line"
+   "bk": "Zachary Carter"
   },
   {
    "u": "def",
@@ -684,8 +686,7 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Cody Simon",
-   "note": "recorded two fourth‑quarter interceptions to secure the win"
+   "bk": "Cody Simon"
   },
   {
    "u": "def",
@@ -712,7 +713,7 @@
    "x": 70,
    "y": 58,
    "bk": "Karson Sharar",
-   "note": "posted 35 tackles and three sacks this season"
+   "note": "Posted 4.0 sacks and 37 tackles as an OLB."
   },
   {
    "u": "def",
@@ -765,7 +766,7 @@
    "x": 64,
    "y": 76,
    "bk": "Dadrion Taylor-Demerson",
-   "note": "led the secondary with 88 tackles and 3.5 sacks"
+   "note": "Recorded 99 tackles and 3.5 sacks this year."
   },
   {
    "u": "def",
@@ -917,9 +918,8 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Questionable · Abdomen",
-    "desc": "QB · 524 pass yds",
-    "note": "threw for 309 yards, three TDs and one INT in his first NFL start"
+    "inj": "Questionable · (abdomen)",
+    "desc": "QB · 524 pass yds"
    },
    {
     "u": "off",
@@ -1303,6 +1303,26 @@
  ],
  "trivia": [
   [
+   "4‑10",
+   "current record"
+  ],
+  [
+   "-162",
+   "point differential (-)"
+  ],
+  [
+   "90.0%",
+   "field‑goal success rate (27/30)"
+  ],
+  [
+   "26",
+   "sacks recorded by the defense"
+  ],
+  [
+   "16",
+   "total takeaways (8 INT, 8 fumble recoveries)"
+  ],
+  [
    "-162",
    "point differential (261 scored, 423 allowed)"
   ],
@@ -1319,5 +1339,5 @@
    "field goals made (27 of 30)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

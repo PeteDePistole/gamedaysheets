@@ -1,12 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to ATL 21–22; now 6–7–1",
-   "Treylon Burks (WR) now listed Doubtful",
-   "Drew Stevens (K) now listed Out",
-   "Drew Stevens (K) now listed Injured reserve (IR)"
+   "Record fell to 6‑7‑1 after week‑15 loss",
+   "Treylon Burks moved to doubtful (quadriceps)",
+   "Kicker Drew Stevens placed on IR (hamstring)",
+   "Charles Omenihu listed out (calf)",
+   "Antonio Williams returned from meniscus injury"
   ],
   "auto": true
  },
@@ -212,11 +213,11 @@
    "id": "401873127",
    "pf": 21,
    "pa": 22,
-   "head": "Jayden Daniels throws for 192 yards, 2 TDs",
+   "head": "Falcons rally late to stun Commanders 22-21",
    "recap": [
-    "The Washington Commanders fell to the Atlanta Falcons 22–21 at Northwest Stadium.",
-    "Commanders: Jayden Daniels 15/22, 192 yds, 2 TD, 2 INT; Jacory Croskey-Merritt 12 car, 34 yds; Stefon Diggs 5 rec, 74 yds.",
-    "Record after the game: 6–7–1."
+    "Washington entered the game against Atlanta with a chance to snap a three‑game losing streak. The Commanders built a 14‑7 lead in the third quarter after Sonny Styles returned a fumble 58 yards for a touchdown.",
+    "The Falcons, led by 39‑year‑old Andy Dalton, answered with a touchdown pass to Jahan Dotson to tie the game, then drove deep late in the fourth. With 25 seconds left Dalton hit rookie Zachariah Branch for a 29‑yard score and completed a two‑point conversion to Chris Blair, giving Atlanta a 22‑21 win.",
+    "Jayden Daniels threw for 192 yards and a touchdown to Antonio Williams, who returned from a meniscus injury. The Commanders had a chance to run out the clock but punted after three ineffective plays, and a late interception by DeMarcco Hellams sealed the loss."
    ]
   },
   {
@@ -226,11 +227,12 @@
    "label": "SAT 12/26",
    "kick": "2026-12-27T01:00Z",
    "upcoming": true,
-   "head": "at Minnesota Vikings (10–4)",
+   "head": "Commanders travel to Minnesota to chase playoff hopes",
    "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
    "preview": [
-    "The Washington Commanders (6–7–1) visit the Minnesota Vikings (10–4) at U.S. Bank Stadium.",
-    "Washington Commanders: 2nd in NFC East. Minnesota Vikings: 6th in the NFC."
+    "Washington (6‑7‑1) heads to U.S. Bank Stadium to face a 10‑4 Vikings squad that sits atop the NFC North. A win would keep the Commanders in the NFC East race and improve their chances for a wild‑card spot.",
+    "Key matchups include Jayden Daniels versus Kirk Cousins and the Commanders' receiving corps—Stefon Diggs and Antonio Williams—against Justin Jefferson and Jordan Addison. The Vikings' defense will test Washington's passing game, which averages 338.1 yards per game.",
+    "Injuries: Treylon Burks is listed doubtful with a quadriceps issue, and kicker Drew Stevens remains on IR with a hamstring strain. On the defensive side, Charles Omenihu is out with a calf injury."
    ]
   },
   {
@@ -284,7 +286,7 @@
    "x": 50,
    "y": 70,
    "bk": "Marcus Mariota",
-   "note": "Rushed for 75 yards on nine carries and threw a 5‑yard TD pass in OT"
+   "note": "Threw for 192 yards and a touchdown in the loss to Atlanta."
   },
   {
    "u": "off",
@@ -344,8 +346,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Ben Sinnott",
-   "note": "Recorded 381 receiving yards on 40 catches this season"
+   "bk": "Ben Sinnott"
   },
   {
    "u": "off",
@@ -461,7 +462,7 @@
    "x": 7,
    "y": 46,
    "bk": "Jaden Bradley",
-   "note": "Only Washington receiver with more than one catch in the win"
+   "note": "Leads the team with 649 receiving yards and 59 catches."
   },
   {
    "u": "off",
@@ -492,7 +493,7 @@
    "x": 93,
    "y": 46,
    "bk": "Van Jefferson",
-   "note": "Led the team with 480 receiving yards; listed as questionable with a meniscus issue"
+   "note": "Caught a 21‑yard TD pass in week 15, his first game back from a meniscus injury."
   },
   {
    "u": "off",
@@ -520,10 +521,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Doubtful · Quadriceps",
+   "inj": "Doubtful · quadriceps",
    "x": 19,
    "y": 54,
-   "bk": "Luke McCaffrey"
+   "bk": "Luke McCaffrey",
+   "note": "Listed as doubtful with a quadriceps injury."
   },
   {
    "u": "def",
@@ -547,11 +549,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Calf",
+   "inj": "Out · calf",
    "x": 36,
    "y": 40,
    "bk": "Jer'Zhan Newton",
-   "note": "Registered 1.5 sacks on the season"
+   "note": "Out with a calf injury."
   },
   {
    "u": "def",
@@ -630,7 +632,7 @@
    "x": 20,
    "y": 40,
    "bk": "Joshua Josephs",
-   "note": "Led the linebacking corps with six sacks"
+   "note": "Recorded 6 sacks on the season, the most on the defense."
   },
   {
    "u": "def",
@@ -657,7 +659,7 @@
    "x": 40,
    "y": 56,
    "bk": "Jordan Magee",
-   "note": "Compiled 84 tackles and two sacks"
+   "note": "Recorded 96 tackles, the most on the defense."
   },
   {
    "u": "def",
@@ -688,7 +690,7 @@
    "x": 60,
    "y": 56,
    "bk": "Kain Medrano",
-   "note": "Intercepted C.J. Stroud and returned 33 yards, setting up the go‑ahead TD"
+   "note": "Returned a fumble 58 yards for a touchdown in the third quarter versus Atlanta."
   },
   {
    "u": "def",
@@ -741,7 +743,7 @@
    "x": 7,
    "y": 44,
    "bk": "Mike Sainristil",
-   "note": "Four interceptions this season"
+   "note": "Tied for team lead with 4 interceptions."
   },
   {
    "u": "def",
@@ -771,8 +773,7 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Tyler Owens",
-   "note": "57 tackles and half a sack from safety"
+   "bk": "Tyler Owens"
   },
   {
    "u": "def",
@@ -820,8 +821,7 @@
    ],
    "x": 93,
    "y": 44,
-   "bk": "Fabian Moreau",
-   "note": "Added 36 tackles in the secondary"
+   "bk": "Fabian Moreau"
   },
   {
    "u": "st",
@@ -870,10 +870,11 @@
    "exp": 0,
    "col": "Iowa",
    "st": [],
-   "inj": "Injured reserve (IR) · Hamstring",
+   "inj": "Injured reserve (IR) · hamstring",
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Kicker on IR after hamstring strain."
   },
   {
    "u": "st",
@@ -900,7 +901,7 @@
    "x": 50,
    "y": 14,
    "bk": "Treylon Burks",
-   "note": "Led the team with 480 receiving yards; listed as questionable with a meniscus issue"
+   "note": "Caught a 21‑yard TD pass in week 15, his first game back from a meniscus injury."
   }
  ],
  "bench": {
@@ -1356,17 +1357,37 @@
    "point differential (308 scored, 328 allowed)"
   ],
   [
+   "26",
+   "sacks recorded by the defense"
+  ],
+  [
+   "23",
+   "takeaways (12 INT, 11 FR)"
+  ],
+  [
+   "85.3%",
+   "field‑goal success rate (29 of 34)"
+  ],
+  [
+   "4‑3‑1",
+   "home record"
+  ],
+  [
+   "2‑4",
+   "road record"
+  ],
+  [
+   "-20",
+   "point differential (308 scored, 328 allowed)"
+  ],
+  [
    "4–3–1",
    "at home"
   ],
   [
    "2–4",
    "on the road"
-  ],
-  [
-   "85.3%",
-   "field goals made (29 of 34)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

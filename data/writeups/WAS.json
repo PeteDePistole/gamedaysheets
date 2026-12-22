@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:32:20.244Z",
+ "written": "2026-12-22T09:05:41.458Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Commanders rally in OT, beat Texans 22-19 on the ground",
@@ -11,88 +11,91 @@
     "Running back Jacory Croskey‑Merritt was the workhorse, rushing for 130 yards and a score, and breaking a 56‑yard run in the third quarter that helped tie the game at 13‑13. The offensive line, anchored by Brandon Coleman and Josh Conerly Jr., kept the Texans’ pass rush at bay, allowing the Commanders to control the clock with two long first‑half drives.",
     "Defensively, rookie linebacker Sonny Styles made a key play, intercepting C.J. Stroud with 4:24 left in regulation and returning it 33 yards to set up a short Daniels touchdown pass to John Bates. The defense forced two turnovers and limited Houston to just 19 points despite the Texans’ 254 passing yards."
    ]
+  },
+  "15": {
+   "head": "Falcons rally late to stun Commanders 22-21",
+   "recap": [
+    "Washington entered the game against Atlanta with a chance to snap a three‑game losing streak. The Commanders built a 14‑7 lead in the third quarter after Sonny Styles returned a fumble 58 yards for a touchdown.",
+    "The Falcons, led by 39‑year‑old Andy Dalton, answered with a touchdown pass to Jahan Dotson to tie the game, then drove deep late in the fourth. With 25 seconds left Dalton hit rookie Zachariah Branch for a 29‑yard score and completed a two‑point conversion to Chris Blair, giving Atlanta a 22‑21 win.",
+    "Jayden Daniels threw for 192 yards and a touchdown to Antonio Williams, who returned from a meniscus injury. The Commanders had a chance to run out the clock but punted after three ineffective plays, and a late interception by DeMarcco Hellams sealed the loss."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Commanders host Falcons, eye NFC East spot",
+  "wk": 16,
+  "head": "Commanders travel to Minnesota to chase playoff hopes",
   "text": [
-   "Washington (6‑6‑1) stays in second place in the NFC East as it welcomes the Atlanta Falcons (3‑10) to Northwest Stadium. A win would keep the Commanders in the hunt for a wild‑card berth, while a loss could drop them out of the playoff picture.",
-   "Key matchups include the Commanders’ ground game versus Atlanta’s run‑heavy attack led by Bijan Robinson. Jayden Daniels will look to balance his passing with more rushing, and Jacory Croskey‑Merritt will aim to repeat his 130‑yard performance from week 14.",
-   "Injury concerns for Washington: CB Amik Robertson (ankle), WR Antonio Williams (right‑knee meniscus), TE Colson Yankoff (neck), G Lucas Patrick (knee) and LB Jordan Magee (ankle) are all listed as questionable. Atlanta also deals with several questionables, including CB C.J. Henderson and TE Kyle Pitts Sr."
+   "Washington (6‑7‑1) heads to U.S. Bank Stadium to face a 10‑4 Vikings squad that sits atop the NFC North. A win would keep the Commanders in the NFC East race and improve their chances for a wild‑card spot.",
+   "Key matchups include Jayden Daniels versus Kirk Cousins and the Commanders' receiving corps—Stefon Diggs and Antonio Williams—against Justin Jefferson and Jordan Addison. The Vikings' defense will test Washington's passing game, which averages 338.1 yards per game.",
+   "Injuries: Treylon Burks is listed doubtful with a quadriceps issue, and kicker Drew Stevens remains on IR with a hamstring strain. On the defensive side, Charles Omenihu is out with a calf injury."
   ]
  },
  "changes": [
-  "Record improved to 6‑6‑1 after OT win over Houston",
-  "Moved into second place in the NFC East",
-  "Defense recorded 24 sacks on the season",
-  "Field‑goal percentage rose to 87.9% (29 of 33)",
-  "Offensive line dealt multiple questionable injuries (Patrick, Cosmi)",
-  "Sonny Styles' first career interception returned for a score"
+  "Record fell to 6‑7‑1 after week‑15 loss",
+  "Treylon Burks moved to doubtful (quadriceps)",
+  "Kicker Drew Stevens placed on IR (hamstring)",
+  "Charles Omenihu listed out (calf)",
+  "Antonio Williams returned from meniscus injury"
  ],
  "trivia": [
   [
-   "6‑6‑1",
-   "current record after week 14"
+   "-20",
+   "point differential (308 scored, 328 allowed)"
   ],
   [
-   "22.1",
-   "average points scored per game"
-  ],
-  [
-   "24",
+   "26",
    "sacks recorded by the defense"
   ],
   [
-   "21",
-   "total takeaways (11 INT, 10 fumble recoveries)"
+   "23",
+   "takeaways (12 INT, 11 FR)"
   ],
   [
-   "87.9%",
-   "field‑goal success rate"
+   "85.3%",
+   "field‑goal success rate (29 of 34)"
   ],
   [
-   "4‑2‑1",
+   "4‑3‑1",
    "home record"
+  ],
+  [
+   "2‑4",
+   "road record"
   ]
  ],
  "players": {
   "Jayden Daniels": {
-   "note": "Rushed for 75 yards on nine carries and threw a 5‑yard TD pass in OT"
+   "note": "Threw for 192 yards and a touchdown in the loss to Atlanta."
   },
   "Stefon Diggs": {
-   "note": "Only Washington receiver with more than one catch in the win"
-  },
-  "Chig Okonkwo": {
-   "note": "Recorded 381 receiving yards on 40 catches this season"
+   "note": "Leads the team with 649 receiving yards and 59 catches."
   },
   "Antonio Williams": {
-   "note": "Led the team with 480 receiving yards; listed as questionable with a meniscus issue",
-   "inj": "right‑knee meniscus"
+   "note": "Caught a 21‑yard TD pass in week 15, his first game back from a meniscus injury."
   },
   "Sonny Styles": {
-   "note": "Intercepted C.J. Stroud and returned 33 yards, setting up the go‑ahead TD"
-  },
-  "Charles Omenihu": {
-   "note": "Registered 1.5 sacks on the season"
+   "note": "Returned a fumble 58 yards for a touchdown in the third quarter versus Atlanta."
   },
   "Odafe Oweh": {
-   "note": "Led the linebacking corps with six sacks"
+   "note": "Recorded 6 sacks on the season, the most on the defense."
   },
-  "Frankie Luvu": {
-   "note": "Compiled 84 tackles and two sacks"
+  "Treylon Burks": {
+   "note": "Listed as doubtful with a quadriceps injury.",
+   "inj": "quadriceps"
   },
-  "Lucas Patrick": {
-   "inj": "knee"
+  "Drew Stevens": {
+   "note": "Kicker on IR after hamstring strain.",
+   "inj": "hamstring"
+  },
+  "Charles Omenihu": {
+   "note": "Out with a calf injury.",
+   "inj": "calf"
   },
   "Rasul Douglas": {
-   "note": "Four interceptions this season"
+   "note": "Tied for team lead with 4 interceptions."
   },
-  "Nick Cross": {
-   "note": "57 tackles and half a sack from safety"
-  },
-  "Trey Amos": {
-   "note": "Added 36 tackles in the secondary"
+  "Frankie Luvu": {
+   "note": "Recorded 96 tackles, the most on the defense."
   }
  }
 }

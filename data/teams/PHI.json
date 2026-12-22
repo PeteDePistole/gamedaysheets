@@ -1,16 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Joe Milton III (QB) now listed Doubtful",
-   "Landon Dickerson (LG) now listed Questionable",
-   "DeVonta Smith (WR) now listed Questionable",
-   "Jalen Carter (DE) now listed Questionable",
-   "Byron Young (NT) now listed Questionable",
-   "Jeremiah Trotter Jr. (ILB) now listed Questionable",
-   "Jihaad Campbell (ILB) now listed Questionable",
-   "Jonathan Jones (CB) now listed Questionable"
+   "QB Joe Milton III moved to doubtful with a left‑ankle injury",
+   "LG Landon Dickerson now listed questionable",
+   "WR DeVonta Smith now listed questionable",
+   "DE Jalen Carter now listed questionable",
+   "NT Byron Young now listed questionable",
+   "ILB Jeremiah Trotter Jr. now listed questionable"
   ],
   "auto": true
  },
@@ -214,11 +212,11 @@
    "id": "401873125",
    "pf": 17,
    "pa": 25,
-   "head": "Joe Milton III throws for 235 yards, 1 TD",
+   "head": "Seahawks rally past Eagles 25-17, ending Philly’s playoff hopes",
    "recap": [
-    "The Philadelphia Eagles fell to the Seattle Seahawks 25–17 at Lincoln Financial Field.",
-    "Eagles: Joe Milton III 16/24, 235 yds, 1 TD; Saquon Barkley 11 car, 37 yds; DeVonta Smith 4 rec, 99 yds, 1 TD.",
-    "Record after the game: 4–10."
+    "Seattle overcame an early 7-0 deficit and a 77-yard Joe Milton to DeVonta Smith strike to pull ahead in the second half. Sam Darnold threw two touchdown passes, to Jaxon Smith‑Njigba and Cooper Kupp, while the defense tightened up after giving up big plays early.",
+    "The Eagles managed only 82 total yards after halftime and could not answer the Seahawks’ 60‑ and 64‑yard touchdown drives. Milton left the game late with a left‑ankle injury and was replaced by Tanner McKee.",
+    "The loss dropped Philadelphia to 4‑10, eliminating them from playoff contention. Seattle improved to 9‑5 and kept its wild‑card hopes alive."
    ]
   },
   {
@@ -228,11 +226,12 @@
    "label": "THU 12/24",
    "kick": "2026-12-25T01:15Z",
    "upcoming": true,
-   "head": "vs. Houston Texans (5–9)",
+   "head": "Eagles aim to bounce back vs. Texans in season finale",
    "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
    "preview": [
-    "The Philadelphia Eagles (4–10) host the Houston Texans (5–9) at Lincoln Financial Field.",
-    "Philadelphia Eagles: 4th in NFC East. Houston Texans: 9th in the AFC."
+    "Philadelphia (4‑10) hosts Houston (5‑9) on Thursday night, looking to finish the season on a positive note and avoid a winless December.",
+    "Key matchups include the Eagles’ passing attack led by Joe Milton III, who is now listed doubtful with a left‑ankle issue, against C.J. Stroud and a Texans defense that has allowed just 21.1 points per game.",
+    "Injuries to watch: DeVonta Smith, Landon Dickerson, Jalen Carter, Byron Young, Jeremiah Trotter Jr., Jihaad Campbell and Jonathan Jones are all listed as questionable for Philadelphia, while the Texans have several questionables on offense and defense."
    ]
   },
   {
@@ -284,11 +283,11 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Doubtful",
+   "inj": "Doubtful · left ankle",
    "x": 50,
    "y": 70,
    "bk": "Tanner McKee",
-   "note": "865 passing yards and five TDs through 14 weeks"
+   "note": "1,100 passing yards and 6 TDs this season"
   },
   {
    "u": "off",
@@ -324,7 +323,7 @@
    "x": 62,
    "y": 71,
    "bk": "Will Shipley",
-   "note": "521 rushing yards and six rushing TDs"
+   "note": "558 rushing yards and 6 rushing TDs"
   },
   {
    "u": "off",
@@ -355,8 +354,7 @@
    "inj": "Out",
    "x": 80,
    "y": 48,
-   "bk": "Eli Stowers",
-   "note": "355 receiving yards, 33 receptions"
+   "bk": "Eli Stowers"
   },
   {
    "u": "off",
@@ -473,7 +471,7 @@
    "x": 7,
    "y": 46,
    "bk": "Elijah Moore",
-   "note": "Team leader in receiving yards with 611"
+   "note": "team leader with 710 receiving yards"
   },
   {
    "u": "off",
@@ -503,8 +501,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Britain Covey",
-   "note": "434 receiving yards on 50 catches"
+   "bk": "Britain Covey"
   },
   {
    "u": "off",
@@ -532,11 +529,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 19,
    "y": 54,
    "bk": "Dontayvion Wicks",
-   "note": "305 receiving yards before going out with a knee injury"
+   "note": "305 receiving yards, 22 receptions"
   },
   {
    "u": "def",
@@ -568,7 +565,7 @@
    "x": 36,
    "y": 40,
    "bk": "Gabe Hall",
-   "note": "8 sacks and 38 tackles from the defensive end position"
+   "note": "41 tackles and 8.0 sacks"
   },
   {
    "u": "def",
@@ -595,7 +592,8 @@
    "inj": "Questionable",
    "x": 50,
    "y": 40,
-   "bk": "–"
+   "bk": "–",
+   "note": "41 tackles, 2.0 sacks"
   },
   {
    "u": "def",
@@ -648,8 +646,7 @@
    "inj": "Questionable",
    "x": 20,
    "y": 40,
-   "bk": "Mason Reiger",
-   "note": "8 sacks and 34 tackles as an OLB"
+   "bk": "Mason Reiger"
   },
   {
    "u": "def",
@@ -673,11 +670,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 40,
    "y": 56,
    "bk": "Smael Mondon Jr.",
-   "note": "79 tackles and 1.5 sacks from inside linebacker"
+   "note": "95 tackles and 1.5 sacks"
   },
   {
    "u": "def",
@@ -750,7 +747,7 @@
    "x": 7,
    "y": 44,
    "bk": "Riq Woolen",
-   "note": "11 tackles as a CB, listed as questionable"
+   "note": "13 tackles"
   },
   {
    "u": "def",
@@ -1325,6 +1322,26 @@
  ],
  "trivia": [
   [
+   "4‑10",
+   "current season record"
+  ],
+  [
+   "-105",
+   "point differential (scored minus allowed)"
+  ],
+  [
+   "32",
+   "sacks recorded by the defense"
+  ],
+  [
+   "10",
+   "total takeaways (5 INT, 5 fumble recoveries)"
+  ],
+  [
+   "93.8%",
+   "field‑goal success rate (15 of 16)"
+  ],
+  [
    "-105",
    "point differential (261 scored, 366 allowed)"
   ],
@@ -1339,11 +1356,7 @@
   [
    "3",
    "straight losses"
-  ],
-  [
-   "93.8%",
-   "field goals made (15 of 16)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

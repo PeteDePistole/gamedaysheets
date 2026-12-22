@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:28:18.276Z",
+ "written": "2026-12-22T09:02:32.531Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Jaguars dominate Steelers 27-9 in rain‑soaked Monday night",
@@ -11,80 +11,88 @@
     "Defensive end Cameron Heyward recorded a late‑fourth‑quarter interception that set up Trevor Lawrence’s go‑ahead touchdown pass to Jakobi Meyers. The Jaguars’ defense forced three fourth‑down stops and limited Pittsburgh to 270 total yards.",
     "Mason Rudolph was under constant pressure and failed to reach the end zone for the first time in his three starts, finishing the game with only a field goal. The Steelers’ offense extended its road woes, falling to 2‑5 away from Acrisure Stadium, while the home crowd saw the team’s first loss at home this season."
    ]
+  },
+  "15": {
+   "head": "Steelers settle for 13-13 OT tie with Ravens",
+   "recap": [
+    "Pittsburgh (8-5-1) and Baltimore (4-9-1) finished overtime at 13-13 in a game that left the Steelers feeling like they suffered a loss. The defense held the Ravens to 235 yards, but the offense could not convert late chances into points.",
+    "In the final two minutes, McCarthy called a fourth‑down conversion that succeeded, but the clock kept running. After a short pass to DK Metcalf, another fourth‑down push gave a first down at midfield with about 30 seconds left, but three straight incompletions by Mason Rudolph ended the game.",
+    "TJ Watt recorded three sacks, tying Derrick Thomas for 20th on the career sack list, but the Steelers remain a half‑game behind Cincinnati in the AFC North race."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Steelers host Ravens in a battle for AFC North positioning",
+  "wk": 16,
+  "head": "Steelers host Panthers in a must‑win for AFC North hopes",
   "text": [
-   "Pittsburgh (8‑5) will look to rebound at home against the Baltimore Ravens (4‑9) on Sunday. A win would keep the Steelers in sixth place in the AFC and preserve their perfect 6‑0 record at Acrisure Stadium.",
-   "Key matchups include T.J. Watt versus the Ravens’ pass rush, and DK Metcalf testing Baltimore’s secondary. The Steelers will need to protect Mason Rudolph, who has struggled on the road, and generate a balanced attack to avoid another low‑scoring outing.",
-   "Injury updates: Chris Boswell (kicker) and Zach Frazier (center) are listed as questionable, while Jack Sawyer (linebacker) remains a question‑mark with a knee issue. Baltimore also has several questionables, including Zay Flowers (wide receiver) and Nate Wiggins (cornerback)."
+   "Pittsburgh (8-5-1) stays within striking distance of the division lead as it welcomes the 8-6 Carolina Panthers to Acrisure Stadium on Sunday at 1:00 PM ET. A win keeps the Steelers in the hunt for a wild‑card spot.",
+   "Key matchups include the Steelers’ pass rush, led by T.J. Watt (11.5 sacks) and Cameron Heyward, against Panthers’ offensive line, which will be missing OT Ikem Ekwonu. Watch rookie WR DK Metcalf, who leads Pittsburgh with 687 receiving yards, try to exploit Carolina’s secondary that is without CB Jaycee Horn.",
+   "Injury concerns: Mason Rudolph is listed out with a right hamstring, and Keeanu Benton is questionable with a right lower‑leg issue. Carolina will be without OLB Patrick Jones II and ILB Devin Lloyd."
   ]
  },
  "changes": [
-  "Chris Boswell listed as questionable (back) for week 15",
-  "Zach Frazier (center) listed as questionable with left knee",
-  "Jack Sawyer (linebacker) listed as questionable with knee",
-  "Steelers remain 6‑0 at home, 2‑5 on the road",
-  "Mason Rudolph now 1‑11 in road starts"
+  "Steelers tied Baltimore 13-13 in overtime (week 15)",
+  "Mason Rudolph moved from Out to Questionable on the injury report",
+  "Keeanu Benton listed as Questionable with a right lower‑leg injury"
  ],
  "trivia": [
   [
-   "34",
-   "total sacks recorded by the defense"
+   "37",
+   "total sacks recorded by the Steelers defense"
   ],
   [
-   "20",
-   "takeaways (11 interceptions, 9 fumble recoveries)"
+   "21",
+   "takeaways (12 INT, 9 fumble recoveries)"
   ],
   [
-   "85.3%",
-   "field‑goal conversion rate (29 of 34)"
+   "6-0-1",
+   "home record"
   ],
   [
-   "6‑0",
-   "record at home"
+   "2-5",
+   "road record"
   ],
   [
-   "2‑5",
-   "record on the road"
+   "86.1%",
+   "field‑goal percentage (31 of 36)"
   ],
   [
-   "20.2",
-   "average points scored per game"
+   "+20",
+   "point differential (276 scored, 256 allowed)"
   ]
  ],
  "players": {
   "Mason Rudolph": {
-   "note": "has thrown for 661 yards and 2 TDs this season"
+   "note": "Has 870 passing yards and 2 TDs this season",
+   "inj": "right hamstring"
   },
   "Jaylen Warren": {
-   "note": "lead rusher with 898 yards and 2 rushing TDs"
+   "note": "Leads the team with 917 rushing yards"
   },
   "DK Metcalf": {
-   "note": "top receiver with 620 yards on 46 catches"
+   "note": "Top receiver with 687 yards and 52 catches"
   },
   "Pat Freiermuth": {
-   "note": "tight end with 390 yards on 41 receptions"
+   "note": "432 receiving yards on 46 receptions"
   },
   "T.J. Watt": {
-   "note": "recorded 8.5 sacks, leading the team’s pass rush"
+   "note": "Recorded three sacks, tying for 20th all‑time career sacks"
   },
   "Cameron Heyward": {
-   "note": "added a rare interception in the loss to Jacksonville"
+   "note": "46 tackles and 3.5 sacks from the defensive end spot"
   },
-  "Zach Frazier": {
-   "inj": "left knee"
+  "Keeanu Benton": {
+   "note": "Has 33 tackles and 0.5 sacks this season",
+   "inj": "right lower leg"
   },
   "Chris Boswell": {
    "inj": "back"
   },
-  "Jack Sawyer": {
-   "inj": "knee"
+  "Jaquan Brisker": {
+   "note": "88 tackles and 2 interceptions as the free safety"
   },
-  "Daylen Everette": {
-   "note": "has 2 interceptions on the season"
+  "Germie Bernard": {
+   "note": "461 receiving yards on 49 catches"
   }
  }
 }

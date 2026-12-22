@@ -1,10 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat MIA 28–7; now 8–6",
-   "Josh Jacobs (RB) now listed Questionable"
+   "Packers beat Miami 28‑7 to improve to 8‑6",
+   "Josh Jacobs moved to questionable (illness)",
+   "Brandon Cisse remains out (left ankle)",
+   "Aaron Banks out (elbow)",
+   "Karl Brooks placed on IR (knee)",
+   "Collin Oliver on IR (calf)"
   ],
   "auto": true
  },
@@ -209,11 +213,11 @@
    "id": "401873133",
    "pf": 28,
    "pa": 7,
-   "head": "Jordan Love throws for 215 yards, 2 TDs",
+   "head": "Love throws 2 TDs, runs for 1 as Packers crush Dolphins 28-7",
    "recap": [
-    "The Green Bay Packers beat the Miami Dolphins 28–7 at Lambeau Field.",
-    "Packers: Jordan Love 21/31, 215 yds, 2 TD; Josh Jacobs 22 car, 82 yds, 1 TD; Savion Williams 5 rec, 62 yds.",
-    "Record after the game: 8–6."
+    "Jordan Love led Green Bay to a 28-7 victory over Miami, throwing two touchdown passes and adding a 12-yard rushing score. The Packers rushed for a season‑high 163 yards, finally shaking off their NFL‑low 73.3 yards per game average.",
+    "Josh Jacobs posted a season‑best 82 yards on 22 carries despite battling flu‑like symptoms, while Love contributed a career‑best 47 rushing yards. Christian Watson and Chris Brooks each caught a touchdown pass, giving Love three scores in total.",
+    "The defense held Miami to just seven points, its lowest total of the season, and linebacker Ty'Ron Hopper played through losing two front teeth. Green Bay improves to 8‑6 and stays one game behind Seattle for the final NFC playoff spot."
    ]
   },
   {
@@ -223,11 +227,12 @@
    "label": "FRI 12/25",
    "kick": "2026-12-25T18:00Z",
    "upcoming": true,
-   "head": "at Chicago Bears (11–3)",
+   "head": "Packers head to Soldier Field for showdown with 11‑3 Bears",
    "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
    "preview": [
-    "The Green Bay Packers (8–6) visit the Chicago Bears (11–3) at Soldier Field.",
-    "Green Bay Packers: 8th in the NFC. Chicago Bears: 2nd in the NFC."
+    "Green Bay (8‑6) travels to Chicago on Dec. 25 to face a Bears squad that sits at 11‑3 and holds the No. 2 seed in the NFC. A win would keep the Packers alive in the hunt for the seventh playoff spot.",
+    "Key matchups include Love versus Bears secondary and the Packers' revamped rushing attack against Chicago's run‑heavy defense anchored by D'Andre Swift. Watch the battle between veteran O‑line trio Jordan Morgan, Laken Tomlinson and Kevin Zeitler and the Bears' defensive front.",
+    "Injuries: Brandon Cisse is out with a left ankle injury, and Josh Jacobs is listed questionable with illness. Chicago lists several defensive backs as doubtful or out, but their offense remains healthy."
    ]
   },
   {
@@ -282,7 +287,7 @@
    "x": 50,
    "y": 70,
    "bk": "Tyrod Taylor",
-   "note": "threw three touchdown passes in the loss to Buffalo"
+   "note": "Threw two TD passes and ran for a 12‑yard score in the win over Miami."
   },
   {
    "u": "off",
@@ -314,11 +319,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Illness",
+   "inj": "Questionable · illness",
    "x": 62,
    "y": 71,
    "bk": "Chris Brooks",
-   "note": "225 rushing yards and 2 rushing touchdowns"
+   "note": "Rushed for a season‑best 82 yards on 22 carries despite illness."
   },
   {
    "u": "off",
@@ -460,7 +465,7 @@
    "x": 7,
    "y": 46,
    "bk": "Bo Melton",
-   "note": "1,132 receiving yards and 66 receptions"
+   "note": "Finished the season with 1,188 receiving yards and 72 catches."
   },
   {
    "u": "off",
@@ -491,7 +496,7 @@
    "x": 93,
    "y": 46,
    "bk": "Skyy Moore",
-   "note": "1,122 receiving yards and 69 receptions"
+   "note": "Second‑leading receiver with 1,160 yards and 73 receptions."
   },
   {
    "u": "off",
@@ -539,7 +544,8 @@
    "inj": "Injured reserve (IR)",
    "x": 36,
    "y": 40,
-   "bk": "Karl Brooks"
+   "bk": "Karl Brooks",
+   "note": "On injured reserve as a defensive end."
   },
   {
    "u": "def",
@@ -565,7 +571,8 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "Jonathan Ford"
+   "bk": "Jonathan Ford",
+   "note": "Led the defensive line with 38 tackles and a sack."
   },
   {
    "u": "def",
@@ -618,7 +625,7 @@
    "x": 20,
    "y": 40,
    "bk": "Brenton Cox Jr.",
-   "note": "50 tackles and 6.0 sacks"
+   "note": "Recorded 8 sacks and 54 tackles this season."
   },
   {
    "u": "def",
@@ -719,7 +726,7 @@
    "x": 7,
    "y": 44,
    "bk": "Benjamin St-Juste",
-   "note": "76 tackles and 0.5 sacks from cornerback"
+   "note": "Contributed 79 tackles and half a sack from cornerback."
   },
   {
    "u": "def",
@@ -807,10 +814,11 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Left Ankle",
+   "inj": "Out · left ankle",
    "x": 93,
    "y": 44,
-   "bk": "Carrington Valentine"
+   "bk": "Carrington Valentine",
+   "note": "Out with a left ankle injury."
   },
   {
    "u": "st",
@@ -861,7 +869,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made all extra‑point attempts, including the game‑winning kick vs. Miami."
   },
   {
    "u": "st",
@@ -887,8 +896,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Matthew Golden",
-   "note": "52 receiving yards and 8 receptions on special teams"
+   "bk": "Matthew Golden"
   }
  ],
  "bench": {
@@ -1096,8 +1104,7 @@
      ]
     ],
     "inj": "Injured reserve (IR) · Knee",
-    "desc": "DE · 28 tackles",
-    "note": "28 tackles and 3.0 sacks"
+    "desc": "DE · 28 tackles"
    },
    {
     "u": "def",
@@ -1323,6 +1330,30 @@
  ],
  "trivia": [
   [
+   "8‑6",
+   "current record after week 15"
+  ],
+  [
+   "+23",
+   "point differential (337 scored, 314 allowed)"
+  ],
+  [
+   "38",
+   "total sacks recorded by the defense"
+  ],
+  [
+   "26",
+   "takeaways (17 INT, 9 FR)"
+  ],
+  [
+   "75.9%",
+   "field‑goal percentage (22 of 29)"
+  ],
+  [
+   "163",
+   "season‑high rushing yards in a game (vs. MIA)"
+  ],
+  [
    "+23",
    "point differential (337 scored, 314 allowed)"
   ],
@@ -1333,11 +1364,7 @@
   [
    "4–3",
    "on the road"
-  ],
-  [
-   "75.9%",
-   "field goals made (22 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

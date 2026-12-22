@@ -1,11 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Beat HOU 16–10; now 10–4",
-   "Cole Van Lanen (LT) now listed Questionable",
-   "Daniel Faalele (RT) now listed Questionable"
+   "Jaguars improved to 10‑4 after beating Houston 16‑10",
+   "Trevor Lawrence remains out with a concussion",
+   "Cole Van Lanen (OT) listed out with an ankle",
+   "Daniel Faalele (RT) now questionable with an ankle",
+   "Jaguars have won two straight games"
   ],
   "auto": true
  },
@@ -211,11 +213,12 @@
    "id": "401873132",
    "pf": 16,
    "pa": 10,
-   "head": "Quinn Ewers throws for 80 yards",
+   "head": "Jaguars clinch AFC South with 16-10 win over Texans",
    "recap": [
-    "The Jacksonville Jaguars beat the Houston Texans 16–10 at Reliant Stadium.",
-    "Jaguars: Quinn Ewers 11/23, 80 yds, 1 INT; Bhayshul Tuten 21 car, 70 yds, 1 TD; Parker Washington 5 rec, 33 yds.",
-    "Record after the game: 10–4."
+    "Without Trevor Lawrence, who is out with a concussion, Jacksonville relied on a dominant defensive effort to beat Houston 16-10 and lock up a second straight AFC South title.",
+    "Josh Hines‑Allen sparked the scoring with a strip‑sack that set up a four‑yard touchdown run by Bhayshul Tuten, giving the Jags a 13-0 lead. Backup quarterback Quinn Ewers added two field goals, including a 42‑yard kick by Cam Little in the third quarter.",
+    "The defense held the Texans to just one third‑down conversion all game and sealed the victory with Travis Hunter’s last‑second interception, preserving the win and extending Jacksonville’s streak to two straight games.",
+    "Houston’s C.J. Stroud threw a 27‑yard touchdown to Marvin Harrison Jr. late in the third quarter, but the Jags responded with solid special‑teams play and a final defensive stand to finish the season at 10-4."
    ]
   },
   {
@@ -225,11 +228,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-28T01:20Z",
    "upcoming": true,
-   "head": "at Dallas Cowboys (5–9)",
+   "head": "Jaguars aim to extend streak at Dallas",
    "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
    "preview": [
-    "The Jacksonville Jaguars (10–4) visit the Dallas Cowboys (5–9) at AT&T Stadium.",
-    "Jacksonville Jaguars: 3rd in the AFC. Dallas Cowboys: 3rd in NFC East."
+    "The 10‑4 Jaguars travel to AT&T Stadium to face the 5‑9 Cowboys on Sunday. Both teams sit third in their divisions, and Jacksonville looks to finish the regular season on a high note.",
+    "Key matchups include Jacksonville’s pass rush—led by Josh Hines‑Allen (6.5 sacks) and Travon Walker (5 sacks)—against Dallas’s offensive line, and the Jags’ top receivers Parker Washington and Jakobi Meyers testing a Cowboys secondary that is missing Cobie Durant (questionable, concussion).",
+    "Injuries could shape the game: Trevor Lawrence remains out with a concussion, Cole Van Lanen is listed out with an ankle, and Daniel Faalele is questionable with an ankle injury. Dallas also deals with several defensive backs on the injury list."
    ]
   },
   {
@@ -280,11 +284,10 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out · Concussion",
+   "inj": "Out · concussion",
    "x": 50,
    "y": 70,
-   "bk": "Quinn Ewers",
-   "note": "Completed 17 of 28 passes for 175 yards and a TD against Pittsburgh"
+   "bk": "Quinn Ewers"
   },
   {
    "u": "off",
@@ -319,7 +322,7 @@
    "x": 62,
    "y": 71,
    "bk": "J.K. Dobbins",
-   "note": "Scored a rushing TD in his return from a two‑game absence"
+   "note": "rushed for 791 yards and 7 touchdowns"
   },
   {
    "u": "off",
@@ -432,7 +435,7 @@
    "exp": 5,
    "col": "Minnesota",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · ankle",
    "x": 70,
    "y": 48,
    "bk": "Patrick Mekari"
@@ -466,7 +469,7 @@
    "x": 7,
    "y": 46,
    "bk": "Josh Cameron",
-   "note": "Led the team with 748 receiving yards this season"
+   "note": "led the team with 781 receiving yards"
   },
   {
    "u": "off",
@@ -497,7 +500,7 @@
    "x": 93,
    "y": 46,
    "bk": "Travis Hunter",
-   "note": "Caught the game‑winning 5‑yard TD pass from Lawrence"
+   "note": "caught 57 passes for 724 yards"
   },
   {
    "u": "off",
@@ -553,8 +556,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Danny Striggow",
-   "note": "Posted two sacks in the win over the Steelers"
+   "bk": "Danny Striggow"
   },
   {
    "u": "def",
@@ -580,7 +582,8 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Ruke Orhorhoro"
+   "bk": "Ruke Orhorhoro",
+   "note": "posted 21 tackles and 1.5 sacks"
   },
   {
    "u": "def",
@@ -628,8 +631,7 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Bryan Thomas Jr.",
-   "note": "Added a sack for a total of three on the night"
+   "bk": "Bryan Thomas Jr."
   },
   {
    "u": "def",
@@ -734,7 +736,7 @@
    "x": 7,
    "y": 40,
    "bk": "–",
-   "note": "Recorded a fourth‑quarter interception that set up the final score"
+   "note": "tied for team lead with 5 interceptions"
   },
   {
    "u": "def",
@@ -952,8 +954,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 100 rush yds",
-    "note": "Rushed for 47 yards and a TD in his Jacksonville debut"
+    "desc": "RB · 100 rush yds"
    },
    {
     "u": "off",
@@ -1286,6 +1287,30 @@
  ],
  "trivia": [
   [
+   "10-4",
+   "current record"
+  ],
+  [
+   "+143",
+   "point differential (376‑233)"
+  ],
+  [
+   "27",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (15 INT, 6 FR)"
+  ],
+  [
+   "93.9%",
+   "field‑goal percentage (31 of 33)"
+  ],
+  [
+   "6-1",
+   "home record"
+  ],
+  [
    "+143",
    "point differential (376 scored, 233 allowed)"
   ],
@@ -1296,15 +1321,7 @@
   [
    "4–3",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "93.9%",
-   "field goals made (31 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

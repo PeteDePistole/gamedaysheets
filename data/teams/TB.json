@@ -1,10 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to NO 20–32; now 5–9",
-   "Tristan Wirfs (LT) now listed Questionable"
+   "Record fell to 5‑9 after loss to Saints",
+   "Tristan Wirfs (LT) now listed Questionable (knee)",
+   "Bucky Irving (RB) out (personal)",
+   "Antoine Winfield Jr. (S) out (ankle)",
+   "Justin Skule (OT) out (calf)",
+   "Home record remains 2‑6"
   ],
   "auto": true
  },
@@ -210,11 +214,11 @@
    "id": "401873134",
    "pf": 20,
    "pa": 32,
-   "head": "Baker Mayfield throws for 167 yards",
+   "head": "Bucs fall 32-20 to Saints, playoff hopes end",
    "recap": [
-    "The Tampa Bay Buccaneers fell to the New Orleans Saints 32–20 at Raymond James Stadium.",
-    "Buccaneers: Baker Mayfield 17/34, 167 yds, 2 INT; Sean Tucker 21 car, 93 yds, 2 TD; Josh Williams 4 rec, 35 yds.",
-    "Record after the game: 5–9."
+    "The New Orleans Saints rallied from an 11‑point deficit to beat Tampa Bay 32‑20, eliminating the Buccaneers from postseason contention. Spencer Rattler connected with Chris Olave on a 65‑yard touchdown pass, and Chase Young forced three takeaways, including a strip‑sack of Baker Mayfield.",
+    "Mayfield finished 17‑of‑34 for 167 yards, throwing two interceptions and losing a fumble that led to a Young strip‑sack. Sean Tucker stepped in for the absent Bucky Irving and rushed for 93 yards on 21 carries.",
+    "Tampa Bay played without 1,000‑yard rusher Bucky Irving, who was out for personal reasons and an ankle issue. The defense recorded 27 sacks on the season but gave up 23.1 points per game, a differential of –7."
    ]
   },
   {
@@ -224,11 +228,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
-   "head": "at Atlanta Falcons (4–10)",
+   "head": "Bucs aim to bounce back at Falcons",
    "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
    "preview": [
-    "The Tampa Bay Buccaneers (5–9) visit the Atlanta Falcons (4–10) at Mercedes-Benz Stadium.",
-    "Tampa Bay Buccaneers: 11th in the NFC. Atlanta Falcons: 13th in the NFC."
+    "Tampa Bay (5‑9) travels to Mercedes‑Benz Stadium to face the Atlanta Falcons (4‑10). Both clubs are out of the playoff race, so the game is a chance to finish the season on a positive note.",
+    "Key matchups include Baker Mayfield versus Andy Dalton and the Buccaneers' pass rush anchored by Yaya Diaby (6.5 sacks) against Atlanta's offensive line. Watch Emeka Egbuka and Cade Otton as the primary receiving threats.",
+    "Injury updates: Tristan Wirfs (LT) is questionable with a knee issue, Bucky Irving remains out for personal reasons, and Antoine Winfield Jr. is out with an ankle injury. Atlanta lists Drake London and Bijan Robinson as questionable."
    ]
   },
   {
@@ -282,7 +287,7 @@
    "x": 50,
    "y": 70,
    "bk": "Jalon Daniels",
-   "note": "Threw for 306 yards and four TDs, including the game‑winning pass to Otton"
+   "note": "Threw for 2,139 yards and 11 TDs this season"
   },
   {
    "u": "off",
@@ -314,11 +319,11 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · Personal",
+   "inj": "Out · personal",
    "x": 62,
    "y": 71,
    "bk": "Sean Tucker",
-   "note": "Rushed for 1,170 yards and 10 TDs this season; held to 48 yards vs. BAL"
+   "note": "Rushed for 1,170 yards and 10 TDs before exiting the team"
   },
   {
    "u": "off",
@@ -349,7 +354,7 @@
    "x": 80,
    "y": 48,
    "bk": "Payne Durham",
-   "note": "Caught the walk‑off 10‑yard TD, finishing the season with 402 receiving yards"
+   "note": "Second‑leading receiver with 434 yards on 44 catches"
   },
   {
    "u": "off",
@@ -364,10 +369,11 @@
    "exp": 7,
    "col": "Iowa",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable · knee",
    "x": 30,
    "y": 48,
-   "bk": "Benjamin Chukwuma"
+   "bk": "Benjamin Chukwuma",
+   "note": "Starting left tackle, now questionable with a knee issue"
   },
   {
    "u": "off",
@@ -466,7 +472,7 @@
    "x": 7,
    "y": 46,
    "bk": "Tez Johnson",
-   "note": "Team leader in receiving yards with 466 and 50 catches"
+   "note": "Leads the team with 487 receiving yards"
   },
   {
    "u": "off",
@@ -664,8 +670,7 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Christian Rozeboom",
-   "note": "Logged 66 tackles and a sack; listed as questionable with an ankle injury"
+   "bk": "Christian Rozeboom"
   },
   {
    "u": "def",
@@ -695,7 +700,8 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "SirVocea Dennis"
+   "bk": "SirVocea Dennis",
+   "note": "Tallied 130 tackles and 2 sacks this season"
   },
   {
    "u": "def",
@@ -726,7 +732,7 @@
    "x": 80,
    "y": 40,
    "bk": "David Walker",
-   "note": "Recorded 4.5 sacks, the most on the Bucs defense"
+   "note": "Recorded 6.5 sacks, the most on the defense"
   },
   {
    "u": "def",
@@ -753,7 +759,7 @@
    "x": 7,
    "y": 44,
    "bk": "Kevin Knowles",
-   "note": "Returned a fumble 67 yards for a touchdown in the win over Baltimore"
+   "note": "Recorded 4 interceptions and 58 tackles"
   },
   {
    "u": "def",
@@ -783,8 +789,7 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Miles Killebrew",
-   "note": "Contributed 83 tackles and three interceptions from safety"
+   "bk": "Miles Killebrew"
   },
   {
    "u": "def",
@@ -804,11 +809,11 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 36,
    "y": 80,
    "bk": "Ifeatu Melifonwu",
-   "note": "Added 35 tackles from free safety before being listed as questionable"
+   "note": "Starting free safety, out with an ankle injury"
   },
   {
    "u": "def",
@@ -885,8 +890,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–",
-   "note": "Made 24 of 26 field goals this season, 92.3% accuracy"
+   "bk": "–"
   },
   {
    "u": "st",
@@ -916,7 +920,8 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Josh Williams"
+   "bk": "Josh Williams",
+   "note": "Contributed 324 receiving yards and 18 rushing yards on returns"
   }
  ],
  "bench": {
@@ -1341,6 +1346,30 @@
  ],
  "trivia": [
   [
+   "22.6",
+   "average points scored per game"
+  ],
+  [
+   "23.1",
+   "average points allowed per game"
+  ],
+  [
+   "27",
+   "sacks recorded by the defense"
+  ],
+  [
+   "28",
+   "total takeaways (20 INT, 8 FR)"
+  ],
+  [
+   "92.9%",
+   "field goal percentage (26 of 28)"
+  ],
+  [
+   "2‑6",
+   "home record"
+  ],
+  [
    "-7",
    "point differential (316 scored, 323 allowed)"
   ],
@@ -1351,11 +1380,7 @@
   [
    "3–3",
    "on the road"
-  ],
-  [
-   "92.9%",
-   "field goals made (26 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

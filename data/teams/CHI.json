@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to BUF 28–34; now 11–3",
-   "Dillon Thieneman (SS) now listed Questionable"
+   "Lost to Buffalo 28‑34, dropping to 11‑3",
+   "Dillon Thieneman (SS) now listed as Questionable",
+   "Caleb Williams posted a career‑high 391 passing yards",
+   "Defense recorded 40 sacks on the season",
+   "Field‑goal accuracy improved to 79.3%"
   ],
   "auto": true
  },
@@ -204,11 +207,11 @@
    "id": "401873126",
    "pf": 28,
    "pa": 34,
-   "head": "Caleb Williams throws for 391 yards, 1 TD",
+   "head": "Bears fall 34-28 to Bills, streak snapped",
    "recap": [
-    "The Chicago Bears fell to the Buffalo Bills 34–28 at Highmark Stadium.",
-    "Bears: Caleb Williams 26/36, 391 yds, 1 TD; Caleb Williams 5 car, 48 yds, 1 TD; Rome Odunze 5 rec, 102 yds.",
-    "Record after the game: 11–3."
+    "The Chicago Bears saw their eight‑game winning streak end at Soldier Field as the Buffalo Bills rallied from a 14‑0 early deficit to win 34‑28. Caleb Williams threw for a career‑high 391 yards and added a 24‑yard rushing TD, but penalties and miscues kept Chicago off the board after the first quarter.",
+    "The Bills struck first with a DJ Moore touchdown and never looked back, scoring 24 unanswered points after Chicago’s early lead. Josh Allen threw four TD passes and added a two‑point conversion, while Tyler Bass hit a 45‑yard field goal late to seal the win.",
+    "Chicago’s offense still moved the ball well, with D’Andre Swift and Kyle Monangai each finding the end zone, and Luther Burden III catching a 7‑yard TD pass. The loss drops the Bears to 11‑3 and leaves them needing help from Green Bay to clinch a playoff spot."
    ]
   },
   {
@@ -218,11 +221,12 @@
    "label": "FRI 12/25",
    "kick": "2026-12-25T18:00Z",
    "upcoming": true,
-   "head": "vs. Green Bay Packers (8–6)",
+   "head": "Bears aim to bounce back vs. Packers in holiday showdown",
    "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
    "preview": [
-    "The Chicago Bears (11–3) host the Green Bay Packers (8–6) at Soldier Field.",
-    "Chicago Bears: 2nd in the NFC. Green Bay Packers: 8th in the NFC."
+    "Chicago (11‑3) hosts Green Bay (8‑6) on Dec. 25 at Soldier Field. Both teams are fighting for NFC North positioning, with the Bears looking to lock a playoff berth and the Packers trying to stay in the race.",
+    "Key matchups include Caleb Williams versus Jordan Love, and the Bears’ receiving corps—Rome Odunze, Luther Burden III and Kalif Raymond—testing the Packers’ secondary anchored by Brandon Cisse (out). The defensive line battle pits Montez Sweat against Warren Brinson (IR).",
+    "Injury updates: CB Kyler Gordon is doubtful with a hamstring strain, CB Clark Phillips III is out with a knee injury, and TE Colston Loveland remains out with an MCL sprain. Bears safety Dillon Thieneman is listed as questionable."
    ]
   },
   {
@@ -277,7 +281,7 @@
    "x": 50,
    "y": 70,
    "bk": "Tyson Bagent",
-   "note": "threw a 58‑yard TD to Luther Burden III after evading a sack"
+   "note": "threw for a career‑high 391 yards and a 7‑yard TD pass to Luther Burden III"
   },
   {
    "u": "off",
@@ -312,7 +316,7 @@
    "x": 62,
    "y": 71,
    "bk": "Kyle Monangai",
-   "note": "led the team with 727 rushing yards and 11 rushing TDs"
+   "note": "rushed for 752 yards and 12 TDs this season, added a rushing TD in the Bills game"
   },
   {
    "u": "off",
@@ -340,10 +344,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Left Knee - MCL",
+   "inj": "Out · left knee - MCL",
    "x": 80,
    "y": 48,
-   "bk": "Sam Roush"
+   "bk": "Sam Roush",
+   "note": "out with a left‑knee MCL injury after Week 15"
   },
   {
    "u": "off",
@@ -459,7 +464,7 @@
    "x": 7,
    "y": 46,
    "bk": "Zavion Thomas",
-   "note": "team leader in receiving yards with 852"
+   "note": "team leader in receiving yards with 954 and 56 catches"
   },
   {
    "u": "off",
@@ -490,7 +495,7 @@
    "x": 93,
    "y": 46,
    "bk": "Jahdae Walker",
-   "note": "caught the 58‑yard miracle TD against Miami"
+   "note": "caught a 7‑yard TD pass in the loss to Buffalo"
   },
   {
    "u": "off",
@@ -546,7 +551,8 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Austin Booker"
+   "bk": "Austin Booker",
+   "note": "recorded 27 tackles and 6 sacks on the season"
   },
   {
    "u": "def",
@@ -733,7 +739,7 @@
    "x": 7,
    "y": 40,
    "bk": "Josh Blackwell",
-   "note": "recorded 45 tackles and 1 sack in the secondary"
+   "note": "registered 47 tackles and a sack, anchoring the secondary"
   },
   {
    "u": "def",
@@ -792,7 +798,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 36,
    "y": 80,
    "bk": "Elijah Hicks"
@@ -1311,6 +1317,30 @@
  ],
  "trivia": [
   [
+   "11-3",
+   "current win‑loss record"
+  ],
+  [
+   "+87",
+   "point differential (385 scored, 298 allowed)"
+  ],
+  [
+   "40",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (13 INT, 8 FR)"
+  ],
+  [
+   "79.3%",
+   "field‑goal success rate (23 of 29)"
+  ],
+  [
+   "6-1",
+   "home record"
+  ],
+  [
    "+87",
    "point differential (385 scored, 298 allowed)"
   ],
@@ -1321,11 +1351,7 @@
   [
    "5–2",
    "on the road"
-  ],
-  [
-   "79.3%",
-   "field goals made (23 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

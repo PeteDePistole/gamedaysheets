@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:10:43.267Z",
+ "written": "2026-12-22T08:44:23.450Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Falcons fall 27-13 at Cleveland, sixth straight loss",
@@ -12,75 +12,91 @@
     "Atlanta's offense struggled to get going, managing only a 16-yard Drake London reception in the second quarter before the extra point was blocked. The Falcons' defense could not contain the Browns' ground game, allowing multiple long drives.",
     "The loss drops Atlanta to 3-10, extends the losing streak to six games, and leaves the team 1-6 at home. The Falcons remain 15th in the NFC."
    ]
+  },
+  "15": {
+   "head": "Dalton’s late TD and 2‑pt conversion lift Falcons 22‑21 over Commanders",
+   "recap": [
+    "Andy Dalton threw a 29‑yard touchdown to rookie Zachariah Branch with 25 seconds left and completed a two‑point conversion to Chris Blair, giving Atlanta a 22‑21 win at Washington after trailing most of the game.",
+    "Dalton finished 24‑of‑37 for 309 yards, three TDs and one interception. The Falcons moved to 4‑10, snapping a six‑game losing streak, while playing without star RB Bijan Robinson (knee) and top receiver Drake London (concussion).",
+    "Defensive back DeMarcco Hellams sealed the victory with an interception on Washington’s final drive. The win improves Atlanta’s road record to 3‑4 but they remain 1‑6 at home."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Falcons aim to snap skid in Washington",
+  "wk": 16,
+  "head": "Falcons host Buccaneers in a late‑season NFC South showdown",
   "text": [
-   "Atlanta (3-10) travels to Northwest Stadium to face the Washington Commanders (6-6-1). Both teams are fighting for pride as the Falcons try to halt a six‑game losing streak while the Commanders look to solidify a .500 record in the NFC East.",
-   "Key matchups include Andy Dalton versus Commanders quarterback Jayden Daniels and the Falcons' receiving corps—Drake London and Jahan Dotson—against Washington's deep threat Stefon Diggs. Bijan Robinson will again be the focal point of the ground attack.",
-   "Injury concerns for Atlanta: C.J. Henderson (CB) is questionable with a knee issue, Kendal Daniels (LB) is questionable with an Achilles injury, Zachariah Branch (WR) is questionable with a hamstring strain, and Brian Robinson Jr. remains on injured reserve with a hamstring. Washington also lists several players as questionable, but only Atlanta's injuries are noted here."
+   "Atlanta (4‑10) will try to build momentum against Tampa Bay (5‑9) at Mercedes‑Benz Stadium on Dec. 27. Both clubs sit in the bottom half of the NFC, with the Falcons 13th and the Buccaneers 11th in the conference.",
+   "Key matchups: Dalton vs. Baker Mayfield, Bijan Robinson (questionable, knee) vs. Bucky Irving (out, personal), and the Falcons’ receiving corps—Drake London (questionable, concussion) and Jahan Dotson—against the Buccaneers’ trio of Emeka Egbuka, Ted Hurst III and Jalen McMillan.",
+   "Defensive notes: Atlanta’s line, anchored by Maason Smith and Gervon Dexter, will look to pressure Mayfield, while Tampa Bay’s secondary misses Antoine Winfield Jr. (out, ankle)."
   ]
  },
  "changes": [
-  "Record fell to 3-10 after loss at Cleveland",
-  "Six straight defeats, now 1-6 at home",
-  "Andy Dalton's passing totals sit at 503 yards and 3 TDs",
-  "Bijan Robinson leads the team with 1,151 rushing yards",
-  "Drake London tops receiving with 1,123 yards"
+  "Falcons beat Washington 22‑21 to improve to 4‑10",
+  "Bijan Robinson now listed as Questionable (knee)",
+  "Drake London listed as Questionable (concussion)",
+  "Billy Bowman Jr. out (hamstring)",
+  "Michael Penix Jr. placed on IR (shoulder – AC joint)",
+  "Divine Deablo on IR (hamstring)"
  ],
  "trivia": [
   [
-   "6",
-   "straight losses"
+   "4‑10",
+   "current record after week 15"
   ],
   [
-   "1-6",
+   "18.7 ppg",
+   "average points scored per game"
+  ],
+  [
+   "25.3 ppg",
+   "average points allowed per game"
+  ],
+  [
+   "1‑6",
    "home record"
   ],
   [
-   "72.7%",
-   "field goal conversion rate (16 of 22)"
+   "3‑4",
+   "road record"
   ],
   [
-   "25",
-   "sacks recorded by the defense"
-  ],
-  [
-   "11",
-   "takeaways (4 INT, 7 fumble recoveries)"
-  ],
-  [
-   "-93",
-   "point differential"
+   "14",
+   "total takeaways (6 INT, 8 FR)"
   ]
  ],
  "players": {
   "Andy Dalton": {
-   "note": "has thrown for 503 yards and 3 passing touchdowns this season"
+   "note": "Completed 24 of 37 passes for 309 yards, three TDs and one INT in the win over Washington."
   },
   "Bijan Robinson": {
-   "note": "rushed for 1,151 yards and 7 touchdowns, the team's leading rusher"
-  },
-  "Drake London": {
-   "note": "leads the team with 1,123 receiving yards on 72 catches"
-  },
-  "Jahan Dotson": {
-   "note": "has 423 receiving yards on 20 catches"
-  },
-  "Zachariah Branch": {
-   "note": "has 100 receiving yards on 15 catches",
-   "inj": "hamstring"
-  },
-  "Kyle Pitts Sr.": {
-   "note": "has 361 receiving yards on 39 receptions"
-  },
-  "C.J. Henderson": {
+   "note": "Rushed for 1,219 yards and seven TDs this season; left the week‑15 game with a knee injury.",
    "inj": "knee"
   },
+  "Drake London": {
+   "note": "Recorded 1,123 receiving yards and 72 catches; suffered a concussion in week 15.",
+   "inj": "concussion"
+  },
+  "Zachariah Branch": {
+   "note": "Caught his first career TD on a 29‑yard pass in the week‑15 comeback win."
+  },
+  "Jahan Dotson": {
+   "note": "Had 503 receiving yards on 24 catches; connected on a 15‑yard TD in week 15."
+  },
+  "Kyle Pitts Sr.": {
+   "note": "Led the team with 418 receiving yards and 45 receptions."
+  },
+  "Maason Smith": {
+   "note": "Registered 34 tackles and two sacks on the defensive line."
+  },
+  "Gervon Dexter Sr.": {
+   "note": "Contributed 37 tackles and three sacks from the interior line."
+  },
   "Kendal Daniels": {
-   "inj": "achilles"
+   "note": "Led the linebacking corps with 95 tackles and 1.5 sacks."
+  },
+  "DeMarcco Hellams": {
+   "note": "Recorded two interceptions this season, including the game‑sealing pick vs. Washington."
   }
  }
 }

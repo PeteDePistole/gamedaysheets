@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:21:55.523Z",
+ "written": "2026-12-22T08:56:13.218Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Chargers roll past Raiders 41-18 in Day's debut as play-caller",
@@ -11,80 +11,92 @@
     "Raider quarterback Fernando Mendoza completed 17 of 33 passes for 211 yards but was sacked five times, raising his season total to 22. He was replaced late in the fourth quarter by Aidan O'Connell, who connected with Tre Tucker for a 34-yard TD pass.",
     "Tight end Brock Bowers returned from an ankle injury and caught three passes for 55 yards. The Raiders failed to reach the end zone on any of their four red‑zone trips, and the defense could not contain the Chargers' balanced attack."
    ]
+  },
+  "15": {
+   "head": "Broncos edge Raiders 31-30 in dramatic comeback",
+   "recap": [
+    "Denver rallied from a six‑point deficit with 3:27 left, capping a 86‑yard drive with Bo Nix’s 14‑yard touchdown pass to Troy Franklin with 40 seconds remaining, giving the Broncos a 31‑30 win.",
+    "Fernando Mendoza threw for 224 yards and two touchdowns and added a 56‑yard rushing score, the second‑longest run by a Raiders quarterback since 2013, but the lead proved short‑lived.",
+    "The game featured six lead changes, a Raiders‑season‑high 30 points, and a 53‑yard field goal by Matt Gay that briefly put Las Vegas ahead 30‑24 before Denver’s final drive.",
+    "Defensively, Jermod McCoy intercepted two passes, bringing his total to three picks in two games, while the Broncos forced two three‑and‑outs in the fourth quarter to set up the winning drive."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Raiders vs. Broncos: AFC West showdown at Allegiant",
+  "wk": 16,
+  "head": "Raiders host Titans in final home game",
   "text": [
-   "The Las Vegas Raiders (5-8) host the Denver Broncos (10-3) on Sunday. Both teams are fighting for AFC West positioning, with Denver sitting atop the division and Las Vegas looking to climb out of the bottom half.",
-   "Key matchups include the Raiders' struggling offensive line versus Denver's pass rush anchored by OLB Jonathon Cooper (questionable, ankle). Watch rookie QB Fernando Mendoza's ability to avoid the five sacks he took last week, and whether TE Brock Bowers can stay healthy and provide a reliable target.",
-   "Injury concerns for Las Vegas: Brock Bowers (ankle), Jack Bech (concussion), Trey Zuhn III (illness) and Jalen Nailor (knee) are all listed as questionable. Denver will be without TE Caleb Lohner (foot) and DE Sai'vion Jones (hamstring) on IR."
+   "The Raiders (5‑9) will try to snap a two‑game losing streak against the 3‑11 Titans on Sunday at Allegiant Stadium, with both teams fighting for pride in the AFC West and AFC South.",
+   "Key matchups include rookie quarterback Fernando Mendoza versus Titans’ Cam Ward, and a battle in the trenches between the Raiders’ O‑line (Kolton Miller, Spencer Burford) and Tennessee’s defensive line, notably John Franklin‑Myers, who is listed as questionable with a concussion.",
+   "Injuries to watch: Maxx Crosby remains questionable with a right‑shoulder issue, while the Titans will be without Carnell Tate (ankle) and have John Franklin‑Myers listed as questionable."
   ]
  },
  "changes": [
-  "Raiders fell to 5-8 after a 41-18 loss at home to the Chargers",
-  "Offensive line has three players listed as questionable (Spencer Burford, Trey Zuhn III, Jack Bech)",
-  "Brock Bowers returned from ankle injury but is now questionable again",
-  "Defensive sack total remains at 29, with Maxx Crosby leading at 5.5",
-  "Field goal accuracy improved to 90.6% (29 of 32) this season"
+  "Lost to Denver 30‑31, dropping to 5‑9",
+  "Maxx Crosby now listed as Questionable (right shoulder)",
+  "Jack Bech remains Out (concussion)",
+  "Bryce Cabeldue listed as Questionable (undisclosed)",
+  "Darrell Luter Jr. out (hamstring)",
+  "JJ Pegues out (elbow)"
  ],
  "trivia": [
   [
-   "5-8",
-   "current record after week 14"
+   "5‑9",
+   "current record after week 15 loss"
   ],
   [
-   "-72",
-   "point differential (points scored minus allowed)"
+   "-73",
+   "point differential (scored 339, allowed 412)"
   ],
   [
-   "1–5",
-   "home record"
+   "1‑6",
+   "home record this season"
   ],
   [
-   "4–3",
-   "road record"
+   "4‑3",
+   "road record this season"
+  ],
+  [
+   "91.4%",
+   "field goal percentage (32 of 35)"
   ],
   [
    "29",
-   "total sacks recorded by the defense"
-  ],
-  [
-   "19",
-   "total takeaways (9 INT, 10 fumble recoveries)"
+   "sacks recorded by the defense"
   ]
  ],
  "players": {
   "Fernando Mendoza": {
-   "note": "Completed 17 of 33 passes for 211 yards and was sacked five times against the Chargers"
+   "note": "Rookie QB posted 224 passing yards, two TDs and a 56‑yard rushing TD vs. Denver."
   },
   "Brock Bowers": {
-   "note": "Caught three passes for 55 yards after returning from an ankle injury",
-   "inj": "ankle"
-  },
-  "Tre Tucker": {
-   "note": "Recorded 699 receiving yards on 42 catches, including a 34‑yard TD pass from Aidan O'Connell"
+   "note": "Led the team with 841 receiving yards and 62 catches, including nine catches for 110 yards against Denver."
   },
   "Maxx Crosby": {
-   "note": "Leads the team with 5.5 sacks this season"
+   "note": "Recorded 5.5 sacks on the season; listed as Questionable with a right‑shoulder issue.",
+   "inj": "right shoulder"
   },
-  "Nakobe Dean": {
-   "note": "Tied for most tackles on the team with 139"
+  "Jermod McCoy": {
+   "note": "Intercepted two passes against Denver, raising his total to three picks in two games."
   },
-  "Matt Gay": {
-   "note": "Made three field goals (38, 37, 34 yards) and a 54‑yard attempt against the Chargers"
+  "Tre Tucker": {
+   "note": "Second‑leading receiver with 709 yards; caught a 2‑yard TD pass from Mendoza vs. Denver."
   },
   "Jack Bech": {
-   "note": "Has 212 receiving yards on 19 catches this season",
+   "note": "Out with a concussion after week 15.",
    "inj": "concussion"
   },
-  "Trey Zuhn III": {
-   "note": "Starting right guard listed as questionable with an illness",
-   "inj": "illness"
+  "Matt Gay": {
+   "note": "Hit a 53‑yard field goal in the fourth quarter against Denver, his longest of the season."
   },
   "Kwity Paye": {
-   "note": "Recorded 5.0 sacks, second‑most on the defense"
+   "note": "Registered five sacks on the season, tying for the team lead among linebackers."
+  },
+  "Trey Zuhn III": {
+   "note": "Starting right guard listed as Questionable for week 16."
+  },
+  "Kolton Miller": {
+   "note": "Anchors the left tackle position; has not missed a snap this season."
   }
  }
 }

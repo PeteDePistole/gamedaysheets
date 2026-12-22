@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:26:42.815Z",
+ "written": "2026-12-22T09:00:57.748Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 15,
+ "forWeek": 16,
  "games": {
   "14": {
    "head": "Broncos edge Jets 24-22 on last‑second Lutz field goal",
@@ -12,75 +12,85 @@
     "New York’s defense, which has recorded 37 sacks this season, gave up a crucial roughing‑the‑passer penalty on Kingsley Enagbare that helped the Broncos get into field‑goal range. The loss snapped the Jets’ two‑game winning streak and left them 4‑9 overall.",
     "Jason Sanders was perfect on the day, converting five field goals (46, 36, 55, 34 and 25 yards) for 15 points. The Jets’ offense finished with 22 points, matching their season average of 20.5 points per game."
    ]
+  },
+  "15": {
+   "head": "Jets explode for season‑high 35 points in win over Cardinals",
+   "recap": [
+    "Geno Smith threw for 261 yards and two touchdowns as New York rolled past Arizona 35‑14, posting the highest point total of the season. Rookie Cade Klubnik entered briefly and delivered a 1‑yard TD pass to Garrett Wilson, extending the lead to 27‑0.",
+    "David Bailey added a half‑sack to reach 13 sacks in his first 13 games, joining Julius Peppers and Reggie White in that exclusive club. Both Minkah Fitzpatrick and Azareye'h Thomas recorded interceptions, while Dane Belton’s hit forced a fumble that led to a score.",
+    "The Jets’ defense forced three turnovers and limited the Cardinals to 146 yards. New York’s offense was efficient, converting on all three field‑goal attempts and scoring on a 41‑yard pass to Jeremy Ruckert that set up the Klubnik‑Wilson touchdown."
+   ]
   }
  },
  "preview": {
-  "wk": 15,
-  "head": "Jets travel to Arizona seeking first win of the season",
+  "wk": 16,
+  "head": "Jets host Patriots in AFC East showdown at MetLife",
   "text": [
-   "The New York Jets (4‑9) head to State Farm Stadium to face the Arizona Cardinals (4‑9) on Sunday. Both clubs sit near the bottom of their divisions, so a win could provide a morale boost and keep them in contention for a late‑season surge.",
-   "Key matchups include the Jets’ passing attack led by Geno Smith (2,816 yards, 17 TDs) against the Cardinals’ secondary, which features questionably available safety Wydett Williams Jr. Arizona’s quarterback Kedon Slovis will test New York’s pass rush anchored by David Bailey (12.5 sacks) and Kingsley Enagbare (4.5 sacks).",
-   "Injury updates: New York lists DE Tyler Baron out (knee), OT Max Mitchell on IR (concussion), DT Harrison Phillips questionable (ankle), OT Blake Freeland on IR (back) and G Anez Cooper on IR (shoulder). Arizona has several question marks on the defensive side, but the Jets will be without Baron’s edge pressure."
+   "New York (5‑9) will try to build momentum against New England (8‑6) in a crucial division game. Both clubs are fighting for AFC East positioning, with the Patriots sitting second and the Jets third.",
+   "Key matchups include Geno Smith versus Patriots quarterback Tommy DeVito, and the Jets’ receiving corps—Garrett Wilson (889 yards) and Adonai Mitchell (469 yards)—against New England’s secondary led by Romeo Doubs and Mack Hollins. The defensive line battle pits David Bailey’s pass‑rush against the Patriots’ front seven.",
+   "Injury updates: Dylan Parham (LG) is questionable with a knee issue, while the Jets have lost Tyler Baron (DE) and Blake Freeland (OT) to season‑ending injuries. New England lists quarterback Drake Maye out with a lower‑leg injury and several defensive backs on the sidelines."
   ]
  },
  "changes": [
-  "Tyler Baron (DE) moved to Out with a knee injury",
-  "Max Mitchell (OT) placed on Injured Reserve (concussion)",
-  "Harrison Phillips (DT) listed as Questionable (ankle)",
-  "Blake Freeland (OT) placed on Injured Reserve (back)",
-  "Anez Cooper (G) placed on Injured Reserve (shoulder)",
-  "Jets fell to 4‑9 after loss to Denver"
+  "Jets beat Arizona 35‑14 to improve to 5‑9",
+  "Trevin Wallace (OLB) removed from injury report",
+  "Dylan Parham listed as questionable (knee)",
+  "Tyler Baron out (knee)",
+  "Blake Freeland placed on IR (back)"
  ],
  "trivia": [
   [
-   "35/40",
-   "field‑goal success rate, 87.5%"
+   "35",
+   "season‑high points scored in a single game"
   ],
   [
-   "37",
-   "sacks recorded by the defense this season"
+   "13.0",
+   "sacks recorded by rookie DE David Bailey"
   ],
   [
-   "15",
-   "total takeaways (5 INT, 10 fumble recoveries)"
-  ],
-  [
-   "-48",
-   "point differential (266 scored, 314 allowed)"
+   "-27",
+   "point differential for the season so far"
   ],
   [
    "1‑5",
-   "home record"
+   "Jets home record"
   ],
   [
-   "3‑4",
-   "road record"
+   "4‑4",
+   "Jets road record"
+  ],
+  [
+   "88.1%",
+   "field‑goal percentage (37 of 42)"
   ]
  ],
  "players": {
   "Geno Smith": {
-   "note": "2,816 passing yards and 17 TDs this season"
+   "note": "Passed for 261 yards and two TDs in the win over Arizona"
   },
   "Garrett Wilson": {
-   "note": "812 receiving yards, team leader in receptions (62)"
-  },
-  "Adonai Mitchell": {
-   "note": "420 receiving yards, caught the game‑winning TD vs. Denver"
+   "note": "Leads team with 889 receiving yards"
   },
   "David Bailey": {
-   "note": "12.5 sacks, leading the defense in quarterback hits"
-  },
-  "Kingsley Enagbare": {
-   "note": "4.5 sacks and a roughing‑the‑passer penalty in the Denver game"
-  },
-  "Jamien Sherwood": {
-   "note": "107 tackles, team leader in total tackles"
+   "note": "13 sacks in first 13 games, matching Peppers and White"
   },
   "Minkah Fitzpatrick": {
-   "note": "71 tackles and 0.5 sacks from the free‑safety spot"
+   "note": "Recorded an interception against the Cardinals"
   },
-  "Max Mitchell": {
-   "inj": "concussion"
+  "Azareye'h Thomas": {
+   "note": "Also snagged an interception in the win over Arizona"
+  },
+  "Dylan Parham": {
+   "inj": "knee"
+  },
+  "Cade Klubnik": {
+   "note": "Threw his first NFL TD pass to Garrett Wilson"
+  },
+  "Breece Hall": {
+   "note": "Rushed for 455 yards and one TD this season"
+  },
+  "Jamien Sherwood": {
+   "note": "Led team with 118 tackles"
   }
  }
 }

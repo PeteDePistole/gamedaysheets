@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-22T09:25:07+02:00",
+  "updated": "2026-12-22T11:05:41+02:00",
   "status": "Before Week 16",
   "changes": [
-   "Week 15: Lost to LAR 23–30; now 5–9",
-   "Cobie Durant (CB) now listed Questionable"
+   "Lost to the Rams 23-30, falling to 5-9",
+   "Cobie Durant moved to questionable with a concussion",
+   "Jake Ferguson remains out with an MCL injury",
+   "Three straight losses for the Cowboys",
+   "Dallas now 2-5 at home"
   ],
   "auto": true
  },
@@ -210,11 +213,12 @@
    "id": "401873136",
    "pf": 23,
    "pa": 30,
-   "head": "Dak Prescott throws for 181 yards",
+   "head": "Rams knock Cowboys out of playoff race, 30-23",
    "recap": [
-    "The Dallas Cowboys fell to the Los Angeles Rams 30–23 at SoFi Stadium.",
-    "Cowboys: Dak Prescott 15/25, 181 yds; Javonte Williams 15 car, 65 yds; George Pickens 5 rec, 90 yds.",
-    "Record after the game: 5–9."
+    "Los Angeles rallied in the second half to beat Dallas 30-23 and eliminate the Cowboys from postseason contention. Myles Garrett forced two strip‑sacks that set up scoring drives, and Blake Corum rushed for 150 yards and a touchdown.",
+    "Dak Prescott accounted for three rushing touchdowns, tying his career high, but managed only 181 passing yards. The Cowboys’ offense could not overcome the defense’s seventh straight game allowing at least 23 points.",
+    "The loss was Dallas’ third in a row, dropping them to 5-9 and marking the first three‑year stretch of losing records since 2002. Coach Brian Schottenheimer acknowledged the upcoming evaluation of his tenure.",
+    "Jake Ferguson remained out with an MCL injury, and Cobie Durant was listed as questionable with a concussion heading into the next week."
    ]
   },
   {
@@ -224,11 +228,12 @@
    "label": "SUN 12/27",
    "kick": "2026-12-28T01:20Z",
    "upcoming": true,
-   "head": "vs. Jacksonville Jaguars (10–4)",
+   "head": "Cowboys host 10‑4 Jaguars in battle for NFC East pride",
    "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
    "preview": [
-    "The Dallas Cowboys (5–9) host the Jacksonville Jaguars (10–4) at AT&T Stadium.",
-    "Dallas Cowboys: 3rd in NFC East. Jacksonville Jaguars: 3rd in the AFC."
+    "Dallas (5‑9) will try to rebound at home against a hot Jacksonville squad (10‑4) that sits third in the AFC. The Jaguars come in after three straight wins, including a 16-10 road victory at Houston.",
+    "Key matchups include the Cowboys’ passing attack led by CeeDee Lamb’s 1,362 yards against Jacksonville’s secondary, which is missing CB Cobie Durant (questionable, concussion). On the line, Dallas will rely on LT Tyler Guyton and RT Terence Steele to protect Dak Prescott, who is looking to bounce back after three rushing TDs in the loss to L.A.",
+    "Injuries to watch: Jake Ferguson (out, left knee MCL) and Shavon Revel Jr. (questionable, finger) for Dallas; Jacksonville’s Trevor Lawrence is out with a concussion, leaving the offense to adjust."
    ]
   },
   {
@@ -283,7 +288,7 @@
    "x": 50,
    "y": 70,
    "bk": "Sam Howell",
-   "note": "Threw for 3,533 yards and 28 TDs this season"
+   "note": "tied his career high with three rushing touchdowns in the loss to the Rams"
   },
   {
    "u": "off",
@@ -318,7 +323,7 @@
    "x": 62,
    "y": 71,
    "bk": "Tyler Goodson",
-   "note": "Rushed for 892 yards and 12 TDs, team’s top rusher"
+   "note": "rushed for 957 yards and 12 touchdowns, the team's top rusher"
   },
   {
    "u": "off",
@@ -346,11 +351,10 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Left Knee - MCL",
+   "inj": "Out · left knee MCL",
    "x": 80,
    "y": 48,
-   "bk": "Brevyn Spann-Ford",
-   "note": "Has 136 receiving yards on 19 catches"
+   "bk": "Brevyn Spann-Ford"
   },
   {
    "u": "off",
@@ -466,7 +470,7 @@
    "x": 7,
    "y": 46,
    "bk": "KaVontae Turpin",
-   "note": "Leads the team with 1,341 receiving yards"
+   "note": "led the team with 1,362 receiving yards this season"
   },
   {
    "u": "off",
@@ -496,7 +500,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Jonathan Mingo"
+   "bk": "Jonathan Mingo",
+   "note": "second‑team receiver with 960 yards and 70 catches"
   },
   {
    "u": "off",
@@ -553,7 +558,7 @@
    "x": 36,
    "y": 40,
    "bk": "LT Overton",
-   "note": "Recorded 64 tackles and 9.0 sacks"
+   "note": "recorded 9 sacks, the most on the defensive line"
   },
   {
    "u": "def",
@@ -632,7 +637,7 @@
    "x": 20,
    "y": 40,
    "bk": "Malachi Lawrence",
-   "note": "Posted 36 tackles and 3.0 sacks"
+   "note": "added 3 sacks and 37 tackles from the OLB spot"
   },
   {
    "u": "def",
@@ -689,7 +694,7 @@
    "x": 60,
    "y": 56,
    "bk": "Justin Barron",
-   "note": "Tallied 54 tackles and an interception"
+   "note": "registered 57 tackles and an interception this season"
   },
   {
    "u": "def",
@@ -715,8 +720,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "James Houston",
-   "note": "Registered 40 tackles and 4.0 sacks"
+   "bk": "James Houston"
   },
   {
    "u": "def",
@@ -806,7 +810,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 93,
    "y": 44,
    "bk": "Shavon Revel Jr."
@@ -860,8 +864,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–",
-   "note": "Made 22 of 28 field goals (78.6%)"
+   "bk": "–"
   },
   {
    "u": "st",
@@ -892,7 +895,7 @@
    "x": 50,
    "y": 14,
    "bk": "Jonathan Mingo",
-   "note": "Contributed 80 receiving yards and 70 rushing yards"
+   "note": "contributed 72 rushing yards and 80 receiving yards on special teams"
   }
  ],
  "bench": {
@@ -1314,6 +1317,30 @@
  ],
  "trivia": [
   [
+   "5-9",
+   "current record, three games below .500"
+  ],
+  [
+   "-9",
+   "point differential, 408 scored vs 417 allowed"
+  ],
+  [
+   "33",
+   "sacks recorded by the defense"
+  ],
+  [
+   "10",
+   "total takeaways (5 INT, 5 fumble recoveries)"
+  ],
+  [
+   "79.3%",
+   "field goal percentage (23 of 29)"
+  ],
+  [
+   "3",
+   "consecutive losses entering week 16"
+  ],
+  [
    "-9",
    "point differential (408 scored, 417 allowed)"
   ],
@@ -1324,15 +1351,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "3",
-   "straight losses"
-  ],
-  [
-   "79.3%",
-   "field goals made (23 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }
