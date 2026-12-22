@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T21:07:33+02:00",
+  "updated": "2026-12-22T23:50:59+02:00",
   "status": "Before Week 16",
   "changes": [
    "Will Anderson Jr. now listed as Questionable",
@@ -421,7 +421,7 @@
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Doubtful · Ankle",
    "x": 60,
    "y": 48,
    "bk": "Febechi Nwaiwu"
@@ -1051,7 +1051,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Abdomen",
+    "inj": "Questionable",
     "desc": "WR · 383 rec yds"
    },
    {

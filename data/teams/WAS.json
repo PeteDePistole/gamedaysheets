@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T21:07:33+02:00",
+  "updated": "2026-12-22T23:50:59+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -877,30 +877,31 @@
   },
   {
    "u": "st",
-   "n": 14,
-   "name": "Antonio Williams",
-   "short": "Williams",
+   "n": 13,
+   "name": "Treylon Burks",
+   "short": "Burks",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 22,
-   "ht": "5'11",
-   "wt": 195,
-   "exp": 0,
-   "col": "Clemson",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 225,
+   "exp": 5,
+   "col": "Arkansas",
    "st": [
     [
-     "526",
+     "428",
      "Receiving yards"
     ],
     [
-     "45",
+     "22",
      "Receptions"
     ]
    ],
+   "inj": "Doubtful · quadriceps",
    "x": 50,
    "y": 14,
-   "bk": "Treylon Burks",
-   "note": "Caught a 21‑yard TD pass in week 15, his first game back from a meniscus injury."
+   "bk": "Antonio Williams",
+   "note": "Listed as doubtful with a quadriceps injury."
   }
  ],
  "bench": {

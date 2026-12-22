@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T21:07:33+02:00",
+  "updated": "2026-12-22T23:50:59+02:00",
   "status": "Before Week 16",
   "changes": [
    "Chiefs fell to 9‑5 after a 20‑23 loss to New England",
@@ -473,41 +473,11 @@
   },
   {
    "u": "off",
-   "n": 12,
-   "name": "Josh Downs",
-   "short": "Downs",
-   "pos": "WR",
-   "role": "Wide receiver (Z)",
-   "age": 25,
-   "ht": "5'9",
-   "wt": 171,
-   "exp": 4,
-   "col": "North Carolina",
-   "st": [
-    [
-     "234",
-     "Receiving yards"
-    ],
-    [
-     "20",
-     "Receptions"
-    ],
-    [
-     "1",
-     "Receiving TDs"
-    ]
-   ],
-   "x": 93,
-   "y": 46,
-   "bk": "Andrew Armstrong"
-  },
-  {
-   "u": "off",
    "n": 1,
    "name": "Xavier Worthy",
    "short": "Worthy",
    "pos": "WR",
-   "role": "Wide receiver (slot)",
+   "role": "Wide receiver (Z)",
    "age": 23,
    "ht": "5'11",
    "wt": 165,
@@ -527,10 +497,40 @@
      "Receiving TDs"
     ]
    ],
+   "x": 93,
+   "y": 46,
+   "bk": "Andrew Armstrong",
+   "note": "Fourth‑most receiving yards on the team with 381."
+  },
+  {
+   "u": "off",
+   "n": 12,
+   "name": "Josh Downs",
+   "short": "Downs",
+   "pos": "WR",
+   "role": "Wide receiver (slot)",
+   "age": 25,
+   "ht": "5'9",
+   "wt": 171,
+   "exp": 4,
+   "col": "North Carolina",
+   "st": [
+    [
+     "234",
+     "Receiving yards"
+    ],
+    [
+     "20",
+     "Receptions"
+    ],
+    [
+     "1",
+     "Receiving TDs"
+    ]
+   ],
    "x": 19,
    "y": 54,
-   "bk": "Jalen Royals",
-   "note": "Fourth‑most receiving yards on the team with 381."
+   "bk": "Jalen Royals"
   },
   {
    "u": "def",
