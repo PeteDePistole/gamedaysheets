@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-22T06:00:27+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-22T09:25:07+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Patriots fell to 7‑6 after a 10‑9 loss to Minnesota",
-   "Andy Borregales improved field‑goal percentage to 85.7% (18/21)",
-   "Rhamondre Stevenson listed as questionable with a knee issue",
-   "DeMario Douglas moved to questionable with an ankle injury",
-   "Matt Pryor and Morgan Moses added to the injury report"
+   "Week 15: Beat KC 23–20; now 8–6"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "AFC East",
   "coach": "Mike Vrabel",
   "season": 2026,
-  "record": "7–6",
+  "record": "8–6",
   "ppg": "22.4",
-  "papg": "22.0",
+  "papg": "21.9",
   "color": "#002a5c",
   "color2": "#c60c30"
  },
  "next": {
-  "week": 15,
-  "opp": "KC",
-  "title": "Kansas City Chiefs (9–4)",
-  "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
-  "short": "LIVE",
-  "kick": "2026-12-22T01:15Z"
+  "week": 16,
+  "opp": "NYJ",
+  "title": "New York Jets (5–9)",
+  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T18:00Z"
  },
  "games": [
   {
@@ -210,15 +206,13 @@
    "wk": 15,
    "opp": "@KC",
    "id": "401873139",
-   "label": "LIVE",
-   "kick": "2026-12-22T01:15Z",
-   "upcoming": true,
-   "head": "Patriots aim to snap skid at Chiefs",
-   "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
-   "preview": [
-    "New England (7‑6) travels to Arrowhead to face the 9‑4 Chiefs, a game that could determine AFC East seeding and keep the Patriots in the playoff hunt.",
-    "Key matchups include DeVito versus Patrick Mahomes and the Patriots' run game with Rhamondre Stevenson against Kansas City’s stout defensive line anchored by Jeffrey Bassa (questionable, ankle).",
-    "Injury concerns for New England: DeMario Douglas (WR, ankle), Stevenson (RB, knee), Matt Pryor (OT, thumb) and Morgan Moses (OT, knee) are all listed as questionable."
+   "pf": 23,
+   "pa": 20,
+   "head": "Tommy DeVito throws for 255 yards, 2 TDs",
+   "recap": [
+    "The New England Patriots beat the Kansas City Chiefs 23–20 at Arrowhead Stadium.",
+    "Patriots: Tommy DeVito 23/36, 255 yds, 2 TD; Rhamondre Stevenson 23 car, 81 yds; Eli Raridon 3 rec, 75 yds, 1 TD.",
+    "Record after the game: 8–6."
    ]
   },
   {
@@ -227,8 +221,13 @@
    "id": "401873151",
    "label": "SUN 12/27",
    "kick": "2026-12-27T18:00Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "at New York Jets (5–9)",
+   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
+   "preview": [
+    "The New England Patriots (8–6) visit the New York Jets (5–9) at MetLife Stadium.",
+    "New England Patriots: 2nd in AFC East. New York Jets: 3rd in AFC East."
+   ]
   },
   {
    "wk": 17,
@@ -262,11 +261,11 @@
    "col": "Illinois",
    "st": [
     [
-     "748",
+     "1,003",
      "Passing yards"
     ],
     [
-     "5",
+     "7",
      "Passing TDs"
     ],
     [
@@ -274,7 +273,7 @@
      "Interceptions"
     ],
     [
-     "67",
+     "69",
      "Rushing yards"
     ]
    ],
@@ -297,7 +296,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "638",
+     "719",
      "Rushing yards"
     ],
     [
@@ -305,11 +304,11 @@
      "Rushing TDs"
     ],
     [
-     "39",
+     "43",
      "Receptions"
     ],
     [
-     "315",
+     "358",
      "Receiving yards"
     ]
    ],
@@ -332,15 +331,15 @@
    "col": "Arkansas",
    "st": [
     [
-     "497",
+     "537",
      "Receiving yards"
     ],
     [
-     "44",
+     "49",
      "Receptions"
     ],
     [
-     "3",
+     "4",
      "Receiving TDs"
     ]
    ],
@@ -450,11 +449,11 @@
    "col": "Nevada",
    "st": [
     [
-     "344",
+     "371",
      "Receiving yards"
     ],
     [
-     "19",
+     "22",
      "Receptions"
     ],
     [
@@ -480,11 +479,11 @@
    "col": "North Carolina",
    "st": [
     [
-     "381",
+     "414",
      "Receiving yards"
     ],
     [
-     "33",
+     "38",
      "Receptions"
     ],
     [
@@ -510,11 +509,11 @@
    "col": "Liberty",
    "st": [
     [
-     "583",
+     "608",
      "Receiving yards"
     ],
     [
-     "42",
+     "44",
      "Receptions"
     ],
     [
@@ -541,7 +540,7 @@
    "col": "Penn State",
    "st": [
     [
-     "12",
+     "13",
      "Tackles"
     ]
    ],
@@ -563,7 +562,7 @@
    "col": "NC State",
    "st": [
     [
-     "30",
+     "34",
      "Tackles"
     ],
     [
@@ -590,7 +589,7 @@
    "col": "Louisiana Tech",
    "st": [
     [
-     "32",
+     "37",
      "Tackles"
     ],
     [
@@ -616,11 +615,11 @@
    "col": "Cal Poly",
    "st": [
     [
-     "39",
+     "44",
      "Tackles"
     ],
     [
-     "8.5",
+     "9.5",
      "Sacks"
     ]
    ],
@@ -642,7 +641,7 @@
    "col": "Idaho",
    "st": [
     [
-     "103",
+     "112",
      "Tackles"
     ],
     [
@@ -668,7 +667,7 @@
    "col": "Western Michigan",
    "st": [
     [
-     "85",
+     "92",
      "Tackles"
     ],
     [
@@ -694,7 +693,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "32",
+     "35",
      "Tackles"
     ],
     [
@@ -720,7 +719,7 @@
    "col": "Auburn",
    "st": [
     [
-     "30",
+     "34",
      "Tackles"
     ]
    ],
@@ -742,7 +741,7 @@
    "col": "California",
    "st": [
     [
-     "57",
+     "63",
      "Tackles"
     ],
     [
@@ -768,7 +767,7 @@
    "col": "Middle Tennessee",
    "st": [
     [
-     "72",
+     "76",
      "Tackles"
     ],
     [
@@ -795,7 +794,7 @@
    "col": "Oregon",
    "st": [
     [
-     "49",
+     "51",
      "Tackles"
     ],
     [
@@ -914,7 +913,7 @@
     "col": "Cincinnati",
     "st": [
      [
-      "324",
+      "346",
       "Rushing yards"
      ],
      [
@@ -930,7 +929,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 324 rush yds"
+    "desc": "RB · 346 rush yds"
    },
    {
     "u": "off",
@@ -946,19 +945,19 @@
     "col": "Notre Dame",
     "st": [
      [
-      "361",
+      "436",
       "Receiving yards"
      ],
      [
-      "22",
+      "25",
       "Receptions"
      ],
      [
-      "3",
+      "4",
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 361 rec yds"
+    "desc": "TE · 436 rec yds"
    },
    {
     "u": "off",
@@ -1065,7 +1064,7 @@
     "col": "Miami",
     "st": [
      [
-      "13",
+      "15",
       "Tackles"
      ],
      [
@@ -1073,7 +1072,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 13 tackles"
+    "desc": "DE · 15 tackles"
    },
    {
     "u": "def",
@@ -1144,11 +1143,11 @@
     "col": "UCLA",
     "st": [
      [
-      "26",
+      "27",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 26 tackles"
+    "desc": "ILB · 27 tackles"
    },
    {
     "u": "def",
@@ -1184,11 +1183,11 @@
     "col": "Illinois",
     "st": [
      [
-      "37",
+      "41",
       "Tackles"
      ],
      [
-      "4.5",
+      "5.5",
       "Sacks"
      ],
      [
@@ -1196,7 +1195,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "OLB · 37 tackles"
+    "desc": "OLB · 41 tackles"
    },
    {
     "u": "def",
@@ -1229,33 +1228,33 @@
   "receiving": [
    [
     "DeMario Douglas",
-    583
+    608
    ],
    [
     "Hunter Henry",
-    497
-   ],
-   [
-    "Mack Hollins",
-    381
+    537
    ],
    [
     "Eli Raridon",
-    361
+    436
+   ],
+   [
+    "Mack Hollins",
+    414
    ],
    [
     "Romeo Doubs",
-    344
+    371
    ]
   ],
   "rushing": [
    [
     "Rhamondre Stevenson",
-    638
+    719
    ],
    [
     "Corey Kiner",
-    324
+    346
    ],
    [
     "Drake Maye",
@@ -1267,21 +1266,21 @@
    ],
    [
     "Tommy DeVito",
-    67
+    69
    ]
   ]
  },
  "kpis": [
   [
-   "352.2",
+   "353.6",
    "passing yards per game"
   ],
   [
-   "114.2",
+   "114.4",
    "rushing yards per game"
   ],
   [
-   "31",
+   "33",
    "sacks by the defense"
   ],
   [
@@ -1291,41 +1290,21 @@
  ],
  "trivia": [
   [
-   "7‑6",
-   "current record after week 14"
-  ],
-  [
-   "5",
-   "point differential (+5) for the season"
-  ],
-  [
-   "31",
-   "sacks recorded by the defense"
-  ],
-  [
-   "17",
-   "total takeaways (11 INT, 6 FR)"
-  ],
-  [
-   "85.7%",
-   "field‑goal success rate"
-  ],
-  [
-   "4‑2",
-   "home record"
-  ],
-  [
-   "+5",
-   "point differential (291 scored, 286 allowed)"
+   "+8",
+   "point differential (314 scored, 306 allowed)"
   ],
   [
    "4–2",
    "at home"
   ],
   [
-   "3–4",
+   "4–4",
    "on the road"
+  ],
+  [
+   "87.5%",
+   "field goals made (21 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

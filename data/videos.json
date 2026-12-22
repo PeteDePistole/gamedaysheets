@@ -569,7 +569,9 @@
     "highlights": "iV5xpvlL5TA"
    },
    "15": {
-    "preview": "Q1Fm0ya6qeI"
+    "preview": "Q1Fm0ya6qeI",
+    "hlRank": 3,
+    "highlights": "twapPFezhe0"
    }
   },
   "NE": {
@@ -638,7 +640,9 @@
     "highlights": "79_H9Smw_rM"
    },
    "15": {
-    "preview": "Q1Fm0ya6qeI"
+    "preview": "Q1Fm0ya6qeI",
+    "hlRank": 3,
+    "highlights": "twapPFezhe0"
    }
   },
   "SEA": {
@@ -2283,6 +2287,6 @@
    }
   }
  },
- "scanned": "2026-12-22T02:31:25Z",
+ "scanned": "2026-12-22T04:57:57Z",
  "full": true
 }

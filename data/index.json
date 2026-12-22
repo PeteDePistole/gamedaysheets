@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:00:27+02:00",
+ "updated": "2026-12-22T09:25:07+02:00",
  "season": 2026,
  "teams": [
   {
@@ -174,7 +174,7 @@
    "short": "Chiefs",
    "location": "Kansas City",
    "division": "AFC West",
-   "record": "9–4",
+   "record": "9–5",
    "standing": "2nd in AFC West",
    "color": "#e31837",
    "color2": "#ffb612"
@@ -240,7 +240,7 @@
    "short": "Patriots",
    "location": "New England",
    "division": "AFC East",
-   "record": "7–6",
+   "record": "8–6",
    "standing": "2nd in AFC East",
    "color": "#002a5c",
    "color2": "#c60c30"
@@ -358,168 +358,120 @@
  ],
  "round": {
   "type": 2,
-  "week": 15,
-  "label": "Week 15",
+  "week": 16,
+  "label": "Week 16",
   "games": [
    {
-    "date": "2026-12-18T01:15Z",
-    "home": "LAC",
-    "away": "SF",
-    "tv": "Prime Video",
-    "state": "post",
-    "hs": 21,
-    "as": 31,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-19T22:00Z",
+    "date": "2026-12-25T01:15Z",
     "home": "PHI",
-    "away": "SEA",
+    "away": "HOU",
+    "tv": "Prime Video",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-25T18:00Z",
+    "home": "CHI",
+    "away": "GB",
+    "tv": "Netflix",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-25T21:30Z",
+    "home": "DEN",
+    "away": "BUF",
+    "tv": "Netflix",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-26T01:15Z",
+    "home": "SEA",
+    "away": "LAR",
     "tv": "Fox",
-    "state": "post",
-    "hs": 17,
-    "as": 25,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-20T01:20Z",
-    "home": "BUF",
-    "away": "CHI",
+    "date": "2026-12-26T21:30Z",
+    "home": "IND",
+    "away": "CIN",
+    "tv": "NFL Net",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-27T01:00Z",
+    "home": "MIN",
+    "away": "WAS",
+    "tv": "NFL Net",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-27T18:00Z",
+    "home": "ATL",
+    "away": "TB",
     "tv": "CBS",
-    "state": "post",
-    "hs": 34,
-    "as": 28,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-20T18:00Z",
-    "home": "GB",
-    "away": "MIA",
+    "date": "2026-12-27T18:00Z",
+    "home": "MIA",
+    "away": "LAC",
     "tv": "Fox",
-    "state": "post",
-    "hs": 28,
-    "as": 7,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-20T18:00Z",
-    "home": "TEN",
-    "away": "IND",
+    "date": "2026-12-27T18:00Z",
+    "home": "NO",
+    "away": "ARI",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-27T18:00Z",
+    "home": "NYJ",
+    "away": "NE",
     "tv": "CBS",
-    "state": "post",
-    "hs": 20,
-    "as": 14,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-20T18:00Z",
-    "home": "NYG",
+    "date": "2026-12-27T18:00Z",
+    "home": "PIT",
+    "away": "CAR",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-27T18:00Z",
+    "home": "BAL",
     "away": "CLE",
     "tv": "CBS",
-    "state": "post",
-    "hs": 21,
-    "as": 13,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-20T18:00Z",
-    "home": "PIT",
-    "away": "BAL",
-    "tv": "CBS",
-    "state": "post",
-    "hs": 13,
-    "as": 13,
-    "detail": "Final/OT"
-   },
-   {
-    "date": "2026-12-20T18:00Z",
-    "home": "TB",
-    "away": "NO",
-    "tv": "Fox",
-    "state": "post",
-    "hs": 20,
-    "as": 32,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-20T18:00Z",
-    "home": "WAS",
-    "away": "ATL",
-    "tv": "Fox",
-    "state": "post",
-    "hs": 21,
-    "as": 22,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-20T18:00Z",
-    "home": "CAR",
-    "away": "CIN",
-    "tv": "Fox",
-    "state": "post",
-    "hs": 45,
-    "as": 20,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-20T18:00Z",
-    "home": "HOU",
-    "away": "JAX",
-    "tv": "CBS",
-    "state": "post",
-    "hs": 10,
-    "as": 16,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-20T21:05Z",
-    "home": "ARI",
-    "away": "NYJ",
-    "tv": "Fox",
-    "state": "post",
-    "hs": 14,
-    "as": 35,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-20T21:25Z",
+    "date": "2026-12-27T21:05Z",
     "home": "LV",
-    "away": "DEN",
-    "tv": "CBS",
-    "state": "post",
-    "hs": 30,
-    "as": 31,
-    "detail": "Final"
+    "away": "TEN",
+    "tv": "Fox",
+    "state": "pre"
    },
    {
-    "date": "2026-12-20T21:25Z",
-    "home": "LAR",
-    "away": "DAL",
-    "tv": "CBS",
-    "state": "post",
-    "hs": 30,
-    "as": 23,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-21T01:20Z",
-    "home": "MIN",
-    "away": "DET",
-    "tv": "NBC",
-    "state": "post",
-    "hs": 24,
-    "as": 27,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-22T01:15Z",
+    "date": "2026-12-27T21:25Z",
     "home": "KC",
-    "away": "NE",
+    "away": "SF",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-28T01:20Z",
+    "home": "DAL",
+    "away": "JAX",
+    "tv": "NBC",
+    "state": "pre"
+   },
+   {
+    "date": "2026-12-29T01:15Z",
+    "home": "DET",
+    "away": "NYG",
     "tv": "ESPN",
-    "state": "in",
-    "hs": 20,
-    "as": 16,
-    "detail": "2:00 - 4th"
+    "state": "pre"
    }
   ],
   "bye": []

@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-22T06:00:27+02:00",
-  "status": "Before Week 15",
+  "updated": "2026-12-22T09:25:07+02:00",
+  "status": "Before Week 16",
   "changes": [
-   "Chiefs fell to 9-4 after a 30-20 loss at Cincinnati",
-   "Home record remains perfect at 5-0",
-   "Road record sits at 4-4 after the recent road defeat",
-   "Defense has accumulated 27 sacks and 16 takeaways this season",
-   "Mahomes threw multiple interceptions in consecutive games for the first time since 2021"
+   "Week 15: Lost to NE 20–23; now 9–5",
+   "Felix Anudike-Uzomah (DE) now listed Doubtful"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC West",
   "coach": "Andy Reid",
   "season": 2026,
-  "record": "9–4",
-  "ppg": "24.5",
-  "papg": "16.6",
+  "record": "9–5",
+  "ppg": "24.1",
+  "papg": "17.1",
   "color": "#e31837",
   "color2": "#ffb612"
  },
  "next": {
-  "week": 15,
-  "opp": "NE",
-  "title": "New England Patriots (7–6)",
-  "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
-  "short": "LIVE",
-  "kick": "2026-12-22T01:15Z"
+  "week": 16,
+  "opp": "SF",
+  "title": "San Francisco 49ers (13–1)",
+  "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
+  "short": "SUN 12/27",
+  "kick": "2026-12-27T21:25Z"
  },
  "games": [
   {
@@ -210,15 +207,13 @@
    "wk": 15,
    "opp": "NE",
    "id": "401873139",
-   "label": "LIVE",
-   "kick": "2026-12-22T01:15Z",
-   "upcoming": true,
-   "head": "Chiefs host Patriots in a battle for AFC West positioning",
-   "when": "Mon, Dec 21 · 8:15 PM ET · ESPN",
-   "preview": [
-    "Kansas City (9-4) stays second in the AFC West as they welcome New England (7-6) at Arrowhead. A win would keep the Chiefs within one game of the division lead and solidify their playoff seeding.",
-    "Key matchups include Mahomes versus Patriots safety Kyle Dugger and Travis Kelce testing New England’s secondary. The Chiefs’ defensive line, led by George Karlaftis (9.5 sacks), will look to pressure the questionable Patriots quarterback Tommy DeVito.",
-    "Injury updates: Chiefs linebacker Jeffrey Bassa is listed as questionable with an ankle injury, while the Patriots have several questionables on offense, including RB Rhamondre Stevenson (knee) and WR DeMario Douglas (ankle)."
+   "pf": 20,
+   "pa": 23,
+   "head": "Kenneth Walker III runs for 113 yards, 2 TDs",
+   "recap": [
+    "The Kansas City Chiefs fell to the New England Patriots 23–20 at Arrowhead Stadium.",
+    "Chiefs: Patrick Mahomes 13/27, 109 yds; Kenneth Walker III 25 car, 113 yds, 2 TD; Travis Kelce 5 rec, 62 yds.",
+    "Record after the game: 9–5."
    ]
   },
   {
@@ -227,8 +222,13 @@
    "id": "401873153",
    "label": "SUN 12/27",
    "kick": "2026-12-27T21:25Z",
-   "future": true,
-   "when": "Sun, Dec 27 · 4:25 PM ET · CBS"
+   "upcoming": true,
+   "head": "vs. San Francisco 49ers (13–1)",
+   "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
+   "preview": [
+    "The Kansas City Chiefs (9–5) host the San Francisco 49ers (13–1) at Arrowhead Stadium.",
+    "Kansas City Chiefs: 2nd in AFC West. San Francisco 49ers: 1st in NFC West."
+   ]
   },
   {
    "wk": 17,
@@ -262,7 +262,7 @@
    "col": "Texas Tech",
    "st": [
     [
-     "3,441",
+     "3,550",
      "Passing yards"
     ],
     [
@@ -274,7 +274,7 @@
      "Interceptions"
     ],
     [
-     "150",
+     "171",
      "Rushing yards"
     ]
    ],
@@ -297,19 +297,19 @@
    "col": "Michigan State",
    "st": [
     [
-     "991",
+     "1,104",
      "Rushing yards"
     ],
     [
-     "8",
+     "10",
      "Rushing TDs"
     ],
     [
-     "32",
+     "33",
      "Receptions"
     ],
     [
-     "228",
+     "233",
      "Receiving yards"
     ]
    ],
@@ -332,11 +332,11 @@
    "col": "Cincinnati",
    "st": [
     [
-     "771",
+     "833",
      "Receiving yards"
     ],
     [
-     "55",
+     "60",
      "Receptions"
     ],
     [
@@ -449,11 +449,11 @@
    "col": "SMU",
    "st": [
     [
-     "523",
+     "530",
      "Receiving yards"
     ],
     [
-     "45",
+     "47",
      "Receptions"
     ],
     [
@@ -480,11 +480,11 @@
    "col": "North Carolina",
    "st": [
     [
-     "228",
+     "234",
      "Receiving yards"
     ],
     [
-     "19",
+     "20",
      "Receptions"
     ],
     [
@@ -510,11 +510,11 @@
    "col": "Texas",
    "st": [
     [
-     "371",
+     "381",
      "Receiving yards"
     ],
     [
-     "38",
+     "39",
      "Receptions"
     ],
     [
@@ -541,7 +541,7 @@
    "col": "Purdue",
    "st": [
     [
-     "49",
+     "52",
      "Tackles"
     ],
     [
@@ -572,11 +572,11 @@
    "col": "Mississippi State",
    "st": [
     [
-     "27",
+     "32",
      "Tackles"
     ],
     [
-     "5.5",
+     "8.0",
      "Sacks"
     ]
    ],
@@ -599,7 +599,7 @@
    "col": "BYU",
    "st": [
     [
-     "29",
+     "30",
      "Tackles"
     ]
    ],
@@ -621,14 +621,15 @@
    "col": "Kansas State",
    "st": [
     [
-     "22",
+     "24",
      "Tackles"
     ],
     [
-     "1.0",
+     "1.5",
      "Sacks"
     ]
    ],
+   "inj": "Doubtful · Elbow",
    "x": 74,
    "y": 40,
    "bk": "R Mason Thomas"
@@ -647,8 +648,12 @@
    "col": "Notre Dame",
    "st": [
     [
-     "113",
+     "120",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 30,
@@ -669,7 +674,7 @@
    "col": "Missouri",
    "st": [
     [
-     "128",
+     "139",
      "Tackles"
     ],
     [
@@ -718,7 +723,7 @@
    "col": "California",
    "st": [
     [
-     "51",
+     "59",
      "Tackles"
     ],
     [
@@ -748,7 +753,7 @@
    "col": "Virginia Tech",
    "st": [
     [
-     "56",
+     "65",
      "Tackles"
     ],
     [
@@ -774,7 +779,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "51",
+     "57",
      "Tackles"
     ],
     [
@@ -800,7 +805,7 @@
    "col": "LSU",
    "st": [
     [
-     "38",
+     "44",
      "Tackles"
     ],
     [
@@ -881,11 +886,11 @@
    "col": "North Carolina",
    "st": [
     [
-     "228",
+     "234",
      "Receiving yards"
     ],
     [
-     "19",
+     "20",
      "Receptions"
     ]
    ],
@@ -930,7 +935,7 @@
     "col": "Nebraska",
     "st": [
      [
-      "391",
+      "410",
       "Rushing yards"
      ],
      [
@@ -946,7 +951,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 391 rush yds"
+    "desc": "RB · 410 rush yds"
    },
    {
     "u": "off",
@@ -962,11 +967,11 @@
     "col": "Duke",
     "st": [
      [
-      "289",
+      "299",
       "Receiving yards"
      ],
      [
-      "26",
+      "28",
       "Receptions"
      ],
      [
@@ -974,7 +979,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 289 rec yds"
+    "desc": "TE · 299 rec yds"
    },
    {
     "u": "off",
@@ -1050,11 +1055,11 @@
     "col": "Cincinnati",
     "st": [
      [
-      "222",
+      "231",
       "Receiving yards"
      ],
      [
-      "13",
+      "14",
       "Receptions"
      ],
      [
@@ -1062,7 +1067,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 222 rec yds"
+    "desc": "WR · 231 rec yds"
    }
   ],
   "def": [
@@ -1080,7 +1085,7 @@
     "col": "Louisville",
     "st": [
      [
-      "44",
+      "47",
       "Tackles"
      ],
      [
@@ -1088,7 +1093,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 44 tackles"
+    "desc": "DE · 47 tackles"
    },
    {
     "u": "def",
@@ -1144,7 +1149,7 @@
     "col": "Oklahoma",
     "st": [
      [
-      "10",
+      "12",
       "Tackles"
      ],
      [
@@ -1152,7 +1157,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 10 tackles"
+    "desc": "DE · 12 tackles"
    },
    {
     "u": "def",
@@ -1168,7 +1173,7 @@
     "col": "South Dakota",
     "st": [
      [
-      "36",
+      "38",
       "Tackles"
      ],
      [
@@ -1176,7 +1181,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "MLB · 36 tackles"
+    "desc": "MLB · 38 tackles"
    },
    {
     "u": "def",
@@ -1192,11 +1197,11 @@
     "col": "TCU",
     "st": [
      [
-      "13",
+      "15",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 13 tackles"
+    "desc": "OLB · 15 tackles"
    },
    {
     "u": "def",
@@ -1212,11 +1217,11 @@
     "col": "Oregon",
     "st": [
      [
-      "15",
+      "16",
       "Tackles"
      ]
     ],
-    "desc": "CB · 15 tackles"
+    "desc": "CB · 16 tackles"
    },
    {
     "u": "def",
@@ -1232,11 +1237,11 @@
     "col": "Washington State",
     "st": [
      [
-      "39",
+      "40",
       "Tackles"
      ]
     ],
-    "desc": "SS · 39 tackles"
+    "desc": "SS · 40 tackles"
    }
   ],
   "st": []
@@ -1245,11 +1250,11 @@
   "receiving": [
    [
     "Travis Kelce",
-    771
+    833
    ],
    [
     "Rashee Rice",
-    523
+    530
    ],
    [
     "Emmett Johnson",
@@ -1257,25 +1262,25 @@
    ],
    [
     "Xavier Worthy",
-    371
+    381
    ],
    [
     "Noah Gray",
-    289
+    299
    ]
   ],
   "rushing": [
    [
     "Kenneth Walker III",
-    991
+    1104
    ],
    [
     "Emmett Johnson",
-    391
+    410
    ],
    [
     "Patrick Mahomes",
-    150
+    171
    ],
    [
     "Jaydn Ott",
@@ -1289,59 +1294,43 @@
  },
  "kpis": [
   [
-   "386.6",
+   "378.3",
    "passing yards per game"
   ],
   [
-   "121.9",
+   "124.7",
    "rushing yards per game"
   ],
   [
-   "27",
+   "31",
    "sacks by the defense"
   ],
   [
-   "16",
-   "takeaways (9 INT, 7 fumble recoveries)"
+   "17",
+   "takeaways (9 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "9-4",
-   "current overall record"
+   "+99",
+   "point differential (338 scored, 239 allowed)"
   ],
   [
-   "5-0",
-   "perfect home record"
-  ],
-  [
-   "27",
-   "sacks recorded by the defense"
-  ],
-  [
-   "16",
-   "total takeaways (9 INT, 7 fumbles)"
-  ],
-  [
-   "+102",
-   "point differential (318 scored, 216 allowed)"
-  ],
-  [
-   "69.0%",
-   "field goal success rate (20 of 29)"
-  ],
-  [
-   "+102",
-   "point differential (318 scored, 216 allowed)"
-  ],
-  [
-   "5–0",
+   "5–1",
    "at home"
   ],
   [
    "4–4",
    "on the road"
+  ],
+  [
+   "2",
+   "straight losses"
+  ],
+  [
+   "68.8%",
+   "field goals made (22 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }
