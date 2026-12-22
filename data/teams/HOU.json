@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T11:59:47+02:00",
+  "updated": "2026-12-22T15:15:19+02:00",
   "status": "Before Week 16",
   "changes": [
    "Will Anderson Jr. now listed as Questionable",
@@ -421,7 +421,7 @@
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Out",
+   "inj": "Questionable · Ankle",
    "x": 60,
    "y": 48,
    "bk": "Febechi Nwaiwu"
@@ -733,7 +733,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable",
    "x": 7,
    "y": 40,
    "bk": "Jaylin Smith",
@@ -977,7 +977,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Questionable · Concussion",
     "desc": "TE · 84 rec yds"
    },
    {
@@ -1102,7 +1102,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR) · Left Knee",
+    "inj": "Injured reserve (IR)",
     "desc": "DE · 13 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T11:59:47+02:00",
+  "updated": "2026-12-22T15:15:19+02:00",
   "status": "Before Week 16",
   "changes": [
    "Jaguars improved to 10‑4 after beating Houston 16‑10",
@@ -284,7 +284,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Questionable · concussion",
    "x": 50,
    "y": 70,
    "bk": "Quinn Ewers"
@@ -1194,7 +1194,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Questionable · Concussion",
     "desc": "OLB · 15 tackles"
    },
    {
@@ -1215,7 +1215,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Foot",
+    "inj": "Questionable · Foot",
     "desc": "SS · 16 tackles"
    }
   ],
