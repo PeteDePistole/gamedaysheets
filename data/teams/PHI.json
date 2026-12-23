@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T17:59:39+02:00",
+  "updated": "2026-12-23T21:06:28+02:00",
   "status": "Before Week 16",
   "changes": [
    "QB Joe Milton III moved to doubtful with a left‑ankle injury",
@@ -255,39 +255,37 @@
  "players": [
   {
    "u": "off",
-   "n": 14,
-   "name": "Joe Milton III",
-   "short": "Milton III",
+   "n": 16,
+   "name": "Tanner McKee",
+   "short": "McKee",
    "pos": "QB",
    "role": "Quarterback",
    "age": 26,
-   "ht": "6'5",
-   "wt": 236,
-   "exp": 3,
-   "col": "Tennessee",
+   "ht": "6'6",
+   "wt": 231,
+   "exp": 4,
+   "col": "Stanford",
    "st": [
     [
-     "1,100",
+     "704",
      "Passing yards"
     ],
     [
-     "6",
+     "2",
      "Passing TDs"
     ],
     [
-     "4",
+     "3",
      "Interceptions"
     ],
     [
-     "128",
+     "46",
      "Rushing yards"
     ]
    ],
-   "inj": "Doubtful · left ankle",
    "x": 50,
    "y": 70,
-   "bk": "Tanner McKee",
-   "note": "1,100 passing yards and 6 TDs this season"
+   "bk": "Cole Payton"
   },
   {
    "u": "off",
@@ -904,35 +902,18 @@
   "off": [
    {
     "u": "off",
-    "n": 16,
-    "name": "Tanner McKee",
-    "short": "McKee",
+    "n": 18,
+    "name": "Cole Payton",
+    "short": "Payton",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 26,
-    "ht": "6'6",
-    "wt": 231,
-    "exp": 4,
-    "col": "Stanford",
-    "st": [
-     [
-      "704",
-      "Passing yards"
-     ],
-     [
-      "2",
-      "Passing TDs"
-     ],
-     [
-      "3",
-      "Interceptions"
-     ],
-     [
-      "46",
-      "Rushing yards"
-     ]
-    ],
-    "desc": "QB · 704 pass yds"
+    "age": 24,
+    "ht": "6'2",
+    "wt": 232,
+    "exp": 0,
+    "col": "North Dakota State",
+    "st": [],
+    "desc": "QB"
    },
    {
     "u": "off",

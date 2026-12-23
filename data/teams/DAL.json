@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T17:59:39+02:00",
+  "updated": "2026-12-23T21:06:28+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to the Rams 23-30, falling to 5-9",
@@ -327,34 +327,33 @@
   },
   {
    "u": "off",
-   "n": 87,
-   "name": "Jake Ferguson",
-   "short": "Ferguson",
+   "n": 89,
+   "name": "Brevyn Spann-Ford",
+   "short": "Spann-Ford",
    "pos": "TE",
    "role": "Tight end",
-   "age": 27,
-   "ht": "6'5",
-   "wt": 250,
-   "exp": 5,
-   "col": "Wisconsin",
+   "age": 26,
+   "ht": "6'6",
+   "wt": 265,
+   "exp": 3,
+   "col": "Minnesota",
    "st": [
     [
-     "136",
+     "226",
      "Receiving yards"
     ],
     [
-     "19",
+     "22",
      "Receptions"
     ],
     [
-     "4",
+     "1",
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · left knee MCL",
    "x": 80,
    "y": 48,
-   "bk": "Brevyn Spann-Ford"
+   "bk": "Luke Schoonmaker"
   },
   {
    "u": "off",
@@ -951,31 +950,27 @@
    },
    {
     "u": "off",
-    "n": 89,
-    "name": "Brevyn Spann-Ford",
-    "short": "Spann-Ford",
+    "n": 86,
+    "name": "Luke Schoonmaker",
+    "short": "Schoonmaker",
     "pos": "TE",
     "role": "Tight end",
-    "age": 26,
-    "ht": "6'6",
-    "wt": 265,
-    "exp": 3,
-    "col": "Minnesota",
+    "age": 28,
+    "ht": "6'5",
+    "wt": 250,
+    "exp": 4,
+    "col": "Michigan",
     "st": [
      [
-      "226",
+      "67",
       "Receiving yards"
      ],
      [
-      "22",
+      "6",
       "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
      ]
     ],
-    "desc": "TE · 226 rec yds"
+    "desc": "TE · 67 rec yds"
    },
    {
     "u": "off",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T17:59:39+02:00",
+  "updated": "2026-12-23T21:06:28+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 5‑9 after loss to Saints",
@@ -320,7 +320,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · personal",
+   "inj": "Doubtful · personal",
    "x": 62,
    "y": 71,
    "bk": "Sean Tucker",
@@ -359,22 +359,20 @@
   },
   {
    "u": "off",
-   "n": 78,
-   "name": "Tristan Wirfs",
-   "short": "Wirfs",
+   "n": 70,
+   "name": "Benjamin Chukwuma",
+   "short": "Chukwuma",
    "pos": "LT",
    "role": "Left tackle",
-   "age": 27,
-   "ht": "6'5",
-   "wt": 320,
-   "exp": 7,
-   "col": "Iowa",
+   "age": 25,
+   "ht": "6'6",
+   "wt": 310,
+   "exp": 2,
+   "col": "Georgia State",
    "st": [],
-   "inj": "Questionable · knee",
    "x": 30,
    "y": 48,
-   "bk": "Benjamin Chukwuma",
-   "note": "Starting left tackle, now questionable with a knee issue"
+   "bk": "Justin Skule"
   },
   {
    "u": "off",
@@ -442,7 +440,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Benjamin Chukwuma"
+   "bk": "Justin Skule"
   },
   {
    "u": "off",
@@ -563,29 +561,20 @@
   },
   {
    "u": "def",
-   "n": 50,
-   "name": "Vita Vea",
-   "short": "Vea",
+   "n": 92,
+   "name": "Elijah Simmons",
+   "short": "Simmons",
    "pos": "NT",
    "role": "Nose tackle",
-   "age": 31,
-   "ht": "6'4",
-   "wt": 347,
-   "exp": 9,
-   "col": "Washington",
-   "st": [
-    [
-     "26",
-     "Tackles"
-    ],
-    [
-     "2.5",
-     "Sacks"
-    ]
-   ],
+   "age": 25,
+   "ht": "6'1",
+   "wt": 335,
+   "exp": 2,
+   "col": "Tennessee",
+   "st": [],
    "x": 50,
    "y": 40,
-   "bk": "Elijah Simmons"
+   "bk": "Vita Vea"
   },
   {
    "u": "def",
@@ -1017,17 +1006,18 @@
    },
    {
     "u": "off",
-    "n": 70,
-    "name": "Benjamin Chukwuma",
-    "short": "Chukwuma",
+    "n": 77,
+    "name": "Justin Skule",
+    "short": "Skule",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 25,
+    "age": 30,
     "ht": "6'6",
-    "wt": 310,
-    "exp": 2,
-    "col": "Georgia State",
+    "wt": 315,
+    "exp": 7,
+    "col": "Vanderbilt",
     "st": [],
+    "inj": "Questionable",
     "desc": "LT"
    },
    {
@@ -1106,7 +1096,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Out · Left Ankle",
+    "inj": "Injured reserve (IR) · Left Ankle",
     "desc": "WR · 3 rec yds"
    }
   ],
@@ -1133,18 +1123,28 @@
    },
    {
     "u": "def",
-    "n": 92,
-    "name": "Elijah Simmons",
-    "short": "Simmons",
+    "n": 50,
+    "name": "Vita Vea",
+    "short": "Vea",
     "pos": "NT",
     "role": "Nose tackle",
-    "age": 25,
-    "ht": "6'1",
-    "wt": 335,
-    "exp": 2,
-    "col": "Tennessee",
-    "st": [],
-    "desc": "NT"
+    "age": 31,
+    "ht": "6'4",
+    "wt": 347,
+    "exp": 9,
+    "col": "Washington",
+    "st": [
+     [
+      "26",
+      "Tackles"
+     ],
+     [
+      "2.5",
+      "Sacks"
+     ]
+    ],
+    "inj": "Injured reserve (IR) · Undisclosed",
+    "desc": "NT · 26 tackles"
    },
    {
     "u": "def",
