@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T23:50:59+02:00",
+  "updated": "2026-12-23T03:22:21+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Detroit drops Vikings to 10‑4",
@@ -349,6 +349,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Chest",
    "x": 80,
    "y": 48,
    "bk": "Ben Yurosek",
@@ -968,6 +969,7 @@
       "Receiving yards"
      ]
     ],
+    "inj": "Questionable · Knee",
     "desc": "RB · 713 rush yds"
    },
    {
@@ -1234,6 +1236,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Questionable · Illness",
     "desc": "OLB · 13 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T23:50:59+02:00",
+  "updated": "2026-12-23T03:22:21+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win over Philadelphia moves Seattle to 9‑5",
@@ -384,6 +384,7 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 40,
    "y": 48,
    "bk": "Beau Stephens"
@@ -628,7 +629,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · shoulder",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr."
@@ -775,7 +775,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · knee",
    "x": 64,
    "y": 74,
    "bk": "Rodney Thomas II"
@@ -1196,7 +1195,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
     "desc": "ILB · 23 tackles"
    },
    {
@@ -1265,7 +1263,6 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable · Hamstring",
     "desc": "CB · 21 tackles"
    }
   ],

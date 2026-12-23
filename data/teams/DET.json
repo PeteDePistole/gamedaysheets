@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T23:50:59+02:00",
+  "updated": "2026-12-23T03:22:21+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lions improved to 11-3 after beating Minnesota 27-24",
@@ -500,7 +500,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "DeAndre Carter",
+   "bk": "Tom Kennedy",
    "note": "has 55 receptions for 917 receiving yards this season"
   },
   {
@@ -531,7 +531,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Tom Kennedy"
+   "bk": "Kendrick Law"
   },
   {
    "u": "def",
@@ -884,30 +884,35 @@
   },
   {
    "u": "st",
-   "n": 86,
-   "name": "DeAndre Carter",
-   "short": "Carter",
+   "n": 14,
+   "name": "Amon-Ra St. Brown",
+   "short": "St. Brown",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 33,
-   "ht": "5'8",
-   "wt": 188,
-   "exp": 9,
-   "col": "Sacramento State",
+   "age": 27,
+   "ht": "6'0",
+   "wt": 202,
+   "exp": 6,
+   "col": "USC",
    "st": [
     [
-     "5",
+     "1,125",
      "Receiving yards"
     ],
     [
-     "1",
+     "9",
+     "Rushing yards"
+    ],
+    [
+     "96",
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Abdomen",
+   "inj": "Questionable · right ribs",
    "x": 50,
    "y": 14,
-   "bk": "Amon-Ra St. Brown"
+   "bk": "Tay Martin",
+   "note": "questionable after exiting the Vikings game with right rib injury"
   }
  ],
  "bench": {

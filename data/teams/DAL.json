@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T23:50:59+02:00",
+  "updated": "2026-12-23T03:22:21+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to the Rams 23-30, falling to 5-9",
@@ -557,7 +557,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "LT Overton",
+   "bk": "Zacch Pickens",
    "note": "recorded 9 sacks, the most on the defensive line"
   },
   {
@@ -1065,28 +1065,18 @@
   "def": [
    {
     "u": "def",
-    "n": 99,
-    "name": "LT Overton",
-    "short": "Overton",
+    "n": 0,
+    "name": "Zacch Pickens",
+    "short": "Pickens",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 22,
-    "ht": "6'5",
-    "wt": 274,
-    "exp": 0,
-    "col": "Alabama",
-    "st": [
-     [
-      "16",
-      "Tackles"
-     ],
-     [
-      "1.0",
-      "Sacks"
-     ]
-    ],
-    "inj": "Injured reserve (IR) · Shoulder",
-    "desc": "DE · 16 tackles"
+    "age": 26,
+    "ht": "6'4",
+    "wt": 300,
+    "exp": 4,
+    "col": "South Carolina",
+    "st": [],
+    "desc": "DE"
    },
    {
     "u": "def",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T23:50:59+02:00",
+  "updated": "2026-12-23T03:22:21+02:00",
   "status": "Before Week 16",
   "changes": [
    "Will Anderson Jr. now listed as Questionable",
@@ -500,7 +500,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Hip",
    "x": 93,
    "y": 46,
    "bk": "Kayshon Boutte",
@@ -559,7 +558,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 26,
    "y": 40,
    "bk": "Dominique Robinson",
@@ -733,7 +731,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 7,
    "y": 40,
    "bk": "Jaylin Smith",
@@ -761,7 +758,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "M.J. Stewart"
@@ -1051,7 +1047,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Abdomen",
     "desc": "WR · 383 rec yds"
    },
    {
@@ -1171,7 +1167,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "DE · 25 tackles"
    },
    {

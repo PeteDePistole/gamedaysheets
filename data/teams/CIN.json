@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T23:50:59+02:00",
+  "updated": "2026-12-23T03:22:21+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Carolina drops record to 9-5",
@@ -285,7 +285,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Undisclosed",
+   "inj": "Questionable · Ribs",
    "x": 50,
    "y": 70,
    "bk": "Joe Flacco",
@@ -762,7 +762,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · neck",
    "x": 64,
    "y": 76,
    "bk": "Kyle Dugger"
@@ -953,6 +952,7 @@
       "Receiving yards"
      ]
     ],
+    "inj": "Questionable · Hip",
     "desc": "RB · 319 rush yds"
    },
    {
@@ -1054,6 +1054,7 @@
       "Receiving TDs"
      ]
     ],
+    "inj": "Questionable · Ribs",
     "desc": "WR · 49 rec yds"
    },
    {
@@ -1104,7 +1105,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out · Undisclosed",
+    "inj": "Out",
     "desc": "DE · 21 tackles"
    },
    {
