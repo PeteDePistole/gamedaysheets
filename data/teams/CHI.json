@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Buffalo 28‑34, dropping to 11‑3",
@@ -344,7 +344,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · left knee - MCL",
    "x": 80,
    "y": 48,
    "bk": "Sam Roush",
@@ -414,7 +413,6 @@
    "exp": 7,
    "col": "Ohio State",
    "st": [],
-   "inj": "Questionable · Ankle",
    "x": 60,
    "y": 48,
    "bk": "Luke Newman"
@@ -768,7 +766,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Concussion",
    "x": 64,
    "y": 76,
    "bk": "Skyler Thomas"
@@ -799,7 +797,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · ankle",
    "x": 36,
    "y": 80,
    "bk": "Elijah Hicks"
@@ -1115,7 +1112,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "DE · 40 tackles"
    },
    {

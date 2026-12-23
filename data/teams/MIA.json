@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Loss to Green Bay 7‑28 drops Miami to 1‑13",
@@ -439,7 +439,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Caedan Wallace"
+   "bk": "Alan Herron"
   },
   {
    "u": "off",
@@ -1032,6 +1032,21 @@
    },
    {
     "u": "off",
+    "n": 70,
+    "name": "Alan Herron",
+    "short": "Herron",
+    "pos": "RT",
+    "role": "Right tackle",
+    "age": 23,
+    "ht": "6'3",
+    "wt": 308,
+    "exp": 0,
+    "col": "Maryland",
+    "st": [],
+    "desc": "RT"
+   },
+   {
+    "u": "off",
     "n": 1,
     "name": "Jalen Tolbert",
     "short": "Tolbert",
@@ -1057,31 +1072,6 @@
      ]
     ],
     "desc": "WR · 174 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 88,
-    "name": "Jalen Reagor",
-    "short": "Reagor",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 27,
-    "ht": "5'11",
-    "wt": 197,
-    "exp": 7,
-    "col": "TCU",
-    "st": [
-     [
-      "6",
-      "Receiving yards"
-     ],
-     [
-      "1",
-      "Receptions"
-     ]
-    ],
-    "inj": "Questionable · Groin",
-    "desc": "WR · 6 rec yds"
    }
   ],
   "def": [

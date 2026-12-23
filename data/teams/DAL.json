@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to the Rams 23-30, falling to 5-9",
@@ -945,7 +945,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Knee - ACL + MCL",
     "desc": "RB · 163 rush yds"
    },
    {
@@ -1060,7 +1060,7 @@
   "def": [
    {
     "u": "def",
-    "n": 0,
+    "n": 98,
     "name": "Zacch Pickens",
     "short": "Pickens",
     "pos": "DE",
@@ -1068,7 +1068,7 @@
     "age": 26,
     "ht": "6'4",
     "wt": 300,
-    "exp": 4,
+    "exp": 3,
     "col": "South Carolina",
     "st": [],
     "desc": "DE"

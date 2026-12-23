@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
@@ -629,7 +629,7 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Adisa Isaac",
+   "bk": "Kaimon Rucker",
    "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
   },
   {
@@ -1125,16 +1125,16 @@
    },
    {
     "u": "def",
-    "n": 50,
-    "name": "Adisa Isaac",
-    "short": "Isaac",
+    "n": 56,
+    "name": "Kaimon Rucker",
+    "short": "Rucker",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 25,
-    "ht": "6'4",
-    "wt": 253,
-    "exp": 3,
-    "col": "Penn State",
+    "age": 24,
+    "ht": "6'2",
+    "wt": 265,
+    "exp": 1,
+    "col": "North Carolina",
     "st": [],
     "desc": "OLB"
    },

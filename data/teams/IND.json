@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
@@ -495,6 +495,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 93,
    "y": 46,
    "bk": "Quez Watkins"
@@ -551,7 +552,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · ankle",
    "x": 26,
    "y": 40,
    "bk": "Jaylahn Tuimoloau",
@@ -877,6 +877,7 @@
      "Receptions"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 14,
    "bk": "Ashton Dulin"
@@ -953,7 +954,6 @@
       "Receptions"
      ]
     ],
-    "inj": "Questionable · Knee",
     "desc": "TE · 21 rec yds"
    },
    {
@@ -1132,7 +1132,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Elbow",
     "desc": "DE · 1.0 sacks"
    },
    {

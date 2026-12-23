@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win at Kansas City moves Patriots to 8‑6",
@@ -283,6 +283,7 @@
      "Rushing yards"
     ]
    ],
+   "inj": "Questionable · Chest",
    "x": 50,
    "y": 70,
    "bk": "Behren Morton",
@@ -318,6 +319,7 @@
      "Receiving yards"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 62,
    "y": 71,
    "bk": "Corey Kiner",
@@ -435,6 +437,7 @@
    "exp": 13,
    "col": "Virginia",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 70,
    "y": 48,
    "bk": "Marcus Bryant"
@@ -525,6 +528,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Ankle",
    "x": 19,
    "y": 54,
    "bk": "A.J. Brown",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Falcons beat Washington 22‑21 to improve to 4‑10",
@@ -330,6 +330,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable",
    "x": 80,
    "y": 48,
    "bk": "Charlie Woerner",
@@ -399,6 +400,7 @@
    "exp": 8,
    "col": "Boston College",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 60,
    "y": 48,
    "bk": "Andrew Vorhees"
@@ -563,6 +565,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 40,
    "bk": "Anterio Thompson",
@@ -646,6 +649,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Achilles",
    "x": 40,
    "y": 56,
    "bk": "Josh Woods",
@@ -743,6 +747,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Foot",
    "x": 64,
    "y": 74,
    "bk": "Jammie Robinson",

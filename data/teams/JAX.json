@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:06:28+02:00",
+  "updated": "2026-12-23T23:51:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Jaguars improved to 10‑4 after beating Houston 16‑10",
@@ -320,6 +320,7 @@
      "Receiving yards"
     ]
    ],
+   "inj": "Questionable · Ankle",
    "x": 62,
    "y": 71,
    "bk": "J.K. Dobbins",
@@ -734,6 +735,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Thumb",
    "x": 7,
    "y": 40,
    "bk": "–",
@@ -787,6 +789,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Rayuan Lane III"
@@ -923,6 +926,7 @@
       "Rushing yards"
      ]
     ],
+    "inj": "Questionable · Hip",
     "desc": "QB · 88 pass yds"
    },
    {
@@ -1195,7 +1199,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Questionable",
     "desc": "OLB · 15 tackles"
    },
    {
@@ -1216,7 +1220,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Foot",
+    "inj": "Questionable",
     "desc": "SS · 16 tackles"
    }
   ],
