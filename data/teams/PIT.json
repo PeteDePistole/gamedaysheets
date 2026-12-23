@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T15:16:32+02:00",
+  "updated": "2026-12-23T17:59:39+02:00",
   "status": "Before Week 16",
   "changes": [
    "Steelers tied Baltimore 13-13 in overtime (week 15)",
@@ -254,39 +254,20 @@
  "players": [
   {
    "u": "off",
-   "n": 2,
-   "name": "Mason Rudolph",
-   "short": "Rudolph",
+   "n": 18,
+   "name": "Will Howard",
+   "short": "Howard",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 31,
-   "ht": "6'5",
-   "wt": 235,
-   "exp": 9,
-   "col": "Oklahoma State",
-   "st": [
-    [
-     "870",
-     "Passing yards"
-    ],
-    [
-     "2",
-     "Passing TDs"
-    ],
-    [
-     "2",
-     "Interceptions"
-    ],
-    [
-     "37",
-     "Rushing yards"
-    ]
-   ],
-   "inj": "Out · right hamstring",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 236,
+   "exp": 2,
+   "col": "Ohio State",
+   "st": [],
    "x": 50,
    "y": 70,
-   "bk": "Will Howard",
-   "note": "Has 870 passing yards and 2 TDs this season"
+   "bk": "Drew Allar"
   },
   {
    "u": "off",
@@ -917,16 +898,16 @@
   "off": [
    {
     "u": "off",
-    "n": 18,
-    "name": "Will Howard",
-    "short": "Howard",
+    "n": 16,
+    "name": "Drew Allar",
+    "short": "Allar",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 25,
-    "ht": "6'4",
-    "wt": 236,
-    "exp": 2,
-    "col": "Ohio State",
+    "age": 22,
+    "ht": "6'5",
+    "wt": 228,
+    "exp": 0,
+    "col": "Penn State",
     "st": [],
     "desc": "QB"
    },

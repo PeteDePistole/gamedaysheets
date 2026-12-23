@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T15:16:32+02:00",
+  "updated": "2026-12-23T17:59:39+02:00",
   "status": "Before Week 16",
   "changes": [
    "QB Joe Milton III moved to doubtful with a left‑ankle injury",
@@ -319,7 +319,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Neck",
+   "inj": "Questionable",
    "x": 62,
    "y": 71,
    "bk": "Will Shipley",
@@ -535,11 +535,37 @@
   },
   {
    "u": "def",
+   "n": 95,
+   "name": "Ty Robinson",
+   "short": "Robinson",
+   "pos": "DE",
+   "role": "Defensive end",
+   "age": 25,
+   "ht": "6'5",
+   "wt": 288,
+   "exp": 2,
+   "col": "Nebraska",
+   "st": [
+    [
+     "13",
+     "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
+    ]
+   ],
+   "x": 36,
+   "y": 40,
+   "bk": "Gabe Hall"
+  },
+  {
+   "u": "def",
    "n": 98,
    "name": "Jalen Carter",
    "short": "Carter",
-   "pos": "DE",
-   "role": "Defensive end",
+   "pos": "NT",
+   "role": "Nose tackle",
    "age": 25,
    "ht": "6'3",
    "wt": 314,
@@ -560,38 +586,10 @@
     ]
    ],
    "inj": "Questionable",
-   "x": 36,
-   "y": 40,
-   "bk": "Gabe Hall",
-   "note": "41 tackles and 8.0 sacks"
-  },
-  {
-   "u": "def",
-   "n": 94,
-   "name": "Byron Young",
-   "short": "Young",
-   "pos": "NT",
-   "role": "Nose tackle",
-   "age": 26,
-   "ht": "6'3",
-   "wt": 292,
-   "exp": 4,
-   "col": "Alabama",
-   "st": [
-    [
-     "41",
-     "Tackles"
-    ],
-    [
-     "2.0",
-     "Sacks"
-    ]
-   ],
-   "inj": "Questionable",
    "x": 50,
    "y": 40,
-   "bk": "–",
-   "note": "41 tackles, 2.0 sacks"
+   "bk": "Byron Young",
+   "note": "41 tackles and 8.0 sacks"
   },
   {
    "u": "def",
@@ -617,7 +615,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Ty Robinson"
+   "bk": "–"
   },
   {
    "u": "def",
@@ -1117,27 +1115,29 @@
    },
    {
     "u": "def",
-    "n": 95,
-    "name": "Ty Robinson",
-    "short": "Robinson",
-    "pos": "DE",
-    "role": "Defensive end",
-    "age": 25,
-    "ht": "6'5",
-    "wt": 288,
-    "exp": 2,
-    "col": "Nebraska",
+    "n": 94,
+    "name": "Byron Young",
+    "short": "Young",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 26,
+    "ht": "6'3",
+    "wt": 292,
+    "exp": 4,
+    "col": "Alabama",
     "st": [
      [
-      "13",
+      "41",
       "Tackles"
      ],
      [
-      "1.0",
+      "2.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 13 tackles"
+    "inj": "Out · Pectoral",
+    "desc": "NT · 41 tackles",
+    "note": "41 tackles, 2.0 sacks"
    },
    {
     "u": "def",
