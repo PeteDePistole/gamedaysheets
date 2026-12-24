@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T17:59:03+02:00",
+  "updated": "2026-12-24T21:00:08+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -525,7 +525,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Doubtful · quadriceps",
+   "inj": "Out · quadriceps",
    "x": 19,
    "y": 54,
    "bk": "Luke McCaffrey",
@@ -553,7 +553,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · calf",
+   "inj": "Out · calf",
    "x": 36,
    "y": 40,
    "bk": "Jer'Zhan Newton",
@@ -901,7 +901,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Doubtful · quadriceps",
+   "inj": "Out · quadriceps",
    "x": 50,
    "y": 14,
    "bk": "Antonio Williams",
@@ -1214,7 +1214,7 @@
     "exp": 3,
     "col": "Temple",
     "st": [],
-    "inj": "Questionable · Ankle",
+    "inj": "Questionable",
     "desc": "ILB"
    },
    {

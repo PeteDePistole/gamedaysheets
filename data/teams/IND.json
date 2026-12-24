@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T17:59:03+02:00",
+  "updated": "2026-12-24T21:00:08+02:00",
   "status": "Before Week 16",
   "changes": [
    "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
@@ -559,29 +559,20 @@
   },
   {
    "u": "def",
-   "n": 94,
-   "name": "Jerry Tillery",
-   "short": "Tillery",
+   "n": 74,
+   "name": "Kevin Givens",
+   "short": "Givens",
    "pos": "DT",
    "role": "Defensive tackle",
-   "age": 30,
-   "ht": "6'6",
-   "wt": 295,
-   "exp": 8,
-   "col": "Notre Dame",
-   "st": [
-    [
-     "19",
-     "Tackles"
-    ],
-    [
-     "1.0",
-     "Sacks"
-    ]
-   ],
+   "age": 29,
+   "ht": "6'1",
+   "wt": 285,
+   "exp": 7,
+   "col": "Penn State",
+   "st": [],
    "x": 42,
    "y": 40,
-   "bk": "Kevin Givens"
+   "bk": "C.J. Ravenell"
   },
   {
    "u": "def",
@@ -1081,16 +1072,16 @@
    },
    {
     "u": "def",
-    "n": 74,
-    "name": "Kevin Givens",
-    "short": "Givens",
+    "n": 99,
+    "name": "C.J. Ravenell",
+    "short": "Ravenell",
     "pos": "DT",
     "role": "Defensive tackle",
-    "age": 29,
-    "ht": "6'1",
-    "wt": 285,
-    "exp": 7,
-    "col": "Penn State",
+    "age": 26,
+    "ht": "6'5",
+    "wt": 292,
+    "exp": 2,
+    "col": "Missouri Western",
     "st": [],
     "desc": "DT"
    },

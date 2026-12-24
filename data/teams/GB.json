@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T17:59:03+02:00",
+  "updated": "2026-12-24T21:00:08+02:00",
   "status": "Before Week 16",
   "changes": [
    "Packers beat Miami 28‑7 to improve to 8‑6",
@@ -319,7 +319,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · illness",
    "x": 62,
    "y": 71,
    "bk": "Chris Brooks",
@@ -462,7 +461,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Quadriceps",
    "x": 7,
    "y": 46,
    "bk": "Bo Melton",
@@ -1104,7 +1102,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Knee",
     "desc": "DE · 28 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T17:59:03+02:00",
+  "updated": "2026-12-24T21:00:08+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Las Vegas 31‑30 to improve to 11‑3",
@@ -557,7 +557,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "Sai'vion Jones",
+   "bk": "Eyioma Uwazurike",
    "note": "Recorded 6.5 sacks and 46 tackles this season."
   },
   {
@@ -654,7 +654,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · ankle",
+   "inj": "Out · ankle",
    "x": 40,
    "y": 56,
    "bk": "Jordan Turner"
@@ -1062,24 +1062,27 @@
   "def": [
    {
     "u": "def",
-    "n": 95,
-    "name": "Sai'vion Jones",
-    "short": "Jones",
+    "n": 96,
+    "name": "Eyioma Uwazurike",
+    "short": "Uwazurike",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 23,
-    "ht": "6'5",
-    "wt": 289,
-    "exp": 2,
-    "col": "LSU",
+    "age": 28,
+    "ht": "6'6",
+    "wt": 320,
+    "exp": 4,
+    "col": "Iowa State",
     "st": [
+     [
+      "20",
+      "Tackles"
+     ],
      [
       "1.0",
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "DE · 1.0 sacks"
+    "desc": "DE · 20 tackles"
    },
    {
     "u": "def",
