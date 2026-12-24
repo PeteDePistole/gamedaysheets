@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Steelers tied Baltimore 13-13 in overtime (week 15)",
@@ -863,7 +863,6 @@
    "exp": 12,
    "col": "Rice",
    "st": [],
-   "inj": "Questionable · back",
    "x": 40,
    "y": 86,
    "bk": "–"
@@ -1149,7 +1148,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "OLB · 23 tackles"
    },
    {

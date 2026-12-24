@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Las Vegas 31‑30 to improve to 11‑3",
@@ -582,7 +582,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Illness",
    "x": 50,
    "y": 40,
    "bk": "Jordan Jackson"
@@ -600,7 +599,6 @@
    "exp": 0,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Questionable · Illness",
    "x": 64,
    "y": 40,
    "bk": "Malcolm Roach"
@@ -627,7 +625,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · ankle",
+   "inj": "Out · ankle",
    "x": 20,
    "y": 40,
    "bk": "Que Robinson"

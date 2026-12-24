@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 5‑9 after loss to Saints",
@@ -658,6 +658,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Ankle",
    "x": 40,
    "y": 56,
    "bk": "Christian Rozeboom"
@@ -1143,7 +1144,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR) · Knee",
+    "inj": "Injured reserve (IR)",
     "desc": "NT · 26 tackles"
    },
    {

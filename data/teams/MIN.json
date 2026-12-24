@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Detroit drops Vikings to 10‑4",
@@ -626,7 +626,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · hamstring",
+   "inj": "Out · hamstring",
    "x": 20,
    "y": 40,
    "bk": "Jake Golday"
@@ -968,7 +968,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Knee",
     "desc": "RB · 713 rush yds"
    },
    {
@@ -1235,7 +1234,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Illness",
     "desc": "OLB · 13 tackles"
    },
    {

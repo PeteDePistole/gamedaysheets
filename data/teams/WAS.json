@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -461,7 +461,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 7,
    "y": 46,
    "bk": "Jaden Bradley",
@@ -493,7 +492,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Right Knee",
    "x": 93,
    "y": 46,
    "bk": "Van Jefferson",
@@ -1214,7 +1212,7 @@
     "exp": 3,
     "col": "Temple",
     "st": [],
-    "inj": "Questionable",
+    "inj": "Questionable · Ankle",
     "desc": "ILB"
    },
    {

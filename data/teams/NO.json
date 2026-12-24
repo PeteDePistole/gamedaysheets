@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Tampa Bay 32‑20 to snap a four‑game skid",
@@ -499,7 +499,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 93,
    "y": 46,
    "bk": "Cedric Tillman"
@@ -660,7 +659,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · knee",
    "x": 40,
    "y": 56,
    "bk": "Jaylan Ford"
@@ -1246,6 +1244,7 @@
     "exp": 3,
     "col": "Rutgers",
     "st": [],
+    "inj": "Questionable · Achilles",
     "desc": "CB"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Jaguars improved to 10‑4 after beating Houston 16‑10",
@@ -285,7 +285,6 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · concussion",
    "x": 50,
    "y": 70,
    "bk": "Quinn Ewers"
@@ -926,7 +925,7 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Hip",
     "desc": "QB · 88 pass yds"
    },
    {

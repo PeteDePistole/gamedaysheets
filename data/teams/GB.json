@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Packers beat Miami 28‑7 to improve to 8‑6",
@@ -540,10 +540,10 @@
    "exp": 2,
    "col": "Georgia",
    "st": [],
-   "inj": "Injured reserve (IR)",
+   "inj": "Questionable · Groin",
    "x": 36,
    "y": 40,
-   "bk": "Karl Brooks",
+   "bk": "Mazi Smith",
    "note": "On injured reserve as a defensive end."
   },
   {
@@ -570,7 +570,7 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "Jonathan Ford",
+   "bk": "Javon Hargrave",
    "note": "Led the defensive line with 38 tackles and a sack."
   },
   {
@@ -621,7 +621,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Toe",
    "x": 20,
    "y": 40,
    "bk": "Brenton Cox Jr.",
@@ -814,7 +813,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Doubtful · left ankle",
+   "inj": "Out · left ankle",
    "x": 93,
    "y": 44,
    "bk": "Carrington Valentine",
@@ -1082,48 +1081,34 @@
   "def": [
    {
     "u": "def",
-    "n": 94,
-    "name": "Karl Brooks",
-    "short": "Brooks",
+    "n": 63,
+    "name": "Mazi Smith",
+    "short": "Smith",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 26,
+    "age": 25,
     "ht": "6'3",
-    "wt": 296,
-    "exp": 4,
-    "col": "Bowling Green",
-    "st": [
-     [
-      "28",
-      "Tackles"
-     ],
-     [
-      "3.0",
-      "Sacks"
-     ]
-    ],
-    "inj": "Injured reserve (IR) · Knee",
-    "desc": "DE · 28 tackles"
+    "wt": 337,
+    "exp": 5,
+    "col": "Michigan",
+    "st": [],
+    "desc": "DE"
    },
    {
     "u": "def",
-    "n": 96,
-    "name": "Jonathan Ford",
-    "short": "Ford",
+    "n": 98,
+    "name": "Javon Hargrave",
+    "short": "Hargrave",
     "pos": "NT",
     "role": "Nose tackle",
-    "age": 28,
-    "ht": "6'5",
-    "wt": 338,
-    "exp": 4,
-    "col": "Miami",
-    "st": [
-     [
-      "0.5",
-      "Sacks"
-     ]
-    ],
-    "desc": "NT · 0.5 sacks"
+    "age": 33,
+    "ht": "6'2",
+    "wt": 307,
+    "exp": 11,
+    "col": "South Carolina State",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "NT"
    },
    {
     "u": "def",

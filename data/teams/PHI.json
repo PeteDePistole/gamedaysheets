@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "QB Joe Milton III moved to doubtful with a left‑ankle injury",
@@ -525,7 +525,7 @@
    "inj": "Out · knee",
    "x": 19,
    "y": 54,
-   "bk": "Dontayvion Wicks",
+   "bk": "Erik Ezukanma",
    "note": "305 receiving yards, 22 receptions"
   },
   {
@@ -1038,32 +1038,18 @@
    },
    {
     "u": "off",
-    "n": 13,
-    "name": "Dontayvion Wicks",
-    "short": "Wicks",
+    "n": 82,
+    "name": "Erik Ezukanma",
+    "short": "Ezukanma",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 25,
-    "ht": "6'1",
+    "age": 26,
+    "ht": "6'2",
     "wt": 206,
     "exp": 4,
-    "col": "Virginia",
-    "st": [
-     [
-      "284",
-      "Receiving yards"
-     ],
-     [
-      "19",
-      "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 284 rec yds"
+    "col": "Texas Tech",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [

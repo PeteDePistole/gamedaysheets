@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
@@ -601,7 +601,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "David Olajiga"
@@ -1203,7 +1202,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "OLB · 30 tackles"
    },
    {

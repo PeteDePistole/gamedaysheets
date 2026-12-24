@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Carolina drops record to 9-5",
@@ -285,7 +285,6 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Ribs",
    "x": 50,
    "y": 70,
    "bk": "Joe Flacco",
@@ -551,7 +550,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Heel",
    "x": 26,
    "y": 40,
    "bk": "Cedric Johnson",
@@ -606,6 +604,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Personal",
    "x": 58,
    "y": 40,
    "bk": "B.J. Hill"
@@ -953,7 +952,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
     "desc": "RB · 319 rush yds"
    },
    {
@@ -1055,7 +1053,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Ribs",
     "desc": "WR · 49 rec yds"
    },
    {

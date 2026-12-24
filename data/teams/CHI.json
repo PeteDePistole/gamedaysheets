@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Buffalo 28‑34, dropping to 11‑3",
@@ -737,7 +737,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Josh Blackwell",
+   "bk": "Elijah Jones",
    "note": "registered 47 tackles and a sack, anchoring the secondary"
   },
   {
@@ -766,7 +766,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "Skyler Thomas"
@@ -799,7 +799,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Elijah Hicks"
+   "bk": "C.J. Gardner-Johnson"
   },
   {
    "u": "def",
@@ -1227,24 +1227,18 @@
    },
    {
     "u": "def",
-    "n": 39,
-    "name": "Josh Blackwell",
-    "short": "Blackwell",
+    "n": 37,
+    "name": "Elijah Jones",
+    "short": "Jones",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 27,
-    "ht": "5'11",
-    "wt": 179,
-    "exp": 5,
-    "col": "Duke",
-    "st": [
-     [
-      "8",
-      "Tackles"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "CB · 8 tackles"
+    "age": 26,
+    "ht": "6'1",
+    "wt": 185,
+    "exp": 3,
+    "col": "Boston College",
+    "st": [],
+    "desc": "CB"
    }
   ],
   "st": []

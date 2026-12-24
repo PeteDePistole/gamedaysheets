@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:00:08+02:00",
+  "updated": "2026-12-24T23:50:49+02:00",
   "status": "Before Week 16",
   "changes": [
    "Will Anderson Jr. now listed as Questionable",
@@ -560,7 +560,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Dominique Robinson",
+   "bk": "Sabastian Harsh",
    "note": "Recorded 11.5 sacks on the season; now listed as Questionable."
   },
   {
@@ -1082,24 +1082,27 @@
   "def": [
    {
     "u": "def",
-    "n": 94,
-    "name": "Dominique Robinson",
-    "short": "Robinson",
+    "n": 54,
+    "name": "Sabastian Harsh",
+    "short": "Harsh",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 28,
-    "ht": "6'5",
-    "wt": 275,
-    "exp": 5,
-    "col": "Miami (OH)",
+    "age": 25,
+    "ht": "6'2",
+    "wt": 255,
+    "exp": 0,
+    "col": "NC State",
     "st": [
      [
-      "13",
+      "8",
       "Tackles"
+     ],
+     [
+      "0.5",
+      "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "DE · 13 tackles"
+    "desc": "DE · 8 tackles"
    },
    {
     "u": "def",
