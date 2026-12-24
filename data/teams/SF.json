@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T03:20:12+02:00",
+  "updated": "2026-12-24T06:03:38+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record improved to 13-1, extending winning streak to seven games",
@@ -419,6 +419,7 @@
    "exp": 3,
    "col": "Kansas",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 60,
    "y": 48,
    "bk": "Austen Pleasants"
@@ -823,7 +824,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Right Knee - MCL",
+   "inj": "Questionable",
    "x": 93,
    "y": 40,
    "bk": "Nate Hobbs"
