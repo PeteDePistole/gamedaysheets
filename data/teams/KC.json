@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Chiefs fell to 9‑5 after a 20‑23 loss to New England",
@@ -367,7 +367,6 @@
    "exp": 6,
    "col": "Western Michigan",
    "st": [],
-   "inj": "Questionable · ankle",
    "x": 30,
    "y": 48,
    "bk": "Kahlil Benson"
@@ -402,7 +401,7 @@
    "exp": 6,
    "col": "Oklahoma",
    "st": [],
-   "inj": "Questionable · Undisclosed",
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 48,
    "bk": "Hunter Nourzad"
@@ -1138,7 +1137,6 @@
     "exp": 0,
     "col": "Tennessee",
     "st": [],
-    "inj": "Questionable · Illness",
     "desc": "DT"
    },
    {

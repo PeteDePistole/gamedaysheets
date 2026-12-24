@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 4‑10 after the Jets loss",
@@ -881,6 +881,7 @@
    "exp": 2,
    "col": "Indiana",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 14,
    "bk": "Michael Wilson"
@@ -1187,6 +1188,7 @@
       "Interceptions"
      ]
     ],
+    "inj": "Questionable · Shoulder",
     "desc": "MLB · 29 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Las Vegas 31‑30 to improve to 11‑3",
@@ -582,6 +582,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Illness",
    "x": 50,
    "y": 40,
    "bk": "Jordan Jackson"
@@ -599,6 +600,7 @@
    "exp": 0,
    "col": "Texas A&M",
    "st": [],
+   "inj": "Questionable · Illness",
    "x": 64,
    "y": 40,
    "bk": "Malcolm Roach"
@@ -1121,6 +1123,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable · Illness",
     "desc": "DE · 40 tackles"
    },
    {

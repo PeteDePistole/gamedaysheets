@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Steelers tied Baltimore 13-13 in overtime (week 15)",
@@ -330,6 +330,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 80,
    "y": 48,
    "bk": "Darnell Washington",
@@ -1148,7 +1149,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Knee",
+    "inj": "Questionable",
     "desc": "OLB · 23 tackles"
    },
    {
@@ -1213,6 +1214,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable · Ribs",
     "desc": "OLB · 32 tackles"
    },
    {

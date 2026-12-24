@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
@@ -601,6 +601,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "David Olajiga"
@@ -627,6 +628,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Foot",
    "x": 20,
    "y": 40,
    "bk": "Kaimon Rucker",
@@ -808,6 +810,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable · Concussion",
    "x": 93,
    "y": 44,
    "bk": "T.J. Tampa"
@@ -1058,7 +1061,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · Personal",
+    "inj": "Out",
     "desc": "WR · 403 rec yds",
     "note": "Second‑leading receiver with 403 yards on 25 catches."
    }
@@ -1200,6 +1203,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable",
     "desc": "OLB · 30 tackles"
    },
    {

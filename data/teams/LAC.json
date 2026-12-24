@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 2‑12, still 0‑7 at home",
@@ -344,6 +344,7 @@
      "Receptions"
     ]
    ],
+   "inj": "Questionable · Foot",
    "x": 80,
    "y": 48,
    "bk": "Charlie Kolar"
@@ -811,7 +812,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · hamstring",
    "x": 93,
    "y": 44,
    "bk": "Isas Waxter"

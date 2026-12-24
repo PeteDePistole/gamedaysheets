@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Jaguars improved to 10‑4 after beating Houston 16‑10",
@@ -735,7 +735,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Thumb",
+   "inj": "Questionable",
    "x": 7,
    "y": 40,
    "bk": "–",
@@ -1220,7 +1220,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
     "desc": "SS · 16 tackles"
    }
   ],

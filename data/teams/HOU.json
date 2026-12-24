@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Will Anderson Jr. now listed as Questionable",
@@ -421,7 +421,7 @@
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Doubtful · Ankle",
+   "inj": "Out · Ankle",
    "x": 60,
    "y": 48,
    "bk": "Febechi Nwaiwu"
@@ -581,7 +581,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Hip",
    "x": 42,
    "y": 40,
    "bk": "Kayden McDonald"
@@ -681,7 +681,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Hand",
    "x": 50,
    "y": 58,
    "bk": "Kenneth Murray Jr.",
@@ -973,7 +973,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Out · Concussion",
     "desc": "TE · 84 rec yds"
    },
    {

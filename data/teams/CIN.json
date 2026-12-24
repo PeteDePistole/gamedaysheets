@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Carolina drops record to 9-5",
@@ -551,6 +551,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Heel",
    "x": 26,
    "y": 40,
    "bk": "Cedric Johnson",
@@ -952,7 +953,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Hip",
+    "inj": "Questionable",
     "desc": "RB · 319 rush yds"
    },
    {
@@ -1054,7 +1055,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Ribs",
+    "inj": "Questionable",
     "desc": "WR · 49 rec yds"
    },
    {

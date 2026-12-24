@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T23:51:42+02:00",
+  "updated": "2026-12-24T03:20:12+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -461,7 +461,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Knee",
    "x": 7,
    "y": 46,
    "bk": "Jaden Bradley",
@@ -493,7 +493,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Right Knee",
    "x": 93,
    "y": 46,
    "bk": "Van Jefferson",
@@ -1267,7 +1267,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Knee",
+    "inj": "Questionable",
     "desc": "OLB · 34 tackles"
    },
    {
