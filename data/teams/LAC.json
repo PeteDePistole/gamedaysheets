@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
+  "updated": "2026-12-25T23:47:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 2‑12, still 0‑7 at home",
@@ -344,6 +344,7 @@
      "Receptions"
     ]
    ],
+   "inj": "Questionable · Foot",
    "x": 80,
    "y": 48,
    "bk": "Charlie Kolar"
@@ -517,7 +518,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · back",
+   "inj": "Out · back",
    "x": 19,
    "y": 54,
    "bk": "Brenen Thompson"

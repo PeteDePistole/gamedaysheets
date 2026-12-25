@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:58:26+02:00",
+ "updated": "2026-12-25T23:47:48+02:00",
  "season": 2026,
  "teams": [
   {
@@ -64,7 +64,7 @@
    "short": "Bears",
    "location": "Chicago",
    "division": "NFC North",
-   "record": "11–3",
+   "record": "12–3",
    "standing": "2nd in National Football Conference",
    "color": "#0b1c3a",
    "color2": "#e64100"
@@ -130,8 +130,8 @@
    "short": "Packers",
    "location": "Green Bay",
    "division": "NFC North",
-   "record": "8–6",
-   "standing": "8th in National Football Conference",
+   "record": "8–7",
+   "standing": "9th in National Football Conference",
    "color": "#204e32",
    "color2": "#ffb612"
   },
@@ -376,17 +376,20 @@
     "home": "CHI",
     "away": "GB",
     "tv": "Netflix",
-    "state": "in",
-    "hs": 7,
-    "as": 0,
-    "detail": "8:37 - 2nd"
+    "state": "post",
+    "hs": 21,
+    "as": 19,
+    "detail": "Final"
    },
    {
     "date": "2026-12-25T21:30Z",
     "home": "DEN",
     "away": "BUF",
     "tv": "Netflix",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 0,
+    "detail": "10:32 - 1st"
    },
    {
     "date": "2026-12-26T01:15Z",

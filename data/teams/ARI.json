@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
+  "updated": "2026-12-25T23:47:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 4‑10 after the Jets loss",
@@ -292,38 +292,38 @@
   },
   {
    "u": "off",
-   "n": 4,
-   "name": "Jeremiyah Love",
-   "short": "Love",
+   "n": 22,
+   "name": "Tyler Allgeier",
+   "short": "Allgeier",
    "pos": "RB",
    "role": "Running back",
-   "age": 21,
-   "ht": "6'0",
-   "wt": 212,
-   "exp": 0,
-   "col": "Notre Dame",
+   "age": 26,
+   "ht": "5'10",
+   "wt": 220,
+   "exp": 5,
+   "col": "BYU",
    "st": [
     [
-     "268",
+     "678",
      "Rushing yards"
     ],
     [
-     "1",
+     "3",
      "Rushing TDs"
     ],
     [
-     "11",
+     "26",
      "Receptions"
     ],
     [
-     "36",
+     "154",
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Right Ankle",
    "x": 62,
    "y": 71,
-   "bk": "Tyler Allgeier"
+   "bk": "Jeremiyah Love",
+   "note": "Lead rusher with 678 yards and three touchdowns on the season."
   },
   {
    "u": "off",
@@ -880,7 +880,7 @@
    "exp": 2,
    "col": "Indiana",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Michael Wilson"
@@ -918,41 +918,41 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Questionable · (abdomen)",
+    "inj": "Out · (abdomen)",
     "desc": "QB · 524 pass yds"
    },
    {
     "u": "off",
-    "n": 22,
-    "name": "Tyler Allgeier",
-    "short": "Allgeier",
+    "n": 4,
+    "name": "Jeremiyah Love",
+    "short": "Love",
     "pos": "RB",
     "role": "Running back",
-    "age": 26,
-    "ht": "5'10",
-    "wt": 220,
-    "exp": 5,
-    "col": "BYU",
+    "age": 21,
+    "ht": "6'0",
+    "wt": 212,
+    "exp": 0,
+    "col": "Notre Dame",
     "st": [
      [
-      "678",
+      "268",
       "Rushing yards"
      ],
      [
-      "3",
+      "1",
       "Rushing TDs"
      ],
      [
-      "26",
+      "11",
       "Receptions"
      ],
      [
-      "154",
+      "36",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 678 rush yds",
-    "note": "Lead rusher with 678 yards and three touchdowns on the season."
+    "inj": "Questionable · Right Ankle",
+    "desc": "RB · 268 rush yds"
    },
    {
     "u": "off",
@@ -1228,7 +1228,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out · Concussion",
     "desc": "OLB · 11 tackles"
    },
    {

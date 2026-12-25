@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
+  "updated": "2026-12-25T23:47:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Falcons beat Washington 22‑21 to improve to 4‑10",
@@ -298,7 +298,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · knee",
+   "inj": "Out · knee",
    "x": 62,
    "y": 71,
    "bk": "Brian Robinson Jr.",
@@ -330,7 +330,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Foot",
    "x": 80,
    "y": 48,
    "bk": "Charlie Woerner",
@@ -447,7 +446,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 7,
    "y": 46,
    "bk": "Chris Blair",
@@ -617,7 +616,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Za'Darius Smith"
@@ -648,7 +646,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Achilles",
    "x": 40,
    "y": 56,
    "bk": "Josh Woods",
@@ -746,7 +743,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 74,
    "bk": "Jammie Robinson",

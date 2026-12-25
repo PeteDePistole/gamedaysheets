@@ -1,14 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-25T23:47:48+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Packers beat Miami 28‑7 to improve to 8‑6",
-   "Josh Jacobs moved to questionable (illness)",
-   "Brandon Cisse remains out (left ankle)",
-   "Aaron Banks out (elbow)",
-   "Karl Brooks placed on IR (knee)",
-   "Collin Oliver on IR (calf)"
+   "Week 16: Lost to CHI 19–21; now 8–7",
+   "Kevin Zeitler (RG) now listed Questionable"
   ],
   "auto": true
  },
@@ -18,19 +14,19 @@
   "division": "NFC North",
   "coach": "Matt LaFleur",
   "season": 2026,
-  "record": "8–6",
-  "ppg": "24.1",
-  "papg": "22.4",
+  "record": "8–7",
+  "ppg": "23.7",
+  "papg": "22.3",
   "color": "#204e32",
   "color2": "#ffb612"
  },
  "next": {
-  "week": 16,
-  "opp": "CHI",
-  "title": "Chicago Bears (11–3)",
-  "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
-  "short": "LIVE",
-  "kick": "2026-12-25T18:00Z"
+  "week": 17,
+  "opp": "HOU",
+  "title": "Houston Texans (6–9)",
+  "when": "Mon, Jan 4 · 8:15 PM ET · ESPN",
+  "short": "MON 1/4",
+  "kick": "2027-01-05T01:15Z"
  },
  "games": [
   {
@@ -224,15 +220,13 @@
    "wk": 16,
    "opp": "@CHI",
    "id": "401873141",
-   "label": "LIVE",
-   "kick": "2026-12-25T18:00Z",
-   "upcoming": true,
-   "head": "Packers head to Soldier Field for showdown with 11‑3 Bears",
-   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
-   "preview": [
-    "Green Bay (8‑6) travels to Chicago on Dec. 25 to face a Bears squad that sits at 11‑3 and holds the No. 2 seed in the NFC. A win would keep the Packers alive in the hunt for the seventh playoff spot.",
-    "Key matchups include Love versus Bears secondary and the Packers' revamped rushing attack against Chicago's run‑heavy defense anchored by D'Andre Swift. Watch the battle between veteran O‑line trio Jordan Morgan, Laken Tomlinson and Kevin Zeitler and the Bears' defensive front.",
-    "Injuries: Brandon Cisse is out with a left ankle injury, and Josh Jacobs is listed questionable with illness. Chicago lists several defensive backs as doubtful or out, but their offense remains healthy."
+   "pf": 19,
+   "pa": 21,
+   "head": "Jordan Love throws for 270 yards, 2 TDs",
+   "recap": [
+    "The Green Bay Packers fell to the Chicago Bears 21–19 at Soldier Field.",
+    "Packers: Jordan Love 21/37, 270 yds, 2 TD, 2 INT; Josh Jacobs 16 car, 29 yds; Savion Williams 6 rec, 105 yds, 1 TD.",
+    "Record after the game: 8–7."
    ]
   },
   {
@@ -241,8 +235,13 @@
    "id": "401873171",
    "label": "MON 1/4",
    "kick": "2027-01-05T01:15Z",
-   "future": true,
-   "when": "Mon, Jan 4 · 8:15 PM ET · ESPN"
+   "upcoming": true,
+   "head": "vs. Houston Texans (6–9)",
+   "when": "Mon, Jan 4 · 8:15 PM ET · ESPN",
+   "preview": [
+    "The Green Bay Packers (8–7) host the Houston Texans (6–9) at Lambeau Field.",
+    "Green Bay Packers: 9th in the NFC. Houston Texans: 9th in the AFC."
+   ]
   },
   {
    "wk": 18,
@@ -268,19 +267,19 @@
    "col": "Utah State",
    "st": [
     [
-     "3,877",
+     "4,147",
      "Passing yards"
     ],
     [
-     "29",
+     "31",
      "Passing TDs"
     ],
     [
-     "10",
+     "12",
      "Interceptions"
     ],
     [
-     "77",
+     "81",
      "Rushing yards"
     ]
    ],
@@ -303,7 +302,7 @@
    "col": "Alabama",
    "st": [
     [
-     "307",
+     "336",
      "Rushing yards"
     ],
     [
@@ -311,11 +310,11 @@
      "Rushing TDs"
     ],
     [
-     "18",
+     "20",
      "Receptions"
     ],
     [
-     "114",
+     "121",
      "Receiving yards"
     ]
    ],
@@ -338,11 +337,11 @@
    "col": "Florida International",
    "st": [
     [
-     "107",
+     "142",
      "Receiving yards"
     ],
     [
-     "8",
+     "13",
      "Receptions"
     ]
    ],
@@ -414,6 +413,7 @@
    "exp": 14,
    "col": "Wisconsin",
    "st": [],
+   "inj": "Questionable · Quadriceps",
    "x": 60,
    "y": 48,
    "bk": "Aaron Banks"
@@ -449,11 +449,11 @@
    "col": "North Dakota State",
    "st": [
     [
-     "1,188",
+     "1,245",
      "Receiving yards"
     ],
     [
-     "72",
+     "76",
      "Receptions"
     ],
     [
@@ -480,15 +480,15 @@
    "col": "Texas",
    "st": [
     [
-     "1,160",
+     "1,225",
      "Receiving yards"
     ],
     [
-     "73",
+     "77",
      "Receptions"
     ],
     [
-     "8",
+     "9",
      "Receiving TDs"
     ]
    ],
@@ -511,15 +511,15 @@
    "col": "TCU",
    "st": [
     [
-     "254",
+     "359",
      "Receiving yards"
     ],
     [
-     "23",
+     "29",
      "Receptions"
     ],
     [
-     "1",
+     "2",
      "Receiving TDs"
     ]
    ],
@@ -559,7 +559,7 @@
    "col": "Missouri",
    "st": [
     [
-     "38",
+     "41",
      "Tackles"
     ],
     [
@@ -586,7 +586,7 @@
    "col": "Georgia",
    "st": [
     [
-     "33",
+     "38",
      "Tackles"
     ],
     [
@@ -612,7 +612,7 @@
    "col": "Iowa",
    "st": [
     [
-     "54",
+     "57",
      "Tackles"
     ],
     [
@@ -639,7 +639,7 @@
    "col": "Syracuse",
    "st": [
     [
-     "62",
+     "72",
      "Tackles"
     ]
    ],
@@ -661,7 +661,7 @@
    "col": "Boston College",
    "st": [
     [
-     "81",
+     "85",
      "Tackles"
     ],
     [
@@ -687,7 +687,11 @@
    "col": "Penn State",
    "st": [
     [
-     "3.0",
+     "12",
+     "Tackles"
+    ],
+    [
+     "5.0",
      "Sacks"
     ]
    ],
@@ -709,7 +713,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "79",
+     "85",
      "Tackles"
     ],
     [
@@ -740,11 +744,11 @@
    "col": "Oregon",
    "st": [
     [
-     "111",
+     "122",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ],
     [
@@ -770,7 +774,7 @@
    "col": "Alabama",
    "st": [
     [
-     "63",
+     "69",
      "Tackles"
     ],
     [
@@ -812,7 +816,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · left ankle",
+   "inj": "Out",
    "x": 93,
    "y": 44,
    "bk": "Carrington Valentine",
@@ -884,11 +888,11 @@
    "col": "Western Michigan",
    "st": [
     [
-     "52",
+     "62",
      "Receiving yards"
     ],
     [
-     "8",
+     "9",
      "Receptions"
     ]
    ],
@@ -1093,7 +1097,7 @@
     "col": "Miami",
     "st": [
      [
-      "14",
+      "16",
       "Tackles"
      ],
      [
@@ -1101,7 +1105,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 14 tackles"
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1148,7 +1152,7 @@
     "col": "Florida",
     "st": [
      [
-      "34",
+      "35",
       "Tackles"
      ],
      [
@@ -1156,7 +1160,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 34 tackles"
+    "desc": "OLB · 35 tackles"
    },
    {
     "u": "def",
@@ -1172,11 +1176,11 @@
     "col": "Iowa",
     "st": [
      [
-      "20",
+      "21",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 20 tackles"
+    "desc": "ILB · 21 tackles"
    },
    {
     "u": "def",
@@ -1192,7 +1196,7 @@
     "col": "Missouri",
     "st": [
      [
-      "57",
+      "65",
       "Tackles"
      ],
      [
@@ -1204,7 +1208,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "ILB · 57 tackles"
+    "desc": "ILB · 65 tackles"
    },
    {
     "u": "def",
@@ -1220,7 +1224,7 @@
     "col": "Texas",
     "st": [
      [
-      "45",
+      "46",
       "Tackles"
      ],
      [
@@ -1228,7 +1232,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 45 tackles"
+    "desc": "OLB · 46 tackles"
    },
    {
     "u": "def",
@@ -1252,11 +1256,11 @@
   "receiving": [
    [
     "Christian Watson",
-    1188
+    1245
    ],
    [
     "Matthew Golden",
-    1160
+    1225
    ],
    [
     "Tucker Kraft",
@@ -1264,17 +1268,17 @@
    ],
    [
     "Savion Williams",
-    254
+    359
    ],
    [
-    "Chris Brooks",
-    115
+    "Jonnu Smith",
+    142
    ]
   ],
   "rushing": [
    [
     "Josh Jacobs",
-    307
+    336
    ],
    [
     "Kaleb Johnson",
@@ -1296,59 +1300,39 @@
  },
  "kpis": [
   [
-   "357.6",
+   "354.6",
    "passing yards per game"
   ],
   [
-   "79.7",
+   "76.6",
    "rushing yards per game"
   ],
   [
-   "38",
+   "41",
    "sacks by the defense"
   ],
   [
-   "26",
-   "takeaways (17 INT, 9 fumble recoveries)"
+   "27",
+   "takeaways (17 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "8‑6",
-   "current record after week 15"
-  ],
-  [
-   "+23",
-   "point differential (337 scored, 314 allowed)"
-  ],
-  [
-   "38",
-   "total sacks recorded by the defense"
-  ],
-  [
-   "26",
-   "takeaways (17 INT, 9 FR)"
-  ],
-  [
-   "75.9%",
-   "field‑goal percentage (22 of 29)"
-  ],
-  [
-   "163",
-   "season‑high rushing yards in a game (vs. MIA)"
-  ],
-  [
-   "+23",
-   "point differential (337 scored, 314 allowed)"
+   "+21",
+   "point differential (356 scored, 335 allowed)"
   ],
   [
    "4–3",
    "at home"
   ],
   [
-   "4–3",
+   "4–4",
    "on the road"
+  ],
+  [
+   "77.4%",
+   "field goals made (24 of 31)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

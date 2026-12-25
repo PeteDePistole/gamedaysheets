@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
+  "updated": "2026-12-25T23:47:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
@@ -439,7 +439,6 @@
    "exp": 3,
    "col": "Washington",
    "st": [],
-   "inj": "Questionable · concussion",
    "x": 70,
    "y": 48,
    "bk": "Carson Vinson"
@@ -627,7 +626,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Foot",
+   "inj": "Out · Foot",
    "x": 20,
    "y": 40,
    "bk": "Adisa Isaac",
@@ -738,7 +737,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Doubtful · concussion",
    "x": 7,
    "y": 44,
    "bk": "Chidobe Awuzie"
@@ -761,7 +760,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Back",
    "x": 64,
    "y": 74,
    "bk": "Keondre Jackson"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
+  "updated": "2026-12-25T23:47:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Las Vegas 31‑30 to improve to 11‑3",
@@ -28,7 +28,7 @@
   "opp": "BUF",
   "title": "Buffalo Bills (12–2)",
   "when": "Fri, Dec 25 · 4:30 PM ET · Netflix",
-  "short": "FRI 12/25",
+  "short": "LIVE",
   "kick": "2026-12-25T21:30Z"
  },
  "games": [
@@ -225,7 +225,7 @@
    "wk": 16,
    "opp": "BUF",
    "id": "401873142",
-   "label": "FRI 12/25",
+   "label": "LIVE",
    "kick": "2026-12-25T21:30Z",
    "upcoming": true,
    "head": "Broncos host Bills in high‑stakes AFC showdown",
@@ -436,7 +436,6 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
-   "inj": "Questionable · ankle",
    "x": 70,
    "y": 48,
    "bk": "Alex Palczewski"
@@ -599,6 +598,7 @@
    "exp": 0,
    "col": "Texas A&M",
    "st": [],
+   "inj": "Out · Coach's Decision",
    "x": 64,
    "y": 40,
    "bk": "Malcolm Roach"
@@ -1124,7 +1124,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Illness",
     "desc": "DE · 40 tackles"
    },
    {

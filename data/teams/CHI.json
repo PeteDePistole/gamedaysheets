@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-25T23:47:48+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Lost to Buffalo 28‑34, dropping to 11‑3",
-   "Dillon Thieneman (SS) now listed as Questionable",
-   "Caleb Williams posted a career‑high 391 passing yards",
-   "Defense recorded 40 sacks on the season",
-   "Field‑goal accuracy improved to 79.3%"
+   "Week 16: Beat GB 21–19; now 12–3",
+   "Jonah Jackson (RG) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "NFC North",
   "coach": "Ben Johnson",
   "season": 2026,
-  "record": "11–3",
-  "ppg": "27.5",
-  "papg": "21.3",
+  "record": "12–3",
+  "ppg": "27.1",
+  "papg": "21.1",
   "color": "#0b1c3a",
   "color2": "#e64100"
  },
  "next": {
-  "week": 16,
-  "opp": "GB",
-  "title": "Green Bay Packers (8–6)",
-  "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
-  "short": "LIVE",
-  "kick": "2026-12-25T18:00Z"
+  "week": 17,
+  "opp": "DET",
+  "title": "Detroit Lions (11–3)",
+  "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T21:25Z"
  },
  "games": [
   {
@@ -218,15 +215,13 @@
    "wk": 16,
    "opp": "GB",
    "id": "401873141",
-   "label": "LIVE",
-   "kick": "2026-12-25T18:00Z",
-   "upcoming": true,
-   "head": "Bears aim to bounce back vs. Packers in holiday showdown",
-   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
-   "preview": [
-    "Chicago (11‑3) hosts Green Bay (8‑6) on Dec. 25 at Soldier Field. Both teams are fighting for NFC North positioning, with the Bears looking to lock a playoff berth and the Packers trying to stay in the race.",
-    "Key matchups include Caleb Williams versus Jordan Love, and the Bears’ receiving corps—Rome Odunze, Luther Burden III and Kalif Raymond—testing the Packers’ secondary anchored by Brandon Cisse (out). The defensive line battle pits Montez Sweat against Warren Brinson (IR).",
-    "Injury updates: CB Kyler Gordon is doubtful with a hamstring strain, CB Clark Phillips III is out with a knee injury, and TE Colston Loveland remains out with an MCL sprain. Bears safety Dillon Thieneman is listed as questionable."
+   "pf": 21,
+   "pa": 19,
+   "head": "Caleb Williams throws for 120 yards, 1 TD",
+   "recap": [
+    "The Chicago Bears beat the Green Bay Packers 21–19 at Soldier Field.",
+    "Bears: Caleb Williams 17/28, 120 yds, 1 TD; D'Andre Swift 19 car, 63 yds, 2 TD; Luther Burden III 3 rec, 22 yds.",
+    "Record after the game: 12–3."
    ]
   },
   {
@@ -235,8 +230,13 @@
    "id": "401873169",
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 4:25 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. Detroit Lions (11–3)",
+   "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
+   "preview": [
+    "The Chicago Bears (12–3) host the Detroit Lions (11–3) at Soldier Field.",
+    "Chicago Bears: 2nd in the NFC. Detroit Lions: 5th in the NFC."
+   ]
   },
   {
    "wk": 18,
@@ -262,11 +262,11 @@
    "col": "USC",
    "st": [
     [
-     "2,919",
+     "3,039",
      "Passing yards"
     ],
     [
-     "18",
+     "19",
      "Passing TDs"
     ],
     [
@@ -274,7 +274,7 @@
      "Interceptions"
     ],
     [
-     "237",
+     "243",
      "Rushing yards"
     ]
    ],
@@ -297,19 +297,19 @@
    "col": "Georgia",
    "st": [
     [
-     "752",
+     "815",
      "Rushing yards"
     ],
     [
-     "12",
+     "14",
      "Rushing TDs"
     ],
     [
-     "37",
+     "39",
      "Receptions"
     ],
     [
-     "307",
+     "324",
      "Receiving yards"
     ]
    ],
@@ -332,11 +332,11 @@
    "col": "Michigan",
    "st": [
     [
-     "397",
+     "419",
      "Receiving yards"
     ],
     [
-     "41",
+     "44",
      "Receptions"
     ],
     [
@@ -413,6 +413,7 @@
    "exp": 7,
    "col": "Ohio State",
    "st": [],
+   "inj": "Questionable · Back",
    "x": 60,
    "y": 48,
    "bk": "Luke Newman"
@@ -448,15 +449,15 @@
    "col": "Washington",
    "st": [
     [
-     "954",
+     "970",
      "Receiving yards"
     ],
     [
-     "56",
+     "58",
      "Receptions"
     ],
     [
-     "5",
+     "6",
      "Receiving TDs"
     ]
    ],
@@ -479,11 +480,11 @@
    "col": "Missouri",
    "st": [
     [
-     "886",
+     "908",
      "Receiving yards"
     ],
     [
-     "67",
+     "70",
      "Receptions"
     ],
     [
@@ -510,11 +511,11 @@
    "col": "Holy Cross",
    "st": [
     [
-     "433",
+     "440",
      "Receiving yards"
     ],
     [
-     "45",
+     "47",
      "Receptions"
     ],
     [
@@ -540,7 +541,7 @@
    "col": "Mississippi State",
    "st": [
     [
-     "27",
+     "30",
      "Tackles"
     ],
     [
@@ -567,7 +568,7 @@
    "col": "Clemson",
    "st": [
     [
-     "34",
+     "37",
      "Tackles"
     ],
     [
@@ -593,11 +594,11 @@
    "col": "Mississippi State",
    "st": [
     [
-     "26",
+     "35",
      "Tackles"
     ],
     [
-     "6.0",
+     "7.0",
      "Sacks"
     ]
    ],
@@ -619,7 +620,7 @@
    "col": "Baylor",
    "st": [
     [
-     "31",
+     "32",
      "Tackles"
     ],
     [
@@ -645,7 +646,7 @@
    "col": "App State",
    "st": [
     [
-     "36",
+     "44",
      "Tackles"
     ],
     [
@@ -671,7 +672,7 @@
    "col": "Wisconsin",
    "st": [
     [
-     "53",
+     "57",
      "Tackles"
     ],
     [
@@ -723,7 +724,7 @@
    "col": "Utah",
    "st": [
     [
-     "47",
+     "51",
      "Tackles"
     ],
     [
@@ -754,7 +755,7 @@
    "col": "Oregon",
    "st": [
     [
-     "97",
+     "102",
      "Tackles"
     ],
     [
@@ -762,7 +763,7 @@
      "Sacks"
     ],
     [
-     "4",
+     "5",
      "Interceptions"
     ]
    ],
@@ -784,7 +785,7 @@
    "col": "Buffalo",
    "st": [
     [
-     "58",
+     "64",
      "Tackles"
     ],
     [
@@ -792,7 +793,7 @@
      "Sacks"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -814,7 +815,7 @@
    "col": "Texas",
    "st": [
     [
-     "39",
+     "44",
      "Tackles"
     ],
     [
@@ -895,7 +896,7 @@
    "col": "Holy Cross",
    "st": [
     [
-     "433",
+     "440",
      "Receiving yards"
     ],
     [
@@ -903,7 +904,7 @@
      "Rushing yards"
     ],
     [
-     "45",
+     "47",
      "Receptions"
     ]
    ],
@@ -956,7 +957,7 @@
     "col": "Rutgers",
     "st": [
      [
-      "536",
+      "590",
       "Rushing yards"
      ],
      [
@@ -964,15 +965,16 @@
       "Rushing TDs"
      ],
      [
-      "9",
+      "11",
       "Receptions"
      ],
      [
-      "93",
+      "102",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 536 rush yds"
+    "inj": "Questionable · Knee",
+    "desc": "RB · 590 rush yds"
    },
    {
     "u": "off",
@@ -988,15 +990,15 @@
     "col": "Stanford",
     "st": [
      [
-      "156",
+      "171",
       "Receiving yards"
      ],
      [
-      "15",
+      "17",
       "Receptions"
      ]
     ],
-    "desc": "TE · 156 rec yds"
+    "desc": "TE · 171 rec yds"
    },
    {
     "u": "off",
@@ -1103,15 +1105,15 @@
     "col": "Kansas",
     "st": [
      [
-      "40",
+      "43",
       "Tackles"
      ],
      [
-      "5.0",
+      "6.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 40 tackles"
+    "desc": "DE · 43 tackles"
    },
    {
     "u": "def",
@@ -1246,37 +1248,37 @@
   "receiving": [
    [
     "Rome Odunze",
-    954
+    970
    ],
    [
     "Luther Burden III",
-    886
+    908
    ],
    [
     "Kalif Raymond",
-    433
+    440
    ],
    [
     "Colston Loveland",
-    397
+    419
    ],
    [
     "D'Andre Swift",
-    307
+    324
    ]
   ],
   "rushing": [
    [
     "D'Andre Swift",
-    752
+    815
    ],
    [
     "Kyle Monangai",
-    536
+    590
    ],
    [
     "Caleb Williams",
-    237
+    243
    ],
    [
     "Salvon Ahmed",
@@ -1290,59 +1292,39 @@
  },
  "kpis": [
   [
-   "398.1",
+   "387.7",
    "passing yards per game"
   ],
   [
-   "135.0",
+   "134.2",
    "rushing yards per game"
   ],
   [
-   "40",
+   "42",
    "sacks by the defense"
   ],
   [
-   "21",
-   "takeaways (13 INT, 8 fumble recoveries)"
+   "23",
+   "takeaways (15 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "11-3",
-   "current win‑loss record"
+   "+89",
+   "point differential (406 scored, 317 allowed)"
   ],
   [
-   "+87",
-   "point differential (385 scored, 298 allowed)"
-  ],
-  [
-   "40",
-   "sacks recorded by the defense"
-  ],
-  [
-   "21",
-   "total takeaways (13 INT, 8 FR)"
-  ],
-  [
-   "79.3%",
-   "field‑goal success rate (23 of 29)"
-  ],
-  [
-   "6-1",
-   "home record"
-  ],
-  [
-   "+87",
-   "point differential (385 scored, 298 allowed)"
-  ],
-  [
-   "6–1",
+   "7–1",
    "at home"
   ],
   [
    "5–2",
    "on the road"
+  ],
+  [
+   "79.3%",
+   "field goals made (23 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

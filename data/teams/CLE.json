@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
+  "updated": "2026-12-25T23:47:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Giants 13-21, record now 8-6",
@@ -319,7 +319,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · – concussion",
    "x": 62,
    "y": 71,
    "bk": "Dylan Sampson",
@@ -403,7 +402,6 @@
    "exp": 8,
    "col": "Mississippi State",
    "st": [],
-   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Luke Wypler"
@@ -469,7 +467,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Tylan Wallace",
@@ -611,7 +608,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Mike Hall Jr."
@@ -638,7 +634,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 74,
    "y": 40,
    "bk": "Sam Williams"
@@ -826,7 +821,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · – knee",
+   "inj": "Out · – knee",
    "x": 93,
    "y": 40,
    "bk": "Mekhi Blackmon"
@@ -1053,7 +1048,6 @@
       "Receptions"
      ]
     ],
-    "inj": "Questionable · Quadriceps",
     "desc": "WR · 42 rec yds"
    },
    {
@@ -1139,7 +1133,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out · Concussion",
     "desc": "DT · 10 tackles"
    },
    {
@@ -1164,7 +1158,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Knee",
     "desc": "DE · 26 tackles"
    },
    {
@@ -1205,7 +1198,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Right Lower Leg",
     "desc": "MLB · 120 tackles"
    },
    {

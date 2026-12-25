@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:58:26+02:00",
+  "updated": "2026-12-25T23:47:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Loss to Green Bay 7‑28 drops Miami to 1‑13",
@@ -319,7 +319,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · left ankle",
    "x": 62,
    "y": 71,
    "bk": "Jaylen Wright"
@@ -419,7 +418,7 @@
    "exp": 2,
    "col": "Arizona",
    "st": [],
-   "inj": "Questionable · ankle",
+   "inj": "Out · ankle",
    "x": 60,
    "y": 48,
    "bk": "Jarrett Kingston"
@@ -758,7 +757,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · groin",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson"
@@ -807,7 +805,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Knee",
    "x": 93,
    "y": 40,
    "bk": "Marcellas Dial Jr."
@@ -959,7 +957,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Shoulder",
     "desc": "RB · 107 rush yds"
    },
    {
@@ -1169,7 +1166,7 @@
     "exp": 0,
     "col": "Texas",
     "st": [],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Ankle",
     "desc": "OLB"
    },
    {
@@ -1238,7 +1235,7 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable · Neck",
+    "inj": "Out · Neck",
     "desc": "SS · 40 tackles"
    }
   ],
