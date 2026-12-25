@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T15:04:52+02:00",
+  "updated": "2026-12-25T17:54:34+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat PHI 17–13; now 6–9"
@@ -474,42 +474,11 @@
   },
   {
    "u": "off",
-   "n": 19,
-   "name": "Xavier Hutchinson",
-   "short": "Hutchinson",
-   "pos": "WR",
-   "role": "Wide receiver (Z)",
-   "age": 26,
-   "ht": "6'3",
-   "wt": 210,
-   "exp": 4,
-   "col": "Iowa State",
-   "st": [
-    [
-     "528",
-     "Receiving yards"
-    ],
-    [
-     "48",
-     "Receptions"
-    ],
-    [
-     "4",
-     "Receiving TDs"
-    ]
-   ],
-   "x": 93,
-   "y": 46,
-   "bk": "Kayshon Boutte",
-   "note": "Second‑leading receiver with 523 yards; now listed as Questionable."
-  },
-  {
-   "u": "off",
    "n": 18,
    "name": "Marvin Harrison Jr.",
    "short": "Harrison Jr.",
    "pos": "WR",
-   "role": "Wide receiver (slot)",
+   "role": "Wide receiver (Z)",
    "age": 24,
    "ht": "6'3",
    "wt": 220,
@@ -529,10 +498,41 @@
      "Receiving TDs"
     ]
    ],
+   "x": 93,
+   "y": 46,
+   "bk": "Kayshon Boutte",
+   "note": "Caught the go‑ahead 27‑yard TD pass in week 15."
+  },
+  {
+   "u": "off",
+   "n": 19,
+   "name": "Xavier Hutchinson",
+   "short": "Hutchinson",
+   "pos": "WR",
+   "role": "Wide receiver (slot)",
+   "age": 26,
+   "ht": "6'3",
+   "wt": 210,
+   "exp": 4,
+   "col": "Iowa State",
+   "st": [
+    [
+     "528",
+     "Receiving yards"
+    ],
+    [
+     "48",
+     "Receptions"
+    ],
+    [
+     "4",
+     "Receiving TDs"
+    ]
+   ],
    "x": 19,
    "y": 54,
    "bk": "Nikko Remigio",
-   "note": "Caught the go‑ahead 27‑yard TD pass in week 15."
+   "note": "Second‑leading receiver with 523 yards; now listed as Questionable."
   },
   {
    "u": "def",

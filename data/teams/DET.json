@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T15:04:52+02:00",
+  "updated": "2026-12-25T17:54:34+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lions improved to 11-3 after beating Minnesota 27-24",
@@ -438,7 +438,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Kelvin Beachum"
+   "bk": "Devin Cochran"
   },
   {
    "u": "off",
@@ -1040,6 +1040,22 @@
    },
    {
     "u": "off",
+    "n": 77,
+    "name": "Devin Cochran",
+    "short": "Cochran",
+    "pos": "RT",
+    "role": "Right tackle",
+    "age": 28,
+    "ht": "6'7",
+    "wt": 322,
+    "exp": 3,
+    "col": "Georgia Tech",
+    "st": [],
+    "inj": "Questionable · Knee - Meniscus",
+    "desc": "RT"
+   },
+   {
+    "u": "off",
     "n": 17,
     "name": "Tay Martin",
     "short": "Martin",
@@ -1061,22 +1077,6 @@
      ]
     ],
     "desc": "WR · 21 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 85,
-    "name": "Tom Kennedy",
-    "short": "Kennedy",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 30,
-    "ht": "5'10",
-    "wt": 195,
-    "exp": 4,
-    "col": "Bryant",
-    "st": [],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR"
    }
   ],
   "def": [
