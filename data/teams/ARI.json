@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 4‑10 after the Jets loss",
@@ -386,10 +386,9 @@
    "exp": 11,
    "col": "Oregon State",
    "st": [],
-   "inj": "Questionable · (LG)",
    "x": 40,
    "y": 48,
-   "bk": "Hayden Conner"
+   "bk": "Kingsley Eguakun"
   },
   {
    "u": "off",
@@ -995,18 +994,33 @@
    },
    {
     "u": "off",
+    "n": 64,
+    "name": "Kingsley Eguakun",
+    "short": "Eguakun",
+    "pos": "LG",
+    "role": "Left guard",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 305,
+    "exp": 2,
+    "col": "Florida",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
     "n": 58,
     "name": "Hayden Conner",
     "short": "Conner",
-    "pos": "LG",
-    "role": "Left guard",
+    "pos": "C",
+    "role": "Center",
     "age": 24,
     "ht": "6'6",
     "wt": 315,
     "exp": 2,
     "col": "Texas",
     "st": [],
-    "desc": "LG"
+    "desc": "C"
    },
    {
     "u": "off",

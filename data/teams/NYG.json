@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Giants improved to 8‑5‑1 after beating the Browns",
@@ -421,7 +421,6 @@
    "exp": 0,
    "col": "Miami",
    "st": [],
-   "inj": "Questionable · shoulder",
    "x": 60,
    "y": 48,
    "bk": "Josh Sills"
@@ -627,6 +626,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Jaw",
    "x": 20,
    "y": 40,
    "bk": "Trace Ford"
@@ -991,6 +991,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Questionable · Knee",
     "desc": "TE · 14 rec yds"
    },
    {

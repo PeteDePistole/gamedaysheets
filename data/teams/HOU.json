@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Will Anderson Jr. now listed as Questionable",
@@ -29,7 +29,7 @@
   "opp": "PHI",
   "title": "Philadelphia Eagles (4–10)",
   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
-  "short": "THU 12/24",
+  "short": "LIVE",
   "kick": "2026-12-25T01:15Z"
  },
  "games": [
@@ -226,7 +226,7 @@
    "wk": 16,
    "opp": "@PHI",
    "id": "401873140",
-   "label": "THU 12/24",
+   "label": "LIVE",
    "kick": "2026-12-25T01:15Z",
    "upcoming": true,
    "head": "Texans aim to rebound at Eagles in season finale",
@@ -681,7 +681,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Hand",
+   "inj": "Out",
    "x": 50,
    "y": 58,
    "bk": "Kenneth Murray Jr.",
@@ -973,7 +973,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Out",
     "desc": "TE · 84 rec yds"
    },
    {
@@ -1047,7 +1047,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Abdomen",
+    "inj": "Out · Abdomen",
     "desc": "WR · 383 rec yds"
    },
    {

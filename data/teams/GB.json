@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Packers beat Miami 28‑7 to improve to 8‑6",
@@ -543,7 +543,7 @@
    "inj": "Questionable · Groin",
    "x": 36,
    "y": 40,
-   "bk": "Mazi Smith",
+   "bk": "Anthony Campbell",
    "note": "On injured reserve as a defensive end."
   },
   {
@@ -597,7 +597,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Anthony Campbell"
+   "bk": "Mazi Smith"
   },
   {
    "u": "def",
@@ -755,7 +755,7 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Johnathan Baldwin II"
+   "bk": "Kitan Oladapo"
   },
   {
    "u": "def",
@@ -785,7 +785,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Kitan Oladapo"
+   "bk": "Jason Pinnock"
   },
   {
    "u": "def",
@@ -1081,37 +1081,6 @@
   "def": [
    {
     "u": "def",
-    "n": 63,
-    "name": "Mazi Smith",
-    "short": "Smith",
-    "pos": "DE",
-    "role": "Defensive end",
-    "age": 25,
-    "ht": "6'3",
-    "wt": 337,
-    "exp": 5,
-    "col": "Michigan",
-    "st": [],
-    "desc": "DE"
-   },
-   {
-    "u": "def",
-    "n": 98,
-    "name": "Javon Hargrave",
-    "short": "Hargrave",
-    "pos": "NT",
-    "role": "Nose tackle",
-    "age": 33,
-    "ht": "6'2",
-    "wt": 307,
-    "exp": 11,
-    "col": "South Carolina State",
-    "st": [],
-    "inj": "Injured reserve (IR)",
-    "desc": "NT"
-   },
-   {
-    "u": "def",
     "n": 93,
     "name": "Anthony Campbell",
     "short": "Campbell",
@@ -1133,6 +1102,37 @@
      ]
     ],
     "desc": "DE · 14 tackles"
+   },
+   {
+    "u": "def",
+    "n": 98,
+    "name": "Javon Hargrave",
+    "short": "Hargrave",
+    "pos": "NT",
+    "role": "Nose tackle",
+    "age": 33,
+    "ht": "6'2",
+    "wt": 307,
+    "exp": 11,
+    "col": "South Carolina State",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "NT"
+   },
+   {
+    "u": "def",
+    "n": 63,
+    "name": "Mazi Smith",
+    "short": "Smith",
+    "pos": "DE",
+    "role": "Defensive end",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 337,
+    "exp": 5,
+    "col": "Michigan",
+    "st": [],
+    "desc": "DE"
    },
    {
     "u": "def",

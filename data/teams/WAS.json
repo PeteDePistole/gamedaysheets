@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -413,7 +413,6 @@
    "exp": 6,
    "col": "Texas",
    "st": [],
-   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -607,7 +606,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Javon Kinlaw"
+   "bk": "Deatrich Wise Jr."
   },
   {
    "u": "def",
@@ -658,7 +657,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 40,
    "y": 56,
    "bk": "Jordan Magee",
@@ -1156,28 +1155,23 @@
    },
    {
     "u": "def",
-    "n": 99,
-    "name": "Javon Kinlaw",
-    "short": "Kinlaw",
+    "n": 91,
+    "name": "Deatrich Wise Jr.",
+    "short": "Wise Jr.",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 29,
+    "age": 32,
     "ht": "6'5",
-    "wt": 319,
-    "exp": 7,
-    "col": "South Carolina",
+    "wt": 280,
+    "exp": 9,
+    "col": "Arkansas",
     "st": [
      [
-      "13",
+      "22",
       "Tackles"
-     ],
-     [
-      "1.0",
-      "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "DE · 13 tackles"
+    "desc": "DE · 22 tackles"
    },
    {
     "u": "def",
@@ -1212,7 +1206,6 @@
     "exp": 3,
     "col": "Temple",
     "st": [],
-    "inj": "Questionable · Ankle",
     "desc": "ILB"
    },
    {
@@ -1265,7 +1258,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "OLB · 34 tackles"
    },
    {

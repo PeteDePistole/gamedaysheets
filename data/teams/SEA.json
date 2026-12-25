@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win over Philadelphia moves Seattle to 9‑5",
@@ -384,7 +384,6 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
-   "inj": "Questionable · Knee",
    "x": 40,
    "y": 48,
    "bk": "Beau Stephens"
@@ -777,7 +776,7 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Rodney Thomas II"
+   "bk": "Bud Clark"
   },
   {
    "u": "def",
@@ -807,7 +806,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "–"
+   "bk": "Rodney Thomas II"
   },
   {
    "u": "def",
@@ -831,7 +830,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · knee",
+   "inj": "Out · knee",
    "x": 93,
    "y": 44,
    "bk": "Trevon Diggs"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Las Vegas 31‑30 to improve to 11‑3",
@@ -681,7 +681,7 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Levelle Bailey"
+   "bk": "Red Murdock"
   },
   {
    "u": "def",
@@ -1173,18 +1173,17 @@
    },
    {
     "u": "def",
-    "n": 56,
-    "name": "Levelle Bailey",
-    "short": "Bailey",
+    "n": 50,
+    "name": "Red Murdock",
+    "short": "Murdock",
     "pos": "ILB",
     "role": "Inside linebacker",
-    "age": 26,
-    "ht": "6'2",
-    "wt": 225,
-    "exp": 2,
-    "col": "Fresno State",
+    "age": 23,
+    "ht": "6'1",
+    "wt": 232,
+    "exp": 0,
+    "col": "Buffalo",
     "st": [],
-    "inj": "Injured reserve (IR)",
     "desc": "ILB"
    },
    {

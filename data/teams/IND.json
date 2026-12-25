@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
@@ -685,7 +685,7 @@
    "st": [],
    "x": 70,
    "y": 58,
-   "bk": "Jaylon Carlies"
+   "bk": "Akeem Davis-Gaither"
   },
   {
    "u": "def",
@@ -1166,28 +1166,24 @@
    },
    {
     "u": "def",
-    "n": 57,
-    "name": "Jaylon Carlies",
-    "short": "Carlies",
+    "n": 51,
+    "name": "Akeem Davis-Gaither",
+    "short": "Davis-Gaither",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 25,
-    "ht": "6'3",
-    "wt": 227,
-    "exp": 3,
-    "col": "Missouri",
+    "age": 29,
+    "ht": "6'2",
+    "wt": 238,
+    "exp": 7,
+    "col": "App State",
     "st": [
      [
-      "19",
+      "65",
       "Tackles"
-     ],
-     [
-      "1",
-      "Interceptions"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "OLB · 19 tackles"
+    "inj": "Injured reserve (IR) · Knee",
+    "desc": "OLB · 65 tackles"
    },
    {
     "u": "def",

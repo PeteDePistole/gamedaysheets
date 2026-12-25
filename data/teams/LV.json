@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Denver 30‑31, dropping to 5‑9",
@@ -349,7 +349,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Ankle",
    "x": 80,
    "y": 48,
    "bk": "Michael Mayer",
@@ -583,6 +582,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Illness",
    "x": 50,
    "y": 40,
    "bk": "Chris Williams"

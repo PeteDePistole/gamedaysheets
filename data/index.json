@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:50:49+02:00",
+ "updated": "2026-12-25T03:20:54+02:00",
  "season": 2026,
  "teams": [
   {
@@ -366,7 +366,10 @@
     "home": "PHI",
     "away": "HOU",
     "tv": "Prime Video",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 0,
+    "detail": "12:00 - 1st"
    },
    {
     "date": "2026-12-25T18:00Z",

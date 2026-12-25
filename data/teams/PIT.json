@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "Steelers tied Baltimore 13-13 in overtime (week 15)",
@@ -537,31 +537,25 @@
   },
   {
    "u": "def",
-   "n": 95,
-   "name": "Keeanu Benton",
-   "short": "Benton",
+   "n": 96,
+   "name": "Gabriel Rubio",
+   "short": "Rubio",
    "pos": "NT",
    "role": "Nose tackle",
-   "age": 25,
-   "ht": "6'4",
-   "wt": 309,
-   "exp": 4,
-   "col": "Wisconsin",
+   "age": 23,
+   "ht": "6'5",
+   "wt": 321,
+   "exp": 0,
+   "col": "Notre Dame",
    "st": [
     [
-     "33",
+     "9",
      "Tackles"
-    ],
-    [
-     "0.5",
-     "Sacks"
     ]
    ],
-   "inj": "Injured reserve (IR) · right lower leg",
    "x": 50,
    "y": 40,
-   "bk": "Sebastian Joseph-Day",
-   "note": "Has 33 tackles and 0.5 sacks this season"
+   "bk": "Keeanu Benton"
   },
   {
    "u": "def",
@@ -591,7 +585,7 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Gabriel Rubio",
+   "bk": "Esezi Otomewo",
    "note": "46 tackles and 3.5 sacks from the defensive end spot"
   },
   {
@@ -1087,44 +1081,44 @@
    },
    {
     "u": "def",
-    "n": 69,
-    "name": "Sebastian Joseph-Day",
-    "short": "Joseph-Day",
+    "n": 95,
+    "name": "Keeanu Benton",
+    "short": "Benton",
     "pos": "NT",
     "role": "Nose tackle",
-    "age": 31,
+    "age": 25,
     "ht": "6'4",
-    "wt": 310,
-    "exp": 8,
-    "col": "Rutgers",
+    "wt": 309,
+    "exp": 4,
+    "col": "Wisconsin",
     "st": [
      [
-      "10",
+      "33",
       "Tackles"
+     ],
+     [
+      "0.5",
+      "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "NT · 10 tackles"
+    "inj": "Injured reserve (IR) · right lower leg",
+    "desc": "NT · 33 tackles",
+    "note": "Has 33 tackles and 0.5 sacks this season"
    },
    {
     "u": "def",
-    "n": 96,
-    "name": "Gabriel Rubio",
-    "short": "Rubio",
+    "n": 93,
+    "name": "Esezi Otomewo",
+    "short": "Otomewo",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 23,
+    "age": 27,
     "ht": "6'5",
-    "wt": 321,
-    "exp": 0,
-    "col": "Notre Dame",
-    "st": [
-     [
-      "9",
-      "Tackles"
-     ]
-    ],
-    "desc": "DE · 9 tackles"
+    "wt": 282,
+    "exp": 4,
+    "col": "Minnesota",
+    "st": [],
+    "desc": "DE"
    },
    {
     "u": "def",

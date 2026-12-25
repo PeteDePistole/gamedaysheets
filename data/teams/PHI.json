@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T23:50:49+02:00",
+  "updated": "2026-12-25T03:20:54+02:00",
   "status": "Before Week 16",
   "changes": [
    "QB Joe Milton III moved to doubtful with a left‑ankle injury",
@@ -29,7 +29,7 @@
   "opp": "HOU",
   "title": "Houston Texans (5–9)",
   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
-  "short": "THU 12/24",
+  "short": "LIVE",
   "kick": "2026-12-25T01:15Z"
  },
  "games": [
@@ -223,7 +223,7 @@
    "wk": 16,
    "opp": "HOU",
    "id": "401873140",
-   "label": "THU 12/24",
+   "label": "LIVE",
    "kick": "2026-12-25T01:15Z",
    "upcoming": true,
    "head": "Eagles aim to bounce back vs. Texans in season finale",
@@ -386,20 +386,20 @@
   },
   {
    "u": "off",
-   "n": 61,
-   "name": "Willie Lampkin",
-   "short": "Lampkin",
+   "n": 66,
+   "name": "Drew Kendall",
+   "short": "Kendall",
    "pos": "C",
    "role": "Center",
-   "age": 24,
-   "ht": "5'11",
-   "wt": 290,
+   "age": 25,
+   "ht": "6'4",
+   "wt": 308,
    "exp": 2,
-   "col": "North Carolina",
+   "col": "Boston College",
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Drew Kendall"
+   "bk": "Willie Lampkin"
   },
   {
    "u": "off",
@@ -580,7 +580,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Neck",
    "x": 50,
    "y": 40,
    "bk": "Zion Wilson",
@@ -731,7 +730,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Ankle",
    "x": 7,
    "y": 44,
    "bk": "Riq Woolen",
@@ -783,7 +782,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Andre' Sam"
+   "bk": "Kenny Moore II"
   },
   {
    "u": "def",
@@ -940,7 +939,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Oblique",
     "desc": "RB · 160 rush yds"
    },
    {
@@ -984,18 +983,18 @@
    },
    {
     "u": "off",
-    "n": 66,
-    "name": "Drew Kendall",
-    "short": "Kendall",
-    "pos": "C",
-    "role": "Center",
-    "age": 25,
-    "ht": "6'4",
-    "wt": 308,
+    "n": 61,
+    "name": "Willie Lampkin",
+    "short": "Lampkin",
+    "pos": "LG",
+    "role": "Left guard",
+    "age": 24,
+    "ht": "5'11",
+    "wt": 290,
     "exp": 2,
-    "col": "Boston College",
+    "col": "North Carolina",
     "st": [],
-    "desc": "C"
+    "desc": "LG"
    },
    {
     "u": "off",
