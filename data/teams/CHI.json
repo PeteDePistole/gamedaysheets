@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T17:54:34+02:00",
+  "updated": "2026-12-25T20:58:26+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Buffalo 28‑34, dropping to 11‑3",
@@ -28,7 +28,7 @@
   "opp": "GB",
   "title": "Green Bay Packers (8–6)",
   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
-  "short": "FRI 12/25",
+  "short": "LIVE",
   "kick": "2026-12-25T18:00Z"
  },
  "games": [
@@ -218,7 +218,7 @@
    "wk": 16,
    "opp": "GB",
    "id": "401873141",
-   "label": "FRI 12/25",
+   "label": "LIVE",
    "kick": "2026-12-25T18:00Z",
    "upcoming": true,
    "head": "Bears aim to bounce back vs. Packers in holiday showdown",
@@ -385,20 +385,20 @@
   },
   {
    "u": "off",
-   "n": 67,
-   "name": "Garrett Bradbury",
-   "short": "Bradbury",
+   "n": 54,
+   "name": "Logan Jones",
+   "short": "Jones",
    "pos": "C",
    "role": "Center",
-   "age": 31,
+   "age": 25,
    "ht": "6'3",
-   "wt": 305,
-   "exp": 8,
-   "col": "NC State",
+   "wt": 299,
+   "exp": 0,
+   "col": "Iowa",
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Logan Jones"
+   "bk": "Garrett Bradbury"
   },
   {
    "u": "off",
@@ -1031,16 +1031,16 @@
    },
    {
     "u": "off",
-    "n": 54,
-    "name": "Logan Jones",
-    "short": "Jones",
+    "n": 67,
+    "name": "Garrett Bradbury",
+    "short": "Bradbury",
     "pos": "C",
     "role": "Center",
-    "age": 25,
+    "age": 31,
     "ht": "6'3",
-    "wt": 299,
-    "exp": 0,
-    "col": "Iowa",
+    "wt": 305,
+    "exp": 8,
+    "col": "NC State",
     "st": [],
     "desc": "C"
    },
@@ -1221,7 +1221,7 @@
     "exp": 5,
     "col": "Texas A&M",
     "st": [],
-    "inj": "Out · Hamstring",
+    "inj": "Out",
     "desc": "OLB"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T17:54:34+02:00",
+  "updated": "2026-12-25T20:58:26+02:00",
   "status": "Before Week 16",
   "changes": [
    "Packers beat Miami 28‑7 to improve to 8‑6",
@@ -29,7 +29,7 @@
   "opp": "CHI",
   "title": "Chicago Bears (11–3)",
   "when": "Fri, Dec 25 · 1:00 PM ET · Netflix",
-  "short": "FRI 12/25",
+  "short": "LIVE",
   "kick": "2026-12-25T18:00Z"
  },
  "games": [
@@ -224,7 +224,7 @@
    "wk": 16,
    "opp": "@CHI",
    "id": "401873141",
-   "label": "FRI 12/25",
+   "label": "LIVE",
    "kick": "2026-12-25T18:00Z",
    "upcoming": true,
    "head": "Packers head to Soldier Field for showdown with 11‑3 Bears",
@@ -540,7 +540,6 @@
    "exp": 2,
    "col": "Georgia",
    "st": [],
-   "inj": "Questionable · Groin",
    "x": 36,
    "y": 40,
    "bk": "Anthony Campbell",
@@ -1019,6 +1018,7 @@
     "exp": 3,
     "col": "Georgia State",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "RT"
    },
    {
