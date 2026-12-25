@@ -446,7 +446,9 @@
     "highlights": "NE_wLPHhCcE"
    },
    "16": {
-    "preview": "8-8dWqU2Dos"
+    "preview": "8-8dWqU2Dos",
+    "hlRank": 3,
+    "highlights": "RgYkDUNpU20"
    }
   },
   "DEN": {
@@ -1635,7 +1637,9 @@
     "highlights": "7sLxoapGr04"
    },
    "16": {
-    "preview": "8-8dWqU2Dos"
+    "preview": "8-8dWqU2Dos",
+    "hlRank": 3,
+    "highlights": "RgYkDUNpU20"
    }
   },
   "SF": {
@@ -2383,6 +2387,6 @@
    }
   }
  },
- "scanned": "2026-12-25T02:28:30Z",
+ "scanned": "2026-12-25T04:47:25Z",
  "full": true
 }

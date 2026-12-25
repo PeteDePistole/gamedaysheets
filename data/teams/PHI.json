@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-25T06:05:12+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-25T09:24:24+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "QB Joe Milton III moved to doubtful with a left‑ankle injury",
-   "LG Landon Dickerson now listed questionable",
-   "WR DeVonta Smith now listed questionable",
-   "DE Jalen Carter now listed questionable",
-   "NT Byron Young now listed questionable",
-   "ILB Jeremiah Trotter Jr. now listed questionable"
+   "Week 16: Lost to HOU 13–17; now 4–11"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "NFC East",
   "coach": "Nick Sirianni",
   "season": 2026,
-  "record": "4–10",
-  "ppg": "18.6",
-  "papg": "26.1",
+  "record": "4–11",
+  "ppg": "18.3",
+  "papg": "25.5",
   "color": "#06424d",
   "color2": "#000000"
  },
  "next": {
-  "week": 16,
-  "opp": "HOU",
-  "title": "Houston Texans (5–9)",
-  "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
-  "short": "LIVE",
-  "kick": "2026-12-25T01:15Z"
+  "week": 17,
+  "opp": "SF",
+  "title": "San Francisco 49ers (13–1)",
+  "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T21:25Z"
  },
  "games": [
   {
@@ -223,15 +218,13 @@
    "wk": 16,
    "opp": "HOU",
    "id": "401873140",
-   "label": "LIVE",
-   "kick": "2026-12-25T01:15Z",
-   "upcoming": true,
-   "head": "Eagles aim to bounce back vs. Texans in season finale",
-   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
-   "preview": [
-    "Philadelphia (4‑10) hosts Houston (5‑9) on Thursday night, looking to finish the season on a positive note and avoid a winless December.",
-    "Key matchups include the Eagles’ passing attack led by Joe Milton III, who is now listed doubtful with a left‑ankle issue, against C.J. Stroud and a Texans defense that has allowed just 21.1 points per game.",
-    "Injuries to watch: DeVonta Smith, Landon Dickerson, Jalen Carter, Byron Young, Jeremiah Trotter Jr., Jihaad Campbell and Jonathan Jones are all listed as questionable for Philadelphia, while the Texans have several questionables on offense and defense."
+   "pf": 13,
+   "pa": 17,
+   "head": "Tanner McKee throws for 119 yards",
+   "recap": [
+    "The Philadelphia Eagles fell to the Houston Texans 17–13 at Lincoln Financial Field.",
+    "Eagles: Tanner McKee 14/26, 119 yds; Tank Bigsby 12 car, 69 yds, 1 TD; DeVonta Smith 3 rec, 44 yds.",
+    "Record after the game: 4–11."
    ]
   },
   {
@@ -240,8 +233,13 @@
    "id": "401873170",
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 4:25 PM ET · Fox"
+   "upcoming": true,
+   "head": "at San Francisco 49ers (13–1)",
+   "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
+   "preview": [
+    "The Philadelphia Eagles (4–11) visit the San Francisco 49ers (13–1) at Levi's Stadium.",
+    "Philadelphia Eagles: 4th in NFC East. San Francisco 49ers: 1st in NFC West."
+   ]
   },
   {
    "wk": 18,
@@ -267,7 +265,7 @@
    "col": "Stanford",
    "st": [
     [
-     "704",
+     "823",
      "Passing yards"
     ],
     [
@@ -279,7 +277,7 @@
      "Interceptions"
     ],
     [
-     "46",
+     "51",
      "Rushing yards"
     ]
    ],
@@ -301,20 +299,16 @@
    "col": "Auburn",
    "st": [
     [
-     "109",
+     "178",
      "Rushing yards"
     ],
     [
-     "1",
+     "2",
      "Rushing TDs"
     ],
     [
-     "3",
+     "5",
      "Receptions"
-    ],
-    [
-     "10",
-     "Receiving yards"
     ]
    ],
    "x": 62,
@@ -335,11 +329,11 @@
    "col": "South Dakota State",
    "st": [
     [
-     "355",
+     "394",
      "Receiving yards"
     ],
     [
-     "33",
+     "36",
      "Receptions"
     ],
     [
@@ -433,7 +427,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "–"
+   "bk": "Lane Johnson"
   },
   {
    "u": "off",
@@ -449,11 +443,11 @@
    "col": "Alabama",
    "st": [
     [
-     "710",
+     "754",
      "Receiving yards"
     ],
     [
-     "50",
+     "53",
      "Receptions"
     ],
     [
@@ -480,11 +474,11 @@
    "col": "USC",
    "st": [
     [
-     "498",
+     "532",
      "Receiving yards"
     ],
     [
-     "54",
+     "58",
      "Receptions"
     ],
     [
@@ -522,7 +516,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · knee",
+   "inj": "Out",
    "x": 19,
    "y": 54,
    "bk": "Erik Ezukanma",
@@ -542,7 +536,7 @@
    "col": "Nebraska",
    "st": [
     [
-     "13",
+     "14",
      "Tackles"
     ],
     [
@@ -568,7 +562,7 @@
    "col": "Georgia",
    "st": [
     [
-     "41",
+     "46",
      "Tackles"
     ],
     [
@@ -599,7 +593,7 @@
    "col": "Texas",
    "st": [
     [
-     "37",
+     "40",
      "Tackles"
     ],
     [
@@ -625,7 +619,7 @@
    "col": "Georgia",
    "st": [
     [
-     "35",
+     "37",
      "Tackles"
     ],
     [
@@ -644,14 +638,14 @@
    "short": "Trotter Jr.",
    "pos": "ILB",
    "role": "Inside linebacker",
-   "age": 23,
+   "age": 24,
    "ht": "6'0",
    "wt": 225,
    "exp": 3,
    "col": "Clemson",
    "st": [
     [
-     "95",
+     "97",
      "Tackles"
     ],
     [
@@ -659,7 +653,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · knee",
+   "inj": "Questionable · Knee",
    "x": 40,
    "y": 56,
    "bk": "Smael Mondon Jr.",
@@ -679,7 +673,7 @@
    "col": "Alabama",
    "st": [
     [
-     "98",
+     "103",
      "Tackles"
     ],
     [
@@ -705,7 +699,7 @@
    "col": "Penn State",
    "st": [
     [
-     "35",
+     "40",
      "Tackles"
     ]
    ],
@@ -751,7 +745,7 @@
    "col": "Wyoming",
    "st": [
     [
-     "38",
+     "43",
      "Tackles"
     ]
    ],
@@ -773,7 +767,7 @@
    "col": "Texas",
    "st": [
     [
-     "74",
+     "84",
      "Tackles"
     ],
     [
@@ -799,7 +793,7 @@
    "col": "Toledo",
    "st": [
     [
-     "61",
+     "63",
      "Tackles"
     ],
     [
@@ -1014,6 +1008,22 @@
    },
    {
     "u": "off",
+    "n": 65,
+    "name": "Lane Johnson",
+    "short": "Johnson",
+    "pos": "RT",
+    "role": "Right tackle",
+    "age": 36,
+    "ht": "6'6",
+    "wt": 325,
+    "exp": 14,
+    "col": "Oklahoma",
+    "st": [],
+    "inj": "Out",
+    "desc": "RT"
+   },
+   {
+    "u": "off",
     "n": 19,
     "name": "Elijah Moore",
     "short": "Moore",
@@ -1035,21 +1045,6 @@
      ]
     ],
     "desc": "WR · 96 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 82,
-    "name": "Erik Ezukanma",
-    "short": "Ezukanma",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 26,
-    "ht": "6'2",
-    "wt": 206,
-    "exp": 4,
-    "col": "Texas Tech",
-    "st": [],
-    "desc": "WR"
    }
   ],
   "def": [
@@ -1117,11 +1112,11 @@
     "col": "Georgia",
     "st": [
      [
-      "41",
+      "51",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 41 tackles"
+    "desc": "ILB · 51 tackles"
    },
    {
     "u": "def",
@@ -1150,13 +1145,8 @@
     "wt": 280,
     "exp": 7,
     "col": "Iowa",
-    "st": [
-     [
-      "8",
-      "Tackles"
-     ]
-    ],
-    "desc": "OLB · 8 tackles"
+    "st": [],
+    "desc": "OLB"
    },
    {
     "u": "def",
@@ -1193,11 +1183,11 @@
     "col": "Texas Tech",
     "st": [
      [
-      "16",
+      "17",
       "Tackles"
      ]
     ],
-    "desc": "SS · 16 tackles"
+    "desc": "SS · 17 tackles"
    }
   ],
   "st": []
@@ -1206,15 +1196,15 @@
   "receiving": [
    [
     "DeVonta Smith",
-    710
+    754
    ],
    [
     "Makai Lemon",
-    498
+    532
    ],
    [
     "Dallas Goedert",
-    355
+    394
    ],
    [
     "Darius Cooper",
@@ -1231,16 +1221,16 @@
     558
    ],
    [
+    "Tank Bigsby",
+    178
+   ],
+   [
     "Will Shipley",
     160
    ],
    [
     "Joe Milton III",
     128
-   ],
-   [
-    "Tank Bigsby",
-    109
    ],
    [
     "Jalen Hurts",
@@ -1250,11 +1240,11 @@
  },
  "kpis": [
   [
-   "287.7",
+   "284.2",
    "passing yards per game"
   ],
   [
-   "92.2",
+   "93.8",
    "rushing yards per game"
   ],
   [
@@ -1268,31 +1258,11 @@
  ],
  "trivia": [
   [
-   "4‑10",
-   "current season record"
+   "-109",
+   "point differential (274 scored, 383 allowed)"
   ],
   [
-   "-105",
-   "point differential (scored minus allowed)"
-  ],
-  [
-   "32",
-   "sacks recorded by the defense"
-  ],
-  [
-   "10",
-   "total takeaways (5 INT, 5 fumble recoveries)"
-  ],
-  [
-   "93.8%",
-   "field‑goal success rate (15 of 16)"
-  ],
-  [
-   "-105",
-   "point differential (261 scored, 366 allowed)"
-  ],
-  [
-   "2–6",
+   "2–7",
    "at home"
   ],
   [
@@ -1300,9 +1270,13 @@
    "on the road"
   ],
   [
-   "3",
+   "4",
    "straight losses"
+  ],
+  [
+   "94.4%",
+   "field goals made (17 of 18)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

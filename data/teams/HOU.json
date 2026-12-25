@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-25T06:05:12+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-25T09:24:24+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Will Anderson Jr. now listed as Questionable",
-   "Tommy Togiai now listed as Questionable",
-   "Henry To'oTo'o now listed as Questionable",
-   "Xavier Hutchinson now listed as Questionable",
-   "Derek Stingley Jr. now listed as Questionable",
-   "Jake Hansen removed from injury report"
+   "Week 16: Beat PHI 17–13; now 6–9"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "AFC South",
   "coach": "DeMeco Ryans",
   "season": 2026,
-  "record": "5–9",
-  "ppg": "23.1",
-  "papg": "21.1",
+  "record": "6–9",
+  "ppg": "22.7",
+  "papg": "20.6",
   "color": "#021018",
   "color2": "#eb0028"
  },
  "next": {
-  "week": 16,
-  "opp": "PHI",
-  "title": "Philadelphia Eagles (4–10)",
-  "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
-  "short": "LIVE",
-  "kick": "2026-12-25T01:15Z"
+  "week": 17,
+  "opp": "GB",
+  "title": "Green Bay Packers (8–6)",
+  "when": "Mon, Jan 4 · 8:15 PM ET · ESPN",
+  "short": "MON 1/4",
+  "kick": "2027-01-05T01:15Z"
  },
  "games": [
   {
@@ -226,15 +221,13 @@
    "wk": 16,
    "opp": "@PHI",
    "id": "401873140",
-   "label": "LIVE",
-   "kick": "2026-12-25T01:15Z",
-   "upcoming": true,
-   "head": "Texans aim to rebound at Eagles in season finale",
-   "when": "Thu, Dec 24 · 8:15 PM ET · Prime Video",
-   "preview": [
-    "Houston (5‑9) travels to Lincoln Financial Field to close the season against a struggling Philadelphia squad (4‑10). Both teams are fighting for pride as the final week approaches.",
-    "Key matchups: Stroud vs. Eagles secondary and the battle in the trenches between Houston’s offensive line (Aireontae Ersery, Keylan Rutledge) and Philadelphia’s front seven, which includes Jalen Carter (questionable) and Byron Young (questionable).",
-    "Injury notes: Xavier Hutchinson (hip) and Derek Stingley Jr. (knee) remain questionable for Houston, while the Eagles list several skill players as out or questionable, including Saquon Barkley (hip) and Dallas Goedert (out)."
+   "pf": 17,
+   "pa": 13,
+   "head": "C.J. Stroud throws for 114 yards, 2 TDs",
+   "recap": [
+    "The Houston Texans beat the Philadelphia Eagles 17–13 at Lincoln Financial Field.",
+    "Texans: C.J. Stroud 16/28, 114 yds, 2 TD; Woody Marks 17 car, 68 yds; Marvin Harrison Jr. 6 rec, 66 yds, 1 TD.",
+    "Record after the game: 6–9."
    ]
   },
   {
@@ -243,8 +236,13 @@
    "id": "401873171",
    "label": "MON 1/4",
    "kick": "2027-01-05T01:15Z",
-   "future": true,
-   "when": "Mon, Jan 4 · 8:15 PM ET · ESPN"
+   "upcoming": true,
+   "head": "at Green Bay Packers (8–6)",
+   "when": "Mon, Jan 4 · 8:15 PM ET · ESPN",
+   "preview": [
+    "The Houston Texans (6–9) visit the Green Bay Packers (8–6) at Lambeau Field.",
+    "Houston Texans: 9th in the AFC. Green Bay Packers: 8th in the NFC."
+   ]
   },
   {
    "wk": 18,
@@ -270,11 +268,11 @@
    "col": "Ohio State",
    "st": [
     [
-     "3,729",
+     "3,843",
      "Passing yards"
     ],
     [
-     "27",
+     "29",
      "Passing TDs"
     ],
     [
@@ -282,7 +280,7 @@
      "Interceptions"
     ],
     [
-     "203",
+     "218",
      "Rushing yards"
     ]
    ],
@@ -305,7 +303,7 @@
    "col": "USC",
    "st": [
     [
-     "496",
+     "564",
      "Rushing yards"
     ],
     [
@@ -313,11 +311,11 @@
      "Rushing TDs"
     ],
     [
-     "28",
+     "30",
      "Receptions"
     ],
     [
-     "186",
+     "197",
      "Receiving yards"
     ]
    ],
@@ -457,11 +455,11 @@
    "col": "Michigan",
    "st": [
     [
-     "773",
+     "781",
      "Receiving yards"
     ],
     [
-     "61",
+     "64",
      "Receptions"
     ],
     [
@@ -488,11 +486,11 @@
    "col": "Iowa State",
    "st": [
     [
-     "523",
+     "528",
      "Receiving yards"
     ],
     [
-     "45",
+     "48",
      "Receptions"
     ],
     [
@@ -519,15 +517,15 @@
    "col": "Ohio State",
    "st": [
     [
-     "267",
+     "333",
      "Receiving yards"
     ],
     [
-     "23",
+     "29",
      "Receptions"
     ],
     [
-     "3",
+     "4",
      "Receiving TDs"
     ]
    ],
@@ -550,11 +548,11 @@
    "col": "Alabama",
    "st": [
     [
-     "51",
+     "54",
      "Tackles"
     ],
     [
-     "11.5",
+     "12.5",
      "Sacks"
     ]
    ],
@@ -617,11 +615,11 @@
    "col": "LSU",
    "st": [
     [
-     "28",
+     "29",
      "Tackles"
     ],
     [
-     "5.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -643,7 +641,7 @@
    "col": "Illinois",
    "st": [
     [
-     "57",
+     "66",
      "Tackles"
     ],
     [
@@ -701,7 +699,7 @@
    "col": "Clemson",
    "st": [
     [
-     "26",
+     "33",
      "Tackles"
     ]
    ],
@@ -723,7 +721,7 @@
    "col": "LSU",
    "st": [
     [
-     "47",
+     "49",
      "Tackles"
     ],
     [
@@ -750,7 +748,7 @@
    "col": "Middle Tennessee",
    "st": [
     [
-     "84",
+     "91",
      "Tackles"
     ],
     [
@@ -776,7 +774,7 @@
    "col": "USC",
    "st": [
     [
-     "67",
+     "69",
      "Tackles"
     ],
     [
@@ -802,7 +800,7 @@
    "col": "Georgia",
    "st": [
     [
-     "77",
+     "85",
      "Tackles"
     ],
     [
@@ -933,19 +931,19 @@
     "col": "TCU",
     "st": [
      [
-      "65",
+      "119",
       "Rushing yards"
      ],
      [
-      "4",
+      "5",
       "Receptions"
      ],
      [
-      "3",
+      "11",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 65 rush yds"
+    "desc": "RB · 119 rush yds"
    },
    {
     "u": "off",
@@ -1094,7 +1092,7 @@
     "col": "NC State",
     "st": [
      [
-      "8",
+      "9",
       "Tackles"
      ],
      [
@@ -1102,7 +1100,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 8 tackles"
+    "desc": "DE · 9 tackles"
    },
    {
     "u": "def",
@@ -1118,11 +1116,11 @@
     "col": "Ohio State",
     "st": [
      [
-      "27",
+      "31",
       "Tackles"
      ]
     ],
-    "desc": "DT · 27 tackles"
+    "desc": "DT · 31 tackles"
    },
    {
     "u": "def",
@@ -1138,15 +1136,15 @@
     "col": "Louisville",
     "st": [
      [
-      "35",
+      "38",
       "Tackles"
      ],
      [
-      "4.0",
+      "5.0",
       "Sacks"
      ]
     ],
-    "desc": "DT · 35 tackles"
+    "desc": "DT · 38 tackles"
    },
    {
     "u": "def",
@@ -1162,7 +1160,7 @@
     "col": "South Carolina",
     "st": [
      [
-      "25",
+      "27",
       "Tackles"
      ],
      [
@@ -1170,7 +1168,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 25 tackles"
+    "desc": "DE · 27 tackles"
    },
    {
     "u": "def",
@@ -1244,11 +1242,11 @@
   "receiving": [
    [
     "Nico Collins",
-    773
+    781
    ],
    [
     "Xavier Hutchinson",
-    523
+    528
    ],
    [
     "Dalton Schultz",
@@ -1266,7 +1264,7 @@
   "rushing": [
    [
     "Woody Marks",
-    496
+    564
    ],
    [
     "David Montgomery",
@@ -1274,73 +1272,53 @@
    ],
    [
     "C.J. Stroud",
-    203
+    218
+   ],
+   [
+    "Emari Demercado",
+    119
    ],
    [
     "Jawhar Jordan",
     79
-   ],
-   [
-    "Emari Demercado",
-    65
    ]
   ]
  },
  "kpis": [
   [
-   "352.9",
+   "346.4",
    "passing yards per game"
   ],
   [
-   "85.3",
+   "89.1",
    "rushing yards per game"
   ],
   [
-   "39",
+   "42",
    "sacks by the defense"
   ],
   [
-   "12",
-   "takeaways (8 INT, 4 fumble recoveries)"
+   "13",
+   "takeaways (8 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "5‑9",
-   "current record"
-  ],
-  [
-   "+28",
-   "point differential (324‑296)"
-  ],
-  [
-   "39",
-   "sacks recorded by the defense"
-  ],
-  [
-   "12",
-   "total takeaways (8 INT, 4 FR)"
-  ],
-  [
-   "90.9%",
-   "field‑goal success rate (30 of 33)"
-  ],
-  [
-   "2‑5",
-   "home record"
-  ],
-  [
-   "+28",
-   "point differential (324 scored, 296 allowed)"
+   "+32",
+   "point differential (341 scored, 309 allowed)"
   ],
   [
    "2–5",
    "at home"
   ],
   [
-   "3–4",
+   "4–4",
    "on the road"
+  ],
+  [
+   "86.1%",
+   "field goals made (31 of 36)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

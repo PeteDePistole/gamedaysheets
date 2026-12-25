@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:05:12+02:00",
+ "updated": "2026-12-25T09:24:24+02:00",
  "season": 2026,
  "teams": [
   {
@@ -141,7 +141,7 @@
    "short": "Texans",
    "location": "Houston",
    "division": "AFC South",
-   "record": "5–9",
+   "record": "6–9",
    "standing": "9th in American Football Conference",
    "color": "#021018",
    "color2": "#eb0028"
@@ -284,7 +284,7 @@
    "short": "Eagles",
    "location": "Philadelphia",
    "division": "NFC East",
-   "record": "4–10",
+   "record": "4–11",
    "standing": "4th in NFC East",
    "color": "#06424d",
    "color2": "#000000"
@@ -366,10 +366,10 @@
     "home": "PHI",
     "away": "HOU",
     "tv": "Prime Video",
-    "state": "in",
+    "state": "post",
     "hs": 13,
-    "as": 10,
-    "detail": "0:54 - 4th"
+    "as": 17,
+    "detail": "Final"
    },
    {
     "date": "2026-12-25T18:00Z",
