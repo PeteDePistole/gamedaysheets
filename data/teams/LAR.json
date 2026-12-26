@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-26T05:58:10+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-26T09:12:53+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Improved to 8‑6 after beating Dallas 30‑23",
-   "Myles Garrett recorded two forced fumbles in the win",
-   "Sean McVay became the third‑youngest coach with 100 regular‑season wins",
-   "Rams now need to beat Seattle twice to clinch the wild‑card",
-   "Defense remains strong with 26 sacks and 18 takeaways"
+   "Week 16: Lost to SEA 13–20; now 8–7"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC West",
   "coach": "Sean McVay",
   "season": 2026,
-  "record": "8–6",
-  "ppg": "23.3",
+  "record": "8–7",
+  "ppg": "22.6",
   "papg": "19.1",
   "color": "#003594",
   "color2": "#ffd100"
  },
  "next": {
-  "week": 16,
-  "opp": "SEA",
-  "title": "Seattle Seahawks (9–5)",
-  "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-26T01:15Z"
+  "week": 17,
+  "opp": "TB",
+  "title": "Tampa Bay Buccaneers (5–9)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -224,15 +220,13 @@
    "wk": 16,
    "opp": "@SEA",
    "id": "401873143",
-   "label": "LIVE",
-   "kick": "2026-12-26T01:15Z",
-   "upcoming": true,
-   "head": "Rams travel to Seattle for must‑win wild‑card showdown",
-   "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
-   "preview": [
-    "Los Angeles (8‑6) heads to Lumen Field on Christmas night to face the Seahawks (9‑5). Both teams are fighting for the final NFC wild‑card spot, and a win for the Rams would put them a game ahead of Seattle in the West.",
-    "Key matchups include the Rams’ run game led by Blake Corum against Seattle’s front line, and the passing battle between Matthew Stafford and Seahawks quarterback Sam Darnold. Expect the Rams to lean on their defense, which has forced 18 takeaways all season.",
-    "Injury updates: Los Angeles enters without LB Omar Speights (knee‑MCL) and CB Josh Wallace (hamstring). Wideout Davante Adams and rookie Puka Nacua are also listed on IR. Seattle is missing OLB DeMarcus Lawrence (shoulder) and safety Ty Okada (knee)."
+   "pf": 13,
+   "pa": 20,
+   "head": "Matthew Stafford throws for 191 yards",
+   "recap": [
+    "The Los Angeles Rams fell to the Seattle Seahawks 20–13 at Lumen Field.",
+    "Rams: Matthew Stafford 24/41, 191 yds, 2 INT; Blake Corum 13 car, 56 yds, 1 TD; Konata Mumpfield 6 rec, 73 yds.",
+    "Record after the game: 8–7."
    ]
   },
   {
@@ -241,8 +235,13 @@
    "id": "401873159",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Tampa Bay Buccaneers (5–9)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Los Angeles Rams (8–7) visit the Tampa Bay Buccaneers (5–9) at Raymond James Stadium.",
+    "Los Angeles Rams: 3rd in NFC West. Tampa Bay Buccaneers: 11th in the NFC."
+   ]
   },
   {
    "wk": 18,
@@ -268,7 +267,7 @@
    "col": "Georgia",
    "st": [
     [
-     "3,305",
+     "3,496",
      "Passing yards"
     ],
     [
@@ -276,7 +275,7 @@
      "Passing TDs"
     ],
     [
-     "13",
+     "15",
      "Interceptions"
     ],
     [
@@ -303,19 +302,19 @@
    "col": "Michigan",
    "st": [
     [
-     "1,080",
+     "1,136",
      "Rushing yards"
     ],
     [
-     "7",
+     "8",
      "Rushing TDs"
     ],
     [
-     "20",
+     "23",
      "Receptions"
     ],
     [
-     "165",
+     "174",
      "Receiving yards"
     ]
    ],
@@ -338,11 +337,11 @@
    "col": "Stanford",
    "st": [
     [
-     "269",
+     "299",
      "Receiving yards"
     ],
     [
-     "38",
+     "42",
      "Receptions"
     ],
     [
@@ -453,11 +452,11 @@
    "col": "Pittsburgh",
    "st": [
     [
-     "437",
+     "510",
      "Receiving yards"
     ],
     [
-     "32",
+     "38",
      "Receptions"
     ],
     [
@@ -483,11 +482,11 @@
    "col": "Louisville",
    "st": [
     [
-     "189",
+     "204",
      "Receiving yards"
     ],
     [
-     "12",
+     "13",
      "Receptions"
     ]
    ],
@@ -509,11 +508,11 @@
    "col": "Miami",
    "st": [
     [
-     "54",
+     "57",
      "Receiving yards"
     ],
     [
-     "3",
+     "4",
      "Receptions"
     ]
    ],
@@ -535,7 +534,7 @@
    "col": "Wake Forest",
    "st": [
     [
-     "29",
+     "36",
      "Tackles"
     ]
    ],
@@ -558,7 +557,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "15",
+     "16",
      "Tackles"
     ]
    ],
@@ -580,7 +579,7 @@
    "col": "Pittsburgh",
    "st": [
     [
-     "23",
+     "29",
      "Tackles"
     ],
     [
@@ -606,7 +605,7 @@
    "col": "Tennessee",
    "st": [
     [
-     "49",
+     "54",
      "Tackles"
     ],
     [
@@ -632,7 +631,7 @@
    "col": "Colorado",
    "st": [
     [
-     "92",
+     "98",
      "Tackles"
     ]
    ],
@@ -663,7 +662,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · knee - MCL",
+   "inj": "Out · Knee - MCL",
    "x": 60,
    "y": 56,
    "bk": "Shaun Dolac"
@@ -682,7 +681,7 @@
    "col": "Texas A&M",
    "st": [
     [
-     "10",
+     "12",
      "Tackles"
     ],
     [
@@ -709,7 +708,7 @@
    "col": "Michigan",
    "st": [
     [
-     "43",
+     "47",
      "Tackles"
     ],
     [
@@ -735,7 +734,7 @@
    "col": "Arkansas",
    "st": [
     [
-     "74",
+     "81",
      "Tackles"
     ]
    ],
@@ -757,7 +756,7 @@
    "col": "Miami",
    "st": [
     [
-     "53",
+     "55",
      "Tackles"
     ],
     [
@@ -787,7 +786,7 @@
    "col": "Washington",
    "st": [
     [
-     "40",
+     "45",
      "Tackles"
     ],
     [
@@ -865,7 +864,7 @@
    "col": "Florida A&M",
    "st": [
     [
-     "59",
+     "64",
      "Receiving yards"
     ],
     [
@@ -873,7 +872,7 @@
      "Rushing yards"
     ],
     [
-     "6",
+     "7",
      "Receptions"
     ]
    ],
@@ -922,7 +921,7 @@
     "col": "Notre Dame",
     "st": [
      [
-      "745",
+      "759",
       "Rushing yards"
      ],
      [
@@ -930,15 +929,15 @@
       "Rushing TDs"
      ],
      [
-      "46",
+      "52",
       "Receptions"
      ],
      [
-      "302",
+      "334",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 745 rush yds"
+    "desc": "RB · 759 rush yds"
    },
    {
     "u": "off",
@@ -954,11 +953,11 @@
     "col": "Western Kentucky",
     "st": [
      [
-      "392",
+      "416",
       "Receiving yards"
      ],
      [
-      "38",
+      "40",
       "Receptions"
      ],
      [
@@ -966,7 +965,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 392 rec yds"
+    "desc": "TE · 416 rec yds"
    },
    {
     "u": "off",
@@ -1036,7 +1035,7 @@
     "short": "Adams",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 33,
+    "age": 34,
     "ht": "6'1",
     "wt": 204,
     "exp": 13,
@@ -1055,7 +1054,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Injured reserve (IR) · hamstring",
+    "inj": "Injured reserve (IR)",
     "desc": "WR · 480 rec yds"
    }
   ],
@@ -1074,7 +1073,7 @@
     "col": "Florida State",
     "st": [
      [
-      "34",
+      "37",
       "Tackles"
      ],
      [
@@ -1082,7 +1081,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 34 tackles"
+    "desc": "DE · 37 tackles"
    },
    {
     "u": "def",
@@ -1119,7 +1118,7 @@
     "col": "Clemson",
     "st": [
      [
-      "33",
+      "35",
       "Tackles"
      ],
      [
@@ -1127,7 +1126,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 33 tackles"
+    "desc": "DE · 35 tackles"
    },
    {
     "u": "def",
@@ -1143,7 +1142,7 @@
     "col": "Michigan",
     "st": [
      [
-      "34",
+      "37",
       "Tackles"
      ],
      [
@@ -1151,7 +1150,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 34 tackles"
+    "desc": "OLB · 37 tackles"
    },
    {
     "u": "def",
@@ -1167,11 +1166,11 @@
     "col": "Houston",
     "st": [
      [
-      "6",
+      "7",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 6 tackles"
+    "desc": "ILB · 7 tackles"
    },
    {
     "u": "def",
@@ -1187,7 +1186,7 @@
     "col": "Buffalo",
     "st": [
      [
-      "30",
+      "36",
       "Tackles"
      ],
      [
@@ -1195,7 +1194,7 @@
       "Sacks"
      ]
     ],
-    "desc": "ILB · 30 tackles"
+    "desc": "ILB · 36 tackles"
    },
    {
     "u": "def",
@@ -1211,11 +1210,11 @@
     "col": "Louisville",
     "st": [
      [
-      "19",
+      "20",
       "Tackles"
      ],
      [
-      "2.0",
+      "3.0",
       "Sacks"
      ],
      [
@@ -1223,7 +1222,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "OLB · 19 tackles"
+    "desc": "OLB · 20 tackles"
    },
    {
     "u": "def",
@@ -1239,7 +1238,7 @@
     "col": "Mississippi State",
     "st": [
      [
-      "30",
+      "32",
       "Tackles"
      ],
      [
@@ -1248,7 +1247,7 @@
      ]
     ],
     "inj": "Questionable · Elbow",
-    "desc": "CB · 30 tackles"
+    "desc": "CB · 32 tackles"
    }
   ],
   "st": []
@@ -1260,30 +1259,30 @@
     715
    ],
    [
+    "Konata Mumpfield",
+    510
+   ],
+   [
     "Davante Adams",
     480
    ],
    [
-    "Konata Mumpfield",
-    437
-   ],
-   [
     "Tyler Higbee",
-    392
+    416
    ],
    [
     "Kyren Williams",
-    302
+    334
    ]
   ],
   "rushing": [
    [
     "Blake Corum",
-    1080
+    1136
    ],
    [
     "Kyren Williams",
-    745
+    759
    ],
    [
     "Ronnie Rivers",
@@ -1301,15 +1300,15 @@
  },
  "kpis": [
   [
-   "381.4",
+   "373.3",
    "passing yards per game"
   ],
   [
-   "144.4",
+   "139.4",
    "rushing yards per game"
   ],
   [
-   "26",
+   "27",
    "sacks by the defense"
   ],
   [
@@ -1319,41 +1318,21 @@
  ],
  "trivia": [
   [
-   "30‑23",
-   "final score vs. Cowboys"
-  ],
-  [
-   "8‑6",
-   "current record entering Seattle game"
-  ],
-  [
-   "26",
-   "sacks recorded by the defense"
-  ],
-  [
-   "18",
-   "total takeaways (13 INT, 5 FR)"
-  ],
-  [
-   "+59",
-   "point differential through 14 games"
-  ],
-  [
-   "80.8%",
-   "field‑goal success rate (21/26)"
-  ],
-  [
-   "+59",
-   "point differential (326 scored, 267 allowed)"
+   "+52",
+   "point differential (339 scored, 287 allowed)"
   ],
   [
    "4–4",
    "at home"
   ],
   [
-   "4–2",
+   "4–3",
    "on the road"
+  ],
+  [
+   "82.1%",
+   "field goals made (23 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:58:10+02:00",
+ "updated": "2026-12-26T09:12:53+02:00",
  "season": 2026,
  "teams": [
   {
@@ -131,7 +131,7 @@
    "location": "Green Bay",
    "division": "NFC North",
    "record": "8–7",
-   "standing": "9th in National Football Conference",
+   "standing": "8th in National Football Conference",
    "color": "#204e32",
    "color2": "#ffb612"
   },
@@ -207,7 +207,7 @@
    "short": "Rams",
    "location": "Los Angeles",
    "division": "NFC West",
-   "record": "8–6",
+   "record": "8–7",
    "standing": "3rd in NFC West",
    "color": "#003594",
    "color2": "#ffd100"
@@ -317,7 +317,7 @@
    "short": "Seahawks",
    "location": "Seattle",
    "division": "NFC West",
-   "record": "9–5",
+   "record": "10–5",
    "standing": "2nd in NFC West",
    "color": "#002a5c",
    "color2": "#69be28"
@@ -396,10 +396,10 @@
     "home": "SEA",
     "away": "LAR",
     "tv": "Fox",
-    "state": "in",
-    "hs": 17,
-    "as": 10,
-    "detail": "4:43 - 4th"
+    "state": "post",
+    "hs": 20,
+    "as": 13,
+    "detail": "Final"
    },
    {
     "date": "2026-12-26T21:30Z",

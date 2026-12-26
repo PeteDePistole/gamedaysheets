@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-26T05:58:10+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-26T09:12:53+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Week 15 win over Philadelphia moves Seattle to 9‑5",
-   "Zach Charbonnet listed as Questionable after concussion",
-   "Josh Jobe listed as Questionable with knee issue",
-   "DeMarcus Lawrence remains out (shoulder)",
-   "Ty Okada out (knee)"
+   "Week 16: Beat LAR 20–13; now 10–5"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC West",
   "coach": "Mike Macdonald",
   "season": 2026,
-  "record": "9–5",
-  "ppg": "24.2",
-  "papg": "16.6",
+  "record": "10–5",
+  "ppg": "23.9",
+  "papg": "16.3",
   "color": "#002a5c",
   "color2": "#69be28"
  },
  "next": {
-  "week": 16,
-  "opp": "LAR",
-  "title": "Los Angeles Rams (8–6)",
-  "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-26T01:15Z"
+  "week": 17,
+  "opp": "CAR",
+  "title": "Carolina Panthers (8–6)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -223,15 +219,13 @@
    "wk": 16,
    "opp": "LAR",
    "id": "401873143",
-   "label": "LIVE",
-   "kick": "2026-12-26T01:15Z",
-   "upcoming": true,
-   "head": "Seahawks host Rams in a pivotal NFC West showdown",
-   "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
-   "preview": [
-    "Seattle (9‑5) stays home for a Christmas‑day clash with the Los Angeles Rams (8‑6). Both teams are fighting for the final NFC wild‑card spot, and a win keeps the Seahawks in the driver's seat in the West.",
-    "Key matchups: Darnold versus Matthew Stafford will test the secondary, while the battle at the line of scrimmage pits Seattle’s stout defensive front—Byron Murphy II (9 sacks) and Leonard Williams—against the Rams’ run game led by Blake Corum.",
-    "Injury notes: Seattle’s starting safety Ty Okada is out with a knee injury, and Julian Neal is on IR. The Rams will be without CB Josh Wallace (hamstring) and ILB Omar Speights (knee)."
+   "pf": 20,
+   "pa": 13,
+   "head": "Sam Darnold throws for 173 yards, 1 TD",
+   "recap": [
+    "The Seattle Seahawks beat the Los Angeles Rams 20–13 at Lumen Field.",
+    "Seahawks: Sam Darnold 19/23, 173 yds, 1 TD; Emanuel Wilson 24 car, 113 yds; Jaxon Smith-Njigba 9 rec, 121 yds, 1 TD.",
+    "Record after the game: 10–5."
    ]
   },
   {
@@ -240,8 +234,13 @@
    "id": "401873167",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "at Carolina Panthers (8–6)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Seattle Seahawks (10–5) visit the Carolina Panthers (8–6) at Bank of America Stadium.",
+    "Seattle Seahawks: 2nd in NFC West. Carolina Panthers: 4th in the NFC."
+   ]
   },
   {
    "wk": 18,
@@ -267,11 +266,11 @@
    "col": "USC",
    "st": [
     [
-     "2,281",
+     "2,454",
      "Passing yards"
     ],
     [
-     "19",
+     "20",
      "Passing TDs"
     ],
     [
@@ -279,7 +278,7 @@
      "Interceptions"
     ],
     [
-     "105",
+     "108",
      "Rushing yards"
     ]
    ],
@@ -318,7 +317,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out",
    "x": 62,
    "y": 71,
    "bk": "Emanuel Wilson",
@@ -338,11 +337,11 @@
    "col": "Michigan",
    "st": [
     [
-     "337",
+     "349",
      "Receiving yards"
     ],
     [
-     "35",
+     "38",
      "Receptions"
     ],
     [
@@ -453,15 +452,15 @@
    "col": "Ohio State",
    "st": [
     [
-     "1,613",
+     "1,734",
      "Receiving yards"
     ],
     [
-     "100",
+     "109",
      "Receptions"
     ],
     [
-     "15",
+     "16",
      "Receiving TDs"
     ]
    ],
@@ -483,11 +482,11 @@
    "col": "Weber State",
    "st": [
     [
-     "210",
+     "221",
      "Receiving yards"
     ],
     [
-     "21",
+     "23",
      "Receptions"
     ]
    ],
@@ -509,11 +508,11 @@
    "col": "Eastern Washington",
    "st": [
     [
-     "370",
+     "382",
      "Receiving yards"
     ],
     [
-     "35",
+     "36",
      "Receptions"
     ],
     [
@@ -540,7 +539,7 @@
    "col": "USC",
    "st": [
     [
-     "38",
+     "40",
      "Tackles"
     ],
     [
@@ -567,7 +566,7 @@
    "col": "Texas",
    "st": [
     [
-     "58",
+     "60",
      "Tackles"
     ],
     [
@@ -594,7 +593,7 @@
    "col": "Alabama",
    "st": [
     [
-     "21",
+     "23",
      "Tackles"
     ],
     [
@@ -620,7 +619,7 @@
    "col": "Boise State",
    "st": [
     [
-     "31",
+     "32",
      "Tackles"
     ],
     [
@@ -646,7 +645,7 @@
    "col": "NC State",
    "st": [
     [
-     "77",
+     "84",
      "Tackles"
     ],
     [
@@ -676,7 +675,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "129",
+     "142",
      "Tackles"
     ],
     [
@@ -706,7 +705,7 @@
    "col": "USC",
    "st": [
     [
-     "22",
+     "24",
      "Tackles"
     ],
     [
@@ -736,7 +735,7 @@
    "col": "Illinois",
    "st": [
     [
-     "77",
+     "82",
      "Tackles"
     ],
     [
@@ -744,7 +743,7 @@
      "Sacks"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -766,11 +765,11 @@
    "col": "Montana State",
    "st": [
     [
-     "34",
+     "39",
      "Tackles"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -792,7 +791,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "66",
+     "73",
      "Tackles"
     ],
     [
@@ -830,7 +829,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · knee",
+   "inj": "Out · Knee - MCL",
    "x": 93,
    "y": 44,
    "bk": "Trevon Diggs"
@@ -900,15 +899,15 @@
    "col": "Weber State",
    "st": [
     [
-     "210",
+     "221",
      "Receiving yards"
     ],
     [
-     "57",
+     "66",
      "Rushing yards"
     ],
     [
-     "21",
+     "23",
      "Receptions"
     ]
    ],
@@ -948,7 +947,7 @@
     "col": "Fort Valley State",
     "st": [
      [
-      "611",
+      "724",
       "Rushing yards"
      ],
      [
@@ -956,15 +955,15 @@
       "Rushing TDs"
      ],
      [
-      "10",
+      "12",
       "Receptions"
      ],
      [
-      "117",
+      "123",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 611 rush yds"
+    "desc": "RB · 724 rush yds"
    },
    {
     "u": "off",
@@ -1099,7 +1098,7 @@
     "col": "Michigan",
     "st": [
      [
-      "18",
+      "19",
       "Tackles"
      ],
      [
@@ -1107,7 +1106,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 18 tackles"
+    "desc": "DE · 19 tackles"
    },
    {
     "u": "def",
@@ -1211,11 +1210,11 @@
     "col": "Montana",
     "st": [
      [
-      "13",
+      "14",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 13 tackles"
+    "desc": "ILB · 14 tackles"
    },
    {
     "u": "def",
@@ -1231,7 +1230,7 @@
     "col": "Auburn",
     "st": [
      [
-      "34",
+      "35",
       "Tackles"
      ],
      [
@@ -1239,7 +1238,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 34 tackles"
+    "desc": "OLB · 35 tackles"
    },
    {
     "u": "def",
@@ -1255,7 +1254,7 @@
     "col": "Auburn",
     "st": [
      [
-      "21",
+      "24",
       "Tackles"
      ],
      [
@@ -1263,7 +1262,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "CB · 21 tackles"
+    "desc": "CB · 24 tackles"
    }
   ],
   "st": []
@@ -1272,19 +1271,19 @@
   "receiving": [
    [
     "Jaxon Smith-Njigba",
-    1613
+    1734
    ],
    [
     "Cooper Kupp",
-    370
+    382
    ],
    [
     "AJ Barner",
-    337
+    349
    ],
    [
     "Rashid Shaheed",
-    210
+    221
    ],
    [
     "Tory Horton",
@@ -1294,7 +1293,7 @@
   "rushing": [
    [
     "Emanuel Wilson",
-    611
+    724
    ],
    [
     "Zach Charbonnet",
@@ -1310,17 +1309,17 @@
    ],
    [
     "Sam Darnold",
-    105
+    108
    ]
   ]
  },
  "kpis": [
   [
-   "347.3",
+   "345.0",
    "passing yards per game"
   ],
   [
-   "123.6",
+   "124.7",
    "rushing yards per game"
   ],
   [
@@ -1328,47 +1327,31 @@
    "sacks by the defense"
   ],
   [
-   "20",
-   "takeaways (14 INT, 6 fumble recoveries)"
+   "22",
+   "takeaways (16 INT, 6 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "3",
-   "straight wins entering week 16"
+   "+114",
+   "point differential (359 scored, 245 allowed)"
   ],
   [
-   "40",
-   "sacks recorded by the defense this season"
-  ],
-  [
-   "20",
-   "takeaways (14 INT, 6 fumble recoveries)"
-  ],
-  [
-   "89.3%",
-   "field‑goal conversion rate (25 of 28)"
-  ],
-  [
-   "+107",
-   "point differential (339 scored, 232 allowed)"
-  ],
-  [
-   "6‑2",
-   "home record"
-  ],
-  [
-   "+107",
-   "point differential (339 scored, 232 allowed)"
-  ],
-  [
-   "6–2",
+   "7–2",
    "at home"
   ],
   [
    "3–3",
    "on the road"
+  ],
+  [
+   "4",
+   "straight wins"
+  ],
+  [
+   "90.0%",
+   "field goals made (27 of 30)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }
