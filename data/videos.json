@@ -523,7 +523,9 @@
     "highlights": "gkGh-ljz17E"
    },
    "16": {
-    "preview": "iMO9XFvbLgg"
+    "preview": "iMO9XFvbLgg",
+    "hlRank": 3,
+    "highlights": "TXUpESg0_fE"
    }
   },
   "KC": {
@@ -1564,7 +1566,9 @@
     "highlights": "V1hrKd8DQQU"
    },
    "16": {
-    "preview": "iMO9XFvbLgg"
+    "preview": "iMO9XFvbLgg",
+    "hlRank": 3,
+    "highlights": "TXUpESg0_fE"
    }
   },
   "HOU": {
@@ -2391,6 +2395,6 @@
    }
   }
  },
- "scanned": "2026-12-26T01:07:41Z",
+ "scanned": "2026-12-26T03:51:40Z",
  "full": true
 }
