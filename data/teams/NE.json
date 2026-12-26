@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T17:45:56+02:00",
+  "updated": "2026-12-26T20:56:41+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win at Kansas City moves Patriots to 8‑6",
@@ -283,7 +283,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Chest",
+   "inj": "Questionable",
    "x": 50,
    "y": 70,
    "bk": "Behren Morton",
@@ -807,6 +807,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Illness",
    "x": 93,
    "y": 44,
    "bk": "Channing Canada"

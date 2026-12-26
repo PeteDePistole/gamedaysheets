@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T17:45:56+02:00",
+  "updated": "2026-12-26T20:56:41+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Giants 13-21, record now 8-6",
@@ -660,10 +660,9 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · – concussion",
    "x": 30,
    "y": 58,
-   "bk": "Jeremiah Owusu-Koramoah"
+   "bk": "Krys Barnes"
   },
   {
    "u": "def",
@@ -1162,18 +1161,17 @@
    },
    {
     "u": "def",
-    "n": 6,
-    "name": "Jeremiah Owusu-Koramoah",
-    "short": "Owusu-Koramoah",
+    "n": 43,
+    "name": "Krys Barnes",
+    "short": "Barnes",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 27,
+    "age": 28,
     "ht": "6'2",
-    "wt": 221,
-    "exp": 6,
-    "col": "Notre Dame",
+    "wt": 229,
+    "exp": 7,
+    "col": "UCLA",
     "st": [],
-    "inj": "Out",
     "desc": "OLB"
    },
    {
