@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win at Kansas City moves Patriots to 8‑6",
@@ -630,7 +630,7 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Harold Landry III"
+   "bk": "Arron Mosby"
   },
   {
    "u": "def",
@@ -1119,18 +1119,16 @@
    },
    {
     "u": "def",
-    "n": 2,
-    "name": "Harold Landry III",
-    "short": "Landry III",
+    "n": 0,
+    "name": "Arron Mosby",
+    "short": "Mosby",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 30,
-    "ht": "6'2",
-    "wt": 252,
-    "exp": 9,
-    "col": "Boston College",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 250,
+    "col": "Fresno State",
     "st": [],
-    "inj": "Out",
     "desc": "OLB"
    },
    {

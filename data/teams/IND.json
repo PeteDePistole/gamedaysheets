@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
@@ -28,7 +28,7 @@
   "opp": "CIN",
   "title": "Cincinnati Bengals (9–5)",
   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
-  "short": "SAT 12/26",
+  "short": "LIVE",
   "kick": "2026-12-26T21:30Z"
  },
  "games": [
@@ -223,7 +223,7 @@
    "wk": 16,
    "opp": "CIN",
    "id": "401873145",
-   "label": "SAT 12/26",
+   "label": "LIVE",
    "kick": "2026-12-26T21:30Z",
    "upcoming": true,
    "head": "Colts host playoff‑bound Bengals in season finale",
@@ -1086,6 +1086,7 @@
     "exp": 2,
     "col": "Missouri Western",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "DT"
    },
    {

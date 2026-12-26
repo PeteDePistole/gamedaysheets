@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lions improved to 11-3 after beating Minnesota 27-24",
@@ -715,6 +715,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Illness",
    "x": 70,
    "y": 58,
    "bk": "K.J. Britt"
@@ -1153,7 +1154,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Shoulder",
+    "inj": "Questionable",
     "desc": "DE · 17 tackles"
    },
    {

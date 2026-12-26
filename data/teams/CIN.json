@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Carolina drops record to 9-5",
@@ -28,7 +28,7 @@
   "opp": "IND",
   "title": "Indianapolis Colts (4–10)",
   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
-  "short": "SAT 12/26",
+  "short": "LIVE",
   "kick": "2026-12-26T21:30Z"
  },
  "games": [
@@ -225,7 +225,7 @@
    "wk": 16,
    "opp": "@IND",
    "id": "401873145",
-   "label": "SAT 12/26",
+   "label": "LIVE",
    "kick": "2026-12-26T21:30Z",
    "upcoming": true,
    "head": "Bengals aim to bounce back at Colts",
@@ -320,7 +320,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · ankle",
+   "inj": "Out · ankle",
    "x": 62,
    "y": 71,
    "bk": "Samaje Perine"
@@ -604,7 +604,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Personal",
    "x": 58,
    "y": 40,
    "bk": "B.J. Hill"
@@ -1053,7 +1052,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Ribs",
+    "inj": "Out · Ribs",
     "desc": "WR · 49 rec yds"
    },
    {
@@ -1104,7 +1103,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Shoulder",
     "desc": "DE · 21 tackles"
    },
    {
@@ -1225,7 +1224,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Groin",
     "desc": "OLB · 16 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 4‑10 after the Jets loss",
@@ -499,7 +499,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Michael Wilson"
+   "bk": "Phillip Dorsett II"
   },
   {
    "u": "off",
@@ -529,7 +529,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Kendrick Bourne"
+   "bk": "Michael Wilson"
   },
   {
    "u": "def",
@@ -769,26 +769,30 @@
   },
   {
    "u": "def",
-   "n": 31,
-   "name": "Wydett Williams Jr.",
-   "short": "Williams Jr.",
+   "n": 28,
+   "name": "Andrew Wingard",
+   "short": "Wingard",
    "pos": "FS",
    "role": "Free safety",
-   "age": 23,
-   "ht": "6'2",
+   "age": 30,
+   "ht": "6'0",
    "wt": 205,
-   "exp": 0,
-   "col": "Ole Miss",
+   "exp": 8,
+   "col": "Wyoming",
    "st": [
     [
-     "28",
+     "53",
      "Tackles"
+    ],
+    [
+     "1",
+     "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Wrist",
    "x": 36,
    "y": 80,
-   "bk": "Garrett Williams"
+   "bk": "Wydett Williams Jr."
   },
   {
    "u": "def",
@@ -1028,6 +1032,21 @@
    },
    {
     "u": "off",
+    "n": 23,
+    "name": "Phillip Dorsett II",
+    "short": "Dorsett II",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 33,
+    "ht": "5'10",
+    "wt": 185,
+    "exp": 9,
+    "col": "Miami",
+    "st": [],
+    "desc": "WR"
+   },
+   {
+    "u": "off",
     "n": 14,
     "name": "Michael Wilson",
     "short": "Wilson",
@@ -1054,31 +1073,6 @@
     ],
     "inj": "Injured reserve (IR)",
     "desc": "WR · 546 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 17,
-    "name": "Kendrick Bourne",
-    "short": "Bourne",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 31,
-    "ht": "6'1",
-    "wt": 205,
-    "exp": 10,
-    "col": "Eastern Washington",
-    "st": [
-     [
-      "263",
-      "Receiving yards"
-     ],
-     [
-      "26",
-      "Receptions"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 263 rec yds"
    }
   ],
   "def": [

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -525,7 +525,7 @@
    "inj": "Out · quadriceps",
    "x": 19,
    "y": 54,
-   "bk": "Luke McCaffrey",
+   "bk": "Nick DeGennaro",
    "note": "Listed as doubtful with a quadriceps injury."
   },
   {
@@ -580,7 +580,7 @@
    ],
    "x": 50,
    "y": 40,
-   "bk": "Daron Payne"
+   "bk": "Daniel Ekuale"
   },
   {
    "u": "def",
@@ -901,7 +901,7 @@
    "inj": "Out · quadriceps",
    "x": 50,
    "y": 14,
-   "bk": "Antonio Williams",
+   "bk": "Nick DeGennaro",
    "note": "Listed as doubtful with a quadriceps injury."
   }
  ],
@@ -1079,28 +1079,18 @@
    },
    {
     "u": "off",
-    "n": 15,
-    "name": "Luke McCaffrey",
-    "short": "McCaffrey",
+    "n": 88,
+    "name": "Nick DeGennaro",
+    "short": "DeGennaro",
     "pos": "WR",
     "role": "Wide receiver",
     "age": 25,
-    "ht": "6'2",
-    "wt": 195,
-    "exp": 3,
-    "col": "Rice",
-    "st": [
-     [
-      "6",
-      "Receiving yards"
-     ],
-     [
-      "1",
-      "Receptions"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 6 rec yds"
+    "ht": "6'1",
+    "wt": 196,
+    "exp": 0,
+    "col": "James Madison",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [
@@ -1130,28 +1120,18 @@
    },
    {
     "u": "def",
-    "n": 94,
-    "name": "Daron Payne",
-    "short": "Payne",
+    "n": 93,
+    "name": "Daniel Ekuale",
+    "short": "Ekuale",
     "pos": "NT",
     "role": "Nose tackle",
-    "age": 29,
+    "age": 32,
     "ht": "6'3",
-    "wt": 320,
-    "exp": 9,
-    "col": "Alabama",
-    "st": [
-     [
-      "14",
-      "Tackles"
-     ],
-     [
-      "1.0",
-      "Sacks"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "NT · 14 tackles"
+    "wt": 300,
+    "exp": 7,
+    "col": "Washington State",
+    "st": [],
+    "desc": "NT"
    },
    {
     "u": "def",

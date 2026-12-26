@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Giants improved to 8‑5‑1 after beating the Browns",
@@ -386,7 +386,7 @@
    "exp": 7,
    "col": "Michigan",
    "st": [],
-   "inj": "Questionable · ankle",
+   "inj": "Out · ankle",
    "x": 40,
    "y": 48,
    "bk": "Josh Sills"
@@ -525,7 +525,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · knee",
+   "inj": "Out · knee",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -626,7 +626,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Jaw",
    "x": 20,
    "y": 40,
    "bk": "Trace Ford"
@@ -736,7 +735,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 7,
    "y": 44,
    "bk": "Korie Black"
@@ -816,7 +815,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Shoulder",
+   "inj": "Out · Shoulder",
    "x": 93,
    "y": 44,
    "bk": "Colton Hood"
@@ -991,7 +990,6 @@
       "Receptions"
      ]
     ],
-    "inj": "Questionable · Knee",
     "desc": "TE · 14 rec yds"
    },
    {

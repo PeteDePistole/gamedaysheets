@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:56:41+02:00",
+ "updated": "2026-12-26T23:46:05+02:00",
  "season": 2026,
  "teams": [
   {
@@ -406,7 +406,10 @@
     "home": "IND",
     "away": "CIN",
     "tv": "NFL Net",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 7,
+    "detail": "8:49 - 1st"
    },
    {
     "date": "2026-12-27T01:00Z",

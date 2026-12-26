@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win over Cincinnati moves Panthers to 8‑6",
@@ -356,20 +356,21 @@
   },
   {
    "u": "off",
-   "n": 63,
-   "name": "Rasheed Walker",
-   "short": "Walker",
+   "n": 79,
+   "name": "Ikem Ekwonu",
+   "short": "Ekwonu",
    "pos": "LT",
    "role": "Left tackle",
    "age": 26,
-   "ht": "6'6",
-   "wt": 325,
+   "ht": "6'4",
+   "wt": 320,
    "exp": 5,
-   "col": "Penn State",
+   "col": "NC State",
    "st": [],
+   "inj": "Questionable · Right Knee",
    "x": 30,
    "y": 48,
-   "bk": "Stone Forsythe"
+   "bk": "Rasheed Walker"
   },
   {
    "u": "off",
@@ -499,7 +500,7 @@
    "inj": "Questionable · Quadriceps",
    "x": 93,
    "y": 46,
-   "bk": "Xavier Legette"
+   "bk": "David Moore"
   },
   {
    "u": "off",
@@ -529,7 +530,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Chris Brazzell II"
+   "bk": "Xavier Legette"
   },
   {
    "u": "def",
@@ -990,16 +991,16 @@
    },
    {
     "u": "off",
-    "n": 73,
-    "name": "Stone Forsythe",
-    "short": "Forsythe",
+    "n": 63,
+    "name": "Rasheed Walker",
+    "short": "Walker",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 28,
-    "ht": "6'8",
-    "wt": 307,
-    "exp": 6,
-    "col": "Florida",
+    "age": 26,
+    "ht": "6'6",
+    "wt": 325,
+    "exp": 5,
+    "col": "Penn State",
     "st": [],
     "desc": "LT"
    },
@@ -1017,6 +1018,21 @@
     "col": "South Carolina",
     "st": [],
     "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 73,
+    "name": "Stone Forsythe",
+    "short": "Forsythe",
+    "pos": "RT",
+    "role": "Right tackle",
+    "age": 28,
+    "ht": "6'8",
+    "wt": 307,
+    "exp": 6,
+    "col": "Florida",
+    "st": [],
+    "desc": "RT"
    },
    {
     "u": "off",
@@ -1044,44 +1060,27 @@
    },
    {
     "u": "off",
-    "n": 17,
-    "name": "Xavier Legette",
-    "short": "Legette",
+    "n": 83,
+    "name": "David Moore",
+    "short": "Moore",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 25,
-    "ht": "6'3",
-    "wt": 227,
-    "exp": 3,
-    "col": "South Carolina",
+    "age": 31,
+    "ht": "6'0",
+    "wt": 220,
+    "exp": 8,
+    "col": "East Central",
     "st": [
      [
-      "64",
+      "27",
       "Receiving yards"
      ],
      [
-      "2",
+      "1",
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 64 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 19,
-    "name": "Chris Brazzell II",
-    "short": "Brazzell II",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 23,
-    "ht": "6'4",
-    "wt": 198,
-    "exp": 0,
-    "col": "Tennessee",
-    "st": [],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR"
+    "desc": "WR · 27 rec yds"
    }
   ],
   "def": [

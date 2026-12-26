@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:56:41+02:00",
+  "updated": "2026-12-26T23:46:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
@@ -498,7 +498,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Rashod Bateman"
+   "bk": "Gage Larvadain"
   },
   {
    "u": "off",
@@ -524,7 +524,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Devontez Walker"
+   "bk": "Rashod Bateman"
   },
   {
    "u": "def",
@@ -606,31 +606,20 @@
   },
   {
    "u": "def",
-   "n": 15,
-   "name": "Mike Green",
-   "short": "Green",
+   "n": 50,
+   "name": "Adisa Isaac",
+   "short": "Isaac",
    "pos": "OLB",
    "role": "Outside linebacker / edge",
-   "age": 23,
-   "ht": "6'3",
-   "wt": 250,
-   "exp": 2,
-   "col": "Marshall",
-   "st": [
-    [
-     "47",
-     "Tackles"
-    ],
-    [
-     "10.0",
-     "Sacks"
-    ]
-   ],
-   "inj": "Out · Foot",
+   "age": 25,
+   "ht": "6'4",
+   "wt": 253,
+   "exp": 3,
+   "col": "Penn State",
+   "st": [],
    "x": 20,
    "y": 40,
-   "bk": "Adisa Isaac",
-   "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
+   "bk": "Mike Green"
   },
   {
    "u": "def",
@@ -737,7 +726,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Doubtful · concussion",
+   "inj": "Out · concussion",
    "x": 7,
    "y": 44,
    "bk": "Chidobe Awuzie"
@@ -760,6 +749,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Out · Back",
    "x": 64,
    "y": 74,
    "bk": "Keondre Jackson"
@@ -1035,33 +1025,18 @@
    },
    {
     "u": "off",
-    "n": 7,
-    "name": "Rashod Bateman",
-    "short": "Bateman",
+    "n": 82,
+    "name": "Gage Larvadain",
+    "short": "Larvadain",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 27,
-    "ht": "6'1",
-    "wt": 193,
-    "exp": 6,
-    "col": "Minnesota",
-    "st": [
-     [
-      "403",
-      "Receiving yards"
-     ],
-     [
-      "25",
-      "Receptions"
-     ],
-     [
-      "2",
-      "Receiving TDs"
-     ]
-    ],
-    "inj": "Out",
-    "desc": "WR · 403 rec yds",
-    "note": "Second‑leading receiver with 403 yards on 25 catches."
+    "age": 23,
+    "ht": "5'8",
+    "wt": 171,
+    "exp": 2,
+    "col": "South Carolina",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [
@@ -1126,18 +1101,29 @@
    },
    {
     "u": "def",
-    "n": 50,
-    "name": "Adisa Isaac",
-    "short": "Isaac",
+    "n": 15,
+    "name": "Mike Green",
+    "short": "Green",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 25,
-    "ht": "6'4",
-    "wt": 253,
-    "exp": 3,
-    "col": "Penn State",
-    "st": [],
-    "desc": "OLB"
+    "age": 23,
+    "ht": "6'3",
+    "wt": 250,
+    "exp": 2,
+    "col": "Marshall",
+    "st": [
+     [
+      "47",
+      "Tackles"
+     ],
+     [
+      "10.0",
+      "Sacks"
+     ]
+    ],
+    "inj": "Injured reserve (IR) · Foot",
+    "desc": "OLB · 47 tackles",
+    "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
    },
    {
     "u": "def",
