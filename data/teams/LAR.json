@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:47:48+02:00",
+  "updated": "2026-12-26T03:17:36+02:00",
   "status": "Before Week 16",
   "changes": [
    "Improved to 8‑6 after beating Dallas 30‑23",
@@ -28,7 +28,7 @@
   "opp": "SEA",
   "title": "Seattle Seahawks (9–5)",
   "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
-  "short": "FRI 12/25",
+  "short": "LIVE",
   "kick": "2026-12-26T01:15Z"
  },
  "games": [
@@ -224,7 +224,7 @@
    "wk": 16,
    "opp": "@SEA",
    "id": "401873143",
-   "label": "FRI 12/25",
+   "label": "LIVE",
    "kick": "2026-12-26T01:15Z",
    "upcoming": true,
    "head": "Rams travel to Seattle for must‑win wild‑card showdown",
@@ -690,7 +690,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 80,
    "y": 40,
    "bk": "Wesley Bailey",
@@ -1027,6 +1026,7 @@
     "exp": 1,
     "col": "Oklahoma State",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "WR"
    },
    {

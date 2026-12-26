@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:47:48+02:00",
+  "updated": "2026-12-26T03:17:36+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record improved to 13-1, extending winning streak to seven games",
@@ -419,7 +419,7 @@
    "exp": 3,
    "col": "Kansas",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Out · Knee",
    "x": 60,
    "y": 48,
    "bk": "Austen Pleasants"
@@ -667,6 +667,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Neck",
    "x": 30,
    "y": 58,
    "bk": "Garret Wallow"
@@ -824,7 +825,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Right Knee - MCL",
    "x": 93,
    "y": 40,
    "bk": "Nate Hobbs"

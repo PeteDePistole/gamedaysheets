@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:47:48+02:00",
+  "updated": "2026-12-26T03:17:36+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Denver 30‑31, dropping to 5‑9",
@@ -555,7 +555,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 36,
    "y": 40,
    "bk": "–"
@@ -582,7 +581,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Illness",
    "x": 50,
    "y": 40,
    "bk": "Chris Williams"
@@ -776,7 +774,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Back",
+   "inj": "Out · Back",
    "x": 64,
    "y": 74,
    "bk": "Dalton Johnson"
@@ -1001,7 +999,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Knee",
+    "inj": "Out · Knee",
     "desc": "TE · 526 rec yds"
    },
    {

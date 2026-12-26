@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:47:48+02:00",
+  "updated": "2026-12-26T03:17:36+02:00",
   "status": "Before Week 16",
   "changes": [
    "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
@@ -672,20 +672,25 @@
   },
   {
    "u": "def",
-   "n": 47,
-   "name": "West Weeks",
-   "short": "Weeks",
+   "n": 51,
+   "name": "Akeem Davis-Gaither",
+   "short": "Davis-Gaither",
    "pos": "OLB",
    "role": "Outside linebacker / edge",
-   "age": 24,
+   "age": 29,
    "ht": "6'2",
-   "wt": 230,
-   "exp": 0,
-   "col": "LSU",
-   "st": [],
+   "wt": 238,
+   "exp": 7,
+   "col": "App State",
+   "st": [
+    [
+     "65",
+     "Tackles"
+    ]
+   ],
    "x": 70,
    "y": 58,
-   "bk": "Akeem Davis-Gaither"
+   "bk": "West Weeks"
   },
   {
    "u": "def",
@@ -1166,24 +1171,18 @@
    },
    {
     "u": "def",
-    "n": 51,
-    "name": "Akeem Davis-Gaither",
-    "short": "Davis-Gaither",
+    "n": 47,
+    "name": "West Weeks",
+    "short": "Weeks",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 29,
+    "age": 24,
     "ht": "6'2",
-    "wt": 238,
-    "exp": 7,
-    "col": "App State",
-    "st": [
-     [
-      "65",
-      "Tackles"
-     ]
-    ],
-    "inj": "Injured reserve (IR) · Knee",
-    "desc": "OLB · 65 tackles"
+    "wt": 230,
+    "exp": 0,
+    "col": "LSU",
+    "st": [],
+    "desc": "OLB"
    },
    {
     "u": "def",

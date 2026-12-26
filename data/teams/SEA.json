@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:47:48+02:00",
+  "updated": "2026-12-26T03:17:36+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win over Philadelphia moves Seattle to 9‑5",
@@ -28,7 +28,7 @@
   "opp": "LAR",
   "title": "Los Angeles Rams (8–6)",
   "when": "Fri, Dec 25 · 8:15 PM ET · Fox",
-  "short": "FRI 12/25",
+  "short": "LIVE",
   "kick": "2026-12-26T01:15Z"
  },
  "games": [
@@ -223,7 +223,7 @@
    "wk": 16,
    "opp": "LAR",
    "id": "401873143",
-   "label": "FRI 12/25",
+   "label": "LIVE",
    "kick": "2026-12-26T01:15Z",
    "upcoming": true,
    "head": "Seahawks host Rams in a pivotal NFC West showdown",
@@ -1080,7 +1080,7 @@
     "exp": 4,
     "col": "IU Pennsylvania",
     "st": [],
-    "inj": "Questionable · Ribs",
+    "inj": "Out · Ribs",
     "desc": "WR"
    }
   ],

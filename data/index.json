@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:47:48+02:00",
+ "updated": "2026-12-26T03:17:36+02:00",
  "season": 2026,
  "teams": [
   {
@@ -41,7 +41,7 @@
    "short": "Bills",
    "location": "Buffalo",
    "division": "AFC East",
-   "record": "12–2",
+   "record": "13–2",
    "standing": "1st in AFC East",
    "color": "#00338d",
    "color2": "#d50a0a",
@@ -108,7 +108,7 @@
    "short": "Broncos",
    "location": "Denver",
    "division": "AFC West",
-   "record": "11–3",
+   "record": "11–4",
    "standing": "1st in AFC West",
    "color": "#0a2343",
    "color2": "#fc4c02"
@@ -386,17 +386,20 @@
     "home": "DEN",
     "away": "BUF",
     "tv": "Netflix",
-    "state": "in",
-    "hs": 0,
-    "as": 0,
-    "detail": "10:32 - 1st"
+    "state": "post",
+    "hs": 20,
+    "as": 24,
+    "detail": "Final"
    },
    {
     "date": "2026-12-26T01:15Z",
     "home": "SEA",
     "away": "LAR",
     "tv": "Fox",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 0,
+    "detail": "14:21 - 1st"
    },
    {
     "date": "2026-12-26T21:30Z",

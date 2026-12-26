@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:47:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-26T03:17:36+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Beat Las Vegas 31‑30 to improve to 11‑3",
-   "Mike McGlinchey (OT) now listed Questionable (ankle)",
-   "Alex Singleton (ILB) now listed Questionable (ankle)",
-   "Broncos have won three straight games",
-   "Maintain a perfect 6‑0 record at home"
+   "Week 16: Lost to BUF 20–24; now 11–4",
+   "Riley Moss (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC West",
   "coach": "Sean Payton",
   "season": 2026,
-  "record": "11–3",
-  "ppg": "24.1",
-  "papg": "21.4",
+  "record": "11–4",
+  "ppg": "23.8",
+  "papg": "21.5",
   "color": "#0a2343",
   "color2": "#fc4c02"
  },
  "next": {
-  "week": 16,
-  "opp": "BUF",
-  "title": "Buffalo Bills (12–2)",
-  "when": "Fri, Dec 25 · 4:30 PM ET · Netflix",
-  "short": "LIVE",
-  "kick": "2026-12-25T21:30Z"
+  "week": 17,
+  "opp": "NE",
+  "title": "New England Patriots (8–6)",
+  "when": "Sun, Jan 3 · 8:20 PM ET · NBC",
+  "short": "SUN 1/3",
+  "kick": "2027-01-04T01:20Z"
  },
  "games": [
   {
@@ -225,15 +222,13 @@
    "wk": 16,
    "opp": "BUF",
    "id": "401873142",
-   "label": "LIVE",
-   "kick": "2026-12-25T21:30Z",
-   "upcoming": true,
-   "head": "Broncos host Bills in high‑stakes AFC showdown",
-   "when": "Fri, Dec 25 · 4:30 PM ET · Netflix",
-   "preview": [
-    "Denver (11‑3) will welcome the Buffalo Bills (12‑2) at Empower Field at Mile High, a game that could decide the AFC West champion and shape the playoff seeding for both clubs.",
-    "Key matchups include the Broncos’ pass rush, led by Zach Allen’s 6.5 sacks, against Bills quarterback Josh Allen, while Denver’s top receivers—Jaylen Waddle (566 yards) and Pat Bryant (541 yards)—will test Buffalo’s secondary anchored by Dee Alford (IR).",
-    "Injury updates: Denver enters with Jonathon Cooper (LB) out, Alex Singleton (ILB) and Mike McGlinchey (OT) listed questionable with ankle issues, and Caleb Lohner (TE) on IR. Buffalo lists Greg Rousseau (LB) out, Keleki Latu (TE) out, and several players on IR or questionable."
+   "pf": 20,
+   "pa": 24,
+   "head": "Bo Nix throws for 311 yards, 1 TD",
+   "recap": [
+    "The Denver Broncos fell to the Buffalo Bills 24–20 at Empower Field at Mile High.",
+    "Broncos: Bo Nix 28/46, 311 yds, 1 TD; RJ Harvey 8 car, 33 yds; Pat Bryant 10 rec, 131 yds, 1 TD.",
+    "Record after the game: 11–4."
    ]
   },
   {
@@ -242,8 +237,13 @@
    "id": "401873157",
    "label": "SUN 1/3",
    "kick": "2027-01-04T01:20Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 8:20 PM ET · NBC"
+   "upcoming": true,
+   "head": "at New England Patriots (8–6)",
+   "when": "Sun, Jan 3 · 8:20 PM ET · NBC",
+   "preview": [
+    "The Denver Broncos (11–4) visit the New England Patriots (8–6) at Gillette Stadium.",
+    "Denver Broncos: 1st in AFC West. New England Patriots: 2nd in AFC East."
+   ]
   },
   {
    "wk": 18,
@@ -269,11 +269,11 @@
    "col": "Oregon",
    "st": [
     [
-     "3,022",
+     "3,333",
      "Passing yards"
     ],
     [
-     "19",
+     "20",
      "Passing TDs"
     ],
     [
@@ -304,7 +304,7 @@
    "col": "Washington",
    "st": [
     [
-     "505",
+     "535",
      "Rushing yards"
     ],
     [
@@ -312,11 +312,11 @@
      "Rushing TDs"
     ],
     [
-     "31",
+     "34",
      "Receptions"
     ],
     [
-     "229",
+     "251",
      "Receiving yards"
     ]
    ],
@@ -454,15 +454,15 @@
    "col": "Illinois",
    "st": [
     [
-     "541",
+     "672",
      "Receiving yards"
     ],
     [
-     "39",
+     "49",
      "Receptions"
     ],
     [
-     "6",
+     "7",
      "Receiving TDs"
     ]
    ],
@@ -485,11 +485,11 @@
    "col": "Alabama",
    "st": [
     [
-     "566",
+     "615",
      "Receiving yards"
     ],
     [
-     "50",
+     "55",
      "Receptions"
     ],
     [
@@ -516,11 +516,11 @@
    "col": "SMU",
    "st": [
     [
-     "311",
+     "319",
      "Receiving yards"
     ],
     [
-     "29",
+     "30",
      "Receptions"
     ],
     [
@@ -546,11 +546,11 @@
    "col": "Boston College",
    "st": [
     [
-     "46",
+     "49",
      "Tackles"
     ],
     [
-     "6.5",
+     "7.5",
      "Sacks"
     ]
    ],
@@ -573,7 +573,7 @@
    "col": "Ole Miss",
    "st": [
     [
-     "30",
+     "33",
      "Tackles"
     ],
     [
@@ -625,7 +625,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 20,
    "y": 40,
    "bk": "Que Robinson"
@@ -652,7 +652,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out · Ankle",
    "x": 40,
    "y": 56,
    "bk": "Jordan Turner"
@@ -671,11 +671,11 @@
    "col": "Wake Forest",
    "st": [
     [
-     "68",
+     "74",
      "Tackles"
     ],
     [
-     "0.5",
+     "1.0",
      "Sacks"
     ]
    ],
@@ -697,7 +697,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "31",
+     "34",
      "Tackles"
     ],
     [
@@ -724,7 +724,7 @@
    "col": "Alabama",
    "st": [
     [
-     "45",
+     "49",
      "Tackles"
     ]
    ],
@@ -746,7 +746,7 @@
    "col": "USC",
    "st": [
     [
-     "47",
+     "52",
      "Tackles"
     ],
     [
@@ -776,7 +776,7 @@
    "col": "Texas",
    "st": [
     [
-     "78",
+     "82",
      "Tackles"
     ],
     [
@@ -802,7 +802,7 @@
    "col": "Iowa",
    "st": [
     [
-     "45",
+     "47",
      "Tackles"
     ],
     [
@@ -810,6 +810,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Migraine",
    "x": 93,
    "y": 44,
    "bk": "Kris Abrams-Draine"
@@ -880,7 +881,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "169",
+     "184",
      "Receiving yards"
     ],
     [
@@ -888,7 +889,7 @@
      "Rushing yards"
     ],
     [
-     "14",
+     "16",
      "Receptions"
     ]
    ],
@@ -937,7 +938,7 @@
     "col": "UCF",
     "st": [
      [
-      "137",
+      "170",
       "Rushing yards"
      ],
      [
@@ -945,15 +946,15 @@
       "Rushing TDs"
      ],
      [
-      "43",
+      "48",
       "Receptions"
      ],
      [
-      "371",
+      "420",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 137 rush yds"
+    "desc": "RB · 170 rush yds"
    },
    {
     "u": "off",
@@ -1042,11 +1043,11 @@
     "col": "Oregon",
     "st": [
      [
-      "198",
+      "235",
       "Receiving yards"
      ],
      [
-      "16",
+      "18",
       "Receptions"
      ],
      [
@@ -1054,7 +1055,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 198 rec yds"
+    "desc": "WR · 235 rec yds"
    }
   ],
   "def": [
@@ -1072,15 +1073,15 @@
     "col": "Iowa State",
     "st": [
      [
-      "20",
+      "22",
       "Tackles"
      ],
      [
-      "1.0",
+      "2.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 20 tackles"
+    "desc": "DE · 22 tackles"
    },
    {
     "u": "def",
@@ -1096,11 +1097,11 @@
     "col": "Air Force",
     "st": [
      [
-      "11",
+      "14",
       "Tackles"
      ]
     ],
-    "desc": "NT · 11 tackles"
+    "desc": "NT · 14 tackles"
    },
    {
     "u": "def",
@@ -1116,15 +1117,15 @@
     "col": "Texas",
     "st": [
      [
-      "40",
+      "43",
       "Tackles"
      ],
      [
-      "6.0",
+      "7.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 40 tackles"
+    "desc": "DE · 43 tackles"
    },
    {
     "u": "def",
@@ -1140,15 +1141,15 @@
     "col": "Alabama",
     "st": [
      [
-      "42",
+      "46",
       "Tackles"
      ],
      [
-      "3.0",
+      "3.5",
       "Sacks"
      ]
     ],
-    "desc": "OLB · 42 tackles"
+    "desc": "OLB · 46 tackles"
    },
    {
     "u": "def",
@@ -1164,11 +1165,11 @@
     "col": "Michigan State",
     "st": [
      [
-      "17",
+      "27",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 17 tackles"
+    "desc": "ILB · 27 tackles"
    },
    {
     "u": "def",
@@ -1199,7 +1200,7 @@
     "col": "IU Pennsylvania",
     "st": [
      [
-      "36",
+      "38",
       "Tackles"
      ],
      [
@@ -1207,7 +1208,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 36 tackles"
+    "desc": "OLB · 38 tackles"
    },
    {
     "u": "def",
@@ -1235,20 +1236,20 @@
  "leaders": {
   "receiving": [
    [
-    "Jaylen Waddle",
-    566
+    "Pat Bryant",
+    672
    ],
    [
-    "Pat Bryant",
-    541
+    "Jaylen Waddle",
+    615
    ],
    [
     "RJ Harvey",
-    371
+    420
    ],
    [
     "Courtland Sutton",
-    311
+    319
    ],
    [
     "Evan Engram",
@@ -1258,11 +1259,11 @@
   "rushing": [
    [
     "Jonah Coleman",
-    505
+    535
    ],
    [
     "RJ Harvey",
-    137
+    170
    ],
    [
     "Bo Nix",
@@ -1280,59 +1281,39 @@
  },
  "kpis": [
   [
-   "309.3",
+   "313.8",
    "passing yards per game"
   ],
   [
-   "92.4",
+   "90.7",
    "rushing yards per game"
   ],
   [
-   "42",
+   "46",
    "sacks by the defense"
   ],
   [
-   "15",
-   "takeaways (10 INT, 5 fumble recoveries)"
+   "17",
+   "takeaways (10 INT, 7 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "18",
-   "consecutive one‑score wins for Denver"
+   "+34",
+   "point differential (357 scored, 323 allowed)"
   ],
   [
-   "42",
-   "sacks recorded by the Broncos defense"
-  ],
-  [
-   "85.7%",
-   "field‑goal success rate (24 of 28)"
-  ],
-  [
-   "6‑0",
-   "home record"
-  ],
-  [
-   "309.3",
-   "average passing yards per game"
-  ],
-  [
-   "+38",
-   "point differential (337 scored, 299 allowed)"
-  ],
-  [
-   "+38",
-   "point differential (337 scored, 299 allowed)"
-  ],
-  [
-   "6–0",
+   "6–1",
    "at home"
   ],
   [
    "5–3",
    "on the road"
+  ],
+  [
+   "87.5%",
+   "field goals made (28 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:47:48+02:00",
+  "updated": "2026-12-26T03:17:36+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Tampa Bay 32‑20 to snap a four‑game skid",
@@ -685,7 +685,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · hamstring",
    "x": 60,
    "y": 56,
    "bk": "Danny Stutsman"
@@ -817,7 +816,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · shin",
+   "inj": "Out · shin",
    "x": 93,
    "y": 44,
    "bk": "Quincy Riley"
@@ -1184,7 +1183,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Hamstring",
+    "inj": "Out · Hamstring",
     "desc": "OLB · 30 tackles"
    },
    {
@@ -1244,7 +1243,6 @@
     "exp": 3,
     "col": "Rutgers",
     "st": [],
-    "inj": "Questionable · Achilles",
     "desc": "CB"
    },
    {
