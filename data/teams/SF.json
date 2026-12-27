@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
+  "updated": "2026-12-27T23:45:56+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record improved to 13-1, extending winning streak to seven games",
@@ -28,7 +28,7 @@
   "opp": "KC",
   "title": "Kansas City Chiefs (9–5)",
   "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T21:25Z"
  },
  "games": [
@@ -223,7 +223,7 @@
    "wk": 16,
    "opp": "@KC",
    "id": "401873153",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T21:25Z",
    "upcoming": true,
    "head": "49ers aim to silence Chiefs at Arrowhead",
@@ -667,7 +667,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Neck",
    "x": 30,
    "y": 58,
    "bk": "Garret Wallow"

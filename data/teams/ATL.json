@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Falcons beat Washington 22‑21 to improve to 4‑10",
-   "Bijan Robinson now listed as Questionable (knee)",
-   "Drake London listed as Questionable (concussion)",
-   "Billy Bowman Jr. out (hamstring)",
-   "Michael Penix Jr. placed on IR (shoulder – AC joint)",
-   "Divine Deablo on IR (hamstring)"
+   "Week 16: Lost to TB 9–26; now 4–11"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "NFC South",
   "coach": "Kevin Stefanski",
   "season": 2026,
-  "record": "4–10",
-  "ppg": "18.7",
+  "record": "4–11",
+  "ppg": "18.1",
   "papg": "25.3",
   "color": "#a71930",
   "color2": "#000000"
  },
  "next": {
-  "week": 16,
-  "opp": "TB",
-  "title": "Tampa Bay Buccaneers (5–9)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "NO",
+  "title": "New Orleans Saints (5–10)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -221,15 +216,13 @@
    "wk": 16,
    "opp": "TB",
    "id": "401873146",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Falcons host Buccaneers in a late‑season NFC South showdown",
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-   "preview": [
-    "Atlanta (4‑10) will try to build momentum against Tampa Bay (5‑9) at Mercedes‑Benz Stadium on Dec. 27. Both clubs sit in the bottom half of the NFC, with the Falcons 13th and the Buccaneers 11th in the conference.",
-    "Key matchups: Dalton vs. Baker Mayfield, Bijan Robinson (questionable, knee) vs. Bucky Irving (out, personal), and the Falcons’ receiving corps—Drake London (questionable, concussion) and Jahan Dotson—against the Buccaneers’ trio of Emeka Egbuka, Ted Hurst III and Jalen McMillan.",
-    "Defensive notes: Atlanta’s line, anchored by Maason Smith and Gervon Dexter, will look to pressure Mayfield, while Tampa Bay’s secondary misses Antoine Winfield Jr. (out, ankle)."
+   "pf": 9,
+   "pa": 26,
+   "head": "Daniel Jones throws for 196 yards",
+   "recap": [
+    "The Atlanta Falcons fell to the Tampa Bay Buccaneers 26–9 at Mercedes-Benz Stadium.",
+    "Falcons: Daniel Jones 20/31, 196 yds, 1 INT; Brian Robinson Jr. 8 car, 29 yds; Jahan Dotson 5 rec, 77 yds.",
+    "Record after the game: 4–11."
    ]
   },
   {
@@ -238,8 +231,13 @@
    "id": "401873164",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. New Orleans Saints (5–10)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Atlanta Falcons (4–11) host the New Orleans Saints (5–10) at Mercedes-Benz Stadium.",
+    "Atlanta Falcons: 14th in the NFC. New Orleans Saints: 13th in the NFC."
+   ]
   },
   {
    "wk": 18,
@@ -263,7 +261,16 @@
    "wt": 230,
    "exp": 8,
    "col": "Duke",
-   "st": [],
+   "st": [
+    [
+     "196",
+     "Passing yards"
+    ],
+    [
+     "1",
+     "Interceptions"
+    ]
+   ],
    "x": 50,
    "y": 70,
    "bk": "Andy Dalton"
@@ -298,7 +305,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · knee",
+   "inj": "Out",
    "x": 62,
    "y": 71,
    "bk": "Brian Robinson Jr.",
@@ -318,11 +325,11 @@
    "col": "Florida",
    "st": [
     [
-     "418",
+     "454",
      "Receiving yards"
     ],
     [
-     "45",
+     "48",
      "Receptions"
     ],
     [
@@ -446,7 +453,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out",
    "x": 7,
    "y": 46,
    "bk": "Chris Blair",
@@ -466,11 +473,11 @@
    "col": "Penn State",
    "st": [
     [
-     "503",
+     "580",
      "Receiving yards"
     ],
     [
-     "24",
+     "29",
      "Receptions"
     ],
     [
@@ -497,11 +504,11 @@
    "col": "Georgia",
    "st": [
     [
-     "181",
+     "220",
      "Receiving yards"
     ],
     [
-     "18",
+     "22",
      "Receptions"
     ],
     [
@@ -528,7 +535,7 @@
    "col": "LSU",
    "st": [
     [
-     "34",
+     "37",
      "Tackles"
     ],
     [
@@ -555,7 +562,7 @@
    "col": "Florida",
    "st": [
     [
-     "37",
+     "39",
      "Tackles"
     ],
     [
@@ -582,7 +589,7 @@
    "col": "Oregon",
    "st": [
     [
-     "26",
+     "32",
      "Tackles"
     ],
     [
@@ -608,11 +615,11 @@
    "col": "San Diego State",
    "st": [
     [
-     "43",
+     "47",
      "Tackles"
     ],
     [
-     "3.0",
+     "4.0",
      "Sacks"
     ]
    ],
@@ -634,7 +641,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "95",
+     "106",
      "Tackles"
     ],
     [
@@ -665,7 +672,7 @@
    "col": "LSU",
    "st": [
     [
-     "58",
+     "65",
      "Tackles"
     ],
     [
@@ -713,7 +720,7 @@
    "col": "Clemson",
    "st": [
     [
-     "42",
+     "48",
      "Tackles"
     ]
    ],
@@ -735,7 +742,7 @@
    "col": "Alabama",
    "st": [
     [
-     "45",
+     "58",
      "Tackles"
     ],
     [
@@ -762,7 +769,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "87",
+     "95",
      "Tackles"
     ],
     [
@@ -866,7 +873,7 @@
    "col": "Georgia",
    "st": [
     [
-     "181",
+     "220",
      "Receiving yards"
     ],
     [
@@ -874,7 +881,7 @@
      "Rushing yards"
     ],
     [
-     "18",
+     "22",
      "Receptions"
     ]
    ],
@@ -933,7 +940,7 @@
     "col": "Alabama",
     "st": [
      [
-      "247",
+      "276",
       "Rushing yards"
      ],
      [
@@ -941,15 +948,15 @@
       "Rushing TDs"
      ],
      [
-      "7",
+      "9",
       "Receptions"
      ],
      [
-      "42",
+      "45",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 247 rush yds"
+    "desc": "RB · 276 rush yds"
    },
    {
     "u": "off",
@@ -1054,15 +1061,15 @@
     "col": "Alcorn State",
     "st": [
      [
-      "64",
+      "74",
       "Receiving yards"
      ],
      [
-      "6",
+      "8",
       "Receptions"
      ]
     ],
-    "desc": "WR · 64 rec yds"
+    "desc": "WR · 74 rec yds"
    }
   ],
   "def": [
@@ -1080,7 +1087,7 @@
     "col": "Western Illinois",
     "st": [
      [
-      "45",
+      "48",
       "Tackles"
      ],
      [
@@ -1088,7 +1095,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 45 tackles"
+    "desc": "DE · 48 tackles"
    },
    {
     "u": "def",
@@ -1168,11 +1175,11 @@
     "col": "Oklahoma",
     "st": [
      [
-      "17",
+      "22",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 17 tackles"
+    "desc": "ILB · 22 tackles"
    },
    {
     "u": "def",
@@ -1203,7 +1210,7 @@
     "col": "Eastern Washington",
     "st": [
      [
-      "14",
+      "21",
       "Tackles"
      ],
      [
@@ -1211,7 +1218,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 14 tackles"
+    "desc": "OLB · 21 tackles"
    },
    {
     "u": "def",
@@ -1227,11 +1234,11 @@
     "col": "Southeast Missouri State",
     "st": [
      [
-      "14",
+      "15",
       "Tackles"
      ]
     ],
-    "desc": "CB · 14 tackles"
+    "desc": "CB · 15 tackles"
    }
   ],
   "st": []
@@ -1244,19 +1251,19 @@
    ],
    [
     "Jahan Dotson",
-    503
+    580
+   ],
+   [
+    "Kyle Pitts Sr.",
+    454
    ],
    [
     "Bijan Robinson",
     422
    ],
    [
-    "Kyle Pitts Sr.",
-    418
-   ],
-   [
     "Zachariah Branch",
-    181
+    220
    ]
   ],
   "rushing": [
@@ -1266,7 +1273,7 @@
    ],
    [
     "Brian Robinson Jr.",
-    247
+    276
    ],
    [
     "Michael Penix Jr.",
@@ -1278,21 +1285,21 @@
    ],
    [
     "Jam Miller",
-    18
+    22
    ]
   ]
  },
  "kpis": [
   [
-   "338.1",
+   "330.9",
    "passing yards per game"
   ],
   [
-   "121.1",
+   "115.2",
    "rushing yards per game"
   ],
   [
-   "27",
+   "28",
    "sacks by the defense"
   ],
   [
@@ -1302,41 +1309,21 @@
  ],
  "trivia": [
   [
-   "4‑10",
-   "current record after week 15"
+   "-109",
+   "point differential (271 scored, 380 allowed)"
   ],
   [
-   "18.7 ppg",
-   "average points scored per game"
-  ],
-  [
-   "25.3 ppg",
-   "average points allowed per game"
-  ],
-  [
-   "1‑6",
-   "home record"
-  ],
-  [
-   "3‑4",
-   "road record"
-  ],
-  [
-   "14",
-   "total takeaways (6 INT, 8 FR)"
-  ],
-  [
-   "-92",
-   "point differential (262 scored, 354 allowed)"
-  ],
-  [
-   "1–6",
+   "1–7",
    "at home"
   ],
   [
    "3–4",
    "on the road"
+  ],
+  [
+   "76.0%",
+   "field goals made (19 of 25)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

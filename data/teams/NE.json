@@ -1,13 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Week 15 win at Kansas City moves Patriots to 8‑6",
-   "Patriots now sit second in the AFC East",
-   "Field‑goal accuracy improved to 87.5% (21/24) this season",
-   "Defensive takeaways total 17 (11 INT, 6 FR)",
-   "Rushing attack remains 114.4 yards per game"
+   "Week 16: Lost to NYJ 0–34; now 8–7",
+   "Cory Durden (NT) now listed Questionable",
+   "Christian Elliss (ILB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +15,19 @@
   "division": "AFC East",
   "coach": "Mike Vrabel",
   "season": 2026,
-  "record": "8–6",
-  "ppg": "22.4",
-  "papg": "21.9",
+  "record": "8–7",
+  "ppg": "20.9",
+  "papg": "22.7",
   "color": "#002a5c",
   "color2": "#c60c30"
  },
  "next": {
-  "week": 16,
-  "opp": "NYJ",
-  "title": "New York Jets (5–9)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "DEN",
+  "title": "Denver Broncos (11–4)",
+  "when": "Sun, Jan 3 · 8:20 PM ET · NBC",
+  "short": "SUN 1/3",
+  "kick": "2027-01-04T01:20Z"
  },
  "games": [
   {
@@ -223,15 +221,13 @@
    "wk": 16,
    "opp": "@NYJ",
    "id": "401873151",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Patriots seek wild‑card push at Jets in season‑ending divisional clash",
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-   "preview": [
-    "New England (8‑6) travels to MetLife Stadium to face the New York Jets (5‑9). Both teams are fighting for AFC East positioning and a final wild‑card berth, making the matchup a must‑win for the Patriots.",
-    "Key matchups include Patriots quarterback Tommy DeVito versus Jets quarterback Geno Smith, and the battle in the trenches with New England’s offensive line—Will Campbell, Alijah Vera‑Tucker, Jared Wilson, Matt Pryor, and Morgan Moses—against a Jets front seven missing several starters.",
-    "Injury updates: New England lists FB Reggie Gilliam as questionable with a wrist issue, OT Caleb Lomu on IR (knee), CB Karon Prunty out by coach’s decision, QB Drake Maye out (lower leg), and CB Channing Canada also out by coach’s decision. The Jets have multiple linemen questionable or out, but their offense remains led by Smith, Breece Hall, and WR Garrett Wilson."
+   "pf": 0,
+   "pa": 34,
+   "head": "Tommy DeVito throws for 49 yards",
+   "recap": [
+    "The New England Patriots fell to the New York Jets 34–0 at MetLife Stadium.",
+    "Patriots: Tommy DeVito 9/13, 49 yds; Rhamondre Stevenson 6 car, 25 yds; Rhamondre Stevenson 4 rec, 19 yds.",
+    "Record after the game: 8–7."
    ]
   },
   {
@@ -240,8 +236,13 @@
    "id": "401873157",
    "label": "SUN 1/3",
    "kick": "2027-01-04T01:20Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 8:20 PM ET · NBC"
+   "upcoming": true,
+   "head": "vs. Denver Broncos (11–4)",
+   "when": "Sun, Jan 3 · 8:20 PM ET · NBC",
+   "preview": [
+    "The New England Patriots (8–7) host the Denver Broncos (11–4) at Gillette Stadium.",
+    "New England Patriots: 2nd in AFC East. Denver Broncos: 1st in AFC West."
+   ]
   },
   {
    "wk": 18,
@@ -267,7 +268,7 @@
    "col": "Illinois",
    "st": [
     [
-     "1,003",
+     "1,052",
      "Passing yards"
     ],
     [
@@ -302,7 +303,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "719",
+     "744",
      "Rushing yards"
     ],
     [
@@ -310,11 +311,11 @@
      "Rushing TDs"
     ],
     [
-     "43",
+     "47",
      "Receptions"
     ],
     [
-     "358",
+     "377",
      "Receiving yards"
     ]
    ],
@@ -337,11 +338,11 @@
    "col": "Arkansas",
    "st": [
     [
-     "537",
+     "554",
      "Receiving yards"
     ],
     [
-     "49",
+     "51",
      "Receptions"
     ],
     [
@@ -369,7 +370,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Dametrious Crownover"
+   "bk": "Marcus Bryant"
   },
   {
    "u": "off",
@@ -420,7 +421,7 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Ben Brown"
+   "bk": "Walter Rouse"
   },
   {
    "u": "off",
@@ -453,11 +454,11 @@
    "col": "Nevada",
    "st": [
     [
-     "371",
+     "378",
      "Receiving yards"
     ],
     [
-     "22",
+     "23",
      "Receptions"
     ],
     [
@@ -513,11 +514,11 @@
    "col": "Liberty",
    "st": [
     [
-     "608",
+     "611",
      "Receiving yards"
     ],
     [
-     "44",
+     "45",
      "Receptions"
     ],
     [
@@ -544,8 +545,12 @@
    "col": "Penn State",
    "st": [
     [
-     "13",
+     "17",
      "Tackles"
+    ],
+    [
+     "0.5",
+     "Sacks"
     ]
    ],
    "x": 36,
@@ -566,7 +571,7 @@
    "col": "NC State",
    "st": [
     [
-     "34",
+     "36",
      "Tackles"
     ],
     [
@@ -574,6 +579,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Chest",
    "x": 50,
    "y": 40,
    "bk": "Eric Gregory"
@@ -592,7 +598,7 @@
    "col": "Louisiana Tech",
    "st": [
     [
-     "37",
+     "38",
      "Tackles"
     ],
     [
@@ -618,7 +624,7 @@
    "col": "Cal Poly",
    "st": [
     [
-     "44",
+     "47",
      "Tackles"
     ],
     [
@@ -644,7 +650,7 @@
    "col": "Idaho",
    "st": [
     [
-     "112",
+     "122",
      "Tackles"
     ],
     [
@@ -652,6 +658,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Head",
    "x": 40,
    "y": 56,
    "bk": "Darius Muasau",
@@ -671,7 +678,7 @@
    "col": "Western Michigan",
    "st": [
     [
-     "92",
+     "101",
      "Tackles"
     ],
     [
@@ -697,7 +704,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "35",
+     "37",
      "Tackles"
     ],
     [
@@ -723,7 +730,7 @@
    "col": "Auburn",
    "st": [
     [
-     "34",
+     "38",
      "Tackles"
     ]
    ],
@@ -745,7 +752,7 @@
    "col": "California",
    "st": [
     [
-     "63",
+     "67",
      "Tackles"
     ],
     [
@@ -771,8 +778,12 @@
    "col": "Middle Tennessee",
    "st": [
     [
-     "76",
+     "91",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ],
     [
      "2",
@@ -797,7 +808,7 @@
    "col": "Oregon",
    "st": [
     [
-     "51",
+     "56",
      "Tackles"
     ],
     [
@@ -915,7 +926,7 @@
     "col": "Cincinnati",
     "st": [
      [
-      "346",
+      "370",
       "Rushing yards"
      ],
      [
@@ -931,7 +942,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 346 rush yds"
+    "desc": "RB · 370 rush yds"
    },
    {
     "u": "off",
@@ -963,18 +974,17 @@
    },
    {
     "u": "off",
-    "n": 68,
-    "name": "Dametrious Crownover",
-    "short": "Crownover",
+    "n": 52,
+    "name": "Marcus Bryant",
+    "short": "Bryant",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 25,
+    "age": 24,
     "ht": "6'7",
-    "wt": 319,
-    "exp": 0,
-    "col": "Texas A&M",
+    "wt": 320,
+    "exp": 2,
+    "col": "Missouri",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "LT"
    },
    {
@@ -1009,21 +1019,6 @@
    },
    {
     "u": "off",
-    "n": 52,
-    "name": "Marcus Bryant",
-    "short": "Bryant",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 24,
-    "ht": "6'7",
-    "wt": 320,
-    "exp": 2,
-    "col": "Missouri",
-    "st": [],
-    "desc": "RT"
-   },
-   {
-    "u": "off",
     "n": 86,
     "name": "Efton Chism III",
     "short": "Chism III",
@@ -1036,11 +1031,11 @@
     "col": "Eastern Washington",
     "st": [
      [
-      "200",
+      "203",
       "Receiving yards"
      ],
      [
-      "20",
+      "21",
       "Receptions"
      ],
      [
@@ -1048,7 +1043,35 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 200 rec yds"
+    "desc": "WR · 203 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 18,
+    "name": "Kyle Williams",
+    "short": "Williams",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 24,
+    "ht": "5'11",
+    "wt": 190,
+    "exp": 2,
+    "col": "Washington State",
+    "st": [
+     [
+      "202",
+      "Receiving yards"
+     ],
+     [
+      "8",
+      "Receptions"
+     ],
+     [
+      "2",
+      "Receiving TDs"
+     ]
+    ],
+    "desc": "WR · 202 rec yds"
    }
   ],
   "def": [
@@ -1066,15 +1089,15 @@
     "col": "Miami",
     "st": [
      [
-      "15",
+      "19",
       "Tackles"
      ],
      [
-      "2.0",
+      "2.5",
       "Sacks"
      ]
     ],
-    "desc": "DE · 15 tackles"
+    "desc": "DE · 19 tackles"
    },
    {
     "u": "def",
@@ -1089,7 +1112,7 @@
     "exp": 2,
     "col": "Arkansas",
     "st": [],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "NT"
    },
    {
@@ -1106,7 +1129,7 @@
     "col": "Florida State",
     "st": [
      [
-      "13",
+      "18",
       "Tackles"
      ],
      [
@@ -1114,7 +1137,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 13 tackles"
+    "desc": "DE · 18 tackles"
    },
    {
     "u": "def",
@@ -1148,6 +1171,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Questionable · Shoulder",
     "desc": "ILB · 27 tackles"
    },
    {
@@ -1164,11 +1188,11 @@
     "col": "Morgan State",
     "st": [
      [
-      "19",
+      "21",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 19 tackles"
+    "desc": "ILB · 21 tackles"
    },
    {
     "u": "def",
@@ -1184,7 +1208,7 @@
     "col": "Illinois",
     "st": [
      [
-      "41",
+      "45",
       "Tackles"
      ],
      [
@@ -1196,7 +1220,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "OLB · 41 tackles"
+    "desc": "OLB · 45 tackles"
    },
    {
     "u": "def",
@@ -1212,7 +1236,7 @@
     "col": "SMU",
     "st": [
      [
-      "41",
+      "42",
       "Tackles"
      ],
      [
@@ -1220,7 +1244,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "CB · 41 tackles"
+    "desc": "CB · 42 tackles"
    }
   ],
   "st": []
@@ -1229,11 +1253,11 @@
   "receiving": [
    [
     "DeMario Douglas",
-    608
+    611
    ],
    [
     "Hunter Henry",
-    537
+    554
    ],
    [
     "Eli Raridon",
@@ -1245,17 +1269,17 @@
    ],
    [
     "Romeo Doubs",
-    371
+    378
    ]
   ],
   "rushing": [
    [
     "Rhamondre Stevenson",
-    719
+    744
    ],
    [
     "Corey Kiner",
-    346
+    370
    ],
    [
     "Drake Maye",
@@ -1273,59 +1297,39 @@
  },
  "kpis": [
   [
-   "353.6",
+   "338.1",
    "passing yards per game"
   ],
   [
-   "114.4",
+   "111.5",
    "rushing yards per game"
   ],
   [
-   "33",
+   "35",
    "sacks by the defense"
   ],
   [
-   "17",
-   "takeaways (11 INT, 6 fumble recoveries)"
+   "18",
+   "takeaways (11 INT, 7 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "33",
-   "sacks recorded by the Patriots defense"
-  ],
-  [
-   "17",
-   "total takeaways (11 interceptions, 6 fumble recoveries)"
-  ],
-  [
-   "8",
-   "point differential (+8) after 14 games"
-  ],
-  [
-   "21",
-   "field goals made this season"
-  ],
-  [
-   "4‑2",
-   "home record"
-  ],
-  [
-   "4‑4",
-   "road record"
-  ],
-  [
-   "+8",
-   "point differential (314 scored, 306 allowed)"
+   "-26",
+   "point differential (314 scored, 340 allowed)"
   ],
   [
    "4–2",
    "at home"
   ],
   [
-   "4–4",
+   "4–5",
    "on the road"
+  ],
+  [
+   "87.5%",
+   "field goals made (21 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

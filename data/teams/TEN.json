@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
+  "updated": "2026-12-27T23:45:56+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Indianapolis 20‑14 to improve to 3‑11",
@@ -28,7 +28,7 @@
   "opp": "LV",
   "title": "Las Vegas Raiders (5–9)",
   "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T21:05Z"
  },
  "games": [
@@ -225,7 +225,7 @@
    "wk": 16,
    "opp": "@LV",
    "id": "401873152",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T21:05Z",
    "upcoming": true,
    "head": "Titans travel to Las Vegas to chase playoff‑parity win",
@@ -805,6 +805,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 93,
    "y": 40,
    "bk": "Micah Robinson"
@@ -1173,7 +1174,7 @@
     "exp": 3,
     "col": "Miami",
     "st": [],
-    "inj": "Injured reserve (IR) · Hamstring",
+    "inj": "Injured reserve (IR)",
     "desc": "OLB"
    },
    {
@@ -1189,6 +1190,7 @@
     "exp": 2,
     "col": "Louisville",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "CB"
    }
   ],

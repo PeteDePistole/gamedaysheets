@@ -1,14 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Beat Tampa Bay 32‑20 to snap a four‑game skid",
-   "Kaden Elliss now listed as questionable (knee)",
-   "Nathan Shepherd removed from injury report",
-   "Tyler Shough remains out (shoulder AC joint)",
-   "Pete Werner out (hamstring)",
-   "Barion Brown out (left knee)"
+   "Week 16: Beat ARI 41–16; now 5–10"
   ],
   "auto": true
  },
@@ -18,19 +13,19 @@
   "division": "NFC South",
   "coach": "Kellen Moore",
   "season": 2026,
-  "record": "4–10",
-  "ppg": "22.2",
-  "papg": "27.2",
+  "record": "5–10",
+  "ppg": "23.5",
+  "papg": "26.5",
   "color": "#d3bc8d",
   "color2": "#000000"
  },
  "next": {
-  "week": 16,
-  "opp": "ARI",
-  "title": "Arizona Cardinals (4–10)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "ATL",
+  "title": "Atlanta Falcons (4–11)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -227,15 +222,13 @@
    "wk": 16,
    "opp": "ARI",
    "id": "401873148",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Saints host Cardinals in NFC South showdown",
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-   "preview": [
-    "Both teams sit at 4‑10, so the matchup is essentially a battle for pride and a chance to finish the season on a high note. New Orleans will look to extend its recent surge while Arizona hopes to bounce back after a three‑game losing streak.",
-    "Key matchups include Saints quarterback Spencer Rattler versus Cardinals quarterback Carson Beck, and the Saints' pass rush anchored by Chase Young against Arizona's offensive line, which is missing L.J. Collier and Jayden Williams.",
-    "Injury concerns: New Orleans enters with Tyler Shough out (shoulder AC joint), Pete Werner out (hamstring), Barion Brown out (knee), Martin Emerson Jr. out (shin) and Kaden Elliss listed questionable (knee). Arizona lists several starters on the IR, including quarterback Kedon Slovis (questionable abdomen)."
+   "pf": 41,
+   "pa": 16,
+   "head": "Spencer Rattler throws for 293 yards, 3 TDs",
+   "recap": [
+    "The New Orleans Saints beat the Arizona Cardinals 41–16 at Caesars Superdome.",
+    "Saints: Spencer Rattler 18/27, 293 yds, 3 TD; Audric Estime 15 car, 79 yds, 2 TD; Jordyn Tyson 6 rec, 86 yds.",
+    "Record after the game: 5–10."
    ]
   },
   {
@@ -244,8 +237,13 @@
    "id": "401873164",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Atlanta Falcons (4–11)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+   "preview": [
+    "The New Orleans Saints (5–10) visit the Atlanta Falcons (4–11) at Mercedes-Benz Stadium.",
+    "New Orleans Saints: 13th in the NFC. Atlanta Falcons: 14th in the NFC."
+   ]
   },
   {
    "wk": 18,
@@ -287,7 +285,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out · shoulder - AC joint",
+   "inj": "Out · Right Shoulder - AC Joint",
    "x": 50,
    "y": 70,
    "bk": "Spencer Rattler"
@@ -306,7 +304,7 @@
    "col": "Clemson",
    "st": [
     [
-     "451",
+     "506",
      "Rushing yards"
     ],
     [
@@ -314,11 +312,11 @@
      "Rushing TDs"
     ],
     [
-     "26",
+     "27",
      "Receptions"
     ],
     [
-     "144",
+     "146",
      "Receiving yards"
     ]
    ],
@@ -341,15 +339,15 @@
    "col": "Oregon",
    "st": [
     [
-     "445",
+     "487",
      "Receiving yards"
     ],
     [
-     "43",
+     "44",
      "Receptions"
     ],
     [
-     "4",
+     "5",
      "Receiving TDs"
     ]
    ],
@@ -456,15 +454,15 @@
    "col": "Ohio State",
    "st": [
     [
-     "1,254",
+     "1,333",
      "Receiving yards"
     ],
     [
-     "86",
+     "89",
      "Receptions"
     ],
     [
-     "4",
+     "5",
      "Receiving TDs"
     ]
    ],
@@ -487,11 +485,11 @@
    "col": "Arizona State",
    "st": [
     [
-     "256",
+     "342",
      "Receiving yards"
     ],
     [
-     "28",
+     "34",
      "Receptions"
     ],
     [
@@ -517,11 +515,11 @@
    "col": "Utah",
    "st": [
     [
-     "543",
+     "559",
      "Receiving yards"
     ],
     [
-     "53",
+     "55",
      "Receptions"
     ],
     [
@@ -573,7 +571,7 @@
    "col": "Northern Iowa",
    "st": [
     [
-     "33",
+     "36",
      "Tackles"
     ],
     [
@@ -599,7 +597,7 @@
    "col": "Texas",
    "st": [
     [
-     "27",
+     "28",
      "Tackles"
     ],
     [
@@ -625,11 +623,11 @@
    "col": "Wyoming",
    "st": [
     [
-     "52",
+     "59",
      "Tackles"
     ],
     [
-     "10.5",
+     "11.5",
      "Sacks"
     ]
    ],
@@ -651,12 +649,16 @@
    "col": "Idaho",
    "st": [
     [
-     "80",
+     "84",
      "Tackles"
     ],
     [
      "3.0",
      "Sacks"
+    ],
+    [
+     "1",
+     "Interceptions"
     ]
    ],
    "x": 40,
@@ -677,7 +679,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "77",
+     "87",
      "Tackles"
     ],
     [
@@ -703,7 +705,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "28",
+     "29",
      "Tackles"
     ],
     [
@@ -734,7 +736,7 @@
    "col": "Alabama",
    "st": [
     [
-     "59",
+     "63",
      "Tackles"
     ]
    ],
@@ -756,7 +758,7 @@
    "col": "Minnesota",
    "st": [
     [
-     "47",
+     "50",
      "Tackles"
     ],
     [
@@ -782,11 +784,11 @@
    "col": "Utah",
    "st": [
     [
-     "64",
+     "71",
      "Tackles"
     ],
     [
-     "3",
+     "5",
      "Interceptions"
     ]
    ],
@@ -808,7 +810,7 @@
    "col": "Louisville",
    "st": [
     [
-     "38",
+     "40",
      "Tackles"
     ],
     [
@@ -892,7 +894,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · left knee",
+   "inj": "Out",
    "x": 50,
    "y": 14,
    "bk": "Jalen Moreno-Cropper"
@@ -914,11 +916,11 @@
     "col": "South Carolina",
     "st": [
      [
-      "682",
+      "975",
       "Passing yards"
      ],
      [
-      "5",
+      "8",
       "Passing TDs"
      ],
      [
@@ -926,11 +928,11 @@
       "Interceptions"
      ],
      [
-      "57",
+      "65",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 682 pass yds"
+    "desc": "QB · 975 pass yds"
    },
    {
     "u": "off",
@@ -946,23 +948,23 @@
     "col": "Notre Dame",
     "st": [
      [
-      "270",
+      "349",
       "Rushing yards"
      ],
      [
-      "3",
+      "5",
       "Rushing TDs"
      ],
      [
-      "4",
+      "7",
       "Receptions"
      ],
      [
-      "26",
+      "34",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 270 rush yds",
+    "desc": "RB · 349 rush yds",
     "note": "Scored two rushing touchdowns in the win over Tampa Bay, including the game‑closing score."
    },
    {
@@ -979,11 +981,11 @@
     "col": "Iowa",
     "st": [
      [
-      "151",
+      "187",
       "Receiving yards"
      ],
      [
-      "20",
+      "21",
       "Receptions"
      ],
      [
@@ -991,7 +993,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 151 rec yds"
+    "desc": "TE · 187 rec yds"
    },
    {
     "u": "off",
@@ -1107,7 +1109,7 @@
     "col": "California",
     "st": [
      [
-      "23",
+      "25",
       "Tackles"
      ],
      [
@@ -1115,7 +1117,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 23 tackles"
+    "desc": "DE · 25 tackles"
    },
    {
     "u": "def",
@@ -1131,11 +1133,11 @@
     "col": "Arkansas",
     "st": [
      [
-      "12",
+      "15",
       "Tackles"
      ]
     ],
-    "desc": "NT · 12 tackles"
+    "desc": "NT · 15 tackles"
    },
    {
     "u": "def",
@@ -1151,7 +1153,7 @@
     "col": "Texas Tech",
     "st": [
      [
-      "28",
+      "29",
       "Tackles"
      ],
      [
@@ -1159,7 +1161,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 28 tackles"
+    "desc": "DE · 29 tackles"
    },
    {
     "u": "def",
@@ -1216,7 +1218,7 @@
     "col": "Ohio State",
     "st": [
      [
-      "86",
+      "92",
       "Tackles"
      ],
      [
@@ -1224,7 +1226,7 @@
       "Sacks"
      ]
     ],
-    "desc": "ILB · 86 tackles"
+    "desc": "ILB · 92 tackles"
    },
    {
     "u": "def",
@@ -1263,33 +1265,33 @@
   "receiving": [
    [
     "Chris Olave",
-    1254
+    1333
    ],
    [
     "Devaughn Vele",
-    543
+    559
    ],
    [
     "Juwan Johnson",
-    445
+    487
    ],
    [
     "Jordyn Tyson",
-    256
+    342
    ],
    [
     "Alvin Kamara",
-    190
+    214
    ]
   ],
   "rushing": [
    [
     "Travis Etienne Jr.",
-    451
+    506
    ],
    [
     "Audric Estime",
-    270
+    349
    ],
    [
     "Tyler Shough",
@@ -1297,7 +1299,7 @@
    ],
    [
     "Alvin Kamara",
-    165
+    174
    ],
    [
     "CJ Donaldson",
@@ -1307,59 +1309,43 @@
  },
  "kpis": [
   [
-   "339.3",
+   "346.3",
    "passing yards per game"
   ],
   [
-   "102.5",
+   "105.7",
    "rushing yards per game"
   ],
   [
-   "37",
+   "39",
    "sacks by the defense"
   ],
   [
-   "17",
-   "takeaways (8 INT, 9 fumble recoveries)"
+   "21",
+   "takeaways (11 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "4‑10",
-   "current record"
+   "-45",
+   "point differential (352 scored, 397 allowed)"
   ],
   [
-   "22.2 ppg",
-   "points scored per game"
-  ],
-  [
-   "27.2 ppg",
-   "points allowed per game"
-  ],
-  [
-   "1‑6",
-   "home record"
-  ],
-  [
-   "37",
-   "team sacks this season"
-  ],
-  [
-   "17",
-   "total takeaways (8 INT, 9 FR)"
-  ],
-  [
-   "-70",
-   "point differential (311 scored, 381 allowed)"
-  ],
-  [
-   "1–6",
+   "2–6",
    "at home"
   ],
   [
    "3–4",
    "on the road"
+  ],
+  [
+   "2",
+   "straight wins"
+  ],
+  [
+   "72.4%",
+   "field goals made (21 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

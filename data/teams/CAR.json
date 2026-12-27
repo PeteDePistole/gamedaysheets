@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Week 15 win over Cincinnati moves Panthers to 8‑6",
-   "Panthers have won two straight games",
-   "Defense recorded 29 sacks on the season",
-   "Field‑goal accuracy improved to 91.3% (21/23)",
-   "Quarterback Bryce Young became first Panther with four TD passes in consecutive games"
+   "Week 16: Beat PIT 16–6; now 9–6",
+   "Damien Lewis (RG) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "NFC South",
   "coach": "Dave Canales",
   "season": 2026,
-  "record": "8–6",
-  "ppg": "29.0",
-  "papg": "26.7",
+  "record": "9–6",
+  "ppg": "28.1",
+  "papg": "25.3",
   "color": "#0085ca",
   "color2": "#000000"
  },
  "next": {
-  "week": 16,
-  "opp": "PIT",
-  "title": "Pittsburgh Steelers (8–5–1)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "SEA",
+  "title": "Seattle Seahawks (10–5)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -223,15 +220,13 @@
    "wk": 16,
    "opp": "@PIT",
    "id": "401873144",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Panthers travel to Pittsburgh to test a stout Steelers defense",
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-   "preview": [
-    "Carolina (8‑6) heads to Acrisure Stadium to face the Steelers (8‑5‑1) in a late‑season showdown. Both clubs are fighting for playoff positioning, with the Panthers sitting fourth in the NFC and Pittsburgh sixth in the AFC.",
-    "Key matchups include Bryce Young versus Steelers’ secondary and the Panthers’ ground game with Chuba Hubbard against a Steelers front seven that has allowed just 18.3 points per game. Expect the Steelers to pressure Young, especially with Keeanu Benton listed as questionable.",
-    "Injuries could shape the contest: Carolina is without OT Ikem Ekwonu (knee), CB Jaycee Horn (IR, quadriceps), TE Darren Waller (knee), LB Devin Lloyd (groin) and OLB Patrick Jones II (ankle). Pittsburgh is missing QB Mason Rudolph (hamstring) and several defensive starters."
+   "pf": 16,
+   "pa": 6,
+   "head": "Bryce Young throws for 172 yards, 1 TD",
+   "recap": [
+    "The Carolina Panthers beat the Pittsburgh Steelers 16–6 at Acrisure Stadium.",
+    "Panthers: Bryce Young 18/34, 172 yds, 1 TD; Chuba Hubbard 27 car, 124 yds, 1 TD; Tetairoa McMillan 10 rec, 117 yds.",
+    "Record after the game: 9–6."
    ]
   },
   {
@@ -240,8 +235,13 @@
    "id": "401873167",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "vs. Seattle Seahawks (10–5)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Carolina Panthers (9–6) host the Seattle Seahawks (10–5) at Bank of America Stadium.",
+    "Carolina Panthers: 3rd in the NFC. Seattle Seahawks: 2nd in NFC West."
+   ]
   },
   {
    "wk": 18,
@@ -267,11 +267,11 @@
    "col": "Alabama",
    "st": [
     [
-     "3,862",
+     "4,034",
      "Passing yards"
     ],
     [
-     "30",
+     "31",
      "Passing TDs"
     ],
     [
@@ -279,7 +279,7 @@
      "Interceptions"
     ],
     [
-     "52",
+     "76",
      "Rushing yards"
     ]
    ],
@@ -302,19 +302,19 @@
    "col": "Oklahoma State",
    "st": [
     [
-     "1,354",
+     "1,478",
      "Rushing yards"
     ],
     [
-     "17",
+     "18",
      "Rushing TDs"
     ],
     [
-     "44",
+     "46",
      "Receptions"
     ],
     [
-     "341",
+     "354",
      "Receiving yards"
     ]
    ],
@@ -419,6 +419,7 @@
    "exp": 7,
    "col": "LSU",
    "st": [],
+   "inj": "Questionable · Right Knee",
    "x": 60,
    "y": 48,
    "bk": "Torricelli Simpkins III"
@@ -454,11 +455,11 @@
    "col": "Arizona",
    "st": [
     [
-     "1,144",
+     "1,261",
      "Receiving yards"
     ],
     [
-     "76",
+     "86",
      "Receptions"
     ],
     [
@@ -485,15 +486,15 @@
    "col": "Holy Cross",
    "st": [
     [
-     "720",
+     "758",
      "Receiving yards"
     ],
     [
-     "53",
+     "58",
      "Receptions"
     ],
     [
-     "4",
+     "5",
      "Receiving TDs"
     ]
    ],
@@ -545,7 +546,7 @@
    "col": "Auburn",
    "st": [
     [
-     "46",
+     "48",
      "Tackles"
     ],
     [
@@ -571,7 +572,7 @@
    "col": "Texas Tech",
    "st": [
     [
-     "29",
+     "33",
      "Tackles"
     ]
    ],
@@ -593,11 +594,11 @@
    "col": "Missouri S&T",
    "st": [
     [
-     "25",
+     "26",
      "Tackles"
     ],
     [
-     "4.0",
+     "4.5",
      "Sacks"
     ]
    ],
@@ -627,7 +628,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out · Ankle",
    "x": 20,
    "y": 40,
    "bk": "Trevis Gipson"
@@ -646,7 +647,7 @@
    "col": "Utah",
    "st": [
     [
-     "84",
+     "94",
      "Tackles"
     ],
     [
@@ -654,7 +655,7 @@
      "Sacks"
     ],
     [
-     "3",
+     "4",
      "Interceptions"
     ]
    ],
@@ -676,7 +677,7 @@
    "col": "Stanford",
    "st": [
     [
-     "62",
+     "64",
      "Tackles"
     ],
     [
@@ -706,11 +707,11 @@
    "col": "Miami",
    "st": [
     [
-     "28",
+     "30",
      "Tackles"
     ],
     [
-     "4.5",
+     "5.0",
      "Sacks"
     ]
    ],
@@ -732,8 +733,12 @@
    "col": "Texas A&M",
    "st": [
     [
-     "69",
+     "73",
      "Tackles"
+    ],
+    [
+     "1",
+     "Interceptions"
     ]
    ],
    "x": 7,
@@ -754,7 +759,7 @@
    "col": "TCU",
    "st": [
     [
-     "62",
+     "70",
      "Tackles"
     ],
     [
@@ -762,7 +767,7 @@
      "Sacks"
     ],
     [
-     "1",
+     "2",
      "Interceptions"
     ]
    ],
@@ -784,7 +789,7 @@
    "col": "Penn State",
    "st": [
     [
-     "66",
+     "73",
      "Tackles"
     ],
     [
@@ -810,11 +815,11 @@
    "col": "Miami",
    "st": [
     [
-     "22",
+     "25",
      "Tackles"
     ],
     [
-     "1",
+     "3",
      "Interceptions"
     ]
    ],
@@ -945,7 +950,7 @@
     "col": "Texas",
     "st": [
      [
-      "114",
+      "139",
       "Rushing yards"
      ],
      [
@@ -957,7 +962,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 114 rush yds"
+    "desc": "RB · 139 rush yds"
    },
    {
     "u": "off",
@@ -985,7 +990,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · knee",
+    "inj": "Out · Knee",
     "desc": "TE · 410 rec yds"
    },
    {
@@ -1047,15 +1052,15 @@
     "col": "Stanford",
     "st": [
      [
-      "138",
+      "142",
       "Receiving yards"
      ],
      [
-      "9",
+      "10",
       "Receptions"
      ]
     ],
-    "desc": "WR · 138 rec yds"
+    "desc": "WR · 142 rec yds"
    },
    {
     "u": "off",
@@ -1097,11 +1102,11 @@
     "col": "Duke",
     "st": [
      [
-      "22",
+      "23",
       "Tackles"
      ]
     ],
-    "desc": "DE · 22 tackles"
+    "desc": "DE · 23 tackles"
    },
    {
     "u": "def",
@@ -1115,8 +1120,13 @@
     "wt": 332,
     "exp": 6,
     "col": "Texas A&M",
-    "st": [],
-    "desc": "NT"
+    "st": [
+     [
+      "14",
+      "Tackles"
+     ]
+    ],
+    "desc": "NT · 14 tackles"
    },
    {
     "u": "def",
@@ -1148,7 +1158,7 @@
     "col": "Tulsa",
     "st": [
      [
-      "22",
+      "25",
       "Tackles"
      ],
      [
@@ -1156,7 +1166,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 22 tackles"
+    "desc": "OLB · 25 tackles"
    },
    {
     "u": "def",
@@ -1172,11 +1182,11 @@
     "col": "Miami (OH)",
     "st": [
      [
-      "22",
+      "24",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 22 tackles"
+    "desc": "ILB · 24 tackles"
    },
    {
     "u": "def",
@@ -1192,7 +1202,7 @@
     "col": "Texas A&M",
     "st": [
      [
-      "56",
+      "57",
       "Tackles"
      ],
      [
@@ -1204,7 +1214,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "ILB · 56 tackles"
+    "desc": "ILB · 57 tackles"
    },
    {
     "u": "def",
@@ -1220,7 +1230,7 @@
     "col": "Ole Miss",
     "st": [
      [
-      "31",
+      "35",
       "Tackles"
      ],
      [
@@ -1228,7 +1238,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 31 tackles"
+    "desc": "OLB · 35 tackles"
    },
    {
     "u": "def",
@@ -1257,11 +1267,11 @@
   "receiving": [
    [
     "Tetairoa McMillan",
-    1144
+    1261
    ],
    [
     "Jalen Coker",
-    720
+    758
    ],
    [
     "Tommy Tremble",
@@ -1273,21 +1283,21 @@
    ],
    [
     "Chuba Hubbard",
-    341
+    354
    ]
   ],
   "rushing": [
    [
     "Chuba Hubbard",
-    1354
+    1478
    ],
    [
     "Jonathon Brooks",
-    114
+    139
    ],
    [
     "Bryce Young",
-    52
+    76
    ],
    [
     "Trevor Etienne",
@@ -1301,59 +1311,43 @@
  },
  "kpis": [
   [
-   "399.2",
+   "395.5",
    "passing yards per game"
   ],
   [
-   "118.8",
+   "122.3",
    "rushing yards per game"
   ],
   [
-   "29",
+   "30",
    "sacks by the defense"
   ],
   [
-   "22",
-   "takeaways (13 INT, 9 fumble recoveries)"
+   "27",
+   "takeaways (18 INT, 9 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "45",
-   "points scored by Panthers in week 15 win"
-  ],
-  [
-   "8‑6",
-   "current record after week 15"
-  ],
-  [
-   "29",
-   "sacks recorded by Carolina defense this season"
-  ],
-  [
-   "91.3%",
-   "field‑goal success rate (21 of 23)"
-  ],
-  [
-   "+32",
-   "point differential for the season"
-  ],
-  [
-   "4‑3",
-   "home record entering week 16"
-  ],
-  [
-   "+32",
-   "point differential (406 scored, 374 allowed)"
+   "+42",
+   "point differential (422 scored, 380 allowed)"
   ],
   [
    "4–3",
    "at home"
   ],
   [
-   "4–3",
+   "5–3",
    "on the road"
+  ],
+  [
+   "3",
+   "straight wins"
+  ],
+  [
+   "91.7%",
+   "field goals made (22 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

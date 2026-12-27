@@ -1,11 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Steelers tied Baltimore 13-13 in overtime (week 15)",
-   "Mason Rudolph moved from Out to Questionable on the injury report",
-   "Keeanu Benton listed as Questionable with a right lower‑leg injury"
+   "Week 16: Lost to CAR 6–16; now 8–6–1",
+   "Jamel Dean (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -15,19 +14,19 @@
   "division": "AFC North",
   "coach": "Mike McCarthy",
   "season": 2026,
-  "record": "8–5–1",
-  "ppg": "19.7",
-  "papg": "18.3",
+  "record": "8–6–1",
+  "ppg": "18.8",
+  "papg": "18.1",
   "color": "#000000",
   "color2": "#ffb612"
  },
  "next": {
-  "week": 16,
-  "opp": "CAR",
-  "title": "Carolina Panthers (8–6)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "TEN",
+  "title": "Tennessee Titans (3–11)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -222,15 +221,13 @@
    "wk": 16,
    "opp": "CAR",
    "id": "401873144",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Steelers host Panthers in a must‑win for AFC North hopes",
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-   "preview": [
-    "Pittsburgh (8-5-1) stays within striking distance of the division lead as it welcomes the 8-6 Carolina Panthers to Acrisure Stadium on Sunday at 1:00 PM ET. A win keeps the Steelers in the hunt for a wild‑card spot.",
-    "Key matchups include the Steelers’ pass rush, led by T.J. Watt (11.5 sacks) and Cameron Heyward, against Panthers’ offensive line, which will be missing OT Ikem Ekwonu. Watch rookie WR DK Metcalf, who leads Pittsburgh with 687 receiving yards, try to exploit Carolina’s secondary that is without CB Jaycee Horn.",
-    "Injury concerns: Mason Rudolph is listed out with a right hamstring, and Keeanu Benton is questionable with a right lower‑leg issue. Carolina will be without OLB Patrick Jones II and ILB Devin Lloyd."
+   "pf": 6,
+   "pa": 16,
+   "head": "Will Howard throws for 116 yards",
+   "recap": [
+    "The Pittsburgh Steelers fell to the Carolina Panthers 16–6 at Acrisure Stadium.",
+    "Steelers: Will Howard 10/26, 116 yds, 4 INT; Jaylen Warren 13 car, 23 yds; Germie Bernard 3 rec, 53 yds.",
+    "Record after the game: 8–6–1."
    ]
   },
   {
@@ -239,8 +236,13 @@
    "id": "401873166",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "at Tennessee Titans (3–11)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Pittsburgh Steelers (8–6–1) visit the Tennessee Titans (3–11) at Nissan Stadium.",
+    "Pittsburgh Steelers: 6th in the AFC. Tennessee Titans: 14th in the AFC."
+   ]
   },
   {
    "wk": 18,
@@ -264,7 +266,16 @@
    "wt": 236,
    "exp": 2,
    "col": "Ohio State",
-   "st": [],
+   "st": [
+    [
+     "116",
+     "Passing yards"
+    ],
+    [
+     "4",
+     "Interceptions"
+    ]
+   ],
    "x": 50,
    "y": 70,
    "bk": "Drew Allar"
@@ -283,7 +294,7 @@
    "col": "Oklahoma State",
    "st": [
     [
-     "917",
+     "940",
      "Rushing yards"
     ],
     [
@@ -291,11 +302,11 @@
      "Rushing TDs"
     ],
     [
-     "41",
+     "42",
      "Receptions"
     ],
     [
-     "377",
+     "385",
      "Receiving yards"
     ]
    ],
@@ -435,11 +446,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "687",
+     "734",
      "Receiving yards"
     ],
     [
-     "52",
+     "56",
      "Receptions"
     ],
     [
@@ -466,11 +477,11 @@
    "col": "Alabama",
    "st": [
     [
-     "461",
+     "514",
      "Receiving yards"
     ],
     [
-     "49",
+     "52",
      "Receptions"
     ],
     [
@@ -497,11 +508,11 @@
    "col": "USC",
    "st": [
     [
-     "131",
+     "135",
      "Receiving yards"
     ],
     [
-     "12",
+     "13",
      "Receptions"
     ]
    ],
@@ -523,7 +534,7 @@
    "col": "Iowa",
    "st": [
     [
-     "34",
+     "38",
      "Tackles"
     ],
     [
@@ -549,7 +560,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "9",
+     "14",
      "Tackles"
     ]
    ],
@@ -571,7 +582,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "46",
+     "48",
      "Tackles"
     ],
     [
@@ -602,11 +613,11 @@
    "col": "Wisconsin",
    "st": [
     [
-     "39",
+     "44",
      "Tackles"
     ],
     [
-     "11.5",
+     "13.5",
      "Sacks"
     ],
     [
@@ -633,7 +644,7 @@
    "col": "NC State",
    "st": [
     [
-     "129",
+     "140",
      "Tackles"
     ],
     [
@@ -663,7 +674,7 @@
    "col": "LSU",
    "st": [
     [
-     "105",
+     "117",
      "Tackles"
     ],
     [
@@ -693,7 +704,7 @@
    "col": "Charlotte",
    "st": [
     [
-     "26",
+     "28",
      "Tackles"
     ],
     [
@@ -719,7 +730,7 @@
    "col": "Georgia",
    "st": [
     [
-     "44",
+     "53",
      "Tackles"
     ],
     [
@@ -729,7 +740,7 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Asante Samuel Jr."
+   "bk": "Doneiko Slaughter"
   },
   {
    "u": "def",
@@ -745,7 +756,7 @@
    "col": "Oklahoma",
    "st": [
     [
-     "56",
+     "63",
      "Tackles"
     ],
     [
@@ -771,7 +782,7 @@
    "col": "Penn State",
    "st": [
     [
-     "88",
+     "98",
      "Tackles"
     ],
     [
@@ -806,9 +817,10 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Quadriceps",
    "x": 93,
    "y": 44,
-   "bk": "Doneiko Slaughter"
+   "bk": "Asante Samuel Jr."
   },
   {
    "u": "st",
@@ -875,11 +887,11 @@
    "col": "Notre Dame",
    "st": [
     [
-     "128",
+     "136",
      "Receiving yards"
     ],
     [
-     "9",
+     "10",
      "Receptions"
     ]
    ],
@@ -902,8 +914,21 @@
     "wt": 228,
     "exp": 0,
     "col": "Penn State",
-    "st": [],
-    "desc": "QB"
+    "st": [
+     [
+      "62",
+      "Passing yards"
+     ],
+     [
+      "1",
+      "Interceptions"
+     ],
+     [
+      "3",
+      "Rushing yards"
+     ]
+    ],
+    "desc": "QB · 62 pass yds"
    },
    {
     "u": "off",
@@ -919,7 +944,7 @@
     "col": "South Carolina",
     "st": [
      [
-      "332",
+      "352",
       "Rushing yards"
      ],
      [
@@ -927,15 +952,15 @@
       "Rushing TDs"
      ],
      [
-      "27",
+      "28",
       "Receptions"
      ],
      [
-      "132",
+      "143",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 332 rush yds"
+    "desc": "RB · 352 rush yds"
    },
    {
     "u": "off",
@@ -951,11 +976,11 @@
     "col": "Georgia",
     "st": [
      [
-      "351",
+      "380",
       "Receiving yards"
      ],
      [
-      "26",
+      "29",
       "Receptions"
      ],
      [
@@ -963,7 +988,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 351 rec yds"
+    "desc": "TE · 380 rec yds"
    },
    {
     "u": "off",
@@ -1024,11 +1049,11 @@
     "col": "Michigan",
     "st": [
      [
-      "319",
+      "337",
       "Receiving yards"
      ],
      [
-      "20",
+      "22",
       "Receptions"
      ],
      [
@@ -1036,7 +1061,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 319 rec yds"
+    "desc": "WR · 337 rec yds"
    },
    {
     "u": "off",
@@ -1102,7 +1127,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR) · right lower leg",
+    "inj": "Injured reserve (IR)",
     "desc": "NT · 33 tackles",
     "note": "Has 33 tackles and 0.5 sacks this season"
    },
@@ -1135,7 +1160,7 @@
     "col": "Ohio State",
     "st": [
      [
-      "23",
+      "26",
       "Tackles"
      ],
      [
@@ -1143,7 +1168,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 23 tackles"
+    "desc": "OLB · 26 tackles"
    },
    {
     "u": "def",
@@ -1199,35 +1224,35 @@
     "col": "Wisconsin",
     "st": [
      [
-      "32",
+      "34",
       "Tackles"
      ],
      [
-      "4.0",
+      "5.0",
       "Sacks"
      ]
     ],
-    "desc": "OLB · 32 tackles"
+    "desc": "OLB · 34 tackles"
    },
    {
     "u": "def",
-    "n": 22,
-    "name": "Asante Samuel Jr.",
-    "short": "Samuel Jr.",
+    "n": 40,
+    "name": "Doneiko Slaughter",
+    "short": "Slaughter",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 27,
-    "ht": "5'10",
-    "wt": 180,
-    "exp": 6,
-    "col": "Florida State",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 190,
+    "exp": 1,
+    "col": "Arkansas",
     "st": [
      [
-      "35",
+      "8",
       "Tackles"
      ]
     ],
-    "desc": "CB · 35 tackles"
+    "desc": "CB · 8 tackles"
    }
   ],
   "st": []
@@ -1236,11 +1261,11 @@
   "receiving": [
    [
     "DK Metcalf",
-    687
+    734
    ],
    [
     "Germie Bernard",
-    461
+    514
    ],
    [
     "Pat Freiermuth",
@@ -1248,25 +1273,25 @@
    ],
    [
     "Jaylen Warren",
-    377
+    385
    ],
    [
     "Darnell Washington",
-    351
+    380
    ]
   ],
   "rushing": [
    [
     "Jaylen Warren",
-    917
+    940
    ],
    [
     "Rico Dowdle",
-    332
+    352
    ],
    [
     "Lew Nichols",
-    52
+    56
    ],
    [
     "Mason Rudolph",
@@ -1280,59 +1305,39 @@
  },
  "kpis": [
   [
-   "324.6",
+   "318.1",
    "passing yards per game"
   ],
   [
-   "102.4",
+   "98.9",
    "rushing yards per game"
   ],
   [
-   "37",
+   "40",
    "sacks by the defense"
   ],
   [
-   "21",
-   "takeaways (12 INT, 9 fumble recoveries)"
+   "24",
+   "takeaways (12 INT, 12 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "37",
-   "total sacks recorded by the Steelers defense"
+   "+10",
+   "point differential (282 scored, 272 allowed)"
   ],
   [
-   "21",
-   "takeaways (12 INT, 9 fumble recoveries)"
-  ],
-  [
-   "6-0-1",
-   "home record"
-  ],
-  [
-   "2-5",
-   "road record"
-  ],
-  [
-   "86.1%",
-   "field‑goal percentage (31 of 36)"
-  ],
-  [
-   "+20",
-   "point differential (276 scored, 256 allowed)"
-  ],
-  [
-   "+20",
-   "point differential (276 scored, 256 allowed)"
-  ],
-  [
-   "6–0–1",
+   "6–1–1",
    "at home"
   ],
   [
    "2–5",
    "on the road"
+  ],
+  [
+   "83.8%",
+   "field goals made (31 of 37)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

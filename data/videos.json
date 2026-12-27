@@ -224,7 +224,9 @@
     "highlights": "T1DK0XWFrQI"
    },
    "16": {
-    "preview": "-6caDJId_og"
+    "preview": "-6caDJId_og",
+    "hlRank": 3,
+    "highlights": "prH9hmNuHlk"
    }
   },
   "LAC": {
@@ -675,7 +677,9 @@
     "highlights": "twapPFezhe0"
    },
    "16": {
-    "preview": "AAe6uErfinY"
+    "preview": "AAe6uErfinY",
+    "hlRank": 3,
+    "highlights": "YRPa8wMpGJ8"
    }
   },
   "SEA": {
@@ -824,7 +828,9 @@
     "highlights": "J7BMtjDnn74"
    },
    "16": {
-    "preview": "lcluRE9NleA"
+    "preview": "lcluRE9NleA",
+    "hlRank": 3,
+    "highlights": "9coafCIkYWY"
    }
   },
   "CIN": {
@@ -976,7 +982,9 @@
     "highlights": "T1DK0XWFrQI"
    },
    "16": {
-    "preview": "AAe6uErfinY"
+    "preview": "AAe6uErfinY",
+    "hlRank": 3,
+    "highlights": "YRPa8wMpGJ8"
    }
   },
   "TEN": {
@@ -1122,7 +1130,9 @@
     "highlights": "J7BMtjDnn74"
    },
    "16": {
-    "preview": "-6caDJId_og"
+    "preview": "-6caDJId_og",
+    "hlRank": 3,
+    "highlights": "prH9hmNuHlk"
    }
   },
   "DET": {
@@ -1497,7 +1507,9 @@
     "highlights": "dypMzlJo25k"
    },
    "16": {
-    "preview": "RNh8JsmGd8U"
+    "preview": "RNh8JsmGd8U",
+    "hlRank": 3,
+    "highlights": "LbO2p8FhA5I"
    }
   },
   "BUF": {
@@ -1878,7 +1890,9 @@
     "highlights": "c3ZTkL1XTfw"
    },
    "16": {
-    "preview": "lcluRE9NleA"
+    "preview": "lcluRE9NleA",
+    "hlRank": 3,
+    "highlights": "9coafCIkYWY"
    }
   },
   "PIT": {
@@ -1953,7 +1967,9 @@
     "highlights": "HAmST8frwbQ"
    },
    "16": {
-    "preview": "RNh8JsmGd8U"
+    "preview": "RNh8JsmGd8U",
+    "hlRank": 3,
+    "highlights": "LbO2p8FhA5I"
    }
   },
   "MIA": {
@@ -2407,6 +2423,6 @@
    }
   }
  },
- "scanned": "2026-12-27T18:55:25Z",
+ "scanned": "2026-12-27T21:37:20Z",
  "full": true
 }

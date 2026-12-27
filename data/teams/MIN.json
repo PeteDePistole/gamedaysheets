@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
+  "updated": "2026-12-27T23:45:56+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to WAS 10–17; now 10–5"
@@ -22,7 +22,7 @@
  "next": {
   "week": 17,
   "opp": "NYJ",
-  "title": "New York Jets (5–9)",
+  "title": "New York Jets (6–9)",
   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
   "short": "SUN 1/3",
   "kick": "2027-01-03T18:00Z"
@@ -235,10 +235,10 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "at New York Jets (5–9)",
+   "head": "at New York Jets (6–9)",
    "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
    "preview": [
-    "The Minnesota Vikings (10–5) visit the New York Jets (5–9) at MetLife Stadium.",
+    "The Minnesota Vikings (10–5) visit the New York Jets (6–9) at MetLife Stadium.",
     "Minnesota Vikings: 6th in the NFC. New York Jets: 3rd in AFC East."
    ]
   },

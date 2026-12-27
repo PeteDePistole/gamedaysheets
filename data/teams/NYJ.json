@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Jets beat Arizona 35‑14 to improve to 5‑9",
-   "Trevin Wallace (OLB) removed from injury report",
-   "Dylan Parham listed as questionable (knee)",
-   "Tyler Baron out (knee)",
-   "Blake Freeland placed on IR (back)"
+   "Week 16: Beat NE 34–0; now 6–9"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "AFC East",
   "coach": "Aaron Glenn",
   "season": 2026,
-  "record": "5–9",
-  "ppg": "21.5",
-  "papg": "23.4",
+  "record": "6–9",
+  "ppg": "22.3",
+  "papg": "21.9",
   "color": "#115740",
   "color2": "#ffffff"
  },
  "next": {
-  "week": 16,
-  "opp": "NE",
-  "title": "New England Patriots (8–6)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "MIN",
+  "title": "Minnesota Vikings (10–5)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -224,15 +220,13 @@
    "wk": 16,
    "opp": "NE",
    "id": "401873151",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Jets host Patriots in AFC East showdown at MetLife",
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-   "preview": [
-    "New York (5‑9) will try to build momentum against New England (8‑6) in a crucial division game. Both clubs are fighting for AFC East positioning, with the Patriots sitting second and the Jets third.",
-    "Key matchups include Geno Smith versus Patriots quarterback Tommy DeVito, and the Jets’ receiving corps—Garrett Wilson (889 yards) and Adonai Mitchell (469 yards)—against New England’s secondary led by Romeo Doubs and Mack Hollins. The defensive line battle pits David Bailey’s pass‑rush against the Patriots’ front seven.",
-    "Injury updates: Dylan Parham (LG) is questionable with a knee issue, while the Jets have lost Tyler Baron (DE) and Blake Freeland (OT) to season‑ending injuries. New England lists quarterback Drake Maye out with a lower‑leg injury and several defensive backs on the sidelines."
+   "pf": 34,
+   "pa": 0,
+   "head": "Cade Klubnik throws for 260 yards, 2 TDs",
+   "recap": [
+    "The New York Jets beat the New England Patriots 34–0 at MetLife Stadium.",
+    "Jets: Cade Klubnik 18/27, 260 yds, 2 TD; Braelon Allen 20 car, 105 yds, 1 TD; Garrett Wilson 7 rec, 126 yds, 1 TD.",
+    "Record after the game: 6–9."
    ]
   },
   {
@@ -241,8 +235,13 @@
    "id": "401873163",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "vs. Minnesota Vikings (10–5)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+   "preview": [
+    "The New York Jets (6–9) host the Minnesota Vikings (10–5) at MetLife Stadium.",
+    "New York Jets: 3rd in AFC East. Minnesota Vikings: 6th in the NFC."
+   ]
   },
   {
    "wk": 18,
@@ -268,11 +267,11 @@
    "col": "West Virginia",
    "st": [
     [
-     "3,077",
+     "3,112",
      "Passing yards"
     ],
     [
-     "19",
+     "20",
      "Passing TDs"
     ],
     [
@@ -284,7 +283,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Left Knee",
+   "inj": "Questionable · Left Knee - MCL",
    "x": 50,
    "y": 70,
    "bk": "Cade Klubnik",
@@ -304,7 +303,7 @@
    "col": "Iowa State",
    "st": [
     [
-     "455",
+     "520",
      "Rushing yards"
     ],
     [
@@ -312,11 +311,11 @@
      "Rushing TDs"
     ],
     [
-     "24",
+     "26",
      "Receptions"
     ],
     [
-     "233",
+     "248",
      "Receiving yards"
     ]
    ],
@@ -339,11 +338,11 @@
    "col": "LSU",
    "st": [
     [
-     "343",
+     "358",
      "Receiving yards"
     ],
     [
-     "34",
+     "36",
      "Receptions"
     ],
     [
@@ -385,7 +384,7 @@
    "exp": 5,
    "col": "Memphis",
    "st": [],
-   "inj": "Out · knee",
+   "inj": "Out · Knee",
    "x": 40,
    "y": 48,
    "bk": "Jordan Meredith"
@@ -455,15 +454,15 @@
    "col": "Ohio State",
    "st": [
     [
-     "889",
+     "1,015",
      "Receiving yards"
     ],
     [
-     "66",
+     "73",
      "Receptions"
     ],
     [
-     "4",
+     "5",
      "Receiving TDs"
     ]
    ],
@@ -500,7 +499,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Tim Patrick"
+   "bk": "Malik McClain"
   },
   {
    "u": "off",
@@ -516,21 +515,21 @@
    "col": "Indiana",
    "st": [
     [
-     "339",
+     "401",
      "Receiving yards"
     ],
     [
-     "24",
+     "28",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
    "x": 19,
    "y": 54,
-   "bk": "Malik McClain"
+   "bk": "Tim Patrick"
   },
   {
    "u": "def",
@@ -546,7 +545,7 @@
    "col": "Texas Tech",
    "st": [
     [
-     "61",
+     "62",
      "Tackles"
     ],
     [
@@ -573,7 +572,7 @@
    "col": "Texas",
    "st": [
     [
-     "23",
+     "24",
      "Tackles"
     ]
    ],
@@ -612,11 +611,11 @@
    "col": "South Carolina",
    "st": [
     [
-     "34",
+     "37",
      "Tackles"
     ],
     [
-     "4.5",
+     "6.5",
      "Sacks"
     ]
    ],
@@ -638,7 +637,7 @@
    "col": "Arkansas State",
    "st": [
     [
-     "91",
+     "93",
      "Tackles"
     ],
     [
@@ -664,7 +663,7 @@
    "col": "Auburn",
    "st": [
     [
-     "118",
+     "124",
      "Tackles"
     ]
    ],
@@ -705,7 +704,7 @@
    "col": "Florida State",
    "st": [
     [
-     "63",
+     "64",
      "Tackles"
     ],
     [
@@ -732,7 +731,7 @@
    "col": "Iowa",
    "st": [
     [
-     "110",
+     "116",
      "Tackles"
     ],
     [
@@ -758,7 +757,7 @@
    "col": "Alabama",
    "st": [
     [
-     "79",
+     "82",
      "Tackles"
     ],
     [
@@ -789,7 +788,7 @@
    "col": "SMU",
    "st": [
     [
-     "44",
+     "47",
      "Tackles"
     ],
     [
@@ -899,11 +898,11 @@
     "col": "Clemson",
     "st": [
      [
-      "179",
+      "439",
       "Passing yards"
      ],
      [
-      "1",
+      "3",
       "Passing TDs"
      ],
      [
@@ -911,11 +910,11 @@
       "Interceptions"
      ],
      [
-      "26",
+      "33",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 179 pass yds",
+    "desc": "QB · 439 pass yds",
     "note": "Threw his first NFL TD pass to Garrett Wilson"
    },
    {
@@ -932,23 +931,23 @@
     "col": "Wisconsin",
     "st": [
      [
-      "915",
+      "1,020",
       "Rushing yards"
      ],
      [
-      "4",
+      "5",
       "Rushing TDs"
      ],
      [
-      "26",
+      "27",
       "Receptions"
      ],
      [
-      "158",
+      "183",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 915 rush yds"
+    "desc": "RB · 1,020 rush yds"
    },
    {
     "u": "off",
@@ -964,11 +963,11 @@
     "col": "Oregon",
     "st": [
      [
-      "349",
+      "379",
       "Receiving yards"
      ],
      [
-      "33",
+      "37",
       "Receptions"
      ],
      [
@@ -976,7 +975,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 349 rec yds"
+    "desc": "TE · 379 rec yds"
    },
    {
     "u": "off",
@@ -1037,44 +1036,34 @@
     "col": "Illinois",
     "st": [
      [
-      "198",
+      "220",
       "Receiving yards"
      ],
      [
-      "17",
+      "18",
       "Receptions"
      ],
      [
-      "2",
+      "3",
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 198 rec yds"
+    "desc": "WR · 220 rec yds"
    },
    {
     "u": "off",
-    "n": 17,
-    "name": "Tim Patrick",
-    "short": "Patrick",
+    "n": 84,
+    "name": "Malik McClain",
+    "short": "McClain",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 33,
-    "ht": "6'5",
-    "wt": 210,
-    "exp": 9,
-    "col": "Utah",
-    "st": [
-     [
-      "46",
-      "Receiving yards"
-     ],
-     [
-      "4",
-      "Receptions"
-     ]
-    ],
-    "inj": "Out · Coach's Decision",
-    "desc": "WR · 46 rec yds"
+    "age": 24,
+    "ht": "6'4",
+    "wt": 195,
+    "exp": 0,
+    "col": "Arizona State",
+    "st": [],
+    "desc": "WR"
    }
   ],
   "def": [
@@ -1112,7 +1101,7 @@
     "col": "Florida State",
     "st": [
      [
-      "45",
+      "46",
       "Tackles"
      ],
      [
@@ -1120,7 +1109,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 45 tackles"
+    "desc": "DT · 46 tackles"
    },
    {
     "u": "def",
@@ -1136,7 +1125,7 @@
     "col": "Cincinnati",
     "st": [
      [
-      "35",
+      "36",
       "Tackles"
      ],
      [
@@ -1144,7 +1133,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 35 tackles"
+    "desc": "DT · 36 tackles"
    },
    {
     "u": "def",
@@ -1160,15 +1149,15 @@
     "col": "Iowa State",
     "st": [
      [
-      "22",
+      "25",
       "Tackles"
      ],
      [
-      "4.0",
+      "5.0",
       "Sacks"
      ]
     ],
-    "desc": "DE · 22 tackles"
+    "desc": "DE · 25 tackles"
    },
    {
     "u": "def",
@@ -1184,11 +1173,11 @@
     "col": "Delaware",
     "st": [
      [
-      "11",
+      "14",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 11 tackles"
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",
@@ -1249,33 +1238,33 @@
   "receiving": [
    [
     "Garrett Wilson",
-    889
+    1015
    ],
    [
     "Adonai Mitchell",
     469
    ],
    [
+    "Omar Cooper Jr.",
+    401
+   ],
+   [
     "Kenyon Sadiq",
-    349
+    379
    ],
    [
     "Mason Taylor",
-    343
-   ],
-   [
-    "Omar Cooper Jr.",
-    339
+    358
    ]
   ],
   "rushing": [
    [
     "Braelon Allen",
-    915
+    1020
    ],
    [
     "Breece Hall",
-    455
+    520
    ],
    [
     "Geno Smith",
@@ -1287,65 +1276,49 @@
    ],
    [
     "Cade Klubnik",
-    26
+    33
    ]
   ]
  },
  "kpis": [
   [
-   "343.4",
+   "352.3",
    "passing yards per game"
   ],
   [
-   "110.9",
+   "115.5",
    "rushing yards per game"
   ],
   [
-   "39",
+   "42",
    "sacks by the defense"
   ],
   [
-   "18",
-   "takeaways (7 INT, 11 fumble recoveries)"
+   "19",
+   "takeaways (7 INT, 12 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "35",
-   "season‑high points scored in a single game"
+   "+7",
+   "point differential (335 scored, 328 allowed)"
   ],
   [
-   "13.0",
-   "sacks recorded by rookie DE David Bailey"
-  ],
-  [
-   "-27",
-   "point differential for the season so far"
-  ],
-  [
-   "1‑5",
-   "Jets home record"
-  ],
-  [
-   "4‑4",
-   "Jets road record"
-  ],
-  [
-   "88.1%",
-   "field‑goal percentage (37 of 42)"
-  ],
-  [
-   "-27",
-   "point differential (301 scored, 328 allowed)"
-  ],
-  [
-   "1–5",
+   "2–5",
    "at home"
   ],
   [
    "4–4",
    "on the road"
+  ],
+  [
+   "2",
+   "straight wins"
+  ],
+  [
+   "88.6%",
+   "field goals made (39 of 44)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

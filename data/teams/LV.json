@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
+  "updated": "2026-12-27T23:45:56+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Denver 30‑31, dropping to 5‑9",
@@ -29,7 +29,7 @@
   "opp": "TEN",
   "title": "Tennessee Titans (3–11)",
   "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T21:05Z"
  },
  "games": [
@@ -224,7 +224,7 @@
    "wk": 16,
    "opp": "TEN",
    "id": "401873152",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T21:05Z",
    "upcoming": true,
    "head": "Raiders host Titans in final home game",
@@ -633,7 +633,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · right shoulder",
+   "inj": "Out · right shoulder",
    "x": 20,
    "y": 40,
    "bk": "Malcolm Koonce",
@@ -774,10 +774,10 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Back",
+   "inj": "Out",
    "x": 64,
    "y": 74,
-   "bk": "Dalton Johnson"
+   "bk": "Tristin McCollum"
   },
   {
    "u": "def",
@@ -1069,6 +1069,7 @@
     "exp": 2,
     "col": "Tennessee",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "WR"
    }
   ],
@@ -1126,6 +1127,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out",
     "desc": "DE · 14 tackles"
    },
    {

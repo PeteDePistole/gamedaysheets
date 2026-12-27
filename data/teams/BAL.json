@@ -1,12 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
-   "Roger Rosengarten (RT) moved to Questionable (concussion) on the injury report",
-   "Nate Wiggins (CB) remains Out (concussion)",
-   "Team record remains 4‑9‑1, still 1‑5 at home"
+   "Week 16: Beat CLE 23–20 in overtime; now 5–9–1",
+   "Ronnie Stanley (LT) now listed Questionable"
   ],
   "auto": true
  },
@@ -16,19 +14,19 @@
   "division": "AFC North",
   "coach": "Jesse Minter",
   "season": 2026,
-  "record": "4–9–1",
-  "ppg": "22.1",
-  "papg": "26.1",
+  "record": "5–9–1",
+  "ppg": "22.2",
+  "papg": "25.7",
   "color": "#29126f",
   "color2": "#000000"
  },
  "next": {
-  "week": 16,
-  "opp": "CLE",
-  "title": "Cleveland Browns (8–6)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "CIN",
+  "title": "Cincinnati Bengals (10–5)",
+  "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
+  "short": "THU 12/31",
+  "kick": "2027-01-01T01:15Z"
  },
  "games": [
   {
@@ -227,15 +225,14 @@
    "wk": 16,
    "opp": "CLE",
    "id": "401873149",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Ravens host Browns in final home game, fight for pride",
-   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-   "preview": [
-    "Baltimore (4‑9‑1) will try to finish the season strong against Cleveland (8‑6) at M&T Bank Stadium. Both teams sit in the AFC North, but the Ravens are looking to avoid another loss as the Browns chase a playoff spot.",
-    "Key matchups include the Ravens' run game with Derrick Henry versus the Browns' defense anchored by Quincy Williams, who is listed as questionable with a concussion. Watch Zay Flowers and Rashod Bateman as they attempt to exploit the Browns' secondary, which has several players listed as questionable or out.",
-    "Injury updates: Roger Rosengarten (OT) is questionable with a concussion, and Nate Wiggins (CB) remains out with a concussion. On the Browns' side, Tytus Howard (OT) and Tyson Campbell (CB) are questionables."
+   "pf": 23,
+   "pa": 20,
+   "ot": true,
+   "head": "Jacoby Brissett throws for 217 yards, 1 TD",
+   "recap": [
+    "The Baltimore Ravens beat the Cleveland Browns 23–20 in overtime at M&T Bank Stadium.",
+    "Ravens: Jacoby Brissett 22/33, 217 yds, 1 TD, 1 INT; Justice Hill 16 car, 102 yds, 1 TD; Ja'Kobi Lane 5 rec, 78 yds.",
+    "Record after the game: 5–9–1."
    ]
   },
   {
@@ -244,8 +241,13 @@
    "id": "401873156",
    "label": "THU 12/31",
    "kick": "2027-01-01T01:15Z",
-   "future": true,
-   "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video"
+   "upcoming": true,
+   "head": "at Cincinnati Bengals (10–5)",
+   "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
+   "preview": [
+    "The Baltimore Ravens (5–9–1) visit the Cincinnati Bengals (10–5) at Paycor Stadium.",
+    "Baltimore Ravens: 11th in the AFC. Cincinnati Bengals: 4th in the AFC."
+   ]
   },
   {
    "wk": 18,
@@ -371,6 +373,7 @@
    "exp": 11,
    "col": "Notre Dame",
    "st": [],
+   "inj": "Questionable · Ankle",
    "x": 30,
    "y": 48,
    "bk": "Carson Vinson"
@@ -726,7 +729,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out",
    "x": 7,
    "y": 44,
    "bk": "T.J. Tampa"
@@ -1082,7 +1085,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "NT · 13 tackles"
    },
    {
@@ -1283,31 +1286,11 @@
  ],
  "trivia": [
   [
-   "13‑13",
-   "final score of the week 15 tie with Pittsburgh"
+   "-53",
+   "point differential (333 scored, 386 allowed)"
   ],
   [
-   "31",
-   "total sacks recorded by the Ravens defense this season"
-  ],
-  [
-   "23 of 28",
-   "field goal percentage (82.1%) for Baltimore"
-  ],
-  [
-   "-56",
-   "point differential (310 scored, 366 allowed)"
-  ],
-  [
-   "4‑9‑1",
-   "current season record after week 15"
-  ],
-  [
-   "-56",
-   "point differential (310 scored, 366 allowed)"
-  ],
-  [
-   "1–5",
+   "2–5",
    "at home"
   ],
   [
@@ -1319,5 +1302,5 @@
    "field goals made (23 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

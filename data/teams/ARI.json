@@ -1,14 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Record fell to 4‑10 after the Jets loss",
-   "Kedon Slovis moved to Questionable (abdomen)",
-   "Isaac Seumalo listed as Questionable (LG)",
-   "Jayden Williams listed as Questionable (RT)",
-   "Hjalte Froholdt moved to Out (C)",
-   "L.J. Collier out (DE, knee)"
+   "Week 16: Lost to NO 16–41; now 4–11",
+   "Josh Sweat (DE) now listed Questionable"
   ],
   "auto": true
  },
@@ -18,19 +14,19 @@
   "division": "NFC West",
   "coach": "Mike LaFleur",
   "season": 2026,
-  "record": "4–10",
-  "ppg": "18.6",
-  "papg": "30.2",
+  "record": "4–11",
+  "ppg": "18.5",
+  "papg": "30.9",
   "color": "#a40227",
   "color2": "#ffffff"
  },
  "next": {
-  "week": 16,
-  "opp": "NO",
-  "title": "New Orleans Saints (4–10)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "LV",
+  "title": "Las Vegas Raiders (5–9)",
+  "when": "Sun, Jan 3 · 4:05 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T21:05Z"
  },
  "games": [
   {
@@ -225,15 +221,13 @@
    "wk": 16,
    "opp": "@NO",
    "id": "401873148",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Cardinals aim to rebound at Saints",
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-   "preview": [
-    "Arizona (4‑10) travels to the Caesars Superdome to face the New Orleans Saints (4‑10) on Sunday. Both clubs sit near the bottom of their divisions and will be fighting for the final draft‑order spots.",
-    "Key matchups include Carson Beck versus a Saints secondary missing CB Martin Emerson Jr., and the battle in the trenches as the Cardinals’ offensive line deals with injuries to L.J. Collier (DE), Jayden Williams (OT) and Hjalte Froholdt (C).",
-    "Arizona’s defense will look to improve its 30.2 points‑allowed average, relying on pass‑rushers Zaven Collins (4.0 sacks) and Walter Nolen III (3.0 sacks) to pressure the out‑of‑practice quarterback Tyler Shough, who is listed out with a shoulder injury."
+   "pf": 16,
+   "pa": 41,
+   "head": "Carson Beck throws for 146 yards",
+   "recap": [
+    "The Arizona Cardinals fell to the New Orleans Saints 41–16 at Caesars Superdome.",
+    "Cardinals: Carson Beck 15/32, 146 yds, 3 INT; Tyler Allgeier 10 car, 71 yds, 1 TD; Harrison Wallace III 4 rec, 42 yds.",
+    "Record after the game: 4–11."
    ]
   },
   {
@@ -242,8 +236,13 @@
    "id": "401873168",
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:05Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 4:05 PM ET · CBS"
+   "upcoming": true,
+   "head": "vs. Las Vegas Raiders (5–9)",
+   "when": "Sun, Jan 3 · 4:05 PM ET · CBS",
+   "preview": [
+    "The Arizona Cardinals (4–11) host the Las Vegas Raiders (5–9) at State Farm Stadium.",
+    "Arizona Cardinals: 4th in NFC West. Las Vegas Raiders: 3rd in AFC West."
+   ]
   },
   {
    "wk": 18,
@@ -269,7 +268,7 @@
    "col": "Miami",
    "st": [
     [
-     "259",
+     "405",
      "Passing yards"
     ],
     [
@@ -277,11 +276,11 @@
      "Passing TDs"
     ],
     [
-     "3",
+     "6",
      "Interceptions"
     ],
     [
-     "6",
+     "28",
      "Rushing yards"
     ]
    ],
@@ -304,7 +303,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "268",
+     "334",
      "Rushing yards"
     ],
     [
@@ -312,11 +311,11 @@
      "Rushing TDs"
     ],
     [
-     "11",
+     "14",
      "Receptions"
     ],
     [
-     "36",
+     "78",
      "Receiving yards"
     ]
    ],
@@ -338,11 +337,11 @@
    "col": "Colorado State",
    "st": [
     [
-     "891",
+     "913",
      "Receiving yards"
     ],
     [
-     "102",
+     "104",
      "Receptions"
     ],
     [
@@ -455,11 +454,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "293",
+     "335",
      "Receiving yards"
     ],
     [
-     "23",
+     "27",
      "Receptions"
     ],
     [
@@ -485,11 +484,11 @@
    "col": "Texas Tech",
    "st": [
     [
-     "247",
+     "272",
      "Receiving yards"
     ],
     [
-     "10",
+     "12",
      "Receptions"
     ],
     [
@@ -515,11 +514,11 @@
    "col": "Stanford",
    "st": [
     [
-     "117",
+     "128",
      "Receiving yards"
     ],
     [
-     "10",
+     "12",
      "Receptions"
     ],
     [
@@ -545,14 +544,15 @@
    "col": "Florida State",
    "st": [
     [
-     "37",
+     "41",
      "Tackles"
     ],
     [
-     "4.0",
+     "5.0",
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Left Foot",
    "x": 26,
    "y": 40,
    "bk": "Eku Leota"
@@ -571,7 +571,7 @@
    "col": "Arizona",
    "st": [
     [
-     "38",
+     "41",
      "Tackles"
     ],
     [
@@ -597,11 +597,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "36",
+     "38",
      "Tackles"
     ],
     [
-     "3.0",
+     "3.5",
      "Sacks"
     ]
    ],
@@ -623,7 +623,7 @@
    "col": "West Virginia",
    "st": [
     [
-     "37",
+     "44",
      "Tackles"
     ],
     [
@@ -649,7 +649,7 @@
    "col": "Minnesota",
    "st": [
     [
-     "100",
+     "104",
      "Tackles"
     ],
     [
@@ -675,7 +675,7 @@
    "col": "Alabama",
    "st": [
     [
-     "100",
+     "106",
      "Tackles"
     ],
     [
@@ -701,11 +701,11 @@
    "col": "Tulsa",
    "st": [
     [
-     "37",
+     "40",
      "Tackles"
     ],
     [
-     "4.0",
+     "4.5",
      "Sacks"
     ]
    ],
@@ -728,8 +728,12 @@
    "col": "Penn State",
    "st": [
     [
-     "31",
+     "35",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 7,
@@ -750,7 +754,7 @@
    "col": "Washington",
    "st": [
     [
-     "99",
+     "107",
      "Tackles"
     ],
     [
@@ -781,7 +785,7 @@
    "col": "Wyoming",
    "st": [
     [
-     "53",
+     "61",
      "Tackles"
     ],
     [
@@ -807,7 +811,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "48",
+     "54",
      "Tackles"
     ],
     [
@@ -920,7 +924,7 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Out · (abdomen)",
+    "inj": "Out",
     "desc": "QB · 524 pass yds"
    },
    {
@@ -937,23 +941,23 @@
     "col": "BYU",
     "st": [
      [
-      "678",
+      "749",
       "Rushing yards"
      ],
      [
-      "3",
+      "4",
       "Rushing TDs"
      ],
      [
-      "26",
+      "28",
       "Receptions"
      ],
      [
-      "154",
+      "158",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 678 rush yds",
+    "desc": "RB · 749 rush yds",
     "note": "Lead rusher with 678 yards and three touchdowns on the season."
    },
    {
@@ -1089,7 +1093,7 @@
     "col": "Auburn",
     "st": [
      [
-      "12",
+      "14",
       "Tackles"
      ],
      [
@@ -1097,7 +1101,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 12 tackles"
+    "desc": "DE · 14 tackles"
    },
    {
     "u": "def",
@@ -1112,6 +1116,7 @@
     "exp": 2,
     "col": "SMU",
     "st": [],
+    "inj": "Questionable · Hamstring",
     "desc": "DT"
    },
    {
@@ -1143,7 +1148,7 @@
     "col": "Missouri",
     "st": [
      [
-      "41",
+      "42",
       "Tackles"
      ],
      [
@@ -1151,7 +1156,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 41 tackles"
+    "desc": "DE · 42 tackles"
    },
    {
     "u": "def",
@@ -1167,7 +1172,7 @@
     "col": "Ohio State",
     "st": [
      [
-      "26",
+      "29",
       "Tackles"
      ],
      [
@@ -1175,7 +1180,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 26 tackles"
+    "desc": "OLB · 29 tackles"
    },
    {
     "u": "def",
@@ -1191,7 +1196,7 @@
     "col": "Ohio State",
     "st": [
      [
-      "29",
+      "32",
       "Tackles"
      ],
      [
@@ -1199,7 +1204,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "MLB · 29 tackles"
+    "desc": "MLB · 32 tackles"
    },
    {
     "u": "def",
@@ -1219,7 +1224,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Out",
     "desc": "OLB · 11 tackles"
    },
    {
@@ -1236,7 +1241,7 @@
     "col": "Syracuse",
     "st": [
      [
-      "18",
+      "19",
       "Tackles"
      ],
      [
@@ -1244,7 +1249,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "CB · 18 tackles"
+    "desc": "CB · 19 tackles"
    }
   ],
   "st": []
@@ -1253,7 +1258,7 @@
   "receiving": [
    [
     "Trey McBride",
-    891
+    913
    ],
    [
     "Michael Wilson",
@@ -1261,51 +1266,51 @@
    ],
    [
     "Harrison Wallace III",
-    293
+    335
+   ],
+   [
+    "Reggie Virgil",
+    272
    ],
    [
     "Kendrick Bourne",
     263
-   ],
-   [
-    "Reggie Virgil",
-    247
    ]
   ],
   "rushing": [
    [
     "Tyler Allgeier",
-    678
+    749
+   ],
+   [
+    "Jeremiyah Love",
+    334
    ],
    [
     "Bam Knight",
     294
    ],
    [
-    "Jeremiyah Love",
-    268
-   ],
-   [
     "Michael Wilson",
     28
    ],
    [
-    "Evan Hull",
-    21
+    "Carson Beck",
+    28
    ]
   ]
  },
  "kpis": [
   [
-   "324.7",
+   "323.9",
    "passing yards per game"
   ],
   [
-   "102.4",
+   "106.7",
    "rushing yards per game"
   ],
   [
-   "26",
+   "29",
    "sacks by the defense"
   ],
   [
@@ -1315,41 +1320,25 @@
  ],
  "trivia": [
   [
-   "4‑10",
-   "current record"
-  ],
-  [
-   "-162",
-   "point differential (-)"
-  ],
-  [
-   "90.0%",
-   "field‑goal success rate (27/30)"
-  ],
-  [
-   "26",
-   "sacks recorded by the defense"
-  ],
-  [
-   "16",
-   "total takeaways (8 INT, 8 fumble recoveries)"
-  ],
-  [
-   "-162",
-   "point differential (261 scored, 423 allowed)"
+   "-187",
+   "point differential (277 scored, 464 allowed)"
   ],
   [
    "1–6",
    "at home"
   ],
   [
-   "3–4",
+   "3–5",
    "on the road"
   ],
   [
-   "90.0%",
-   "field goals made (27 of 30)"
+   "2",
+   "straight losses"
+  ],
+  [
+   "90.9%",
+   "field goals made (30 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

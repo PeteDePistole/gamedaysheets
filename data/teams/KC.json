@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
+  "updated": "2026-12-27T23:45:56+02:00",
   "status": "Before Week 16",
   "changes": [
    "Chiefs fell to 9‑5 after a 20‑23 loss to New England",
@@ -28,7 +28,7 @@
   "opp": "SF",
   "title": "San Francisco 49ers (13–1)",
   "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T21:25Z"
  },
  "games": [
@@ -223,7 +223,7 @@
    "wk": 16,
    "opp": "SF",
    "id": "401873153",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T21:25Z",
    "upcoming": true,
    "head": "Chiefs host 49ers in AFC West showdown at Arrowhead",
@@ -356,20 +356,20 @@
   },
   {
    "u": "off",
-   "n": 77,
-   "name": "Jaylon Moore",
-   "short": "Moore",
+   "n": 70,
+   "name": "Kahlil Benson",
+   "short": "Benson",
    "pos": "LT",
    "role": "Left tackle",
-   "age": 28,
-   "ht": "6'4",
-   "wt": 311,
-   "exp": 6,
-   "col": "Western Michigan",
+   "age": 24,
+   "ht": "6'6",
+   "wt": 319,
+   "exp": 0,
+   "col": "Indiana",
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Kahlil Benson"
+   "bk": "Jaylon Moore"
   },
   {
    "u": "off",
@@ -401,7 +401,6 @@
    "exp": 6,
    "col": "Oklahoma",
    "st": [],
-   "inj": "Questionable · Knee",
    "x": 50,
    "y": 48,
    "bk": "Hunter Nourzad"
@@ -425,20 +424,20 @@
   },
   {
    "u": "off",
-   "n": 73,
-   "name": "Joshua Ezeudu",
-   "short": "Ezeudu",
+   "n": 77,
+   "name": "Jaylon Moore",
+   "short": "Moore",
    "pos": "RT",
    "role": "Right tackle",
-   "age": 27,
+   "age": 28,
    "ht": "6'4",
-   "wt": 308,
-   "exp": 5,
-   "col": "North Carolina",
+   "wt": 311,
+   "exp": 6,
+   "col": "Western Michigan",
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Fred Johnson"
+   "bk": "Joshua Ezeudu"
   },
   {
    "u": "off",
@@ -633,7 +632,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Elbow",
+   "inj": "Out",
    "x": 74,
    "y": 40,
    "bk": "R Mason Thomas"
@@ -988,21 +987,6 @@
    },
    {
     "u": "off",
-    "n": 70,
-    "name": "Kahlil Benson",
-    "short": "Benson",
-    "pos": "LT",
-    "role": "Left tackle",
-    "age": 24,
-    "ht": "6'6",
-    "wt": 319,
-    "exp": 0,
-    "col": "Indiana",
-    "st": [],
-    "desc": "LT"
-   },
-   {
-    "u": "off",
     "n": 66,
     "name": "Mike Caliendo",
     "short": "Caliendo",
@@ -1033,16 +1017,16 @@
    },
    {
     "u": "off",
-    "n": 74,
-    "name": "Fred Johnson",
-    "short": "Johnson",
+    "n": 73,
+    "name": "Joshua Ezeudu",
+    "short": "Ezeudu",
     "pos": "RT",
     "role": "Right tackle",
-    "age": 29,
-    "ht": "6'7",
-    "wt": 326,
-    "exp": 8,
-    "col": "Florida",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 308,
+    "exp": 5,
+    "col": "North Carolina",
     "st": [],
     "desc": "RT"
    },
@@ -1073,6 +1057,34 @@
      ]
     ],
     "desc": "WR · 231 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 85,
+    "name": "Andrew Armstrong",
+    "short": "Armstrong",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 26,
+    "ht": "6'4",
+    "wt": 210,
+    "exp": 1,
+    "col": "Arkansas",
+    "st": [
+     [
+      "72",
+      "Receiving yards"
+     ],
+     [
+      "4",
+      "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
+     ]
+    ],
+    "desc": "WR · 72 rec yds"
    }
   ],
   "def": [

@@ -1,14 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:56:48+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T23:45:56+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Loss to Green Bay 7‑28 drops Miami to 1‑13",
-   "Home record stays winless at 0‑6",
-   "Jonah Savaiinaea moved to questionable (ankle)",
-   "Ollie Gordon II remains out (left ankle)",
-   "Dante Trader Jr. continues out (groin)",
-   "Eight‑game losing streak extended"
+   "Week 16: Lost to LAC 20–22; now 1–14",
+   "Jacob Rodriguez (MLB) now listed Questionable"
   ],
   "auto": true
  },
@@ -18,19 +14,19 @@
   "division": "AFC East",
   "coach": "Jeff Hafley",
   "season": 2026,
-  "record": "1–13",
-  "ppg": "14.9",
-  "papg": "26.5",
+  "record": "1–14",
+  "ppg": "15.3",
+  "papg": "26.2",
   "color": "#008e97",
   "color2": "#fc4c02"
  },
  "next": {
-  "week": 16,
-  "opp": "LAC",
-  "title": "Los Angeles Chargers (2–12)",
-  "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-27T18:00Z"
+  "week": 17,
+  "opp": "BUF",
+  "title": "Buffalo Bills (13–2)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -224,15 +220,13 @@
    "wk": 16,
    "opp": "LAC",
    "id": "401873150",
-   "label": "LIVE",
-   "kick": "2026-12-27T18:00Z",
-   "upcoming": true,
-   "head": "Dolphins seek first win vs Chargers at home",
-   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-   "preview": [
-    "Miami (1‑13) will host the Los Angeles Chargers (2‑12) on Sunday at Hard Rock Stadium. Both clubs sit near the bottom of their divisions, and a victory would give each their first win of the year.",
-    "Key matchups include Malik Willis versus a Chargers secondary that has allowed 18.0 points per game, and the Dolphins’ rushing attack led by Ollie Gordon II (out with a left ankle injury) against a Los Angeles line that struggled against the run in recent weeks.",
-    "Injury notes: Jonah Savaiinaea (RG) is listed questionable with an ankle issue, and Dante Trader Jr. (SS) remains out with a groin injury. The Chargers will be without WR Tre' Harris (back) and RB Kimani Vidal (knee)."
+   "pf": 20,
+   "pa": 22,
+   "head": "Malik Willis throws for 233 yards",
+   "recap": [
+    "The Miami Dolphins fell to the Los Angeles Chargers 22–20 at Hard Rock Stadium.",
+    "Dolphins: Malik Willis 17/30, 233 yds, 2 INT; Ollie Gordon II 16 car, 62 yds, 1 TD; Caleb Douglas 8 rec, 180 yds.",
+    "Record after the game: 1–14."
    ]
   },
   {
@@ -241,8 +235,13 @@
    "id": "401873161",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "vs. Buffalo Bills (13–2)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Miami Dolphins (1–14) host the Buffalo Bills (13–2) at Hard Rock Stadium.",
+    "Miami Dolphins: 4th in AFC East. Buffalo Bills: 1st in AFC East."
+   ]
   },
   {
    "wk": 18,
@@ -268,7 +267,7 @@
    "col": "Liberty",
    "st": [
     [
-     "1,506",
+     "1,739",
      "Passing yards"
     ],
     [
@@ -276,7 +275,7 @@
      "Passing TDs"
     ],
     [
-     "6",
+     "8",
      "Interceptions"
     ],
     [
@@ -303,19 +302,19 @@
    "col": "Oklahoma State",
    "st": [
     [
-     "705",
+     "767",
      "Rushing yards"
     ],
     [
-     "4",
+     "5",
      "Rushing TDs"
     ],
     [
-     "22",
+     "25",
      "Receptions"
     ],
     [
-     "112",
+     "118",
      "Receiving yards"
     ]
    ],
@@ -337,11 +336,11 @@
    "col": "UCLA",
    "st": [
     [
-     "406",
+     "412",
      "Receiving yards"
     ],
     [
-     "42",
+     "43",
      "Receptions"
     ],
     [
@@ -418,7 +417,7 @@
    "exp": 2,
    "col": "Arizona",
    "st": [],
-   "inj": "Out · ankle",
+   "inj": "Out",
    "x": 60,
    "y": 48,
    "bk": "Jarrett Kingston"
@@ -454,11 +453,11 @@
    "col": "Texas Tech",
    "st": [
     [
-     "576",
+     "756",
      "Receiving yards"
     ],
     [
-     "35",
+     "43",
      "Receptions"
     ],
     [
@@ -485,11 +484,11 @@
    "col": "Louisville",
    "st": [
     [
-     "268",
+     "300",
      "Receiving yards"
     ],
     [
-     "23",
+     "27",
      "Receptions"
     ],
     [
@@ -515,11 +514,11 @@
    "col": "Missouri",
    "st": [
     [
-     "220",
+     "229",
      "Receiving yards"
     ],
     [
-     "17",
+     "18",
      "Receptions"
     ],
     [
@@ -546,7 +545,7 @@
    "col": "Penn State",
    "st": [
     [
-     "41",
+     "43",
      "Tackles"
     ],
     [
@@ -573,7 +572,7 @@
    "col": "Houston",
    "st": [
     [
-     "20",
+     "21",
      "Tackles"
     ],
     [
@@ -599,8 +598,12 @@
    "col": "Michigan",
    "st": [
     [
-     "20",
+     "24",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ]
    ],
    "x": 58,
@@ -621,11 +624,11 @@
    "col": "Michigan",
    "st": [
     [
-     "58",
+     "62",
      "Tackles"
     ],
     [
-     "6.0",
+     "7.0",
      "Sacks"
     ]
    ],
@@ -648,7 +651,7 @@
    "col": "Texas Tech",
    "st": [
     [
-     "124",
+     "134",
      "Tackles"
     ],
     [
@@ -674,7 +677,7 @@
    "col": "Texas Tech",
    "st": [
     [
-     "136",
+     "143",
      "Tackles"
     ],
     [
@@ -686,6 +689,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Quadriceps",
    "x": 50,
    "y": 58,
    "bk": "–",
@@ -705,7 +709,7 @@
    "col": "Mississippi State",
    "st": [
     [
-     "26",
+     "28",
      "Tackles"
     ]
    ],
@@ -727,7 +731,7 @@
    "col": "Florida",
    "st": [
     [
-     "48",
+     "51",
      "Tackles"
     ]
    ],
@@ -749,8 +753,12 @@
    "col": "Maryland",
    "st": [
     [
-     "53",
+     "58",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ],
     [
      "1",
@@ -775,7 +783,7 @@
    "col": "Texas",
    "st": [
     [
-     "80",
+     "89",
      "Tackles"
     ],
     [
@@ -805,7 +813,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out",
    "x": 93,
    "y": 40,
    "bk": "Darrell Baker Jr."
@@ -875,15 +883,15 @@
    "col": "Missouri",
    "st": [
     [
-     "220",
+     "229",
      "Receiving yards"
     ],
     [
-     "28",
+     "35",
      "Rushing yards"
     ],
     [
-     "17",
+     "18",
      "Receptions"
     ]
    ],
@@ -941,7 +949,7 @@
     "col": "Tennessee",
     "st": [
      [
-      "107",
+      "120",
       "Rushing yards"
      ],
      [
@@ -957,7 +965,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 107 rush yds"
+    "desc": "RB · 120 rush yds"
    },
    {
     "u": "off",
@@ -1011,6 +1019,7 @@
     "exp": 3,
     "col": "USC",
     "st": [],
+    "inj": "Questionable · Knee",
     "desc": "LG"
    },
    {
@@ -1078,7 +1087,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Out · Groin",
+    "inj": "Out",
     "desc": "WR · 6 rec yds"
    }
   ],
@@ -1097,7 +1106,7 @@
     "col": "Georgia",
     "st": [
      [
-      "16",
+      "18",
       "Tackles"
      ],
      [
@@ -1105,7 +1114,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 16 tackles"
+    "desc": "DE · 18 tackles"
    },
    {
     "u": "def",
@@ -1142,11 +1151,11 @@
     "col": "LSU",
     "st": [
      [
-      "4",
+      "6",
       "Tackles"
      ]
     ],
-    "desc": "DT · 4 tackles"
+    "desc": "DT · 6 tackles"
    },
    {
     "u": "def",
@@ -1160,8 +1169,13 @@
     "wt": 277,
     "exp": 2,
     "col": "UConn",
-    "st": [],
-    "desc": "DE"
+    "st": [
+     [
+      "6",
+      "Tackles"
+     ]
+    ],
+    "desc": "DE · 6 tackles"
    },
    {
     "u": "def",
@@ -1177,11 +1191,11 @@
     "col": "UNLV",
     "st": [
      [
-      "19",
+      "25",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 19 tackles"
+    "desc": "OLB · 25 tackles"
    },
    {
     "u": "def",
@@ -1249,7 +1263,7 @@
   "receiving": [
    [
     "Caleb Douglas",
-    576
+    756
    ],
    [
     "Malik Washington",
@@ -1257,21 +1271,21 @@
    ],
    [
     "Greg Dulcich",
-    406
+    412
    ],
    [
     "Chris Bell",
-    268
+    300
    ],
    [
     "Kevin Coleman Jr.",
-    220
+    229
    ]
   ],
   "rushing": [
    [
     "Ollie Gordon II",
-    705
+    767
    ],
    [
     "Malik Willis",
@@ -1283,25 +1297,25 @@
    ],
    [
     "Jaylen Wright",
-    107
+    120
    ],
    [
     "Kaytron Allen",
-    81
+    106
    ]
   ]
  },
  "kpis": [
   [
-   "286.9",
+   "292.7",
    "passing yards per game"
   ],
   [
-   "101.7",
+   "104.3",
    "rushing yards per game"
   ],
   [
-   "22",
+   "25",
    "sacks by the defense"
   ],
   [
@@ -1311,41 +1325,25 @@
  ],
  "trivia": [
   [
-   "14.9",
-   "average points per game, lowest in the league"
+   "-164",
+   "point differential (229 scored, 393 allowed)"
   ],
   [
-   "0‑6",
-   "home record"
-  ],
-  [
-   "22",
-   "sacks recorded by the defense"
-  ],
-  [
-   "13",
-   "total takeaways (10 INT, 3 fumble recoveries)"
-  ],
-  [
-   "8",
-   "consecutive losses, second‑longest in franchise history"
-  ],
-  [
-   "209",
-   "points scored this season"
-  ],
-  [
-   "-162",
-   "point differential (209 scored, 371 allowed)"
-  ],
-  [
-   "0–6",
+   "0–7",
    "at home"
   ],
   [
    "1–7",
    "on the road"
+  ],
+  [
+   "9",
+   "straight losses"
+  ],
+  [
+   "77.4%",
+   "field goals made (24 of 31)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }
