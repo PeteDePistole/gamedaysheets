@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T15:03:17+02:00",
+  "updated": "2026-12-27T17:46:07+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat GB 21–19; now 12–3",
@@ -364,7 +364,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Braxton Jones"
+   "bk": "Joe Thuney"
   },
   {
    "u": "off",
@@ -973,7 +973,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Left Knee",
+    "inj": "Doubtful · Left Knee - MCL",
     "desc": "RB · 590 rush yds"
    },
    {
@@ -999,22 +999,6 @@
      ]
     ],
     "desc": "TE · 171 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 70,
-    "name": "Braxton Jones",
-    "short": "Jones",
-    "pos": "LT",
-    "role": "Left tackle",
-    "age": 27,
-    "ht": "6'5",
-    "wt": 303,
-    "exp": 5,
-    "col": "Southern Utah",
-    "st": [],
-    "inj": "Injured reserve (IR)",
-    "desc": "LT"
    },
    {
     "u": "off",
@@ -1088,6 +1072,34 @@
      ]
     ],
     "desc": "WR · 155 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 9,
+    "name": "Jahdae Walker",
+    "short": "Walker",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 24,
+    "ht": "6'3",
+    "wt": 206,
+    "exp": 2,
+    "col": "Texas A&M",
+    "st": [
+     [
+      "52",
+      "Receiving yards"
+     ],
+     [
+      "3",
+      "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
+     ]
+    ],
+    "desc": "WR · 52 rec yds"
    }
   ],
   "def": [

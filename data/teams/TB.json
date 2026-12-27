@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T15:03:17+02:00",
+  "updated": "2026-12-27T17:46:07+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 5‑9 after loss to Saints",
@@ -292,39 +292,37 @@
   },
   {
    "u": "off",
-   "n": 7,
-   "name": "Bucky Irving",
-   "short": "Irving",
+   "n": 44,
+   "name": "Sean Tucker",
+   "short": "Tucker",
    "pos": "RB",
    "role": "Running back",
-   "age": 24,
+   "age": 25,
    "ht": "5'10",
-   "wt": 195,
-   "exp": 3,
-   "col": "Oregon",
+   "wt": 205,
+   "exp": 4,
+   "col": "Syracuse",
    "st": [
     [
-     "1,170",
+     "197",
      "Rushing yards"
     ],
     [
-     "10",
+     "4",
      "Rushing TDs"
     ],
     [
-     "34",
+     "1",
      "Receptions"
     ],
     [
-     "194",
+     "9",
      "Receiving yards"
     ]
    ],
-   "inj": "Out · personal",
    "x": 62,
    "y": 71,
-   "bk": "Sean Tucker",
-   "note": "Rushed for 1,170 yards and 10 TDs before exiting the team"
+   "bk": "Josh Williams"
   },
   {
    "u": "off",
@@ -951,35 +949,31 @@
    },
    {
     "u": "off",
-    "n": 44,
-    "name": "Sean Tucker",
-    "short": "Tucker",
+    "n": 18,
+    "name": "Josh Williams",
+    "short": "Williams",
     "pos": "RB",
     "role": "Running back",
     "age": 25,
-    "ht": "5'10",
-    "wt": 205,
-    "exp": 4,
-    "col": "Syracuse",
+    "ht": "5'9",
+    "wt": 210,
+    "exp": 2,
+    "col": "LSU",
     "st": [
      [
-      "197",
+      "7",
       "Rushing yards"
      ],
      [
-      "4",
-      "Rushing TDs"
-     ],
-     [
-      "1",
+      "7",
       "Receptions"
      ],
      [
-      "9",
+      "82",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 197 rush yds"
+    "desc": "RB · 7 rush yds"
    },
    {
     "u": "off",
