@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:01:33+02:00",
+ "updated": "2026-12-27T09:12:28+02:00",
  "season": 2026,
  "teams": [
   {
@@ -229,7 +229,7 @@
    "short": "Vikings",
    "location": "Minnesota",
    "division": "NFC North",
-   "record": "10–4",
+   "record": "10–5",
    "standing": "6th in National Football Conference",
    "color": "#4f2683",
    "color2": "#ffc62f"
@@ -350,7 +350,7 @@
    "short": "Commanders",
    "location": "Washington",
    "division": "NFC East",
-   "record": "6–7–1",
+   "record": "7–7–1",
    "standing": "2nd in NFC East",
    "color": "#5a1414",
    "color2": "#ffb612"
@@ -416,10 +416,10 @@
     "home": "MIN",
     "away": "WAS",
     "tv": "NFL Net",
-    "state": "in",
+    "state": "post",
     "hs": 10,
     "as": 17,
-    "detail": "1:57 - 4th"
+    "detail": "Final"
    },
    {
     "date": "2026-12-27T18:00Z",

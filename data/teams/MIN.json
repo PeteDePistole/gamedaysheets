@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T06:01:33+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T09:12:28+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Week 15 loss to Detroit drops Vikings to 10‑4",
-   "Kyle Van Noy moved to doubtful (hamstring)",
-   "James Pierre listed as questionable (concussion)",
-   "Carson Wentz remains out (back)",
-   "Gavin Bartholomew placed on IR (knee‑MCL)"
+   "Week 16: Lost to WAS 10–17; now 10–5"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC North",
   "coach": "Kevin O'Connell",
   "season": 2026,
-  "record": "10–4",
-  "ppg": "19.9",
+  "record": "10–5",
+  "ppg": "19.2",
   "papg": "16.3",
   "color": "#4f2683",
   "color2": "#ffc62f"
  },
  "next": {
-  "week": 16,
-  "opp": "WAS",
-  "title": "Washington Commanders (6–7–1)",
-  "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
-  "short": "LIVE",
-  "kick": "2026-12-27T01:00Z"
+  "week": 17,
+  "opp": "NYJ",
+  "title": "New York Jets (5–9)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -223,15 +219,13 @@
    "wk": 16,
    "opp": "WAS",
    "id": "401873147",
-   "label": "LIVE",
-   "kick": "2026-12-27T01:00Z",
-   "upcoming": true,
-   "head": "Vikings aim to rebound vs. Commanders in season finale",
-   "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
-   "preview": [
-    "Minnesota (10‑4) hosts Washington (6‑7‑1) on Saturday night at U.S. Bank Stadium. A win would keep the Vikings in the wild‑card hunt and give them a chance to finish the season on a high note.",
-    "Key matchups include Kirk Cousins versus Commanders quarterback Jayden Daniels, and a battle in the trenches between the Vikings’ defensive line (Levi Drake Rodriguez, Jalen Redmond) and Washington’s pass rush led by Charles Omenihu, who is listed out.",
-    "Injury concerns for Minnesota: Kyle Van Noy is doubtful with a hamstring issue and James Pierre is questionable after a concussion. Carson Wentz remains out with a back injury. Washington also deals with several absences, including Treylon Burks (quadriceps) and kicker Drew Stevens (hamstring)."
+   "pf": 10,
+   "pa": 17,
+   "head": "Kirk Cousins throws for 231 yards",
+   "recap": [
+    "The Minnesota Vikings fell to the Washington Commanders 17–10 at U.S. Bank Stadium.",
+    "Vikings: Kirk Cousins 27/36, 231 yds, 1 INT; Aaron Jones Sr. 13 car, 71 yds; Justin Jefferson 6 rec, 59 yds.",
+    "Record after the game: 10–5."
    ]
   },
   {
@@ -240,8 +234,13 @@
    "id": "401873163",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · CBS"
+   "upcoming": true,
+   "head": "at New York Jets (5–9)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
+   "preview": [
+    "The Minnesota Vikings (10–5) visit the New York Jets (5–9) at MetLife Stadium.",
+    "Minnesota Vikings: 6th in the NFC. New York Jets: 3rd in AFC East."
+   ]
   },
   {
    "wk": 18,
@@ -267,7 +266,7 @@
    "col": "Michigan State",
    "st": [
     [
-     "1,538",
+     "1,769",
      "Passing yards"
     ],
     [
@@ -275,11 +274,11 @@
      "Passing TDs"
     ],
     [
-     "8",
+     "9",
      "Interceptions"
     ],
     [
-     "15",
+     "16",
      "Rushing yards"
     ]
    ],
@@ -302,7 +301,7 @@
    "col": "Georgia Tech",
    "st": [
     [
-     "456",
+     "508",
      "Rushing yards"
     ],
     [
@@ -310,11 +309,11 @@
      "Rushing TDs"
     ],
     [
-     "6",
+     "8",
      "Receptions"
     ],
     [
-     "17",
+     "30",
      "Receiving yards"
     ]
    ],
@@ -337,11 +336,11 @@
    "col": "Iowa",
    "st": [
     [
-     "604",
+     "658",
      "Receiving yards"
     ],
     [
-     "61",
+     "67",
      "Receptions"
     ],
     [
@@ -453,11 +452,11 @@
    "col": "LSU",
    "st": [
     [
-     "983",
+     "1,042",
      "Receiving yards"
     ],
     [
-     "83",
+     "89",
      "Receptions"
     ],
     [
@@ -484,11 +483,11 @@
    "col": "USC",
    "st": [
     [
-     "449",
+     "473",
      "Receiving yards"
     ],
     [
-     "33",
+     "38",
      "Receptions"
     ],
     [
@@ -514,11 +513,11 @@
    "col": "Indiana",
    "st": [
     [
-     "127",
+     "150",
      "Receiving yards"
     ],
     [
-     "17",
+     "18",
      "Receptions"
     ],
     [
@@ -544,7 +543,7 @@
    "col": "East Texas A&M",
    "st": [
     [
-     "38",
+     "40",
      "Tackles"
     ],
     [
@@ -592,11 +591,11 @@
    "col": "Oklahoma",
    "st": [
     [
-     "51",
+     "53",
      "Tackles"
     ],
     [
-     "5.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -626,7 +625,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · hamstring",
+   "inj": "Out · Hamstring",
    "x": 20,
    "y": 40,
    "bk": "Jake Golday"
@@ -645,7 +644,7 @@
    "col": "Cincinnati",
    "st": [
     [
-     "79",
+     "85",
      "Tackles"
     ],
     [
@@ -672,7 +671,7 @@
    "col": "Minnesota",
    "st": [
     [
-     "103",
+     "116",
      "Tackles"
     ],
     [
@@ -699,11 +698,11 @@
    "col": "Alabama",
    "st": [
     [
-     "39",
+     "41",
      "Tackles"
     ],
     [
-     "8.5",
+     "9.5",
      "Sacks"
     ]
    ],
@@ -726,7 +725,7 @@
    "col": "Massachusetts",
    "st": [
     [
-     "31",
+     "36",
      "Tackles"
     ],
     [
@@ -752,7 +751,7 @@
    "col": "Michigan",
    "st": [
     [
-     "87",
+     "92",
      "Tackles"
     ],
     [
@@ -778,7 +777,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "29",
+     "35",
      "Tackles"
     ],
     [
@@ -816,7 +815,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out · Concussion",
    "x": 93,
    "y": 44,
    "bk": "Zemaiah Vaughn"
@@ -887,15 +886,15 @@
    "col": "Indiana",
    "st": [
     [
-     "127",
+     "150",
      "Receiving yards"
     ],
     [
-     "14",
+     "16",
      "Rushing yards"
     ],
     [
-     "17",
+     "18",
      "Receptions"
     ]
    ],
@@ -952,7 +951,7 @@
     "col": "UTEP",
     "st": [
      [
-      "713",
+      "784",
       "Rushing yards"
      ],
      [
@@ -960,15 +959,15 @@
       "Rushing TDs"
      ],
      [
-      "30",
+      "33",
       "Receptions"
      ],
      [
-      "212",
+      "236",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 713 rush yds"
+    "desc": "RB · 784 rush yds"
    },
    {
     "u": "off",
@@ -1053,15 +1052,15 @@
     "col": "Michigan State",
     "st": [
      [
-      "16",
+      "39",
       "Receiving yards"
      ],
      [
-      "2",
+      "4",
       "Receptions"
      ]
     ],
-    "desc": "WR · 16 rec yds"
+    "desc": "WR · 39 rec yds"
    },
    {
     "u": "off",
@@ -1077,15 +1076,15 @@
     "col": "Maryland",
     "st": [
      [
-      "155",
+      "157",
       "Receiving yards"
      ],
      [
-      "16",
+      "17",
       "Receptions"
      ]
     ],
-    "desc": "WR · 155 rec yds"
+    "desc": "WR · 157 rec yds"
    }
   ],
   "def": [
@@ -1103,7 +1102,7 @@
     "col": "Morgan State",
     "st": [
      [
-      "19",
+      "21",
       "Tackles"
      ],
      [
@@ -1111,7 +1110,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 19 tackles"
+    "desc": "DE · 21 tackles"
    },
    {
     "u": "def",
@@ -1147,15 +1146,15 @@
     "col": "Georgia",
     "st": [
      [
-      "31",
+      "33",
       "Tackles"
      ],
      [
-      "1.5",
+      "2.5",
       "Sacks"
      ]
     ],
-    "desc": "DE · 31 tackles"
+    "desc": "DE · 33 tackles"
    },
    {
     "u": "def",
@@ -1171,11 +1170,11 @@
     "col": "Cincinnati",
     "st": [
      [
-      "28",
+      "30",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 28 tackles"
+    "desc": "OLB · 30 tackles"
    },
    {
     "u": "def",
@@ -1191,15 +1190,15 @@
     "col": "Cincinnati",
     "st": [
      [
-      "57",
+      "62",
       "Tackles"
      ],
      [
-      "1.5",
+      "2.5",
       "Sacks"
      ]
     ],
-    "desc": "ILB · 57 tackles"
+    "desc": "ILB · 62 tackles"
    },
    {
     "u": "def",
@@ -1231,11 +1230,11 @@
     "col": "Georgia",
     "st": [
      [
-      "13",
+      "14",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 13 tackles"
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",
@@ -1264,33 +1263,33 @@
   "receiving": [
    [
     "Justin Jefferson",
-    983
+    1042
    ],
    [
     "T.J. Hockenson",
-    604
+    658
    ],
    [
     "Jordan Addison",
-    449
+    473
    ],
    [
     "Aaron Jones Sr.",
-    212
+    236
    ],
    [
     "Tai Felton",
-    155
+    157
    ]
   ],
   "rushing": [
    [
     "Aaron Jones Sr.",
-    713
+    784
    ],
    [
     "Jordan Mason",
-    456
+    508
    ],
    [
     "Kyler Murray",
@@ -1301,22 +1300,22 @@
     33
    ],
    [
-    "Jordan Addison",
-    17
+    "Kirk Cousins",
+    16
    ]
   ]
  },
  "kpis": [
   [
-   "317.2",
+   "319.7",
    "passing yards per game"
   ],
   [
-   "102.6",
+   "104.1",
    "rushing yards per game"
   ],
   [
-   "48",
+   "52",
    "sacks by the defense"
   ],
   [
@@ -1326,41 +1325,25 @@
  ],
  "trivia": [
   [
-   "10-4",
-   "current record after week 15"
+   "+43",
+   "point differential (288 scored, 245 allowed)"
   ],
   [
-   "19.9 ppg",
-   "average points scored per game"
-  ],
-  [
-   "48",
-   "sacks recorded by the defense"
-  ],
-  [
-   "23",
-   "total takeaways (15 INT, 8 FR)"
-  ],
-  [
-   "+50",
-   "point differential (278‑228)"
-  ],
-  [
-   "85.3%",
-   "field goal percentage (29 of 34)"
-  ],
-  [
-   "+50",
-   "point differential (278 scored, 228 allowed)"
-  ],
-  [
-   "5–2",
+   "5–3",
    "at home"
   ],
   [
    "5–2",
    "on the road"
+  ],
+  [
+   "2",
+   "straight losses"
+  ],
+  [
+   "85.7%",
+   "field goals made (30 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }
