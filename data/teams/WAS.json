@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T23:46:05+02:00",
+  "updated": "2026-12-27T03:17:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 6‑7‑1 after week‑15 loss",
@@ -28,7 +28,7 @@
   "opp": "MIN",
   "title": "Minnesota Vikings (10–4)",
   "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
-  "short": "SAT 12/26",
+  "short": "LIVE",
   "kick": "2026-12-27T01:00Z"
  },
  "games": [
@@ -224,7 +224,7 @@
    "wk": 16,
    "opp": "@MIN",
    "id": "401873147",
-   "label": "SAT 12/26",
+   "label": "LIVE",
    "kick": "2026-12-27T01:00Z",
    "upcoming": true,
    "head": "Commanders travel to Minnesota to chase playoff hopes",
@@ -657,7 +657,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Ankle",
    "x": 40,
    "y": 56,
    "bk": "Jordan Magee",
@@ -861,7 +860,7 @@
   },
   {
    "u": "st",
-   "n": 0,
+   "n": 47,
    "name": "Riley Patterson",
    "short": "Patterson",
    "pos": "K",

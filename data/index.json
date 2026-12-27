@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:46:05+02:00",
+ "updated": "2026-12-27T03:17:05+02:00",
  "season": 2026,
  "teams": [
   {
@@ -75,7 +75,7 @@
    "short": "Bengals",
    "location": "Cincinnati",
    "division": "AFC North",
-   "record": "9–5",
+   "record": "10–5",
    "standing": "4th in American Football Conference",
    "color": "#fb4f14",
    "color2": "#000000"
@@ -152,7 +152,7 @@
    "short": "Colts",
    "location": "Indianapolis",
    "division": "AFC South",
-   "record": "4–10",
+   "record": "4–11",
    "standing": "13th in American Football Conference",
    "color": "#003b75",
    "color2": "#ffffff"
@@ -406,17 +406,20 @@
     "home": "IND",
     "away": "CIN",
     "tv": "NFL Net",
-    "state": "in",
-    "hs": 0,
-    "as": 7,
-    "detail": "8:49 - 1st"
+    "state": "post",
+    "hs": 23,
+    "as": 41,
+    "detail": "Final"
    },
    {
     "date": "2026-12-27T01:00Z",
     "home": "MIN",
     "away": "WAS",
     "tv": "NFL Net",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 0,
+    "detail": "10:01 - 1st"
    },
    {
     "date": "2026-12-27T18:00Z",

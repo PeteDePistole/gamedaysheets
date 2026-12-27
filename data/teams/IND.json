@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-26T23:46:05+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T03:17:05+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
-   "CJ Allen now listed doubtful (right hamstring)",
-   "Arden Key remains out (ankle)",
-   "Drew Ogletree (TE) out (knee)",
-   "Justin Walley (CB) listed questionable (concussion)"
+   "Week 16: Lost to CIN 23–41; now 4–11",
+   "Bernhard Raimann (LT) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC South",
   "coach": "Shane Steichen",
   "season": 2026,
-  "record": "4–10",
-  "ppg": "20.1",
-  "papg": "25.1",
+  "record": "4–11",
+  "ppg": "20.3",
+  "papg": "26.1",
   "color": "#003b75",
   "color2": "#ffffff"
  },
  "next": {
-  "week": 16,
-  "opp": "CIN",
-  "title": "Cincinnati Bengals (9–5)",
-  "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
-  "short": "LIVE",
-  "kick": "2026-12-26T21:30Z"
+  "week": 17,
+  "opp": "CLE",
+  "title": "Cleveland Browns (8–6)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -223,15 +220,13 @@
    "wk": 16,
    "opp": "CIN",
    "id": "401873145",
-   "label": "LIVE",
-   "kick": "2026-12-26T21:30Z",
-   "upcoming": true,
-   "head": "Colts host playoff‑bound Bengals in season finale",
-   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
-   "preview": [
-    "The Colts (4‑10) will close the regular season at home against the Cincinnati Bengals (9‑5), who sit fourth in the AFC and are eyeing a postseason berth. A win would give Indianapolis a final home victory and a chance to finish the year on a high note.",
-    "Key matchups include Jonathan Taylor versus the Bengals’ front seven, where his 1,016 rushing yards this season will test the likes of Swayze Bozeman (questionable, neck). On the other side, the Colts’ defense will look to pressure Joe Burrow, who has been efficient against a 22.6‑point‑per‑game Bengals defense.",
-    "Injury updates: Indianapolis enters the game with Grover Stewart (DT) listed doubtful (calf) and CJ Allen (MLB) doubtful (right hamstring). Arden Key remains out (ankle). Cincinnati has several questionables, notably Chase Brown (RB) with a left ankle issue and Jordan Battle (SS) with a neck concern."
+   "pf": 23,
+   "pa": 41,
+   "head": "Anthony Richardson Sr. throws for 203 yards, 1 TD",
+   "recap": [
+    "The Indianapolis Colts fell to the Cincinnati Bengals 41–23 at Lucas Oil Stadium.",
+    "Colts: Anthony Richardson Sr. 18/33, 203 yds, 1 TD, 4 INT; Anthony Richardson Sr. 10 car, 83 yds, 1 TD; Tyler Warren 7 rec, 83 yds, 1 TD.",
+    "Record after the game: 4–11."
    ]
   },
   {
@@ -240,8 +235,13 @@
    "id": "401873162",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Cleveland Browns (8–6)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Indianapolis Colts (4–11) visit the Cleveland Browns (8–6) at Huntington Bank Field.",
+    "Indianapolis Colts: 13th in the AFC. Cleveland Browns: 7th in the AFC."
+   ]
   },
   {
    "wk": 18,
@@ -267,19 +267,19 @@
    "col": "Florida",
    "st": [
     [
-     "561",
+     "764",
      "Passing yards"
     ],
     [
-     "3",
+     "4",
      "Passing TDs"
     ],
     [
-     "1",
+     "5",
      "Interceptions"
     ],
     [
-     "166",
+     "249",
      "Rushing yards"
     ]
    ],
@@ -302,19 +302,19 @@
    "col": "Wisconsin",
    "st": [
     [
-     "1,016",
+     "1,078",
      "Rushing yards"
     ],
     [
-     "10",
+     "11",
      "Rushing TDs"
     ],
     [
-     "44",
+     "45",
      "Receptions"
     ],
     [
-     "350",
+     "353",
      "Receiving yards"
     ]
    ],
@@ -337,15 +337,15 @@
    "col": "Penn State",
    "st": [
     [
-     "460",
+     "543",
      "Receiving yards"
     ],
     [
-     "58",
+     "65",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -367,6 +367,7 @@
    "exp": 5,
    "col": "Central Michigan",
    "st": [],
+   "inj": "Questionable · Hip",
    "x": 30,
    "y": 48,
    "bk": "Luke Tenuta"
@@ -453,11 +454,11 @@
    "col": "Ole Miss",
    "st": [
     [
-     "319",
+     "352",
      "Receiving yards"
     ],
     [
-     "26",
+     "28",
      "Receptions"
     ],
     [
@@ -483,11 +484,11 @@
    "col": "Oregon State",
    "st": [
     [
-     "203",
+     "256",
      "Receiving yards"
     ],
     [
-     "11",
+     "16",
      "Receptions"
     ],
     [
@@ -513,11 +514,11 @@
    "col": "Malone",
    "st": [
     [
-     "160",
+     "183",
      "Receiving yards"
     ],
     [
-     "9",
+     "11",
      "Receptions"
     ],
     [
@@ -587,11 +588,11 @@
    "col": "Northwestern",
    "st": [
     [
-     "38",
+     "41",
      "Tackles"
     ],
     [
-     "7.0",
+     "8.0",
      "Sacks"
     ]
    ],
@@ -613,7 +614,7 @@
    "col": "UCLA",
    "st": [
     [
-     "36",
+     "37",
      "Tackles"
     ],
     [
@@ -662,7 +663,7 @@
    "col": "Oregon",
    "st": [
     [
-     "78",
+     "88",
      "Tackles"
     ]
    ],
@@ -684,7 +685,7 @@
    "col": "App State",
    "st": [
     [
-     "65",
+     "67",
      "Tackles"
     ]
    ],
@@ -706,7 +707,7 @@
    "col": "Nebraska",
    "st": [
     [
-     "23",
+     "28",
      "Tackles"
     ],
     [
@@ -733,7 +734,7 @@
    "col": "LSU",
    "st": [
     [
-     "69",
+     "78",
      "Tackles"
     ],
     [
@@ -760,7 +761,7 @@
    "col": "California",
    "st": [
     [
-     "51",
+     "54",
      "Tackles"
     ],
     [
@@ -786,7 +787,7 @@
    "col": "Middle Tennessee",
    "st": [
     [
-     "38",
+     "41",
      "Tackles"
     ]
    ],
@@ -860,7 +861,7 @@
    "col": "Oregon State",
    "st": [
     [
-     "203",
+     "256",
      "Receiving yards"
     ],
     [
@@ -868,7 +869,7 @@
      "Rushing yards"
     ],
     [
-     "11",
+     "16",
      "Receptions"
     ]
    ],
@@ -891,8 +892,13 @@
     "wt": 213,
     "exp": 2,
     "col": "Notre Dame",
-    "st": [],
-    "desc": "QB"
+    "st": [
+     [
+      "12",
+      "Passing yards"
+     ]
+    ],
+    "desc": "QB · 12 pass yds"
    },
    {
     "u": "off",
@@ -908,7 +914,7 @@
     "col": "Kentucky",
     "st": [
      [
-      "347",
+      "368",
       "Rushing yards"
      ],
      [
@@ -916,15 +922,15 @@
       "Rushing TDs"
      ],
      [
-      "6",
+      "7",
       "Receptions"
      ],
      [
-      "10",
+      "20",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 347 rush yds"
+    "desc": "RB · 368 rush yds"
    },
    {
     "u": "off",
@@ -1009,15 +1015,15 @@
     "col": "Oklahoma",
     "st": [
      [
-      "95",
+      "105",
       "Receiving yards"
      ],
      [
-      "9",
+      "10",
       "Receptions"
      ]
     ],
-    "desc": "WR · 95 rec yds"
+    "desc": "WR · 105 rec yds"
    },
    {
     "u": "off",
@@ -1063,7 +1069,7 @@
     "col": "Ohio State",
     "st": [
      [
-      "26",
+      "30",
       "Tackles"
      ],
      [
@@ -1071,7 +1077,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 26 tackles"
+    "desc": "DE · 30 tackles"
    },
    {
     "u": "def",
@@ -1103,11 +1109,11 @@
     "col": "Alabama",
     "st": [
      [
-      "13",
+      "18",
       "Tackles"
      ]
     ],
-    "desc": "DT · 13 tackles"
+    "desc": "DT · 18 tackles"
    },
    {
     "u": "def",
@@ -1166,7 +1172,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR) · right hamstring",
+    "inj": "Injured reserve (IR)",
     "desc": "MLB · 66 tackles",
     "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain"
    },
@@ -1182,8 +1188,13 @@
     "wt": 230,
     "exp": 0,
     "col": "LSU",
-    "st": [],
-    "desc": "OLB"
+    "st": [
+     [
+      "14",
+      "Tackles"
+     ]
+    ],
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",
@@ -1197,13 +1208,8 @@
     "wt": 192,
     "exp": 0,
     "col": "Oklahoma State",
-    "st": [
-     [
-      "9",
-      "Tackles"
-     ]
-    ],
-    "desc": "CB · 9 tackles"
+    "st": [],
+    "desc": "CB"
    }
   ],
   "st": []
@@ -1212,37 +1218,37 @@
   "receiving": [
    [
     "Tyler Warren",
-    460
+    543
    ],
    [
     "Jonathan Taylor",
-    350
+    353
    ],
    [
     "Laquon Treadwell",
-    319
+    352
    ],
    [
     "Anthony Gould",
-    203
+    256
    ],
    [
     "Ashton Dulin",
-    160
+    183
    ]
   ],
   "rushing": [
    [
     "Jonathan Taylor",
-    1016
+    1078
    ],
    [
     "Seth McGowan",
-    347
+    368
    ],
    [
     "Anthony Richardson Sr.",
-    166
+    249
    ],
    [
     "DJ Giddens",
@@ -1250,21 +1256,21 @@
    ],
    [
     "Ashton Dulin",
-    25
+    32
    ]
   ]
  },
  "kpis": [
   [
-   "305.8",
+   "311.3",
    "passing yards per game"
   ],
   [
-   "124.7",
+   "127.9",
    "rushing yards per game"
   ],
   [
-   "35",
+   "36",
    "sacks by the defense"
   ],
   [
@@ -1274,41 +1280,25 @@
  ],
  "trivia": [
   [
-   "4‑10",
-   "current season record"
+   "-87",
+   "point differential (305 scored, 392 allowed)"
   ],
   [
-   "-69",
-   "point differential (scored 282, allowed 351)"
-  ],
-  [
-   "35",
-   "sacks recorded by the defense"
-  ],
-  [
-   "11",
-   "total takeaways (5 INT, 6 FR)"
-  ],
-  [
-   "82.9%",
-   "field‑goal success rate (29 of 35)"
-  ],
-  [
-   "30‑13",
-   "largest margin of victory this season (Week 4 at Washington)"
-  ],
-  [
-   "-69",
-   "point differential (282 scored, 351 allowed)"
-  ],
-  [
-   "2–4",
+   "2–5",
    "at home"
   ],
   [
    "2–6",
    "on the road"
+  ],
+  [
+   "2",
+   "straight losses"
+  ],
+  [
+   "83.3%",
+   "field goals made (30 of 36)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

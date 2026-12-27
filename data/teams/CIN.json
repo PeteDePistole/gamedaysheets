@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-26T23:46:05+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-27T03:17:05+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Week 15 loss to Carolina drops record to 9-5",
-   "Chase Brown listed as Questionable (ankle)",
-   "Jordan Battle listed as Questionable (neck)",
-   "Swayze Bozeman listed as Questionable (neck)",
-   "Bengals remain first in AFC North after Steelers tie"
+   "Week 16: Beat IND 41–23; now 10–5",
+   "Dax Hill (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "AFC North",
   "coach": "Zac Taylor",
   "season": 2026,
-  "record": "9–5",
-  "ppg": "26.9",
+  "record": "10–5",
+  "ppg": "27.9",
   "papg": "22.6",
   "color": "#fb4f14",
   "color2": "#000000"
  },
  "next": {
-  "week": 16,
-  "opp": "IND",
-  "title": "Indianapolis Colts (4–10)",
-  "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
-  "short": "LIVE",
-  "kick": "2026-12-26T21:30Z"
+  "week": 17,
+  "opp": "BAL",
+  "title": "Baltimore Ravens (4–9–1)",
+  "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
+  "short": "THU 12/31",
+  "kick": "2027-01-01T01:15Z"
  },
  "games": [
   {
@@ -225,15 +222,13 @@
    "wk": 16,
    "opp": "@IND",
    "id": "401873145",
-   "label": "LIVE",
-   "kick": "2026-12-26T21:30Z",
-   "upcoming": true,
-   "head": "Bengals aim to bounce back at Colts",
-   "when": "Sat, Dec 26 · 4:30 PM ET · NFL Net",
-   "preview": [
-    "Cincinnati (9-5) travels to Lucas Oil Stadium to face the 4-10 Colts. A win would keep the Bengals atop the AFC North and give them momentum heading into the final stretch.",
-    "Key matchups include Joe Burrow versus rookie QB Anthony Richardson Sr., and the Bengals’ top receivers Ja’Marr Chase and Tee Higgins testing Indianapolis secondary stars Laquon Treadwell and Anthony Gould.",
-    "Injuries to watch: RB Chase Brown (questionable, ankle) and defensive backs Jordan Battle (questionable, neck) and Swayze Bozeman (questionable, neck) could limit depth on both sides of the ball."
+   "pf": 41,
+   "pa": 23,
+   "head": "Samaje Perine runs for 137 yards, 1 TD",
+   "recap": [
+    "The Cincinnati Bengals beat the Indianapolis Colts 41–23 at Lucas Oil Stadium.",
+    "Bengals: Joe Burrow 17/23, 117 yds, 4 TD; Samaje Perine 20 car, 137 yds, 1 TD; Ja'Marr Chase 5 rec, 30 yds, 1 TD.",
+    "Record after the game: 10–5."
    ]
   },
   {
@@ -242,8 +237,13 @@
    "id": "401873156",
    "label": "THU 12/31",
    "kick": "2027-01-01T01:15Z",
-   "future": true,
-   "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video"
+   "upcoming": true,
+   "head": "vs. Baltimore Ravens (4–9–1)",
+   "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
+   "preview": [
+    "The Cincinnati Bengals (10–5) host the Baltimore Ravens (4–9–1) at Paycor Stadium.",
+    "Cincinnati Bengals: 4th in the AFC. Baltimore Ravens: 12th in the AFC."
+   ]
   },
   {
    "wk": 18,
@@ -269,11 +269,11 @@
    "col": "LSU",
    "st": [
     [
-     "4,016",
+     "4,133",
      "Passing yards"
     ],
     [
-     "32",
+     "36",
      "Passing TDs"
     ],
     [
@@ -281,7 +281,7 @@
      "Interceptions"
     ],
     [
-     "138",
+     "146",
      "Rushing yards"
     ]
    ],
@@ -320,7 +320,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out · ankle",
+   "inj": "Out · Left Ankle",
    "x": 62,
    "y": 71,
    "bk": "Samaje Perine"
@@ -339,15 +339,15 @@
    "col": "Penn State",
    "st": [
     [
-     "400",
+     "411",
      "Receiving yards"
     ],
     [
-     "29",
+     "30",
      "Receptions"
     ],
     [
-     "6",
+     "7",
      "Receiving TDs"
     ]
    ],
@@ -454,15 +454,15 @@
    "col": "LSU",
    "st": [
     [
-     "1,297",
+     "1,327",
      "Receiving yards"
     ],
     [
-     "98",
+     "103",
      "Receptions"
     ],
     [
-     "8",
+     "9",
      "Receiving TDs"
     ]
    ],
@@ -485,15 +485,15 @@
    "col": "Clemson",
    "st": [
     [
-     "1,009",
+     "1,012",
      "Receiving yards"
     ],
     [
-     "64",
+     "65",
      "Receptions"
     ],
     [
-     "8",
+     "9",
      "Receiving TDs"
     ]
    ],
@@ -542,7 +542,7 @@
    "col": "Minnesota",
    "st": [
     [
-     "48",
+     "50",
      "Tackles"
     ],
     [
@@ -569,7 +569,7 @@
    "col": "Clemson",
    "st": [
     [
-     "37",
+     "41",
      "Tackles"
     ],
     [
@@ -596,7 +596,7 @@
    "col": "Alabama",
    "st": [
     [
-     "33",
+     "34",
      "Tackles"
     ],
     [
@@ -622,7 +622,7 @@
    "col": "Clemson",
    "st": [
     [
-     "36",
+     "39",
      "Tackles"
     ],
     [
@@ -648,7 +648,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "98",
+     "102",
      "Tackles"
     ],
     [
@@ -674,7 +674,7 @@
    "col": "Clemson",
    "st": [
     [
-     "110",
+     "117",
      "Tackles"
     ],
     [
@@ -708,7 +708,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · neck",
+   "inj": "Out",
    "x": 70,
    "y": 58,
    "bk": "Oren Burks"
@@ -727,10 +727,11 @@
    "col": "Michigan",
    "st": [
     [
-     "62",
+     "65",
      "Tackles"
     ]
    ],
+   "inj": "Questionable · Left Concussion",
    "x": 7,
    "y": 40,
    "bk": "Tacario Davis"
@@ -749,7 +750,7 @@
    "col": "Alabama",
    "st": [
     [
-     "83",
+     "85",
      "Tackles"
     ],
     [
@@ -757,7 +758,7 @@
      "Sacks"
     ],
     [
-     "4",
+     "6",
      "Interceptions"
     ]
    ],
@@ -779,7 +780,7 @@
    "col": "Cincinnati",
    "st": [
     [
-     "76",
+     "86",
      "Tackles"
     ],
     [
@@ -787,7 +788,7 @@
      "Sacks"
     ],
     [
-     "2",
+     "3",
      "Interceptions"
     ]
    ],
@@ -809,8 +810,12 @@
    "col": "Michigan",
    "st": [
     [
-     "40",
+     "42",
      "Tackles"
+    ],
+    [
+     "1",
+     "Interceptions"
     ]
    ],
    "x": 93,
@@ -882,15 +887,15 @@
    "col": "Delta State",
    "st": [
     [
-     "282",
+     "284",
      "Receiving yards"
     ],
     [
-     "42",
+     "45",
      "Rushing yards"
     ],
     [
-     "24",
+     "25",
      "Receptions"
     ]
    ],
@@ -915,11 +920,15 @@
     "col": "Delaware",
     "st": [
      [
-      "35",
+      "42",
       "Passing yards"
+     ],
+     [
+      "4",
+      "Rushing yards"
      ]
     ],
-    "desc": "QB · 35 pass yds"
+    "desc": "QB · 42 pass yds"
    },
    {
     "u": "off",
@@ -935,23 +944,23 @@
     "col": "Oklahoma",
     "st": [
      [
-      "319",
+      "456",
       "Rushing yards"
      ],
      [
-      "3",
+      "4",
       "Rushing TDs"
      ],
      [
-      "19",
+      "22",
       "Receptions"
      ],
      [
-      "184",
+      "213",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 319 rush yds"
+    "desc": "RB · 456 rush yds"
    },
    {
     "u": "off",
@@ -967,11 +976,11 @@
     "col": "Washington",
     "st": [
      [
-      "100",
+      "120",
       "Receiving yards"
      ],
      [
-      "15",
+      "17",
       "Receptions"
      ],
      [
@@ -979,7 +988,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 100 rec yds"
+    "desc": "TE · 120 rec yds"
    },
    {
     "u": "off",
@@ -1069,15 +1078,15 @@
     "col": "Penn State",
     "st": [
      [
-      "60",
+      "64",
       "Receiving yards"
      ],
      [
-      "5",
+      "6",
       "Receptions"
      ]
     ],
-    "desc": "WR · 60 rec yds"
+    "desc": "WR · 64 rec yds"
    }
   ],
   "def": [
@@ -1103,7 +1112,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out · Shoulder",
+    "inj": "Out",
     "desc": "DE · 21 tackles"
    },
    {
@@ -1120,11 +1129,11 @@
     "col": "Florida",
     "st": [
      [
-      "23",
+      "24",
       "Tackles"
      ]
     ],
-    "desc": "DT · 23 tackles"
+    "desc": "DT · 24 tackles"
    },
    {
     "u": "def",
@@ -1140,11 +1149,11 @@
     "col": "NC State",
     "st": [
      [
-      "37",
+      "39",
       "Tackles"
      ]
     ],
-    "desc": "DT · 37 tackles"
+    "desc": "DT · 39 tackles"
    },
    {
     "u": "def",
@@ -1164,6 +1173,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable · Knee",
     "desc": "DE · 2.0 sacks"
    },
    {
@@ -1180,11 +1190,11 @@
     "col": "Notre Dame",
     "st": [
      [
-      "9",
+      "12",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 9 tackles"
+    "desc": "OLB · 12 tackles"
    },
    {
     "u": "def",
@@ -1200,11 +1210,11 @@
     "col": "Duke",
     "st": [
      [
-      "19",
+      "23",
       "Tackles"
      ]
     ],
-    "desc": "MLB · 19 tackles"
+    "desc": "MLB · 23 tackles"
    },
    {
     "u": "def",
@@ -1220,11 +1230,11 @@
     "col": "Vanderbilt",
     "st": [
      [
-      "16",
+      "17",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 16 tackles"
+    "desc": "OLB · 17 tackles"
    },
    {
     "u": "def",
@@ -1253,15 +1263,15 @@
   "receiving": [
    [
     "Ja'Marr Chase",
-    1297
+    1327
    ],
    [
     "Tee Higgins",
-    1009
+    1012
    ],
    [
     "Mike Gesicki",
-    400
+    411
    ],
    [
     "Chase Brown",
@@ -1269,7 +1279,7 @@
    ],
    [
     "Dohnte Meyers",
-    282
+    284
    ]
   ],
   "rushing": [
@@ -1279,77 +1289,57 @@
    ],
    [
     "Samaje Perine",
-    319
+    456
    ],
    [
     "Joe Burrow",
-    138
-   ],
-   [
-    "Dohnte Meyers",
-    42
+    146
    ],
    [
     "Tahj Brooks",
-    39
+    58
+   ],
+   [
+    "Dohnte Meyers",
+    45
    ]
   ]
  },
  "kpis": [
   [
-   "376.3",
+   "372.1",
    "passing yards per game"
   ],
   [
-   "86.9",
+   "93.7",
    "rushing yards per game"
   ],
   [
-   "36",
+   "37",
    "sacks by the defense"
   ],
   [
-   "17",
-   "takeaways (8 INT, 9 fumble recoveries)"
+   "22",
+   "takeaways (12 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "9-5",
-   "current record after week 15"
-  ],
-  [
-   "26.9 ppg",
-   "average points scored per game"
-  ],
-  [
-   "36",
-   "sacks recorded by the defense"
-  ],
-  [
-   "95.8%",
-   "field goal percentage (23 of 24)"
-  ],
-  [
-   "5-1",
-   "home record"
-  ],
-  [
-   "4-4",
-   "road record"
-  ],
-  [
-   "+61",
-   "point differential (377 scored, 316 allowed)"
+   "+79",
+   "point differential (418 scored, 339 allowed)"
   ],
   [
    "5–1",
    "at home"
   ],
   [
-   "4–4",
+   "5–4",
    "on the road"
+  ],
+  [
+   "96.2%",
+   "field goals made (25 of 26)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

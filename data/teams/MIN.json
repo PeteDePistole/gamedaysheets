@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T23:46:05+02:00",
+  "updated": "2026-12-27T03:17:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 loss to Detroit drops Vikings to 10‑4",
@@ -28,7 +28,7 @@
   "opp": "WAS",
   "title": "Washington Commanders (6–7–1)",
   "when": "Sat, Dec 26 · 8:00 PM ET · NFL Net",
-  "short": "SAT 12/26",
+  "short": "LIVE",
   "kick": "2026-12-27T01:00Z"
  },
  "games": [
@@ -223,7 +223,7 @@
    "wk": 16,
    "opp": "WAS",
    "id": "401873147",
-   "label": "SAT 12/26",
+   "label": "LIVE",
    "kick": "2026-12-27T01:00Z",
    "upcoming": true,
    "head": "Vikings aim to rebound vs. Commanders in season finale",
@@ -816,7 +816,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 93,
    "y": 44,
    "bk": "Zemaiah Vaughn"
@@ -1214,6 +1214,7 @@
     "exp": 3,
     "col": "Michigan",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "ILB"
    },
    {

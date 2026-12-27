@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T23:46:05+02:00",
+  "updated": "2026-12-27T03:17:05+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Denver 30‑31, dropping to 5‑9",
@@ -557,7 +557,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "–"
+   "bk": "Brandon Cleveland"
   },
   {
    "u": "def",
@@ -1075,6 +1075,21 @@
   "def": [
    {
     "u": "def",
+    "n": 90,
+    "name": "Brandon Cleveland",
+    "short": "Cleveland",
+    "pos": "DE",
+    "role": "Defensive end",
+    "age": 22,
+    "ht": "6'4",
+    "wt": 315,
+    "exp": 0,
+    "col": "NC State",
+    "st": [],
+    "desc": "DE"
+   },
+   {
+    "u": "def",
     "n": 72,
     "name": "Chris Williams",
     "short": "Williams",
@@ -1211,21 +1226,6 @@
      ]
     ],
     "desc": "CB · 27 tackles"
-   },
-   {
-    "u": "def",
-    "n": 43,
-    "name": "Dalton Johnson",
-    "short": "Johnson",
-    "pos": "SS",
-    "role": "Strong safety",
-    "age": 23,
-    "ht": "5'11",
-    "wt": 198,
-    "exp": 0,
-    "col": "Arizona",
-    "st": [],
-    "desc": "SS"
    }
   ],
   "st": []
