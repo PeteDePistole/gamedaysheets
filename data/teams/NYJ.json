@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T03:17:05+02:00",
+  "updated": "2026-12-27T06:01:33+02:00",
   "status": "Before Week 16",
   "changes": [
    "Jets beat Arizona 35‑14 to improve to 5‑9",
@@ -373,21 +373,20 @@
   },
   {
    "u": "off",
-   "n": 64,
-   "name": "Dylan Parham",
-   "short": "Parham",
+   "n": 67,
+   "name": "Jordan Meredith",
+   "short": "Meredith",
    "pos": "LG",
    "role": "Left guard",
-   "age": 27,
-   "ht": "6'3",
-   "wt": 311,
-   "exp": 5,
-   "col": "Memphis",
+   "age": 28,
+   "ht": "6'2",
+   "wt": 301,
+   "exp": 4,
+   "col": "Western Kentucky",
    "st": [],
-   "inj": "Doubtful · knee",
    "x": 40,
    "y": 48,
-   "bk": "Jordan Meredith"
+   "bk": "Dylan Parham"
   },
   {
    "u": "off",
@@ -404,7 +403,7 @@
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Jordan Meredith"
+   "bk": "–"
   },
   {
    "u": "off",
@@ -421,7 +420,7 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Jordan Meredith"
+   "bk": "–"
   },
   {
    "u": "off",
@@ -994,17 +993,18 @@
    },
    {
     "u": "off",
-    "n": 67,
-    "name": "Jordan Meredith",
-    "short": "Meredith",
+    "n": 64,
+    "name": "Dylan Parham",
+    "short": "Parham",
     "pos": "LG",
     "role": "Left guard",
-    "age": 28,
-    "ht": "6'2",
-    "wt": 301,
-    "exp": 4,
-    "col": "Western Kentucky",
+    "age": 27,
+    "ht": "6'3",
+    "wt": 311,
+    "exp": 5,
+    "col": "Memphis",
     "st": [],
+    "inj": "Doubtful · knee",
     "desc": "LG"
    },
    {
