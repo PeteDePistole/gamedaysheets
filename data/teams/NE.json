@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 win at Kansas City moves Patriots to 8‑6",
@@ -28,7 +28,7 @@
   "opp": "NYJ",
   "title": "New York Jets (5–9)",
   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -223,7 +223,7 @@
    "wk": 16,
    "opp": "@NYJ",
    "id": "401873151",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Patriots seek wild‑card push at Jets in season‑ending divisional clash",
@@ -283,7 +283,6 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable",
    "x": 50,
    "y": 70,
    "bk": "Behren Morton",
@@ -319,7 +318,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 62,
    "y": 71,
    "bk": "Corey Kiner",
@@ -807,7 +805,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Illness",
    "x": 93,
    "y": 44,
    "bk": "Channing Canada"
@@ -977,6 +974,7 @@
     "exp": 0,
     "col": "Texas A&M",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "LT"
    },
    {
@@ -1091,6 +1089,7 @@
     "exp": 2,
     "col": "Arkansas",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "NT"
    },
    {

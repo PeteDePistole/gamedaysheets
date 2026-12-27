@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Falcons beat Washington 22‑21 to improve to 4‑10",
@@ -29,7 +29,7 @@
   "opp": "TB",
   "title": "Tampa Bay Buccaneers (5–9)",
   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -221,7 +221,7 @@
    "wk": 16,
    "opp": "TB",
    "id": "401873146",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Falcons host Buccaneers in a late‑season NFC South showdown",
@@ -648,7 +648,7 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Josh Woods",
+   "bk": "Brian Asamoah II",
    "note": "Led the linebacking corps with 95 tackles and 1.5 sacks."
   },
   {
@@ -675,7 +675,7 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Brian Asamoah II"
+   "bk": "Jamal Hill"
   },
   {
    "u": "def",
@@ -697,7 +697,7 @@
    ],
    "x": 80,
    "y": 40,
-   "bk": "Yasir Abdullah"
+   "bk": "Samson Ebukam"
   },
   {
    "u": "def",
@@ -776,7 +776,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Delarrin Turner-Yell"
+   "bk": "Billy Bowman Jr."
   },
   {
    "u": "def",
@@ -796,7 +796,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Out · Ankle",
    "x": 93,
    "y": 44,
    "bk": "Mike Hughes"
@@ -992,6 +992,7 @@
     "exp": 2,
     "col": "Texas",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "LT"
    },
    {
@@ -1155,26 +1156,6 @@
    },
    {
     "u": "def",
-    "n": 42,
-    "name": "Josh Woods",
-    "short": "Woods",
-    "pos": "ILB",
-    "role": "Inside linebacker",
-    "age": 30,
-    "ht": "6'1",
-    "wt": 235,
-    "exp": 7,
-    "col": "Maryland",
-    "st": [
-     [
-      "22",
-      "Tackles"
-     ]
-    ],
-    "desc": "ILB · 22 tackles"
-   },
-   {
-    "u": "def",
     "n": 41,
     "name": "Brian Asamoah II",
     "short": "Asamoah II",
@@ -1195,18 +1176,42 @@
    },
    {
     "u": "def",
-    "n": 22,
-    "name": "Yasir Abdullah",
-    "short": "Abdullah",
+    "n": 45,
+    "name": "Jamal Hill",
+    "short": "Hill",
+    "pos": "ILB",
+    "role": "Inside linebacker",
+    "age": 25,
+    "ht": "6'0",
+    "wt": 227,
+    "exp": 3,
+    "col": "Oregon",
+    "st": [],
+    "desc": "ILB"
+   },
+   {
+    "u": "def",
+    "n": 52,
+    "name": "Samson Ebukam",
+    "short": "Ebukam",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 26,
-    "ht": "6'1",
-    "wt": 240,
-    "exp": 4,
-    "col": "Louisville",
-    "st": [],
-    "desc": "OLB"
+    "age": 31,
+    "ht": "6'3",
+    "wt": 245,
+    "exp": 10,
+    "col": "Eastern Washington",
+    "st": [
+     [
+      "14",
+      "Tackles"
+     ],
+     [
+      "2.5",
+      "Sacks"
+     ]
+    ],
+    "desc": "OLB · 14 tackles"
    },
    {
     "u": "def",

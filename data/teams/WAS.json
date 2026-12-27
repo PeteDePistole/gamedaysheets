@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat MIN 17–10; now 7–7–1"
@@ -461,7 +461,7 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Jaden Bradley",
+   "bk": "Van Jefferson",
    "note": "Leads the team with 649 receiving yards and 59 catches."
   },
   {
@@ -492,7 +492,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Van Jefferson",
+   "bk": "Jaden Bradley",
    "note": "Caught a 21‑yard TD pass in week 15, his first game back from a meniscus injury."
   },
   {
@@ -1025,30 +1025,6 @@
    },
    {
     "u": "off",
-    "n": 86,
-    "name": "Jaden Bradley",
-    "short": "Bradley",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 23,
-    "ht": "6'4",
-    "wt": 195,
-    "exp": 0,
-    "col": "UNLV",
-    "st": [
-     [
-      "20",
-      "Receiving yards"
-     ],
-     [
-      "2",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 20 rec yds"
-   },
-   {
-    "u": "off",
     "n": 12,
     "name": "Van Jefferson",
     "short": "Jefferson",
@@ -1074,6 +1050,30 @@
      ]
     ],
     "desc": "WR · 89 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 86,
+    "name": "Jaden Bradley",
+    "short": "Bradley",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 23,
+    "ht": "6'4",
+    "wt": 195,
+    "exp": 0,
+    "col": "UNLV",
+    "st": [
+     [
+      "20",
+      "Receiving yards"
+     ],
+     [
+      "2",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 20 rec yds"
    },
    {
     "u": "off",

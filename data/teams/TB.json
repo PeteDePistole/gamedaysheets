@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 5‑9 after loss to Saints",
@@ -29,7 +29,7 @@
   "opp": "ATL",
   "title": "Atlanta Falcons (4–10)",
   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -225,7 +225,7 @@
    "wk": 16,
    "opp": "@ATL",
    "id": "401873146",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Bucs aim to bounce back at Falcons",
@@ -656,7 +656,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Ankle",
    "x": 40,
    "y": 56,
    "bk": "Christian Rozeboom"
@@ -1012,7 +1011,6 @@
     "exp": 7,
     "col": "Vanderbilt",
     "st": [],
-    "inj": "Questionable",
     "desc": "LT"
    },
    {
@@ -1091,7 +1089,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Injured reserve (IR) · Left Ankle",
+    "inj": "Injured reserve (IR)",
     "desc": "WR · 3 rec yds"
    }
   ],
@@ -1251,6 +1249,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable · Neck",
     "desc": "OLB · 34 tackles"
    },
    {

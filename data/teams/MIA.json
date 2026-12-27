@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Loss to Green Bay 7‑28 drops Miami to 1‑13",
@@ -29,7 +29,7 @@
   "opp": "LAC",
   "title": "Los Angeles Chargers (2–12)",
   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -224,7 +224,7 @@
    "wk": 16,
    "opp": "LAC",
    "id": "401873150",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Dolphins seek first win vs Chargers at home",
@@ -407,20 +407,21 @@
   },
   {
    "u": "off",
-   "n": 62,
-   "name": "Jarrett Kingston",
-   "short": "Kingston",
+   "n": 71,
+   "name": "Jonah Savaiinaea",
+   "short": "Savaiinaea",
    "pos": "RG",
    "role": "Right guard",
-   "age": 27,
-   "ht": "6'4",
-   "wt": 308,
-   "exp": 3,
-   "col": "USC",
+   "age": 22,
+   "ht": "6'5",
+   "wt": 326,
+   "exp": 2,
+   "col": "Arizona",
    "st": [],
+   "inj": "Out · ankle",
    "x": 60,
    "y": 48,
-   "bk": "Christian Haynes"
+   "bk": "Jarrett Kingston"
   },
   {
    "u": "off",
@@ -437,7 +438,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Alan Herron"
+   "bk": "Caedan Wallace"
   },
   {
    "u": "off",
@@ -657,7 +658,7 @@
    ],
    "x": 30,
    "y": 58,
-   "bk": "Trey Moore"
+   "bk": "Jackson Woodard"
   },
   {
    "u": "def",
@@ -710,7 +711,7 @@
    ],
    "x": 70,
    "y": 58,
-   "bk": "Jackson Woodard"
+   "bk": "Trey Moore"
   },
   {
    "u": "def",
@@ -732,7 +733,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Darrell Baker Jr."
+   "bk": "Marcellas Dial Jr."
   },
   {
    "u": "def",
@@ -804,10 +805,10 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Out · Knee",
    "x": 93,
    "y": 40,
-   "bk": "Marcellas Dial Jr."
+   "bk": "Darrell Baker Jr."
   },
   {
    "u": "st",
@@ -999,6 +1000,21 @@
    },
    {
     "u": "off",
+    "n": 62,
+    "name": "Jarrett Kingston",
+    "short": "Kingston",
+    "pos": "LG",
+    "role": "Left guard",
+    "age": 27,
+    "ht": "6'4",
+    "wt": 308,
+    "exp": 3,
+    "col": "USC",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
     "n": 60,
     "name": "Andrew Meyer",
     "short": "Meyer",
@@ -1011,36 +1027,6 @@
     "col": "UTEP",
     "st": [],
     "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 64,
-    "name": "Christian Haynes",
-    "short": "Haynes",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 26,
-    "ht": "6'3",
-    "wt": 317,
-    "exp": 3,
-    "col": "UConn",
-    "st": [],
-    "desc": "RG"
-   },
-   {
-    "u": "off",
-    "n": 70,
-    "name": "Alan Herron",
-    "short": "Herron",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 23,
-    "ht": "6'3",
-    "wt": 308,
-    "exp": 0,
-    "col": "Maryland",
-    "st": [],
-    "desc": "RT"
    },
    {
     "u": "off",
@@ -1069,6 +1055,31 @@
      ]
     ],
     "desc": "WR · 174 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 88,
+    "name": "Jalen Reagor",
+    "short": "Reagor",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 27,
+    "ht": "5'11",
+    "wt": 197,
+    "exp": 7,
+    "col": "TCU",
+    "st": [
+     [
+      "6",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "inj": "Out · Groin",
+    "desc": "WR · 6 rec yds"
    }
   ],
   "def": [
@@ -1154,22 +1165,6 @@
    },
    {
     "u": "def",
-    "n": 17,
-    "name": "Trey Moore",
-    "short": "Moore",
-    "pos": "OLB",
-    "role": "Outside linebacker / edge",
-    "age": 23,
-    "ht": "6'2",
-    "wt": 243,
-    "exp": 0,
-    "col": "Texas",
-    "st": [],
-    "inj": "Questionable · Ankle",
-    "desc": "OLB"
-   },
-   {
-    "u": "def",
     "n": 42,
     "name": "Jackson Woodard",
     "short": "Woodard",
@@ -1190,23 +1185,33 @@
    },
    {
     "u": "def",
-    "n": 22,
-    "name": "Darrell Baker Jr.",
-    "short": "Baker Jr.",
+    "n": 17,
+    "name": "Trey Moore",
+    "short": "Moore",
+    "pos": "OLB",
+    "role": "Outside linebacker / edge",
+    "age": 23,
+    "ht": "6'2",
+    "wt": 243,
+    "exp": 0,
+    "col": "Texas",
+    "st": [],
+    "desc": "OLB"
+   },
+   {
+    "u": "def",
+    "n": 24,
+    "name": "Marcellas Dial Jr.",
+    "short": "Dial Jr.",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 28,
-    "ht": "6'1",
+    "age": 26,
+    "ht": "6'0",
     "wt": 190,
-    "exp": 4,
-    "col": "Georgia Southern",
-    "st": [
-     [
-      "5",
-      "Tackles"
-     ]
-    ],
-    "desc": "CB · 5 tackles"
+    "exp": 3,
+    "col": "South Carolina",
+    "st": [],
+    "desc": "CB"
    },
    {
     "u": "def",
@@ -1234,7 +1239,7 @@
       "Interceptions"
      ]
     ],
-    "inj": "Out · Neck",
+    "inj": "Out",
     "desc": "SS · 40 tackles"
    }
   ],

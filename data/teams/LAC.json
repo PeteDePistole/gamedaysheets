@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record fell to 2‑12, still 0‑7 at home",
@@ -28,7 +28,7 @@
   "opp": "MIA",
   "title": "Miami Dolphins (1–13)",
   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -222,7 +222,7 @@
    "wk": 16,
    "opp": "@MIA",
    "id": "401873150",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Chargers head to Miami to try to snap home losing streak",
@@ -344,7 +344,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Foot",
    "x": 80,
    "y": 48,
    "bk": "Charlie Kolar"
@@ -657,7 +656,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out",
    "x": 40,
    "y": 56,
    "bk": "Troy Dye"

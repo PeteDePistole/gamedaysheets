@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to WAS 10–17; now 10–5"
@@ -289,38 +289,37 @@
   },
   {
    "u": "off",
-   "n": 27,
-   "name": "Jordan Mason",
-   "short": "Mason",
+   "n": 33,
+   "name": "Aaron Jones Sr.",
+   "short": "Jones Sr.",
    "pos": "RB",
    "role": "Running back",
-   "age": 27,
-   "ht": "5'11",
-   "wt": 230,
-   "exp": 5,
-   "col": "Georgia Tech",
+   "age": 32,
+   "ht": "5'10",
+   "wt": 208,
+   "exp": 10,
+   "col": "UTEP",
    "st": [
     [
-     "508",
+     "784",
      "Rushing yards"
     ],
     [
-     "4",
+     "5",
      "Rushing TDs"
     ],
     [
-     "8",
+     "33",
      "Receptions"
     ],
     [
-     "30",
+     "236",
      "Receiving yards"
     ]
    ],
    "x": 62,
    "y": 71,
-   "bk": "Aaron Jones Sr.",
-   "note": "Rushed for 456 yards and four touchdowns on the season."
+   "bk": "Jordan Mason"
   },
   {
    "u": "off",
@@ -939,35 +938,36 @@
    },
    {
     "u": "off",
-    "n": 33,
-    "name": "Aaron Jones Sr.",
-    "short": "Jones Sr.",
+    "n": 27,
+    "name": "Jordan Mason",
+    "short": "Mason",
     "pos": "RB",
     "role": "Running back",
-    "age": 32,
-    "ht": "5'10",
-    "wt": 208,
-    "exp": 10,
-    "col": "UTEP",
+    "age": 27,
+    "ht": "5'11",
+    "wt": 230,
+    "exp": 5,
+    "col": "Georgia Tech",
     "st": [
      [
-      "784",
+      "508",
       "Rushing yards"
      ],
      [
-      "5",
+      "4",
       "Rushing TDs"
      ],
      [
-      "33",
+      "8",
       "Receptions"
      ],
      [
-      "236",
+      "30",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 784 rush yds"
+    "desc": "RB · 508 rush yds",
+    "note": "Rushed for 456 yards and four touchdowns on the season."
    },
    {
     "u": "off",

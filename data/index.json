@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:46:07+02:00",
+ "updated": "2026-12-27T20:56:48+02:00",
  "season": 2026,
  "teams": [
   {
@@ -426,42 +426,60 @@
     "home": "ATL",
     "away": "TB",
     "tv": "CBS",
-    "state": "pre"
+    "state": "in",
+    "hs": 3,
+    "as": 13,
+    "detail": "7:32 - 2nd"
    },
    {
     "date": "2026-12-27T18:00Z",
     "home": "MIA",
     "away": "LAC",
     "tv": "Fox",
-    "state": "pre"
+    "state": "in",
+    "hs": 7,
+    "as": 6,
+    "detail": "8:25 - 2nd"
    },
    {
     "date": "2026-12-27T18:00Z",
     "home": "NO",
     "away": "ARI",
     "tv": "Fox",
-    "state": "pre"
+    "state": "in",
+    "hs": 14,
+    "as": 3,
+    "detail": "12:48 - 2nd"
    },
    {
     "date": "2026-12-27T18:00Z",
     "home": "NYJ",
     "away": "NE",
     "tv": "CBS",
-    "state": "pre"
+    "state": "in",
+    "hs": 7,
+    "as": 0,
+    "detail": "6:08 - 2nd"
    },
    {
     "date": "2026-12-27T18:00Z",
     "home": "PIT",
     "away": "CAR",
     "tv": "Fox",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 0,
+    "detail": "8:38 - 2nd"
    },
    {
     "date": "2026-12-27T18:00Z",
     "home": "BAL",
     "away": "CLE",
     "tv": "CBS",
-    "state": "pre"
+    "state": "in",
+    "hs": 10,
+    "as": 6,
+    "detail": "9:45 - 2nd"
    },
    {
     "date": "2026-12-27T21:05Z",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Giants improved to 8‑5‑1 after beating the Browns",
@@ -375,20 +375,21 @@
   },
   {
    "u": "off",
-   "n": 67,
-   "name": "Josh Sills",
-   "short": "Sills",
+   "n": 76,
+   "name": "Jon Runyan",
+   "short": "Runyan",
    "pos": "LG",
    "role": "Left guard",
-   "age": 28,
-   "ht": "6'6",
-   "wt": 325,
-   "exp": 3,
-   "col": "Oklahoma State",
+   "age": 29,
+   "ht": "6'4",
+   "wt": 307,
+   "exp": 7,
+   "col": "Michigan",
    "st": [],
+   "inj": "Out · ankle",
    "x": 40,
    "y": 48,
-   "bk": "Jon Runyan"
+   "bk": "Josh Sills"
   },
   {
    "u": "off",
@@ -422,7 +423,7 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "Aaron Stinnie"
+   "bk": "Josh Sills"
   },
   {
    "u": "off",
@@ -1008,18 +1009,17 @@
    },
    {
     "u": "off",
-    "n": 76,
-    "name": "Jon Runyan",
-    "short": "Runyan",
+    "n": 67,
+    "name": "Josh Sills",
+    "short": "Sills",
     "pos": "LG",
     "role": "Left guard",
-    "age": 29,
-    "ht": "6'4",
-    "wt": 307,
-    "exp": 7,
-    "col": "Michigan",
+    "age": 28,
+    "ht": "6'6",
+    "wt": 325,
+    "exp": 3,
+    "col": "Oklahoma State",
     "st": [],
-    "inj": "Out · ankle",
     "desc": "LG"
    },
    {
@@ -1036,21 +1036,6 @@
     "col": "Illinois",
     "st": [],
     "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 64,
-    "name": "Aaron Stinnie",
-    "short": "Stinnie",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 32,
-    "ht": "6'3",
-    "wt": 312,
-    "exp": 9,
-    "col": "James Madison",
-    "st": [],
-    "desc": "RG"
    },
    {
     "u": "off",
@@ -1075,6 +1060,22 @@
      ]
     ],
     "desc": "WR · 4 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 82,
+    "name": "Calvin Austin III",
+    "short": "Austin III",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 27,
+    "ht": "5'9",
+    "wt": 162,
+    "exp": 5,
+    "col": "Memphis",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR"
    }
   ],
   "def": [

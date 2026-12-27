@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to Giants 13-21, record now 8-6",
@@ -28,7 +28,7 @@
   "opp": "BAL",
   "title": "Baltimore Ravens (4–9–1)",
   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -224,7 +224,7 @@
    "wk": 16,
    "opp": "@BAL",
    "id": "401873149",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Browns seek bounce‑back at Ravens",
@@ -436,7 +436,6 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
-   "inj": "Questionable · – knee",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones"
@@ -766,7 +765,7 @@
    ],
    "x": 64,
    "y": 76,
-   "bk": "Emmanuel McNeil-Warren"
+   "bk": "Daniel Thomas"
   },
   {
    "u": "def",
@@ -796,7 +795,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Daniel Thomas"
+   "bk": "Emmanuel McNeil-Warren"
   },
   {
    "u": "def",
@@ -1084,6 +1083,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out",
     "desc": "DE · 7 tackles"
    },
    {
@@ -1196,7 +1196,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR) · Right Lower Leg",
+    "inj": "Injured reserve (IR)",
     "desc": "MLB · 120 tackles"
    },
    {
@@ -1212,6 +1212,7 @@
     "exp": 0,
     "col": "Alabama",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "OLB"
    },
    {

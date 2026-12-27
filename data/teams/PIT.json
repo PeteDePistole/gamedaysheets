@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Steelers tied Baltimore 13-13 in overtime (week 15)",
@@ -26,7 +26,7 @@
   "opp": "CAR",
   "title": "Carolina Panthers (8–6)",
   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -222,7 +222,7 @@
    "wk": 16,
    "opp": "CAR",
    "id": "401873144",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Steelers host Panthers in a must‑win for AFC North hopes",
@@ -330,7 +330,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out",
    "x": 80,
    "y": 48,
    "bk": "Darnell Washington",
@@ -1051,6 +1051,7 @@
     "exp": 0,
     "col": "Iowa",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "WR"
    }
   ],

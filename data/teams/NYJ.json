@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Jets beat Arizona 35‑14 to improve to 5‑9",
@@ -28,7 +28,7 @@
   "opp": "NE",
   "title": "New England Patriots (8–6)",
   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -224,7 +224,7 @@
    "wk": 16,
    "opp": "NE",
    "id": "401873151",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Jets host Patriots in AFC East showdown at MetLife",
@@ -284,6 +284,7 @@
      "Rushing yards"
     ]
    ],
+   "inj": "Questionable · Left Knee",
    "x": 50,
    "y": 70,
    "bk": "Cade Klubnik",
@@ -373,20 +374,21 @@
   },
   {
    "u": "off",
-   "n": 67,
-   "name": "Jordan Meredith",
-   "short": "Meredith",
+   "n": 64,
+   "name": "Dylan Parham",
+   "short": "Parham",
    "pos": "LG",
    "role": "Left guard",
-   "age": 28,
-   "ht": "6'2",
-   "wt": 301,
-   "exp": 4,
-   "col": "Western Kentucky",
+   "age": 27,
+   "ht": "6'3",
+   "wt": 311,
+   "exp": 5,
+   "col": "Memphis",
    "st": [],
+   "inj": "Out · knee",
    "x": 40,
    "y": 48,
-   "bk": "Dylan Parham"
+   "bk": "Jordan Meredith"
   },
   {
    "u": "off",
@@ -403,7 +405,7 @@
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "–"
+   "bk": "Jordan Meredith"
   },
   {
    "u": "off",
@@ -420,7 +422,7 @@
    "st": [],
    "x": 60,
    "y": 48,
-   "bk": "–"
+   "bk": "Jordan Meredith"
   },
   {
    "u": "off",
@@ -552,7 +554,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Hamstring",
    "x": 26,
    "y": 40,
    "bk": "Joseph Ossai",
@@ -685,6 +686,7 @@
    "exp": 3,
    "col": "Kentucky",
    "st": [],
+   "inj": "Out · Coach's Decision",
    "x": 70,
    "y": 58,
    "bk": "Kiko Mauigoa"
@@ -993,18 +995,17 @@
    },
    {
     "u": "off",
-    "n": 64,
-    "name": "Dylan Parham",
-    "short": "Parham",
+    "n": 67,
+    "name": "Jordan Meredith",
+    "short": "Meredith",
     "pos": "LG",
     "role": "Left guard",
-    "age": 27,
-    "ht": "6'3",
-    "wt": 311,
-    "exp": 5,
-    "col": "Memphis",
+    "age": 28,
+    "ht": "6'2",
+    "wt": 301,
+    "exp": 4,
+    "col": "Western Kentucky",
     "st": [],
-    "inj": "Doubtful · knee",
     "desc": "LG"
    },
    {
@@ -1072,6 +1073,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "WR · 46 rec yds"
    }
   ],
@@ -1206,6 +1208,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out",
     "desc": "MLB · 9 tackles"
    },
    {

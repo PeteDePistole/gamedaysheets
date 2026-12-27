@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
@@ -27,7 +27,7 @@
   "opp": "CLE",
   "title": "Cleveland Browns (8–6)",
   "when": "Sun, Dec 27 · 1:00 PM ET · CBS",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -227,7 +227,7 @@
    "wk": 16,
    "opp": "CLE",
    "id": "401873149",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Ravens host Browns in final home game, fight for pride",
@@ -729,7 +729,7 @@
    "inj": "Out · concussion",
    "x": 7,
    "y": 44,
-   "bk": "Chidobe Awuzie"
+   "bk": "T.J. Tampa"
   },
   {
    "u": "def",
@@ -752,7 +752,7 @@
    "inj": "Out",
    "x": 64,
    "y": 74,
-   "bk": "Keondre Jackson"
+   "bk": "K'Von Wallace"
   },
   {
    "u": "def",
@@ -798,10 +798,9 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Concussion",
    "x": 93,
    "y": 44,
-   "bk": "T.J. Tampa"
+   "bk": "Chidobe Awuzie"
   },
   {
    "u": "st",
@@ -857,7 +856,7 @@
   },
   {
    "u": "st",
-   "n": 81,
+   "n": 18,
    "name": "Devin Duvernay",
    "short": "Duvernay",
    "pos": "KR/PR",
@@ -991,6 +990,7 @@
     "exp": 2,
     "col": "LSU",
     "st": [],
+    "inj": "Out",
     "desc": "LG"
    },
    {
@@ -1082,6 +1082,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "NT · 13 tackles"
    },
    {
@@ -1121,7 +1122,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR) · Foot",
+    "inj": "Injured reserve (IR)",
     "desc": "OLB · 47 tackles",
     "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
    },
@@ -1191,23 +1192,27 @@
    },
    {
     "u": "def",
-    "n": 3,
-    "name": "Chidobe Awuzie",
-    "short": "Awuzie",
+    "n": 27,
+    "name": "T.J. Tampa",
+    "short": "Tampa",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 31,
-    "ht": "5'11",
-    "wt": 202,
-    "exp": 10,
-    "col": "Colorado",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 199,
+    "exp": 3,
+    "col": "Iowa State",
     "st": [
      [
-      "17",
+      "31",
       "Tackles"
+     ],
+     [
+      "1",
+      "Interceptions"
      ]
     ],
-    "desc": "CB · 17 tackles"
+    "desc": "CB · 31 tackles"
    }
   ],
   "st": []

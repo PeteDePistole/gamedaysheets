@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Record improved to 13-1, extending winning streak to seven games",
@@ -408,20 +408,21 @@
   },
   {
    "u": "off",
-   "n": 62,
-   "name": "Austen Pleasants",
-   "short": "Pleasants",
+   "n": 77,
+   "name": "Dominick Puni",
+   "short": "Puni",
    "pos": "RG",
    "role": "Right guard",
-   "age": 29,
-   "ht": "6'7",
-   "wt": 330,
-   "exp": 2,
-   "col": "Ohio",
+   "age": 26,
+   "ht": "6'5",
+   "wt": 313,
+   "exp": 3,
+   "col": "Kansas",
    "st": [],
+   "inj": "Out · Knee",
    "x": 60,
    "y": 48,
-   "bk": "Dominick Puni"
+   "bk": "Austen Pleasants"
   },
   {
    "u": "off",
@@ -438,7 +439,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Enrique Cruz Jr."
+   "bk": "Austen Pleasants"
   },
   {
    "u": "off",
@@ -1038,34 +1039,18 @@
    },
    {
     "u": "off",
-    "n": 77,
-    "name": "Dominick Puni",
-    "short": "Puni",
+    "n": 62,
+    "name": "Austen Pleasants",
+    "short": "Pleasants",
     "pos": "RG",
     "role": "Right guard",
-    "age": 26,
-    "ht": "6'5",
-    "wt": 313,
-    "exp": 3,
-    "col": "Kansas",
+    "age": 29,
+    "ht": "6'7",
+    "wt": 330,
+    "exp": 2,
+    "col": "Ohio",
     "st": [],
-    "inj": "Out · Knee",
     "desc": "RG"
-   },
-   {
-    "u": "off",
-    "n": 69,
-    "name": "Enrique Cruz Jr.",
-    "short": "Cruz Jr.",
-    "pos": "RT",
-    "role": "Right tackle",
-    "age": 23,
-    "ht": "6'5",
-    "wt": 313,
-    "exp": 0,
-    "col": "Kansas",
-    "st": [],
-    "desc": "RT"
    },
    {
     "u": "off",
@@ -1094,6 +1079,34 @@
      ]
     ],
     "desc": "WR · 122 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 84,
+    "name": "Brandin Cooks",
+    "short": "Cooks",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 33,
+    "ht": "5'10",
+    "wt": 189,
+    "exp": 13,
+    "col": "Oregon State",
+    "st": [
+     [
+      "58",
+      "Receiving yards"
+     ],
+     [
+      "5",
+      "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
+     ]
+    ],
+    "desc": "WR · 58 rec yds"
    }
   ],
   "def": [

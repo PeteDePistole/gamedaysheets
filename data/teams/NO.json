@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T17:46:07+02:00",
+  "updated": "2026-12-27T20:56:48+02:00",
   "status": "Before Week 16",
   "changes": [
    "Beat Tampa Bay 32‑20 to snap a four‑game skid",
@@ -29,7 +29,7 @@
   "opp": "ARI",
   "title": "Arizona Cardinals (4–10)",
   "when": "Sun, Dec 27 · 1:00 PM ET · Fox",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-27T18:00Z"
  },
  "games": [
@@ -227,7 +227,7 @@
    "wk": 16,
    "opp": "ARI",
    "id": "401873148",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-27T18:00Z",
    "upcoming": true,
    "head": "Saints host Cardinals in NFC South showdown",
@@ -561,29 +561,29 @@
   },
   {
    "u": "def",
-   "n": 93,
-   "name": "Nathan Shepherd",
-   "short": "Shepherd",
+   "n": 97,
+   "name": "Khristian Boyd",
+   "short": "Boyd",
    "pos": "NT",
    "role": "Nose tackle",
-   "age": 33,
-   "ht": "6'4",
-   "wt": 315,
-   "exp": 9,
-   "col": "Fort Hays",
+   "age": 26,
+   "ht": "6'2",
+   "wt": 320,
+   "exp": 3,
+   "col": "Northern Iowa",
    "st": [
     [
-     "20",
+     "33",
      "Tackles"
     ],
     [
-     "0.5",
+     "2.0",
      "Sacks"
     ]
    ],
    "x": 50,
    "y": 40,
-   "bk": "Khristian Boyd"
+   "bk": "John Ridgeway III"
   },
   {
    "u": "def",
@@ -665,29 +665,29 @@
   },
   {
    "u": "def",
-   "n": 20,
-   "name": "Pete Werner",
-   "short": "Werner",
+   "n": 28,
+   "name": "Danny Stutsman",
+   "short": "Stutsman",
    "pos": "ILB",
    "role": "Inside linebacker",
-   "age": 27,
+   "age": 23,
    "ht": "6'3",
-   "wt": 242,
-   "exp": 6,
-   "col": "Ohio State",
+   "wt": 233,
+   "exp": 2,
+   "col": "Oklahoma",
    "st": [
     [
-     "86",
+     "77",
      "Tackles"
     ],
     [
-     "2.0",
-     "Sacks"
+     "1",
+     "Interceptions"
     ]
    ],
    "x": 60,
    "y": 56,
-   "bk": "Danny Stutsman"
+   "bk": "Pete Werner"
   },
   {
    "u": "def",
@@ -818,7 +818,7 @@
    ],
    "x": 93,
    "y": 44,
-   "bk": "Martin Emerson Jr."
+   "bk": "Mike Reid"
   },
   {
    "u": "st",
@@ -1088,6 +1088,7 @@
       "Receiving TDs"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "WR · 78 rec yds"
    }
   ],
@@ -1118,27 +1119,23 @@
    },
    {
     "u": "def",
-    "n": 97,
-    "name": "Khristian Boyd",
-    "short": "Boyd",
+    "n": 95,
+    "name": "John Ridgeway III",
+    "short": "Ridgeway III",
     "pos": "NT",
     "role": "Nose tackle",
-    "age": 26,
-    "ht": "6'2",
-    "wt": 320,
-    "exp": 3,
-    "col": "Northern Iowa",
+    "age": 27,
+    "ht": "6'5",
+    "wt": 321,
+    "exp": 5,
+    "col": "Arkansas",
     "st": [
      [
-      "33",
+      "12",
       "Tackles"
-     ],
-     [
-      "2.0",
-      "Sacks"
      ]
     ],
-    "desc": "NT · 33 tackles"
+    "desc": "NT · 12 tackles"
    },
    {
     "u": "def",
@@ -1207,27 +1204,27 @@
    },
    {
     "u": "def",
-    "n": 28,
-    "name": "Danny Stutsman",
-    "short": "Stutsman",
+    "n": 20,
+    "name": "Pete Werner",
+    "short": "Werner",
     "pos": "ILB",
     "role": "Inside linebacker",
-    "age": 23,
+    "age": 27,
     "ht": "6'3",
-    "wt": 233,
-    "exp": 2,
-    "col": "Oklahoma",
+    "wt": 242,
+    "exp": 6,
+    "col": "Ohio State",
     "st": [
      [
-      "77",
+      "86",
       "Tackles"
      ],
      [
-      "1",
-      "Interceptions"
+      "2.0",
+      "Sacks"
      ]
     ],
-    "desc": "ILB · 77 tackles"
+    "desc": "ILB · 86 tackles"
    },
    {
     "u": "def",
