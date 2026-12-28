@@ -1,14 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-28T03:26:42+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Lost to Denver 30‑31, dropping to 5‑9",
-   "Maxx Crosby now listed as Questionable (right shoulder)",
-   "Jack Bech remains Out (concussion)",
-   "Bryce Cabeldue listed as Questionable (undisclosed)",
-   "Darrell Luter Jr. out (hamstring)",
-   "JJ Pegues out (elbow)"
+   "Week 16: Beat TEN 16–10; now 6–9",
+   "Tyler Linderbaum (C) now listed Questionable"
   ],
   "auto": true
  },
@@ -18,19 +14,19 @@
   "division": "AFC West",
   "coach": "Klint Kubiak",
   "season": 2026,
-  "record": "5–9",
-  "ppg": "24.2",
-  "papg": "29.4",
+  "record": "6–9",
+  "ppg": "23.7",
+  "papg": "28.1",
   "color": "#000000",
   "color2": "#a5acaf"
  },
  "next": {
-  "week": 16,
-  "opp": "TEN",
-  "title": "Tennessee Titans (3–11)",
-  "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
-  "short": "LIVE",
-  "kick": "2026-12-27T21:05Z"
+  "week": 17,
+  "opp": "ARI",
+  "title": "Arizona Cardinals (4–11)",
+  "when": "Sun, Jan 3 · 4:05 PM ET · CBS",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T21:05Z"
  },
  "games": [
   {
@@ -224,15 +220,13 @@
    "wk": 16,
    "opp": "TEN",
    "id": "401873152",
-   "label": "LIVE",
-   "kick": "2026-12-27T21:05Z",
-   "upcoming": true,
-   "head": "Raiders host Titans in final home game",
-   "when": "Sun, Dec 27 · 4:05 PM ET · Fox",
-   "preview": [
-    "The Raiders (5‑9) will try to snap a two‑game losing streak against the 3‑11 Titans on Sunday at Allegiant Stadium, with both teams fighting for pride in the AFC West and AFC South.",
-    "Key matchups include rookie quarterback Fernando Mendoza versus Titans’ Cam Ward, and a battle in the trenches between the Raiders’ O‑line (Kolton Miller, Spencer Burford) and Tennessee’s defensive line, notably John Franklin‑Myers, who is listed as questionable with a concussion.",
-    "Injuries to watch: Maxx Crosby remains questionable with a right‑shoulder issue, while the Titans will be without Carnell Tate (ankle) and have John Franklin‑Myers listed as questionable."
+   "pf": 16,
+   "pa": 10,
+   "head": "Fernando Mendoza throws for 241 yards",
+   "recap": [
+    "The Las Vegas Raiders beat the Tennessee Titans 16–10 at Allegiant Stadium.",
+    "Raiders: Fernando Mendoza 29/35, 241 yds; Ashton Jeanty 19 car, 101 yds, 1 TD; Brock Bowers 9 rec, 99 yds.",
+    "Record after the game: 6–9."
    ]
   },
   {
@@ -241,8 +235,13 @@
    "id": "401873168",
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:05Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 4:05 PM ET · CBS"
+   "upcoming": true,
+   "head": "at Arizona Cardinals (4–11)",
+   "when": "Sun, Jan 3 · 4:05 PM ET · CBS",
+   "preview": [
+    "The Las Vegas Raiders (6–9) visit the Arizona Cardinals (4–11) at State Farm Stadium.",
+    "Las Vegas Raiders: 3rd in AFC West. Arizona Cardinals: 4th in NFC West."
+   ]
   },
   {
    "wk": 18,
@@ -268,7 +267,7 @@
    "col": "Indiana",
    "st": [
     [
-     "1,067",
+     "1,308",
      "Passing yards"
     ],
     [
@@ -280,7 +279,7 @@
      "Interceptions"
     ],
     [
-     "146",
+     "162",
      "Rushing yards"
     ]
    ],
@@ -303,19 +302,19 @@
    "col": "Boise State",
    "st": [
     [
-     "594",
+     "695",
      "Rushing yards"
     ],
     [
-     "1",
+     "2",
      "Rushing TDs"
     ],
     [
-     "62",
+     "68",
      "Receptions"
     ],
     [
-     "688",
+     "744",
      "Receiving yards"
     ]
    ],
@@ -337,11 +336,11 @@
    "col": "Georgia",
    "st": [
     [
-     "841",
+     "940",
      "Receiving yards"
     ],
     [
-     "62",
+     "71",
      "Receptions"
     ],
     [
@@ -402,6 +401,7 @@
    "exp": 5,
    "col": "Iowa",
    "st": [],
+   "inj": "Questionable · Left Elbow",
    "x": 50,
    "y": 48,
    "bk": "Trey Zuhn III"
@@ -455,11 +455,11 @@
    "col": "Cincinnati",
    "st": [
     [
-     "709",
+     "717",
      "Receiving yards"
     ],
     [
-     "44",
+     "45",
      "Receptions"
     ],
     [
@@ -486,11 +486,11 @@
    "col": "Michigan State",
    "st": [
     [
-     "144",
+     "149",
      "Receiving yards"
     ],
     [
-     "17",
+     "18",
      "Receptions"
     ],
     [
@@ -547,7 +547,7 @@
    "col": "UConn",
    "st": [
     [
-     "26",
+     "27",
      "Tackles"
     ],
     [
@@ -573,11 +573,11 @@
    "col": "Vanderbilt",
    "st": [
     [
-     "26",
+     "30",
      "Tackles"
     ],
     [
-     "0.5",
+     "2.5",
      "Sacks"
     ]
    ],
@@ -599,7 +599,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "24",
+     "25",
      "Tackles"
     ],
     [
@@ -633,7 +633,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · right shoulder",
+   "inj": "Out · Right Shoulder",
    "x": 20,
    "y": 40,
    "bk": "Malcolm Koonce",
@@ -653,11 +653,11 @@
    "col": "Georgia",
    "st": [
     [
-     "148",
+     "161",
      "Tackles"
     ],
     [
-     "2.5",
+     "3.5",
      "Sacks"
     ],
     [
@@ -683,7 +683,7 @@
    "col": "Georgia",
    "st": [
     [
-     "109",
+     "115",
      "Tackles"
     ],
     [
@@ -709,11 +709,11 @@
    "col": "Michigan",
    "st": [
     [
-     "38",
+     "39",
      "Tackles"
     ],
     [
-     "5.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -736,7 +736,7 @@
    "col": "Georgia",
    "st": [
     [
-     "54",
+     "56",
      "Tackles"
     ],
     [
@@ -793,7 +793,7 @@
    "col": "Arizona",
    "st": [
     [
-     "61",
+     "67",
      "Tackles"
     ],
     [
@@ -819,7 +819,7 @@
    "col": "Tennessee",
    "st": [
     [
-     "21",
+     "25",
      "Tackles"
     ],
     [
@@ -955,7 +955,7 @@
     "col": "Arkansas",
     "st": [
      [
-      "481",
+      "509",
       "Rushing yards"
      ],
      [
@@ -963,15 +963,16 @@
       "Rushing TDs"
      ],
      [
-      "4",
+      "5",
       "Receptions"
      ],
      [
-      "15",
+      "14",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 481 rush yds"
+    "inj": "Questionable · Concussion",
+    "desc": "RB · 509 rush yds"
    },
    {
     "u": "off",
@@ -999,7 +1000,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out · Knee",
+    "inj": "Out",
     "desc": "TE · 526 rec yds"
    },
    {
@@ -1069,7 +1070,7 @@
     "exp": 2,
     "col": "Tennessee",
     "st": [],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "WR"
    }
   ],
@@ -1144,7 +1145,7 @@
     "col": "Buffalo",
     "st": [
      [
-      "16",
+      "17",
       "Tackles"
      ],
      [
@@ -1152,7 +1153,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 16 tackles"
+    "desc": "OLB · 17 tackles"
    },
    {
     "u": "def",
@@ -1168,11 +1169,11 @@
     "col": "Ohio State",
     "st": [
      [
-      "33",
+      "34",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 33 tackles"
+    "desc": "ILB · 34 tackles"
    },
    {
     "u": "def",
@@ -1188,11 +1189,11 @@
     "col": "Minnesota",
     "st": [
      [
-      "13",
+      "14",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 13 tackles"
+    "desc": "ILB · 14 tackles"
    },
    {
     "u": "def",
@@ -1236,15 +1237,15 @@
   "receiving": [
    [
     "Brock Bowers",
-    841
-   ],
-   [
-    "Tre Tucker",
-    709
+    940
    ],
    [
     "Ashton Jeanty",
-    688
+    744
+   ],
+   [
+    "Tre Tucker",
+    717
    ],
    [
     "Michael Mayer",
@@ -1258,81 +1259,61 @@
   "rushing": [
    [
     "Ashton Jeanty",
-    594
+    695
    ],
    [
     "Mike Washington Jr.",
-    481
+    509
    ],
    [
     "Fernando Mendoza",
-    146
+    162
    ],
    [
     "Dylan Laube",
     11
    ],
    [
-    "Michael Mayer",
-    2
+    "Brock Bowers",
+    3
    ]
   ]
  },
  "kpis": [
   [
-   "339.4",
+   "342.5",
    "passing yards per game"
   ],
   [
-   "88.1",
+   "92.0",
    "rushing yards per game"
   ],
   [
-   "29",
+   "33",
    "sacks by the defense"
   ],
   [
-   "21",
-   "takeaways (11 INT, 10 fumble recoveries)"
+   "23",
+   "takeaways (12 INT, 11 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "5‑9",
-   "current record after week 15 loss"
+   "-67",
+   "point differential (355 scored, 422 allowed)"
   ],
   [
-   "-73",
-   "point differential (scored 339, allowed 412)"
-  ],
-  [
-   "1‑6",
-   "home record this season"
-  ],
-  [
-   "4‑3",
-   "road record this season"
-  ],
-  [
-   "91.4%",
-   "field goal percentage (32 of 35)"
-  ],
-  [
-   "29",
-   "sacks recorded by the defense"
-  ],
-  [
-   "-73",
-   "point differential (339 scored, 412 allowed)"
-  ],
-  [
-   "1–6",
+   "2–6",
    "at home"
   ],
   [
    "4–3",
    "on the road"
+  ],
+  [
+   "89.7%",
+   "field goals made (35 of 39)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

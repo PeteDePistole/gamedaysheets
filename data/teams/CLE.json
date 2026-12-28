@@ -1,11 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
+  "updated": "2026-12-28T03:26:42+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to BAL 20–23 in overtime; now 8–7",
    "Denzel Boston (WR) now listed Questionable",
-   "Maliek Collins (DT) now listed Questionable"
+   "Maliek Collins (DT) now listed Questionable",
+   "Denzel Boston (WR) off the injury report"
   ],
   "auto": true
  },
@@ -270,11 +271,11 @@
    "col": "Colorado",
    "st": [
     [
-     "951",
+     "1,183",
      "Passing yards"
     ],
     [
-     "5",
+     "6",
      "Passing TDs"
     ],
     [
@@ -282,7 +283,7 @@
      "Interceptions"
     ],
     [
-     "148",
+     "162",
      "Rushing yards"
     ]
    ],
@@ -305,7 +306,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "522",
+     "558",
      "Rushing yards"
     ],
     [
@@ -313,11 +314,11 @@
      "Rushing TDs"
     ],
     [
-     "29",
+     "30",
      "Receptions"
     ],
     [
-     "220",
+     "224",
      "Receiving yards"
     ]
    ],
@@ -340,11 +341,11 @@
    "col": "Bowling Green",
    "st": [
     [
-     "816",
+     "875",
      "Receiving yards"
     ],
     [
-     "68",
+     "73",
      "Receptions"
     ],
     [
@@ -456,11 +457,11 @@
    "col": "Texas A&M",
    "st": [
     [
-     "719",
+     "744",
      "Receiving yards"
     ],
     [
-     "59",
+     "62",
      "Receptions"
     ],
     [
@@ -487,19 +488,18 @@
    "col": "Washington",
    "st": [
     [
-     "570",
+     "649",
      "Receiving yards"
     ],
     [
-     "37",
+     "42",
      "Receptions"
     ],
     [
-     "3",
+     "4",
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Abdomen",
    "x": 93,
    "y": 46,
    "bk": "Malachi Corley"
@@ -518,11 +518,11 @@
    "col": "Alabama",
    "st": [
     [
-     "393",
+     "405",
      "Receiving yards"
     ],
     [
-     "32",
+     "33",
      "Receptions"
     ],
     [
@@ -548,11 +548,11 @@
    "col": "Missouri",
    "st": [
     [
-     "35",
+     "41",
      "Tackles"
     ],
     [
-     "5.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -575,11 +575,11 @@
    "col": "Michigan",
    "st": [
     [
-     "35",
+     "40",
      "Tackles"
     ],
     [
-     "5.5",
+     "7.5",
      "Sacks"
     ]
    ],
@@ -602,15 +602,15 @@
    "col": "Nebraska",
    "st": [
     [
-     "29",
+     "31",
      "Tackles"
     ],
     [
-     "5.5",
+     "6.5",
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable · Achilles",
    "x": 58,
    "y": 40,
    "bk": "Mike Hall Jr."
@@ -629,11 +629,11 @@
    "col": "Florida State",
    "st": [
     [
-     "29",
+     "39",
      "Tackles"
     ],
     [
-     "2.5",
+     "3.5",
      "Sacks"
     ]
    ],
@@ -655,7 +655,7 @@
    "col": "Murray State",
    "st": [
     [
-     "98",
+     "106",
      "Tackles"
     ],
     [
@@ -681,11 +681,11 @@
    "col": "USC",
    "st": [
     [
-     "38",
+     "45",
      "Tackles"
     ],
     [
-     "1.0",
+     "2.0",
      "Sacks"
     ]
    ],
@@ -707,7 +707,7 @@
    "col": "Weber State",
    "st": [
     [
-     "15",
+     "18",
      "Tackles"
     ]
    ],
@@ -729,7 +729,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "53",
+     "57",
      "Tackles"
     ],
     [
@@ -755,7 +755,7 @@
    "col": "LSU",
    "st": [
     [
-     "63",
+     "75",
      "Tackles"
     ],
     [
@@ -785,7 +785,7 @@
    "col": "Ohio State",
    "st": [
     [
-     "76",
+     "83",
      "Tackles"
     ],
     [
@@ -937,7 +937,7 @@
     "col": "Tennessee",
     "st": [
      [
-      "208",
+      "236",
       "Rushing yards"
      ],
      [
@@ -945,15 +945,15 @@
       "Rushing TDs"
      ],
      [
-      "28",
+      "32",
       "Receptions"
      ],
      [
-      "248",
+      "266",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 208 rush yds"
+    "desc": "RB · 236 rush yds"
    },
    {
     "u": "off",
@@ -969,11 +969,11 @@
     "col": "Wake Forest",
     "st": [
      [
-      "48",
+      "53",
       "Receiving yards"
      ],
      [
-      "4",
+      "5",
       "Receptions"
      ],
      [
@@ -981,7 +981,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 48 rec yds"
+    "desc": "TE · 53 rec yds"
    },
    {
     "u": "off",
@@ -1042,15 +1042,15 @@
     "col": "Western Kentucky",
     "st": [
      [
-      "42",
+      "59",
       "Receiving yards"
      ],
      [
-      "4",
+      "5",
       "Receptions"
      ]
     ],
-    "desc": "WR · 42 rec yds"
+    "desc": "WR · 59 rec yds"
    },
    {
     "u": "off",
@@ -1104,7 +1104,7 @@
     "col": "Tulane",
     "st": [
      [
-      "27",
+      "29",
       "Tackles"
      ],
      [
@@ -1112,7 +1112,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 27 tackles"
+    "desc": "DT · 29 tackles"
    },
    {
     "u": "def",
@@ -1136,7 +1136,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Concussion",
     "desc": "DT · 10 tackles"
    },
    {
@@ -1153,7 +1153,7 @@
     "col": "Ole Miss",
     "st": [
      [
-      "26",
+      "28",
       "Tackles"
      ],
      [
@@ -1161,7 +1161,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 26 tackles"
+    "desc": "DE · 28 tackles"
    },
    {
     "u": "def",
@@ -1241,29 +1241,29 @@
   "receiving": [
    [
     "Harold Fannin Jr.",
-    816
+    875
    ],
    [
     "KC Concepcion",
-    719
+    744
    ],
    [
     "Denzel Boston",
-    570
+    649
    ],
    [
     "Jerry Jeudy",
-    393
+    405
    ],
    [
     "Dylan Sampson",
-    248
+    266
    ]
   ],
   "rushing": [
    [
     "Quinshon Judkins",
-    522
+    558
    ],
    [
     "Deshaun Watson",
@@ -1271,34 +1271,34 @@
    ],
    [
     "Dylan Sampson",
-    208
+    236
    ],
    [
     "Raheim Sanders",
-    191
+    194
    ],
    [
     "Shedeur Sanders",
-    148
+    162
    ]
   ]
  },
  "kpis": [
   [
-   "345.3",
+   "343.1",
    "passing yards per game"
   ],
   [
-   "106.8",
+   "105.1",
    "rushing yards per game"
   ],
   [
-   "40",
+   "47",
    "sacks by the defense"
   ],
   [
-   "15",
-   "takeaways (8 INT, 7 fumble recoveries)"
+   "17",
+   "takeaways (9 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
@@ -1319,8 +1319,8 @@
    "straight losses"
   ],
   [
-   "90.6%",
-   "field goals made (29 of 32)"
+   "91.2%",
+   "field goals made (31 of 34)"
   ]
  ],
  "sources": "ESPN public API (updated automatically)."

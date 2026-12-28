@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:45:56+02:00",
+ "updated": "2026-12-28T03:26:42+02:00",
  "season": 2026,
  "teams": [
   {
@@ -31,7 +31,7 @@
    "location": "Baltimore",
    "division": "AFC North",
    "record": "5–9–1",
-   "standing": "11th in American Football Conference",
+   "standing": "12th in American Football Conference",
    "color": "#29126f",
    "color2": "#000000"
   },
@@ -174,7 +174,7 @@
    "short": "Chiefs",
    "location": "Kansas City",
    "division": "AFC West",
-   "record": "9–5",
+   "record": "10–5",
    "standing": "2nd in AFC West",
    "color": "#e31837",
    "color2": "#ffb612"
@@ -185,7 +185,7 @@
    "short": "Raiders",
    "location": "Las Vegas",
    "division": "AFC West",
-   "record": "5–9",
+   "record": "6–9",
    "standing": "3rd in AFC West",
    "color": "#000000",
    "color2": "#a5acaf"
@@ -306,7 +306,7 @@
    "short": "49ers",
    "location": "San Francisco",
    "division": "NFC West",
-   "record": "13–1",
+   "record": "13–2",
    "standing": "1st in NFC West",
    "color": "#aa0000",
    "color2": "#b3995d"
@@ -339,7 +339,7 @@
    "short": "Titans",
    "location": "Tennessee",
    "division": "AFC South",
-   "record": "3–11",
+   "record": "3–12",
    "standing": "14th in American Football Conference",
    "color": "#4495d2",
    "color2": "#001532"
@@ -486,27 +486,30 @@
     "home": "LV",
     "away": "TEN",
     "tv": "Fox",
-    "state": "in",
-    "hs": 3,
-    "as": 0,
-    "detail": "14:20 - 2nd"
+    "state": "post",
+    "hs": 16,
+    "as": 10,
+    "detail": "Final"
    },
    {
     "date": "2026-12-27T21:25Z",
     "home": "KC",
     "away": "SF",
     "tv": "CBS",
-    "state": "in",
-    "hs": 0,
-    "as": 3,
-    "detail": "4:32 - 1st"
+    "state": "post",
+    "hs": 20,
+    "as": 9,
+    "detail": "Final"
    },
    {
     "date": "2026-12-28T01:20Z",
     "home": "DAL",
     "away": "JAX",
     "tv": "NBC",
-    "state": "pre"
+    "state": "in",
+    "hs": 0,
+    "as": 0,
+    "detail": "14:29 - 1st"
    },
    {
     "date": "2026-12-29T01:15Z",

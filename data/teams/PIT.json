@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
+  "updated": "2026-12-28T03:26:42+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to CAR 6–16; now 8–6–1",
@@ -23,7 +23,7 @@
  "next": {
   "week": 17,
   "opp": "TEN",
-  "title": "Tennessee Titans (3–11)",
+  "title": "Tennessee Titans (3–12)",
   "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
   "short": "SUN 1/3",
   "kick": "2027-01-03T18:00Z"
@@ -237,10 +237,10 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "at Tennessee Titans (3–11)",
+   "head": "at Tennessee Titans (3–12)",
    "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
    "preview": [
-    "The Pittsburgh Steelers (8–6–1) visit the Tennessee Titans (3–11) at Nissan Stadium.",
+    "The Pittsburgh Steelers (8–6–1) visit the Tennessee Titans (3–12) at Nissan Stadium.",
     "Pittsburgh Steelers: 6th in the AFC. Tennessee Titans: 14th in the AFC."
    ]
   },
@@ -256,29 +256,33 @@
  "players": [
   {
    "u": "off",
-   "n": 18,
-   "name": "Will Howard",
-   "short": "Howard",
+   "n": 16,
+   "name": "Drew Allar",
+   "short": "Allar",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 25,
-   "ht": "6'4",
-   "wt": 236,
-   "exp": 2,
-   "col": "Ohio State",
+   "age": 22,
+   "ht": "6'5",
+   "wt": 228,
+   "exp": 0,
+   "col": "Penn State",
    "st": [
     [
-     "116",
+     "62",
      "Passing yards"
     ],
     [
-     "4",
+     "1",
      "Interceptions"
+    ],
+    [
+     "3",
+     "Rushing yards"
     ]
    ],
    "x": 50,
    "y": 70,
-   "bk": "Drew Allar"
+   "bk": "Will Howard"
   },
   {
    "u": "off",
@@ -904,31 +908,27 @@
   "off": [
    {
     "u": "off",
-    "n": 16,
-    "name": "Drew Allar",
-    "short": "Allar",
+    "n": 18,
+    "name": "Will Howard",
+    "short": "Howard",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 22,
-    "ht": "6'5",
-    "wt": 228,
-    "exp": 0,
-    "col": "Penn State",
+    "age": 25,
+    "ht": "6'4",
+    "wt": 236,
+    "exp": 2,
+    "col": "Ohio State",
     "st": [
      [
-      "62",
+      "116",
       "Passing yards"
      ],
      [
-      "1",
+      "4",
       "Interceptions"
-     ],
-     [
-      "3",
-      "Rushing yards"
      ]
     ],
-    "desc": "QB · 62 pass yds"
+    "desc": "QB · 116 pass yds"
    },
    {
     "u": "off",

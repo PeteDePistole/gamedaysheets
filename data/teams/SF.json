@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-28T03:26:42+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Record improved to 13-1, extending winning streak to seven games",
-   "Home record now 8-0; road record 5-1",
-   "Defense increased season total to 35 sacks and 24 takeaways",
-   "Mike Evans and Deebo Samuel Sr. moved to questionable status after week 15",
-   "Kurtis Rourke listed as out for the Chiefs game"
+   "Week 16: Lost to KC 9–20; now 13–2"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "NFC West",
   "coach": "Kyle Shanahan",
   "season": 2026,
-  "record": "13–1",
-  "ppg": "30.5",
+  "record": "13–2",
+  "ppg": "29.1",
   "papg": "19.9",
   "color": "#aa0000",
   "color2": "#b3995d"
  },
  "next": {
-  "week": 16,
-  "opp": "KC",
-  "title": "Kansas City Chiefs (9–5)",
-  "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-27T21:25Z"
+  "week": 17,
+  "opp": "PHI",
+  "title": "Philadelphia Eagles (4–11)",
+  "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T21:25Z"
  },
  "games": [
   {
@@ -223,15 +219,13 @@
    "wk": 16,
    "opp": "@KC",
    "id": "401873153",
-   "label": "LIVE",
-   "kick": "2026-12-27T21:25Z",
-   "upcoming": true,
-   "head": "49ers aim to silence Chiefs at Arrowhead",
-   "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
-   "preview": [
-    "San Francisco (13-1) travels to Arrowhead Stadium to face the Kansas City Chiefs (9-4). The 49ers will look to exploit Kansas City’s 16.6 points‑allowed average with their balanced attack and stout defense that has recorded 35 sacks and 24 takeaways this season.",
-    "Key matchups include Brock Purdy versus Patrick Mahomes and the trench battle between veteran left tackle Trent Williams and the Chiefs’ defensive line. The 49ers will also test Kansas City’s secondary with George Kittle and the receiving trio of Mike Evans and Deebo Samuel Sr., both listed as questionable.",
-    "Injury updates: Deebo Samuel Sr. (shoulder) and Mike Evans (Achilles) remain questionable. Jacob Cowing and Brandin Cooks are out, as is backup quarterback Kurtis Rourke. The Chiefs have several defensive players on IR or questionable, but the 49ers’ front seven stays healthy."
+   "pf": 9,
+   "pa": 20,
+   "head": "Brock Purdy throws for 206 yards",
+   "recap": [
+    "The San Francisco 49ers fell to the Kansas City Chiefs 20–9 at Arrowhead Stadium.",
+    "49ers: Brock Purdy 20/33, 206 yds, 2 INT; Christian McCaffrey 10 car, 20 yds; Keenan Allen 7 rec, 79 yds.",
+    "Record after the game: 13–2."
    ]
   },
   {
@@ -240,8 +234,13 @@
    "id": "401873170",
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 4:25 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. Philadelphia Eagles (4–11)",
+   "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
+   "preview": [
+    "The San Francisco 49ers (13–2) host the Philadelphia Eagles (4–11) at Levi's Stadium.",
+    "San Francisco 49ers: 1st in NFC West. Philadelphia Eagles: 4th in NFC East."
+   ]
   },
   {
    "wk": 18,
@@ -267,7 +266,7 @@
    "col": "Iowa State",
    "st": [
     [
-     "3,476",
+     "3,682",
      "Passing yards"
     ],
     [
@@ -275,11 +274,11 @@
      "Passing TDs"
     ],
     [
-     "6",
+     "8",
      "Interceptions"
     ],
     [
-     "275",
+     "279",
      "Rushing yards"
     ]
    ],
@@ -302,7 +301,7 @@
    "col": "Stanford",
    "st": [
     [
-     "826",
+     "846",
      "Rushing yards"
     ],
     [
@@ -310,11 +309,11 @@
      "Rushing TDs"
     ],
     [
-     "62",
+     "67",
      "Receptions"
     ],
     [
-     "663",
+     "690",
      "Receiving yards"
     ]
    ],
@@ -337,11 +336,11 @@
    "col": "Iowa",
    "st": [
     [
-     "762",
+     "789",
      "Receiving yards"
     ],
     [
-     "59",
+     "61",
      "Receptions"
     ],
     [
@@ -467,7 +466,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Achilles",
+   "inj": "Out",
    "x": 7,
    "y": 46,
    "bk": "Demarcus Robinson",
@@ -499,7 +498,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Shoulder",
+   "inj": "Out · Right Shoulder",
    "x": 93,
    "y": 46,
    "bk": "Jordan Watkins",
@@ -519,11 +518,11 @@
    "col": "California",
    "st": [
     [
-     "253",
+     "332",
      "Receiving yards"
     ],
     [
-     "22",
+     "29",
      "Receptions"
     ],
     [
@@ -550,7 +549,7 @@
    "col": "Georgia Tech",
    "st": [
     [
-     "21",
+     "28",
      "Tackles"
     ],
     [
@@ -576,7 +575,7 @@
    "col": "UCLA",
    "st": [
     [
-     "34",
+     "36",
      "Tackles"
     ],
     [
@@ -602,11 +601,11 @@
    "col": "Oregon",
    "st": [
     [
-     "24",
+     "26",
      "Tackles"
     ],
     [
-     "3.5",
+     "4.5",
      "Sacks"
     ]
    ],
@@ -655,7 +654,7 @@
    "col": "Arkansas",
    "st": [
     [
-     "90",
+     "98",
      "Tackles"
     ],
     [
@@ -685,12 +684,16 @@
    "col": "BYU",
    "st": [
     [
-     "121",
+     "131",
      "Tackles"
     ],
     [
      "0.5",
      "Sacks"
+    ],
+    [
+     "1",
+     "Interceptions"
     ]
    ],
    "x": 50,
@@ -712,7 +715,7 @@
    "col": "Louisiana",
    "st": [
     [
-     "57",
+     "61",
      "Tackles"
     ],
     [
@@ -742,7 +745,7 @@
    "col": "Florida State",
    "st": [
     [
-     "66",
+     "72",
      "Tackles"
     ],
     [
@@ -768,7 +771,7 @@
    "col": "Kansas State",
    "st": [
     [
-     "54",
+     "59",
      "Tackles"
     ],
     [
@@ -794,7 +797,7 @@
    "col": "Penn State",
    "st": [
     [
-     "81",
+     "87",
      "Tackles"
     ],
     [
@@ -882,34 +885,33 @@
   },
   {
    "u": "st",
-   "n": 17,
-   "name": "Jordan Watkins",
-   "short": "Watkins",
+   "n": 4,
+   "name": "Jacob Cowing",
+   "short": "Cowing",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 24,
-   "ht": "5'11",
-   "wt": 196,
-   "exp": 2,
-   "col": "Ole Miss",
+   "age": 25,
+   "ht": "5'9",
+   "wt": 171,
+   "exp": 3,
+   "col": "Arizona",
    "st": [
     [
-     "322",
+     "52",
      "Receiving yards"
     ],
     [
-     "23",
+     "15",
      "Rushing yards"
     ],
     [
-     "16",
+     "5",
      "Receptions"
     ]
    ],
    "x": 50,
    "y": 14,
-   "bk": "Jacob Cowing",
-   "note": "Contributed 322 receiving yards and 23 rushing yards on special teams"
+   "bk": "Jordan Watkins"
   }
  ],
  "bench": {
@@ -960,7 +962,7 @@
     "col": "Indiana",
     "st": [
      [
-      "480",
+      "490",
       "Rushing yards"
      ],
      [
@@ -976,7 +978,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 480 rush yds"
+    "desc": "RB · 490 rush yds"
    },
    {
     "u": "off",
@@ -1065,11 +1067,11 @@
     "col": "Florida",
     "st": [
      [
-      "122",
+      "196",
       "Receiving yards"
      ],
      [
-      "9",
+      "14",
       "Receptions"
      ],
      [
@@ -1077,27 +1079,27 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 122 rec yds"
+    "desc": "WR · 196 rec yds"
    },
    {
     "u": "off",
-    "n": 84,
-    "name": "Brandin Cooks",
-    "short": "Cooks",
+    "n": 17,
+    "name": "Jordan Watkins",
+    "short": "Watkins",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 33,
-    "ht": "5'10",
-    "wt": 189,
-    "exp": 13,
-    "col": "Oregon State",
+    "age": 24,
+    "ht": "5'11",
+    "wt": 196,
+    "exp": 2,
+    "col": "Ole Miss",
     "st": [
      [
-      "58",
+      "322",
       "Receiving yards"
      ],
      [
-      "5",
+      "16",
       "Receptions"
      ],
      [
@@ -1105,7 +1107,8 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 58 rec yds"
+    "desc": "WR · 322 rec yds",
+    "note": "Contributed 322 receiving yards and 23 rushing yards on special teams"
    }
   ],
   "def": [
@@ -1123,7 +1126,7 @@
     "col": "Texas Tech",
     "st": [
      [
-      "15",
+      "16",
       "Tackles"
      ],
      [
@@ -1131,7 +1134,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 15 tackles"
+    "desc": "DE · 16 tackles"
    },
    {
     "u": "def",
@@ -1147,7 +1150,7 @@
     "col": "Washington",
     "st": [
      [
-      "16",
+      "18",
       "Tackles"
      ],
      [
@@ -1155,7 +1158,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 16 tackles"
+    "desc": "DT · 18 tackles"
    },
    {
     "u": "def",
@@ -1171,11 +1174,11 @@
     "col": "Illinois",
     "st": [
      [
-      "20",
+      "24",
       "Tackles"
      ]
     ],
-    "desc": "DT · 20 tackles"
+    "desc": "DT · 24 tackles"
    },
    {
     "u": "def",
@@ -1191,7 +1194,7 @@
     "col": "Georgia",
     "st": [
      [
-      "18",
+      "20",
       "Tackles"
      ],
      [
@@ -1199,7 +1202,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 18 tackles"
+    "desc": "DE · 20 tackles"
    },
    {
     "u": "def",
@@ -1215,11 +1218,11 @@
     "col": "TCU",
     "st": [
      [
-      "15",
+      "16",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 15 tackles"
+    "desc": "OLB · 16 tackles"
    },
    {
     "u": "def",
@@ -1251,11 +1254,11 @@
     "col": "Nebraska",
     "st": [
      [
-      "14",
+      "16",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 14 tackles"
+    "desc": "OLB · 16 tackles"
    },
    {
     "u": "def",
@@ -1279,7 +1282,7 @@
   "receiving": [
    [
     "George Kittle",
-    762
+    789
    ],
    [
     "Mike Evans",
@@ -1287,29 +1290,29 @@
    ],
    [
     "Christian McCaffrey",
-    663
+    690
    ],
    [
     "Deebo Samuel Sr.",
     475
    ],
    [
-    "Jordan Watkins",
-    322
+    "Keenan Allen",
+    332
    ]
   ],
   "rushing": [
    [
     "Christian McCaffrey",
-    826
+    846
    ],
    [
     "Kaelon Black",
-    480
+    490
    ],
    [
     "Brock Purdy",
-    275
+    279
    ],
    [
     "Deebo Samuel Sr.",
@@ -1323,59 +1326,39 @@
  },
  "kpis": [
   [
-   "400.4",
+   "389.9",
    "passing yards per game"
   ],
   [
-   "135.7",
+   "129.1",
    "rushing yards per game"
   ],
   [
-   "35",
+   "36",
    "sacks by the defense"
   ],
   [
-   "24",
-   "takeaways (14 INT, 10 fumble recoveries)"
+   "25",
+   "takeaways (15 INT, 10 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "13-1",
-   "current season record"
-  ],
-  [
-   "7",
-   "consecutive wins"
-  ],
-  [
-   "35",
-   "sacks recorded by the defense"
-  ],
-  [
-   "24",
-   "total takeaways (14 INT, 10 FR)"
-  ],
-  [
-   "8-0",
-   "home record"
-  ],
-  [
-   "+148",
-   "point differential (427 scored, 279 allowed)"
-  ],
-  [
-   "+148",
-   "point differential (427 scored, 279 allowed)"
+   "+137",
+   "point differential (436 scored, 299 allowed)"
   ],
   [
    "8–0",
    "at home"
   ],
   [
-   "5–1",
+   "5–2",
    "on the road"
+  ],
+  [
+   "72.0%",
+   "field goals made (18 of 25)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

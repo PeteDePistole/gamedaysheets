@@ -1,13 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-28T03:26:42+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Chiefs fell to 9‑5 after a 20‑23 loss to New England",
-   "Felix Anudike‑Uzomah (DE) moved to doubtful with an elbow injury",
-   "Jaylon Moore (OT) remains out with an ankle injury",
-   "Chiefs have lost two straight games",
-   "Chiefs are 5‑1 at home, 4‑4 on the road"
+   "Week 16: Beat SF 20–9; now 10–5"
   ],
   "auto": true
  },
@@ -17,19 +13,19 @@
   "division": "AFC West",
   "coach": "Andy Reid",
   "season": 2026,
-  "record": "9–5",
-  "ppg": "24.1",
-  "papg": "17.1",
+  "record": "10–5",
+  "ppg": "23.9",
+  "papg": "16.5",
   "color": "#e31837",
   "color2": "#ffb612"
  },
  "next": {
-  "week": 16,
-  "opp": "SF",
-  "title": "San Francisco 49ers (13–1)",
-  "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
-  "short": "LIVE",
-  "kick": "2026-12-27T21:25Z"
+  "week": 17,
+  "opp": "LAC",
+  "title": "Los Angeles Chargers (3–12)",
+  "when": "Sat, Jan 2 · 8:00 PM ET · Peacock",
+  "short": "SAT 1/2",
+  "kick": "2027-01-03T01:00Z"
  },
  "games": [
   {
@@ -223,15 +219,13 @@
    "wk": 16,
    "opp": "SF",
    "id": "401873153",
-   "label": "LIVE",
-   "kick": "2026-12-27T21:25Z",
-   "upcoming": true,
-   "head": "Chiefs host 49ers in AFC West showdown at Arrowhead",
-   "when": "Sun, Dec 27 · 4:25 PM ET · CBS",
-   "preview": [
-    "Kansas City (9‑5) will try to rebound against a 49ers squad that sits at 13‑1 and leads the NFC West. The matchup pits Andy Reid’s high‑octane offense against Kyle Shanahan’s balanced attack, with both teams fighting for playoff positioning.",
-    "Key battles include Mahomes versus the 49ers’ defensive line and the Chiefs’ run game led by Kenneth Walker III against San Francisco’s stout front seven. Expect a test of the Chiefs’ secondary with Rashee Rice and Xavier Worthy matching up against the 49ers’ passing threats.",
-    "Injury updates: Felix Anudike‑Uzomah (DE) is listed doubtful with an elbow issue, and left tackle Jaylon Moore remains out with an ankle injury. The 49ers will be without CB Deommodore Lenoir (knee) and have question marks at WR Deebo Samuel Sr. (shoulder) and Mike Evans (Achilles)."
+   "pf": 20,
+   "pa": 9,
+   "head": "Patrick Mahomes throws for 196 yards, 2 TDs",
+   "recap": [
+    "The Kansas City Chiefs beat the San Francisco 49ers 20–9 at Arrowhead Stadium.",
+    "Chiefs: Patrick Mahomes 23/35, 196 yds, 2 TD, 1 INT; Kenneth Walker III 20 car, 65 yds; Travis Kelce 6 rec, 60 yds.",
+    "Record after the game: 10–5."
    ]
   },
   {
@@ -240,8 +234,13 @@
    "id": "401873158",
    "label": "SAT 1/2",
    "kick": "2027-01-03T01:00Z",
-   "future": true,
-   "when": "Sat, Jan 2 · 8:00 PM ET · Peacock"
+   "upcoming": true,
+   "head": "at Los Angeles Chargers (3–12)",
+   "when": "Sat, Jan 2 · 8:00 PM ET · Peacock",
+   "preview": [
+    "The Kansas City Chiefs (10–5) visit the Los Angeles Chargers (3–12) at SoFi Stadium.",
+    "Kansas City Chiefs: 2nd in AFC West. Los Angeles Chargers: 4th in AFC West."
+   ]
   },
   {
    "wk": 18,
@@ -267,15 +266,15 @@
    "col": "Texas Tech",
    "st": [
     [
-     "3,550",
+     "3,746",
      "Passing yards"
     ],
     [
-     "24",
+     "26",
      "Passing TDs"
     ],
     [
-     "8",
+     "9",
      "Interceptions"
     ],
     [
@@ -302,7 +301,7 @@
    "col": "Michigan State",
    "st": [
     [
-     "1,104",
+     "1,169",
      "Rushing yards"
     ],
     [
@@ -310,11 +309,11 @@
      "Rushing TDs"
     ],
     [
-     "33",
+     "36",
      "Receptions"
     ],
     [
-     "233",
+     "249",
      "Receiving yards"
     ]
    ],
@@ -337,11 +336,11 @@
    "col": "Cincinnati",
    "st": [
     [
-     "833",
+     "893",
      "Receiving yards"
     ],
     [
-     "60",
+     "66",
      "Receptions"
     ],
     [
@@ -453,15 +452,15 @@
    "col": "SMU",
    "st": [
     [
-     "530",
+     "586",
      "Receiving yards"
     ],
     [
-     "47",
+     "55",
      "Receptions"
     ],
     [
-     "2",
+     "3",
      "Receiving TDs"
     ]
    ],
@@ -515,11 +514,11 @@
    "col": "North Carolina",
    "st": [
     [
-     "234",
+     "276",
      "Receiving yards"
     ],
     [
-     "20",
+     "22",
      "Receptions"
     ],
     [
@@ -576,7 +575,7 @@
    "col": "Mississippi State",
    "st": [
     [
-     "32",
+     "33",
      "Tackles"
     ],
     [
@@ -602,7 +601,7 @@
    "col": "BYU",
    "st": [
     [
-     "30",
+     "35",
      "Tackles"
     ]
    ],
@@ -651,12 +650,16 @@
    "col": "Notre Dame",
    "st": [
     [
-     "120",
+     "127",
      "Tackles"
     ],
     [
      "1.0",
      "Sacks"
+    ],
+    [
+     "1",
+     "Interceptions"
     ]
    ],
    "x": 30,
@@ -677,7 +680,7 @@
    "col": "Missouri",
    "st": [
     [
-     "139",
+     "151",
      "Tackles"
     ],
     [
@@ -704,7 +707,7 @@
    "col": "Oregon",
    "st": [
     [
-     "21",
+     "22",
      "Tackles"
     ]
    ],
@@ -726,7 +729,7 @@
    "col": "California",
    "st": [
     [
-     "59",
+     "61",
      "Tackles"
     ],
     [
@@ -734,7 +737,7 @@
      "Sacks"
     ],
     [
-     "3",
+     "4",
      "Interceptions"
     ]
    ],
@@ -756,7 +759,7 @@
    "col": "Virginia Tech",
    "st": [
     [
-     "65",
+     "69",
      "Tackles"
     ],
     [
@@ -782,7 +785,7 @@
    "col": "Notre Dame",
    "st": [
     [
-     "57",
+     "59",
      "Tackles"
     ],
     [
@@ -808,7 +811,7 @@
    "col": "LSU",
    "st": [
     [
-     "44",
+     "48",
      "Tackles"
     ],
     [
@@ -890,11 +893,11 @@
    "col": "North Carolina",
    "st": [
     [
-     "234",
+     "276",
      "Receiving yards"
     ],
     [
-     "20",
+     "22",
      "Receptions"
     ]
    ],
@@ -939,7 +942,7 @@
     "col": "Nebraska",
     "st": [
      [
-      "410",
+      "434",
       "Rushing yards"
      ],
      [
@@ -947,15 +950,15 @@
       "Rushing TDs"
      ],
      [
-      "31",
+      "33",
       "Receptions"
      ],
      [
-      "401",
+      "410",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 410 rush yds"
+    "desc": "RB · 434 rush yds"
    },
    {
     "u": "off",
@@ -971,11 +974,11 @@
     "col": "Duke",
     "st": [
      [
-      "299",
+      "305",
       "Receiving yards"
      ],
      [
-      "28",
+      "29",
       "Receptions"
      ],
      [
@@ -983,7 +986,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 299 rec yds"
+    "desc": "TE · 305 rec yds"
    },
    {
     "u": "off",
@@ -1044,11 +1047,11 @@
     "col": "Cincinnati",
     "st": [
      [
-      "231",
+      "238",
       "Receiving yards"
      ],
      [
-      "14",
+      "15",
       "Receptions"
      ],
      [
@@ -1056,7 +1059,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 231 rec yds"
+    "desc": "WR · 238 rec yds"
    },
    {
     "u": "off",
@@ -1102,15 +1105,15 @@
     "col": "Louisville",
     "st": [
      [
-      "47",
+      "51",
       "Tackles"
      ],
      [
-      "3.5",
+      "5.5",
       "Sacks"
      ]
     ],
-    "desc": "DE · 47 tackles"
+    "desc": "DE · 51 tackles"
    },
    {
     "u": "def",
@@ -1126,7 +1129,7 @@
     "col": "Clemson",
     "st": [
      [
-      "15",
+      "16",
       "Tackles"
      ],
      [
@@ -1134,7 +1137,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DT · 15 tackles"
+    "desc": "DT · 16 tackles"
    },
    {
     "u": "def",
@@ -1189,7 +1192,7 @@
     "col": "South Dakota",
     "st": [
      [
-      "38",
+      "39",
       "Tackles"
      ],
      [
@@ -1197,7 +1200,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "MLB · 38 tackles"
+    "desc": "MLB · 39 tackles"
    },
    {
     "u": "def",
@@ -1233,11 +1236,12 @@
     "col": "Oregon",
     "st": [
      [
-      "16",
+      "18",
       "Tackles"
      ]
     ],
-    "desc": "CB · 16 tackles"
+    "inj": "Questionable · Shoulder",
+    "desc": "CB · 18 tackles"
    },
    {
     "u": "def",
@@ -1266,15 +1270,15 @@
   "receiving": [
    [
     "Travis Kelce",
-    833
+    893
    ],
    [
     "Rashee Rice",
-    530
+    586
    ],
    [
     "Emmett Johnson",
-    401
+    410
    ],
    [
     "Xavier Worthy",
@@ -1282,17 +1286,17 @@
    ],
    [
     "Noah Gray",
-    299
+    305
    ]
   ],
   "rushing": [
    [
     "Kenneth Walker III",
-    1104
+    1169
    ],
    [
     "Emmett Johnson",
-    410
+    434
    ],
    [
     "Patrick Mahomes",
@@ -1303,66 +1307,46 @@
     31
    ],
    [
-    "Matt Araiza",
-    12
+    "Cyrus Allen",
+    19
    ]
   ]
  },
  "kpis": [
   [
-   "378.3",
+   "373.1",
    "passing yards per game"
   ],
   [
-   "124.7",
+   "123.3",
    "rushing yards per game"
   ],
   [
-   "31",
+   "34",
    "sacks by the defense"
   ],
   [
-   "17",
-   "takeaways (9 INT, 8 fumble recoveries)"
+   "20",
+   "takeaways (11 INT, 9 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "9‑5",
-   "current record after week 15"
+   "+110",
+   "point differential (358 scored, 248 allowed)"
   ],
   [
-   "+99",
-   "point differential (338 scored, 239 allowed)"
-  ],
-  [
-   "31",
-   "total sacks recorded by the defense"
-  ],
-  [
-   "17.1",
-   "average points allowed per game"
-  ],
-  [
-   "68.8%",
-   "field goal percentage (22 of 32)"
-  ],
-  [
-   "2",
-   "straight losses entering week 16"
-  ],
-  [
-   "+99",
-   "point differential (338 scored, 239 allowed)"
-  ],
-  [
-   "5–1",
+   "6–1",
    "at home"
   ],
   [
    "4–4",
    "on the road"
+  ],
+  [
+   "68.6%",
+   "field goals made (24 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
+  "updated": "2026-12-28T03:26:42+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lost to the Rams 23-30, falling to 5-9",
@@ -28,7 +28,7 @@
   "opp": "JAX",
   "title": "Jacksonville Jaguars (10–4)",
   "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
-  "short": "SUN 12/27",
+  "short": "LIVE",
   "kick": "2026-12-28T01:20Z"
  },
  "games": [
@@ -225,7 +225,7 @@
    "wk": 16,
    "opp": "JAX",
    "id": "401873154",
-   "label": "SUN 12/27",
+   "label": "LIVE",
    "kick": "2026-12-28T01:20Z",
    "upcoming": true,
    "head": "Cowboys host 10‑4 Jaguars in battle for NFC East pride",
@@ -581,7 +581,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Ankle",
+   "inj": "Out · Ankle",
    "x": 50,
    "y": 40,
    "bk": "Jonathan Bullard"
@@ -784,6 +784,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Out · Back",
    "x": 36,
    "y": 80,
    "bk": "Alijah Clark"
@@ -945,7 +946,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Knee - ACL + MCL",
     "desc": "RB · 163 rush yds"
    },
    {
@@ -1000,6 +1000,7 @@
     "exp": 3,
     "col": "UTEP",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "LG"
    },
    {
@@ -1071,6 +1072,7 @@
     "exp": 3,
     "col": "South Carolina",
     "st": [],
+    "inj": "Out · Coach's Decision",
     "desc": "DE"
    },
    {
@@ -1187,6 +1189,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Out · Coach's Decision",
     "desc": "ILB · 18 tackles"
    },
    {

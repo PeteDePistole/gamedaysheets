@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
+  "updated": "2026-12-28T03:26:42+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to HOU 13–17; now 4–11"
@@ -22,7 +22,7 @@
  "next": {
   "week": 17,
   "opp": "SF",
-  "title": "San Francisco 49ers (13–1)",
+  "title": "San Francisco 49ers (13–2)",
   "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
   "short": "SUN 1/3",
   "kick": "2027-01-03T21:25Z"
@@ -234,10 +234,10 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
    "upcoming": true,
-   "head": "at San Francisco 49ers (13–1)",
+   "head": "at San Francisco 49ers (13–2)",
    "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
    "preview": [
-    "The Philadelphia Eagles (4–11) visit the San Francisco 49ers (13–1) at Levi's Stadium.",
+    "The Philadelphia Eagles (4–11) visit the San Francisco 49ers (13–2) at Levi's Stadium.",
     "Philadelphia Eagles: 4th in NFC East. San Francisco 49ers: 1st in NFC West."
    ]
   },

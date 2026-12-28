@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:45:56+02:00",
+  "updated": "2026-12-28T03:26:42+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to NO 16–41; now 4–11",
@@ -23,7 +23,7 @@
  "next": {
   "week": 17,
   "opp": "LV",
-  "title": "Las Vegas Raiders (5–9)",
+  "title": "Las Vegas Raiders (6–9)",
   "when": "Sun, Jan 3 · 4:05 PM ET · CBS",
   "short": "SUN 1/3",
   "kick": "2027-01-03T21:05Z"
@@ -237,10 +237,10 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:05Z",
    "upcoming": true,
-   "head": "vs. Las Vegas Raiders (5–9)",
+   "head": "vs. Las Vegas Raiders (6–9)",
    "when": "Sun, Jan 3 · 4:05 PM ET · CBS",
    "preview": [
-    "The Arizona Cardinals (4–11) host the Las Vegas Raiders (5–9) at State Farm Stadium.",
+    "The Arizona Cardinals (4–11) host the Las Vegas Raiders (6–9) at State Farm Stadium.",
     "Arizona Cardinals: 4th in NFC West. Las Vegas Raiders: 3rd in AFC West."
    ]
   },
