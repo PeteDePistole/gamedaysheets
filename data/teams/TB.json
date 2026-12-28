@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T12:15:09+02:00",
+  "updated": "2026-12-28T15:20:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat ATL 26–9; now 6–9",
@@ -499,32 +499,28 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Chris Godwin Jr."
+   "bk": "Jalen McMillan"
   },
   {
    "u": "off",
-   "n": 11,
-   "name": "Jalen McMillan",
-   "short": "McMillan",
+   "n": 14,
+   "name": "Chris Godwin Jr.",
+   "short": "Godwin Jr.",
    "pos": "WR",
    "role": "Wide receiver (slot)",
-   "age": 25,
+   "age": 30,
    "ht": "6'1",
-   "wt": 192,
-   "exp": 3,
-   "col": "Washington",
+   "wt": 209,
+   "exp": 10,
+   "col": "Penn State",
    "st": [
     [
-     "47",
+     "391",
      "Receiving yards"
     ],
     [
-     "5",
+     "44",
      "Receptions"
-    ],
-    [
-     "1",
-     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -1047,27 +1043,31 @@
    },
    {
     "u": "off",
-    "n": 14,
-    "name": "Chris Godwin Jr.",
-    "short": "Godwin Jr.",
+    "n": 11,
+    "name": "Jalen McMillan",
+    "short": "McMillan",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 30,
+    "age": 25,
     "ht": "6'1",
-    "wt": 209,
-    "exp": 10,
-    "col": "Penn State",
+    "wt": 192,
+    "exp": 3,
+    "col": "Washington",
     "st": [
      [
-      "391",
+      "47",
       "Receiving yards"
      ],
      [
-      "44",
+      "5",
       "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
      ]
     ],
-    "desc": "WR · 391 rec yds"
+    "desc": "WR · 47 rec yds"
    },
    {
     "u": "off",

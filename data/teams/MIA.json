@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T12:15:09+02:00",
+  "updated": "2026-12-28T15:20:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to LAC 20–22; now 1–14",
@@ -320,7 +320,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Jaylen Wright"
+   "bk": "Kaytron Allen"
   },
   {
    "u": "off",
@@ -937,19 +937,19 @@
    },
    {
     "u": "off",
-    "n": 5,
-    "name": "Jaylen Wright",
-    "short": "Wright",
+    "n": 30,
+    "name": "Kaytron Allen",
+    "short": "Allen",
     "pos": "RB",
     "role": "Running back",
     "age": 23,
-    "ht": "5'10",
-    "wt": 208,
-    "exp": 3,
-    "col": "Tennessee",
+    "ht": "5'11",
+    "wt": 217,
+    "exp": 0,
+    "col": "Penn State",
     "st": [
      [
-      "120",
+      "106",
       "Rushing yards"
      ],
      [
@@ -957,15 +957,15 @@
       "Rushing TDs"
      ],
      [
-      "8",
+      "4",
       "Receptions"
      ],
      [
-      "57",
+      "53",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 120 rush yds"
+    "desc": "RB · 106 rush yds"
    },
    {
     "u": "off",
