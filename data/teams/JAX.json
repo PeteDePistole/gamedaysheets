@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T03:26:42+02:00",
+  "updated": "2026-12-28T06:13:13+02:00",
   "status": "Before Week 16",
   "changes": [
    "Jaguars improved to 10‑4 after beating Houston 16‑10",
@@ -707,6 +707,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable · Biceps",
    "x": 70,
    "y": 58,
    "bk": "Jalen McLeod"
@@ -761,6 +762,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Head",
    "x": 64,
    "y": 76,
    "bk": "Kaevon Merriweather"
@@ -890,6 +892,7 @@
      "Receptions"
     ]
    ],
+   "inj": "Questionable · Neck",
    "x": 50,
    "y": 14,
    "bk": "Parker Washington"
@@ -1127,7 +1130,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "DE · 0.5 sacks"
    },
    {
@@ -1216,7 +1219,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "SS · 16 tackles"
    }
   ],
