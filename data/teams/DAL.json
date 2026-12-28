@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-28T06:13:13+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-28T09:43:11+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Lost to the Rams 23-30, falling to 5-9",
-   "Cobie Durant moved to questionable with a concussion",
-   "Jake Ferguson remains out with an MCL injury",
-   "Three straight losses for the Cowboys",
-   "Dallas now 2-5 at home"
+   "Week 16: Lost to JAX 24–30; now 5–10",
+   "CeeDee Lamb (WR) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "NFC East",
   "coach": "Brian Schottenheimer",
   "season": 2026,
-  "record": "5–9",
-  "ppg": "29.1",
+  "record": "5–10",
+  "ppg": "28.8",
   "papg": "29.8",
   "color": "#002a5c",
   "color2": "#b0b7bc"
  },
  "next": {
-  "week": 16,
-  "opp": "JAX",
-  "title": "Jacksonville Jaguars (10–4)",
-  "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
-  "short": "LIVE",
-  "kick": "2026-12-28T01:20Z"
+  "week": 17,
+  "opp": "NYG",
+  "title": "New York Giants (8–5–1)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -225,15 +222,13 @@
    "wk": 16,
    "opp": "JAX",
    "id": "401873154",
-   "label": "LIVE",
-   "kick": "2026-12-28T01:20Z",
-   "upcoming": true,
-   "head": "Cowboys host 10‑4 Jaguars in battle for NFC East pride",
-   "when": "Sun, Dec 27 · 8:20 PM ET · NBC",
-   "preview": [
-    "Dallas (5‑9) will try to rebound at home against a hot Jacksonville squad (10‑4) that sits third in the AFC. The Jaguars come in after three straight wins, including a 16-10 road victory at Houston.",
-    "Key matchups include the Cowboys’ passing attack led by CeeDee Lamb’s 1,362 yards against Jacksonville’s secondary, which is missing CB Cobie Durant (questionable, concussion). On the line, Dallas will rely on LT Tyler Guyton and RT Terence Steele to protect Dak Prescott, who is looking to bounce back after three rushing TDs in the loss to L.A.",
-    "Injuries to watch: Jake Ferguson (out, left knee MCL) and Shavon Revel Jr. (questionable, finger) for Dallas; Jacksonville’s Trevor Lawrence is out with a concussion, leaving the offense to adjust."
+   "pf": 24,
+   "pa": 30,
+   "head": "Dak Prescott throws for 287 yards, 3 TDs",
+   "recap": [
+    "The Dallas Cowboys fell to the Jacksonville Jaguars 30–24 at AT&T Stadium.",
+    "Cowboys: Dak Prescott 26/41, 287 yds, 3 TD, 2 INT; Javonte Williams 11 car, 42 yds; George Pickens 10 rec, 93 yds, 2 TD.",
+    "Record after the game: 5–10."
    ]
   },
   {
@@ -242,8 +237,13 @@
    "id": "401873165",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "vs. New York Giants (8–5–1)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+   "preview": [
+    "The Dallas Cowboys (5–10) host the New York Giants (8–5–1) at AT&T Stadium.",
+    "Dallas Cowboys: 3rd in NFC East. New York Giants: 1st in NFC East."
+   ]
   },
   {
    "wk": 18,
@@ -269,19 +269,19 @@
    "col": "Mississippi State",
    "st": [
     [
-     "3,714",
+     "4,001",
      "Passing yards"
     ],
     [
-     "28",
+     "31",
      "Passing TDs"
     ],
     [
-     "9",
+     "11",
      "Interceptions"
     ],
     [
-     "206",
+     "210",
      "Rushing yards"
     ]
    ],
@@ -304,7 +304,7 @@
    "col": "North Carolina",
    "st": [
     [
-     "957",
+     "999",
      "Rushing yards"
     ],
     [
@@ -312,11 +312,11 @@
      "Rushing TDs"
     ],
     [
-     "36",
+     "37",
      "Receptions"
     ],
     [
-     "204",
+     "211",
      "Receiving yards"
     ]
    ],
@@ -332,22 +332,22 @@
    "short": "Spann-Ford",
    "pos": "TE",
    "role": "Tight end",
-   "age": 26,
+   "age": 27,
    "ht": "6'6",
    "wt": 265,
    "exp": 3,
    "col": "Minnesota",
    "st": [
     [
-     "226",
+     "319",
      "Receiving yards"
     ],
     [
-     "22",
+     "28",
      "Receptions"
     ],
     [
-     "1",
+     "2",
      "Receiving TDs"
     ]
    ],
@@ -454,11 +454,11 @@
    "col": "Oklahoma",
    "st": [
     [
-     "1,362",
+     "1,434",
      "Receiving yards"
     ],
     [
-     "102",
+     "106",
      "Receptions"
     ],
     [
@@ -466,6 +466,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Right Concussion",
    "x": 7,
    "y": 46,
    "bk": "KaVontae Turpin",
@@ -485,15 +486,15 @@
    "col": "Georgia",
    "st": [
     [
-     "960",
+     "1,053",
      "Receiving yards"
     ],
     [
-     "70",
+     "80",
      "Receptions"
     ],
     [
-     "6",
+     "8",
      "Receiving TDs"
     ]
    ],
@@ -546,11 +547,11 @@
    "col": "Alabama",
    "st": [
     [
-     "69",
+     "73",
      "Tackles"
     ],
     [
-     "9.0",
+     "10.0",
      "Sacks"
     ]
    ],
@@ -600,7 +601,7 @@
    "col": "UCLA",
    "st": [
     [
-     "29",
+     "30",
      "Tackles"
     ],
     [
@@ -626,11 +627,11 @@
    "col": "Michigan",
    "st": [
     [
-     "37",
+     "40",
      "Tackles"
     ],
     [
-     "3.0",
+     "4.0",
      "Sacks"
     ]
    ],
@@ -653,7 +654,7 @@
    "col": "Florida",
    "st": [
     [
-     "63",
+     "69",
      "Tackles"
     ],
     [
@@ -710,7 +711,7 @@
    "col": "Boston College",
    "st": [
     [
-     "41",
+     "43",
      "Tackles"
     ],
     [
@@ -736,7 +737,7 @@
    "col": "Penn State",
    "st": [
     [
-     "21",
+     "25",
      "Tackles"
     ]
    ],
@@ -758,7 +759,7 @@
    "col": "Washington State",
    "st": [
     [
-     "36",
+     "45",
      "Tackles"
     ]
    ],
@@ -803,7 +804,7 @@
    "col": "South Carolina State",
    "st": [
     [
-     "32",
+     "36",
      "Tackles"
     ],
     [
@@ -880,7 +881,7 @@
    "col": "TCU",
    "st": [
     [
-     "80",
+     "88",
      "Receiving yards"
     ],
     [
@@ -888,7 +889,7 @@
      "Rushing yards"
     ],
     [
-     "6",
+     "7",
      "Receptions"
     ]
    ],
@@ -934,19 +935,19 @@
     "col": "Iowa",
     "st": [
      [
-      "163",
+      "184",
       "Rushing yards"
      ],
      [
-      "4",
+      "5",
       "Receptions"
      ],
      [
-      "23",
+      "28",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 163 rush yds"
+    "desc": "RB · 184 rush yds"
    },
    {
     "u": "off",
@@ -962,16 +963,16 @@
     "col": "Michigan",
     "st": [
      [
-      "67",
+      "73",
       "Receiving yards"
      ],
      [
-      "6",
+      "8",
       "Receptions"
      ]
     ],
-    "inj": "Out · Ankle",
-    "desc": "TE · 67 rec yds"
+    "inj": "Questionable · Ankle",
+    "desc": "TE · 73 rec yds"
    },
    {
     "u": "off",
@@ -1073,7 +1074,7 @@
     "exp": 3,
     "col": "South Carolina",
     "st": [],
-    "inj": "Out · Coach's Decision",
+    "inj": "Out",
     "desc": "DE"
    },
    {
@@ -1110,7 +1111,7 @@
     "col": "Rice",
     "st": [
      [
-      "24",
+      "27",
       "Tackles"
      ],
      [
@@ -1118,7 +1119,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 24 tackles"
+    "desc": "DE · 27 tackles"
    },
    {
     "u": "def",
@@ -1134,7 +1135,7 @@
     "col": "UCF",
     "st": [
      [
-      "18",
+      "22",
       "Tackles"
      ],
      [
@@ -1142,7 +1143,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 18 tackles"
+    "desc": "OLB · 22 tackles"
    },
    {
     "u": "def",
@@ -1158,7 +1159,7 @@
     "col": "Texas",
     "st": [
      [
-      "44",
+      "47",
       "Tackles"
      ],
      [
@@ -1170,7 +1171,7 @@
       "Interceptions"
      ]
     ],
-    "desc": "ILB · 44 tackles"
+    "desc": "ILB · 47 tackles"
    },
    {
     "u": "def",
@@ -1207,7 +1208,7 @@
     "col": "Jackson State",
     "st": [
      [
-      "21",
+      "23",
       "Tackles"
      ],
      [
@@ -1215,7 +1216,7 @@
       "Sacks"
      ]
     ],
-    "desc": "OLB · 21 tackles"
+    "desc": "OLB · 23 tackles"
    },
    {
     "u": "def",
@@ -1244,11 +1245,11 @@
   "receiving": [
    [
     "CeeDee Lamb",
-    1362
+    1434
    ],
    [
     "George Pickens",
-    960
+    1053
    ],
    [
     "Ryan Flournoy",
@@ -1256,25 +1257,25 @@
    ],
    [
     "Brevyn Spann-Ford",
-    226
+    319
    ],
    [
     "Javonte Williams",
-    204
+    211
    ]
   ],
   "rushing": [
    [
     "Javonte Williams",
-    957
+    999
    ],
    [
     "Dak Prescott",
-    206
+    210
    ],
    [
     "Tyler Goodson",
-    163
+    184
    ],
    [
     "KaVontae Turpin",
@@ -1288,59 +1289,43 @@
  },
  "kpis": [
   [
-   "375.6",
+   "374.9",
    "passing yards per game"
   ],
   [
-   "108.9",
+   "106.9",
    "rushing yards per game"
   ],
   [
-   "33",
+   "35",
    "sacks by the defense"
   ],
   [
-   "10",
-   "takeaways (5 INT, 5 fumble recoveries)"
+   "11",
+   "takeaways (6 INT, 5 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "5-9",
-   "current record, three games below .500"
+   "-15",
+   "point differential (432 scored, 447 allowed)"
   ],
   [
-   "-9",
-   "point differential, 408 scored vs 417 allowed"
-  ],
-  [
-   "33",
-   "sacks recorded by the defense"
-  ],
-  [
-   "10",
-   "total takeaways (5 INT, 5 fumble recoveries)"
-  ],
-  [
-   "79.3%",
-   "field goal percentage (23 of 29)"
-  ],
-  [
-   "3",
-   "consecutive losses entering week 16"
-  ],
-  [
-   "-9",
-   "point differential (408 scored, 417 allowed)"
-  ],
-  [
-   "2–5",
+   "2–6",
    "at home"
   ],
   [
    "3–4",
    "on the road"
+  ],
+  [
+   "4",
+   "straight losses"
+  ],
+  [
+   "80.0%",
+   "field goals made (24 of 30)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

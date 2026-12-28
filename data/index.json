@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:13:13+02:00",
+ "updated": "2026-12-28T09:43:11+02:00",
  "season": 2026,
  "teams": [
   {
@@ -97,7 +97,7 @@
    "short": "Cowboys",
    "location": "Dallas",
    "division": "NFC East",
-   "record": "5–9",
+   "record": "5–10",
    "standing": "3rd in NFC East",
    "color": "#002a5c",
    "color2": "#b0b7bc"
@@ -163,8 +163,8 @@
    "short": "Jaguars",
    "location": "Jacksonville",
    "division": "AFC South",
-   "record": "10–4",
-   "standing": "3rd in American Football Conference",
+   "record": "11–4",
+   "standing": "2nd in American Football Conference",
    "color": "#007487",
    "color2": "#d7a22a"
   },
@@ -252,7 +252,7 @@
    "location": "New Orleans",
    "division": "NFC South",
    "record": "5–10",
-   "standing": "13th in National Football Conference",
+   "standing": "12th in National Football Conference",
    "color": "#d3bc8d",
    "color2": "#000000"
   },
@@ -506,10 +506,10 @@
     "home": "DAL",
     "away": "JAX",
     "tv": "NBC",
-    "state": "in",
+    "state": "post",
     "hs": 24,
-    "as": 27,
-    "detail": "8:08 - 4th"
+    "as": 30,
+    "detail": "Final"
    },
    {
     "date": "2026-12-29T01:15Z",

@@ -74,7 +74,9 @@
     "highlights": "gPC2OFY3g_s"
    },
    "16": {
-    "preview": "H5JBz3Z8qUg"
+    "preview": "H5JBz3Z8qUg",
+    "hlRank": 3,
+    "highlights": "NedkF2zVDsE"
    }
   },
   "NYG": {
@@ -1363,7 +1365,9 @@
     "highlights": "7sLxoapGr04"
    },
    "16": {
-    "preview": "H5JBz3Z8qUg"
+    "preview": "H5JBz3Z8qUg",
+    "hlRank": 3,
+    "highlights": "NedkF2zVDsE"
    }
   },
   "CHI": {
@@ -2439,6 +2443,6 @@
    }
   }
  },
- "scanned": "2026-12-28T03:51:20Z",
+ "scanned": "2026-12-28T07:05:33Z",
  "full": true
 }
