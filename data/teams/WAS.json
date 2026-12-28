@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat MIN 17–10; now 7–7–1"
@@ -521,7 +521,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Quadriceps",
    "x": 19,
    "y": 54,
    "bk": "Nick DeGennaro",
@@ -549,7 +549,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Calf",
    "x": 36,
    "y": 40,
    "bk": "Jer'Zhan Newton",
@@ -896,7 +896,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Quadriceps",
    "x": 50,
    "y": 14,
    "bk": "Nick DeGennaro",

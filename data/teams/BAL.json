@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat CLE 23–20 in overtime; now 5–9–1",
@@ -373,7 +373,7 @@
    "exp": 11,
    "col": "Notre Dame",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Carson Vinson"
@@ -393,7 +393,7 @@
    "st": [],
    "x": 40,
    "y": 48,
-   "bk": "Emery Jones Jr."
+   "bk": "Ryan Neuzil"
   },
   {
    "u": "off",
@@ -733,7 +733,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Concussion",
    "x": 7,
    "y": 44,
    "bk": "T.J. Tampa"
@@ -756,7 +756,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Back",
    "x": 64,
    "y": 74,
    "bk": "K'Von Wallace"
@@ -986,34 +986,18 @@
    },
    {
     "u": "off",
-    "n": 51,
-    "name": "Emery Jones Jr.",
-    "short": "Jones Jr.",
-    "pos": "LG",
-    "role": "Left guard",
-    "age": 22,
-    "ht": "6'5",
-    "wt": 320,
-    "exp": 2,
-    "col": "LSU",
-    "st": [],
-    "inj": "Out",
-    "desc": "LG"
-   },
-   {
-    "u": "off",
     "n": 58,
     "name": "Ryan Neuzil",
     "short": "Neuzil",
-    "pos": "C",
-    "role": "Center",
+    "pos": "LG",
+    "role": "Left guard",
     "age": 29,
     "ht": "6'3",
     "wt": 305,
     "exp": 5,
     "col": "App State",
     "st": [],
-    "desc": "C"
+    "desc": "LG"
    },
    {
     "u": "off",
@@ -1053,6 +1037,36 @@
      ]
     ],
     "desc": "WR · 6 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 7,
+    "name": "Rashod Bateman",
+    "short": "Bateman",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 27,
+    "ht": "6'1",
+    "wt": 193,
+    "exp": 6,
+    "col": "Minnesota",
+    "st": [
+     [
+      "403",
+      "Receiving yards"
+     ],
+     [
+      "25",
+      "Receptions"
+     ],
+     [
+      "2",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Out",
+    "desc": "WR · 403 rec yds",
+    "note": "Second‑leading receiver with 403 yards on 25 catches."
    }
   ],
   "def": [
@@ -1098,7 +1112,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
     "desc": "NT · 13 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to CHI 19–21; now 8–7",
@@ -816,7 +816,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Left Ankle",
    "x": 93,
    "y": 44,
    "bk": "Carrington Valentine",
@@ -1022,7 +1022,6 @@
     "exp": 3,
     "col": "Georgia State",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "RT"
    },
    {

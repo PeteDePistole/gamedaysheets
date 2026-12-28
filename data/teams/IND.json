@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to CIN 23–41; now 4–11",
@@ -1092,7 +1092,6 @@
     "exp": 2,
     "col": "Missouri Western",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "DT"
    },
    {
@@ -1172,7 +1171,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Injured reserve (IR)",
+    "inj": "Injured reserve (IR) · Right Hamstring",
     "desc": "MLB · 66 tackles",
     "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain"
    },

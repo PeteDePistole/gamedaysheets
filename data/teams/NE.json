@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to NYJ 0–34; now 8–7",
@@ -256,38 +256,38 @@
  "players": [
   {
    "u": "off",
-   "n": 16,
-   "name": "Tommy DeVito",
-   "short": "DeVito",
+   "n": 10,
+   "name": "Drake Maye",
+   "short": "Maye",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 28,
-   "ht": "6'2",
-   "wt": 210,
-   "exp": 4,
-   "col": "Illinois",
+   "age": 24,
+   "ht": "6'4",
+   "wt": 225,
+   "exp": 3,
+   "col": "North Carolina",
    "st": [
     [
-     "1,052",
+     "2,330",
      "Passing yards"
     ],
     [
-     "7",
+     "18",
      "Passing TDs"
     ],
     [
-     "4",
+     "11",
      "Interceptions"
     ],
     [
-     "69",
+     "230",
      "Rushing yards"
     ]
    ],
+   "inj": "Out · Right Lower Leg",
    "x": 50,
    "y": 70,
-   "bk": "Behren Morton",
-   "note": "Threw for 255 yards and two touchdowns in the comeback win over Kansas City"
+   "bk": "Tommy DeVito"
   },
   {
    "u": "off",
@@ -894,23 +894,36 @@
   "off": [
    {
     "u": "off",
-    "n": 15,
-    "name": "Behren Morton",
-    "short": "Morton",
+    "n": 16,
+    "name": "Tommy DeVito",
+    "short": "DeVito",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 24,
+    "age": 28,
     "ht": "6'2",
-    "wt": 218,
-    "exp": 0,
-    "col": "Texas Tech",
+    "wt": 210,
+    "exp": 4,
+    "col": "Illinois",
     "st": [
      [
-      "-3",
+      "1,052",
+      "Passing yards"
+     ],
+     [
+      "7",
+      "Passing TDs"
+     ],
+     [
+      "4",
+      "Interceptions"
+     ],
+     [
+      "69",
       "Rushing yards"
      ]
     ],
-    "desc": "QB · -3 rush yds"
+    "desc": "QB · 1,052 pass yds",
+    "note": "Threw for 255 yards and two touchdowns in the comeback win over Kansas City"
    },
    {
     "u": "off",
@@ -1112,7 +1125,6 @@
     "exp": 2,
     "col": "Arkansas",
     "st": [],
-    "inj": "Out",
     "desc": "NT"
    },
    {

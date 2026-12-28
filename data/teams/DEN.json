@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to BUF 20–24; now 11–4",
-   "Riley Moss (CB) now listed Questionable"
+   "Riley Moss (CB) now listed Questionable",
+   "Tyler Onyedim (DE) off the injury report"
   ],
   "auto": true
  },
@@ -598,7 +599,6 @@
    "exp": 0,
    "col": "Texas A&M",
    "st": [],
-   "inj": "Out · Coach's Decision",
    "x": 64,
    "y": 40,
    "bk": "Malcolm Roach"
@@ -625,7 +625,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Ankle",
    "x": 20,
    "y": 40,
    "bk": "Que Robinson"

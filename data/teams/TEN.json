@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to LV 10–16; now 3–12"
@@ -577,7 +577,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Concussion",
    "x": 42,
    "y": 40,
    "bk": "Jackie Marshall",
@@ -1189,7 +1189,6 @@
     "exp": 2,
     "col": "Louisville",
     "st": [],
-    "inj": "Out · Coach's Decision",
     "desc": "CB"
    }
   ],

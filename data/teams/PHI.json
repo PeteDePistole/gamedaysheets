@@ -1,9 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to HOU 13–17; now 4–11"
+   "Week 16: Lost to HOU 13–17; now 4–11",
+   "Jeremiah Trotter Jr. (ILB) now listed Doubtful"
   ],
   "auto": true
  },
@@ -516,7 +517,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Knee",
    "x": 19,
    "y": 54,
    "bk": "Dontayvion Wicks",
@@ -653,7 +654,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Doubtful · Knee",
    "x": 40,
    "y": 56,
    "bk": "Smael Mondon Jr.",

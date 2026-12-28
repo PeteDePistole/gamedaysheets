@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat PIT 16–6; now 9–6",
@@ -374,17 +374,18 @@
   },
   {
    "u": "off",
-   "n": 50,
-   "name": "Robert Hunt",
-   "short": "Hunt",
+   "n": 68,
+   "name": "Damien Lewis",
+   "short": "Lewis",
    "pos": "LG",
    "role": "Left guard",
-   "age": 30,
-   "ht": "6'6",
-   "wt": 323,
+   "age": 29,
+   "ht": "6'2",
+   "wt": 327,
    "exp": 7,
-   "col": "Louisiana",
+   "col": "LSU",
    "st": [],
+   "inj": "Questionable · Right Knee",
    "x": 40,
    "y": 48,
    "bk": "Torricelli Simpkins III"
@@ -408,18 +409,17 @@
   },
   {
    "u": "off",
-   "n": 68,
-   "name": "Damien Lewis",
-   "short": "Lewis",
+   "n": 50,
+   "name": "Robert Hunt",
+   "short": "Hunt",
    "pos": "RG",
    "role": "Right guard",
-   "age": 29,
-   "ht": "6'2",
-   "wt": 327,
+   "age": 30,
+   "ht": "6'6",
+   "wt": 323,
    "exp": 7,
-   "col": "LSU",
+   "col": "Louisiana",
    "st": [],
-   "inj": "Questionable · Right Knee",
    "x": 60,
    "y": 48,
    "bk": "Torricelli Simpkins III"
@@ -1141,7 +1141,6 @@
     "exp": 1,
     "col": "Illinois",
     "st": [],
-    "inj": "Out",
     "desc": "DE"
    },
    {

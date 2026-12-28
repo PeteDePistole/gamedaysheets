@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat DAL 30–24; now 11–4",
@@ -708,7 +708,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Biceps",
+   "inj": "Questionable",
    "x": 70,
    "y": 58,
    "bk": "Jalen McLeod"
@@ -1131,7 +1131,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Out",
     "desc": "DE · 0.5 sacks"
    },
    {
@@ -1220,7 +1219,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
     "desc": "SS · 16 tackles"
    }
   ],

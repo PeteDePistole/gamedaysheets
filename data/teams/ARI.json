@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to NO 16–41; now 4–11",
@@ -401,7 +401,7 @@
    "exp": 4,
    "col": "UCLA",
    "st": [],
-   "inj": "Questionable · Right Ankle",
+   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Hayden Conner"
@@ -924,7 +924,7 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Abdomen",
     "desc": "QB · 524 pass yds"
    },
    {
@@ -1224,7 +1224,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Concussion",
     "desc": "OLB · 11 tackles"
    },
    {

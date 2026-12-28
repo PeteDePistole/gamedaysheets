@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat TEN 16–10; now 6–9",
@@ -774,7 +774,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Back",
    "x": 64,
    "y": 74,
    "bk": "Tristin McCollum"
@@ -971,7 +971,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Questionable",
     "desc": "RB · 509 rush yds"
    },
    {
@@ -1000,7 +1000,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Knee",
     "desc": "TE · 526 rec yds"
    },
    {
@@ -1070,7 +1070,6 @@
     "exp": 2,
     "col": "Tennessee",
     "st": [],
-    "inj": "Out",
     "desc": "WR"
    }
   ],
@@ -1128,7 +1127,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Out",
     "desc": "DE · 14 tackles"
    },
    {

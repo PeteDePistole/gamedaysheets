@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to TB 9–26; now 4–11"
@@ -305,7 +305,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Knee",
    "x": 62,
    "y": 71,
    "bk": "Brian Robinson Jr.",
@@ -453,7 +453,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Concussion",
    "x": 7,
    "y": 46,
    "bk": "Chris Blair",
@@ -999,7 +999,6 @@
     "exp": 2,
     "col": "Texas",
     "st": [],
-    "inj": "Out",
     "desc": "LT"
    },
    {

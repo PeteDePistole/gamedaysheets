@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T17:59:51+02:00",
+  "updated": "2026-12-28T21:05:20+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat IND 41–23; now 10–5",
@@ -708,7 +708,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · Neck",
    "x": 70,
    "y": 58,
    "bk": "Oren Burks"
@@ -731,7 +731,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable",
    "x": 7,
    "y": 40,
    "bk": "Tacario Davis"
@@ -1112,7 +1112,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Out",
+    "inj": "Out · Shoulder",
     "desc": "DE · 21 tackles"
    },
    {
@@ -1173,7 +1173,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Doubtful · Knee",
+    "inj": "Doubtful",
     "desc": "DE · 2.0 sacks"
    },
    {
