@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-28T21:05:20+02:00",
+  "updated": "2026-12-28T23:51:58+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat PIT 16–6; now 9–6",
-   "Damien Lewis (RG) now listed Questionable"
+   "Damien Lewis (RG) now listed Questionable",
+   "Damien Lewis (LG) now listed Doubtful"
   ],
   "auto": true
  },
@@ -385,7 +386,7 @@
    "exp": 7,
    "col": "LSU",
    "st": [],
-   "inj": "Questionable · Right Knee",
+   "inj": "Doubtful · Right Knee - MCL",
    "x": 40,
    "y": 48,
    "bk": "Torricelli Simpkins III"

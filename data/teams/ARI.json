@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-28T21:05:20+02:00",
+  "updated": "2026-12-28T23:51:58+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to NO 16–41; now 4–11",
-   "Josh Sweat (DE) now listed Questionable"
+   "Josh Sweat (DE) now listed Questionable",
+   "Jon Gaines II (C) now listed Out"
   ],
   "auto": true
  },
@@ -401,7 +402,7 @@
    "exp": 4,
    "col": "UCLA",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Out · Right Ankle",
    "x": 50,
    "y": 48,
    "bk": "Hayden Conner"
@@ -1116,7 +1117,7 @@
     "exp": 2,
     "col": "SMU",
     "st": [],
-    "inj": "Questionable · Hamstring",
+    "inj": "Questionable",
     "desc": "DT"
    },
    {
