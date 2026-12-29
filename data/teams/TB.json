@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat ATL 26–9; now 6–9",
@@ -658,35 +658,25 @@
   },
   {
    "u": "def",
-   "n": 45,
-   "name": "Josiah Trotter",
-   "short": "Trotter",
+   "n": 52,
+   "name": "Christian Rozeboom",
+   "short": "Rozeboom",
    "pos": "ILB",
    "role": "Inside linebacker",
-   "age": 21,
+   "age": 29,
    "ht": "6'2",
-   "wt": 237,
-   "exp": 0,
-   "col": "Missouri",
+   "wt": 230,
+   "exp": 6,
+   "col": "South Dakota State",
    "st": [
     [
-     "133",
+     "24",
      "Tackles"
-    ],
-    [
-     "2.0",
-     "Sacks"
-    ],
-    [
-     "1",
-     "Interceptions"
     ]
    ],
-   "inj": "Questionable · Left Knee",
    "x": 60,
    "y": 56,
-   "bk": "Christian Rozeboom",
-   "note": "Tallied 130 tackles and 2 sacks this season"
+   "bk": "Josiah Trotter"
   },
   {
    "u": "def",
@@ -1211,23 +1201,33 @@
    },
    {
     "u": "def",
-    "n": 52,
-    "name": "Christian Rozeboom",
-    "short": "Rozeboom",
+    "n": 45,
+    "name": "Josiah Trotter",
+    "short": "Trotter",
     "pos": "ILB",
     "role": "Inside linebacker",
-    "age": 29,
+    "age": 21,
     "ht": "6'2",
-    "wt": 230,
-    "exp": 6,
-    "col": "South Dakota State",
+    "wt": 237,
+    "exp": 0,
+    "col": "Missouri",
     "st": [
      [
-      "24",
+      "133",
       "Tackles"
+     ],
+     [
+      "2.0",
+      "Sacks"
+     ],
+     [
+      "1",
+      "Interceptions"
      ]
     ],
-    "desc": "ILB · 24 tackles"
+    "inj": "Out · Left Knee - ACL",
+    "desc": "ILB · 133 tackles",
+    "note": "Tallied 130 tackles and 2 sacks this season"
    },
    {
     "u": "def",

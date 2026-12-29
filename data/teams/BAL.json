@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat CLE 23–20 in overtime; now 5–9–1",
-   "Ronnie Stanley (LT) now listed Questionable"
+   "Ronnie Stanley (LT) now listed Questionable",
+   "Marlon Humphrey (CB) now listed Questionable"
   ],
   "auto": true
  },
@@ -501,7 +502,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Gage Larvadain"
+   "bk": "Rashod Bateman"
   },
   {
    "u": "off",
@@ -531,7 +532,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Rashod Bateman"
+   "bk": "Devontez Walker"
   },
   {
    "u": "def",
@@ -733,7 +734,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Concussion",
+   "inj": "Out",
    "x": 7,
    "y": 44,
    "bk": "T.J. Tampa"
@@ -805,6 +806,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable · Neck",
    "x": 93,
    "y": 44,
    "bk": "Chidobe Awuzie"
@@ -1016,30 +1018,6 @@
    },
    {
     "u": "off",
-    "n": 82,
-    "name": "Gage Larvadain",
-    "short": "Larvadain",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 23,
-    "ht": "5'8",
-    "wt": 171,
-    "exp": 2,
-    "col": "South Carolina",
-    "st": [
-     [
-      "6",
-      "Receiving yards"
-     ],
-     [
-      "1",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 6 rec yds"
-   },
-   {
-    "u": "off",
     "n": 7,
     "name": "Rashod Bateman",
     "short": "Bateman",
@@ -1067,6 +1045,35 @@
     "inj": "Out",
     "desc": "WR · 403 rec yds",
     "note": "Second‑leading receiver with 403 yards on 25 catches."
+   },
+   {
+    "u": "off",
+    "n": 81,
+    "name": "Devontez Walker",
+    "short": "Walker",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 198,
+    "exp": 3,
+    "col": "North Carolina",
+    "st": [
+     [
+      "179",
+      "Receiving yards"
+     ],
+     [
+      "7",
+      "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 179 rec yds"
    }
   ],
   "def": [

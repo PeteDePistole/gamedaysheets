@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 16",
   "changes": [
    "Lions improved to 11-3 after beating Minnesota 27-24",
@@ -27,7 +27,7 @@
   "opp": "NYG",
   "title": "New York Giants (8–5–1)",
   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
-  "short": "MON 12/28",
+  "short": "LIVE",
   "kick": "2026-12-29T01:15Z"
  },
  "games": [
@@ -225,7 +225,7 @@
    "wk": 16,
    "opp": "NYG",
    "id": "401873155",
-   "label": "MON 12/28",
+   "label": "LIVE",
    "kick": "2026-12-29T01:15Z",
    "upcoming": true,
    "head": "Lions aim to extend streak vs Giants in week 16 showdown",
@@ -466,7 +466,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · right ribs",
    "x": 7,
    "y": 46,
    "bk": "Tay Martin",
@@ -529,6 +528,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Out · Coach's Decision",
    "x": 19,
    "y": 54,
    "bk": "Lucky Jackson"
@@ -715,7 +715,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 70,
    "y": 58,
    "bk": "K.J. Britt"
@@ -909,10 +908,9 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · right ribs",
    "x": 50,
    "y": 14,
-   "bk": "Tay Martin",
+   "bk": "Cedrick Wilson Jr.",
    "note": "questionable after exiting the Vikings game with right rib injury"
   }
  ],
@@ -1052,7 +1050,7 @@
     "exp": 3,
     "col": "Georgia Tech",
     "st": [],
-    "inj": "Questionable",
+    "inj": "Out · Knee - Meniscus",
     "desc": "RT"
    },
    {
@@ -1154,7 +1152,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Active",
     "desc": "DE · 17 tackles"
    },
    {

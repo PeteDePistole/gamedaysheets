@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to NO 16–41; now 4–11",
@@ -499,7 +499,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Phillip Dorsett II"
+   "bk": "Michael Wilson"
   },
   {
    "u": "off",
@@ -529,7 +529,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Michael Wilson"
+   "bk": "Kendrick Bourne"
   },
   {
    "u": "def",
@@ -1036,21 +1036,6 @@
    },
    {
     "u": "off",
-    "n": 23,
-    "name": "Phillip Dorsett II",
-    "short": "Dorsett II",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 33,
-    "ht": "5'10",
-    "wt": 185,
-    "exp": 9,
-    "col": "Miami",
-    "st": [],
-    "desc": "WR"
-   },
-   {
-    "u": "off",
     "n": 14,
     "name": "Michael Wilson",
     "short": "Wilson",
@@ -1077,6 +1062,31 @@
     ],
     "inj": "Injured reserve (IR)",
     "desc": "WR · 546 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 17,
+    "name": "Kendrick Bourne",
+    "short": "Bourne",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 31,
+    "ht": "6'1",
+    "wt": 205,
+    "exp": 10,
+    "col": "Eastern Washington",
+    "st": [
+     [
+      "263",
+      "Receiving yards"
+     ],
+     [
+      "26",
+      "Receptions"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 263 rec yds"
    }
   ],
   "def": [

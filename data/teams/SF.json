@@ -1,9 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to KC 9–20; now 13–2"
+   "Week 16: Lost to KC 9–20; now 13–2",
+   "Ji'Ayir Brown (FS) now listed Questionable"
   ],
   "auto": true
  },
@@ -418,7 +419,7 @@
    "exp": 3,
    "col": "Kansas",
    "st": [],
-   "inj": "Out · Knee",
+   "inj": "Out",
    "x": 60,
    "y": 48,
    "bk": "Austen Pleasants"
@@ -466,7 +467,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Achilles",
+   "inj": "Out",
    "x": 7,
    "y": 46,
    "bk": "Demarcus Robinson",
@@ -805,6 +806,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Groin",
    "x": 36,
    "y": 80,
    "bk": "Ashtyn Davis"
@@ -1134,6 +1136,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Out · Knee - MCL",
     "desc": "DE · 16 tackles"
    },
    {
@@ -1202,6 +1205,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable · Concussion",
     "desc": "DE · 20 tackles"
    },
    {

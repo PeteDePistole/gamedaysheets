@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to JAX 24–30; now 5–10",
@@ -354,7 +354,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Luke Schoonmaker"
+   "bk": "James Mitchell"
   },
   {
    "u": "off",
@@ -952,28 +952,27 @@
    },
    {
     "u": "off",
-    "n": 86,
-    "name": "Luke Schoonmaker",
-    "short": "Schoonmaker",
+    "n": 84,
+    "name": "James Mitchell",
+    "short": "Mitchell",
     "pos": "TE",
     "role": "Tight end",
-    "age": 28,
-    "ht": "6'5",
-    "wt": 250,
+    "age": 27,
+    "ht": "6'4",
+    "wt": 249,
     "exp": 4,
-    "col": "Michigan",
+    "col": "Virginia Tech",
     "st": [
      [
-      "73",
+      "43",
       "Receiving yards"
      ],
      [
-      "8",
+      "3",
       "Receptions"
      ]
     ],
-    "inj": "Questionable · Ankle",
-    "desc": "TE · 73 rec yds"
+    "desc": "TE · 43 rec yds"
    },
    {
     "u": "off",

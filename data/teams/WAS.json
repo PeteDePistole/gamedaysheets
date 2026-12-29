@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat MIN 17–10; now 7–7–1"
@@ -524,7 +524,7 @@
    "inj": "Out · Quadriceps",
    "x": 19,
    "y": 54,
-   "bk": "Nick DeGennaro",
+   "bk": "Luke McCaffrey",
    "note": "Listed as doubtful with a quadriceps injury."
   },
   {
@@ -899,7 +899,7 @@
    "inj": "Out · Quadriceps",
    "x": 50,
    "y": 14,
-   "bk": "Nick DeGennaro",
+   "bk": "Antonio Williams",
    "note": "Listed as doubtful with a quadriceps injury."
   }
  ],
@@ -1077,18 +1077,28 @@
    },
    {
     "u": "off",
-    "n": 88,
-    "name": "Nick DeGennaro",
-    "short": "DeGennaro",
+    "n": 15,
+    "name": "Luke McCaffrey",
+    "short": "McCaffrey",
     "pos": "WR",
     "role": "Wide receiver",
     "age": 25,
-    "ht": "6'1",
-    "wt": 196,
-    "exp": 0,
-    "col": "James Madison",
-    "st": [],
-    "desc": "WR"
+    "ht": "6'2",
+    "wt": 195,
+    "exp": 3,
+    "col": "Rice",
+    "st": [
+     [
+      "6",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 6 rec yds"
    }
   ],
   "def": [

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to LV 10–16; now 3–12"
@@ -526,7 +526,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Tyren Montgomery"
+   "bk": "Wan'Dale Robinson"
   },
   {
    "u": "def",
@@ -1027,18 +1027,32 @@
    },
    {
     "u": "off",
-    "n": 19,
-    "name": "Tyren Montgomery",
-    "short": "Montgomery",
+    "n": 4,
+    "name": "Wan'Dale Robinson",
+    "short": "Robinson",
     "pos": "WR",
     "role": "Wide receiver",
     "age": 25,
-    "ht": "5'11",
-    "wt": 204,
-    "exp": 0,
-    "col": "John Carroll",
-    "st": [],
-    "desc": "WR"
+    "ht": "5'8",
+    "wt": 185,
+    "exp": 5,
+    "col": "Kentucky",
+    "st": [
+     [
+      "272",
+      "Receiving yards"
+     ],
+     [
+      "38",
+      "Receptions"
+     ],
+     [
+      "3",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 272 rec yds"
    }
   ],
   "def": [

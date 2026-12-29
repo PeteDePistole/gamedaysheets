@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Lost to LAC 20–22; now 1–14",
@@ -256,39 +256,37 @@
  "players": [
   {
    "u": "off",
-   "n": 2,
-   "name": "Malik Willis",
-   "short": "Willis",
+   "n": 14,
+   "name": "Kyle McCord",
+   "short": "McCord",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 27,
-   "ht": "6'1",
-   "wt": 225,
-   "exp": 5,
-   "col": "Liberty",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 218,
+   "exp": 1,
+   "col": "Syracuse",
    "st": [
     [
-     "1,739",
+     "1,006",
      "Passing yards"
     ],
     [
-     "7",
+     "3",
      "Passing TDs"
     ],
     [
-     "8",
+     "3",
      "Interceptions"
     ],
     [
-     "270",
+     "42",
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Groin",
    "x": 50,
    "y": 70,
-   "bk": "Kyle McCord",
-   "note": "Finished 9‑of‑15 for 110 yards and a touchdown, also rushed for 38 yards."
+   "bk": "Brady Cook"
   },
   {
    "u": "off",
@@ -530,7 +528,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "AJ Henning",
+   "bk": "Malik Washington",
    "note": "Caught the game‑tying 38‑yard TD pass from Willis."
   },
   {
@@ -907,35 +905,18 @@
   "off": [
    {
     "u": "off",
-    "n": 14,
-    "name": "Kyle McCord",
-    "short": "McCord",
+    "n": 15,
+    "name": "Brady Cook",
+    "short": "Cook",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 24,
-    "ht": "6'3",
-    "wt": 218,
-    "exp": 1,
-    "col": "Syracuse",
-    "st": [
-     [
-      "1,006",
-      "Passing yards"
-     ],
-     [
-      "3",
-      "Passing TDs"
-     ],
-     [
-      "3",
-      "Interceptions"
-     ],
-     [
-      "42",
-      "Rushing yards"
-     ]
-    ],
-    "desc": "QB · 1,006 pass yds"
+    "age": 25,
+    "ht": "6'2",
+    "wt": 215,
+    "exp": 2,
+    "col": "Missouri",
+    "st": [],
+    "desc": "QB"
    },
    {
     "u": "off",

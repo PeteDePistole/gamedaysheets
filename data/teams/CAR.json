@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat PIT 16–6; now 9–6",
@@ -501,7 +501,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "David Moore"
+   "bk": "Xavier Legette"
   },
   {
    "u": "off",
@@ -531,7 +531,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Xavier Legette"
+   "bk": "Chris Brazzell II"
   },
   {
    "u": "def",
@@ -1065,27 +1065,28 @@
    },
    {
     "u": "off",
-    "n": 83,
-    "name": "David Moore",
-    "short": "Moore",
+    "n": 17,
+    "name": "Xavier Legette",
+    "short": "Legette",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 31,
-    "ht": "6'0",
-    "wt": 220,
-    "exp": 8,
-    "col": "East Central",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 227,
+    "exp": 3,
+    "col": "South Carolina",
     "st": [
      [
-      "27",
+      "64",
       "Receiving yards"
      ],
      [
-      "1",
+      "2",
       "Receptions"
      ]
     ],
-    "desc": "WR · 27 rec yds"
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 64 rec yds"
    }
   ],
   "def": [

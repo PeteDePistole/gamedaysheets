@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:51:58+02:00",
+  "updated": "2026-12-29T04:02:25+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16: Beat MIA 22–20; now 3–12",
@@ -520,7 +520,7 @@
    "inj": "Out · Back",
    "x": 19,
    "y": 54,
-   "bk": "Luke Grimm"
+   "bk": "Brenen Thompson"
   },
   {
    "u": "def",
@@ -1067,18 +1067,28 @@
    },
    {
     "u": "off",
-    "n": 87,
-    "name": "Luke Grimm",
-    "short": "Grimm",
+    "n": 89,
+    "name": "Brenen Thompson",
+    "short": "Thompson",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 25,
-    "ht": "6'0",
-    "wt": 190,
-    "exp": 1,
-    "col": "Kansas",
-    "st": [],
-    "desc": "WR"
+    "age": 23,
+    "ht": "5'9",
+    "wt": 170,
+    "exp": 0,
+    "col": "Mississippi State",
+    "st": [
+     [
+      "13",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 13 rec yds"
    }
   ],
   "def": [
