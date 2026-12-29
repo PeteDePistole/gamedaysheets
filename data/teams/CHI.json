@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat GB 21–19; now 12–3",
-   "Jonah Jackson (RG) now listed Questionable"
+   "Beat Green Bay 21‑19 to improve to 12‑3",
+   "Ben Johnson became first Bears coach to make playoffs in each of his first two seasons",
+   "Jonah Jackson moved to Questionable on the injury report",
+   "D’Andre Swift tied franchise record with 14 rushing TDs",
+   "Caleb Williams recorded a season‑low 120 passing yards"
   ],
   "auto": true
  },
@@ -217,11 +220,13 @@
    "id": "401873141",
    "pf": 21,
    "pa": 19,
-   "head": "Caleb Williams throws for 120 yards, 1 TD",
+   "head": "Swift’s two TDs lift Bears past Packers, clinch playoff berth",
    "recap": [
-    "The Chicago Bears beat the Green Bay Packers 21–19 at Soldier Field.",
-    "Bears: Caleb Williams 17/28, 120 yds, 1 TD; D'Andre Swift 19 car, 63 yds, 2 TD; Luther Burden III 3 rec, 22 yds.",
-    "Record after the game: 12–3."
+    "Caleb Williams threw for a season‑low 120 yards and a touchdown as Chicago held off Jordan Love and the Green Bay Packers 21‑19 on Friday night.",
+    "D’Andre Swift powered the offense in the second half, scoring on a 1‑yard run and a 19‑yard rush to finish with 14 rushing touchdowns on the season, tying Walter Payton and Gale Sayers for the franchise record.",
+    "The Bears’ defense forced two turnovers, with Dillon Thieneman and Cam Lewis each picking off Love, and T.J. Edwards recovered an onside kick to seal the win.",
+    "The victory gave Chicago its second straight playoff appearance, a feat not achieved by the franchise in two decades, and improved the Bears to 12‑3 overall.",
+    "Ben Johnson became the first Bears head coach to reach the postseason in each of his first two seasons."
    ]
   },
   {
@@ -231,11 +236,13 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
    "upcoming": true,
-   "head": "vs. Detroit Lions (12–3)",
+   "head": "Bears host Lions in NFC North showdown",
    "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
    "preview": [
-    "The Chicago Bears (12–3) host the Detroit Lions (12–3) at Soldier Field.",
-    "Chicago Bears: 2nd in the NFC. Detroit Lions: 5th in the NFC."
+    "The Chicago Bears (12‑3) welcome the Detroit Lions (12‑3) at Soldier Field on Sunday, with both teams tied for the NFC North lead and fighting for the top seed.",
+    "Key matchups include Caleb Williams versus Jared Goff in the quarterback duel and D’Andre Swift against Detroit’s run‑heavy attack led by Jahmyr Gibbs, who remains questionable with a hip injury.",
+    "Chicago’s secondary will be missing Clark Phillips III (knee), Buddy Johnson (hamstring), Kyler Gordon (hamstring) and may be limited at guard with Jonah Jackson listed as questionable with a back issue.",
+    "The winner could clinch the division, while the loser will need help from other NFC North teams in the final week."
    ]
   },
   {
@@ -281,7 +288,7 @@
    "x": 50,
    "y": 70,
    "bk": "Tyson Bagent",
-   "note": "threw for a career‑high 391 yards and a 7‑yard TD pass to Luther Burden III"
+   "note": "threw for 120 yards and a touchdown in the win"
   },
   {
    "u": "off",
@@ -316,7 +323,7 @@
    "x": 62,
    "y": 71,
    "bk": "Kyle Monangai",
-   "note": "rushed for 752 yards and 12 TDs this season, added a rushing TD in the Bills game"
+   "note": "tied Payton and Sayers with 14 rushing touchdowns"
   },
   {
    "u": "off",
@@ -346,8 +353,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Sam Roush",
-   "note": "out with a left‑knee MCL injury after Week 15"
+   "bk": "Sam Roush"
   },
   {
    "u": "off",
@@ -413,7 +419,7 @@
    "exp": 7,
    "col": "Ohio State",
    "st": [],
-   "inj": "Questionable · Back",
+   "inj": "Questionable · back",
    "x": 60,
    "y": 48,
    "bk": "Luke Newman"
@@ -464,7 +470,7 @@
    "x": 7,
    "y": 46,
    "bk": "Zavion Thomas",
-   "note": "team leader in receiving yards with 954 and 56 catches"
+   "note": "caught a 1‑yard TD pass from Williams"
   },
   {
    "u": "off",
@@ -494,8 +500,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Jahdae Walker",
-   "note": "caught a 7‑yard TD pass in the loss to Buffalo"
+   "bk": "Jahdae Walker"
   },
   {
    "u": "off",
@@ -551,8 +556,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Austin Booker",
-   "note": "recorded 27 tackles and 6 sacks on the season"
+   "bk": "Austin Booker"
   },
   {
    "u": "def",
@@ -739,7 +743,7 @@
    "x": 7,
    "y": 40,
    "bk": "Josh Blackwell",
-   "note": "registered 47 tackles and a sack, anchoring the secondary"
+   "note": "recorded 51 tackles and a sack"
   },
   {
    "u": "def",
@@ -973,7 +977,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Doubtful · Left Knee - MCL",
+    "inj": "Doubtful · knee",
     "desc": "RB · 590 rush yds"
    },
    {
@@ -1235,7 +1239,7 @@
     "exp": 5,
     "col": "Texas A&M",
     "st": [],
-    "inj": "Out · Hamstring",
+    "inj": "Out · hamstring",
     "desc": "OLB"
    },
    {
@@ -1328,6 +1332,30 @@
  ],
  "trivia": [
   [
+   "12-3",
+   "team record"
+  ],
+  [
+   "27.1",
+   "points per game"
+  ],
+  [
+   "42",
+   "sacks recorded by the defense"
+  ],
+  [
+   "23",
+   "total takeaways (15 INT, 8 FR)"
+  ],
+  [
+   "79.3%",
+   "field goal percentage (23 of 29)"
+  ],
+  [
+   "7-1",
+   "home record"
+  ],
+  [
    "+89",
    "point differential (406 scored, 317 allowed)"
   ],
@@ -1338,11 +1366,7 @@
   [
    "5–2",
    "on the road"
-  ],
-  [
-   "79.3%",
-   "field goals made (23 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat PHI 17–13; now 6–9"
+   "Beat Philadelphia 17‑13 to snap three‑game skid",
+   "Improved to 6‑9 overall, 2‑5 at home, 4‑4 on the road",
+   "Defense recorded 42 sacks and 13 takeaways this season",
+   "Field‑goal accuracy rose to 86.1% (31 of 36)",
+   "Ed Ingram remains out (ankle); Tommy Togiai out (hip)"
   ],
   "auto": true
  },
@@ -223,11 +227,12 @@
    "id": "401873140",
    "pf": 17,
    "pa": 13,
-   "head": "C.J. Stroud throws for 114 yards, 2 TDs",
+   "head": "Stroud to Harrison lifts Texans over Eagles 17-13 in rainy Philly",
    "recap": [
-    "The Houston Texans beat the Philadelphia Eagles 17–13 at Lincoln Financial Field.",
-    "Texans: C.J. Stroud 16/28, 114 yds, 2 TD; Woody Marks 17 car, 68 yds; Marvin Harrison Jr. 6 rec, 66 yds, 1 TD.",
-    "Record after the game: 6–9."
+    "C.J. Stroud delivered a clutch performance in Philadelphia, finishing with 114 passing yards and a game‑winning 29‑yard touchdown to Marvin Harrison Jr. with 46 seconds left. The strike gave Houston a 17‑13 lead that the Eagles could not answer.",
+    "The Eagles tied the game early on a 19‑yard rush by Tank Bigsby, and Jake Elliott kicked three field goals (41, 45 and 45 yards) to keep the score close. Fairbairn’s 42‑yard field goal was the only points for Houston before the final drive.",
+    "The victory snapped a three‑game losing streak and marked the first win for the Texans in Philadelphia in franchise history. Houston improved to 6‑9, while the Eagles fell to 4‑11.",
+    "Injuries continued to shape the lineup: Ed Ingram (G) remained out with an ankle injury, and Tommy Togiai (DT) was listed out with a hip issue."
    ]
   },
   {
@@ -237,11 +242,12 @@
    "label": "MON 1/4",
    "kick": "2027-01-05T01:15Z",
    "upcoming": true,
-   "head": "at Green Bay Packers (8–7)",
+   "head": "Texans aim to finish season strong at Lambeau against Packers",
    "when": "Mon, Jan 4 · 8:15 PM ET · ESPN",
    "preview": [
-    "The Houston Texans (6–9) visit the Green Bay Packers (8–7) at Lambeau Field.",
-    "Houston Texans: 9th in the AFC. Green Bay Packers: 8th in the NFC."
+    "Houston (6‑9) travels to Lambeau Field to face the Green Bay Packers (8‑7) in the final regular‑season game. Both clubs are fighting for better draft positioning, and the Texans will look to end a season that featured eight one‑score losses.",
+    "Key matchups include C.J. Stroud versus the Packers secondary and the battle up front between Houston’s pass rush—led by Will Anderson Jr. (12.5 sacks) and Danielle Hunter (6.0 sacks)—and Green Bay’s line anchored by Kevin Zeitler, who is listed as questionable with a quadriceps issue.",
+    "Injuries to watch: Houston will be without linebacker Henry To’oTo’o (hand) and defensive tackle Tommy Togiai (hip). On the offensive side, tight end Marlin Klein remains out with a concussion, and wide receiver Tank Dell is sidelined with an abdominal injury."
    ]
   },
   {
@@ -287,7 +293,7 @@
    "x": 50,
    "y": 70,
    "bk": "Davis Mills",
-   "note": "Threw for 235 yards, 1 TD and 2 INTs in the loss to Jacksonville."
+   "note": "Threw for 114 yards and a game‑winning 29‑yard TD in Week 16"
   },
   {
    "u": "off",
@@ -321,8 +327,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Emari Demercado",
-   "note": "Leads the rushing attack with 496 yards and 2 TDs."
+   "bk": "Emari Demercado"
   },
   {
    "u": "off",
@@ -353,7 +358,7 @@
    "x": 80,
    "y": 48,
    "bk": "Marlin Klein",
-   "note": "Tallied 484 receiving yards on 49 catches this season."
+   "note": "Top tight‑end target with 484 yards on 49 catches"
   },
   {
    "u": "off",
@@ -419,7 +424,7 @@
    "exp": 5,
    "col": "LSU",
    "st": [],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 60,
    "y": 48,
    "bk": "Febechi Nwaiwu"
@@ -470,7 +475,7 @@
    "x": 7,
    "y": 46,
    "bk": "Tank Dell",
-   "note": "Leads the team with 773 receiving yards and 61 catches."
+   "note": "Team leader in receiving yards (781) and receptions (64)"
   },
   {
    "u": "off",
@@ -501,7 +506,7 @@
    "x": 93,
    "y": 46,
    "bk": "Kayshon Boutte",
-   "note": "Caught the go‑ahead 27‑yard TD pass in week 15."
+   "note": "Caught the decisive 29‑yard touchdown pass with 46 seconds left"
   },
   {
    "u": "off",
@@ -532,7 +537,7 @@
    "x": 19,
    "y": 54,
    "bk": "Nikko Remigio",
-   "note": "Second‑leading receiver with 523 yards; now listed as Questionable."
+   "note": "Second‑most receiving yards (528) for Houston"
   },
   {
    "u": "def",
@@ -559,7 +564,7 @@
    "x": 26,
    "y": 40,
    "bk": "Dominique Robinson",
-   "note": "Recorded 11.5 sacks on the season; now listed as Questionable."
+   "note": "Leads the defense with 12.5 sacks this season"
   },
   {
    "u": "def",
@@ -579,7 +584,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Hip",
+   "inj": "Out · hip",
    "x": 42,
    "y": 40,
    "bk": "Kayden McDonald"
@@ -625,7 +630,8 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Jadeveon Clowney"
+   "bk": "Jadeveon Clowney",
+   "note": "Recorded 6.0 sacks and 29 tackles"
   },
   {
    "u": "def",
@@ -682,8 +688,7 @@
    "inj": "Out · Hand",
    "x": 50,
    "y": 58,
-   "bk": "Kenneth Murray Jr.",
-   "note": "Posted 65 tackles and 2 sacks this year; now listed as Questionable."
+   "bk": "Kenneth Murray Jr."
   },
   {
    "u": "def",
@@ -731,8 +736,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Jaylin Smith",
-   "note": "Intercepted a pass in week 15; now listed as Questionable."
+   "bk": "Jaylin Smith"
   },
   {
    "u": "def",
@@ -866,7 +870,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "Made a 59‑yard field goal in the week 15 loss."
+   "note": "Made a 42‑yard field goal in the first half against Philadelphia"
   },
   {
    "u": "st",
@@ -1301,6 +1305,30 @@
  ],
  "trivia": [
   [
+   "34.4",
+   "average passing yards per game for the Texans"
+  ],
+  [
+   "89.1",
+   "average rushing yards per game for the Texans"
+  ],
+  [
+   "42",
+   "sacks recorded by the defense this season"
+  ],
+  [
+   "13",
+   "total takeaways (8 INT, 5 FR)"
+  ],
+  [
+   "+32",
+   "overall point differential (341‑309)"
+  ],
+  [
+   "2‑5",
+   "home record entering the final week"
+  ],
+  [
    "+32",
    "point differential (341 scored, 309 allowed)"
   ],
@@ -1311,11 +1339,7 @@
   [
    "4–4",
    "on the road"
-  ],
-  [
-   "86.1%",
-   "field goals made (31 of 36)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

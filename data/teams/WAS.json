@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat MIN 17–10; now 7–7–1"
+   "Improved to 7-7-1 after beating Minnesota 17-10",
+   "Defense added two more takeaways, now NFL‑leading total",
+   "Offense increased scoring to 21.7 points per game",
+   "Linebacker Sonny Styles posted a forced fumble and pass deflection in the win",
+   "Quarterback Jayden Daniels completed 13 of 19 passes for 218 yards"
   ],
   "auto": true
  },
@@ -222,11 +226,11 @@
    "id": "401873147",
    "pf": 17,
    "pa": 10,
-   "head": "Jayden Daniels throws for 218 yards, 1 TD",
+   "head": "Commanders hold off Vikings 17-10, keep NFC East hopes alive",
    "recap": [
-    "The Washington Commanders beat the Minnesota Vikings 17–10 at U.S. Bank Stadium.",
-    "Commanders: Jayden Daniels 13/19, 218 yds, 1 TD; Jacory Croskey-Merritt 23 car, 128 yds, 1 TD; Antonio Williams 5 rec, 103 yds, 1 TD.",
-    "Record after the game: 7–7–1."
+    "Jayden Daniels threw a 22-yard touchdown pass to Antonio Williams with 6:25 left to give Washington a 17-10 lead after trailing 10-0 early. Daniels was 13 of 19 for 218 yards and four sacks taken.",
+    "Jacory Croskey-Merritt powered the ground game with 23 carries for 128 yards and a rushing touchdown that opened the second half, while the defense forced two turnovers inside the 10-yard line in the closing minutes.",
+    "Linebacker Sonny Styles recorded nine tackles, a forced fumble and a key pass deflection at the goal line, and K'Lavon Chaisson intercepted Kirk Cousins at the 1-yard line to seal the win. The Commanders improved to 7-7-1 and remain two games behind the Giants in the NFC East."
    ]
   },
   {
@@ -236,11 +240,12 @@
    "label": "SAT 1/2",
    "kick": "2027-01-02T21:30Z",
    "upcoming": true,
-   "head": "at Jacksonville Jaguars (11–4)",
+   "head": "Commanders travel to Jacksonville for crucial divisional showdown",
    "when": "Sat, Jan 2 · 4:30 PM ET · NBC",
    "preview": [
-    "The Washington Commanders (7–7–1) visit the Jacksonville Jaguars (11–4) at EverBank Stadium.",
-    "Washington Commanders: 2nd in NFC East. Jacksonville Jaguars: 2nd in the AFC."
+    "Washington (7-7-1) visits the 11-4 Jaguars at EverBank Stadium, a game that could determine who finishes second in the NFC East. A win would move the Commanders within one game of the division lead.",
+    "Key matchups include the Commanders' pass rush led by Odafe Oweh (7 sacks) against Jacksonville's offensive line, now missing RT Daniel Faalele. On offense, Daniels will look to connect with Stefon Diggs (656 yards) while the team is without WR Treylon Burks (out, quad).",
+    "Injury updates: Washington lists DE Charles Omenihu (out, calf) and safety Quan Martin (out, groin) on the IR. Jacksonville is missing CB Travis Hunter (out, thumb) and has several players listed as questionable."
    ]
   },
   {
@@ -286,7 +291,7 @@
    "x": 50,
    "y": 70,
    "bk": "Marcus Mariota",
-   "note": "Threw for 192 yards and a touchdown in the loss to Atlanta."
+   "note": "Completed 13 of 19 passes for 218 yards and threw the game‑winning TD vs. Minnesota"
   },
   {
    "u": "off",
@@ -320,7 +325,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Austin Ekeler"
+   "bk": "Austin Ekeler",
+   "note": "Rushed 23 times for 128 yards and a TD, leading the ground attack"
   },
   {
    "u": "off",
@@ -462,7 +468,7 @@
    "x": 7,
    "y": 46,
    "bk": "Van Jefferson",
-   "note": "Leads the team with 649 receiving yards and 59 catches."
+   "note": "Team leader with 656 receiving yards this season"
   },
   {
    "u": "off",
@@ -493,7 +499,7 @@
    "x": 93,
    "y": 46,
    "bk": "Jaden Bradley",
-   "note": "Caught a 21‑yard TD pass in week 15, his first game back from a meniscus injury."
+   "note": "Caught the 22‑yard TD pass that gave Washington the lead"
   },
   {
    "u": "off",
@@ -521,11 +527,10 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Quadriceps",
+   "inj": "Out · quadriceps",
    "x": 19,
    "y": 54,
-   "bk": "Luke McCaffrey",
-   "note": "Listed as doubtful with a quadriceps injury."
+   "bk": "Luke McCaffrey"
   },
   {
    "u": "def",
@@ -549,11 +554,10 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Calf",
+   "inj": "Out · calf",
    "x": 36,
    "y": 40,
-   "bk": "Jer'Zhan Newton",
-   "note": "Out with a calf injury."
+   "bk": "Jer'Zhan Newton"
   },
   {
    "u": "def",
@@ -632,7 +636,7 @@
    "x": 20,
    "y": 40,
    "bk": "Joshua Josephs",
-   "note": "Recorded 6 sacks on the season, the most on the defense."
+   "note": "Recorded 7 sacks, anchoring the pass rush"
   },
   {
    "u": "def",
@@ -658,8 +662,7 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Jordan Magee",
-   "note": "Recorded 96 tackles, the most on the defense."
+   "bk": "Jordan Magee"
   },
   {
    "u": "def",
@@ -690,7 +693,7 @@
    "x": 60,
    "y": 56,
    "bk": "Kain Medrano",
-   "note": "Returned a fumble 58 yards for a touchdown in the third quarter versus Atlanta."
+   "note": "Nine tackles, forced fumble and a pass deflection at the goal line"
   },
   {
    "u": "def",
@@ -742,8 +745,7 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Mike Sainristil",
-   "note": "Tied for team lead with 4 interceptions."
+   "bk": "Mike Sainristil"
   },
   {
    "u": "def",
@@ -896,11 +898,10 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Quadriceps",
+   "inj": "Out · quadriceps",
    "x": 50,
    "y": 14,
-   "bk": "Antonio Williams",
-   "note": "Listed as doubtful with a quadriceps injury."
+   "bk": "Antonio Williams"
   }
  ],
  "bench": {
@@ -1261,7 +1262,8 @@
       "Interceptions"
      ]
     ],
-    "desc": "OLB · 36 tackles"
+    "desc": "OLB · 36 tackles",
+    "note": "Intercepted Kirk Cousins at the 1‑yard line to seal the win"
    },
    {
     "u": "def",
@@ -1352,6 +1354,30 @@
  ],
  "trivia": [
   [
+   "28",
+   "defensive sacks recorded this season"
+  ],
+  [
+   "25",
+   "total takeaways (13 INT, 12 FR)"
+  ],
+  [
+   "83.3%",
+   "field goal success rate (30 of 36)"
+  ],
+  [
+   "-13",
+   "point differential (325 scored, 338 allowed)"
+  ],
+  [
+   "4-3-1",
+   "home record"
+  ],
+  [
+   "3-4",
+   "road record"
+  ],
+  [
    "-13",
    "point differential (325 scored, 338 allowed)"
   ],
@@ -1362,11 +1388,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "83.3%",
-   "field goals made (30 of 36)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

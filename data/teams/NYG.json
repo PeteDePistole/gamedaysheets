@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to DET 10–17; now 8–6–1",
-   "J.J. McCarthy (QB) now listed Questionable"
+   "Giants fell to 8-6-1 after the loss at Detroit",
+   "Quarterback J.J. McCarthy moved to Questionable (hand)",
+   "Left guard Jon Runyan listed Out (knee)",
+   "Wide receiver Darnell Mooney listed Out (knee)",
+   "Punter Dominic Zvada listed Out (coach's decision)"
   ],
   "auto": true
  },
@@ -224,11 +227,11 @@
    "id": "401873155",
    "pf": 10,
    "pa": 17,
-   "head": "J.J. McCarthy throws for 182 yards, 1 TD",
+   "head": "Gibbs scores 2 TDs, helps Lions hold on for 17-10 win over Giants",
    "recap": [
-    "The New York Giants fell to the Detroit Lions 17–10 at Ford Field.",
-    "Giants: J.J. McCarthy 16/29, 182 yds, 1 TD; Tyrone Tracy Jr. 10 car, 34 yds; Isaiah Likely 7 rec, 96 yds, 1 TD.",
-    "Record after the game: 8–6–1."
+    "The Detroit Lions beat the New York Giants 17-10 on Monday night, with Jahmyr Gibbs rushing for 94 yards and scoring two touchdowns. The Lions built a 14-0 lead before the Giants finally got on the board in the fourth quarter.",
+    "New York trailed 14-0 at halftime and fought back after quarterback J.J. McCarthy left the game with a hand injury. The Giants converted a fourth-and-18 with a 21-yard pass from Jameis Winston to tight end Isaiah Likely, and later tied the game at 14-14 with a 40-yard Likely touchdown.",
+    "The Giants had a chance to win late, but a missed 44-yard field goal by Ben Sauls and a punt gave Detroit the ball. The Lions added a field goal to seal the victory, leaving the Giants at 8-6-1 and still in the NFC East race."
    ]
   },
   {
@@ -238,11 +241,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "at Dallas Cowboys (5–10)",
+   "head": "Giants aim to clinch NFC East as they head to Dallas",
    "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
    "preview": [
-    "The New York Giants (8–6–1) visit the Dallas Cowboys (5–10) at AT&T Stadium.",
-    "New York Giants: 1st in NFC East. Dallas Cowboys: 3rd in NFC East."
+    "The New York Giants (8-6-1) travel to AT&T Stadium to face the Dallas Cowboys (5-10) on Sunday. A win would give the Giants control of their destiny in the NFC East and could clinch the division.",
+    "Key matchups include Giants quarterback J.J. McCarthy, listed as questionable with a hand injury, versus Cowboys quarterback Dak Prescott. The Giants will also look to Isaiah Likely after his 40-yard touchdown in the previous game, while Dallas leans on CeeDee Lamb, who is questionable with a concussion.",
+    "Injuries could shape the game: New York is without left guard Jon Runyan (knee) and wide receiver Darnell Mooney (knee). Dallas is missing TE Luke Schoonmaker (ankle) and CB Shavon Revel Jr. (ankle)."
    ]
   },
   {
@@ -285,11 +289,11 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Right Hand",
+   "inj": "Questionable · hand",
    "x": 50,
    "y": 70,
    "bk": "Jameis Winston",
-   "note": "threw the game‑winning TD to Malik Nabers in the fourth quarter"
+   "note": "Converted a fourth-and-18 with a 21‑yard pass to Isaiah Likely after returning from injury"
   },
   {
    "u": "off",
@@ -324,7 +328,7 @@
    "x": 62,
    "y": 71,
    "bk": "Tyrone Tracy Jr.",
-   "note": "rushed for 745 yards and five TDs, including the go‑ahead score vs Cleveland"
+   "note": "Rushed for 761 yards and 5 touchdowns, the team's top rusher"
   },
   {
    "u": "off",
@@ -355,7 +359,7 @@
    "x": 80,
    "y": 48,
    "bk": "Chris Manhertz",
-   "note": "led the team with 783 receiving yards on 73 catches"
+   "note": "Caught a 40‑yard touchdown pass in the fourth quarter against Detroit"
   },
   {
    "u": "off",
@@ -387,7 +391,7 @@
    "exp": 7,
    "col": "Michigan",
    "st": [],
-   "inj": "Out · Left Knee",
+   "inj": "Out · (knee)",
    "x": 40,
    "y": 48,
    "bk": "Josh Sills"
@@ -472,7 +476,7 @@
    "x": 7,
    "y": 46,
    "bk": "Jalin Hyatt",
-   "note": "finished the season with 1,011 receiving yards, eclipsing 1,000 for the first time"
+   "note": "Led the team with 1,045 receiving yards and 87 catches"
   },
   {
    "u": "off",
@@ -526,7 +530,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · (knee)",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -629,7 +633,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Trace Ford"
+   "bk": "Trace Ford",
+   "note": "Recorded 2 sacks on the season as an OLB"
   },
   {
    "u": "def",
@@ -712,7 +717,7 @@
    "x": 80,
    "y": 40,
    "bk": "Dawuane Smoot",
-   "note": "recorded 10 tackles, a forced fumble and a sack in the Browns win"
+   "note": "Forced a fumble that was recovered at the Giants 45 in the Detroit game"
   },
   {
    "u": "def",
@@ -736,7 +741,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out",
+   "inj": "Out · (knee)",
    "x": 7,
    "y": 44,
    "bk": "Korie Black"
@@ -765,8 +770,7 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Elijah Campbell",
-   "note": "recorded 57 tackles and an interception this season"
+   "bk": "Elijah Campbell"
   },
   {
    "u": "def",
@@ -1311,6 +1315,30 @@
  ],
  "trivia": [
   [
+   "21.6",
+   "average points per game scored"
+  ],
+  [
+   "23.0",
+   "average points per game allowed"
+  ],
+  [
+   "30",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (13 INT, 8 fumble recoveries)"
+  ],
+  [
+   "5-3",
+   "home record"
+  ],
+  [
+   "71.4%",
+   "field goals made (25 of 35)"
+  ],
+  [
    "-21",
    "point differential (324 scored, 345 allowed)"
   ],
@@ -1321,11 +1349,7 @@
   [
    "3–3–1",
    "on the road"
-  ],
-  [
-   "71.4%",
-   "field goals made (25 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

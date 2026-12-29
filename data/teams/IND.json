@@ -1,10 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to CIN 23–41; now 4–11",
-   "Bernhard Raimann (LT) now listed Questionable"
+   "Week 16 loss to Cincinnati drops Colts to 4‑11",
+   "Bernhard Raimann (LT) now listed Questionable with a hip injury",
+   "Justin Walley (CB) out with a concussion",
+   "CJ Allen (LB) remains on IR with a hamstring",
+   "Grover Stewart (DT) on IR (calf)",
+   "Alec Pierce (WR) on IR (heel)"
   ],
   "auto": true
  },
@@ -222,11 +226,11 @@
    "id": "401873145",
    "pf": 23,
    "pa": 41,
-   "head": "Anthony Richardson Sr. throws for 203 yards, 1 TD",
+   "head": "Bengals roll past Colts 41-23 in Indianapolis",
    "recap": [
-    "The Indianapolis Colts fell to the Cincinnati Bengals 41–23 at Lucas Oil Stadium.",
-    "Colts: Anthony Richardson Sr. 18/33, 203 yds, 1 TD, 4 INT; Anthony Richardson Sr. 10 car, 83 yds, 1 TD; Tyler Warren 7 rec, 83 yds, 1 TD.",
-    "Record after the game: 4–11."
+    "The Cincinnati Bengals secured a 41-23 victory at Lucas Oil Stadium, extending the Colts' losing streak to two games and dropping Indianapolis to 4-11. Samaje Perine rushed for a career‑high 137 yards and two touchdowns, while Joe Burrow added four passing TDs on just 117 yards.",
+    "Colts quarterback Anthony Richardson completed 18 of 33 passes for 203 yards, one touchdown, four interceptions and a lost fumble. He also ran for 83 yards and a rushing TD despite reporting pectoral tightness and a left elbow injury in the second half.",
+    "Jonathan Taylor contributed 62 rushing yards and a short TD, moving him into the exclusive club of 8,500 career rushing yards and 80 rushing touchdowns. The Colts missed the extra point after Taylor’s score and later failed a 31‑yard field goal, finishing the game with a 23-41 deficit."
    ]
   },
   {
@@ -236,11 +240,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "at Cleveland Browns (8–7)",
+   "head": "Colts aim to rebound at Cleveland in season finale",
    "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
    "preview": [
-    "The Indianapolis Colts (4–11) visit the Cleveland Browns (8–7) at Huntington Bank Field.",
-    "Indianapolis Colts: 13th in the AFC. Cleveland Browns: 7th in the AFC."
+    "The Indianapolis Colts (4‑11) travel to Huntington Bank Field to close the season against the Cleveland Browns (8‑7). Both teams are out of playoff contention, but the game offers Indianapolis a chance to avoid a winless finish and give rookie quarterback Anthony Richardson a chance to end the year on a positive note.",
+    "Key matchups include the Colts' ground game led by Jonathan Taylor, who has 1,078 rushing yards and 11 TDs, against a Browns defense that allows 20.2 points per game. The battle in the trenches will feature Bernhard Raimann, listed as questionable with a hip issue, taking on Cleveland’s defensive line anchored by Mike Hall Jr., who is out with a concussion.",
+    "Injuries to watch: Indianapolis is without CB Justin Walley (concussion) and has Raimann’s status in doubt. Cleveland will be without DT Mike Hall Jr. and CB Tyson Campbell, both listed out. Both sides will rely on depth players to fill the gaps."
    ]
   },
   {
@@ -286,7 +291,7 @@
    "x": 50,
    "y": 70,
    "bk": "Riley Leonard",
-   "note": "passed for 561 yards and three TDs while also rushing for 166 yards this season"
+   "note": "Completed 18 of 33 for 203 yards with one TD, four INTs and a fumble in the loss to Cincinnati."
   },
   {
    "u": "off",
@@ -321,7 +326,7 @@
    "x": 62,
    "y": 71,
    "bk": "Seth McGowan",
-   "note": "rushed for 1,016 yards and 10 TDs, leading the team in both categories"
+   "note": "Reached 1,078 rushing yards and 11 TDs; became seventh player with 8,500 career yards and 80 TD runs."
   },
   {
    "u": "off",
@@ -352,7 +357,7 @@
    "x": 80,
    "y": 48,
    "bk": "Drew Ogletree",
-   "note": "tight end with 460 receiving yards on 58 catches, the team’s top receiver by yards"
+   "note": "Team leader in receiving yards (543) and receptions (65); caught a 12‑yard TD pass in the Bengals game."
   },
   {
    "u": "off",
@@ -367,10 +372,11 @@
    "exp": 5,
    "col": "Central Michigan",
    "st": [],
-   "inj": "Questionable · Hip",
+   "inj": "Questionable · hip",
    "x": 30,
    "y": 48,
-   "bk": "Luke Tenuta"
+   "bk": "Luke Tenuta",
+   "note": "Starting left tackle listed as questionable with a hip injury."
   },
   {
    "u": "off",
@@ -468,7 +474,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Deion Burks"
+   "bk": "Deion Burks",
+   "note": "Third‑most receiving yards on the team with 352 and 28 catches."
   },
   {
    "u": "off",
@@ -554,8 +561,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Jaylahn Tuimoloau",
-   "note": "recorded 15 tackles and a sack before going out with an ankle injury"
+   "bk": "Jaylahn Tuimoloau"
   },
   {
    "u": "def",
@@ -598,7 +604,8 @@
    ],
    "x": 58,
    "y": 40,
-   "bk": "Tim Smith"
+   "bk": "Tim Smith",
+   "note": "Posted 41 tackles and 8 sacks as a defensive tackle."
   },
   {
    "u": "def",
@@ -624,8 +631,7 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Micheal Clemons",
-   "note": "defensive end with 36 tackles and six sacks"
+   "bk": "Micheal Clemons"
   },
   {
    "u": "def",
@@ -669,7 +675,8 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "CJ Allen"
+   "bk": "CJ Allen",
+   "note": "Led the defense with 88 tackles from the MLB position."
   },
   {
    "u": "def",
@@ -691,7 +698,8 @@
    ],
    "x": 70,
    "y": 58,
-   "bk": "West Weeks"
+   "bk": "West Weeks",
+   "note": "Recorded 67 tackles from the OLB position this season."
   },
   {
    "u": "def",
@@ -718,7 +726,7 @@
    "x": 7,
    "y": 40,
    "bk": "Kenneth Harris",
-   "note": "cornerback contributed 23 tackles and two sacks"
+   "note": "Contributed 28 tackles and 2 sacks from cornerback."
   },
   {
    "u": "def",
@@ -744,8 +752,7 @@
    ],
    "x": 64,
    "y": 76,
-   "bk": "Hunter Wohler",
-   "note": "strong safety posted 69 tackles and three interceptions"
+   "bk": "Hunter Wohler"
   },
   {
    "u": "def",
@@ -845,7 +852,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "kicker made 29 of 35 field‑goal attempts (82.9%)"
+   "note": "Kicker made 30 of 36 field goals (83.3%) and missed a 31‑yard attempt vs. Cincinnati."
   },
   {
    "u": "st",
@@ -1172,8 +1179,7 @@
      ]
     ],
     "inj": "Injured reserve (IR) · Right Hamstring",
-    "desc": "MLB · 66 tackles",
-    "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain"
+    "desc": "MLB · 66 tackles"
    },
    {
     "u": "def",
@@ -1279,6 +1285,30 @@
  ],
  "trivia": [
   [
+   "4-11",
+   "current season record"
+  ],
+  [
+   "-87",
+   "point differential (305 scored, 392 allowed)"
+  ],
+  [
+   "83.3%",
+   "field goal percentage (30 of 36)"
+  ],
+  [
+   "36",
+   "sacks recorded by the defense"
+  ],
+  [
+   "11",
+   "total takeaways (5 INT, 6 FR)"
+  ],
+  [
+   "2-5",
+   "home record"
+  ],
+  [
    "-87",
    "point differential (305 scored, 392 allowed)"
   ],
@@ -1289,15 +1319,7 @@
   [
    "2–6",
    "on the road"
-  ],
-  [
-   "2",
-   "straight losses"
-  ],
-  [
-   "83.3%",
-   "field goals made (30 of 36)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

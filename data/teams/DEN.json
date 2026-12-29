@@ -1,11 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to BUF 20–24; now 11–4",
-   "Riley Moss (CB) now listed Questionable",
-   "Tyler Onyedim (DE) off the injury report"
+   "Riley Moss moved to Questionable (migraine) on the injury report",
+   "Tyler Onyedim removed from the injury report",
+   "Alex Singleton listed Out (ankle)",
+   "Jonathon Cooper listed Out (ankle)",
+   "Caleb Lohner placed on IR (foot)",
+   "Sai'vion Jones placed on IR (hamstring)"
   ],
   "auto": true
  },
@@ -225,11 +228,12 @@
    "id": "401873142",
    "pf": 20,
    "pa": 24,
-   "head": "Bo Nix throws for 311 yards, 1 TD",
+   "head": "Bills rally late to beat Broncos 24-20, ending 18-game one‑score streak",
    "recap": [
-    "The Denver Broncos fell to the Buffalo Bills 24–20 at Empower Field at Mile High.",
-    "Broncos: Bo Nix 28/46, 311 yds, 1 TD; RJ Harvey 8 car, 33 yds; Pat Bryant 10 rec, 131 yds, 1 TD.",
-    "Record after the game: 11–4."
+    "Josh Allen delivered a 46‑yard touchdown pass to DJ Moore with 1:10 left, giving Buffalo a 24‑20 lead and snapping Denver's NFL‑record run of 18 consecutive wins in one‑score games.",
+    "The Broncos had taken a 20‑17 lead on a 32‑yard field goal by Wil Lutz with 90 seconds left, after Bo Nix connected with Pat Bryant for a 2‑yard TD and a two‑point conversion earlier in the fourth quarter.",
+    "A late fumble by Pat Bryant at the Buffalo 23, recovered by safety Amani Hooker, sealed the loss for Denver, while the defense forced a total of 17 takeaways all season.",
+    "Denver's offense struggled in the red zone, settling for three field goals after two trips inside the 20‑yard line, and the Bills' comeback capped a 13‑2 Bills record that now threatens the AFC top seed."
    ]
   },
   {
@@ -239,11 +243,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-04T01:20Z",
    "upcoming": true,
-   "head": "at New England Patriots (8–7)",
+   "head": "Broncos head to New England seeking AFC West crown",
    "when": "Sun, Jan 3 · 8:20 PM ET · NBC",
    "preview": [
-    "The Denver Broncos (11–4) visit the New England Patriots (8–7) at Gillette Stadium.",
-    "Denver Broncos: 1st in AFC West. New England Patriots: 2nd in AFC East."
+    "Denver (11‑4) visits the Patriots at Gillette Stadium with the AFC West title on the line. A win would lock the division and likely secure the No. 2 seed in the conference.",
+    "Key matchups include Bo Nix versus a Patriots secondary missing rookie CB Riley Moss (questionable with a migraine) and veteran safety Talanoa Hufanga testing New England's pass rush led by Cory Durden (questionable, chest).",
+    "Denver’s defense returns with Alex Singleton and Jonathon Cooper both out with ankle injuries, while the offensive line remains intact. Expect the Broncos to lean on their passing attack (313.8 yds per game) and the playmaking of Pat Bryant and Jaylen Waddle."
    ]
   },
   {
@@ -289,7 +294,7 @@
    "x": 50,
    "y": 70,
    "bk": "Jarrett Stidham",
-   "note": "Completed 30 of 42 passes for 326 yards and three touchdowns in the Raiders win."
+   "note": "Threw for 3,333 yards and 20 TDs this season"
   },
   {
    "u": "off",
@@ -324,7 +329,7 @@
    "x": 62,
    "y": 71,
    "bk": "RJ Harvey",
-   "note": "Rushed for a touchdown, giving him four on the season and nine overall."
+   "note": "Rushed for 535 yards and 9 touchdowns"
   },
   {
    "u": "off",
@@ -470,7 +475,7 @@
    "x": 7,
    "y": 46,
    "bk": "Troy Franklin",
-   "note": "Second‑leading receiver with 541 yards on 39 receptions."
+   "note": "Led the team with 672 receiving yards and 49 catches"
   },
   {
    "u": "off",
@@ -501,7 +506,7 @@
    "x": 93,
    "y": 46,
    "bk": "Marvin Mims Jr.",
-   "note": "Led the team in receiving yards with 566 on 50 catches."
+   "note": "Second‑leading receiver with 615 yards on 55 catches"
   },
   {
    "u": "off",
@@ -558,7 +563,7 @@
    "x": 36,
    "y": 40,
    "bk": "Eyioma Uwazurike",
-   "note": "Recorded 6.5 sacks and 46 tackles this season."
+   "note": "Recorded 7.5 sacks and 49 tackles from defensive end"
   },
   {
    "u": "def",
@@ -625,7 +630,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 20,
    "y": 40,
    "bk": "Que Robinson"
@@ -652,7 +657,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 40,
    "y": 56,
    "bk": "Jordan Turner"
@@ -708,7 +713,7 @@
    "x": 80,
    "y": 40,
    "bk": "Dondrea Tillman",
-   "note": "Tied for team lead with 8.0 sacks."
+   "note": "Led the linebacking corps with 8 sacks"
   },
   {
    "u": "def",
@@ -786,7 +791,8 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "JL Skinner"
+   "bk": "JL Skinner",
+   "note": "Tied for most interceptions on the team with 2"
   },
   {
    "u": "def",
@@ -810,7 +816,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Migraine",
+   "inj": "Questionable · migraine",
    "x": 93,
    "y": 44,
    "bk": "Kris Abrams-Draine"
@@ -864,8 +870,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–",
-   "note": "Made 24 of 28 field goals, an 85.7% conversion rate."
+   "bk": "–"
   },
   {
    "u": "st",
@@ -1300,6 +1305,30 @@
  ],
  "trivia": [
   [
+   "11‑4",
+   "current record after week 16 loss"
+  ],
+  [
+   "313.8",
+   "average passing yards per game"
+  ],
+  [
+   "46.7",
+   "average points allowed per game"
+  ],
+  [
+   "87.5%",
+   "field goal success rate (28/32)"
+  ],
+  [
+   "+34",
+   "point differential for the season"
+  ],
+  [
+   "6‑1",
+   "home record"
+  ],
+  [
    "+34",
    "point differential (357 scored, 323 allowed)"
   ],
@@ -1310,11 +1339,7 @@
   [
    "5–3",
    "on the road"
-  ],
-  [
-   "87.5%",
-   "field goals made (28 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

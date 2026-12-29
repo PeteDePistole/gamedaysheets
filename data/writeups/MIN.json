@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:57:48.047Z",
+ "written": "2026-12-29T08:57:32.670Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Vikings edge Patriots 10-9 in defensive showdown",
@@ -20,80 +20,91 @@
     "Justin Jefferson caught a 7‑yard touchdown to tie the game at 17 in the third quarter, but the Vikings could not sustain momentum, going three‑and‑out on four of their next five possessions.",
     "Detroit’s Jahmyr Gibbs rushed for 133 yards and two touchdowns, including a 57‑yard run that gave the Lions a 17‑10 lead. The loss moves Minnesota into the wild‑card picture as the Lions clinch a tie for first in the NFC North."
    ]
+  },
+  "16": {
+   "head": "Commanders rally late to beat Vikings 17-10",
+   "recap": [
+    "Washington snapped Minnesota's brief surge with a 17-10 win on Saturday night, handing the Vikings their second straight loss and dropping them to 10-5.",
+    "Jayden Daniels threw a 22-yard touchdown pass to Antonio Williams with 6:25 left to give the Commanders the lead, while a goal‑line interception by K'Lavon Chaisson sealed the victory after a late Vikings drive stalled.",
+    "Minnesota’s offense struggled to move the ball, running the ball 26 times for just 124 yards and failing to convert on a critical fourth‑and‑5 in the fourth quarter.",
+    "Defensive pressure was relentless; the Commanders forced two turnovers inside the 10‑yard line, including a forced fumble by T.J. Hockenson that was recovered by Washington.",
+    "The loss eliminates the Vikings from the NFC North race and leaves them needing a win next week to keep a wild‑card spot alive."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Vikings aim to rebound vs. Commanders in season finale",
+  "wk": 17,
+  "head": "Vikings aim to stay alive at Jets",
   "text": [
-   "Minnesota (10‑4) hosts Washington (6‑7‑1) on Saturday night at U.S. Bank Stadium. A win would keep the Vikings in the wild‑card hunt and give them a chance to finish the season on a high note.",
-   "Key matchups include Kirk Cousins versus Commanders quarterback Jayden Daniels, and a battle in the trenches between the Vikings’ defensive line (Levi Drake Rodriguez, Jalen Redmond) and Washington’s pass rush led by Charles Omenihu, who is listed out.",
-   "Injury concerns for Minnesota: Kyle Van Noy is doubtful with a hamstring issue and James Pierre is questionable after a concussion. Carson Wentz remains out with a back injury. Washington also deals with several absences, including Treylon Burks (quadriceps) and kicker Drew Stevens (hamstring)."
+   "Minnesota (10‑5) travels to MetLife Stadium to face the New York Jets (6‑9) in a must‑win game for a playoff berth. A victory would keep the Vikings in the wild‑card conversation, while a loss likely ends their postseason hopes.",
+   "Key matchups include Kirk Cousins versus a Jets secondary that has allowed 21.9 points per game, and Justin Jefferson testing the pass rush anchored by Dallas Turner and Jalen Redmond.",
+   "Minnesota enters the game without linebacker Kyle Van Noy (hamstring) and cornerback James Pierre (concussion). The Jets are missing several linemen, including DE Tyler Baron (knee) and LG Dylan Parham (out)."
   ]
  },
  "changes": [
-  "Week 15 loss to Detroit drops Vikings to 10‑4",
-  "Kyle Van Noy moved to doubtful (hamstring)",
-  "James Pierre listed as questionable (concussion)",
-  "Carson Wentz remains out (back)",
-  "Gavin Bartholomew placed on IR (knee‑MCL)"
+  "Lost to Washington 10-17, dropping to 10-5",
+  "Eliminated from NFC North division race",
+  "Kyle Van Noy listed out with a hamstring injury",
+  "James Pierre out with a concussion",
+  "Josh Oliver placed on IR (biceps) and Gavin Bartholomew on IR (knee)",
+  "Defense now ranks 52 sacks on the season"
  ],
  "trivia": [
   [
-   "10-4",
-   "current record after week 15"
+   "19.2",
+   "average points per game"
   ],
   [
-   "19.9 ppg",
-   "average points scored per game"
+   "16.3",
+   "points allowed per game"
   ],
   [
-   "48",
+   "52",
    "sacks recorded by the defense"
   ],
   [
    "23",
-   "total takeaways (15 INT, 8 FR)"
+   "total takeaways (15 INT, 8 fumble recoveries)"
   ],
   [
-   "+50",
-   "point differential (278‑228)"
+   "85.7%",
+   "field‑goal conversion rate (30 of 35)"
   ],
   [
-   "85.3%",
-   "field goal percentage (29 of 34)"
+   "10-5",
+   "current record"
   ]
  ],
  "players": {
   "Kirk Cousins": {
-   "note": "Completed 35 of 44 passes for 262 yards and three TDs in the loss to Detroit."
+   "note": "Threw for 1,769 yards and 8 touchdowns this season."
   },
   "Justin Jefferson": {
-   "note": "Had a 7‑yard touchdown catch that tied the game at 17 in the third quarter."
+   "note": "Leads the team with 1,042 receiving yards on 89 catches."
   },
   "T.J. Hockenson": {
-   "note": "Caught a 1‑yard TD pass in the fourth quarter, the Vikings’ final score."
+   "note": "Has 658 receiving yards and 67 receptions."
   },
-  "Jordan Mason": {
-   "note": "Rushed for 456 yards and four touchdowns on the season."
+  "Aaron Jones Sr.": {
+   "note": "Rushed for 784 yards and 5 touchdowns."
+  },
+  "Jalen Redmond": {
+   "note": "Recorded 53 tackles and 6.0 sacks from defensive end."
+  },
+  "Dallas Turner": {
+   "note": "Tallied 41 tackles and a league‑leading 9.5 sacks."
+  },
+  "Blake Cashman": {
+   "note": "Led the linebacking corps with 116 tackles and 5.5 sacks."
+  },
+  "Eric Wilson": {
+   "note": "Posted 85 tackles and 6.5 sacks from inside linebacker."
   },
   "Kyle Van Noy": {
    "inj": "hamstring"
   },
   "James Pierre": {
    "inj": "concussion"
-  },
-  "Blake Cashman": {
-   "note": "Recorded 103 tackles and 5.5 sacks this season."
-  },
-  "Dallas Turner": {
-   "note": "Led the team with 8.5 sacks."
-  },
-  "Eric Wilson": {
-   "note": "Posted 79 tackles and 6.5 sacks from inside linebacker."
-  },
-  "Will Reichard": {
-   "note": "Made a 49‑yard field goal in the Detroit game."
   }
  }
 }

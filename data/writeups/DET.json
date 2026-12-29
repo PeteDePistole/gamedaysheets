@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:50:42.057Z",
+ "written": "2026-12-29T08:49:40.777Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Lions beat Titans 31-24, tie for second in NFC North",
@@ -22,65 +22,86 @@
     "Amon‑Ra St. Brown left in the second quarter with a rib injury and is listed questionable, and the Lions’ offensive line continued to be shorthanded with Penei Sewell and Blake Miller out.",
     "The win marked Detroit’s third straight victory and extended its home record to 7-1 while keeping the defense among the league’s best with 52 sacks on the season."
    ]
+  },
+  "16": {
+   "head": "Gibbs scores twice as Lions hold off Giants 17-10",
+   "recap": [
+    "Jahmyr Gibbs ran for 94 yards and found the end zone twice, giving Detroit a 14‑0 lead and ultimately a 17‑10 win over New York. The Lions improved to 12‑3 and extended their streak to four straight victories.",
+    "Goff sparked the offense with a 30‑yard strike to Amon‑Ra St. Brown, who played with a broken rib, and a 42‑yard pass to Jameson Williams. St. Brown finished with five catches for 104 yards.",
+    "The Giants rallied late, scoring on a 40‑yard pass to Isaiah Likely, but Detroit answered with a Jake Bates 37‑yard field goal. Detroit’s defense forced a fumble and recovered it at the Giants’ 45-yard line."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Lions aim to extend streak vs Giants in week 16 showdown",
+  "wk": 17,
+  "head": "Lions travel to Soldier Field for NFC North showdown",
   "text": [
-   "Detroit (11-3) hosts the New York Giants (8-5-1) on Monday night, looking to improve to four straight wins and solidify its hold on the NFC North.",
-   "Key matchups include the Lions’ pass rush versus the Giants’ offensive line, and the battle for the middle of the field between Amon‑Ra St. Brown (questionable with ribs) and Giants receiver Malik Nabers.",
-   "Detroit’s defense will try to replicate its late‑game heroics, while the Lions’ offense hopes Jared Goff can stay healthy and keep the ball moving against a Giants secondary that has given up 22.4 points per game."
+   "Detroit (12‑3) visits the Chicago Bears (12‑3) with first place in the division on the line. Both clubs are tied for the NFC lead, so the winner takes control of the playoff picture.",
+   "Key matchups include Jared Goff versus Caleb Williams and the Lions’ ground game led by Jahmyr Gibbs against D’Andre Swift. Expect the Lions’ pass rush—anchored by Alim McNeill and DJ Wonnum—to test Chicago’s offensive line.",
+   "Injury notes: Detroit lists Chris Hubbard (knee) and Brian Branch (concussion) as questionable, while Gibbs (hip) remains questionable. Chicago is without CB Clark Phillips III (knee) and LB Buddy Johnson (hamstring)."
   ]
  },
  "changes": [
-  "Lions improved to 11-3 after beating Minnesota 27-24",
-  "Amon‑Ra St. Brown moved to questionable with rib injury",
-  "Chuck Clark removed from injury report",
-  "Jahmyr Gibbs returned from sprained ankle and posted 133 rushing yards"
+  "Week 16 win moves Lions to 12‑3",
+  "Jahmyr Gibbs now listed as Questionable (hip)",
+  "Chris Hubbard now listed as Questionable (knee)",
+  "Amon‑Ra St. Brown played with a broken rib",
+  "Brian Branch moved to Questionable (concussion) after game"
  ],
  "trivia": [
   [
-   "11-3",
-   "record after week 15"
+   "4",
+   "consecutive wins entering week 17"
   ],
   [
-   "+82",
-   "point differential (401 scored, 319 allowed)"
+   "27.9",
+   "average points per game for Detroit"
   ],
   [
-   "7-1",
-   "home record"
+   "21.9",
+   "points allowed per game for Detroit"
   ],
   [
-   "52",
-   "sacks recorded by the defense"
+   "54",
+   "sacks recorded by the Lions defense"
   ],
   [
-   "88.9%",
-   "field goal percentage (24 of 27)"
+   "89",
+   "point differential (418 scored, 329 allowed)"
   ],
   [
-   "3",
-   "consecutive wins entering week 16"
+   "86.2%",
+   "field‑goal percentage (25 of 29)"
   ]
  ],
  "players": {
   "Jared Goff": {
-   "note": "threw for 167 yards with no turnovers in the win over the Vikings"
+   "note": "threw for 4,015 yards and 25 touchdowns this season"
   },
   "Jahmyr Gibbs": {
-   "note": "rushed for 133 yards and two touchdowns, his 19th rushing TD of the season"
+   "note": "rushed for 1,564 yards and 20 touchdowns, scored two TDs vs. Giants",
+   "inj": "hip"
   },
   "Amon-Ra St. Brown": {
-   "note": "questionable after exiting the Vikings game with right rib injury",
-   "inj": "right ribs"
+   "note": "led the team with 1,229 receiving yards and played with a broken rib"
   },
   "Jameson Williams": {
-   "note": "has 55 receptions for 917 receiving yards this season"
+   "note": "caught 101 passes for 1,011 yards"
   },
-  "D.J. Reed": {
-   "note": "interception return of 32 yards for the go‑ahead score in the fourth quarter"
+  "Sam LaPorta": {
+   "note": "tight end with 610 yards on 57 receptions"
+  },
+  "Alim McNeill": {
+   "note": "defensive tackle with 9.5 sacks"
+  },
+  "DJ Wonnum": {
+   "note": "defensive end recorded 9.0 sacks"
+  },
+  "Chris Hubbard": {
+   "inj": "knee"
+  },
+  "Isaac TeSlaa": {
+   "inj": "(coach's decision)"
   }
  }
 }

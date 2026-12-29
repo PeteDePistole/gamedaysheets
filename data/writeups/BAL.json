@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:45:10.394Z",
+ "written": "2026-12-29T08:44:11.181Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Ravens fall 33-32 to Buccaneers, 8th straight loss",
@@ -22,75 +22,89 @@
     "A critical 10th‑and‑final penalty erased Brissett's apparent overtime first down, sealing a tie that eliminated Baltimore from playoff contention and extended their losing streak to nine games.",
     "Defensively, the Ravens forced five turnovers all season but could not contain the Steelers, who held them to just 13 points despite 37 sacks on the year."
    ]
+  },
+  "16": {
+   "head": "Ravens win OT thriller to snap nine‑game winless streak",
+   "recap": [
+    "Baltimore finally halted its nine‑game winless run with a 23‑20 overtime victory over Cleveland. After falling behind 20‑13 late in the fourth quarter, the Ravens forced a fumble and recovered it, setting up a short field for the extra period.",
+    "Jacoby Brissett led the offense into field‑goal range, and Tyler Loop nailed a 44‑yard kick with six seconds left in overtime to complete the comeback. Justice Hill contributed 102 rushing yards and a touchdown, while rookie Elijah Sarratt caught his first career TD pass.",
+    "Defensively, Calais Campbell recorded three sacks and the unit forced two turnovers in the final two minutes, including a forced fumble by Jared Verse that was recovered and returned for a TD by Denzel Ward.",
+    "The win improves Baltimore to 5‑9‑1 and ends a stretch that had seen the team lose its starting quarterback Lamar Jackson to injury earlier in the season."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Ravens host Browns in final home game, fight for pride",
+  "wk": 17,
+  "head": "Ravens travel to Cincinnati with playoff hopes fading",
   "text": [
-   "Baltimore (4‑9‑1) will try to finish the season strong against Cleveland (8‑6) at M&T Bank Stadium. Both teams sit in the AFC North, but the Ravens are looking to avoid another loss as the Browns chase a playoff spot.",
-   "Key matchups include the Ravens' run game with Derrick Henry versus the Browns' defense anchored by Quincy Williams, who is listed as questionable with a concussion. Watch Zay Flowers and Rashod Bateman as they attempt to exploit the Browns' secondary, which has several players listed as questionable or out.",
-   "Injury updates: Roger Rosengarten (OT) is questionable with a concussion, and Nate Wiggins (CB) remains out with a concussion. On the Browns' side, Tytus Howard (OT) and Tyson Campbell (CB) are questionables."
+   "The Ravens (5‑9‑1) head to Paycor Stadium to face the 10‑5 Bengals. A win would keep Baltimore in the hunt for a wild‑card spot, but the Bengals sit fourth in the AFC and will look to secure a postseason berth.",
+   "Key matchups include Jacoby Brissett versus Joe Burrow and the Ravens' pass rush anchored by Calais Campbell taking on the Bengals' offensive line, especially the questionable Dalton Risner. Zay Flowers and Ja'Marr Chase will battle for the top receiver spots.",
+   "Baltimore enters the game with several players listed as questionable: left tackle Ronnie Stanley, cornerback Marlon Humphrey (neck), and linebacker Kaimon Rucker (shoulder). The Bengals also have question marks at CB Dax Hill (concussion) and RB Samaje Perine (knee)."
   ]
  },
  "changes": [
-  "Week 15 ended in a 13‑13 overtime tie at Pittsburgh, keeping the Ravens at 4‑9‑1",
-  "Roger Rosengarten (RT) moved to Questionable (concussion) on the injury report",
-  "Nate Wiggins (CB) remains Out (concussion)",
-  "Team record remains 4‑9‑1, still 1‑5 at home"
+  "Beat CLE 23‑20 in OT to improve to 5‑9‑1",
+  "Ronnie Stanley (LT) now listed Questionable",
+  "Marlon Humphrey (CB) now listed Questionable",
+  "Kaimon Rucker (LB) listed Questionable with shoulder issue"
  ],
  "trivia": [
   [
-   "13‑13",
-   "final score of the week 15 tie with Pittsburgh"
+   "5‑9‑1",
+   "current record after week 16"
   ],
   [
-   "31",
-   "total sacks recorded by the Ravens defense this season"
+   "22.2",
+   "points per game scored"
   ],
   [
-   "23 of 28",
-   "field goal percentage (82.1%) for Baltimore"
+   "44",
+   "sacks recorded by the defense"
   ],
   [
-   "-56",
-   "point differential (310 scored, 366 allowed)"
+   "13",
+   "total takeaways (5 INT, 8 FR)"
   ],
   [
-   "4‑9‑1",
-   "current season record after week 15"
+   "2‑5",
+   "home record"
+  ],
+  [
+   "3‑4‑1",
+   "road record"
   ]
  ],
  "players": {
   "Jacoby Brissett": {
-   "note": "Threw for 1,351 yards and five touchdowns this season."
+   "note": "Threw for 217 yards against the Browns in the OT win."
   },
   "Derrick Henry": {
-   "note": "Rushed for 942 yards and 13 touchdowns, leading the team."
+   "note": "Rushed for 966 yards and 13 TDs this season."
   },
   "Zay Flowers": {
-   "note": "Top receiver with 1,043 yards and 72 catches."
+   "note": "Leads the team with 1,102 receiving yards."
   },
-  "Rashod Bateman": {
-   "note": "Second‑leading receiver with 403 yards on 25 catches."
-  },
-  "Mike Green": {
-   "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
+  "Calais Campbell": {
+   "note": "Recorded three sacks in the win over Cleveland."
   },
   "Roquan Smith": {
-   "note": "Led the linebacking corps with 113 tackles."
+   "note": "Posted 124 tackles and 2.5 sacks this year."
   },
-  "Roger Rosengarten": {
-   "inj": "concussion"
+  "Marlon Humphrey": {
+   "note": "Veteran cornerback listed as questionable with a neck issue.",
+   "inj": "Neck"
   },
-  "Nate Wiggins": {
-   "inj": "concussion"
+  "Ronnie Stanley": {
+   "note": "Left tackle now listed as questionable."
   },
   "Tyler Loop": {
-   "note": "Made three field goals, including a 49‑yard kick."
+   "note": "Hit the 44‑yard field goal in overtime to win."
   },
-  "Mark Andrews": {
-   "note": "Caught 48 passes for 395 yards as the team's top tight end."
+  "Justice Hill": {
+   "note": "Rushed for 102 yards and a TD in the OT victory."
+  },
+  "Elijah Sarratt": {
+   "note": "Caught his first career TD pass in week 16."
   }
  }
 }

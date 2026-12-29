@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-18T13:20:19.182Z",
+ "written": "2026-12-29T08:54:24.261Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "15": {
    "head": "Chargers fall 31-21 at home, slide to 0-7 in SoFi Stadium",
@@ -11,71 +11,84 @@
     "San Francisco built a 28-7 lead before the Chargers rallied late, with Derius Davis catching a 14‑yard pass from Herbert and a two‑point conversion to make it 31-15. Donte Jackson returned a blocked field‑goal attempt 54 yards for a Chargers touchdown, but the comeback fell short.",
     "The Bolts were held to just 58 rushing yards, with Omarion Hampton limited to 44 yards on the ground. The 49ers forced a fumble on Hampton that set up an early touchdown, and their defense recorded multiple sacks and turnovers to seal the win."
    ]
+  },
+  "16": {
+   "head": "Chargers edge Dolphins 22-20 on late interception",
+   "recap": [
+    "The Los Angeles Chargers survived a wild finish in Miami, pulling out a 22-20 win over the Dolphins to improve to 3-12.",
+    "With 1:51 left, Derwin James Jr. deflected a Malik Willis pass that bounced into the hands of Justin Eboigbe for the game‑changing interception, sealing the victory.",
+    "Justin Herbert threw for 213 yards and a touchdown and added a rushing score, while Cameron Dicker was perfect on three field‑goal attempts, including the 30‑yard winner with 16 seconds remaining.",
+    "Miami rallied twice in the fourth quarter, tying the game at 20‑20 before the decisive interception, and their final 58‑yard field‑goal attempt hit the upright.",
+    "The win likely knocks the Chargers out of contention for the No. 1 overall draft pick as the Dolphins sit at 1‑14."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Chargers head to Miami to try to snap home losing streak",
+  "wk": 17,
+  "head": "Chargers vs. Chiefs: Fight for AFC West positioning",
   "text": [
-   "Los Angeles (2‑12) travels to Hard Rock Stadium to face the Miami Dolphins (1‑12) on Sunday. Both clubs sit near the bottom of their divisions, and a win would give the Chargers a rare road victory and keep their slim hopes of finishing above last place alive.",
-   "Key matchups include Justin Herbert versus Miami's secondary and the Chargers' run game with Omarion Hampton against a Dolphins defense that has allowed 26.4 points per game. The battle in the trenches will feature the Chargers' offensive line—Joe Alt, Cole Strange, Kayode Awosika, and Trey Pipkins III—trying to protect Herbert after a week with Jake Browning listed out.",
-   "Injury notes: Donte Jackson (CB) is questionable with a hamstring strain, RJ Mickens (S) is questionable with a lower‑leg issue, and Tre' Harris (WR) is out with a back injury. Miami also deals with question marks at quarterback Kyle McCord and tight end Greg Dulcich."
+   "Los Angeles (3‑12) hosts Kansas City (10‑5) on Saturday night, a chance to climb out of the AFC West cellar and keep the Chiefs from pulling within a game of the division lead.",
+   "Key matchups include Justin Herbert versus Patrick Mahomes in a quarterback duel and the Chargers' pass rush led by Khalil Mack trying to pressure Mahomes, while the Chiefs will look to exploit the Chargers' vulnerable secondary.",
+   "Injuries to watch: Chargers defensive end Teair Tart is questionable with a hamstring strain, and both Tre' Harris (WR) and Daiyan Henley (ILB) remain out. Kansas City is missing DE Felix Anudike‑Uzamah (elbow) and CB Jadon Canady (questionable shoulder)."
   ]
  },
  "changes": [
-  "Record fell to 2‑12, still 0‑7 at home",
-  "Field‑goal accuracy now 88.9% (24/27)",
-  "Defense posted 27 sacks and forced 19 takeaways",
-  "Herbert's season totals: 2,603 passing yards, 13 TDs",
-  "Omarion Hampton leads rushing with 808 yards"
+  "Beat Miami 22‑20 to move to 3‑12",
+  "Teair Tart now listed as Questionable (hamstring)",
+  "RJ Mickens (S) out with shin injury",
+  "Tre' Harris (WR) out with back injury",
+  "Daiyan Henley (ILB) out with knee injury",
+  "Isaiah World (OT) out with ACL tear"
  ],
  "trivia": [
   [
-   "2-12",
-   "current overall record"
-  ],
-  [
-   "0-7",
+   "0‑7",
    "home record, winless at SoFi Stadium"
   ],
   [
-   "27",
+   "31",
    "sacks recorded by the defense"
   ],
   [
-   "19",
-   "total takeaways (11 INT, 8 fumble recoveries)"
+   "21",
+   "total takeaways (13 interceptions, 8 fumble recoveries)"
   ],
   [
-   "88.9%",
-   "field‑goal success rate"
+   "87.1%",
+   "field‑goal percentage (27 of 31)"
   ],
   [
-   "-118",
-   "point differential (252 scored, 370 allowed)"
+   "274",
+   "points scored this season"
+  ],
+  [
+   "390",
+   "points allowed this season"
   ]
  ],
  "players": {
   "Justin Herbert": {
-   "note": "Passed for 2,603 yards and 13 touchdowns this season"
+   "note": "threw for 213 yards with a TD and added a rushing score in the win over Miami"
   },
   "Omarion Hampton": {
-   "note": "Leads the team with 808 rushing yards and six rushing TDs"
-  },
-  "Ladd McConkey": {
-   "note": "Top receiver with 566 yards and 39 catches"
-  },
-  "Quentin Johnston": {
-   "note": "Second‑leading receiver with 514 yards and 29 catches"
+   "note": "rushed for 881 yards and six touchdowns, the team's leading rusher"
   },
   "Khalil Mack": {
-   "note": "Recorded 6 sacks, the most on the defense"
+   "note": "recorded six sacks on the season, the most on the Chargers defense"
   },
-  "Cam Hart": {
-   "note": "Four interceptions and 58 tackles from cornerback"
+  "Derwin James Jr.": {
+   "note": "had 2.5 sacks and the game‑changing interception against Miami"
   },
-  "Donte Jackson": {
+  "Ladd McConkey": {
+   "note": "led the team with 618 receiving yards and 44 catches"
+  },
+  "Teair Tart": {
+   "note": "has 35 tackles and two sacks despite limited snaps",
    "inj": "hamstring"
+  },
+  "Daiyan Henley": {
+   "note": "posted 62 tackles and half a sack before going out with a knee injury",
+   "inj": "knee"
   },
   "Tre' Harris": {
    "inj": "back"

@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:43:36.123Z",
+ "written": "2026-12-29T08:42:36.681Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "13": {
    "head": "Cardinals rally for dramatic 39-38 win over Eagles",
@@ -20,68 +20,77 @@
     "Trey McBride recorded six catches for 71 yards, giving him 102 receiving yards on the season and making him the first tight end with at least 100 receptions in three consecutive seasons. The loss was Arizona's fifth in its last six games and 13th defeat in 14 home contests.",
     "Coach Mike LaFleur called the performance “disappointing” and blamed a lack of energy on both players and coaches. The Cardinals fall to 4‑10."
    ]
+  },
+  "16": {
+   "head": "Rattler throws 3 TDs as Saints crush Cardinals 41-16",
+   "recap": [
+    "In New Orleans the Cardinals were out‑gunned from the start, falling behind 21-3 at halftime and never recovered. Spencer Rattler tossed for 293 yards and three touchdowns, all on third down, while the Arizona defense forced rookie quarterback Carson Beck into three interceptions and a fumble.",
+    "Beck completed 15 of 32 passes for 146 yards and was stripped on a scramble, leading to a turnover that set up a Saints scoring drive. Tyler Allgeier’s 16‑yard rush briefly pulled Arizona within one point, but the lead vanished after a 62‑yard field goal by Chad Ryland – the longest ever in the Superdome – gave the Cardinals a 16‑14 edge before the Saints answered with a string of scores.",
+    "New Orleans added points on the ground and through the air, with Audric Estime scoring two rushing touchdowns and Juwan Johnson, Alvin Kamara and Chris Olave each catching a touchdown pass. The Saints’ defense limited Arizona to 277 total points on the season, widening the Cardinals’ deficit to a 41‑16 loss."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Cardinals aim to rebound at Saints",
+  "wk": 17,
+  "head": "Cardinals look to bounce back against Raiders in season finale",
   "text": [
-   "Arizona (4‑10) travels to the Caesars Superdome to face the New Orleans Saints (4‑10) on Sunday. Both clubs sit near the bottom of their divisions and will be fighting for the final draft‑order spots.",
-   "Key matchups include Carson Beck versus a Saints secondary missing CB Martin Emerson Jr., and the battle in the trenches as the Cardinals’ offensive line deals with injuries to L.J. Collier (DE), Jayden Williams (OT) and Hjalte Froholdt (C).",
-   "Arizona’s defense will look to improve its 30.2 points‑allowed average, relying on pass‑rushers Zaven Collins (4.0 sacks) and Walter Nolen III (3.0 sacks) to pressure the out‑of‑practice quarterback Tyler Shough, who is listed out with a shoulder injury."
+   "Arizona (4‑11) hosts the Las Vegas Raiders (6‑9) at State Farm Stadium. Both clubs are out of playoff contention, but a win would give the Cardinals a chance to finish above the 49ers in the NFC West and deny Las Vegas a winning record.",
+   "Key matchups include veteran tight end Trey McBride, who leads the team with 913 receiving yards, against a Raiders secondary that has allowed 28.1 points per game. The Cardinals’ defensive line, anchored by Walter Nolen III (3.5 sacks) and Zaven Collins (4.5 sacks), will test rookie quarterback Fernando Mendoza’s pocket.",
+   "Injury news: center Jon Gaines II is out with a right ankle injury, and left‑end Josh Sweat is listed as questionable with a foot issue. The Raiders will be without OLB Maxx Crosby (right shoulder) and safety Jeremy Chinn (back)."
   ]
  },
  "changes": [
-  "Record fell to 4‑10 after the Jets loss",
-  "Kedon Slovis moved to Questionable (abdomen)",
-  "Isaac Seumalo listed as Questionable (LG)",
-  "Jayden Williams listed as Questionable (RT)",
-  "Hjalte Froholdt moved to Out (C)",
-  "L.J. Collier out (DE, knee)"
+  "Lost to New Orleans 16‑41, dropping to 4‑11",
+  "Josh Sweat moved to questionable (left foot)",
+  "Jon Gaines II listed out (right ankle)",
+  "Carson Beck remains the starter at quarterback"
  ],
  "trivia": [
   [
-   "4‑10",
-   "current record"
+   "30",
+   "field goals made this season (90.9% accuracy)"
   ],
   [
-   "-162",
-   "point differential (-)"
-  ],
-  [
-   "90.0%",
-   "field‑goal success rate (27/30)"
-  ],
-  [
-   "26",
+   "29",
    "sacks recorded by the defense"
   ],
   [
    "16",
-   "total takeaways (8 INT, 8 fumble recoveries)"
+   "points scored in the last game"
+  ],
+  [
+   "41",
+   "points allowed in the last game"
+  ],
+  [
+   "1‑6",
+   "home record"
   ]
  ],
  "players": {
   "Carson Beck": {
-   "note": "Completed 13 of 22 passes for 151 yards, two TDs and an INT in the Jets loss."
+   "note": "Completed 15 of 32 passes for 146 yards in the loss to New Orleans."
   },
   "Trey McBride": {
-   "note": "Six catches for 71 yards vs. Jets, reaching 102 receiving yards this season."
+   "note": "Leads the team with 913 receiving yards and 104 catches."
   },
-  "Tyler Allgeier": {
-   "note": "Lead rusher with 678 yards and three touchdowns on the season."
+  "Harrison Wallace III": {
+   "note": "Recorded 335 receiving yards on 27 catches this season."
   },
   "Budda Baker": {
-   "note": "Recorded 99 tackles and 3.5 sacks this year."
+   "note": "Tallied 107 tackles and 3.5 sacks from safety."
   },
   "Zaven Collins": {
-   "note": "Posted 4.0 sacks and 37 tackles as an OLB."
+   "note": "Posted 4.5 sacks, the most on the defensive side."
   },
-  "Isaac Seumalo": {
-   "inj": "(LG)"
+  "Josh Sweat": {
+   "inj": "(left foot)"
   },
-  "Kedon Slovis": {
-   "inj": "(abdomen)"
+  "Jon Gaines II": {
+   "inj": "(right ankle)"
+  },
+  "Walter Nolen III": {
+   "note": "Registered 3.5 sacks and 38 tackles as a defensive tackle."
   }
  }
 }

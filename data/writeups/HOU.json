@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:52:16.498Z",
+ "written": "2026-12-29T08:51:14.840Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Commanders rally in OT, beat Texans 22-19 on the road",
@@ -19,81 +19,89 @@
     "C.J. Stroud finished 27‑of‑45 for 235 yards, one touchdown and two interceptions; his only score came on a 27‑yard pass to Marvin Harrison Jr. late in the third quarter.",
     "The Texans’ rushing attack was stifled, managing only 29 yards on the ground, and the defense could not contain the Jaguars, who added three field goals to seal a 16‑10 win."
    ]
+  },
+  "16": {
+   "head": "Stroud to Harrison lifts Texans over Eagles 17-13 in rainy Philly",
+   "recap": [
+    "C.J. Stroud delivered a clutch performance in Philadelphia, finishing with 114 passing yards and a game‑winning 29‑yard touchdown to Marvin Harrison Jr. with 46 seconds left. The strike gave Houston a 17‑13 lead that the Eagles could not answer.",
+    "The Eagles tied the game early on a 19‑yard rush by Tank Bigsby, and Jake Elliott kicked three field goals (41, 45 and 45 yards) to keep the score close. Fairbairn’s 42‑yard field goal was the only points for Houston before the final drive.",
+    "The victory snapped a three‑game losing streak and marked the first win for the Texans in Philadelphia in franchise history. Houston improved to 6‑9, while the Eagles fell to 4‑11.",
+    "Injuries continued to shape the lineup: Ed Ingram (G) remained out with an ankle injury, and Tommy Togiai (DT) was listed out with a hip issue."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Texans aim to rebound at Eagles in season finale",
+  "wk": 17,
+  "head": "Texans aim to finish season strong at Lambeau against Packers",
   "text": [
-   "Houston (5‑9) travels to Lincoln Financial Field to close the season against a struggling Philadelphia squad (4‑10). Both teams are fighting for pride as the final week approaches.",
-   "Key matchups: Stroud vs. Eagles secondary and the battle in the trenches between Houston’s offensive line (Aireontae Ersery, Keylan Rutledge) and Philadelphia’s front seven, which includes Jalen Carter (questionable) and Byron Young (questionable).",
-   "Injury notes: Xavier Hutchinson (hip) and Derek Stingley Jr. (knee) remain questionable for Houston, while the Eagles list several skill players as out or questionable, including Saquon Barkley (hip) and Dallas Goedert (out)."
+   "Houston (6‑9) travels to Lambeau Field to face the Green Bay Packers (8‑7) in the final regular‑season game. Both clubs are fighting for better draft positioning, and the Texans will look to end a season that featured eight one‑score losses.",
+   "Key matchups include C.J. Stroud versus the Packers secondary and the battle up front between Houston’s pass rush—led by Will Anderson Jr. (12.5 sacks) and Danielle Hunter (6.0 sacks)—and Green Bay’s line anchored by Kevin Zeitler, who is listed as questionable with a quadriceps issue.",
+   "Injuries to watch: Houston will be without linebacker Henry To’oTo’o (hand) and defensive tackle Tommy Togiai (hip). On the offensive side, tight end Marlin Klein remains out with a concussion, and wide receiver Tank Dell is sidelined with an abdominal injury."
   ]
  },
  "changes": [
-  "Will Anderson Jr. now listed as Questionable",
-  "Tommy Togiai now listed as Questionable",
-  "Henry To'oTo'o now listed as Questionable",
-  "Xavier Hutchinson now listed as Questionable",
-  "Derek Stingley Jr. now listed as Questionable",
-  "Jake Hansen removed from injury report"
+  "Beat Philadelphia 17‑13 to snap three‑game skid",
+  "Improved to 6‑9 overall, 2‑5 at home, 4‑4 on the road",
+  "Defense recorded 42 sacks and 13 takeaways this season",
+  "Field‑goal accuracy rose to 86.1% (31 of 36)",
+  "Ed Ingram remains out (ankle); Tommy Togiai out (hip)"
  ],
  "trivia": [
   [
-   "5‑9",
-   "current record"
+   "34.4",
+   "average passing yards per game for the Texans"
   ],
   [
-   "+28",
-   "point differential (324‑296)"
+   "89.1",
+   "average rushing yards per game for the Texans"
   ],
   [
-   "39",
-   "sacks recorded by the defense"
+   "42",
+   "sacks recorded by the defense this season"
   ],
   [
-   "12",
-   "total takeaways (8 INT, 4 FR)"
+   "13",
+   "total takeaways (8 INT, 5 FR)"
   ],
   [
-   "90.9%",
-   "field‑goal success rate (30 of 33)"
+   "+32",
+   "overall point differential (341‑309)"
   ],
   [
    "2‑5",
-   "home record"
+   "home record entering the final week"
   ]
  ],
  "players": {
   "C.J. Stroud": {
-   "note": "Threw for 235 yards, 1 TD and 2 INTs in the loss to Jacksonville."
-  },
-  "Nico Collins": {
-   "note": "Leads the team with 773 receiving yards and 61 catches."
-  },
-  "Will Anderson Jr.": {
-   "note": "Recorded 11.5 sacks on the season; now listed as Questionable."
-  },
-  "Derek Stingley Jr.": {
-   "note": "Intercepted a pass in week 15; now listed as Questionable."
-  },
-  "Henry To'oTo'o": {
-   "note": "Posted 65 tackles and 2 sacks this year; now listed as Questionable."
-  },
-  "Xavier Hutchinson": {
-   "note": "Second‑leading receiver with 523 yards; now listed as Questionable."
+   "note": "Threw for 114 yards and a game‑winning 29‑yard TD in Week 16"
   },
   "Marvin Harrison Jr.": {
-   "note": "Caught the go‑ahead 27‑yard TD pass in week 15."
+   "note": "Caught the decisive 29‑yard touchdown pass with 46 seconds left"
+  },
+  "Will Anderson Jr.": {
+   "note": "Leads the defense with 12.5 sacks this season"
+  },
+  "Danielle Hunter": {
+   "note": "Recorded 6.0 sacks and 29 tackles"
+  },
+  "Nico Collins": {
+   "note": "Team leader in receiving yards (781) and receptions (64)"
+  },
+  "Xavier Hutchinson": {
+   "note": "Second‑most receiving yards (528) for Houston"
   },
   "Dalton Schultz": {
-   "note": "Tallied 484 receiving yards on 49 catches this season."
-  },
-  "Woody Marks": {
-   "note": "Leads the rushing attack with 496 yards and 2 TDs."
+   "note": "Top tight‑end target with 484 yards on 49 catches"
   },
   "Ka'imi Fairbairn": {
-   "note": "Made a 59‑yard field goal in the week 15 loss."
+   "note": "Made a 42‑yard field goal in the first half against Philadelphia"
+  },
+  "Ed Ingram": {
+   "inj": "ankle"
+  },
+  "Tommy Togiai": {
+   "inj": "hip"
   }
  }
 }

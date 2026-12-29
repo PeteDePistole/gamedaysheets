@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:51:29.189Z",
+ "written": "2026-12-29T08:50:27.722Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Bills rally past Packers 40-37 after 17-point comeback",
@@ -19,83 +19,92 @@
     "Josh Jacobs posted a season‑best 82 yards on 22 carries despite battling flu‑like symptoms, while Love contributed a career‑best 47 rushing yards. Christian Watson and Chris Brooks each caught a touchdown pass, giving Love three scores in total.",
     "The defense held Miami to just seven points, its lowest total of the season, and linebacker Ty'Ron Hopper played through losing two front teeth. Green Bay improves to 8‑6 and stays one game behind Seattle for the final NFC playoff spot."
    ]
+  },
+  "16": {
+   "head": "Packers fall 21-19 at Bears, slide to 8-7",
+   "recap": [
+    "Jordan Love threw for 270 yards and two touchdowns, but a late 14‑yard TD pass to Savion Williams was not enough as Chicago rallied for a 21‑19 win.",
+    "D’Andre Swift accounted for both Bears touchdowns, including a 19‑yard rush with 9:32 left that gave Chicago a 21‑10 lead.",
+    "Green Bay’s rushing attack was limited to 33 yards, its fourth loss in six games, while the defense recorded two sacks from Micah Parsons and forced a fumble.",
+    "The loss drops the Packers to 8‑7, keeping them on the fringe of the NFC North playoff picture.",
+    "In the final moments, Love’s two‑point conversion attempt to Matthew Golden was broken up, sealing the defeat."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Packers head to Soldier Field for showdown with 11‑3 Bears",
+  "wk": 17,
+  "head": "Packers host Texans, fight for NFC North edge",
   "text": [
-   "Green Bay (8‑6) travels to Chicago on Dec. 25 to face a Bears squad that sits at 11‑3 and holds the No. 2 seed in the NFC. A win would keep the Packers alive in the hunt for the seventh playoff spot.",
-   "Key matchups include Love versus Bears secondary and the Packers' revamped rushing attack against Chicago's run‑heavy defense anchored by D'Andre Swift. Watch the battle between veteran O‑line trio Jordan Morgan, Laken Tomlinson and Kevin Zeitler and the Bears' defensive front.",
-   "Injuries: Brandon Cisse is out with a left ankle injury, and Josh Jacobs is listed questionable with illness. Chicago lists several defensive backs as doubtful or out, but their offense remains healthy."
+   "Green Bay (8‑7) opens its season‑final home game against the Houston Texans (6‑9) with a chance to climb back into the NFC North race.",
+   "Watch Jordan Love and the passing attack led by Christian Watson (1,245 yards) and Matthew Golden (1,225 yards) as they try to exploit Houston’s 20.6 points‑allowed defense.",
+   "Defensively, the Packers will look to sustain their 41‑sack season while containing C.J. Stroud, who has been efficient against a 22.7‑point‑per‑game Texans unit.",
+   "Injury notes: Kevin Zeitler is listed questionable with a quadriceps issue, and CB Brandon Cisse remains out with a left‑ankle injury."
   ]
  },
  "changes": [
-  "Packers beat Miami 28‑7 to improve to 8‑6",
-  "Josh Jacobs moved to questionable (illness)",
-  "Brandon Cisse remains out (left ankle)",
-  "Aaron Banks out (elbow)",
-  "Karl Brooks placed on IR (knee)",
-  "Collin Oliver on IR (calf)"
+  "Lost to Chicago 19‑21, record now 8‑7",
+  "Kevin Zeitler (RG) moved to questionable (quadriceps)",
+  "Brandon Cisse (CB) remains out (left ankle)",
+  "Kamal Hadden (CB) listed out (hamstring)",
+  "Collin Oliver (DE) placed on IR (calf)",
+  "Karl Brooks (DT) placed on IR (knee)"
  ],
  "trivia": [
   [
-   "8‑6",
-   "current record after week 15"
+   "23.7",
+   "average points scored per game"
   ],
   [
-   "+23",
-   "point differential (337 scored, 314 allowed)"
+   "22.3",
+   "average points allowed per game"
   ],
   [
-   "38",
-   "total sacks recorded by the defense"
+   "41",
+   "sacks recorded by the defense"
   ],
   [
-   "26",
-   "takeaways (17 INT, 9 FR)"
+   "27",
+   "total takeaways (17 INT, 10 fumble recoveries)"
   ],
   [
-   "75.9%",
-   "field‑goal percentage (22 of 29)"
+   "4‑3",
+   "home record"
   ],
   [
-   "163",
-   "season‑high rushing yards in a game (vs. MIA)"
+   "4‑4",
+   "road record"
   ]
  ],
  "players": {
   "Jordan Love": {
-   "note": "Threw two TD passes and ran for a 12‑yard score in the win over Miami."
-  },
-  "Josh Jacobs": {
-   "note": "Rushed for a season‑best 82 yards on 22 carries despite illness.",
-   "inj": "illness"
+   "note": "threw for 270 yards and two TDs in the loss to Chicago"
   },
   "Christian Watson": {
-   "note": "Finished the season with 1,188 receiving yards and 72 catches."
+   "note": "led the team with 1,245 receiving yards this season"
   },
   "Matthew Golden": {
-   "note": "Second‑leading receiver with 1,160 yards and 73 receptions."
+   "note": "caught a 22‑yard TD pass and was targeted on a two‑point try"
   },
-  "Lukas Van Ness": {
-   "note": "Recorded 8 sacks and 54 tackles this season."
+  "Savion Williams": {
+   "note": "had six receptions for 105 yards against Chicago"
+  },
+  "Kevin Zeitler": {
+   "inj": "Quadriceps"
   },
   "Brandon Cisse": {
-   "note": "Out with a left ankle injury.",
-   "inj": "left ankle"
+   "inj": "Left ankle"
   },
-  "Warren Brinson": {
-   "note": "On injured reserve as a defensive end."
+  "Lukas Van Ness": {
+   "note": "recorded eight sacks on the season"
+  },
+  "Micah Parsons": {
+   "note": "posted two sacks and forced a fumble in the Chicago game"
   },
   "Trey Smack": {
-   "note": "Made all extra‑point attempts, including the game‑winning kick vs. Miami."
+   "note": "made a 49‑yard field goal in the fourth quarter against Chicago"
   },
-  "Chris McClellan": {
-   "note": "Led the defensive line with 38 tackles and a sack."
-  },
-  "Keisean Nixon": {
-   "note": "Contributed 79 tackles and half a sack from cornerback."
+  "Evan Williams": {
+   "note": "tied for the team lead with 122 tackles"
   }
  }
 }

@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to LV 10–16; now 3–12"
+   "Record fell to 3‑12 after the 10‑16 loss at Las Vegas",
+   "Carnell Tate listed as out (ankle) on the injury report",
+   "John Franklin‑Myers out (concussion) on the defensive line",
+   "Cor'Dale Flott moved to questionable (concussion) in the secondary",
+   "Tony Pollard remains the leading rusher with 1,174 yards"
   ],
   "auto": true
  },
@@ -223,11 +227,11 @@
    "id": "401873152",
    "pf": 10,
    "pa": 16,
-   "head": "Cam Ward throws for 225 yards",
+   "head": "Raiders hold on for 16-10 win over Titans in Las Vegas",
    "recap": [
-    "The Tennessee Titans fell to the Las Vegas Raiders 16–10 at Allegiant Stadium.",
-    "Titans: Cam Ward 20/35, 225 yds, 1 INT; Tony Pollard 19 car, 51 yds, 1 TD; Calvin Ridley 6 rec, 101 yds.",
-    "Record after the game: 3–12."
+    "The Las Vegas Raiders beat the Tennessee Titans 16-10 on Sunday, finishing their home schedule with a second win at Allegiant Stadium. Rookie quarterback Fernando Mendoza completed 29 of 35 passes for 241 yards and a decisive 7-yard touchdown to Brock Bowers on fourth-and-2 late in the fourth quarter.",
+    "Cam Ward threw for 225 yards, completing 20 of 35 attempts, but the Titans could not overcome the early deficit. The only Titans score came on a 1-yard rush by Tony Pollard in the fourth quarter, followed by Joey Slye's extra point.",
+    "Tennessee missed its top receiver Carnell Tate, who was out with an ankle injury, and relied on Calvin Ridley for a season‑high 101 receiving yards. Defensive end Jermaine Johnson tied a career high with two sacks before exiting with an injury in the fourth quarter."
    ]
   },
   {
@@ -237,11 +241,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "vs. Pittsburgh Steelers (8–6–1)",
+   "head": "Titans aim to finish season against Steelers at Nissan Stadium",
    "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
    "preview": [
-    "The Tennessee Titans (3–12) host the Pittsburgh Steelers (8–6–1) at Nissan Stadium.",
-    "Tennessee Titans: 14th in the AFC. Pittsburgh Steelers: 6th in the AFC."
+    "The Tennessee Titans (3‑12) host the Pittsburgh Steelers (8‑6‑1) on Sunday at 1:00 PM ET. Both teams are out of playoff contention, but the game offers a chance for Tennessee to end the year on a positive note and for Pittsburgh to solidify its AFC ranking.",
+    "Key matchups include Titans quarterback Cam Ward versus Steelers rookie quarterback Drew Allar, and a battle in the trenches between Tennessee’s offensive line (Dan Moore Jr., Peter Skoronski) and Pittsburgh’s defensive front. Watch Tony Pollard’s dual‑threat role against a Steelers defense that allows just 18.1 points per game.",
+    "Injury updates: Carnell Tate remains out with an ankle injury, John Franklin‑Myers is out with a concussion, and Cor'Dale Flott is questionable with a concussion. Pittsburgh is missing TE Pat Freiermuth (knee) and has several secondary players listed as questionable or out."
    ]
   },
   {
@@ -287,7 +292,7 @@
    "x": 50,
    "y": 70,
    "bk": "Mitchell Trubisky",
-   "note": "Has thrown multiple touchdowns in seven straight games, the longest active streak in the NFL."
+   "note": "Completed 20 of 35 passes for 225 yards in the loss to the Raiders"
   },
   {
    "u": "off",
@@ -322,7 +327,7 @@
    "x": 62,
    "y": 71,
    "bk": "Nicholas Singleton",
-   "note": "Ran for a season‑high 143 yards, his fifth straight 1,000‑yard rushing season."
+   "note": "Rushed for 1,174 yards and eight touchdowns this season"
   },
   {
    "u": "off",
@@ -353,7 +358,7 @@
    "x": 80,
    "y": 48,
    "bk": "Daniel Bellinger",
-   "note": "Caught two early touchdown passes, giving the Titans a 14‑0 lead."
+   "note": "Caught 39 passes for 348 yards, the third‑most receiving yards on the team"
   },
   {
    "u": "off",
@@ -387,7 +392,8 @@
    "st": [],
    "x": 40,
    "y": 48,
-   "bk": "Atonio Mafi"
+   "bk": "Atonio Mafi",
+   "note": "Started at left guard for the Titans throughout the season"
   },
   {
    "u": "off",
@@ -466,11 +472,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 7,
    "y": 46,
    "bk": "Calvin Ridley",
-   "note": "Rookie receiver led all rookies with 911 yards in 11 games before exiting with an ankle injury."
+   "note": "Recorded 932 receiving yards and 59 catches despite missing the last game"
   },
   {
    "u": "off",
@@ -553,7 +559,7 @@
    "x": 26,
    "y": 40,
    "bk": "Keldric Faulk",
-   "note": "Led the defensive line with 9.5 sacks and 25 tackles."
+   "note": "Recorded 9.5 sacks, leading the defensive line in sacks"
   },
   {
    "u": "def",
@@ -577,11 +583,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Concussion",
+   "inj": "Out · concussion",
    "x": 42,
    "y": 40,
    "bk": "Jackie Marshall",
-   "note": "Recorded 22 tackles and 1.5 sacks this season; now listed as questionable with a concussion."
+   "note": "Posted 22 tackles and 1.5 sacks before going out with a concussion"
   },
   {
    "u": "def",
@@ -630,7 +636,7 @@
    "x": 74,
    "y": 40,
    "bk": "Oluwafemi Oladejo",
-   "note": "Posted 5.0 sacks and 40 tackles from the edge."
+   "note": "Tied a career high with two sacks in the Raiders game"
   },
   {
    "u": "def",
@@ -686,8 +692,7 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Tatum Bethune",
-   "note": "Rookie linebacker forced a fumble in the win over Indianapolis."
+   "bk": "Tatum Bethune"
   },
   {
    "u": "def",
@@ -779,8 +784,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Isaiah Oliver",
-   "note": "Led the secondary with 80 tackles this season."
+   "bk": "Isaiah Oliver"
   },
   {
    "u": "def",
@@ -804,10 +808,11 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 93,
    "y": 40,
-   "bk": "Micah Robinson"
+   "bk": "Micah Robinson",
+   "note": "Has 41 tackles and two interceptions this season"
   },
   {
    "u": "st",
@@ -859,7 +864,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "Made two field goals in the first half, extending the lead to 20‑0."
+   "note": "Kicked a 53‑yard field goal in the Raiders loss"
   },
   {
    "u": "st",
@@ -1274,6 +1279,30 @@
  ],
  "trivia": [
   [
+   "1,174",
+   "rushing yards for Tony Pollard, team leader"
+  ],
+  [
+   "932",
+   "receiving yards for Carnell Tate despite being out"
+  ],
+  [
+   "30",
+   "total sacks recorded by the Titans defense"
+  ],
+  [
+   "-110",
+   "point differential (298 scored, 408 allowed)"
+  ],
+  [
+   "92.9%",
+   "field‑goal percentage (26 of 28)"
+  ],
+  [
+   "2‑5",
+   "home record"
+  ],
+  [
    "-110",
    "point differential (298 scored, 408 allowed)"
   ],
@@ -1284,11 +1313,7 @@
   [
    "1–7",
    "on the road"
-  ],
-  [
-   "92.9%",
-   "field goals made (26 of 28)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

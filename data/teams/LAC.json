@@ -1,10 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat MIA 22–20; now 3–12",
-   "Teair Tart (DE) now listed Questionable"
+   "Beat Miami 22‑20 to move to 3‑12",
+   "Teair Tart now listed as Questionable (hamstring)",
+   "RJ Mickens (S) out with shin injury",
+   "Tre' Harris (WR) out with back injury",
+   "Daiyan Henley (ILB) out with knee injury",
+   "Isaiah World (OT) out with ACL tear"
   ],
   "auto": true
  },
@@ -221,11 +225,13 @@
    "id": "401873150",
    "pf": 22,
    "pa": 20,
-   "head": "Justin Herbert throws for 213 yards, 1 TD",
+   "head": "Chargers edge Dolphins 22-20 on late interception",
    "recap": [
-    "The Los Angeles Chargers beat the Miami Dolphins 22–20 at Hard Rock Stadium.",
-    "Chargers: Justin Herbert 21/31, 213 yds, 1 TD; Omarion Hampton 23 car, 73 yds; Ladd McConkey 5 rec, 52 yds.",
-    "Record after the game: 3–12."
+    "The Los Angeles Chargers survived a wild finish in Miami, pulling out a 22-20 win over the Dolphins to improve to 3-12.",
+    "With 1:51 left, Derwin James Jr. deflected a Malik Willis pass that bounced into the hands of Justin Eboigbe for the game‑changing interception, sealing the victory.",
+    "Justin Herbert threw for 213 yards and a touchdown and added a rushing score, while Cameron Dicker was perfect on three field‑goal attempts, including the 30‑yard winner with 16 seconds remaining.",
+    "Miami rallied twice in the fourth quarter, tying the game at 20‑20 before the decisive interception, and their final 58‑yard field‑goal attempt hit the upright.",
+    "The win likely knocks the Chargers out of contention for the No. 1 overall draft pick as the Dolphins sit at 1‑14."
    ]
   },
   {
@@ -235,11 +241,12 @@
    "label": "SAT 1/2",
    "kick": "2027-01-03T01:00Z",
    "upcoming": true,
-   "head": "vs. Kansas City Chiefs (10–5)",
+   "head": "Chargers vs. Chiefs: Fight for AFC West positioning",
    "when": "Sat, Jan 2 · 8:00 PM ET · Peacock",
    "preview": [
-    "The Los Angeles Chargers (3–12) host the Kansas City Chiefs (10–5) at SoFi Stadium.",
-    "Los Angeles Chargers: 4th in AFC West. Kansas City Chiefs: 2nd in AFC West."
+    "Los Angeles (3‑12) hosts Kansas City (10‑5) on Saturday night, a chance to climb out of the AFC West cellar and keep the Chiefs from pulling within a game of the division lead.",
+    "Key matchups include Justin Herbert versus Patrick Mahomes in a quarterback duel and the Chargers' pass rush led by Khalil Mack trying to pressure Mahomes, while the Chiefs will look to exploit the Chargers' vulnerable secondary.",
+    "Injuries to watch: Chargers defensive end Teair Tart is questionable with a hamstring strain, and both Tre' Harris (WR) and Daiyan Henley (ILB) remain out. Kansas City is missing DE Felix Anudike‑Uzamah (elbow) and CB Jadon Canady (questionable shoulder)."
    ]
   },
   {
@@ -285,7 +292,7 @@
    "x": 50,
    "y": 70,
    "bk": "DJ Uiagalelei",
-   "note": "Passed for 2,603 yards and 13 touchdowns this season"
+   "note": "threw for 213 yards with a TD and added a rushing score in the win over Miami"
   },
   {
    "u": "off",
@@ -320,7 +327,7 @@
    "x": 62,
    "y": 71,
    "bk": "Keaton Mitchell",
-   "note": "Leads the team with 808 rushing yards and six rushing TDs"
+   "note": "rushed for 881 yards and six touchdowns, the team's leading rusher"
   },
   {
    "u": "off",
@@ -462,7 +469,7 @@
    "x": 7,
    "y": 46,
    "bk": "Derius Davis",
-   "note": "Top receiver with 566 yards and 39 catches"
+   "note": "led the team with 618 receiving yards and 44 catches"
   },
   {
    "u": "off",
@@ -492,8 +499,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "KeAndre Lambert-Smith",
-   "note": "Second‑leading receiver with 514 yards and 29 catches"
+   "bk": "KeAndre Lambert-Smith"
   },
   {
    "u": "off",
@@ -517,7 +523,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Back",
+   "inj": "Out · back",
    "x": 19,
    "y": 54,
    "bk": "Brenen Thompson"
@@ -544,10 +550,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Hamstring",
+   "inj": "Questionable · hamstring",
    "x": 36,
    "y": 40,
-   "bk": "–"
+   "bk": "–",
+   "note": "has 35 tackles and two sacks despite limited snaps"
   },
   {
    "u": "def",
@@ -661,10 +668,11 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 40,
    "y": 56,
-   "bk": "Troy Dye"
+   "bk": "Troy Dye",
+   "note": "posted 62 tackles and half a sack before going out with a knee injury"
   },
   {
    "u": "def",
@@ -721,7 +729,7 @@
    "x": 80,
    "y": 40,
    "bk": "Akheem Mesidor",
-   "note": "Recorded 6 sacks, the most on the defense"
+   "note": "recorded six sacks on the season, the most on the Chargers defense"
   },
   {
    "u": "def",
@@ -747,8 +755,7 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Avery Smith",
-   "note": "Four interceptions and 58 tackles from cornerback"
+   "bk": "Avery Smith"
   },
   {
    "u": "def",
@@ -774,7 +781,8 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Tony Jefferson"
+   "bk": "Tony Jefferson",
+   "note": "had 2.5 sacks and the game‑changing interception against Miami"
   },
   {
    "u": "def",
@@ -1345,6 +1353,30 @@
  ],
  "trivia": [
   [
+   "0‑7",
+   "home record, winless at SoFi Stadium"
+  ],
+  [
+   "31",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (13 interceptions, 8 fumble recoveries)"
+  ],
+  [
+   "87.1%",
+   "field‑goal percentage (27 of 31)"
+  ],
+  [
+   "274",
+   "points scored this season"
+  ],
+  [
+   "390",
+   "points allowed this season"
+  ],
+  [
    "-116",
    "point differential (274 scored, 390 allowed)"
   ],
@@ -1355,11 +1387,7 @@
   [
    "3–5",
    "on the road"
-  ],
-  [
-   "87.1%",
-   "field goals made (27 of 31)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

@@ -1,11 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to LAC 20–22; now 1–14",
-   "Jacob Rodriguez (MLB) now listed Questionable",
-   "Malik Willis (QB) now listed Questionable"
+   "Record fell to 1‑14 after the loss to the Chargers",
+   "Jacob Rodriguez moved to Questionable on the injury report",
+   "Malik Willis now listed as Questionable (groin)",
+   "Team remains 0‑7 at home and 1‑7 on the road",
+   "Field‑goal percentage improved to 77.4% (24‑of‑31)"
   ],
   "auto": true
  },
@@ -223,11 +225,11 @@
    "id": "401873150",
    "pf": 20,
    "pa": 22,
-   "head": "Malik Willis throws for 233 yards",
+   "head": "Chargers edge Dolphins 22-20 in a game of late‑game heroics",
    "recap": [
-    "The Miami Dolphins fell to the Los Angeles Chargers 22–20 at Hard Rock Stadium.",
-    "Dolphins: Malik Willis 17/30, 233 yds, 2 INT; Ollie Gordon II 16 car, 62 yds, 1 TD; Caleb Douglas 8 rec, 180 yds.",
-    "Record after the game: 1–14."
+    "Los Angeles secured a 22-20 win in a matchup of the two teams with the league's worst records, keeping the Dolphins at 1-14 and likely the No. 1 draft pick. The decisive play came with 1:51 left when Derwin James Jr. deflected a Malik Willis pass that was intercepted, sealing the victory for the Chargers.",
+    "Miami fought back in the fourth quarter, taking a 20-19 lead after a Kaytron Allen 8‑yard rush set up by a 71‑yard Caleb Douglas reception. Daniel Carlson’s 31‑yard field goal gave the Dolphins a one‑point edge before the late interception.",
+    "Willis finished 17 of 30 for 233 yards and two picks. Ollie Gordon II added a 19‑yard rushing TD, and the offense generated 20 points, but the defense could not stop the Chargers’ late drive. Jacob Rodriguez suffered a quad injury early and was limited the rest of the game."
    ]
   },
   {
@@ -237,11 +239,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "vs. Buffalo Bills (13–2)",
+   "head": "Dolphins host Bills, fight for pride in season finale",
    "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
    "preview": [
-    "The Miami Dolphins (1–14) host the Buffalo Bills (13–2) at Hard Rock Stadium.",
-    "Miami Dolphins: 4th in AFC East. Buffalo Bills: 1st in AFC East."
+    "Miami (1‑14) will close the season at home against the 13‑2 Buffalo Bills, who sit atop the AFC East. The Bills are coming off a 40‑37 win at Green Bay and will look to finish the year strong.",
+    "Key matchups include Miami’s passing attack led by Kyle McCord against the Bills’ secondary, and the battle in the trenches between Miami’s offensive line (Patrick Paul, Kadyn Proctor) and Buffalo’s defensive front. The Dolphins will need to protect McCord, especially with Malik Willis listed out with a groin injury.",
+    "Injuries: Miami enters the game without quarterback Malik Willis (out, groin), guard Jonah Savaiinaea (out, ankle), wide receiver JuJu Brents (out, knee) and safety Zayne Anderson (out, neck). Buffalo lists TE Dalton Kincaid as questionable (hip) and WR DJ Moore as questionable (knee)."
    ]
   },
   {
@@ -286,7 +289,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Brady Cook"
+   "bk": "Brady Cook",
+   "note": "Completed 17 of 30 passes for 233 yards and two interceptions in the loss to L.A."
   },
   {
    "u": "off",
@@ -320,7 +324,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Kaytron Allen"
+   "bk": "Kaytron Allen",
+   "note": "Rushed 16 times for 62 yards and a 19‑yard rushing TD against the Chargers."
   },
   {
    "u": "off",
@@ -350,8 +355,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Will Kacmarek",
-   "note": "Led team with 406 receiving yards on 42 catches."
+   "bk": "Will Kacmarek"
   },
   {
    "u": "off",
@@ -417,7 +421,7 @@
    "exp": 2,
    "col": "Arizona",
    "st": [],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 60,
    "y": 48,
    "bk": "Jarrett Kingston"
@@ -468,7 +472,7 @@
    "x": 7,
    "y": 46,
    "bk": "Jalen Tolbert",
-   "note": "Top receiver with 576 yards on 35 catches."
+   "note": "Recorded a 71‑yard reception that set up Miami’s go‑ahead touchdown."
   },
   {
    "u": "off",
@@ -528,8 +532,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Malik Washington",
-   "note": "Caught the game‑tying 38‑yard TD pass from Willis."
+   "bk": "Malik Washington"
   },
   {
    "u": "def",
@@ -555,8 +558,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Malik Herring",
-   "note": "Compiled 41 tackles and 7.0 sacks from the defensive end position."
+   "bk": "Malik Herring"
   },
   {
    "u": "def",
@@ -635,7 +637,7 @@
    "x": 74,
    "y": 40,
    "bk": "Eric Watts",
-   "note": "Recorded 58 tackles and 6.0 sacks this season."
+   "note": "Posted 7.0 sacks on the season, matching the team’s sack total leader."
   },
   {
    "u": "def",
@@ -689,11 +691,11 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · quad injury",
    "x": 50,
    "y": 58,
    "bk": "–",
-   "note": "Led the defense with 136 tackles and 2.0 sacks."
+   "note": "Suffered a quad injury early in the Chargers game and was limited thereafter."
   },
   {
    "u": "def",
@@ -813,7 +815,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 93,
    "y": 40,
    "bk": "Darrell Baker Jr."
@@ -867,7 +869,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Kicked a 31‑yard field goal in the fourth quarter to give Miami a one‑point lead."
   },
   {
    "u": "st",
@@ -897,8 +900,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Malik Washington",
-   "note": "Caught the game‑tying 38‑yard TD pass from Willis."
+   "bk": "Malik Washington"
   }
  ],
  "bench": {
@@ -948,7 +950,8 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 106 rush yds"
+    "desc": "RB · 106 rush yds",
+    "note": "Scored the go‑ahead 8‑yard rushing touchdown in the fourth quarter."
    },
    {
     "u": "off",
@@ -1308,6 +1311,30 @@
  ],
  "trivia": [
   [
+   "9",
+   "straight losses, the longest losing streak in franchise history"
+  ],
+  [
+   "-164",
+   "point differential, 229 scored vs. 393 allowed"
+  ],
+  [
+   "25",
+   "sacks recorded by the defense this season"
+  ],
+  [
+   "13",
+   "takeaways (10 interceptions, 3 fumble recoveries)"
+  ],
+  [
+   "0‑7",
+   "home record, winless at Hard Rock Stadium"
+  ],
+  [
+   "77.4%",
+   "field‑goal success rate, 24 of 31 attempts"
+  ],
+  [
    "-164",
    "point differential (229 scored, 393 allowed)"
   ],
@@ -1318,15 +1345,7 @@
   [
    "1–7",
    "on the road"
-  ],
-  [
-   "9",
-   "straight losses"
-  ],
-  [
-   "77.4%",
-   "field goals made (24 of 31)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

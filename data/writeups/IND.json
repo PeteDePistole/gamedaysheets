@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:53:04.068Z",
+ "written": "2026-12-29T08:52:01.859Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Richardson throws 3 TDs as Colts shut out Eagles 27-0",
@@ -19,35 +19,48 @@
     "Indianapolis fought back after a 20‑0 deficit, scoring 14 unanswered points. Anthony Richardson Sr. scrambled for a 2‑yard TD before halftime and rookie Seth McGowan added a 57‑yard rushing TD in the third quarter to pull within one score.",
     "The Colts had a chance to win on the final drive, but Richardson’s fourth‑and‑18 pass fell incomplete with 17 seconds left. The loss dropped Indianapolis to 4‑10, leaving them 2‑4 at home and 2‑6 on the road."
    ]
+  },
+  "16": {
+   "head": "Bengals roll past Colts 41-23 in Indianapolis",
+   "recap": [
+    "The Cincinnati Bengals secured a 41-23 victory at Lucas Oil Stadium, extending the Colts' losing streak to two games and dropping Indianapolis to 4-11. Samaje Perine rushed for a career‑high 137 yards and two touchdowns, while Joe Burrow added four passing TDs on just 117 yards.",
+    "Colts quarterback Anthony Richardson completed 18 of 33 passes for 203 yards, one touchdown, four interceptions and a lost fumble. He also ran for 83 yards and a rushing TD despite reporting pectoral tightness and a left elbow injury in the second half.",
+    "Jonathan Taylor contributed 62 rushing yards and a short TD, moving him into the exclusive club of 8,500 career rushing yards and 80 rushing touchdowns. The Colts missed the extra point after Taylor’s score and later failed a 31‑yard field goal, finishing the game with a 23-41 deficit."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Colts host playoff‑bound Bengals in season finale",
+  "wk": 17,
+  "head": "Colts aim to rebound at Cleveland in season finale",
   "text": [
-   "The Colts (4‑10) will close the regular season at home against the Cincinnati Bengals (9‑5), who sit fourth in the AFC and are eyeing a postseason berth. A win would give Indianapolis a final home victory and a chance to finish the year on a high note.",
-   "Key matchups include Jonathan Taylor versus the Bengals’ front seven, where his 1,016 rushing yards this season will test the likes of Swayze Bozeman (questionable, neck). On the other side, the Colts’ defense will look to pressure Joe Burrow, who has been efficient against a 22.6‑point‑per‑game Bengals defense.",
-   "Injury updates: Indianapolis enters the game with Grover Stewart (DT) listed doubtful (calf) and CJ Allen (MLB) doubtful (right hamstring). Arden Key remains out (ankle). Cincinnati has several questionables, notably Chase Brown (RB) with a left ankle issue and Jordan Battle (SS) with a neck concern."
+   "The Indianapolis Colts (4‑11) travel to Huntington Bank Field to close the season against the Cleveland Browns (8‑7). Both teams are out of playoff contention, but the game offers Indianapolis a chance to avoid a winless finish and give rookie quarterback Anthony Richardson a chance to end the year on a positive note.",
+   "Key matchups include the Colts' ground game led by Jonathan Taylor, who has 1,078 rushing yards and 11 TDs, against a Browns defense that allows 20.2 points per game. The battle in the trenches will feature Bernhard Raimann, listed as questionable with a hip issue, taking on Cleveland’s defensive line anchored by Mike Hall Jr., who is out with a concussion.",
+   "Injuries to watch: Indianapolis is without CB Justin Walley (concussion) and has Raimann’s status in doubt. Cleveland will be without DT Mike Hall Jr. and CB Tyson Campbell, both listed out. Both sides will rely on depth players to fill the gaps."
   ]
  },
  "changes": [
-  "Grover Stewart moved from doubtful to doubtful (calf) on the injury report",
-  "CJ Allen now listed doubtful (right hamstring)",
-  "Arden Key remains out (ankle)",
-  "Drew Ogletree (TE) out (knee)",
-  "Justin Walley (CB) listed questionable (concussion)"
+  "Week 16 loss to Cincinnati drops Colts to 4‑11",
+  "Bernhard Raimann (LT) now listed Questionable with a hip injury",
+  "Justin Walley (CB) out with a concussion",
+  "CJ Allen (LB) remains on IR with a hamstring",
+  "Grover Stewart (DT) on IR (calf)",
+  "Alec Pierce (WR) on IR (heel)"
  ],
  "trivia": [
   [
-   "4‑10",
+   "4-11",
    "current season record"
   ],
   [
-   "-69",
-   "point differential (scored 282, allowed 351)"
+   "-87",
+   "point differential (305 scored, 392 allowed)"
   ],
   [
-   "35",
+   "83.3%",
+   "field goal percentage (30 of 36)"
+  ],
+  [
+   "36",
    "sacks recorded by the defense"
   ],
   [
@@ -55,47 +68,42 @@
    "total takeaways (5 INT, 6 FR)"
   ],
   [
-   "82.9%",
-   "field‑goal success rate (29 of 35)"
-  ],
-  [
-   "30‑13",
-   "largest margin of victory this season (Week 4 at Washington)"
+   "2-5",
+   "home record"
   ]
  ],
  "players": {
   "Anthony Richardson Sr.": {
-   "note": "passed for 561 yards and three TDs while also rushing for 166 yards this season"
+   "note": "Completed 18 of 33 for 203 yards with one TD, four INTs and a fumble in the loss to Cincinnati.",
+   "inj": "pectoral tightness, left elbow injury"
   },
   "Jonathan Taylor": {
-   "note": "rushed for 1,016 yards and 10 TDs, leading the team in both categories"
+   "note": "Reached 1,078 rushing yards and 11 TDs; became seventh player with 8,500 career yards and 80 TD runs."
   },
   "Tyler Warren": {
-   "note": "tight end with 460 receiving yards on 58 catches, the team’s top receiver by yards"
+   "note": "Team leader in receiving yards (543) and receptions (65); caught a 12‑yard TD pass in the Bengals game."
   },
-  "Arden Key": {
-   "note": "recorded 15 tackles and a sack before going out with an ankle injury",
-   "inj": "ankle"
+  "Bernhard Raimann": {
+   "note": "Starting left tackle listed as questionable with a hip injury.",
+   "inj": "hip"
   },
-  "Grover Stewart": {
-   "note": "48 tackles and two sacks this season, listed doubtful with a calf issue",
-   "inj": "calf"
+  "Laquon Treadwell": {
+   "note": "Third‑most receiving yards on the team with 352 and 28 catches."
   },
-  "CJ Allen": {
-   "note": "66 tackles and 3.5 sacks, now doubtful with a right hamstring strain",
-   "inj": "right hamstring"
+  "Akeem Davis-Gaither": {
+   "note": "Recorded 67 tackles from the OLB position this season."
   },
-  "Laiatu Latu": {
-   "note": "defensive end with 36 tackles and six sacks"
+  "Adetomiwa Adebawore": {
+   "note": "Posted 41 tackles and 8 sacks as a defensive tackle."
   },
   "Cam Taylor-Britt": {
-   "note": "cornerback contributed 23 tackles and two sacks"
-  },
-  "A.J. Haulcy": {
-   "note": "strong safety posted 69 tackles and three interceptions"
+   "note": "Contributed 28 tackles and 2 sacks from cornerback."
   },
   "Spencer Shrader": {
-   "note": "kicker made 29 of 35 field‑goal attempts (82.9%)"
+   "note": "Kicker made 30 of 36 field goals (83.3%) and missed a 31‑yard attempt vs. Cincinnati."
+  },
+  "Bryce Boettcher": {
+   "note": "Led the defense with 88 tackles from the MLB position."
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T09:04:07.203Z",
+ "written": "2026-12-29T09:04:37.125Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Mayfield's last‑second TD pass to Otton lifts Bucs 33‑32 over Ravens",
@@ -20,84 +20,79 @@
     "Mayfield finished 17‑of‑34 for 167 yards, throwing two interceptions and losing a fumble that led to a Young strip‑sack. Sean Tucker stepped in for the absent Bucky Irving and rushed for 93 yards on 21 carries.",
     "Tampa Bay played without 1,000‑yard rusher Bucky Irving, who was out for personal reasons and an ankle issue. The defense recorded 27 sacks on the season but gave up 23.1 points per game, a differential of –7."
    ]
+  },
+  "16": {
+   "head": "Mayfield's 14‑pass streak fuels Buccaneers' 26‑9 win over Falcons",
+   "recap": [
+    "Baker Mayfield opened the game by completing his first 14 attempts, a personal best, and finished 23‑of‑30 for 212 yards and a touchdown to Emeka Egbuka. The early efficiency set the tone as Tampa Bay built a 20‑3 lead by halftime.",
+    "Sean Tucker carried the load on the ground, rushing for 125 yards and a short TD on 30 carries. The Buccaneers ran for a team‑record 324 yards, while the defense kept Atlanta to just 199 total yards and forced four sacks on Daniel Jones.",
+    "Tampa Bay’s special teams were perfect, with Chase McLaughlin nailing four field goals from 35, 44, 39 and 43 yards. The win gave the Buccaneers their first season sweep of the Falcons since 2021 and improved them to 6‑9."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Bucs aim to bounce back at Falcons",
+  "wk": 17,
+  "head": "Buccaneers aim for playoff push at home vs. Rams",
   "text": [
-   "Tampa Bay (5‑9) travels to Mercedes‑Benz Stadium to face the Atlanta Falcons (4‑10). Both clubs are out of the playoff race, so the game is a chance to finish the season on a positive note.",
-   "Key matchups include Baker Mayfield versus Andy Dalton and the Buccaneers' pass rush anchored by Yaya Diaby (6.5 sacks) against Atlanta's offensive line. Watch Emeka Egbuka and Cade Otton as the primary receiving threats.",
-   "Injury updates: Tristan Wirfs (LT) is questionable with a knee issue, Bucky Irving remains out for personal reasons, and Antoine Winfield Jr. is out with an ankle injury. Atlanta lists Drake London and Bijan Robinson as questionable."
+   "Tampa Bay (6‑9) hosts the Los Angeles Rams (8‑7) in a late‑season showdown that could keep the Bucs in the NFC wild‑card conversation. Both teams are fighting for a postseason berth, and a win would give the Buccaneers a chance to climb into the 11th spot in the conference.",
+   "Key matchup: Mayfield’s high‑completion style against Matthew Stafford’s veteran poise. The Buccaneers will also look to pressure the Rams’ offense, which has been limited to 19.1 points per game, while Tampa Bay’s defense seeks to replicate its four‑sack effort from week 16.",
+   "Injuries to watch: safety Antoine Winfield Jr. remains out with an ankle injury, and linebacker Josiah Trotter is listed as out with an ACL tear. Cornerback Jacob Parrish is questionable after a concussion. On the Rams side, defensive end Omar Speights is out, and wide receiver Davante Adams remains on IR."
   ]
  },
  "changes": [
-  "Record fell to 5‑9 after loss to Saints",
-  "Tristan Wirfs (LT) now listed Questionable (knee)",
-  "Bucky Irving (RB) out (personal)",
-  "Antoine Winfield Jr. (S) out (ankle)",
-  "Justin Skule (OT) out (calf)",
-  "Home record remains 2‑6"
+  "Bucky Irving remains out (personal reasons/ankle)",
+  "Josiah Trotter now listed Questionable (ACL)",
+  "Jacob Parrish now listed Questionable (concussion)",
+  "Tristan Wirfs placed on IR (knee)",
+  "Ben Chukwuma started at left tackle"
  ],
  "trivia": [
   [
-   "22.6",
-   "average points scored per game"
+   "30",
+   "field goals made this season (93.8% accuracy)"
   ],
   [
-   "23.1",
-   "average points allowed per game"
-  ],
-  [
-   "27",
+   "31",
    "sacks recorded by the defense"
   ],
   [
-   "28",
-   "total takeaways (20 INT, 8 FR)"
+   "21",
+   "interceptions forced by Tampa Bay"
   ],
   [
-   "92.9%",
-   "field goal percentage (26 of 28)"
+   "+10",
+   "overall point differential (342‑332)"
   ],
   [
    "2‑6",
    "home record"
+  ],
+  [
+   "4‑3",
+   "road record"
   ]
  ],
  "players": {
   "Baker Mayfield": {
-   "note": "Threw for 2,139 yards and 11 TDs this season"
+   "note": "Completed his first 14 passes, a personal record, in the win over Atlanta."
   },
-  "Bucky Irving": {
-   "note": "Rushed for 1,170 yards and 10 TDs before exiting the team",
-   "inj": "personal"
+  "Sean Tucker": {
+   "note": "Rushed for 125 yards and a touchdown on 30 carries against the Falcons."
   },
   "Emeka Egbuka": {
-   "note": "Leads the team with 487 receiving yards"
+   "note": "Caught a touchdown pass from Mayfield in the opening streak of completions."
   },
   "Yaya Diaby": {
-   "note": "Recorded 6.5 sacks, the most on the defense"
-  },
-  "Josiah Trotter": {
-   "note": "Tallied 130 tackles and 2 sacks this season"
-  },
-  "Tristan Wirfs": {
-   "note": "Starting left tackle, now questionable with a knee issue",
-   "inj": "knee"
+   "note": "Led the team with 7.0 sacks on the season."
   },
   "Antoine Winfield Jr.": {
-   "note": "Starting free safety, out with an ankle injury",
    "inj": "ankle"
   },
-  "Cade Otton": {
-   "note": "Second‑leading receiver with 434 yards on 44 catches"
+  "Jacob Parrish": {
+   "inj": "concussion"
   },
-  "Zyon McCollum": {
-   "note": "Recorded 4 interceptions and 58 tackles"
-  },
-  "Tez Johnson": {
-   "note": "Contributed 324 receiving yards and 18 rushing yards on returns"
+  "Josiah Trotter": {
+   "inj": "ACL"
   }
  }
 }

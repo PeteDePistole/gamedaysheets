@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat SF 20–9; now 10–5"
+   "Improved to 10‑5 after beating the 49ers 20‑9",
+   "Defense recorded 34 sacks and 20 takeaways on the season",
+   "Field‑goal accuracy sits at 68.6% (24/35)",
+   "Home record now 6‑1, road record 4‑4",
+   "Chiefs are 6‑0 all‑time vs. Kyle Shanahan"
   ],
   "auto": true
  },
@@ -221,11 +225,12 @@
    "id": "401873153",
    "pf": 20,
    "pa": 9,
-   "head": "Patrick Mahomes throws for 196 yards, 2 TDs",
+   "head": "Chiefs silence 49ers, 20-9, to improve to 10-5",
    "recap": [
-    "The Kansas City Chiefs beat the San Francisco 49ers 20–9 at Arrowhead Stadium.",
-    "Chiefs: Patrick Mahomes 23/35, 196 yds, 2 TD, 1 INT; Kenneth Walker III 20 car, 65 yds; Travis Kelce 6 rec, 60 yds.",
-    "Record after the game: 10–5."
+    "Patrick Mahomes threw for 196 yards and two touchdowns as Kansas City held San Francisco to just nine points, extending the Chiefs' 6-0 streak against coach Kyle Shanahan.",
+    "Kenneth Walker III contributed 65 rushing yards and caught the game‑closing TD pass with just over four minutes left, sealing the win and giving the Chiefs a 10-5 record.",
+    "The defense forced three turnovers, including a late interception by Drue Tranquill, and recorded two goal‑line stands that kept the 49ers to a field goal in the first half.",
+    "San Francisco was limited to 37 rushing yards and 221 total yards, its lowest output of the season, while the Chiefs' offense moved the ball efficiently, finishing 85 yards on an 11‑play drive that ended with a Mahomes‑to‑Rice TD."
    ]
   },
   {
@@ -235,11 +240,12 @@
    "label": "SAT 1/2",
    "kick": "2027-01-03T01:00Z",
    "upcoming": true,
-   "head": "at Los Angeles Chargers (3–12)",
+   "head": "Chiefs aim to clinch AFC West at Chargers",
    "when": "Sat, Jan 2 · 8:00 PM ET · Peacock",
    "preview": [
-    "The Kansas City Chiefs (10–5) visit the Los Angeles Chargers (3–12) at SoFi Stadium.",
-    "Kansas City Chiefs: 2nd in AFC West. Los Angeles Chargers: 4th in AFC West."
+    "Kansas City (10‑5) travels to SoFi Stadium to take on the 3‑12 Los Angeles Chargers. A win would solidify the Chiefs' hold on second place in the AFC West and keep postseason hopes alive.",
+    "Key matchups include Mahomes versus Chargers quarterback Justin Herbert and the Chiefs' defensive line, led by Chris Jones and George Karlaftis, testing a Chargers front that has allowed 26 points per game.",
+    "Injury updates: Kansas City will be without defensive end Felix Anudike‑Uzomah (elbow) and defensive tackle Omarr Norman‑Lott (knee). Chargers will miss safety RJ Mickens (shin) and wide receiver Tre' Harris (back)."
    ]
   },
   {
@@ -285,7 +291,7 @@
    "x": 50,
    "y": 70,
    "bk": "Justin Fields",
-   "note": "Finished with 109 passing yards, his fewest ever in a game."
+   "note": "threw for 196 yards and two TDs against the 49ers"
   },
   {
    "u": "off",
@@ -320,7 +326,7 @@
    "x": 62,
    "y": 71,
    "bk": "Emmett Johnson",
-   "note": "Rushed for 113 yards and two touchdowns against New England."
+   "note": "rushed for 65 yards and caught the game‑closing TD pass"
   },
   {
    "u": "off",
@@ -351,7 +357,7 @@
    "x": 80,
    "y": 48,
    "bk": "Noah Gray",
-   "note": "Recorded 62 receiving yards, becoming the first player with 800+ yards in his first 13 seasons."
+   "note": "led the team with 893 receiving yards this season"
   },
   {
    "u": "off",
@@ -467,7 +473,7 @@
    "x": 7,
    "y": 46,
    "bk": "Cyrus Allen",
-   "note": "Leads the team in receiving yards with 530."
+   "note": "caught the second‑half TD from Mahomes"
   },
   {
    "u": "off",
@@ -497,8 +503,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Andrew Armstrong",
-   "note": "Fourth‑most receiving yards on the team with 381."
+   "bk": "Andrew Armstrong"
   },
   {
    "u": "off",
@@ -559,7 +564,7 @@
    "x": 26,
    "y": 40,
    "bk": "Ashton Gillotte",
-   "note": "Recorded 9.5 sacks, leading the defensive line."
+   "note": "posted 52 tackles and 9.5 sacks"
   },
   {
    "u": "def",
@@ -585,7 +590,8 @@
    ],
    "x": 42,
    "y": 40,
-   "bk": "Peter Woods"
+   "bk": "Peter Woods",
+   "note": "recorded 33 tackles and eight sacks"
   },
   {
    "u": "def",
@@ -631,7 +637,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Elbow",
+   "inj": "Out · elbow",
    "x": 74,
    "y": 40,
    "bk": "R Mason Thomas"
@@ -664,7 +670,8 @@
    ],
    "x": 30,
    "y": 58,
-   "bk": "–"
+   "bk": "–",
+   "note": "intercepted Brock Purdy with four minutes left"
   },
   {
    "u": "def",
@@ -690,8 +697,7 @@
    ],
    "x": 50,
    "y": 58,
-   "bk": "Jack Cochrane",
-   "note": "Led the defense with 139 tackles."
+   "bk": "Jack Cochrane"
   },
   {
    "u": "def",
@@ -876,8 +882,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "Harrison Butker",
-   "note": "Missed a 68‑yard field goal as time expired."
+   "bk": "Harrison Butker"
   },
   {
    "u": "st",
@@ -1240,7 +1245,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Shoulder",
+    "inj": "Questionable · shoulder",
     "desc": "CB · 18 tackles"
    },
    {
@@ -1332,6 +1337,30 @@
  ],
  "trivia": [
   [
+   "20",
+   "points scored in the win over San Francisco"
+  ],
+  [
+   "34",
+   "sacks recorded by the defense this season"
+  ],
+  [
+   "68.6%",
+   "field‑goal conversion rate"
+  ],
+  [
+   "6‑0",
+   "career record vs. Kyle Shanahan"
+  ],
+  [
+   "10",
+   "total wins entering the final week"
+  ],
+  [
+   "1.5",
+   "sacks by Felix Anudike‑Uzomah before his elbow injury"
+  ],
+  [
    "+110",
    "point differential (358 scored, 248 allowed)"
   ],
@@ -1342,11 +1371,7 @@
   [
    "4–4",
    "on the road"
-  ],
-  [
-   "68.6%",
-   "field goals made (24 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

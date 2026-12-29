@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T09:03:19.574Z",
+ "written": "2026-12-29T09:03:02.836Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Seahawks dominate Giants 38-10, Smith‑Njigba ties franchise TD record",
@@ -19,75 +19,83 @@
     "The defense recovered after allowing a 77‑yard touchdown to DeVonta Smith, tightening up in the second half and forcing the Eagles to settle for just 82 yards after halftime. Byron Murphy II added pressure with a sack and a tackle for loss.",
     "Jason Myers was perfect on the day, converting three field goals, including a 44‑yard effort in the third quarter that gave Seattle a 9‑10 edge, and a 25‑yard kick in the fourth to seal the win."
    ]
+  },
+  "16": {
+   "head": "Seahawks stop Rams on fourth down, pull ahead with Darnold‑Smith‑Njigba connection",
+   "recap": [
+    "Seattle held a 10-10 tie late in the fourth quarter before Los Angeles went for it on fourth‑and‑1 from its own 29. Jarran Reed and Byron Murphy II stopped Matthew Stafford for no gain, giving the Seahawks a short field.",
+    "Sam Darnold answered with a 29‑yard touchdown pass to Jaxon Smith‑Njigba on the very next play, his 16th TD reception of the year, and Seattle never looked back, adding a field goal to make it 20‑13.",
+    "Emanuel Wilson, filling in for the injured Zach Charbonnet, rushed for 113 yards, his second 100‑yard game, while the defense forced two turnovers and limited the Rams to 70 yards on the ground.",
+    "The win moved Seattle to 10‑5, a two‑game cushion for the final NFC playoff spot with two weeks left."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Seahawks host Rams in a pivotal NFC West showdown",
+  "wk": 17,
+  "head": "Seahawks head to Carolina seeking playoff berth",
   "text": [
-   "Seattle (9‑5) stays home for a Christmas‑day clash with the Los Angeles Rams (8‑6). Both teams are fighting for the final NFC wild‑card spot, and a win keeps the Seahawks in the driver's seat in the West.",
-   "Key matchups: Darnold versus Matthew Stafford will test the secondary, while the battle at the line of scrimmage pits Seattle’s stout defensive front—Byron Murphy II (9 sacks) and Leonard Williams—against the Rams’ run game led by Blake Corum.",
-   "Injury notes: Seattle’s starting safety Ty Okada is out with a knee injury, and Julian Neal is on IR. The Rams will be without CB Josh Wallace (hamstring) and ILB Omar Speights (knee)."
+   "Seattle (10‑5) travels to Bank of America Stadium to take on the Panthers (9‑6). A win would clinch the NFC West’s second spot and likely secure a playoff berth.",
+   "Watch Darnold’s chemistry with Smith‑Njigba, who has 1,734 receiving yards and 16 TDs, and the Seahawks’ run game now led by Emanuel Wilson after Charbonnet’s concussion. Defensively, Byron Murphy II (9 sacks) and Devon Witherspoon (4 sacks, 1 INT) will look to pressure Bryce Young.",
+   "Seattle’s injury report lists CB Josh Jobe out (MCL), RB Zach Charbonnet out (concussion), and RB George Holani on IR (knee). The Panthers are missing key pieces on the line and at TE, but their offense remains potent."
   ]
  },
  "changes": [
-  "Week 15 win over Philadelphia moves Seattle to 9‑5",
-  "Zach Charbonnet listed as Questionable after concussion",
-  "Josh Jobe listed as Questionable with knee issue",
-  "DeMarcus Lawrence remains out (shoulder)",
-  "Ty Okada out (knee)"
+  "Beat the Rams 20‑13 to improve to 10‑5",
+  "Emanuel Wilson recorded his second 100‑yard rushing game",
+  "Sam Darnold has now gone four games without a turnover",
+  "Byron Murphy II posted a career‑high 9 sacks",
+  "Field‑goal accuracy rose to 90% (27 of 30)"
  ],
  "trivia": [
   [
-   "3",
-   "straight wins entering week 16"
+   "16",
+   "Smith‑Njigba’s touchdown receptions this season"
+  ],
+  [
+   "9",
+   "Murphy II’s sack total, second‑most on the team"
+  ],
+  [
+   "90%",
+   "Seahawks field‑goal success rate"
+  ],
+  [
+   "4",
+   "straight wins entering the Panthers game"
+  ],
+  [
+   "124.7",
+   "average rushing yards per game"
   ],
   [
    "40",
-   "sacks recorded by the defense this season"
-  ],
-  [
-   "20",
-   "takeaways (14 INT, 6 fumble recoveries)"
-  ],
-  [
-   "89.3%",
-   "field‑goal conversion rate (25 of 28)"
-  ],
-  [
-   "+107",
-   "point differential (339 scored, 232 allowed)"
-  ],
-  [
-   "6‑2",
-   "home record"
+   "team sacks recorded"
   ]
  ],
  "players": {
   "Sam Darnold": {
-   "note": "threw for 221 yards and two TDs against Philadelphia"
+   "note": "Completed 19 of 23 for 173 yards and a TD, fourth straight game without a turnover"
   },
-  "Cooper Kupp": {
-   "note": "caught a crucial fourth‑quarter TD in the win over the Eagles"
+  "Emanuel Wilson": {
+   "note": "Rushed for 113 yards, his second 100‑yard performance"
   },
   "Byron Murphy II": {
-   "note": "recorded 9 sacks and a key sack in the second half vs. PHI"
+   "note": "Recorded 9 sacks, the most by any Seahawk defender this year"
   },
-  "Leonard Williams": {
-   "note": "posted 38 tackles and 4 sacks this season"
+  "Devon Witherspoon": {
+   "note": "Intercepted a pass and returned it 16 yards in the win over the Rams"
   },
-  "Ty Okada": {
-   "inj": "knee"
+  "Jarran Reed": {
+   "note": "Key stop on Rams’ fourth‑down gamble, then helped force the turnover"
   },
-  "Zach Charbonnet": {
-   "note": "has 488 rushing yards and 2 TDs; listed Questionable",
-   "inj": "concussion"
+  "AJ Barner": {
+   "note": "Led the team with 349 receiving yards and 38 catches"
   },
   "Josh Jobe": {
-   "inj": "knee"
+   "inj": "Knee - MCL"
   },
-  "DeMarcus Lawrence": {
-   "inj": "shoulder"
+  "Zach Charbonnet": {
+   "inj": "Concussion"
   }
  }
 }

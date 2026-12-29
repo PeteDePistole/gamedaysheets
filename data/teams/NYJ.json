@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat NE 34–0; now 6–9",
-   "Trevin Wallace (OLB) off the injury report"
+   "Jets beat Patriots 34‑0 to improve to 6‑9",
+   "Trevin Wallace (OLB) removed from injury report",
+   "Geno Smith listed as questionable with knee‑MCL"
   ],
   "auto": true
  },
@@ -223,11 +224,11 @@
    "id": "401873151",
    "pf": 34,
    "pa": 0,
-   "head": "Cade Klubnik throws for 260 yards, 2 TDs",
+   "head": "Jets shut out Patriots 34-0 after Smith injury",
    "recap": [
-    "The New York Jets beat the New England Patriots 34–0 at MetLife Stadium.",
-    "Jets: Cade Klubnik 18/27, 260 yds, 2 TD; Braelon Allen 20 car, 105 yds, 1 TD; Garrett Wilson 7 rec, 126 yds, 1 TD.",
-    "Record after the game: 6–9."
+    "Cade Klubnik stepped in for an injured Geno Smith and threw two touchdown passes as the New York Jets blanked the New England Patriots 34-0 on Sunday, giving Aaron Glenn his second shutout win in the series and the first in 33 years.",
+    "The Jets racked up 450 total yards while holding the Patriots to just 97 yards and five first downs. Kingsley Enagbare recorded two sacks, and the defense forced three turnovers, contributing to the dominant performance.",
+    "Smith left the game early with a left‑knee MCL concern after a roughing‑the‑passer penalty on Milton Williams. He finished 3‑of‑3 for 35 yards, including a 22‑yard touchdown to Isaiah Williams, before being ruled out for the remainder of the game."
    ]
   },
   {
@@ -237,11 +238,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "vs. Minnesota Vikings (10–5)",
+   "head": "Jets host Vikings in final regular‑season showdown",
    "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
    "preview": [
-    "The New York Jets (6–9) host the Minnesota Vikings (10–5) at MetLife Stadium.",
-    "New York Jets: 3rd in AFC East. Minnesota Vikings: 6th in the NFC."
+    "The Jets (6‑9) will try to finish the season on a high note against the 10‑5 Minnesota Vikings on Sunday at MetLife Stadium. Both teams are fighting for playoff positioning, with New York sitting third in the AFC East and Minnesota sixth in the NFC.",
+    "Key matchups include the Jets' pass rush, led by Kingsley Enagbare and David Bailey, versus the Vikings' offensive line that has protected Kirk Cousins all season. Watch Garrett Wilson and Adonai Mitchell as they test Minnesota's secondary, which is missing James Pierre with a concussion.",
+    "Injury updates: Geno Smith remains questionable with a knee‑MCL issue, Dylan Parham is out with a knee injury, and Tyler Baron is out on the defensive line. Minnesota will be without OLB Kyle Van Noy (hamstring) and CB James Pierre (concussion)."
    ]
   },
   {
@@ -284,11 +286,11 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Questionable · Left Knee - MCL",
+   "inj": "Questionable · knee - MCL",
    "x": 50,
    "y": 70,
    "bk": "Cade Klubnik",
-   "note": "Passed for 261 yards and two TDs in the win over Arizona"
+   "note": "Completed 3‑of‑3 for 35 yards and a TD before leaving with a knee injury."
   },
   {
    "u": "off",
@@ -322,8 +324,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Braelon Allen",
-   "note": "Rushed for 455 yards and one TD this season"
+   "bk": "Braelon Allen"
   },
   {
    "u": "off",
@@ -385,10 +386,11 @@
    "exp": 5,
    "col": "Memphis",
    "st": [],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 40,
    "y": 48,
-   "bk": "Anez Cooper"
+   "bk": "Anez Cooper",
+   "note": "Out with a knee injury; was the starting left guard."
   },
   {
    "u": "off",
@@ -470,7 +472,7 @@
    "x": 7,
    "y": 46,
    "bk": "Isaiah Williams",
-   "note": "Leads team with 889 receiving yards"
+   "note": "Leads the team with 1,015 receiving yards and 73 catches."
   },
   {
    "u": "off",
@@ -500,7 +502,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Malik McClain"
+   "bk": "Malik McClain",
+   "note": "Second‑leading receiver with 469 yards and 27 catches."
   },
   {
    "u": "off",
@@ -557,7 +560,7 @@
    "x": 26,
    "y": 40,
    "bk": "Joseph Ossai",
-   "note": "13 sacks in first 13 games, matching Peppers and White"
+   "note": "Posted 13 sacks and 62 tackles this season."
   },
   {
    "u": "def",
@@ -622,7 +625,8 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Will McDonald IV"
+   "bk": "Will McDonald IV",
+   "note": "Recorded two sacks in the shutout of New England."
   },
   {
    "u": "def",
@@ -671,7 +675,7 @@
    "x": 50,
    "y": 58,
    "bk": "Jaden Keller",
-   "note": "Led team with 118 tackles"
+   "note": "Leads the team with 124 tackles from the middle linebacker spot."
   },
   {
    "u": "def",
@@ -688,7 +692,8 @@
    "st": [],
    "x": 70,
    "y": 58,
-   "bk": "Kiko Mauigoa"
+   "bk": "Kiko Mauigoa",
+   "note": "Returned to active status after being off the injury report."
   },
   {
    "u": "def",
@@ -714,8 +719,7 @@
    ],
    "x": 7,
    "y": 40,
-   "bk": "Nahshon Wright",
-   "note": "Also snagged an interception in the win over Arizona"
+   "bk": "Nahshon Wright"
   },
   {
    "u": "def",
@@ -771,8 +775,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Malachi Moore",
-   "note": "Recorded an interception against the Cardinals"
+   "bk": "Malachi Moore"
   },
   {
    "u": "def",
@@ -915,7 +918,7 @@
      ]
     ],
     "desc": "QB · 439 pass yds",
-    "note": "Threw his first NFL TD pass to Garrett Wilson"
+    "note": "Threw two touchdown passes after replacing Smith, leading the Jets to a 34‑0 win."
    },
    {
     "u": "off",
@@ -1301,6 +1304,30 @@
  ],
  "trivia": [
   [
+   "34-0",
+   "largest shutout win over Patriots since 1993"
+  ],
+  [
+   "42",
+   "sacks recorded by the Jets defense this season"
+  ],
+  [
+   "19",
+   "total takeaways (7 INT, 12 fumble recoveries)"
+  ],
+  [
+   "2‑5",
+   "Jets home record"
+  ],
+  [
+   "4‑4",
+   "Jets road record"
+  ],
+  [
+   "88.6%",
+   "field‑goal conversion rate (39 of 44)"
+  ],
+  [
    "+7",
    "point differential (335 scored, 328 allowed)"
   ],
@@ -1311,15 +1338,7 @@
   [
    "4–4",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "88.6%",
-   "field goals made (39 of 44)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T09:05:41.458Z",
+ "written": "2026-12-29T09:06:12.498Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Commanders rally in OT, beat Texans 22-19 on the ground",
@@ -19,83 +19,85 @@
     "The Falcons, led by 39‑year‑old Andy Dalton, answered with a touchdown pass to Jahan Dotson to tie the game, then drove deep late in the fourth. With 25 seconds left Dalton hit rookie Zachariah Branch for a 29‑yard score and completed a two‑point conversion to Chris Blair, giving Atlanta a 22‑21 win.",
     "Jayden Daniels threw for 192 yards and a touchdown to Antonio Williams, who returned from a meniscus injury. The Commanders had a chance to run out the clock but punted after three ineffective plays, and a late interception by DeMarcco Hellams sealed the loss."
    ]
+  },
+  "16": {
+   "head": "Commanders hold off Vikings 17-10, keep NFC East hopes alive",
+   "recap": [
+    "Jayden Daniels threw a 22-yard touchdown pass to Antonio Williams with 6:25 left to give Washington a 17-10 lead after trailing 10-0 early. Daniels was 13 of 19 for 218 yards and four sacks taken.",
+    "Jacory Croskey-Merritt powered the ground game with 23 carries for 128 yards and a rushing touchdown that opened the second half, while the defense forced two turnovers inside the 10-yard line in the closing minutes.",
+    "Linebacker Sonny Styles recorded nine tackles, a forced fumble and a key pass deflection at the goal line, and K'Lavon Chaisson intercepted Kirk Cousins at the 1-yard line to seal the win. The Commanders improved to 7-7-1 and remain two games behind the Giants in the NFC East."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Commanders travel to Minnesota to chase playoff hopes",
+  "wk": 17,
+  "head": "Commanders travel to Jacksonville for crucial divisional showdown",
   "text": [
-   "Washington (6‑7‑1) heads to U.S. Bank Stadium to face a 10‑4 Vikings squad that sits atop the NFC North. A win would keep the Commanders in the NFC East race and improve their chances for a wild‑card spot.",
-   "Key matchups include Jayden Daniels versus Kirk Cousins and the Commanders' receiving corps—Stefon Diggs and Antonio Williams—against Justin Jefferson and Jordan Addison. The Vikings' defense will test Washington's passing game, which averages 338.1 yards per game.",
-   "Injuries: Treylon Burks is listed doubtful with a quadriceps issue, and kicker Drew Stevens remains on IR with a hamstring strain. On the defensive side, Charles Omenihu is out with a calf injury."
+   "Washington (7-7-1) visits the 11-4 Jaguars at EverBank Stadium, a game that could determine who finishes second in the NFC East. A win would move the Commanders within one game of the division lead.",
+   "Key matchups include the Commanders' pass rush led by Odafe Oweh (7 sacks) against Jacksonville's offensive line, now missing RT Daniel Faalele. On offense, Daniels will look to connect with Stefon Diggs (656 yards) while the team is without WR Treylon Burks (out, quad).",
+   "Injury updates: Washington lists DE Charles Omenihu (out, calf) and safety Quan Martin (out, groin) on the IR. Jacksonville is missing CB Travis Hunter (out, thumb) and has several players listed as questionable."
   ]
  },
  "changes": [
-  "Record fell to 6‑7‑1 after week‑15 loss",
-  "Treylon Burks moved to doubtful (quadriceps)",
-  "Kicker Drew Stevens placed on IR (hamstring)",
-  "Charles Omenihu listed out (calf)",
-  "Antonio Williams returned from meniscus injury"
+  "Improved to 7-7-1 after beating Minnesota 17-10",
+  "Defense added two more takeaways, now NFL‑leading total",
+  "Offense increased scoring to 21.7 points per game",
+  "Linebacker Sonny Styles posted a forced fumble and pass deflection in the win",
+  "Quarterback Jayden Daniels completed 13 of 19 passes for 218 yards"
  ],
  "trivia": [
   [
-   "-20",
-   "point differential (308 scored, 328 allowed)"
+   "28",
+   "defensive sacks recorded this season"
   ],
   [
-   "26",
-   "sacks recorded by the defense"
+   "25",
+   "total takeaways (13 INT, 12 FR)"
   ],
   [
-   "23",
-   "takeaways (12 INT, 11 FR)"
+   "83.3%",
+   "field goal success rate (30 of 36)"
   ],
   [
-   "85.3%",
-   "field‑goal success rate (29 of 34)"
+   "-13",
+   "point differential (325 scored, 338 allowed)"
   ],
   [
-   "4‑3‑1",
+   "4-3-1",
    "home record"
   ],
   [
-   "2‑4",
+   "3-4",
    "road record"
   ]
  ],
  "players": {
   "Jayden Daniels": {
-   "note": "Threw for 192 yards and a touchdown in the loss to Atlanta."
+   "note": "Completed 13 of 19 passes for 218 yards and threw the game‑winning TD vs. Minnesota"
   },
-  "Stefon Diggs": {
-   "note": "Leads the team with 649 receiving yards and 59 catches."
+  "Jacory Croskey-Merritt": {
+   "note": "Rushed 23 times for 128 yards and a TD, leading the ground attack"
   },
   "Antonio Williams": {
-   "note": "Caught a 21‑yard TD pass in week 15, his first game back from a meniscus injury."
+   "note": "Caught the 22‑yard TD pass that gave Washington the lead"
   },
-  "Sonny Styles": {
-   "note": "Returned a fumble 58 yards for a touchdown in the third quarter versus Atlanta."
+  "Stefon Diggs": {
+   "note": "Team leader with 656 receiving yards this season"
   },
   "Odafe Oweh": {
-   "note": "Recorded 6 sacks on the season, the most on the defense."
+   "note": "Recorded 7 sacks, anchoring the pass rush"
   },
-  "Treylon Burks": {
-   "note": "Listed as doubtful with a quadriceps injury.",
-   "inj": "quadriceps"
+  "Sonny Styles": {
+   "note": "Nine tackles, forced fumble and a pass deflection at the goal line"
   },
-  "Drew Stevens": {
-   "note": "Kicker on IR after hamstring strain.",
-   "inj": "hamstring"
+  "K'Lavon Chaisson": {
+   "note": "Intercepted Kirk Cousins at the 1‑yard line to seal the win"
   },
   "Charles Omenihu": {
-   "note": "Out with a calf injury.",
    "inj": "calf"
   },
-  "Rasul Douglas": {
-   "note": "Tied for team lead with 4 interceptions."
-  },
-  "Frankie Luvu": {
-   "note": "Recorded 96 tackles, the most on the defense."
+  "Treylon Burks": {
+   "inj": "quadriceps"
   }
  }
 }

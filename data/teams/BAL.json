@@ -1,11 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat CLE 23–20 in overtime; now 5–9–1",
+   "Beat CLE 23‑20 in OT to improve to 5‑9‑1",
    "Ronnie Stanley (LT) now listed Questionable",
-   "Marlon Humphrey (CB) now listed Questionable"
+   "Marlon Humphrey (CB) now listed Questionable",
+   "Kaimon Rucker (LB) listed Questionable with shoulder issue"
   ],
   "auto": true
  },
@@ -229,11 +230,12 @@
    "pf": 23,
    "pa": 20,
    "ot": true,
-   "head": "Jacoby Brissett throws for 217 yards, 1 TD",
+   "head": "Ravens win OT thriller to snap nine‑game winless streak",
    "recap": [
-    "The Baltimore Ravens beat the Cleveland Browns 23–20 in overtime at M&T Bank Stadium.",
-    "Ravens: Jacoby Brissett 22/33, 217 yds, 1 TD, 1 INT; Justice Hill 16 car, 102 yds, 1 TD; Ja'Kobi Lane 5 rec, 78 yds.",
-    "Record after the game: 5–9–1."
+    "Baltimore finally halted its nine‑game winless run with a 23‑20 overtime victory over Cleveland. After falling behind 20‑13 late in the fourth quarter, the Ravens forced a fumble and recovered it, setting up a short field for the extra period.",
+    "Jacoby Brissett led the offense into field‑goal range, and Tyler Loop nailed a 44‑yard kick with six seconds left in overtime to complete the comeback. Justice Hill contributed 102 rushing yards and a touchdown, while rookie Elijah Sarratt caught his first career TD pass.",
+    "Defensively, Calais Campbell recorded three sacks and the unit forced two turnovers in the final two minutes, including a forced fumble by Jared Verse that was recovered and returned for a TD by Denzel Ward.",
+    "The win improves Baltimore to 5‑9‑1 and ends a stretch that had seen the team lose its starting quarterback Lamar Jackson to injury earlier in the season."
    ]
   },
   {
@@ -243,11 +245,12 @@
    "label": "THU 12/31",
    "kick": "2027-01-01T01:15Z",
    "upcoming": true,
-   "head": "at Cincinnati Bengals (10–5)",
+   "head": "Ravens travel to Cincinnati with playoff hopes fading",
    "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
    "preview": [
-    "The Baltimore Ravens (5–9–1) visit the Cincinnati Bengals (10–5) at Paycor Stadium.",
-    "Baltimore Ravens: 12th in the AFC. Cincinnati Bengals: 4th in the AFC."
+    "The Ravens (5‑9‑1) head to Paycor Stadium to face the 10‑5 Bengals. A win would keep Baltimore in the hunt for a wild‑card spot, but the Bengals sit fourth in the AFC and will look to secure a postseason berth.",
+    "Key matchups include Jacoby Brissett versus Joe Burrow and the Ravens' pass rush anchored by Calais Campbell taking on the Bengals' offensive line, especially the questionable Dalton Risner. Zay Flowers and Ja'Marr Chase will battle for the top receiver spots.",
+    "Baltimore enters the game with several players listed as questionable: left tackle Ronnie Stanley, cornerback Marlon Humphrey (neck), and linebacker Kaimon Rucker (shoulder). The Bengals also have question marks at CB Dax Hill (concussion) and RB Samaje Perine (knee)."
    ]
   },
   {
@@ -293,7 +296,7 @@
    "x": 50,
    "y": 70,
    "bk": "Joe Fagnano",
-   "note": "Threw for 1,351 yards and five touchdowns this season."
+   "note": "Threw for 217 yards against the Browns in the OT win."
   },
   {
    "u": "off",
@@ -328,7 +331,7 @@
    "x": 62,
    "y": 71,
    "bk": "Justice Hill",
-   "note": "Rushed for 942 yards and 13 touchdowns, leading the team."
+   "note": "Rushed for 966 yards and 13 TDs this season."
   },
   {
    "u": "off",
@@ -358,8 +361,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Matt Hibner",
-   "note": "Caught 48 passes for 395 yards as the team's top tight end."
+   "bk": "Matt Hibner"
   },
   {
    "u": "off",
@@ -377,7 +379,8 @@
    "inj": "Questionable",
    "x": 30,
    "y": 48,
-   "bk": "Carson Vinson"
+   "bk": "Carson Vinson",
+   "note": "Left tackle now listed as questionable."
   },
   {
    "u": "off",
@@ -476,7 +479,7 @@
    "x": 7,
    "y": 46,
    "bk": "Devin Duvernay",
-   "note": "Top receiver with 1,043 yards and 72 catches."
+   "note": "Leads the team with 1,102 receiving yards."
   },
   {
    "u": "off",
@@ -532,7 +535,8 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Devontez Walker"
+   "bk": "Devontez Walker",
+   "note": "Caught his first career TD pass in week 16."
   },
   {
    "u": "def",
@@ -610,7 +614,8 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "David Olajiga"
+   "bk": "David Olajiga",
+   "note": "Recorded three sacks in the win over Cleveland."
   },
   {
    "u": "def",
@@ -658,7 +663,7 @@
    "x": 40,
    "y": 56,
    "bk": "Jay Higgins IV",
-   "note": "Led the linebacking corps with 113 tackles."
+   "note": "Posted 124 tackles and 2.5 sacks this year."
   },
   {
    "u": "def",
@@ -809,7 +814,8 @@
    "inj": "Questionable · Neck",
    "x": 93,
    "y": 44,
-   "bk": "Chidobe Awuzie"
+   "bk": "Chidobe Awuzie",
+   "note": "Veteran cornerback listed as questionable with a neck issue."
   },
   {
    "u": "st",
@@ -861,7 +867,7 @@
    "x": 40,
    "y": 86,
    "bk": "–",
-   "note": "Made three field goals, including a 49‑yard kick."
+   "note": "Hit the 44‑yard field goal in overtime to win."
   },
   {
    "u": "st",
@@ -941,7 +947,8 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 571 rush yds"
+    "desc": "RB · 571 rush yds",
+    "note": "Rushed for 102 yards and a TD in the OT victory."
    },
    {
     "u": "off",
@@ -1043,8 +1050,7 @@
      ]
     ],
     "inj": "Out",
-    "desc": "WR · 403 rec yds",
-    "note": "Second‑leading receiver with 403 yards on 25 catches."
+    "desc": "WR · 403 rec yds"
    },
    {
     "u": "off",
@@ -1160,8 +1166,7 @@
      ]
     ],
     "inj": "Injured reserve (IR)",
-    "desc": "OLB · 47 tackles",
-    "note": "Recorded 47 tackles and 10 sacks from outside linebacker."
+    "desc": "OLB · 47 tackles"
    },
    {
     "u": "def",
@@ -1320,6 +1325,30 @@
  ],
  "trivia": [
   [
+   "5‑9‑1",
+   "current record after week 16"
+  ],
+  [
+   "22.2",
+   "points per game scored"
+  ],
+  [
+   "44",
+   "sacks recorded by the defense"
+  ],
+  [
+   "13",
+   "total takeaways (5 INT, 8 FR)"
+  ],
+  [
+   "2‑5",
+   "home record"
+  ],
+  [
+   "3‑4‑1",
+   "road record"
+  ],
+  [
    "-53",
    "point differential (333 scored, 386 allowed)"
   ],
@@ -1330,11 +1359,7 @@
   [
    "3–4–1",
    "on the road"
-  ],
-  [
-   "83.9%",
-   "field goals made (26 of 31)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

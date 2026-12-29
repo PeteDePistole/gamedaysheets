@@ -1,11 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to JAX 24–30; now 5–10",
-   "CeeDee Lamb (WR) now listed Questionable",
-   "Malik Hooker (FS) now listed Questionable"
+   "Loss to Jacksonville drops record to 5‑10",
+   "CeeDee Lamb moved to Questionable (concussion)",
+   "Malik Hooker moved to Questionable (back injury)",
+   "Rashan Gary recorded 4 sacks this season",
+   "Field‑goal percentage now 80.0% (24/30)"
   ],
   "auto": true
  },
@@ -225,11 +227,11 @@
    "id": "401873154",
    "pf": 24,
    "pa": 30,
-   "head": "Dak Prescott throws for 287 yards, 3 TDs",
+   "head": "Jaguars rally past Cowboys 30-24 in Sunday night showdown",
    "recap": [
-    "The Dallas Cowboys fell to the Jacksonville Jaguars 30–24 at AT&T Stadium.",
-    "Cowboys: Dak Prescott 26/41, 287 yds, 3 TD, 2 INT; Javonte Williams 11 car, 42 yds; George Pickens 10 rec, 93 yds, 2 TD.",
-    "Record after the game: 5–10."
+    "Jacksonville overcame a 14‑point first‑quarter deficit to beat Dallas 30‑24, pulling even with Denver for the AFC No. 2 seed. Trevor Lawrence returned from concussion protocol and threw two touchdown passes, including a 5‑yard strike to Jakobi Meyers and a 7‑yard pass to Ameer Abdullah.",
+    "Dak Prescott threw for three touchdowns, two of them to George Pickens, but also tossed two interceptions. The Cowboys briefly led 24‑20 after a Brevyn Spann‑Ford touchdown, but a failed fourth‑down attempt and a late 54‑yard field goal by Cam Little sealed the loss, marking Dallas' fourth straight defeat.",
+    "Special teams played a big role, with Cam Little nailing three field goals of 50+ yards, including a 54‑yard kick with 4:33 left. The Cowboys' field‑goal unit was 24‑of‑30 for the season, now at 80.0% accuracy."
    ]
   },
   {
@@ -239,11 +241,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "vs. New York Giants (8–6–1)",
+   "head": "Cowboys host Giants in final regular‑season showdown",
    "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
    "preview": [
-    "The Dallas Cowboys (5–10) host the New York Giants (8–6–1) at AT&T Stadium.",
-    "Dallas Cowboys: 3rd in NFC East. New York Giants: 1st in NFC East."
+    "Dallas (5‑10) looks to snap a four‑game losing streak against New York (8‑6‑1) at AT&T Stadium. Both teams are fighting for better positioning in the NFC East, with the Giants holding the division lead.",
+    "Key matchups include Prescott versus Giants quarterback J.J. McCarthy, who is questionable with a hand injury, and the Cowboys' receiving corps—CeeDee Lamb (questionable, concussion) and George Pickens—against a Giants secondary missing Deonte Banks and Paulson Adebo.",
+    "Injury updates: Dallas lists TE Luke Schoonmaker and DT Otito Ogbonnia out with ankle injuries, CB Shavon Revel Jr. out, and both CeeDee Lamb and safety Malik Hooker as questionable. New York has several starters on the sideline, including WR Darnell Mooney and LT Jon Runyan."
    ]
   },
   {
@@ -289,7 +292,7 @@
    "x": 50,
    "y": 70,
    "bk": "Sam Howell",
-   "note": "tied his career high with three rushing touchdowns in the loss to the Rams"
+   "note": "Threw three TD passes and two interceptions in the loss to Jacksonville."
   },
   {
    "u": "off",
@@ -324,7 +327,7 @@
    "x": 62,
    "y": 71,
    "bk": "Tyler Goodson",
-   "note": "rushed for 957 yards and 12 touchdowns, the team's top rusher"
+   "note": "Just shy of 1,000 rushing yards with 999 on the season."
   },
   {
    "u": "off",
@@ -354,7 +357,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "James Mitchell"
+   "bk": "James Mitchell",
+   "note": "Scored a touchdown pass from Prescott in the Jacksonville game."
   },
   {
    "u": "off",
@@ -467,11 +471,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 7,
    "y": 46,
    "bk": "KaVontae Turpin",
-   "note": "led the team with 1,362 receiving yards this season"
+   "note": "Leads the team with 1,434 receiving yards and 106 receptions."
   },
   {
    "u": "off",
@@ -502,7 +506,7 @@
    "x": 93,
    "y": 46,
    "bk": "Jonathan Mingo",
-   "note": "second‑team receiver with 960 yards and 70 catches"
+   "note": "Caught two of Prescott's touchdowns against Jacksonville."
   },
   {
    "u": "off",
@@ -558,8 +562,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "Zacch Pickens",
-   "note": "recorded 9 sacks, the most on the defensive line"
+   "bk": "Zacch Pickens"
   },
   {
    "u": "def",
@@ -583,10 +586,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 50,
    "y": 40,
-   "bk": "Jonathan Bullard"
+   "bk": "Jonathan Bullard",
+   "note": "Has 35 tackles and 0.5 sacks, currently out with an ankle injury."
   },
   {
    "u": "def",
@@ -639,7 +643,7 @@
    "x": 20,
    "y": 40,
    "bk": "Malachi Lawrence",
-   "note": "added 3 sacks and 37 tackles from the OLB spot"
+   "note": "Recorded 4 sacks this season, including a key pressure on Lawrence's first snap."
   },
   {
    "u": "def",
@@ -695,8 +699,7 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Justin Barron",
-   "note": "registered 57 tackles and an interception this season"
+   "bk": "Justin Barron"
   },
   {
    "u": "def",
@@ -786,7 +789,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Back",
+   "inj": "Questionable · back",
    "x": 36,
    "y": 80,
    "bk": "Alijah Clark"
@@ -866,7 +869,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made a 53‑yard field goal in the Jacksonville loss."
   },
   {
    "u": "st",
@@ -896,8 +900,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Jonathan Mingo",
-   "note": "contributed 72 rushing yards and 80 receiving yards on special teams"
+   "bk": "Jonathan Mingo"
   }
  ],
  "bench": {
@@ -1314,6 +1317,30 @@
  ],
  "trivia": [
   [
+   "5‑10",
+   "current record after week 16 loss"
+  ],
+  [
+   "-15",
+   "point differential (432 scored, 447 allowed)"
+  ],
+  [
+   "35",
+   "sacks recorded by the defense"
+  ],
+  [
+   "11",
+   "total takeaways (6 INT, 5 fumble recoveries)"
+  ],
+  [
+   "24‑30",
+   "score of the most recent game vs. Jacksonville"
+  ],
+  [
+   "80.0%",
+   "field‑goal success rate this season"
+  ],
+  [
    "-15",
    "point differential (432 scored, 447 allowed)"
   ],
@@ -1324,15 +1351,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "4",
-   "straight losses"
-  ],
-  [
-   "80.0%",
-   "field goals made (24 of 30)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

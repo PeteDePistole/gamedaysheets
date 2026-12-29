@@ -1,11 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to NO 16–41; now 4–11",
-   "Josh Sweat (DE) now listed Questionable",
-   "Jon Gaines II (C) now listed Out"
+   "Lost to New Orleans 16‑41, dropping to 4‑11",
+   "Josh Sweat moved to questionable (left foot)",
+   "Jon Gaines II listed out (right ankle)",
+   "Carson Beck remains the starter at quarterback"
   ],
   "auto": true
  },
@@ -224,11 +225,11 @@
    "id": "401873148",
    "pf": 16,
    "pa": 41,
-   "head": "Carson Beck throws for 146 yards",
+   "head": "Rattler throws 3 TDs as Saints crush Cardinals 41-16",
    "recap": [
-    "The Arizona Cardinals fell to the New Orleans Saints 41–16 at Caesars Superdome.",
-    "Cardinals: Carson Beck 15/32, 146 yds, 3 INT; Tyler Allgeier 10 car, 71 yds, 1 TD; Harrison Wallace III 4 rec, 42 yds.",
-    "Record after the game: 4–11."
+    "In New Orleans the Cardinals were out‑gunned from the start, falling behind 21-3 at halftime and never recovered. Spencer Rattler tossed for 293 yards and three touchdowns, all on third down, while the Arizona defense forced rookie quarterback Carson Beck into three interceptions and a fumble.",
+    "Beck completed 15 of 32 passes for 146 yards and was stripped on a scramble, leading to a turnover that set up a Saints scoring drive. Tyler Allgeier’s 16‑yard rush briefly pulled Arizona within one point, but the lead vanished after a 62‑yard field goal by Chad Ryland – the longest ever in the Superdome – gave the Cardinals a 16‑14 edge before the Saints answered with a string of scores.",
+    "New Orleans added points on the ground and through the air, with Audric Estime scoring two rushing touchdowns and Juwan Johnson, Alvin Kamara and Chris Olave each catching a touchdown pass. The Saints’ defense limited Arizona to 277 total points on the season, widening the Cardinals’ deficit to a 41‑16 loss."
    ]
   },
   {
@@ -238,11 +239,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:05Z",
    "upcoming": true,
-   "head": "vs. Las Vegas Raiders (6–9)",
+   "head": "Cardinals look to bounce back against Raiders in season finale",
    "when": "Sun, Jan 3 · 4:05 PM ET · CBS",
    "preview": [
-    "The Arizona Cardinals (4–11) host the Las Vegas Raiders (6–9) at State Farm Stadium.",
-    "Arizona Cardinals: 4th in NFC West. Las Vegas Raiders: 3rd in AFC West."
+    "Arizona (4‑11) hosts the Las Vegas Raiders (6‑9) at State Farm Stadium. Both clubs are out of playoff contention, but a win would give the Cardinals a chance to finish above the 49ers in the NFC West and deny Las Vegas a winning record.",
+    "Key matchups include veteran tight end Trey McBride, who leads the team with 913 receiving yards, against a Raiders secondary that has allowed 28.1 points per game. The Cardinals’ defensive line, anchored by Walter Nolen III (3.5 sacks) and Zaven Collins (4.5 sacks), will test rookie quarterback Fernando Mendoza’s pocket.",
+    "Injury news: center Jon Gaines II is out with a right ankle injury, and left‑end Josh Sweat is listed as questionable with a foot issue. The Raiders will be without OLB Maxx Crosby (right shoulder) and safety Jeremy Chinn (back)."
    ]
   },
   {
@@ -288,7 +290,7 @@
    "x": 50,
    "y": 70,
    "bk": "Kedon Slovis",
-   "note": "Completed 13 of 22 passes for 151 yards, two TDs and an INT in the Jets loss."
+   "note": "Completed 15 of 32 passes for 146 yards in the loss to New Orleans."
   },
   {
    "u": "off",
@@ -353,7 +355,7 @@
    "x": 80,
    "y": 48,
    "bk": "Elijah Higgins",
-   "note": "Six catches for 71 yards vs. Jets, reaching 102 receiving yards this season."
+   "note": "Leads the team with 913 receiving yards and 104 catches."
   },
   {
    "u": "off",
@@ -402,7 +404,7 @@
    "exp": 4,
    "col": "UCLA",
    "st": [],
-   "inj": "Out · Right Ankle",
+   "inj": "Out · (right ankle)",
    "x": 50,
    "y": 48,
    "bk": "Hayden Conner"
@@ -469,7 +471,8 @@
    ],
    "x": 7,
    "y": 46,
-   "bk": "Ke'Shawn Williams"
+   "bk": "Ke'Shawn Williams",
+   "note": "Recorded 335 receiving yards on 27 catches this season."
   },
   {
    "u": "off",
@@ -553,7 +556,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Left Foot",
+   "inj": "Questionable · (left foot)",
    "x": 26,
    "y": 40,
    "bk": "Eku Leota"
@@ -608,7 +611,8 @@
    ],
    "x": 58,
    "y": 40,
-   "bk": "Zachary Carter"
+   "bk": "Zachary Carter",
+   "note": "Registered 3.5 sacks and 38 tackles as a defensive tackle."
   },
   {
    "u": "def",
@@ -713,7 +717,7 @@
    "x": 70,
    "y": 58,
    "bk": "Karson Sharar",
-   "note": "Posted 4.0 sacks and 37 tackles as an OLB."
+   "note": "Posted 4.5 sacks, the most on the defensive side."
   },
   {
    "u": "def",
@@ -770,7 +774,7 @@
    "x": 64,
    "y": 76,
    "bk": "Dadrion Taylor-Demerson",
-   "note": "Recorded 99 tackles and 3.5 sacks this year."
+   "note": "Tallied 107 tackles and 3.5 sacks from safety."
   },
   {
    "u": "def",
@@ -958,8 +962,7 @@
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 749 rush yds",
-    "note": "Lead rusher with 678 yards and three touchdowns on the season."
+    "desc": "RB · 749 rush yds"
    },
    {
     "u": "off",
@@ -1331,6 +1334,26 @@
  ],
  "trivia": [
   [
+   "30",
+   "field goals made this season (90.9% accuracy)"
+  ],
+  [
+   "29",
+   "sacks recorded by the defense"
+  ],
+  [
+   "16",
+   "points scored in the last game"
+  ],
+  [
+   "41",
+   "points allowed in the last game"
+  ],
+  [
+   "1‑6",
+   "home record"
+  ],
+  [
    "-187",
    "point differential (277 scored, 464 allowed)"
   ],
@@ -1345,11 +1368,7 @@
   [
    "2",
    "straight losses"
-  ],
-  [
-   "90.9%",
-   "field goals made (30 of 33)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

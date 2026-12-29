@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:49:54.599Z",
+ "written": "2026-12-29T08:48:53.932Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Broncos rally late, Lutz boots winner past Jets 24-22",
@@ -21,80 +21,90 @@
     "The win marked Denver’s 18th straight one‑score victory and extended their three‑game winning streak, while the defense added another sack to its season total, helping the unit stay at 42 sacks.",
     "Coach Sean Payton praised the team’s poise in critical moments, noting the Broncos have become a “never‑give‑up” squad that can win in the final seconds."
    ]
+  },
+  "16": {
+   "head": "Bills rally late to beat Broncos 24-20, ending 18-game one‑score streak",
+   "recap": [
+    "Josh Allen delivered a 46‑yard touchdown pass to DJ Moore with 1:10 left, giving Buffalo a 24‑20 lead and snapping Denver's NFL‑record run of 18 consecutive wins in one‑score games.",
+    "The Broncos had taken a 20‑17 lead on a 32‑yard field goal by Wil Lutz with 90 seconds left, after Bo Nix connected with Pat Bryant for a 2‑yard TD and a two‑point conversion earlier in the fourth quarter.",
+    "A late fumble by Pat Bryant at the Buffalo 23, recovered by safety Amani Hooker, sealed the loss for Denver, while the defense forced a total of 17 takeaways all season.",
+    "Denver's offense struggled in the red zone, settling for three field goals after two trips inside the 20‑yard line, and the Bills' comeback capped a 13‑2 Bills record that now threatens the AFC top seed."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Broncos host Bills in high‑stakes AFC showdown",
+  "wk": 17,
+  "head": "Broncos head to New England seeking AFC West crown",
   "text": [
-   "Denver (11‑3) will welcome the Buffalo Bills (12‑2) at Empower Field at Mile High, a game that could decide the AFC West champion and shape the playoff seeding for both clubs.",
-   "Key matchups include the Broncos’ pass rush, led by Zach Allen’s 6.5 sacks, against Bills quarterback Josh Allen, while Denver’s top receivers—Jaylen Waddle (566 yards) and Pat Bryant (541 yards)—will test Buffalo’s secondary anchored by Dee Alford (IR).",
-   "Injury updates: Denver enters with Jonathon Cooper (LB) out, Alex Singleton (ILB) and Mike McGlinchey (OT) listed questionable with ankle issues, and Caleb Lohner (TE) on IR. Buffalo lists Greg Rousseau (LB) out, Keleki Latu (TE) out, and several players on IR or questionable."
+   "Denver (11‑4) visits the Patriots at Gillette Stadium with the AFC West title on the line. A win would lock the division and likely secure the No. 2 seed in the conference.",
+   "Key matchups include Bo Nix versus a Patriots secondary missing rookie CB Riley Moss (questionable with a migraine) and veteran safety Talanoa Hufanga testing New England's pass rush led by Cory Durden (questionable, chest).",
+   "Denver’s defense returns with Alex Singleton and Jonathon Cooper both out with ankle injuries, while the offensive line remains intact. Expect the Broncos to lean on their passing attack (313.8 yds per game) and the playmaking of Pat Bryant and Jaylen Waddle."
   ]
  },
  "changes": [
-  "Beat Las Vegas 31‑30 to improve to 11‑3",
-  "Mike McGlinchey (OT) now listed Questionable (ankle)",
-  "Alex Singleton (ILB) now listed Questionable (ankle)",
-  "Broncos have won three straight games",
-  "Maintain a perfect 6‑0 record at home"
+  "Riley Moss moved to Questionable (migraine) on the injury report",
+  "Tyler Onyedim removed from the injury report",
+  "Alex Singleton listed Out (ankle)",
+  "Jonathon Cooper listed Out (ankle)",
+  "Caleb Lohner placed on IR (foot)",
+  "Sai'vion Jones placed on IR (hamstring)"
  ],
  "trivia": [
   [
-   "18",
-   "consecutive one‑score wins for Denver"
+   "11‑4",
+   "current record after week 16 loss"
   ],
   [
-   "42",
-   "sacks recorded by the Broncos defense"
-  ],
-  [
-   "85.7%",
-   "field‑goal success rate (24 of 28)"
-  ],
-  [
-   "6‑0",
-   "home record"
-  ],
-  [
-   "309.3",
+   "313.8",
    "average passing yards per game"
   ],
   [
-   "+38",
-   "point differential (337 scored, 299 allowed)"
+   "46.7",
+   "average points allowed per game"
+  ],
+  [
+   "87.5%",
+   "field goal success rate (28/32)"
+  ],
+  [
+   "+34",
+   "point differential for the season"
+  ],
+  [
+   "6‑1",
+   "home record"
   ]
  ],
  "players": {
   "Bo Nix": {
-   "note": "Completed 30 of 42 passes for 326 yards and three touchdowns in the Raiders win."
-  },
-  "Jonah Coleman": {
-   "note": "Rushed for a touchdown, giving him four on the season and nine overall."
-  },
-  "Jaylen Waddle": {
-   "note": "Led the team in receiving yards with 566 on 50 catches."
+   "note": "Threw for 3,333 yards and 20 TDs this season"
   },
   "Pat Bryant": {
-   "note": "Second‑leading receiver with 541 yards on 39 receptions."
+   "note": "Led the team with 672 receiving yards and 49 catches"
+  },
+  "Jaylen Waddle": {
+   "note": "Second‑leading receiver with 615 yards on 55 catches"
+  },
+  "Jonah Coleman": {
+   "note": "Rushed for 535 yards and 9 touchdowns"
   },
   "Zach Allen": {
-   "note": "Recorded 6.5 sacks and 46 tackles this season."
+   "note": "Recorded 7.5 sacks and 49 tackles from defensive end"
+  },
+  "Nik Bonitto": {
+   "note": "Led the linebacking corps with 8 sacks"
+  },
+  "Brandon Jones": {
+   "note": "Tied for most interceptions on the team with 2"
+  },
+  "Riley Moss": {
+   "inj": "migraine"
   },
   "Alex Singleton": {
    "inj": "ankle"
   },
-  "Mike McGlinchey": {
-   "inj": "ankle"
-  },
   "Jonathon Cooper": {
    "inj": "ankle"
-  },
-  "Nik Bonitto": {
-   "note": "Tied for team lead with 8.0 sacks."
-  },
-  "Wil Lutz": {
-   "note": "Made 24 of 28 field goals, an 85.7% conversion rate."
   }
  }
 }

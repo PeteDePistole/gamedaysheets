@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:45:57.511Z",
+ "written": "2026-12-29T08:44:58.528Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Panthers explode for 52 points, keep NFC South lead",
@@ -20,74 +20,85 @@
     "The Panthers’ defense forced three turnovers and limited Joe Burrow to one interception in the end zone. Carolina’s point differential improved to +32, and the win marked their second straight NFC South championship at home.",
     "With the victory, Carolina moved to 8‑6, secured the division, and extended their recent run to five wins in six games, scoring 35 or more points in four of those contests."
    ]
+  },
+  "16": {
+   "head": "Panthers shut out Steelers 16-6 behind defense and Young",
+   "recap": [
+    "Carolina (9-6) held Pittsburgh to just six points, finishing the game with a 16-6 victory at Heinz Field. Bryce Young threw for 172 yards and a fourth‑quarter touchdown to Jalen Coker, giving the Panthers a 16‑0 lead.",
+    "The defense forced five turnovers, with cornerback Mike Jackson picking off Will Howard twice and later intercepting rookie Drew Allar. The Panthers also recorded three sacks and limited the Steelers to 224 total yards.",
+    "Running back Chuba Hubbard rushed for 124 yards and matched a franchise single‑season record with his 20th rushing touchdown, though he fumbled twice in the red zone. The win moved Carolina half a game ahead of the Giants for the NFC’s third seed.",
+    "Special teams were efficient, with Ryan Fitzgerald converting a 24‑yard field goal and making all but one extra‑point attempt. The Panthers improved to 3‑0 in their last three games."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Panthers travel to Pittsburgh to test a stout Steelers defense",
+  "wk": 17,
+  "head": "Panthers host Seahawks in NFC playoff showdown",
   "text": [
-   "Carolina (8‑6) heads to Acrisure Stadium to face the Steelers (8‑5‑1) in a late‑season showdown. Both clubs are fighting for playoff positioning, with the Panthers sitting fourth in the NFC and Pittsburgh sixth in the AFC.",
-   "Key matchups include Bryce Young versus Steelers’ secondary and the Panthers’ ground game with Chuba Hubbard against a Steelers front seven that has allowed just 18.3 points per game. Expect the Steelers to pressure Young, especially with Keeanu Benton listed as questionable.",
-   "Injuries could shape the contest: Carolina is without OT Ikem Ekwonu (knee), CB Jaycee Horn (IR, quadriceps), TE Darren Waller (knee), LB Devin Lloyd (groin) and OLB Patrick Jones II (ankle). Pittsburgh is missing QB Mason Rudolph (hamstring) and several defensive starters."
+   "Carolina (9-6) will host Seattle (10-5) on Sunday at Bank of America Stadium with the NFC’s third seed on the line. A win would lock the Panthers into the playoffs and could push Seattle into a wild‑card battle.",
+   "Key matchups include Bryce Young versus Seattle’s secondary and the Panthers’ pass rush led by Jaelan Phillips (5 sacks) against Sam Darnold. The defensive line will also look to pressure Darnold without left guard Damien Lewis, who is listed as doubtful with a knee‑MCL issue.",
+   "Injuries to watch: Ikem Ekwonu remains out with a right‑knee injury, Patrick Jones II is out with an ankle, and veteran cornerback Jaycee Horn stays on injured reserve. Seattle is missing CB Josh Jobe (knee) and RB Zach Charbonnet (concussion)."
   ]
  },
  "changes": [
-  "Week 15 win over Cincinnati moves Panthers to 8‑6",
-  "Panthers have won two straight games",
-  "Defense recorded 29 sacks on the season",
-  "Field‑goal accuracy improved to 91.3% (21/23)",
-  "Quarterback Bryce Young became first Panther with four TD passes in consecutive games"
+  "Panthers improved to 9‑6 after beating Pittsburgh 16‑6",
+  "Moved half‑game ahead of the Giants for the NFC’s third seed",
+  "Damien Lewis (RG) now listed Questionable",
+  "Damien Lewis (LG) now listed Doubtful"
  ],
  "trivia": [
   [
-   "45",
-   "points scored by Panthers in week 15 win"
+   "30",
+   "defensive sacks this season"
   ],
   [
-   "8‑6",
-   "current record after week 15"
+   "27",
+   "total takeaways (18 INT, 9 fumble recoveries)"
   ],
   [
-   "29",
-   "sacks recorded by Carolina defense this season"
+   "91.7%",
+   "field‑goal conversion rate (22 of 24)"
   ],
   [
-   "91.3%",
-   "field‑goal success rate (21 of 23)"
+   "3",
+   "consecutive wins entering the final week"
   ],
   [
-   "+32",
-   "point differential for the season"
+   "+42",
+   "point differential (422 scored, 380 allowed)"
   ],
   [
-   "4‑3",
-   "home record entering week 16"
+   "20",
+   "rushing touchdowns, tying a franchise single‑season record"
   ]
  ],
  "players": {
   "Bryce Young": {
-   "note": "First Panther ever to throw four touchdown passes in back‑to‑back games"
-  },
-  "Tetairoa McMillan": {
-   "note": "Back‑to‑back 1,000‑yard receiving seasons to start his career"
+   "note": "threw for 172 yards and a fourth‑quarter TD to seal the win over Pittsburgh"
   },
   "Chuba Hubbard": {
-   "note": "Rushed for 100 yards and his 18th and 19th TDs in the win over Cincinnati"
+   "note": "rushed for 124 yards and tied the franchise record with his 20th rushing TD"
   },
-  "Tommy Tremble": {
-   "note": "Caught a touchdown pass in the first half of the Bengals game"
+  "Tetairoa McMillan": {
+   "note": "leads the team with 1,261 receiving yards and 86 catches"
+  },
+  "Mike Jackson": {
+   "note": "recorded two interceptions in the Steelers game"
+  },
+  "Jaelan Phillips": {
+   "note": "has 5 sacks this season, the most among Panthers linebackers"
+  },
+  "Ikem Ekwonu": {
+   "inj": "– right knee"
+  },
+  "Damien Lewis": {
+   "inj": "– right knee MCL"
   },
   "Patrick Jones II": {
-   "inj": "ankle"
-  },
-  "Devin Lloyd": {
-   "inj": "groin"
+   "inj": "– ankle"
   },
   "Darren Waller": {
-   "inj": "knee"
-  },
-  "Ryan Fitzgerald": {
-   "note": "Made 21 of 23 field goals this season (91.3% accuracy)"
+   "inj": "– knee"
   }
  }
 }

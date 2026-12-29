@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:55:26.203Z",
+ "written": "2026-12-29T08:55:11.352Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Rams fall 27-12 to 49ers, drop to 7-6",
@@ -20,35 +20,48 @@
     "The Rams scored on each of their first four drives after halftime, building a 30‑13 lead before Dallas narrowed it to 30‑23. Sean McVay praised the effort, noting the win was the sixth of eight overall after snapping a two‑game skid and that the next test is Seattle.",
     "Dallas’ Dak Prescott ran for three short TDs but threw for just 181 yards, and the Cowboys fell to 5‑9, missing the playoffs for the third straight season."
    ]
+  },
+  "16": {
+   "head": "Rams fall 20-13 after risky fourth‑down gamble in Seattle",
+   "recap": [
+    "Sean McVay’s decision to go for it on fourth‑and‑1 from the Rams’ own 29‑yard line proved costly. Jarran Reed and Byron Murphy II stopped Matthew Stafford for no gain, giving Seattle a short field and the momentum to pull ahead.",
+    "Sam Darnold answered the turnover with a 29‑yard strike to Jaxon Smith‑Njigba, who recorded his 16th touchdown reception of the season and put the Seahawks ahead 17‑10. The lead held after a Jason Myers field goal in the fourth quarter.",
+    "Stafford, playing without Davante Adams and Puka Nacua, finished 24‑of‑41 for 191 yards and two interceptions. The Rams’ ground game was stifled, with Blake Corum and Kyren Williams combining for just 70 yards on 17 carries.",
+    "The loss dropped Los Angeles to 8‑7, leaving them tied for the final NFC playoff spot with the Packers and a two‑game gap behind Seattle with two weeks remaining."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Rams travel to Seattle for must‑win wild‑card showdown",
+  "wk": 17,
+  "head": "Rams travel to Tampa Bay to keep playoff hopes alive",
   "text": [
-   "Los Angeles (8‑6) heads to Lumen Field on Christmas night to face the Seahawks (9‑5). Both teams are fighting for the final NFC wild‑card spot, and a win for the Rams would put them a game ahead of Seattle in the West.",
-   "Key matchups include the Rams’ run game led by Blake Corum against Seattle’s front line, and the passing battle between Matthew Stafford and Seahawks quarterback Sam Darnold. Expect the Rams to lean on their defense, which has forced 18 takeaways all season.",
-   "Injury updates: Los Angeles enters without LB Omar Speights (knee‑MCL) and CB Josh Wallace (hamstring). Wideout Davante Adams and rookie Puka Nacua are also listed on IR. Seattle is missing OLB DeMarcus Lawrence (shoulder) and safety Ty Okada (knee)."
+   "Los Angeles (8‑7) heads to Raymond James Stadium to face the Buccaneers (6‑9). A win would keep the Rams in the race for the final NFC berth, while a loss could relegate them to the sidelines.",
+   "Key matchups include Matthew Stafford versus Baker Mayfield and the Rams’ defensive line, led by Aaron Donald and Byron Young, against Tampa Bay’s passing attack anchored by Chris Godwin Jr. and Emeka Egbuka.",
+   "Injury concerns: the Rams list Colby Parkinson (hip) and David Quessenberry (shin) as questionable, while Omar Speights remains out with an MCL injury. Tampa Bay will be without star safety Antoine Winfield Jr. (ankle) and has Jacob Parrish listed questionable at corner."
   ]
  },
  "changes": [
-  "Improved to 8‑6 after beating Dallas 30‑23",
-  "Myles Garrett recorded two forced fumbles in the win",
-  "Sean McVay became the third‑youngest coach with 100 regular‑season wins",
-  "Rams now need to beat Seattle twice to clinch the wild‑card",
-  "Defense remains strong with 26 sacks and 18 takeaways"
+  "Record fell to 8‑7 after loss to Seattle",
+  "Colby Parkinson moved to Questionable (hip)",
+  "David Quessenberry moved to Questionable (shin)",
+  "Omar Speights remains Out (MCL)",
+  "Sean McVay’s fourth‑down call highlighted aggressive play‑calling"
  ],
  "trivia": [
   [
-   "30‑23",
-   "final score vs. Cowboys"
+   "8‑7",
+   "current win‑loss record"
   ],
   [
-   "8‑6",
-   "current record entering Seattle game"
+   "22.6 ppg",
+   "average points scored per game"
   ],
   [
-   "26",
+   "19.1 ppg",
+   "average points allowed per game"
+  ],
+  [
+   "27",
    "sacks recorded by the defense"
   ],
   [
@@ -56,41 +69,40 @@
    "total takeaways (13 INT, 5 FR)"
   ],
   [
-   "+59",
-   "point differential through 14 games"
-  ],
-  [
-   "80.8%",
-   "field‑goal success rate (21/26)"
+   "82.1%",
+   "field‑goal conversion rate (23 of 28)"
   ]
  ],
  "players": {
   "Matthew Stafford": {
-   "note": "threw for 180 yards and two second‑half TD passes vs. Dallas"
+   "note": "Completed 24 of 41 passes for 191 yards and threw two interceptions in the loss to Seattle."
   },
   "Blake Corum": {
-   "note": "rushed for 150 yards and a score in the win over Dallas"
+   "note": "Rushed for 1,136 yards and eight touchdowns this season; limited to 70 yards total with Kyren Williams against the Seahawks."
   },
-  "Myles Garrett": {
-   "note": "forced two fumbles that led to Rams points against the Cowboys"
+  "Aaron Donald": {
+   "note": "Recorded 29 tackles and 1.5 sacks this season."
   },
-  "Kobie Turner": {
-   "note": "registered 29 tackles as a defensive end this season"
+  "Byron Young": {
+   "note": "Tallied 54 tackles and 6.5 sacks, leading the team in sacks."
   },
   "Nate Landman": {
-   "note": "led the team with 92 tackles"
-  },
-  "Trent McDuffie": {
-   "note": "recovered a forced fumble that set up a Rams TD vs. Dallas"
+   "note": "Led the linebacking corps with 98 tackles."
   },
   "Omar Speights": {
    "inj": "knee - MCL"
   },
-  "Josh Wallace": {
-   "inj": "hamstring"
+  "David Quessenberry": {
+   "inj": "shin"
   },
-  "Davante Adams": {
-   "inj": "hamstring"
+  "Colby Parkinson": {
+   "inj": "hip"
+  },
+  "Konata Mumpfield": {
+   "note": "Caught 38 passes for 510 yards this season."
+  },
+  "Tutu Atwell": {
+   "note": "Recorded 13 receptions for 204 yards."
   }
  }
 }

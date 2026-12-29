@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to CAR 6–16; now 8–6–1",
-   "Jamel Dean (CB) now listed Questionable"
+   "Week 16 loss to Carolina drops Steelers to 8‑6‑1",
+   "Drew Allar named starter for week 17",
+   "Jamel Dean moves to questionable on the injury report",
+   "Pat Freiermuth remains out with knee injury",
+   "Mason Rudolph out with hamstring"
   ],
   "auto": true
  },
@@ -223,11 +226,12 @@
    "id": "401873144",
    "pf": 6,
    "pa": 16,
-   "head": "Will Howard throws for 116 yards",
+   "head": "Panthers stifle Steelers in 16-6 loss, Allar gets start",
    "recap": [
-    "The Pittsburgh Steelers fell to the Carolina Panthers 16–6 at Acrisure Stadium.",
-    "Steelers: Will Howard 10/26, 116 yds, 4 INT; Jaylen Warren 13 car, 23 yds; Germie Bernard 3 rec, 53 yds.",
-    "Record after the game: 8–6–1."
+    "Carolina's defense forced four turnovers and limited Pittsburgh to just 224 total yards, handing the Steelers a 16-6 defeat at Bank of America Stadium.",
+    "Will Howard threw four interceptions before being replaced by rookie Drew Allar, who added a late touchdown run and a pick of his own in the final seconds.",
+    "The Panthers scored on a 172‑yard pass from Bryce Young to Jalen Coker and a short rush by Chuba Hubbard, while the Steelers managed only a two‑point conversion after Allar's run.",
+    "Despite the loss, Pittsburgh held onto the AFC's second wild‑card spot at 8‑6‑1, with Mike McCarthy announcing Allar as the starter for next week’s visit to Tennessee."
    ]
   },
   {
@@ -237,11 +241,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "at Tennessee Titans (3–12)",
+   "head": "Steelers aim for wild‑card clinch at Titans",
    "when": "Sun, Jan 3 · 1:00 PM ET · CBS",
    "preview": [
-    "The Pittsburgh Steelers (8–6–1) visit the Tennessee Titans (3–12) at Nissan Stadium.",
-    "Pittsburgh Steelers: 6th in the AFC. Tennessee Titans: 14th in the AFC."
+    "Pittsburgh (8‑6‑1) travels to Nissan Stadium to face the 3‑12 Titans. A win would solidify the Steelers’ hold on the AFC’s second wild‑card berth.",
+    "Key matchups include T.J. Watt versus Titans’ offensive line and the Steelers’ secondary testing Tennessee’s passing attack led by Cam Ward and the returning Carnell Tate (out).",
+    "Injury updates: Pat Freiermuth remains out with a knee injury, Mason Rudolph is out with a hamstring strain, and Jamel Dean is listed as questionable with a quadriceps issue."
    ]
   },
   {
@@ -282,7 +287,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Will Howard"
+   "bk": "Will Howard",
+   "note": "Rookie third‑round pick threw a touchdown run and an interception in his first start."
   },
   {
    "u": "off",
@@ -317,7 +323,7 @@
    "x": 62,
    "y": 71,
    "bk": "Rico Dowdle",
-   "note": "Leads the team with 917 rushing yards"
+   "note": "Leads the team with 940 rushing yards and 2 rushing touchdowns."
   },
   {
    "u": "off",
@@ -345,11 +351,11 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 80,
    "y": 48,
    "bk": "Darnell Washington",
-   "note": "432 receiving yards on 46 receptions"
+   "note": "Has 432 receiving yards on 46 catches this year."
   },
   {
    "u": "off",
@@ -465,7 +471,7 @@
    "x": 7,
    "y": 46,
    "bk": "Michael Pittman Jr.",
-   "note": "Top receiver with 687 yards and 52 catches"
+   "note": "Leads receivers with 734 yards and 56 catches."
   },
   {
    "u": "off",
@@ -496,7 +502,7 @@
    "x": 93,
    "y": 46,
    "bk": "Max Hurleman",
-   "note": "461 receiving yards on 49 catches"
+   "note": "Second‑most receiving yards on the team with 514."
   },
   {
    "u": "off",
@@ -605,7 +611,7 @@
    "x": 64,
    "y": 40,
    "bk": "Esezi Otomewo",
-   "note": "46 tackles and 3.5 sacks from the defensive end spot"
+   "note": "Posted 48 tackles and 3.5 sacks from the defensive end spot."
   },
   {
    "u": "def",
@@ -636,7 +642,7 @@
    "x": 20,
    "y": 40,
    "bk": "Jack Sawyer",
-   "note": "Recorded three sacks, tying for 20th all‑time career sacks"
+   "note": "Recorded 13.5 sacks and 44 tackles this season."
   },
   {
    "u": "def",
@@ -666,7 +672,8 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Cole Holcomb"
+   "bk": "Cole Holcomb",
+   "note": "Team leader in tackles with 140 and 1 sack."
   },
   {
    "u": "def",
@@ -800,8 +807,7 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "–",
-   "note": "88 tackles and 2 interceptions as the free safety"
+   "bk": "–"
   },
   {
    "u": "def",
@@ -825,10 +831,11 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Quadriceps",
+   "inj": "Questionable · quadriceps",
    "x": 93,
    "y": 44,
-   "bk": "Asante Samuel Jr."
+   "bk": "Asante Samuel Jr.",
+   "note": "Logged 61 tackles and 2 interceptions; listed as questionable."
   },
   {
    "u": "st",
@@ -879,7 +886,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Kicker is 83.8% accurate, converting 31 of 37 attempts."
   },
   {
    "u": "st",
@@ -1127,8 +1135,7 @@
      ]
     ],
     "inj": "Injured reserve (IR)",
-    "desc": "NT · 33 tackles",
-    "note": "Has 33 tackles and 0.5 sacks this season"
+    "desc": "NT · 33 tackles"
    },
    {
     "u": "def",
@@ -1322,6 +1329,30 @@
  ],
  "trivia": [
   [
+   "40",
+   "defensive sacks this season"
+  ],
+  [
+   "24",
+   "takeaways (12 INT, 12 fumble recoveries)"
+  ],
+  [
+   "6‑1‑1",
+   "home record"
+  ],
+  [
+   "2‑5",
+   "road record"
+  ],
+  [
+   "83.8%",
+   "field‑goal conversion rate (31 of 37)"
+  ],
+  [
+   "+10",
+   "point differential (282‑272)"
+  ],
+  [
    "+10",
    "point differential (282 scored, 272 allowed)"
   ],
@@ -1332,11 +1363,7 @@
   [
    "2–5",
    "on the road"
-  ],
-  [
-   "83.8%",
-   "field goals made (31 of 37)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

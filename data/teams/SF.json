@@ -1,10 +1,14 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to KC 9–20; now 13–2",
-   "Ji'Ayir Brown (FS) now listed Questionable"
+   "Lost to Chiefs 9‑20, record now 13‑2",
+   "Ji'Ayir Brown moved to questionable (groin)",
+   "Mike Evans listed out (WR)",
+   "Deebo Samuel Sr. listed out (right shoulder)",
+   "Dominick Puni out (RG)",
+   "Keaton White (DE) added 4.5 sacks this season"
   ],
   "auto": true
  },
@@ -222,11 +226,12 @@
    "id": "401873153",
    "pf": 9,
    "pa": 20,
-   "head": "Brock Purdy throws for 206 yards",
+   "head": "Chiefs shut down 49ers offense in 20-9 loss",
    "recap": [
-    "The San Francisco 49ers fell to the Kansas City Chiefs 20–9 at Arrowhead Stadium.",
-    "49ers: Brock Purdy 20/33, 206 yds, 2 INT; Christian McCaffrey 10 car, 20 yds; Keenan Allen 7 rec, 79 yds.",
-    "Record after the game: 13–2."
+    "San Francisco fell 20-9 at Arrowhead, snapping its offensive rhythm. Patrick Mahomes threw two touchdowns while the 49ers managed only three field goals, all from Eddy Pineiro.",
+    "Brock Purdy completed 20 of 33 passes for 206 yards, turned the ball over three times (two interceptions and a fumble) and was called for intentional grounding on a fourth‑down goal‑line attempt.",
+    "The rushing attack was stifled, recording a season‑low 37 yards on the ground. Christian McCaffrey was held to negative runs on first‑and‑goal from the 1‑yard line, and the team finished with just 221 total yards.",
+    "Defensively, the Chiefs recorded two goal‑line stands and limited San Francisco to 9 points, while the 49ers’ defense forced only one turnover and allowed 20 points, extending Kansas City’s 6‑0 streak against Kyle Shanahan."
    ]
   },
   {
@@ -236,11 +241,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
    "upcoming": true,
-   "head": "vs. Philadelphia Eagles (4–11)",
+   "head": "49ers aim to finish season strong vs. Eagles",
    "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
    "preview": [
-    "The San Francisco 49ers (13–2) host the Philadelphia Eagles (4–11) at Levi's Stadium.",
-    "San Francisco 49ers: 1st in NFC West. Philadelphia Eagles: 4th in NFC East."
+    "The 13‑2 49ers host the 4‑11 Eagles at Levi's Stadium on Sunday. San Francisco leads the NFC West and looks to secure the top seed while Philadelphia fights for pride in a matchup that pits a high‑scoring offense against a defense that allows just 25.5 points per game.",
+    "Key matchups include Brock Purdy versus Eagles quarterback Tanner McKee and the 49ers’ defensive line, anchored by Nick Bosa and Keion White, taking on the Eagles’ pass rush. Watch Fred Warner and Dre Greenlaw as they try to force the Eagles into mistakes.",
+    "Injury updates: Deebo Samuel (WR) remains out with a right‑shoulder issue, Mike Evans (WR) is also out, and Ji'Ayir Brown (FS) is listed questionable with a groin strain. The Eagles enter without Darius Cooper (WR) and have several defensive backs sidelined."
    ]
   },
   {
@@ -286,7 +292,7 @@
    "x": 50,
    "y": 70,
    "bk": "Mac Jones",
-   "note": "Career‑high 32 TD passes on the season after throwing three in the Chargers win"
+   "note": "Completed 20 of 33 for 206 yards and three turnovers in the loss to KC."
   },
   {
    "u": "off",
@@ -321,7 +327,7 @@
    "x": 62,
    "y": 71,
    "bk": "Kaelon Black",
-   "note": "Had seven receptions for 113 yards and a 50‑yard TD against the Chargers"
+   "note": "Finished the season with 846 rushing yards and 11 rushing TDs."
   },
   {
    "u": "off",
@@ -352,7 +358,7 @@
    "x": 80,
    "y": 48,
    "bk": "Luke Farrell",
-   "note": "Led the team with 762 receiving yards, 59 catches this season"
+   "note": "Led the team with 789 receiving yards and 61 catches."
   },
   {
    "u": "off",
@@ -369,8 +375,7 @@
    "st": [],
    "x": 30,
    "y": 48,
-   "bk": "Vederian Lowe",
-   "note": "Veteran left tackle anchoring the offensive line"
+   "bk": "Vederian Lowe"
   },
   {
    "u": "off",
@@ -470,8 +475,7 @@
    "inj": "Out",
    "x": 7,
    "y": 46,
-   "bk": "Demarcus Robinson",
-   "note": "Recorded 746 receiving yards and 45 catches; left week 15 with an Achilles issue"
+   "bk": "Demarcus Robinson"
   },
   {
    "u": "off",
@@ -499,11 +503,10 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Right Shoulder",
+   "inj": "Out · (right shoulder)",
    "x": 93,
    "y": 46,
-   "bk": "Jordan Watkins",
-   "note": "Compiled 475 receiving yards and 38 catches; listed as questionable with a shoulder injury"
+   "bk": "Jordan Watkins"
   },
   {
    "u": "off",
@@ -533,8 +536,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Brandin Cooks",
-   "note": "Added 253 receiving yards and 22 catches to the offense"
+   "bk": "Brandin Cooks"
   },
   {
    "u": "def",
@@ -560,7 +562,8 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Romello Height"
+   "bk": "Romello Height",
+   "note": "Posted 28 tackles and 4.5 sacks this season."
   },
   {
    "u": "def",
@@ -639,7 +642,7 @@
    "x": 74,
    "y": 40,
    "bk": "Mykel Williams",
-   "note": "Recorded 5.0 sacks and a forced fumble in the Chargers game"
+   "note": "Recorded 5.0 sacks and 19 tackles this season."
   },
   {
    "u": "def",
@@ -700,7 +703,7 @@
    "x": 50,
    "y": 58,
    "bk": "Nick Martin",
-   "note": "Led the defense with 121 tackles this season"
+   "note": "Led the defense with 131 tackles and 0.5 sacks."
   },
   {
    "u": "def",
@@ -806,7 +809,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Groin",
+   "inj": "Questionable · (groin)",
    "x": 36,
    "y": 80,
    "bk": "Ashtyn Davis"
@@ -1109,8 +1112,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 322 rec yds",
-    "note": "Contributed 322 receiving yards and 23 rushing yards on special teams"
+    "desc": "WR · 322 rec yds"
    }
   ],
   "def": [
@@ -1348,6 +1350,30 @@
  ],
  "trivia": [
   [
+   "13-2",
+   "record after week 16"
+  ],
+  [
+   "8-0",
+   "home record"
+  ],
+  [
+   "36",
+   "sacks recorded by defense"
+  ],
+  [
+   "25",
+   "total takeaways (15 INT, 10 FR)"
+  ],
+  [
+   "+137",
+   "point differential"
+  ],
+  [
+   "72%",
+   "field‑goal conversion rate (18/25)"
+  ],
+  [
    "+137",
    "point differential (436 scored, 299 allowed)"
   ],
@@ -1358,11 +1384,7 @@
   [
    "5–2",
    "on the road"
-  ],
-  [
-   "72.0%",
-   "field goals made (18 of 25)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

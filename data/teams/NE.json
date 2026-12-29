@@ -1,11 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to NYJ 0–34; now 8–7",
-   "Cory Durden (NT) now listed Questionable",
-   "Christian Elliss (ILB) now listed Questionable"
+   "Patriots fell to 8‑7 after a 34‑0 loss at New York Jets",
+   "Drake Maye listed Out (right lower leg)",
+   "Cory Durden moved to Questionable (chest)",
+   "Christian Elliss moved to Questionable (head)",
+   "Kevin Byard leads team with 91 tackles"
   ],
   "auto": true
  },
@@ -223,11 +225,12 @@
    "id": "401873151",
    "pf": 0,
    "pa": 34,
-   "head": "Tommy DeVito throws for 49 yards",
+   "head": "Jets blank Patriots 34-0, ending New England's playoff push",
    "recap": [
-    "The New England Patriots fell to the New York Jets 34–0 at MetLife Stadium.",
-    "Patriots: Tommy DeVito 9/13, 49 yds; Rhamondre Stevenson 6 car, 25 yds; Rhamondre Stevenson 4 rec, 19 yds.",
-    "Record after the game: 8–7."
+    "The New York Jets rolled past the Patriots 34-0 on Sunday, handing New England its third straight loss and dropping the Patriots to 8‑7. Cade Klubnik replaced an injured Geno Smith and threw two touchdown passes as the Jets built a 31‑0 lead early in the fourth quarter.",
+    "New England managed just 97 total yards—71 on the ground and 26 through the air—and converted only 2 of 9 on third down. Quarterback Tommy DeVito finished 9‑of‑13 for 49 yards before being replaced by rookie Behren Morton.",
+    "The loss left the Patriots in the seventh and final AFC playoff spot, while the Jets recorded their first shutout of New England since 1993. Safety Kevin Byard led the Patriots' defense with 91 tackles on the season.",
+    "Milton Williams was flagged for roughing the passer on the play that injured Geno Smith, marking his third 15‑yard penalty of the opening quarter."
    ]
   },
   {
@@ -237,11 +240,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-04T01:20Z",
    "upcoming": true,
-   "head": "vs. Denver Broncos (11–4)",
+   "head": "Patriots vs. Broncos: Playoff spot on the line at Gillette",
    "when": "Sun, Jan 3 · 8:20 PM ET · NBC",
    "preview": [
-    "The New England Patriots (8–7) host the Denver Broncos (11–4) at Gillette Stadium.",
-    "New England Patriots: 2nd in AFC East. Denver Broncos: 1st in AFC West."
+    "New England (8‑7) hosts the Denver Broncos (11‑4) on Sunday night. A win keeps the Patriots alive for a wild‑card berth, while Denver looks to solidify its 1st‑place hold in the AFC West.",
+    "Key matchups include Patriots quarterback Drake Maye, who is out with a right lower‑leg injury, against Broncos quarterback Bo Nix. Expect the Broncos to test New England's secondary, anchored by Christian Gonzalez and Carlton Davis III, with Courtland Sutton and Jaylen Waddle targeting the corners.",
+    "Injury concerns for New England: Cory Durden (DT) and Christian Elliss (ILB) are listed as questionable, and Drake Maye remains out. Denver will be without OLB Jonathon Cooper and ILB Alex Singleton, both out with ankle injuries."
    ]
   },
   {
@@ -284,10 +288,11 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out · Right Lower Leg",
+   "inj": "Out · right lower leg",
    "x": 50,
    "y": 70,
-   "bk": "Tommy DeVito"
+   "bk": "Tommy DeVito",
+   "note": "Passed for 2,330 yards and 18 TDs before going out with a right lower‑leg injury"
   },
   {
    "u": "off",
@@ -322,7 +327,7 @@
    "x": 62,
    "y": 71,
    "bk": "Corey Kiner",
-   "note": "Rushed for 719 yards and five touchdowns this season"
+   "note": "Led the team with 744 rushing yards and 5 rushing TDs"
   },
   {
    "u": "off",
@@ -353,7 +358,7 @@
    "x": 80,
    "y": 48,
    "bk": "Eli Raridon",
-   "note": "Caught the game‑winning nine‑yard TD pass with eight seconds left"
+   "note": "Second‑leading receiver with 554 yards on 51 receptions"
   },
   {
    "u": "off",
@@ -529,7 +534,7 @@
    "x": 19,
    "y": 54,
    "bk": "A.J. Brown",
-   "note": "Leads the team with 608 receiving yards"
+   "note": "Top receiver with 611 yards on 45 catches"
   },
   {
    "u": "def",
@@ -579,10 +584,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Chest",
+   "inj": "Questionable · chest",
    "x": 50,
    "y": 40,
-   "bk": "Eric Gregory"
+   "bk": "Eric Gregory",
+   "note": "Registered 36 tackles and 1.5 sacks, now Questionable (chest)"
   },
   {
    "u": "def",
@@ -608,7 +614,8 @@
    ],
    "x": 64,
    "y": 40,
-   "bk": "Joshua Farmer"
+   "bk": "Joshua Farmer",
+   "note": "Recorded 2.0 sacks and was involved in the roughing‑the‑passer penalty on Geno Smith"
   },
   {
    "u": "def",
@@ -634,7 +641,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Harold Landry III"
+   "bk": "Harold Landry III",
+   "note": "Recorded 47 tackles and 9.5 sacks from OLB"
   },
   {
    "u": "def",
@@ -658,11 +666,11 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Head",
+   "inj": "Questionable · head",
    "x": 40,
    "y": 56,
    "bk": "Darius Muasau",
-   "note": "Recorded 112 tackles and 1.5 sacks"
+   "note": "Posted 122 tackles and 1.5 sacks, now listed Questionable (head)"
   },
   {
    "u": "def",
@@ -762,7 +770,8 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Jaylen Reed"
+   "bk": "Jaylen Reed",
+   "note": "Safety with 67 tackles and 2 interceptions"
   },
   {
    "u": "def",
@@ -792,7 +801,8 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "Mike Brown"
+   "bk": "Mike Brown",
+   "note": "Season leader with 91 tackles and 1.0 sack"
   },
   {
    "u": "def",
@@ -869,8 +879,7 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–",
-   "note": "Perfect on three field‑goal attempts, including a 56‑yard kick"
+   "bk": "–"
   },
   {
    "u": "st",
@@ -922,8 +931,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 1,052 pass yds",
-    "note": "Threw for 255 yards and two touchdowns in the comeback win over Kansas City"
+    "desc": "QB · 1,052 pass yds"
    },
    {
     "u": "off",
@@ -1329,6 +1337,30 @@
  ],
  "trivia": [
   [
+   "20.9",
+   "average points per game scored"
+  ],
+  [
+   "22.7",
+   "average points per game allowed"
+  ],
+  [
+   "35",
+   "sacks recorded by the defense"
+  ],
+  [
+   "18",
+   "total takeaways (11 INT, 7 FR)"
+  ],
+  [
+   "87.5%",
+   "field goal success rate (21 of 24)"
+  ],
+  [
+   "-26",
+   "overall point differential"
+  ],
+  [
    "-26",
    "point differential (314 scored, 340 allowed)"
   ],
@@ -1339,11 +1371,7 @@
   [
    "4–5",
    "on the road"
-  ],
-  [
-   "87.5%",
-   "field goals made (21 of 24)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

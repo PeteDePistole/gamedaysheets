@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T09:04:54.449Z",
+ "written": "2026-12-29T09:05:24.295Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Lions edge Titans 31-24, Titans extend losing streak",
@@ -21,44 +21,52 @@
     "The defense forced two sacks on the Colts’ final drive and rookie Anthony Hill Jr. recorded a forced fumble, helping preserve the win after Indianapolis scored 14 unanswered points in the second half.",
     "The victory gave Tennessee its first AFC South sweep since 2022 and moved the team to 14th in the AFC."
    ]
+  },
+  "16": {
+   "head": "Raiders hold on for 16-10 win over Titans in Las Vegas",
+   "recap": [
+    "The Las Vegas Raiders beat the Tennessee Titans 16-10 on Sunday, finishing their home schedule with a second win at Allegiant Stadium. Rookie quarterback Fernando Mendoza completed 29 of 35 passes for 241 yards and a decisive 7-yard touchdown to Brock Bowers on fourth-and-2 late in the fourth quarter.",
+    "Cam Ward threw for 225 yards, completing 20 of 35 attempts, but the Titans could not overcome the early deficit. The only Titans score came on a 1-yard rush by Tony Pollard in the fourth quarter, followed by Joey Slye's extra point.",
+    "Tennessee missed its top receiver Carnell Tate, who was out with an ankle injury, and relied on Calvin Ridley for a season‑high 101 receiving yards. Defensive end Jermaine Johnson tied a career high with two sacks before exiting with an injury in the fourth quarter."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Titans travel to Las Vegas to chase playoff‑parity win",
+  "wk": 17,
+  "head": "Titans aim to finish season against Steelers at Nissan Stadium",
   "text": [
-   "Tennessee (3‑11) heads to Allegiant Stadium to face the 5‑9 Raiders, a game that could keep the Titans in the AFC’s bottom tier but also offers a chance to finish the season with a third straight win.",
-   "Key matchups include Cam Ward versus rookie QB Fernando Mendoza and the run game with Tony Pollard testing the Raiders’ front line anchored by questionable OLB Maxx Crosby.",
-   "Titans injury updates: Carnell Tate remains questionable with an ankle injury, John Franklin‑Myers is listed as questionable with a concussion, and Truman Jones is out with a hamstring strain."
+   "The Tennessee Titans (3‑12) host the Pittsburgh Steelers (8‑6‑1) on Sunday at 1:00 PM ET. Both teams are out of playoff contention, but the game offers a chance for Tennessee to end the year on a positive note and for Pittsburgh to solidify its AFC ranking.",
+   "Key matchups include Titans quarterback Cam Ward versus Steelers rookie quarterback Drew Allar, and a battle in the trenches between Tennessee’s offensive line (Dan Moore Jr., Peter Skoronski) and Pittsburgh’s defensive front. Watch Tony Pollard’s dual‑threat role against a Steelers defense that allows just 18.1 points per game.",
+   "Injury updates: Carnell Tate remains out with an ankle injury, John Franklin‑Myers is out with a concussion, and Cor'Dale Flott is questionable with a concussion. Pittsburgh is missing TE Pat Freiermuth (knee) and has several secondary players listed as questionable or out."
   ]
  },
  "changes": [
-  "Beat Indianapolis 20‑14 to improve to 3‑11",
-  "First back‑to‑back home wins since 2023",
-  "First AFC South sweep since 2022",
-  "John Franklin‑Myers moved to questionable (concussion)",
-  "Carnell Tate listed as questionable (ankle)"
+  "Record fell to 3‑12 after the 10‑16 loss at Las Vegas",
+  "Carnell Tate listed as out (ankle) on the injury report",
+  "John Franklin‑Myers out (concussion) on the defensive line",
+  "Cor'Dale Flott moved to questionable (concussion) in the secondary",
+  "Tony Pollard remains the leading rusher with 1,174 yards"
  ],
  "trivia": [
   [
-   "20.6",
-   "average points scored per game"
+   "1,174",
+   "rushing yards for Tony Pollard, team leader"
   ],
   [
-   "28.0",
-   "average points allowed per game"
+   "932",
+   "receiving yards for Carnell Tate despite being out"
   ],
   [
-   "92.6%",
-   "field‑goal success rate (25 of 27)"
+   "30",
+   "total sacks recorded by the Titans defense"
   ],
   [
-   "14",
-   "total takeaways (9 INT, 5 fumble recoveries)"
+   "-110",
+   "point differential (298 scored, 408 allowed)"
   ],
   [
-   "-104",
-   "point differential (288 scored, 392 allowed)"
+   "92.9%",
+   "field‑goal percentage (26 of 28)"
   ],
   [
    "2‑5",
@@ -67,36 +75,37 @@
  ],
  "players": {
   "Cam Ward": {
-   "note": "Has thrown multiple touchdowns in seven straight games, the longest active streak in the NFL."
+   "note": "Completed 20 of 35 passes for 225 yards in the loss to the Raiders"
   },
   "Tony Pollard": {
-   "note": "Ran for a season‑high 143 yards, his fifth straight 1,000‑yard rushing season."
+   "note": "Rushed for 1,174 yards and eight touchdowns this season"
   },
   "Carnell Tate": {
-   "note": "Rookie receiver led all rookies with 911 yards in 11 games before exiting with an ankle injury.",
+   "note": "Recorded 932 receiving yards and 59 catches despite missing the last game",
    "inj": "ankle"
   },
+  "Jermaine Johnson II": {
+   "note": "Tied a career high with two sacks in the Raiders game"
+  },
   "John Franklin-Myers": {
-   "note": "Recorded 22 tackles and 1.5 sacks this season; now listed as questionable with a concussion.",
+   "note": "Posted 22 tackles and 1.5 sacks before going out with a concussion",
    "inj": "concussion"
   },
-  "Jacob Martin": {
-   "note": "Led the defensive line with 9.5 sacks and 25 tackles."
-  },
-  "Jermaine Johnson II": {
-   "note": "Posted 5.0 sacks and 40 tackles from the edge."
-  },
-  "Anthony Hill Jr.": {
-   "note": "Rookie linebacker forced a fumble in the win over Indianapolis."
-  },
-  "Kevin Winston Jr.": {
-   "note": "Led the secondary with 80 tackles this season."
+  "Cor'Dale Flott": {
+   "note": "Has 41 tackles and two interceptions this season",
+   "inj": "concussion"
   },
   "Joey Slye": {
-   "note": "Made two field goals in the first half, extending the lead to 20‑0."
+   "note": "Kicked a 53‑yard field goal in the Raiders loss"
   },
   "Gunnar Helm": {
-   "note": "Caught two early touchdown passes, giving the Titans a 14‑0 lead."
+   "note": "Caught 39 passes for 348 yards, the third‑most receiving yards on the team"
+  },
+  "Jacob Martin": {
+   "note": "Recorded 9.5 sacks, leading the defensive line in sacks"
+  },
+  "Peter Skoronski": {
+   "note": "Started at left guard for the Titans throughout the season"
   }
  }
 }

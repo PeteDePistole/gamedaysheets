@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat ARI 41–16; now 5–10"
+   "Beat Arizona 41-16 to improve to 5-10",
+   "Two straight wins after Week 14 playoff elimination",
+   "Now 2-6 at home and 3-4 on the road",
+   "Defense recorded 39 sacks this season",
+   "Field‑goal success rate at 72.4% (21 of 29)"
   ],
   "auto": true
  },
@@ -224,11 +228,11 @@
    "id": "401873148",
    "pf": 41,
    "pa": 16,
-   "head": "Spencer Rattler throws for 293 yards, 3 TDs",
+   "head": "Saints explode for 41-16 win over Cardinals",
    "recap": [
-    "The New Orleans Saints beat the Arizona Cardinals 41–16 at Caesars Superdome.",
-    "Saints: Spencer Rattler 18/27, 293 yds, 3 TD; Audric Estime 15 car, 79 yds, 2 TD; Jordyn Tyson 6 rec, 86 yds.",
-    "Record after the game: 5–10."
+    "Spencer Rattler threw for 293 yards and three touchdowns as New Orleans rolled past Arizona 41-16, improving to 5-10 and extending its winning streak to two games.",
+    "Juwan Johnson, Alvin Kamara and Chris Olave each caught a scoring pass, while Audric Estime added two rushing touchdowns. The defense forced four turnovers, including three interceptions by safety Julian Blackmon and a fumble recovery by linebacker Danny Stutsman.",
+    "Rattler completed 18 of 27 passes with no turnovers, connecting on long third‑down throws of 42 and 24 yards. The Saints’ special teams contributed a 41‑yard field goal by Charlie Smyth and a 45‑yard kick in the fourth quarter."
    ]
   },
   {
@@ -238,11 +242,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "at Atlanta Falcons (4–11)",
+   "head": "Saints aim to finish season strong in Atlanta",
    "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
    "preview": [
-    "The New Orleans Saints (5–10) visit the Atlanta Falcons (4–11) at Mercedes-Benz Stadium.",
-    "New Orleans Saints: 12th in the NFC. Atlanta Falcons: 14th in the NFC."
+    "The New Orleans Saints (5–10) travel to Mercedes‑Benz Stadium to face the Atlanta Falcons (4–11) in the final week of the regular season. Both clubs are locked near the bottom of the NFC South, so the game is essentially for pride and final positioning.",
+    "Key matchups include the Saints’ passing attack led by quarterback Spencer Rattler and top receiver Chris Olave against a Falcons secondary missing Drake London and C.J. Henderson. On defense, OLB Chase Young and CB Kool‑Aid McKinstry will look to pressure Falcons quarterback Daniel Jones.",
+    "Injury updates: New Orleans lists quarterback Tyler Shough (shoulder – AC joint) and running back CJ Donaldson (knee) on IR, plus wide receiver Barion Brown (knee) and linebacker Anfernee Jennings (hamstring) as out. Atlanta is without rookie running back Bijan Robinson (knee) and wide receiver Drake London (concussion)."
    ]
   },
   {
@@ -285,7 +290,7 @@
      "Rushing yards"
     ]
    ],
-   "inj": "Out · Right Shoulder - AC Joint",
+   "inj": "Out · Shoulder – AC joint",
    "x": 50,
    "y": 70,
    "bk": "Spencer Rattler"
@@ -322,8 +327,7 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Audric Estime",
-   "note": "Rushed for 451 yards this season and scored a short TD in the comeback win."
+   "bk": "Audric Estime"
   },
   {
    "u": "off",
@@ -353,7 +357,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Noah Fant"
+   "bk": "Noah Fant",
+   "note": "Caught 44 passes for 487 yards this season"
   },
   {
    "u": "off",
@@ -469,7 +474,7 @@
    "x": 7,
    "y": 46,
    "bk": "Barion Brown",
-   "note": "Led the team with 1,254 receiving yards and caught a 65‑yard TD in the win over Tampa Bay."
+   "note": "Had 1,333 receiving yards on 89 catches this season"
   },
   {
    "u": "off",
@@ -720,7 +725,7 @@
    "x": 80,
    "y": 40,
    "bk": "–",
-   "note": "Recorded three takeaways, including a pick‑6 and two forced fumbles in the Buccaneers victory."
+   "note": "Has 10.0 sacks on the season"
   },
   {
    "u": "def",
@@ -794,7 +799,8 @@
    ],
    "x": 36,
    "y": 80,
-   "bk": "–"
+   "bk": "–",
+   "note": "Recorded two interceptions in the win over Arizona"
   },
   {
    "u": "def",
@@ -870,7 +876,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Made a 45‑yard field goal in the fourth quarter vs. Arizona"
   },
   {
    "u": "st",
@@ -894,7 +901,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · Left Knee",
+   "inj": "Out · Knee",
    "x": 50,
    "y": 14,
    "bk": "Jalen Moreno-Cropper"
@@ -932,7 +939,8 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 975 pass yds"
+    "desc": "QB · 975 pass yds",
+    "note": "Completed 18 of 27 passes for 293 yards and three TDs vs. Arizona"
    },
    {
     "u": "off",
@@ -965,7 +973,7 @@
      ]
     ],
     "desc": "RB · 349 rush yds",
-    "note": "Scored two rushing touchdowns in the win over Tampa Bay, including the game‑closing score."
+    "note": "Rushed for 349 yards and scored two TDs vs. Arizona"
    },
    {
     "u": "off",
@@ -1326,6 +1334,30 @@
  ],
  "trivia": [
   [
+   "5-10",
+   "current record after Week 16"
+  ],
+  [
+   "23.5 ppg",
+   "average points scored per game"
+  ],
+  [
+   "26.5 ppg",
+   "average points allowed per game"
+  ],
+  [
+   "39",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "total takeaways (11 INT, 10 fumble recoveries)"
+  ],
+  [
+   "-45",
+   "overall point differential"
+  ],
+  [
    "-45",
    "point differential (352 scored, 397 allowed)"
   ],
@@ -1336,15 +1368,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "2",
-   "straight wins"
-  ],
-  [
-   "72.4%",
-   "field goals made (21 of 29)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

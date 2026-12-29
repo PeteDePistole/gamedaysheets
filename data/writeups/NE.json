@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:58:35.440Z",
+ "written": "2026-12-29T08:58:19.739Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Patriots fall 10-9 to Vikings in defensive battle",
@@ -20,68 +20,92 @@
     "The Patriots’ defense held firm on a crucial fourth‑down stop and later forced a turnover that was overturned on review, giving DeVito another chance. The drive continued with a clutch fourth‑down pass to DeMario Douglas before the go‑ahead score.",
     "DeVito finished with 255 yards passing and two touchdowns. Rhamondre Stevenson added 81 rushing yards, and Borregales was perfect on three field‑goal attempts, including the 56‑yard kicker that set up the win."
    ]
+  },
+  "16": {
+   "head": "Jets blank Patriots 34-0, ending New England's playoff push",
+   "recap": [
+    "The New York Jets rolled past the Patriots 34-0 on Sunday, handing New England its third straight loss and dropping the Patriots to 8‑7. Cade Klubnik replaced an injured Geno Smith and threw two touchdown passes as the Jets built a 31‑0 lead early in the fourth quarter.",
+    "New England managed just 97 total yards—71 on the ground and 26 through the air—and converted only 2 of 9 on third down. Quarterback Tommy DeVito finished 9‑of‑13 for 49 yards before being replaced by rookie Behren Morton.",
+    "The loss left the Patriots in the seventh and final AFC playoff spot, while the Jets recorded their first shutout of New England since 1993. Safety Kevin Byard led the Patriots' defense with 91 tackles on the season.",
+    "Milton Williams was flagged for roughing the passer on the play that injured Geno Smith, marking his third 15‑yard penalty of the opening quarter."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Patriots seek wild‑card push at Jets in season‑ending divisional clash",
+  "wk": 17,
+  "head": "Patriots vs. Broncos: Playoff spot on the line at Gillette",
   "text": [
-   "New England (8‑6) travels to MetLife Stadium to face the New York Jets (5‑9). Both teams are fighting for AFC East positioning and a final wild‑card berth, making the matchup a must‑win for the Patriots.",
-   "Key matchups include Patriots quarterback Tommy DeVito versus Jets quarterback Geno Smith, and the battle in the trenches with New England’s offensive line—Will Campbell, Alijah Vera‑Tucker, Jared Wilson, Matt Pryor, and Morgan Moses—against a Jets front seven missing several starters.",
-   "Injury updates: New England lists FB Reggie Gilliam as questionable with a wrist issue, OT Caleb Lomu on IR (knee), CB Karon Prunty out by coach’s decision, QB Drake Maye out (lower leg), and CB Channing Canada also out by coach’s decision. The Jets have multiple linemen questionable or out, but their offense remains led by Smith, Breece Hall, and WR Garrett Wilson."
+   "New England (8‑7) hosts the Denver Broncos (11‑4) on Sunday night. A win keeps the Patriots alive for a wild‑card berth, while Denver looks to solidify its 1st‑place hold in the AFC West.",
+   "Key matchups include Patriots quarterback Drake Maye, who is out with a right lower‑leg injury, against Broncos quarterback Bo Nix. Expect the Broncos to test New England's secondary, anchored by Christian Gonzalez and Carlton Davis III, with Courtland Sutton and Jaylen Waddle targeting the corners.",
+   "Injury concerns for New England: Cory Durden (DT) and Christian Elliss (ILB) are listed as questionable, and Drake Maye remains out. Denver will be without OLB Jonathon Cooper and ILB Alex Singleton, both out with ankle injuries."
   ]
  },
  "changes": [
-  "Week 15 win at Kansas City moves Patriots to 8‑6",
-  "Patriots now sit second in the AFC East",
-  "Field‑goal accuracy improved to 87.5% (21/24) this season",
-  "Defensive takeaways total 17 (11 INT, 6 FR)",
-  "Rushing attack remains 114.4 yards per game"
+  "Patriots fell to 8‑7 after a 34‑0 loss at New York Jets",
+  "Drake Maye listed Out (right lower leg)",
+  "Cory Durden moved to Questionable (chest)",
+  "Christian Elliss moved to Questionable (head)",
+  "Kevin Byard leads team with 91 tackles"
  ],
  "trivia": [
   [
-   "33",
-   "sacks recorded by the Patriots defense"
+   "20.9",
+   "average points per game scored"
   ],
   [
-   "17",
-   "total takeaways (11 interceptions, 6 fumble recoveries)"
+   "22.7",
+   "average points per game allowed"
   ],
   [
-   "8",
-   "point differential (+8) after 14 games"
+   "35",
+   "sacks recorded by the defense"
   ],
   [
-   "21",
-   "field goals made this season"
+   "18",
+   "total takeaways (11 INT, 7 FR)"
   ],
   [
-   "4‑2",
-   "home record"
+   "87.5%",
+   "field goal success rate (21 of 24)"
   ],
   [
-   "4‑4",
-   "road record"
+   "-26",
+   "overall point differential"
   ]
  ],
  "players": {
-  "Tommy DeVito": {
-   "note": "Threw for 255 yards and two touchdowns in the comeback win over Kansas City"
-  },
-  "Hunter Henry": {
-   "note": "Caught the game‑winning nine‑yard TD pass with eight seconds left"
+  "Drake Maye": {
+   "note": "Passed for 2,330 yards and 18 TDs before going out with a right lower‑leg injury",
+   "inj": "right lower leg"
   },
   "Rhamondre Stevenson": {
-   "note": "Rushed for 719 yards and five touchdowns this season"
+   "note": "Led the team with 744 rushing yards and 5 rushing TDs"
   },
   "DeMario Douglas": {
-   "note": "Leads the team with 608 receiving yards"
+   "note": "Top receiver with 611 yards on 45 catches"
   },
-  "Andy Borregales": {
-   "note": "Perfect on three field‑goal attempts, including a 56‑yard kick"
+  "Milton Williams": {
+   "note": "Recorded 2.0 sacks and was involved in the roughing‑the‑passer penalty on Geno Smith"
+  },
+  "Kevin Byard": {
+   "note": "Season leader with 91 tackles and 1.0 sack"
   },
   "Christian Elliss": {
-   "note": "Recorded 112 tackles and 1.5 sacks"
+   "note": "Posted 122 tackles and 1.5 sacks, now listed Questionable (head)",
+   "inj": "head"
+  },
+  "Cory Durden": {
+   "note": "Registered 36 tackles and 1.5 sacks, now Questionable (chest)",
+   "inj": "chest"
+  },
+  "Hunter Henry": {
+   "note": "Second‑leading receiver with 554 yards on 51 receptions"
+  },
+  "Craig Woodson": {
+   "note": "Safety with 67 tackles and 2 interceptions"
+  },
+  "Elijah Ponder": {
+   "note": "Recorded 47 tackles and 9.5 sacks from OLB"
   }
  }
 }

@@ -1,12 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat IND 41–23; now 10–5",
-   "Dax Hill (CB) now listed Questionable",
-   "Chase Brown (RB) off the injury report",
-   "Dalton Risner (RG) now listed Questionable"
+   "Week 16 win over Indianapolis moves Bengals to 10‑5",
+   "Chase Brown removed from injury report after ankle injury",
+   "Dalton Risner now listed as questionable (illness)",
+   "Dax Hill now listed as questionable (concussion)",
+   "Samaje Perine listed as questionable (knee)"
   ],
   "auto": true
  },
@@ -226,11 +227,11 @@
    "id": "401873145",
    "pf": 41,
    "pa": 23,
-   "head": "Samaje Perine runs for 137 yards, 1 TD",
+   "head": "Perine powers Bengals to 41-23 win over Colts",
    "recap": [
-    "The Cincinnati Bengals beat the Indianapolis Colts 41–23 at Lucas Oil Stadium.",
-    "Bengals: Joe Burrow 17/23, 117 yds, 4 TD; Samaje Perine 20 car, 137 yds, 1 TD; Ja'Marr Chase 5 rec, 30 yds, 1 TD.",
-    "Record after the game: 10–5."
+    "Samaje Perine rushed for a career‑high 137 yards and two touchdowns, giving Cincinnati the early spark it needed after a loss at Carolina. His 58‑yard burst was the team's first rush of 20 or more yards all season and helped the Bengals build a 20-16 halftime lead.",
+    "Joe Burrow was efficient, completing 17 of 23 passes for 117 yards and throwing four touchdowns, two to Ja'Marr Chase and one each to Mike Gesicki and Tee Higgins. He finished with the third‑fewest passing yards in a four‑TD game in NFL history.",
+    "The defense forced four turnovers, including two interceptions by Richardson, and held Indianapolis to 23 points. Cincinnati improved to 10-5, retained the AFC North lead, and posted its highest‑ever half‑game rushing total with 123 yards."
    ]
   },
   {
@@ -240,11 +241,12 @@
    "label": "THU 12/31",
    "kick": "2027-01-01T01:15Z",
    "upcoming": true,
-   "head": "vs. Baltimore Ravens (5–9–1)",
+   "head": "Bengals aim to clinch division at home vs. Ravens",
    "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
    "preview": [
-    "The Cincinnati Bengals (10–5) host the Baltimore Ravens (5–9–1) at Paycor Stadium.",
-    "Cincinnati Bengals: 4th in the AFC. Baltimore Ravens: 12th in the AFC."
+    "Cincinnati (10‑5) hosts Baltimore (5‑9‑1) on Thursday night, a matchup that could seal the AFC North title for the Bengals. A win would give them a tiebreaker edge and keep the division crown within reach.",
+    "Key matchups include Ja'Marr Chase versus the Ravens secondary and the battle in the trenches between Orlando Brown Jr. and the Ravens' line. The Bengals will look to keep their 5‑1 home record intact.",
+    "Injury updates: Dax Hill (CB) remains questionable with a concussion, Samaje Perine (RB) is questionable with a knee issue, and Dalton Risner (RG) is listed as questionable due to illness. Baltimore lists several defensive backs as questionable or out, including Marlon Humphrey (neck) and Nate Wiggins (out)."
    ]
   },
   {
@@ -290,7 +292,7 @@
    "x": 50,
    "y": 70,
    "bk": "Joe Flacco",
-   "note": "Threw for 257 yards, two TDs and one interception in the loss to Carolina."
+   "note": "Completed 17 of 23 passes for 117 yards and four TDs, third‑fewest yards in a four‑TD game ever."
   },
   {
    "u": "off",
@@ -354,7 +356,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Drew Sample"
+   "bk": "Drew Sample",
+   "note": "Caught an 11‑yard TD pass early, contributing to his 411 receiving yards."
   },
   {
    "u": "off",
@@ -420,7 +423,7 @@
    "exp": 8,
    "col": "Kansas State",
    "st": [],
-   "inj": "Questionable · Illness",
+   "inj": "Questionable · illness",
    "x": 60,
    "y": 48,
    "bk": "Jalen Rivers"
@@ -471,7 +474,7 @@
    "x": 7,
    "y": 46,
    "bk": "Colbie Young",
-   "note": "Caught nine passes for 121 yards and a touchdown despite the defeat."
+   "note": "Caught a 6‑yard TD pass in the third quarter, part of his 1,327‑yard season."
   },
   {
    "u": "off",
@@ -502,7 +505,7 @@
    "x": 93,
    "y": 46,
    "bk": "Dohnte Meyers",
-   "note": "Recorded a 42‑yard TD reception in the first quarter against the Panthers."
+   "note": "Recorded a 3‑yard TD catch, adding to his 1,012 receiving yards this year."
   },
   {
    "u": "off",
@@ -555,7 +558,7 @@
    "x": 26,
    "y": 40,
    "bk": "Cedric Johnson",
-   "note": "Posted 48 tackles and 13.5 sacks this season, leading the defensive line."
+   "note": "Posted 13.5 sacks on the season, leading the defensive line."
   },
   {
    "u": "def",
@@ -582,7 +585,7 @@
    "x": 42,
    "y": 40,
    "bk": "T.J. Slaton Jr.",
-   "note": "Compiled 37 tackles and six sacks as a key interior defender."
+   "note": "Recorded 6.0 sacks and 41 tackles as a defensive tackle."
   },
   {
    "u": "def",
@@ -710,7 +713,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Neck",
+   "inj": "Out · neck",
    "x": 70,
    "y": 58,
    "bk": "Oren Burks"
@@ -733,7 +736,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 7,
    "y": 40,
    "bk": "Tacario Davis"
@@ -962,8 +965,9 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Knee",
-    "desc": "RB · 456 rush yds"
+    "inj": "Questionable · knee",
+    "desc": "RB · 456 rush yds",
+    "note": "Career‑high 137 rushing yards and two TDs, first 20‑plus‑yard run of the season."
    },
    {
     "u": "off",
@@ -1328,6 +1332,30 @@
  ],
  "trivia": [
   [
+   "41",
+   "points scored in week 16 win over Colts"
+  ],
+  [
+   "137",
+   "career‑high rushing yards by Samaje Perine this season"
+  ],
+  [
+   "4",
+   "touchdown passes thrown by Burrow in week 16"
+  ],
+  [
+   "96.2%",
+   "field goal success rate (25 of 26)"
+  ],
+  [
+   "37",
+   "sacks recorded by the Bengals defense"
+  ],
+  [
+   "22",
+   "takeaways (12 INT, 10 fumble recoveries)"
+  ],
+  [
    "+79",
    "point differential (418 scored, 339 allowed)"
   ],
@@ -1338,11 +1366,7 @@
   [
    "5–4",
    "on the road"
-  ],
-  [
-   "96.2%",
-   "field goals made (25 of 26)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

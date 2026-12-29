@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:48:19.699Z",
+ "written": "2026-12-29T08:47:19.883Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Browns dominate Falcons 27-13 to stay in AFC playoff hunt",
@@ -20,78 +20,88 @@
     "Giants linebacker Abdul Carter forced a fumble and recorded 10 tackles, while rookie Malik Nabers caught six passes for 91 yards and a touchdown. The defense sacked Shedeur Sanders five times, including a pressure that led to an intentional grounding penalty.",
     "Cleveland managed only a field goal in the fourth quarter after a late drive, and the offense never found a rhythm, finishing with 13 points on 3 field goals and a 1‑yard rushing TD by Raheim Sanders."
    ]
+  },
+  "16": {
+   "head": "Ravens edge Browns 23-20 in OT after late comeback",
+   "recap": [
+    "The Browns fell 23-20 in overtime at Baltimore, dropping to 8-7 and missing a chance to climb ahead of Pittsburgh and New England for the final AFC wild‑card spots.",
+    "Shedeur Sanders threw for 232 yards and a touchdown, while Denzel Boston caught a 5‑yard pass with 2:12 left to give Cleveland a 20-13 lead. A pass‑interference call kept the Browns defense on the field, and Jared Verse forced a fumble that Denzel Ward returned 53 yards for a tying score with 1:37 left.",
+    "In overtime, Tyler Loop booted a 44‑yard field goal with six seconds remaining to win it for the Ravens, who improved to 5-9-1. Cleveland’s defense forced two touchdowns in the fourth quarter but could not hold the lead."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Browns seek bounce‑back at Ravens",
+  "wk": 17,
+  "head": "Browns host Colts in final regular‑season showdown",
   "text": [
-   "Cleveland (8-6) travels to Baltimore to face a struggling Ravens squad (4-9-1). A win would keep the Browns in the AFC playoff hunt and could move them up a spot in the AFC North.",
-   "Key matchups include the Browns' offensive line, with Tytus Howard listed questionable at right tackle, against a Ravens front line anchored by Roger Rosengarten (questionable). The secondary will be tested as Tyson Campbell (CB) and Quincy Williams (OLB) are also questionable for Cleveland.",
-   "Baltimore's offense leans on Jacoby Brissett and Derrick Henry, while the Browns will look to Shedeur Sanders and the passing duo of Harold Fannin Jr. and KC Concepcion to exploit any gaps in the Ravens' 26.1 points‑allowed average."
+   "Cleveland (8-7) stays alive for a wild‑card berth at home against Indianapolis (4-11). A win would keep the Browns in the hunt and give them a chance to finish above .500.",
+   "Key matchups include Shedeur Sanders versus rookie QB Anthony Richardson Sr., and the Browns’ receiving corps—Harold Fannin Jr., KC Concepcion and Denzel Boston—testing the Colts’ secondary anchored by Justin Walley (out). The defensive line battle pits Isaiah McGuire and Mason Graham against Bernhard Raimann, who is listed questionable with a hip issue.",
+   "Injuries to watch: DT Mike Hall Jr. remains out with a concussion, CB Tyson Campbell is out with a knee injury, and DT Maliek Collins is questionable with an Achilles problem. The Colts also have several key players on IR, including QB Deshaun Watson (knee) for Cleveland."
   ]
  },
  "changes": [
-  "Lost to Giants 13-21, record now 8-6",
-  "Tytus Howard (OT) now listed Questionable – knee",
-  "Tyson Campbell (CB) now listed Questionable – knee",
-  "Quincy Williams (OLB) now listed Questionable – concussion",
-  "Quinshon Judkins (RB) out – concussion"
+  "Lost to Baltimore 20-23 in OT, record now 8-7",
+  "Denzel Boston (WR) moved to questionable on injury report",
+  "Maliek Collins (DT) listed as questionable with Achilles",
+  "Mike Hall Jr. (DT) remains out with concussion",
+  "Tyson Campbell (CB) out with knee injury"
  ],
  "trivia": [
   [
-   "19.1",
-   "average points scored per game"
+   "31/34",
+   "field‑goal percentage, 91.2%"
   ],
   [
-   "20.0",
-   "average points allowed per game"
+   "-15",
+   "point differential, scored 288, allowed 303"
   ],
   [
    "6‑1",
    "home record"
   ],
   [
-   "2‑5",
+   "2‑6",
    "road record"
   ],
   [
-   "90.6%",
-   "field goal percentage (29/32)"
+   "47",
+   "sacks recorded by the defense"
   ],
   [
-   "40",
-   "team sacks recorded"
+   "17",
+   "total takeaways (9 INT, 8 FR)"
   ]
  ],
  "players": {
   "Shedeur Sanders": {
-   "note": "951 passing yards and 5 TDs through week 15"
-  },
-  "Harold Fannin Jr.": {
-   "note": "816 receiving yards on 68 catches, team leader"
-  },
-  "KC Concepcion": {
-   "note": "719 receiving yards, second‑most on the team"
-  },
-  "Isaiah McGuire": {
-   "note": "5.0 sacks and 35 tackles from the defensive end spot"
-  },
-  "Mason Graham": {
-   "note": "5.5 sacks and 35 tackles as a defensive tackle"
+   "note": "183 passing yards and 6 TDs this season"
   },
   "Quinshon Judkins": {
-   "note": "522 rushing yards and 4 TDs before concussion",
-   "inj": "– concussion"
+   "note": "558 rushing yards and 4 rushing TDs"
   },
-  "Tytus Howard": {
-   "inj": "– knee"
+  "Harold Fannin Jr.": {
+   "note": "875 receiving yards on 73 catches, team leader"
+  },
+  "KC Concepcion": {
+   "note": "744 receiving yards, second‑most in the passing game"
+  },
+  "Denzel Boston": {
+   "note": "649 receiving yards, now listed questionable"
+  },
+  "Isaiah McGuire": {
+   "note": "41 tackles and 6.0 sacks from defensive end"
+  },
+  "Mason Graham": {
+   "note": "40 tackles and 7.5 sacks on the interior line"
+  },
+  "Mike Hall Jr.": {
+   "note": "10 tackles, 2.0 sacks before concussion"
   },
   "Tyson Campbell": {
-   "inj": "– knee"
+   "note": "55 tackles, 1 interception, out with knee injury"
   },
-  "Quincy Williams": {
-   "inj": "– concussion"
+  "Denzel Ward": {
+   "note": "57 tackles and 4 interceptions, returned fumble for TD vs Ravens"
   }
  }
 }

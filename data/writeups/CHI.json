@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:46:44.995Z",
+ "written": "2026-12-29T08:45:45.823Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Williams' 58‑yard miracle lift Bears past Dolphins 29‑23",
@@ -19,75 +19,82 @@
     "The Bills struck first with a DJ Moore touchdown and never looked back, scoring 24 unanswered points after Chicago’s early lead. Josh Allen threw four TD passes and added a two‑point conversion, while Tyler Bass hit a 45‑yard field goal late to seal the win.",
     "Chicago’s offense still moved the ball well, with D’Andre Swift and Kyle Monangai each finding the end zone, and Luther Burden III catching a 7‑yard TD pass. The loss drops the Bears to 11‑3 and leaves them needing help from Green Bay to clinch a playoff spot."
    ]
+  },
+  "16": {
+   "head": "Swift’s two TDs lift Bears past Packers, clinch playoff berth",
+   "recap": [
+    "Caleb Williams threw for a season‑low 120 yards and a touchdown as Chicago held off Jordan Love and the Green Bay Packers 21‑19 on Friday night.",
+    "D’Andre Swift powered the offense in the second half, scoring on a 1‑yard run and a 19‑yard rush to finish with 14 rushing touchdowns on the season, tying Walter Payton and Gale Sayers for the franchise record.",
+    "The Bears’ defense forced two turnovers, with Dillon Thieneman and Cam Lewis each picking off Love, and T.J. Edwards recovered an onside kick to seal the win.",
+    "The victory gave Chicago its second straight playoff appearance, a feat not achieved by the franchise in two decades, and improved the Bears to 12‑3 overall.",
+    "Ben Johnson became the first Bears head coach to reach the postseason in each of his first two seasons."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Bears aim to bounce back vs. Packers in holiday showdown",
+  "wk": 17,
+  "head": "Bears host Lions in NFC North showdown",
   "text": [
-   "Chicago (11‑3) hosts Green Bay (8‑6) on Dec. 25 at Soldier Field. Both teams are fighting for NFC North positioning, with the Bears looking to lock a playoff berth and the Packers trying to stay in the race.",
-   "Key matchups include Caleb Williams versus Jordan Love, and the Bears’ receiving corps—Rome Odunze, Luther Burden III and Kalif Raymond—testing the Packers’ secondary anchored by Brandon Cisse (out). The defensive line battle pits Montez Sweat against Warren Brinson (IR).",
-   "Injury updates: CB Kyler Gordon is doubtful with a hamstring strain, CB Clark Phillips III is out with a knee injury, and TE Colston Loveland remains out with an MCL sprain. Bears safety Dillon Thieneman is listed as questionable."
+   "The Chicago Bears (12‑3) welcome the Detroit Lions (12‑3) at Soldier Field on Sunday, with both teams tied for the NFC North lead and fighting for the top seed.",
+   "Key matchups include Caleb Williams versus Jared Goff in the quarterback duel and D’Andre Swift against Detroit’s run‑heavy attack led by Jahmyr Gibbs, who remains questionable with a hip injury.",
+   "Chicago’s secondary will be missing Clark Phillips III (knee), Buddy Johnson (hamstring), Kyler Gordon (hamstring) and may be limited at guard with Jonah Jackson listed as questionable with a back issue.",
+   "The winner could clinch the division, while the loser will need help from other NFC North teams in the final week."
   ]
  },
  "changes": [
-  "Lost to Buffalo 28‑34, dropping to 11‑3",
-  "Dillon Thieneman (SS) now listed as Questionable",
-  "Caleb Williams posted a career‑high 391 passing yards",
-  "Defense recorded 40 sacks on the season",
-  "Field‑goal accuracy improved to 79.3%"
+  "Beat Green Bay 21‑19 to improve to 12‑3",
+  "Ben Johnson became first Bears coach to make playoffs in each of his first two seasons",
+  "Jonah Jackson moved to Questionable on the injury report",
+  "D’Andre Swift tied franchise record with 14 rushing TDs",
+  "Caleb Williams recorded a season‑low 120 passing yards"
  ],
  "trivia": [
   [
-   "11-3",
-   "current win‑loss record"
+   "12-3",
+   "team record"
   ],
   [
-   "+87",
-   "point differential (385 scored, 298 allowed)"
+   "27.1",
+   "points per game"
   ],
   [
-   "40",
+   "42",
    "sacks recorded by the defense"
   ],
   [
-   "21",
-   "total takeaways (13 INT, 8 FR)"
+   "23",
+   "total takeaways (15 INT, 8 FR)"
   ],
   [
    "79.3%",
-   "field‑goal success rate (23 of 29)"
+   "field goal percentage (23 of 29)"
   ],
   [
-   "6-1",
+   "7-1",
    "home record"
   ]
  ],
  "players": {
   "Caleb Williams": {
-   "note": "threw for a career‑high 391 yards and a 7‑yard TD pass to Luther Burden III"
+   "note": "threw for 120 yards and a touchdown in the win"
   },
   "D'Andre Swift": {
-   "note": "rushed for 752 yards and 12 TDs this season, added a rushing TD in the Bills game"
+   "note": "tied Payton and Sayers with 14 rushing touchdowns"
   },
   "Rome Odunze": {
-   "note": "team leader in receiving yards with 954 and 56 catches"
+   "note": "caught a 1‑yard TD pass from Williams"
   },
-  "Luther Burden III": {
-   "note": "caught a 7‑yard TD pass in the loss to Buffalo"
+  "Jonah Jackson": {
+   "inj": "back"
   },
-  "Montez Sweat": {
-   "note": "recorded 27 tackles and 6 sacks on the season"
+  "Buddy Johnson": {
+   "inj": "hamstring"
+  },
+  "Kyle Monangai": {
+   "inj": "knee"
   },
   "Jaylon Johnson": {
-   "note": "registered 47 tackles and a sack, anchoring the secondary"
-  },
-  "Colston Loveland": {
-   "note": "out with a left‑knee MCL injury after Week 15",
-   "inj": "left knee - MCL"
-  },
-  "Cam Lewis": {
-   "inj": "ankle"
+   "note": "recorded 51 tackles and a sack"
   }
  }
 }

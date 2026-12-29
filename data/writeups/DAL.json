@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:49:07.036Z",
+ "written": "2026-12-29T08:48:07.052Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "13": {
    "head": "Cowboys crushed 36-10 by Seahawks in Seattle",
@@ -21,80 +21,87 @@
     "The loss was Dallas’ third in a row, dropping them to 5-9 and marking the first three‑year stretch of losing records since 2002. Coach Brian Schottenheimer acknowledged the upcoming evaluation of his tenure.",
     "Jake Ferguson remained out with an MCL injury, and Cobie Durant was listed as questionable with a concussion heading into the next week."
    ]
+  },
+  "16": {
+   "head": "Jaguars rally past Cowboys 30-24 in Sunday night showdown",
+   "recap": [
+    "Jacksonville overcame a 14‑point first‑quarter deficit to beat Dallas 30‑24, pulling even with Denver for the AFC No. 2 seed. Trevor Lawrence returned from concussion protocol and threw two touchdown passes, including a 5‑yard strike to Jakobi Meyers and a 7‑yard pass to Ameer Abdullah.",
+    "Dak Prescott threw for three touchdowns, two of them to George Pickens, but also tossed two interceptions. The Cowboys briefly led 24‑20 after a Brevyn Spann‑Ford touchdown, but a failed fourth‑down attempt and a late 54‑yard field goal by Cam Little sealed the loss, marking Dallas' fourth straight defeat.",
+    "Special teams played a big role, with Cam Little nailing three field goals of 50+ yards, including a 54‑yard kick with 4:33 left. The Cowboys' field‑goal unit was 24‑of‑30 for the season, now at 80.0% accuracy."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Cowboys host 10‑4 Jaguars in battle for NFC East pride",
+  "wk": 17,
+  "head": "Cowboys host Giants in final regular‑season showdown",
   "text": [
-   "Dallas (5‑9) will try to rebound at home against a hot Jacksonville squad (10‑4) that sits third in the AFC. The Jaguars come in after three straight wins, including a 16-10 road victory at Houston.",
-   "Key matchups include the Cowboys’ passing attack led by CeeDee Lamb’s 1,362 yards against Jacksonville’s secondary, which is missing CB Cobie Durant (questionable, concussion). On the line, Dallas will rely on LT Tyler Guyton and RT Terence Steele to protect Dak Prescott, who is looking to bounce back after three rushing TDs in the loss to L.A.",
-   "Injuries to watch: Jake Ferguson (out, left knee MCL) and Shavon Revel Jr. (questionable, finger) for Dallas; Jacksonville’s Trevor Lawrence is out with a concussion, leaving the offense to adjust."
+   "Dallas (5‑10) looks to snap a four‑game losing streak against New York (8‑6‑1) at AT&T Stadium. Both teams are fighting for better positioning in the NFC East, with the Giants holding the division lead.",
+   "Key matchups include Prescott versus Giants quarterback J.J. McCarthy, who is questionable with a hand injury, and the Cowboys' receiving corps—CeeDee Lamb (questionable, concussion) and George Pickens—against a Giants secondary missing Deonte Banks and Paulson Adebo.",
+   "Injury updates: Dallas lists TE Luke Schoonmaker and DT Otito Ogbonnia out with ankle injuries, CB Shavon Revel Jr. out, and both CeeDee Lamb and safety Malik Hooker as questionable. New York has several starters on the sideline, including WR Darnell Mooney and LT Jon Runyan."
   ]
  },
  "changes": [
-  "Lost to the Rams 23-30, falling to 5-9",
-  "Cobie Durant moved to questionable with a concussion",
-  "Jake Ferguson remains out with an MCL injury",
-  "Three straight losses for the Cowboys",
-  "Dallas now 2-5 at home"
+  "Loss to Jacksonville drops record to 5‑10",
+  "CeeDee Lamb moved to Questionable (concussion)",
+  "Malik Hooker moved to Questionable (back injury)",
+  "Rashan Gary recorded 4 sacks this season",
+  "Field‑goal percentage now 80.0% (24/30)"
  ],
  "trivia": [
   [
-   "5-9",
-   "current record, three games below .500"
+   "5‑10",
+   "current record after week 16 loss"
   ],
   [
-   "-9",
-   "point differential, 408 scored vs 417 allowed"
+   "-15",
+   "point differential (432 scored, 447 allowed)"
   ],
   [
-   "33",
+   "35",
    "sacks recorded by the defense"
   ],
   [
-   "10",
-   "total takeaways (5 INT, 5 fumble recoveries)"
+   "11",
+   "total takeaways (6 INT, 5 fumble recoveries)"
   ],
   [
-   "79.3%",
-   "field goal percentage (23 of 29)"
+   "24‑30",
+   "score of the most recent game vs. Jacksonville"
   ],
   [
-   "3",
-   "consecutive losses entering week 16"
+   "80.0%",
+   "field‑goal success rate this season"
   ]
  ],
  "players": {
   "Dak Prescott": {
-   "note": "tied his career high with three rushing touchdowns in the loss to the Rams"
+   "note": "Threw three TD passes and two interceptions in the loss to Jacksonville."
   },
   "CeeDee Lamb": {
-   "note": "led the team with 1,362 receiving yards this season"
-  },
-  "Javonte Williams": {
-   "note": "rushed for 957 yards and 12 touchdowns, the team's top rusher"
-  },
-  "Quinnen Williams": {
-   "note": "recorded 9 sacks, the most on the defensive line"
-  },
-  "Jake Ferguson": {
-   "inj": "left knee MCL"
-  },
-  "Cobie Durant": {
+   "note": "Leads the team with 1,434 receiving yards and 106 receptions.",
    "inj": "concussion"
   },
-  "Rashan Gary": {
-   "note": "added 3 sacks and 37 tackles from the OLB spot"
-  },
-  "Dee Winters": {
-   "note": "registered 57 tackles and an interception this season"
-  },
   "George Pickens": {
-   "note": "second‑team receiver with 960 yards and 70 catches"
+   "note": "Caught two of Prescott's touchdowns against Jacksonville."
   },
-  "KaVontae Turpin": {
-   "note": "contributed 72 rushing yards and 80 receiving yards on special teams"
+  "Javonte Williams": {
+   "note": "Just shy of 1,000 rushing yards with 999 on the season."
+  },
+  "Rashan Gary": {
+   "note": "Recorded 4 sacks this season, including a key pressure on Lawrence's first snap."
+  },
+  "Otito Ogbonnia": {
+   "note": "Has 35 tackles and 0.5 sacks, currently out with an ankle injury.",
+   "inj": "ankle"
+  },
+  "Malik Hooker": {
+   "inj": "back"
+  },
+  "Brevyn Spann-Ford": {
+   "note": "Scored a touchdown pass from Prescott in the Jacksonville game."
+  },
+  "Brandon Aubrey": {
+   "note": "Made a 53‑yard field goal in the Jacksonville loss."
   }
  }
 }

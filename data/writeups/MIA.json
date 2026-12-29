@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:57:00.722Z",
+ "written": "2026-12-29T08:56:45.318Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Bears edge Dolphins 29-23 in a late‑game showdown",
@@ -20,81 +20,86 @@
     "Miami’s only score came when Malik Willis connected with Kevin Coleman Jr. on a 38‑yard pass to tie the game at 7‑7 in the second quarter. Willis finished 9‑of‑15 for 110 yards and a touchdown, and added 38 rushing yards, but the Dolphins were shut out the rest of the way.",
     "The loss extended Miami’s skid to eight games, matching the longest single‑season losing streak in franchise history (1967). The Dolphins remain winless at home (0‑6) and have been outscored by a 162‑point margin this season."
    ]
+  },
+  "16": {
+   "head": "Chargers edge Dolphins 22-20 in a game of late‑game heroics",
+   "recap": [
+    "Los Angeles secured a 22-20 win in a matchup of the two teams with the league's worst records, keeping the Dolphins at 1-14 and likely the No. 1 draft pick. The decisive play came with 1:51 left when Derwin James Jr. deflected a Malik Willis pass that was intercepted, sealing the victory for the Chargers.",
+    "Miami fought back in the fourth quarter, taking a 20-19 lead after a Kaytron Allen 8‑yard rush set up by a 71‑yard Caleb Douglas reception. Daniel Carlson’s 31‑yard field goal gave the Dolphins a one‑point edge before the late interception.",
+    "Willis finished 17 of 30 for 233 yards and two picks. Ollie Gordon II added a 19‑yard rushing TD, and the offense generated 20 points, but the defense could not stop the Chargers’ late drive. Jacob Rodriguez suffered a quad injury early and was limited the rest of the game."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Dolphins seek first win vs Chargers at home",
+  "wk": 17,
+  "head": "Dolphins host Bills, fight for pride in season finale",
   "text": [
-   "Miami (1‑13) will host the Los Angeles Chargers (2‑12) on Sunday at Hard Rock Stadium. Both clubs sit near the bottom of their divisions, and a victory would give each their first win of the year.",
-   "Key matchups include Malik Willis versus a Chargers secondary that has allowed 18.0 points per game, and the Dolphins’ rushing attack led by Ollie Gordon II (out with a left ankle injury) against a Los Angeles line that struggled against the run in recent weeks.",
-   "Injury notes: Jonah Savaiinaea (RG) is listed questionable with an ankle issue, and Dante Trader Jr. (SS) remains out with a groin injury. The Chargers will be without WR Tre' Harris (back) and RB Kimani Vidal (knee)."
+   "Miami (1‑14) will close the season at home against the 13‑2 Buffalo Bills, who sit atop the AFC East. The Bills are coming off a 40‑37 win at Green Bay and will look to finish the year strong.",
+   "Key matchups include Miami’s passing attack led by Kyle McCord against the Bills’ secondary, and the battle in the trenches between Miami’s offensive line (Patrick Paul, Kadyn Proctor) and Buffalo’s defensive front. The Dolphins will need to protect McCord, especially with Malik Willis listed out with a groin injury.",
+   "Injuries: Miami enters the game without quarterback Malik Willis (out, groin), guard Jonah Savaiinaea (out, ankle), wide receiver JuJu Brents (out, knee) and safety Zayne Anderson (out, neck). Buffalo lists TE Dalton Kincaid as questionable (hip) and WR DJ Moore as questionable (knee)."
   ]
  },
  "changes": [
-  "Loss to Green Bay 7‑28 drops Miami to 1‑13",
-  "Home record stays winless at 0‑6",
-  "Jonah Savaiinaea moved to questionable (ankle)",
-  "Ollie Gordon II remains out (left ankle)",
-  "Dante Trader Jr. continues out (groin)",
-  "Eight‑game losing streak extended"
+  "Record fell to 1‑14 after the loss to the Chargers",
+  "Jacob Rodriguez moved to Questionable on the injury report",
+  "Malik Willis now listed as Questionable (groin)",
+  "Team remains 0‑7 at home and 1‑7 on the road",
+  "Field‑goal percentage improved to 77.4% (24‑of‑31)"
  ],
  "trivia": [
   [
-   "14.9",
-   "average points per game, lowest in the league"
+   "9",
+   "straight losses, the longest losing streak in franchise history"
   ],
   [
-   "0‑6",
-   "home record"
+   "-164",
+   "point differential, 229 scored vs. 393 allowed"
   ],
   [
-   "22",
-   "sacks recorded by the defense"
+   "25",
+   "sacks recorded by the defense this season"
   ],
   [
    "13",
-   "total takeaways (10 INT, 3 fumble recoveries)"
+   "takeaways (10 interceptions, 3 fumble recoveries)"
   ],
   [
-   "8",
-   "consecutive losses, second‑longest in franchise history"
+   "0‑7",
+   "home record, winless at Hard Rock Stadium"
   ],
   [
-   "209",
-   "points scored this season"
+   "77.4%",
+   "field‑goal success rate, 24 of 31 attempts"
   ]
  ],
  "players": {
-  "Malik Willis": {
-   "note": "Finished 9‑of‑15 for 110 yards and a touchdown, also rushed for 38 yards."
+  "Kyle McCord": {
+   "note": "Completed 17 of 30 passes for 233 yards and two interceptions in the loss to L.A."
   },
   "Ollie Gordon II": {
-   "inj": "left ankle"
+   "note": "Rushed 16 times for 62 yards and a 19‑yard rushing TD against the Chargers."
   },
-  "Greg Dulcich": {
-   "note": "Led team with 406 receiving yards on 42 catches."
-  },
-  "Josh Uche": {
-   "note": "Recorded 58 tackles and 6.0 sacks this season."
+  "Caleb Douglas": {
+   "note": "Recorded a 71‑yard reception that set up Miami’s go‑ahead touchdown."
   },
   "Jacob Rodriguez": {
-   "note": "Led the defense with 136 tackles and 2.0 sacks."
+   "note": "Suffered a quad injury early in the Chargers game and was limited thereafter.",
+   "inj": "quad injury"
   },
-  "Dante Trader Jr.": {
-   "inj": "groin"
+  "Josh Uche": {
+   "note": "Posted 7.0 sacks on the season, matching the team’s sack total leader."
+  },
+  "Daniel Carlson": {
+   "note": "Kicked a 31‑yard field goal in the fourth quarter to give Miami a one‑point lead."
+  },
+  "Kaytron Allen": {
+   "note": "Scored the go‑ahead 8‑yard rushing touchdown in the fourth quarter."
+  },
+  "JuJu Brents": {
+   "inj": "knee"
   },
   "Jonah Savaiinaea": {
    "inj": "ankle"
-  },
-  "Caleb Douglas": {
-   "note": "Top receiver with 576 yards on 35 catches."
-  },
-  "Kevin Coleman Jr.": {
-   "note": "Caught the game‑tying 38‑yard TD pass from Willis."
-  },
-  "Chop Robinson": {
-   "note": "Compiled 41 tackles and 7.0 sacks from the defensive end position."
   }
  }
 }

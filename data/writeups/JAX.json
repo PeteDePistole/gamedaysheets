@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T08:53:51.454Z",
+ "written": "2026-12-29T08:52:49.076Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Jaguars dominate Steelers 27-9 in rainy Monday night",
@@ -22,71 +22,92 @@
     "The defense held the Texans to just one third‑down conversion all game and sealed the victory with Travis Hunter’s last‑second interception, preserving the win and extending Jacksonville’s streak to two straight games.",
     "Houston’s C.J. Stroud threw a 27‑yard touchdown to Marvin Harrison Jr. late in the third quarter, but the Jags responded with solid special‑teams play and a final defensive stand to finish the season at 10-4."
    ]
+  },
+  "16": {
+   "head": "Lawrence returns, Jaguars edge Cowboys 30-24",
+   "recap": [
+    "Trevor Lawrence came back from concussion protocol and threw two touchdown passes as Jacksonville held off Dallas 30-24 on Sunday night in Arlington. Lawrence opened the scoring with a 5-yard strike to Jakobi Meyers and later connected with Ameer Abdullah for a 7-yard score that put the Jags ahead for good early in the fourth quarter.",
+    "Bhayshul Tuten gave Jacksonville an early lead with an 18-yard rushing touchdown, and Cam Little was perfect on three long field goals — 55, 50 and a 54-yarder in the final minutes — to preserve the win after the Cowboys rallied to 24-20.",
+    "The victory kept Jacksonville at 11-4, clinched a second straight AFC South title and kept the team in the hunt for the No. 2 seed. Dallas fell to 5-10, extending its fourth straight loss."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Jaguars aim to extend streak at Dallas",
+  "wk": 17,
+  "head": "Jaguars host Commanders in season‑ending showdown",
   "text": [
-   "The 10‑4 Jaguars travel to AT&T Stadium to face the 5‑9 Cowboys on Sunday. Both teams sit third in their divisions, and Jacksonville looks to finish the regular season on a high note.",
-   "Key matchups include Jacksonville’s pass rush—led by Josh Hines‑Allen (6.5 sacks) and Travon Walker (5 sacks)—against Dallas’s offensive line, and the Jags’ top receivers Parker Washington and Jakobi Meyers testing a Cowboys secondary that is missing Cobie Durant (questionable, concussion).",
-   "Injuries could shape the game: Trevor Lawrence remains out with a concussion, Cole Van Lanen is listed out with an ankle, and Daniel Faalele is questionable with an ankle injury. Dallas also deals with several defensive backs on the injury list."
+   "Jacksonville (11-4) will try to finish the regular season on a three‑game winning streak as it hosts Washington (7-7-1) at EverBank Stadium on Jan. 2. A win would lock up the No. 2 seed in the AFC and guarantee a second home playoff game.",
+   "Key matchups include Trevor Lawrence versus Commanders quarterback Jayden Daniels and the Jaguars’ receiving corps — Parker Washington and Jakobi Meyers — against Stefon Diggs. The Jags will also look to contain Washington’s run game led by Jacory Croskey‑Merritt.",
+   "Injuries: Jacksonville lists Brian Thomas Jr. (WR) as questionable with a hamstring strain and Travis Hunter (CB) out with a thumb injury. Washington is missing WR Treylon Burks (quadriceps) and DE Charles Omenihu (calf)."
   ]
  },
  "changes": [
-  "Jaguars improved to 10‑4 after beating Houston 16‑10",
-  "Trevor Lawrence remains out with a concussion",
-  "Cole Van Lanen (OT) listed out with an ankle",
-  "Daniel Faalele (RT) now questionable with an ankle",
-  "Jaguars have won two straight games"
+  "Jaguars beat Dallas 30-24 to improve to 11-4",
+  "Brian Thomas Jr. moved to questionable (hamstring)",
+  "Travis Hunter listed out (thumb)",
+  "Daniel Faalele remains out (RT)",
+  "Dennis Gardeck remains questionable (OLB)",
+  "Jessie Bates III remains questionable (concussion)"
  ],
  "trivia": [
   [
-   "10-4",
-   "current record"
+   "30",
+   "points scored in the win over Dallas"
   ],
   [
-   "+143",
-   "point differential (376‑233)"
+   "3",
+   "consecutive wins entering the final week"
   ],
   [
-   "27",
+   "34",
+   "field goals made this season (out of 36)"
+  ],
+  [
+   "149",
+   "point differential for the season"
+  ],
+  [
+   "11-4",
+   "current record, second in the AFC South"
+  ],
+  [
+   "29",
    "sacks recorded by the defense"
-  ],
-  [
-   "21",
-   "total takeaways (15 INT, 6 FR)"
-  ],
-  [
-   "93.9%",
-   "field‑goal percentage (31 of 33)"
-  ],
-  [
-   "6-1",
-   "home record"
   ]
  ],
  "players": {
   "Trevor Lawrence": {
-   "inj": "concussion"
+   "note": "3,308 passing yards and 25 TDs this season"
   },
   "Bhayshul Tuten": {
-   "note": "rushed for 791 yards and 7 touchdowns"
+   "note": "846 rushing yards and 8 TDs, led the team in rushing"
   },
   "Parker Washington": {
-   "note": "led the team with 781 receiving yards"
+   "note": "785 receiving yards, team leader in receptions (50)"
   },
   "Jakobi Meyers": {
-   "note": "caught 57 passes for 724 yards"
+   "note": "765 receiving yards, second‑most receptions (61)"
+  },
+  "Josh Hines-Allen": {
+   "note": "8.5 sacks and 59 tackles from defensive end"
+  },
+  "Foyesade Oluokun": {
+   "note": "109 tackles and 2 sacks from OLB"
   },
   "Travis Hunter": {
-   "note": "tied for team lead with 5 interceptions"
+   "note": "5 interceptions and 66 tackles from cornerback",
+   "inj": "thumb"
   },
-  "Daniel Faalele": {
-   "inj": "ankle"
+  "Brian Thomas Jr.": {
+   "note": "206 receiving yards and 17 catches",
+   "inj": "hamstring"
   },
-  "Arik Armstead": {
-   "note": "posted 21 tackles and 1.5 sacks"
+  "Jessie Bates III": {
+   "note": "33 tackles and 1 sack from safety",
+   "inj": "concussion"
+  },
+  "Cam Little": {
+   "note": "94.4% field‑goal accuracy (34 of 36)"
   }
  }
 }

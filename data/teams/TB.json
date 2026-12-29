@@ -1,11 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Beat ATL 26–9; now 6–9",
-   "Josiah Trotter (ILB) now listed Questionable",
-   "Jacob Parrish (CB) now listed Questionable"
+   "Bucky Irving remains out (personal reasons/ankle)",
+   "Josiah Trotter now listed Questionable (ACL)",
+   "Jacob Parrish now listed Questionable (concussion)",
+   "Tristan Wirfs placed on IR (knee)",
+   "Ben Chukwuma started at left tackle"
   ],
   "auto": true
  },
@@ -224,11 +226,11 @@
    "id": "401873146",
    "pf": 26,
    "pa": 9,
-   "head": "Baker Mayfield throws for 212 yards, 1 TD",
+   "head": "Mayfield's 14‑pass streak fuels Buccaneers' 26‑9 win over Falcons",
    "recap": [
-    "The Tampa Bay Buccaneers beat the Atlanta Falcons 26–9 at Mercedes-Benz Stadium.",
-    "Buccaneers: Baker Mayfield 23/30, 212 yds, 1 TD; Sean Tucker 30 car, 125 yds, 1 TD; Emeka Egbuka 8 rec, 89 yds, 1 TD.",
-    "Record after the game: 6–9."
+    "Baker Mayfield opened the game by completing his first 14 attempts, a personal best, and finished 23‑of‑30 for 212 yards and a touchdown to Emeka Egbuka. The early efficiency set the tone as Tampa Bay built a 20‑3 lead by halftime.",
+    "Sean Tucker carried the load on the ground, rushing for 125 yards and a short TD on 30 carries. The Buccaneers ran for a team‑record 324 yards, while the defense kept Atlanta to just 199 total yards and forced four sacks on Daniel Jones.",
+    "Tampa Bay’s special teams were perfect, with Chase McLaughlin nailing four field goals from 35, 44, 39 and 43 yards. The win gave the Buccaneers their first season sweep of the Falcons since 2021 and improved them to 6‑9."
    ]
   },
   {
@@ -238,11 +240,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "vs. Los Angeles Rams (8–7)",
+   "head": "Buccaneers aim for playoff push at home vs. Rams",
    "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
    "preview": [
-    "The Tampa Bay Buccaneers (6–9) host the Los Angeles Rams (8–7) at Raymond James Stadium.",
-    "Tampa Bay Buccaneers: 11th in the NFC. Los Angeles Rams: 3rd in NFC West."
+    "Tampa Bay (6‑9) hosts the Los Angeles Rams (8‑7) in a late‑season showdown that could keep the Bucs in the NFC wild‑card conversation. Both teams are fighting for a postseason berth, and a win would give the Buccaneers a chance to climb into the 11th spot in the conference.",
+    "Key matchup: Mayfield’s high‑completion style against Matthew Stafford’s veteran poise. The Buccaneers will also look to pressure the Rams’ offense, which has been limited to 19.1 points per game, while Tampa Bay’s defense seeks to replicate its four‑sack effort from week 16.",
+    "Injuries to watch: safety Antoine Winfield Jr. remains out with an ankle injury, and linebacker Josiah Trotter is listed as out with an ACL tear. Cornerback Jacob Parrish is questionable after a concussion. On the Rams side, defensive end Omar Speights is out, and wide receiver Davante Adams remains on IR."
    ]
   },
   {
@@ -288,7 +291,7 @@
    "x": 50,
    "y": 70,
    "bk": "Jalon Daniels",
-   "note": "Threw for 2,139 yards and 11 TDs this season"
+   "note": "Completed his first 14 passes, a personal record, in the win over Atlanta."
   },
   {
    "u": "off",
@@ -322,7 +325,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Josh Williams"
+   "bk": "Josh Williams",
+   "note": "Rushed for 125 yards and a touchdown on 30 carries against the Falcons."
   },
   {
    "u": "off",
@@ -352,8 +356,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Payne Durham",
-   "note": "Second‑leading receiver with 434 yards on 44 catches"
+   "bk": "Payne Durham"
   },
   {
    "u": "off",
@@ -469,7 +472,7 @@
    "x": 7,
    "y": 46,
    "bk": "Tez Johnson",
-   "note": "Leads the team with 487 receiving yards"
+   "note": "Caught a touchdown pass from Mayfield in the opening streak of completions."
   },
   {
    "u": "off",
@@ -707,7 +710,7 @@
    "x": 80,
    "y": 40,
    "bk": "David Walker",
-   "note": "Recorded 6.5 sacks, the most on the defense"
+   "note": "Led the team with 7.0 sacks on the season."
   },
   {
    "u": "def",
@@ -733,8 +736,7 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "Kevin Knowles",
-   "note": "Recorded 4 interceptions and 58 tackles"
+   "bk": "Kevin Knowles"
   },
   {
    "u": "def",
@@ -784,11 +786,10 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 36,
    "y": 80,
-   "bk": "Ifeatu Melifonwu",
-   "note": "Starting free safety, out with an ankle injury"
+   "bk": "Ifeatu Melifonwu"
   },
   {
    "u": "def",
@@ -812,7 +813,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · concussion",
    "x": 93,
    "y": 44,
    "bk": "Ayden Garnes"
@@ -896,8 +897,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Josh Williams",
-   "note": "Contributed 324 receiving yards and 18 rushing yards on returns"
+   "bk": "Josh Williams"
   }
  ],
  "bench": {
@@ -1225,9 +1225,8 @@
       "Interceptions"
      ]
     ],
-    "inj": "Out · Left Knee - ACL",
-    "desc": "ILB · 133 tackles",
-    "note": "Tallied 130 tackles and 2 sacks this season"
+    "inj": "Out · ACL",
+    "desc": "ILB · 133 tackles"
    },
    {
     "u": "def",
@@ -1343,6 +1342,30 @@
  ],
  "trivia": [
   [
+   "30",
+   "field goals made this season (93.8% accuracy)"
+  ],
+  [
+   "31",
+   "sacks recorded by the defense"
+  ],
+  [
+   "21",
+   "interceptions forced by Tampa Bay"
+  ],
+  [
+   "+10",
+   "overall point differential (342‑332)"
+  ],
+  [
+   "2‑6",
+   "home record"
+  ],
+  [
+   "4‑3",
+   "road record"
+  ],
+  [
    "+10",
    "point differential (342 scored, 332 allowed)"
   ],
@@ -1353,11 +1376,7 @@
   [
    "4–3",
    "on the road"
-  ],
-  [
-   "93.8%",
-   "field goals made (30 of 32)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

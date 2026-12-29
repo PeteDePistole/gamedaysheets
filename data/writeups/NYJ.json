@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T09:00:57.748Z",
+ "written": "2026-12-29T09:00:41.643Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Broncos edge Jets 24-22 on last‑second Lutz field goal",
@@ -20,39 +20,45 @@
     "David Bailey added a half‑sack to reach 13 sacks in his first 13 games, joining Julius Peppers and Reggie White in that exclusive club. Both Minkah Fitzpatrick and Azareye'h Thomas recorded interceptions, while Dane Belton’s hit forced a fumble that led to a score.",
     "The Jets’ defense forced three turnovers and limited the Cardinals to 146 yards. New York’s offense was efficient, converting on all three field‑goal attempts and scoring on a 41‑yard pass to Jeremy Ruckert that set up the Klubnik‑Wilson touchdown."
    ]
+  },
+  "16": {
+   "head": "Jets shut out Patriots 34-0 after Smith injury",
+   "recap": [
+    "Cade Klubnik stepped in for an injured Geno Smith and threw two touchdown passes as the New York Jets blanked the New England Patriots 34-0 on Sunday, giving Aaron Glenn his second shutout win in the series and the first in 33 years.",
+    "The Jets racked up 450 total yards while holding the Patriots to just 97 yards and five first downs. Kingsley Enagbare recorded two sacks, and the defense forced three turnovers, contributing to the dominant performance.",
+    "Smith left the game early with a left‑knee MCL concern after a roughing‑the‑passer penalty on Milton Williams. He finished 3‑of‑3 for 35 yards, including a 22‑yard touchdown to Isaiah Williams, before being ruled out for the remainder of the game."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Jets host Patriots in AFC East showdown at MetLife",
+  "wk": 17,
+  "head": "Jets host Vikings in final regular‑season showdown",
   "text": [
-   "New York (5‑9) will try to build momentum against New England (8‑6) in a crucial division game. Both clubs are fighting for AFC East positioning, with the Patriots sitting second and the Jets third.",
-   "Key matchups include Geno Smith versus Patriots quarterback Tommy DeVito, and the Jets’ receiving corps—Garrett Wilson (889 yards) and Adonai Mitchell (469 yards)—against New England’s secondary led by Romeo Doubs and Mack Hollins. The defensive line battle pits David Bailey’s pass‑rush against the Patriots’ front seven.",
-   "Injury updates: Dylan Parham (LG) is questionable with a knee issue, while the Jets have lost Tyler Baron (DE) and Blake Freeland (OT) to season‑ending injuries. New England lists quarterback Drake Maye out with a lower‑leg injury and several defensive backs on the sidelines."
+   "The Jets (6‑9) will try to finish the season on a high note against the 10‑5 Minnesota Vikings on Sunday at MetLife Stadium. Both teams are fighting for playoff positioning, with New York sitting third in the AFC East and Minnesota sixth in the NFC.",
+   "Key matchups include the Jets' pass rush, led by Kingsley Enagbare and David Bailey, versus the Vikings' offensive line that has protected Kirk Cousins all season. Watch Garrett Wilson and Adonai Mitchell as they test Minnesota's secondary, which is missing James Pierre with a concussion.",
+   "Injury updates: Geno Smith remains questionable with a knee‑MCL issue, Dylan Parham is out with a knee injury, and Tyler Baron is out on the defensive line. Minnesota will be without OLB Kyle Van Noy (hamstring) and CB James Pierre (concussion)."
   ]
  },
  "changes": [
-  "Jets beat Arizona 35‑14 to improve to 5‑9",
+  "Jets beat Patriots 34‑0 to improve to 6‑9",
   "Trevin Wallace (OLB) removed from injury report",
-  "Dylan Parham listed as questionable (knee)",
-  "Tyler Baron out (knee)",
-  "Blake Freeland placed on IR (back)"
+  "Geno Smith listed as questionable with knee‑MCL"
  ],
  "trivia": [
   [
-   "35",
-   "season‑high points scored in a single game"
+   "34-0",
+   "largest shutout win over Patriots since 1993"
   ],
   [
-   "13.0",
-   "sacks recorded by rookie DE David Bailey"
+   "42",
+   "sacks recorded by the Jets defense this season"
   ],
   [
-   "-27",
-   "point differential for the season so far"
+   "19",
+   "total takeaways (7 INT, 12 fumble recoveries)"
   ],
   [
-   "1‑5",
+   "2‑5",
    "Jets home record"
   ],
   [
@@ -60,37 +66,39 @@
    "Jets road record"
   ],
   [
-   "88.1%",
-   "field‑goal percentage (37 of 42)"
+   "88.6%",
+   "field‑goal conversion rate (39 of 44)"
   ]
  ],
  "players": {
   "Geno Smith": {
-   "note": "Passed for 261 yards and two TDs in the win over Arizona"
-  },
-  "Garrett Wilson": {
-   "note": "Leads team with 889 receiving yards"
-  },
-  "David Bailey": {
-   "note": "13 sacks in first 13 games, matching Peppers and White"
-  },
-  "Minkah Fitzpatrick": {
-   "note": "Recorded an interception against the Cardinals"
-  },
-  "Azareye'h Thomas": {
-   "note": "Also snagged an interception in the win over Arizona"
-  },
-  "Dylan Parham": {
-   "inj": "knee"
+   "note": "Completed 3‑of‑3 for 35 yards and a TD before leaving with a knee injury.",
+   "inj": "knee - MCL"
   },
   "Cade Klubnik": {
-   "note": "Threw his first NFL TD pass to Garrett Wilson"
+   "note": "Threw two touchdown passes after replacing Smith, leading the Jets to a 34‑0 win."
   },
-  "Breece Hall": {
-   "note": "Rushed for 455 yards and one TD this season"
+  "Garrett Wilson": {
+   "note": "Leads the team with 1,015 receiving yards and 73 catches."
+  },
+  "Kingsley Enagbare": {
+   "note": "Recorded two sacks in the shutout of New England."
+  },
+  "David Bailey": {
+   "note": "Posted 13 sacks and 62 tackles this season."
+  },
+  "Dylan Parham": {
+   "note": "Out with a knee injury; was the starting left guard.",
+   "inj": "knee"
   },
   "Jamien Sherwood": {
-   "note": "Led team with 118 tackles"
+   "note": "Leads the team with 124 tackles from the middle linebacker spot."
+  },
+  "Adonai Mitchell": {
+   "note": "Second‑leading receiver with 469 yards and 27 catches."
+  },
+  "Trevin Wallace": {
+   "note": "Returned to active status after being off the injury report."
   }
  }
 }

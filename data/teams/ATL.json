@@ -1,9 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to TB 9–26; now 4–11"
+   "Falcons fell to 4‑11 after a 26‑9 loss at Tampa Bay",
+   "Daniel Jones remains the starter after his debut against the Buccaneers",
+   "Jake Moody set a franchise record with a 64‑yard field goal",
+   "Offensive line remained unchanged despite the loss",
+   "Defensive sack total stays at 28 for the season"
   ],
   "auto": true
  },
@@ -218,11 +222,12 @@
    "id": "401873146",
    "pf": 9,
    "pa": 26,
-   "head": "Daniel Jones throws for 196 yards",
+   "head": "Buccaneers shut down Falcons 26-9, Moody kicks 64-yard record field goal",
    "recap": [
-    "The Atlanta Falcons fell to the Tampa Bay Buccaneers 26–9 at Mercedes-Benz Stadium.",
-    "Falcons: Daniel Jones 20/31, 196 yds, 1 INT; Brian Robinson Jr. 8 car, 29 yds; Jahan Dotson 5 rec, 77 yds.",
-    "Record after the game: 4–11."
+    "Baker Mayfield opened the game with a personal best 14 straight completions as Tampa Bay built a 20-3 lead before the half. The Buccaneers added a rushing touchdown by Sean Tucker and held the Falcons scoreless in the first half.",
+    "Atlanta’s offense sputtered, managing only 199 total yards. Daniel Jones was sacked four times and threw an interception that was returned by cornerback Ayden Garnes to seal the win. The Falcons’ lone score came from Jake Moody’s 30‑yard field goal in the first quarter.",
+    "Moody set a franchise record with a 64‑yard field goal in the second quarter, extending Atlanta’s lead to 20-6 before Tampa Bay pulled away. The loss drops the Falcons to 4‑11 and leaves them 1‑7 at home.",
+    "Coach Kevin Stefanski said Jones performed well despite the pressure and emphasized the need to improve the running game. The team will look to bounce back next week against the New Orleans Saints."
    ]
   },
   {
@@ -232,11 +237,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
    "upcoming": true,
-   "head": "vs. New Orleans Saints (5–10)",
+   "head": "Falcons host Saints in final home game, playoff hopes already gone",
    "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
    "preview": [
-    "The Atlanta Falcons (4–11) host the New Orleans Saints (5–10) at Mercedes-Benz Stadium.",
-    "Atlanta Falcons: 14th in the NFC. New Orleans Saints: 12th in the NFC."
+    "Both teams are out of playoff contention, but the game could affect final seeding in the NFC South. New Orleans enters at 5‑10 and will try to finish strong after three straight wins.",
+    "Key matchups include the Falcons’ struggling offensive line versus the Saints’ pass rush; Tampa Bay’s defense held Atlanta to 33 rushing yards last week, and New Orleans will look to repeat that pressure on Daniel Jones.",
+    "Atlanta’s top weapons—WR Drake London and RB Bijan Robinson—remain out with concussion and knee injuries, respectively. The Saints also lose QB Tyler Shough to a shoulder injury, leaving a question mark at the position."
    ]
   },
   {
@@ -273,7 +279,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Andy Dalton"
+   "bk": "Andy Dalton",
+   "note": "Completed 20 of 31 passes for 196 yards and one interception in his Atlanta debut."
   },
   {
    "u": "off",
@@ -309,7 +316,7 @@
    "x": 62,
    "y": 71,
    "bk": "Brian Robinson Jr.",
-   "note": "Rushed for 1,219 yards and seven TDs this season; left the week‑15 game with a knee injury."
+   "note": "Rushed for 1,219 yards and seven touchdowns despite missing the latest game."
   },
   {
    "u": "off",
@@ -340,7 +347,7 @@
    "x": 80,
    "y": 48,
    "bk": "Charlie Woerner",
-   "note": "Led the team with 418 receiving yards and 45 receptions."
+   "note": "Caught 48 passes for 454 yards this season at tight end."
   },
   {
    "u": "off",
@@ -457,7 +464,7 @@
    "x": 7,
    "y": 46,
    "bk": "Chris Blair",
-   "note": "Recorded 1,123 receiving yards and 72 catches; suffered a concussion in week 15."
+   "note": "Has 1,123 receiving yards and 72 receptions this season."
   },
   {
    "u": "off",
@@ -487,8 +494,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Olamide Zaccheaus",
-   "note": "Had 503 receiving yards on 24 catches; connected on a 15‑yard TD in week 15."
+   "bk": "Olamide Zaccheaus"
   },
   {
    "u": "off",
@@ -518,8 +524,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "–",
-   "note": "Caught his first career TD on a 29‑yard pass in the week‑15 comeback win."
+   "bk": "–"
   },
   {
    "u": "def",
@@ -546,7 +551,7 @@
    "x": 36,
    "y": 40,
    "bk": "LaCale London",
-   "note": "Registered 34 tackles and two sacks on the defensive line."
+   "note": "Posted 37 tackles and 2.0 sacks on the defensive line."
   },
   {
    "u": "def",
@@ -573,7 +578,7 @@
    "x": 50,
    "y": 40,
    "bk": "Anterio Thompson",
-   "note": "Contributed 37 tackles and three sacks from the interior line."
+   "note": "Contributed 39 tackles and 3.0 sacks as a nose tackle."
   },
   {
    "u": "def",
@@ -625,7 +630,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Za'Darius Smith"
+   "bk": "Za'Darius Smith",
+   "note": "Recorded 47 tackles and 4.0 sacks from outside linebacker."
   },
   {
    "u": "def",
@@ -655,8 +661,7 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "Brian Asamoah II",
-   "note": "Led the linebacking corps with 95 tackles and 1.5 sacks."
+   "bk": "Brian Asamoah II"
   },
   {
    "u": "def",
@@ -752,8 +757,7 @@
    ],
    "x": 64,
    "y": 74,
-   "bk": "Jammie Robinson",
-   "note": "Recorded two interceptions this season, including the game‑sealing pick vs. Washington."
+   "bk": "Jammie Robinson"
   },
   {
    "u": "def",
@@ -806,7 +810,8 @@
    "inj": "Out · Ankle",
    "x": 93,
    "y": 44,
-   "bk": "Mike Hughes"
+   "bk": "Mike Hughes",
+   "note": "Recorded 53 tackles playing cornerback before going out with an ankle injury."
   },
   {
    "u": "st",
@@ -857,7 +862,8 @@
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "–"
+   "bk": "–",
+   "note": "Kicked a franchise‑record 64‑yard field goal in the second quarter against Tampa Bay."
   },
   {
    "u": "st",
@@ -887,8 +893,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Olamide Zaccheaus",
-   "note": "Caught his first career TD on a 29‑yard pass in the week‑15 comeback win."
+   "bk": "Olamide Zaccheaus"
   }
  ],
  "bench": {
@@ -923,8 +928,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 812 pass yds",
-    "note": "Completed 24 of 37 passes for 309 yards, three TDs and one INT in the win over Washington."
+    "desc": "QB · 812 pass yds"
    },
    {
     "u": "off",
@@ -1308,6 +1312,30 @@
  ],
  "trivia": [
   [
+   "64",
+   "yards, Jake Moody's record field goal"
+  ],
+  [
+   "199",
+   "total yards gained vs. Tampa Bay, season low"
+  ],
+  [
+   "4-11",
+   "current record after week 16"
+  ],
+  [
+   "1-7",
+   "home record entering week 17"
+  ],
+  [
+   "28",
+   "team sacks recorded this season"
+  ],
+  [
+   "14",
+   "takeaways (6 INT, 8 fumble recoveries)"
+  ],
+  [
    "-109",
    "point differential (271 scored, 380 allowed)"
   ],
@@ -1318,11 +1346,7 @@
   [
    "3–4",
    "on the road"
-  ],
-  [
-   "76.0%",
-   "field goals made (19 of 25)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }

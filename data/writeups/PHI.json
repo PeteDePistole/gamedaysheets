@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T09:01:45.216Z",
+ "written": "2026-12-29T09:01:28.847Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Eagles shut out 27-0 by Colts, first blank in nine years",
@@ -19,33 +19,44 @@
     "The Eagles managed only 82 total yards after halftime and could not answer the Seahawks’ 60‑ and 64‑yard touchdown drives. Milton left the game late with a left‑ankle injury and was replaced by Tanner McKee.",
     "The loss dropped Philadelphia to 4‑10, eliminating them from playoff contention. Seattle improved to 9‑5 and kept its wild‑card hopes alive."
    ]
+  },
+  "16": {
+   "head": "Texans rally past Eagles 17-13 in rainy Thursday night",
+   "recap": [
+    "Houston snapped a three‑game losing streak by beating Philadelphia 17‑13 at Lincoln Financial Field. C.J. Stroud threw a 29‑yard touchdown to Marvin Harrison Jr. with 46 seconds left to seal the win after the Eagles tied the game at 10‑10 with a 41‑yard field goal by Jake Elliott.",
+    "Elliott’s 45‑yard field goal in the fourth quarter gave the Eagles a 13‑10 lead, but the Texans answered on the final drive. Tanner McKee finished with 119 passing yards and no touchdowns, while Tank Bigsby recorded his first rushing TD of the season on a 19‑yard run.",
+    "Philadelphia fell to 4‑11, extending its losing streak to four games and its home skid to three. The loss kept the Eagles at 2‑7 at home and 2‑4 on the road, with a -109 point differential for the season."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Eagles aim to bounce back vs. Texans in season finale",
+  "wk": 17,
+  "head": "Eagles travel to Levi's Stadium to face 49ers",
   "text": [
-   "Philadelphia (4‑10) hosts Houston (5‑9) on Thursday night, looking to finish the season on a positive note and avoid a winless December.",
-   "Key matchups include the Eagles’ passing attack led by Joe Milton III, who is now listed doubtful with a left‑ankle issue, against C.J. Stroud and a Texans defense that has allowed just 21.1 points per game.",
-   "Injuries to watch: DeVonta Smith, Landon Dickerson, Jalen Carter, Byron Young, Jeremiah Trotter Jr., Jihaad Campbell and Jonathan Jones are all listed as questionable for Philadelphia, while the Texans have several questionables on offense and defense."
+   "The 4‑11 Eagles head to San Francisco to take on a 13‑2 49ers squad that leads the NFC West. The 49ers sit at 29.1 points per game while allowing just 19.9, making them a formidable opponent for a Philadelphia team that has scored only 18.3 points per game.",
+   "Key matchups include the Eagles' passing attack led by DeVonta Smith (754 yards) and Makai Lemon (532 yards) against a 49ers secondary missing Deommodore Lenoir and Ji'Ayir Brown. On the line, Philadelphia will rely on LT Jordan Mailata and LG Landon Dickerson to protect Tanner McKee, who has 823 passing yards and two touchdowns.",
+   "Injury updates: Jeremiah Trotter Jr. is listed as doubtful with a knee issue, and Darius Cooper remains out with a knee injury. The 49ers have several defensive players questionable, but their offense remains healthy."
   ]
  },
  "changes": [
-  "QB Joe Milton III moved to doubtful with a left‑ankle injury",
-  "LG Landon Dickerson now listed questionable",
-  "WR DeVonta Smith now listed questionable",
-  "DE Jalen Carter now listed questionable",
-  "NT Byron Young now listed questionable",
-  "ILB Jeremiah Trotter Jr. now listed questionable"
+  "Loss to Houston drops record to 4‑11",
+  "Jeremiah Trotter Jr. moved to doubtful on injury report",
+  "Team now on a four‑game losing streak",
+  "Field goal percentage improved to 94.4% (17 of 18)",
+  "Defense recorded 32 sacks on the season"
  ],
  "trivia": [
   [
-   "4‑10",
+   "4‑11",
    "current season record"
   ],
   [
-   "-105",
-   "point differential (scored minus allowed)"
+   "-109",
+   "point differential (scored 274, allowed 383)"
+  ],
+  [
+   "94.4%",
+   "field goals made this season"
   ],
   [
    "32",
@@ -56,37 +67,40 @@
    "total takeaways (5 INT, 5 fumble recoveries)"
   ],
   [
-   "93.8%",
-   "field‑goal success rate (15 of 16)"
+   "2‑7",
+   "home record"
   ]
  ],
  "players": {
-  "Joe Milton III": {
-   "note": "1,100 passing yards and 6 TDs this season",
-   "inj": "left ankle"
+  "Tanner McKee": {
+   "note": "Finished with 119 passing yards and no touchdowns in the loss to Houston"
   },
-  "Saquon Barkley": {
-   "note": "558 rushing yards and 6 rushing TDs"
+  "Tank Bigsby": {
+   "note": "Scored his first rushing touchdown of the season on a 19‑yard run vs. Houston"
   },
   "DeVonta Smith": {
-   "note": "team leader with 710 receiving yards"
+   "note": "Leads the team with 754 receiving yards"
+  },
+  "Makai Lemon": {
+   "note": "Second‑team receiver with 532 yards and 58 catches"
+  },
+  "Dallas Goedert": {
+   "note": "Collected 394 receiving yards on 36 receptions"
   },
   "Jalen Carter": {
-   "note": "41 tackles and 8.0 sacks"
+   "note": "Recorded 8 sacks and 46 tackles on the defensive line"
   },
-  "Byron Young": {
-   "note": "41 tackles, 2.0 sacks"
+  "Nolan Smith Jr.": {
+   "note": "Posted 8 sacks and 37 tackles as an OLB"
   },
   "Jeremiah Trotter Jr.": {
-   "note": "95 tackles and 1.5 sacks",
+   "inj": "knee"
+  },
+  "Darius Cooper": {
    "inj": "knee"
   },
   "Jonathan Jones": {
-   "note": "13 tackles"
-  },
-  "Darius Cooper": {
-   "note": "305 receiving yards, 22 receptions",
-   "inj": "knee"
+   "inj": "ankle"
   }
  }
 }

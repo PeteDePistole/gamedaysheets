@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "written": "2026-12-22T09:00:10.833Z",
+ "written": "2026-12-29T08:59:54.139Z",
  "model": "openai/gpt-oss-120b",
- "forWeek": 16,
+ "forWeek": 17,
  "games": {
   "14": {
    "head": "Giants stifled by Seahawks, fall 38-10 at Lumen Field",
@@ -20,80 +20,86 @@
     "Offensively, Malik Nabers caught six passes for 91 yards and a touchdown, and Cam Skattebo powered a 71‑yard drive with a rushing TD, followed by a short‑yard run by Tyrone Tracy Jr. that gave New York the lead with 12:48 left.",
     "J.J. McCarthy capped the rally with a 18‑yard TD pass to Nabers, and the defense held the Browns to just 13 points despite a late field goal."
    ]
+  },
+  "16": {
+   "head": "Gibbs scores 2 TDs, helps Lions hold on for 17-10 win over Giants",
+   "recap": [
+    "The Detroit Lions beat the New York Giants 17-10 on Monday night, with Jahmyr Gibbs rushing for 94 yards and scoring two touchdowns. The Lions built a 14-0 lead before the Giants finally got on the board in the fourth quarter.",
+    "New York trailed 14-0 at halftime and fought back after quarterback J.J. McCarthy left the game with a hand injury. The Giants converted a fourth-and-18 with a 21-yard pass from Jameis Winston to tight end Isaiah Likely, and later tied the game at 14-14 with a 40-yard Likely touchdown.",
+    "The Giants had a chance to win late, but a missed 44-yard field goal by Ben Sauls and a punt gave Detroit the ball. The Lions added a field goal to seal the victory, leaving the Giants at 8-6-1 and still in the NFC East race."
+   ]
   }
  },
  "preview": {
-  "wk": 16,
-  "head": "Giants head to Detroit to test Lions’ 11‑3 surge",
+  "wk": 17,
+  "head": "Giants aim to clinch NFC East as they head to Dallas",
   "text": [
-   "New York (8‑5‑1) visits Ford Field to face an 11‑3 Lions squad that sits fifth in the NFC. A win would clinch the NFC East and keep the Giants in the playoff picture.",
-   "Key matchups include Abdul Carter and the Giants’ pass rush against Jared Goff and Detroit’s offensive line, and Malik Nabers versus Amon‑Ra St. Brown, who is listed questionable with rib concerns.",
-   "Injuries to watch: Giants left guard Jon Runyan is questionable with an ankle, Francis Mauigoa remains out with a shoulder injury, and Darnell Mooney is out with a knee injury. Detroit also lists several starters out, but the Giants will need to stay healthy to secure the division."
+   "The New York Giants (8-6-1) travel to AT&T Stadium to face the Dallas Cowboys (5-10) on Sunday. A win would give the Giants control of their destiny in the NFC East and could clinch the division.",
+   "Key matchups include Giants quarterback J.J. McCarthy, listed as questionable with a hand injury, versus Cowboys quarterback Dak Prescott. The Giants will also look to Isaiah Likely after his 40-yard touchdown in the previous game, while Dallas leans on CeeDee Lamb, who is questionable with a concussion.",
+   "Injuries could shape the game: New York is without left guard Jon Runyan (knee) and wide receiver Darnell Mooney (knee). Dallas is missing TE Luke Schoonmaker (ankle) and CB Shavon Revel Jr. (ankle)."
   ]
  },
  "changes": [
-  "Giants improved to 8‑5‑1 after beating the Browns",
-  "Giants now lead the NFC East by two games",
-  "Jon Runyan (LG) moved to Questionable with an ankle injury",
-  "Abdul Carter earned a game ball for his defensive performance",
-  "Giants’ home record sits at 5‑3"
+  "Giants fell to 8-6-1 after the loss at Detroit",
+  "Quarterback J.J. McCarthy moved to Questionable (hand)",
+  "Left guard Jon Runyan listed Out (knee)",
+  "Wide receiver Darnell Mooney listed Out (knee)",
+  "Punter Dominic Zvada listed Out (coach's decision)"
  ],
  "trivia": [
   [
-   "8‑5‑1",
-   "current record after week 15"
+   "21.6",
+   "average points per game scored"
   ],
   [
-   "22.4 ppg",
-   "average points scored per game"
+   "23.0",
+   "average points per game allowed"
   ],
   [
-   "27",
+   "30",
    "sacks recorded by the defense"
   ],
   [
-   "19",
-   "total takeaways (13 INT, 6 FR)"
+   "21",
+   "total takeaways (13 INT, 8 fumble recoveries)"
   ],
   [
-   "1011",
-   "receiving yards for Malik Nabers"
+   "5-3",
+   "home record"
   ],
   [
-   "73",
-   "receptions for Isaiah Likely"
+   "71.4%",
+   "field goals made (25 of 35)"
   ]
  ],
  "players": {
   "J.J. McCarthy": {
-   "note": "threw the game‑winning TD to Malik Nabers in the fourth quarter"
+   "note": "Converted a fourth-and-18 with a 21‑yard pass to Isaiah Likely after returning from injury",
+   "inj": "hand"
   },
   "Malik Nabers": {
-   "note": "finished the season with 1,011 receiving yards, eclipsing 1,000 for the first time"
-  },
-  "Abdul Carter": {
-   "note": "recorded 10 tackles, a forced fumble and a sack in the Browns win"
-  },
-  "Cam Skattebo": {
-   "note": "rushed for 745 yards and five TDs, including the go‑ahead score vs Cleveland"
+   "note": "Led the team with 1,045 receiving yards and 87 catches"
   },
   "Isaiah Likely": {
-   "note": "led the team with 783 receiving yards on 73 catches"
+   "note": "Caught a 40‑yard touchdown pass in the fourth quarter against Detroit"
   },
-  "Jon Runyan": {
-   "inj": "ankle"
+  "Abdul Carter": {
+   "note": "Forced a fumble that was recovered at the Giants 45 in the Detroit game"
   },
-  "Francis Mauigoa": {
-   "inj": "shoulder"
-  },
-  "Darnell Mooney": {
-   "inj": "knee"
+  "Kayvon Thibodeaux": {
+   "note": "Recorded 2 sacks on the season as an OLB"
   },
   "Deonte Banks": {
-   "inj": "concussion"
+   "inj": "(knee)"
   },
-  "Ar'Darius Washington": {
-   "note": "recorded 57 tackles and an interception this season"
+  "Jon Runyan": {
+   "inj": "(knee)"
+  },
+  "Darnell Mooney": {
+   "inj": "(knee)"
+  },
+  "Cam Skattebo": {
+   "note": "Rushed for 761 yards and 5 touchdowns, the team's top rusher"
   }
  }
 }

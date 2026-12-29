@@ -1,10 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-29T07:08:09+02:00",
+  "updated": "2026-12-29T11:06:12+02:00",
   "status": "Before Week 17",
   "changes": [
-   "Week 16: Lost to HOU 13–17; now 4–11",
-   "Jeremiah Trotter Jr. (ILB) now listed Doubtful"
+   "Loss to Houston drops record to 4‑11",
+   "Jeremiah Trotter Jr. moved to doubtful on injury report",
+   "Team now on a four‑game losing streak",
+   "Field goal percentage improved to 94.4% (17 of 18)",
+   "Defense recorded 32 sacks on the season"
   ],
   "auto": true
  },
@@ -221,11 +224,11 @@
    "id": "401873140",
    "pf": 13,
    "pa": 17,
-   "head": "Tanner McKee throws for 119 yards",
+   "head": "Texans rally past Eagles 17-13 in rainy Thursday night",
    "recap": [
-    "The Philadelphia Eagles fell to the Houston Texans 17–13 at Lincoln Financial Field.",
-    "Eagles: Tanner McKee 14/26, 119 yds; Tank Bigsby 12 car, 69 yds, 1 TD; DeVonta Smith 3 rec, 44 yds.",
-    "Record after the game: 4–11."
+    "Houston snapped a three‑game losing streak by beating Philadelphia 17‑13 at Lincoln Financial Field. C.J. Stroud threw a 29‑yard touchdown to Marvin Harrison Jr. with 46 seconds left to seal the win after the Eagles tied the game at 10‑10 with a 41‑yard field goal by Jake Elliott.",
+    "Elliott’s 45‑yard field goal in the fourth quarter gave the Eagles a 13‑10 lead, but the Texans answered on the final drive. Tanner McKee finished with 119 passing yards and no touchdowns, while Tank Bigsby recorded his first rushing TD of the season on a 19‑yard run.",
+    "Philadelphia fell to 4‑11, extending its losing streak to four games and its home skid to three. The loss kept the Eagles at 2‑7 at home and 2‑4 on the road, with a -109 point differential for the season."
    ]
   },
   {
@@ -235,11 +238,12 @@
    "label": "SUN 1/3",
    "kick": "2027-01-03T21:25Z",
    "upcoming": true,
-   "head": "at San Francisco 49ers (13–2)",
+   "head": "Eagles travel to Levi's Stadium to face 49ers",
    "when": "Sun, Jan 3 · 4:25 PM ET · Fox",
    "preview": [
-    "The Philadelphia Eagles (4–11) visit the San Francisco 49ers (13–2) at Levi's Stadium.",
-    "Philadelphia Eagles: 4th in NFC East. San Francisco 49ers: 1st in NFC West."
+    "The 4‑11 Eagles head to San Francisco to take on a 13‑2 49ers squad that leads the NFC West. The 49ers sit at 29.1 points per game while allowing just 19.9, making them a formidable opponent for a Philadelphia team that has scored only 18.3 points per game.",
+    "Key matchups include the Eagles' passing attack led by DeVonta Smith (754 yards) and Makai Lemon (532 yards) against a 49ers secondary missing Deommodore Lenoir and Ji'Ayir Brown. On the line, Philadelphia will rely on LT Jordan Mailata and LG Landon Dickerson to protect Tanner McKee, who has 823 passing yards and two touchdowns.",
+    "Injury updates: Jeremiah Trotter Jr. is listed as doubtful with a knee issue, and Darius Cooper remains out with a knee injury. The 49ers have several defensive players questionable, but their offense remains healthy."
    ]
   },
   {
@@ -284,7 +288,8 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Cole Payton"
+   "bk": "Cole Payton",
+   "note": "Finished with 119 passing yards and no touchdowns in the loss to Houston"
   },
   {
    "u": "off",
@@ -314,7 +319,8 @@
    ],
    "x": 62,
    "y": 71,
-   "bk": "Will Shipley"
+   "bk": "Will Shipley",
+   "note": "Scored his first rushing touchdown of the season on a 19‑yard run vs. Houston"
   },
   {
    "u": "off",
@@ -344,7 +350,8 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Eli Stowers"
+   "bk": "Eli Stowers",
+   "note": "Collected 394 receiving yards on 36 receptions"
   },
   {
    "u": "off",
@@ -459,7 +466,7 @@
    "x": 7,
    "y": 46,
    "bk": "Elijah Moore",
-   "note": "team leader with 710 receiving yards"
+   "note": "Leads the team with 754 receiving yards"
   },
   {
    "u": "off",
@@ -489,7 +496,8 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Britain Covey"
+   "bk": "Britain Covey",
+   "note": "Second‑team receiver with 532 yards and 58 catches"
   },
   {
    "u": "off",
@@ -517,11 +525,10 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · Knee",
+   "inj": "Out · knee",
    "x": 19,
    "y": 54,
-   "bk": "Dontayvion Wicks",
-   "note": "305 receiving yards, 22 receptions"
+   "bk": "Dontayvion Wicks"
   },
   {
    "u": "def",
@@ -578,7 +585,7 @@
    "x": 50,
    "y": 40,
    "bk": "Zion Wilson",
-   "note": "41 tackles and 8.0 sacks"
+   "note": "Recorded 8 sacks and 46 tackles on the defensive line"
   },
   {
    "u": "def",
@@ -630,7 +637,8 @@
    ],
    "x": 20,
    "y": 40,
-   "bk": "Mason Reiger"
+   "bk": "Mason Reiger",
+   "note": "Posted 8 sacks and 37 tackles as an OLB"
   },
   {
    "u": "def",
@@ -654,11 +662,10 @@
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · Knee",
+   "inj": "Doubtful · knee",
    "x": 40,
    "y": 56,
-   "bk": "Smael Mondon Jr.",
-   "note": "95 tackles and 1.5 sacks"
+   "bk": "Smael Mondon Jr."
   },
   {
    "u": "def",
@@ -726,11 +733,10 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Ankle",
+   "inj": "Out · ankle",
    "x": 7,
    "y": 44,
-   "bk": "Riq Woolen",
-   "note": "13 tackles"
+   "bk": "Riq Woolen"
   },
   {
    "u": "def",
@@ -1259,6 +1265,30 @@
  ],
  "trivia": [
   [
+   "4‑11",
+   "current season record"
+  ],
+  [
+   "-109",
+   "point differential (scored 274, allowed 383)"
+  ],
+  [
+   "94.4%",
+   "field goals made this season"
+  ],
+  [
+   "32",
+   "sacks recorded by the defense"
+  ],
+  [
+   "10",
+   "total takeaways (5 INT, 5 fumble recoveries)"
+  ],
+  [
+   "2‑7",
+   "home record"
+  ],
+  [
    "-109",
    "point differential (274 scored, 383 allowed)"
   ],
@@ -1269,15 +1299,7 @@
   [
    "2–4",
    "on the road"
-  ],
-  [
-   "4",
-   "straight losses"
-  ],
-  [
-   "94.4%",
-   "field goals made (17 of 18)"
   ]
  ],
- "sources": "ESPN public API (updated automatically)."
+ "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
 }
