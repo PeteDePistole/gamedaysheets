@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T11:06:12+02:00",
+  "updated": "2026-12-29T17:04:54+02:00",
   "status": "Before Week 17",
   "changes": [
    "Lost to Chiefs 9‑20, record now 13‑2",
@@ -424,7 +424,7 @@
    "exp": 3,
    "col": "Kansas",
    "st": [],
-   "inj": "Out",
+   "inj": "Questionable · Knee",
    "x": 60,
    "y": 48,
    "bk": "Austen Pleasants"
@@ -472,7 +472,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out",
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Demarcus Robinson"
@@ -503,7 +503,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · (right shoulder)",
+   "inj": "Questionable · (right shoulder)",
    "x": 93,
    "y": 46,
    "bk": "Jordan Watkins"
@@ -832,7 +832,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · Right Knee - MCL",
+   "inj": "Questionable · Right Knee - MCL",
    "x": 93,
    "y": 40,
    "bk": "Nate Hobbs"

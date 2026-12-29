@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T11:06:12+02:00",
+  "updated": "2026-12-29T17:04:54+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win moves Lions to 12‑3",
@@ -536,7 +536,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Out · (coach's decision)",
    "x": 19,
    "y": 54,
    "bk": "Lucky Jackson"
@@ -1060,7 +1059,7 @@
     "exp": 3,
     "col": "Georgia Tech",
     "st": [],
-    "inj": "Out",
+    "inj": "Questionable",
     "desc": "RT"
    },
    {
