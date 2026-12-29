@@ -151,7 +151,9 @@
     "highlights": "qI6R5ZwvhF0"
    },
    "16": {
-    "preview": "IJeGoVdbCDI"
+    "preview": "IJeGoVdbCDI",
+    "hlRank": 3,
+    "highlights": "rx1GOtYjOzI"
    }
   },
   "ARI": {
@@ -1215,7 +1217,9 @@
     "highlights": "y_EQCXt68iE"
    },
    "16": {
-    "preview": "IJeGoVdbCDI"
+    "preview": "IJeGoVdbCDI",
+    "hlRank": 3,
+    "highlights": "rx1GOtYjOzI"
    }
   },
   "CLE": {
@@ -2443,6 +2447,6 @@
    }
   }
  },
- "scanned": "2026-12-29T01:49:32Z",
+ "scanned": "2026-12-29T05:05:00Z",
  "full": true
 }

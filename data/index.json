@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:02:25+02:00",
+ "updated": "2026-12-29T07:08:09+02:00",
  "season": 2026,
  "teams": [
   {
@@ -119,7 +119,7 @@
    "short": "Lions",
    "location": "Detroit",
    "division": "NFC North",
-   "record": "11–3",
+   "record": "12–3",
    "standing": "5th in National Football Conference",
    "color": "#0076b6",
    "color2": "#bbbbbb"
@@ -262,7 +262,7 @@
    "short": "Giants",
    "location": "New York",
    "division": "NFC East",
-   "record": "8–5–1",
+   "record": "8–6–1",
    "standing": "1st in NFC East",
    "color": "#003c7f",
    "color2": "#c9243f"
@@ -358,168 +358,120 @@
  ],
  "round": {
   "type": 2,
-  "week": 16,
-  "label": "Week 16",
+  "week": 17,
+  "label": "Week 17",
   "games": [
    {
-    "date": "2026-12-25T01:15Z",
-    "home": "PHI",
-    "away": "HOU",
+    "date": "2027-01-01T01:15Z",
+    "home": "CIN",
+    "away": "BAL",
     "tv": "Prime Video",
-    "state": "post",
-    "hs": 13,
-    "as": 17,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-25T18:00Z",
-    "home": "CHI",
-    "away": "GB",
-    "tv": "Netflix",
-    "state": "post",
-    "hs": 21,
-    "as": 19,
-    "detail": "Final"
+    "date": "2027-01-02T21:30Z",
+    "home": "JAX",
+    "away": "WAS",
+    "tv": "NBC",
+    "state": "pre"
    },
    {
-    "date": "2026-12-25T21:30Z",
-    "home": "DEN",
+    "date": "2027-01-03T01:00Z",
+    "home": "LAC",
+    "away": "KC",
+    "tv": "Peacock",
+    "state": "pre"
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "home": "ATL",
+    "away": "NO",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "home": "CLE",
+    "away": "IND",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "home": "DAL",
+    "away": "NYG",
+    "tv": "Fox",
+    "state": "pre"
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "home": "TEN",
+    "away": "PIT",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "home": "MIA",
     "away": "BUF",
-    "tv": "Netflix",
-    "state": "post",
-    "hs": 20,
-    "as": 24,
-    "detail": "Final"
+    "tv": "CBS",
+    "state": "pre"
    },
    {
-    "date": "2026-12-26T01:15Z",
-    "home": "SEA",
+    "date": "2027-01-03T18:00Z",
+    "home": "NYJ",
+    "away": "MIN",
+    "tv": "CBS",
+    "state": "pre"
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "home": "TB",
     "away": "LAR",
     "tv": "Fox",
-    "state": "post",
-    "hs": 20,
-    "as": 13,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-26T21:30Z",
-    "home": "IND",
-    "away": "CIN",
-    "tv": "NFL Net",
-    "state": "post",
-    "hs": 23,
-    "as": 41,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-27T01:00Z",
-    "home": "MIN",
-    "away": "WAS",
-    "tv": "NFL Net",
-    "state": "post",
-    "hs": 10,
-    "as": 17,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-27T18:00Z",
-    "home": "ATL",
-    "away": "TB",
+    "date": "2027-01-03T18:00Z",
+    "home": "CAR",
+    "away": "SEA",
     "tv": "CBS",
-    "state": "post",
-    "hs": 9,
-    "as": 26,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-27T18:00Z",
-    "home": "MIA",
-    "away": "LAC",
-    "tv": "Fox",
-    "state": "post",
-    "hs": 20,
-    "as": 22,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-27T18:00Z",
-    "home": "NO",
-    "away": "ARI",
-    "tv": "Fox",
-    "state": "post",
-    "hs": 41,
-    "as": 16,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-27T18:00Z",
-    "home": "NYJ",
-    "away": "NE",
+    "date": "2027-01-03T21:05Z",
+    "home": "ARI",
+    "away": "LV",
     "tv": "CBS",
-    "state": "post",
-    "hs": 34,
-    "as": 0,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-27T18:00Z",
-    "home": "PIT",
-    "away": "CAR",
+    "date": "2027-01-03T21:25Z",
+    "home": "CHI",
+    "away": "DET",
     "tv": "Fox",
-    "state": "post",
-    "hs": 6,
-    "as": 16,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-27T18:00Z",
-    "home": "BAL",
-    "away": "CLE",
-    "tv": "CBS",
-    "state": "post",
-    "hs": 23,
-    "as": 20,
-    "detail": "Final/OT"
-   },
-   {
-    "date": "2026-12-27T21:05Z",
-    "home": "LV",
-    "away": "TEN",
+    "date": "2027-01-03T21:25Z",
+    "home": "SF",
+    "away": "PHI",
     "tv": "Fox",
-    "state": "post",
-    "hs": 16,
-    "as": 10,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-27T21:25Z",
-    "home": "KC",
-    "away": "SF",
-    "tv": "CBS",
-    "state": "post",
-    "hs": 20,
-    "as": 9,
-    "detail": "Final"
-   },
-   {
-    "date": "2026-12-28T01:20Z",
-    "home": "DAL",
-    "away": "JAX",
+    "date": "2027-01-04T01:20Z",
+    "home": "NE",
+    "away": "DEN",
     "tv": "NBC",
-    "state": "post",
-    "hs": 24,
-    "as": 30,
-    "detail": "Final"
+    "state": "pre"
    },
    {
-    "date": "2026-12-29T01:15Z",
-    "home": "DET",
-    "away": "NYG",
+    "date": "2027-01-05T01:15Z",
+    "home": "GB",
+    "away": "HOU",
     "tv": "ESPN",
-    "state": "in",
-    "hs": 6,
-    "as": 0,
-    "detail": "11:19 - 2nd"
+    "state": "pre"
    }
   ],
   "bye": []

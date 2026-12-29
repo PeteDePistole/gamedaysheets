@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2026-12-29T04:02:25+02:00",
-  "status": "Before Week 16",
+  "updated": "2026-12-29T07:08:09+02:00",
+  "status": "Before Week 17",
   "changes": [
-   "Giants improved to 8‑5‑1 after beating the Browns",
-   "Giants now lead the NFC East by two games",
-   "Jon Runyan (LG) moved to Questionable with an ankle injury",
-   "Abdul Carter earned a game ball for his defensive performance",
-   "Giants’ home record sits at 5‑3"
+   "Week 16: Lost to DET 10–17; now 8–6–1",
+   "J.J. McCarthy (QB) now listed Questionable"
   ],
   "auto": true
  },
@@ -17,19 +14,19 @@
   "division": "NFC East",
   "coach": "John Harbaugh",
   "season": 2026,
-  "record": "8–5–1",
-  "ppg": "22.4",
-  "papg": "23.4",
+  "record": "8–6–1",
+  "ppg": "21.6",
+  "papg": "23.0",
   "color": "#003c7f",
   "color2": "#c9243f"
  },
  "next": {
-  "week": 16,
-  "opp": "DET",
-  "title": "Detroit Lions (11–3)",
-  "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
-  "short": "LIVE",
-  "kick": "2026-12-29T01:15Z"
+  "week": 17,
+  "opp": "DAL",
+  "title": "Dallas Cowboys (5–10)",
+  "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+  "short": "SUN 1/3",
+  "kick": "2027-01-03T18:00Z"
  },
  "games": [
   {
@@ -225,15 +222,13 @@
    "wk": 16,
    "opp": "@DET",
    "id": "401873155",
-   "label": "LIVE",
-   "kick": "2026-12-29T01:15Z",
-   "upcoming": true,
-   "head": "Giants head to Detroit to test Lions’ 11‑3 surge",
-   "when": "Mon, Dec 28 · 8:15 PM ET · ESPN",
-   "preview": [
-    "New York (8‑5‑1) visits Ford Field to face an 11‑3 Lions squad that sits fifth in the NFC. A win would clinch the NFC East and keep the Giants in the playoff picture.",
-    "Key matchups include Abdul Carter and the Giants’ pass rush against Jared Goff and Detroit’s offensive line, and Malik Nabers versus Amon‑Ra St. Brown, who is listed questionable with rib concerns.",
-    "Injuries to watch: Giants left guard Jon Runyan is questionable with an ankle, Francis Mauigoa remains out with a shoulder injury, and Darnell Mooney is out with a knee injury. Detroit also lists several starters out, but the Giants will need to stay healthy to secure the division."
+   "pf": 10,
+   "pa": 17,
+   "head": "J.J. McCarthy throws for 182 yards, 1 TD",
+   "recap": [
+    "The New York Giants fell to the Detroit Lions 17–10 at Ford Field.",
+    "Giants: J.J. McCarthy 16/29, 182 yds, 1 TD; Tyrone Tracy Jr. 10 car, 34 yds; Isaiah Likely 7 rec, 96 yds, 1 TD.",
+    "Record after the game: 8–6–1."
    ]
   },
   {
@@ -242,8 +237,13 @@
    "id": "401873165",
    "label": "SUN 1/3",
    "kick": "2027-01-03T18:00Z",
-   "future": true,
-   "when": "Sun, Jan 3 · 1:00 PM ET · Fox"
+   "upcoming": true,
+   "head": "at Dallas Cowboys (5–10)",
+   "when": "Sun, Jan 3 · 1:00 PM ET · Fox",
+   "preview": [
+    "The New York Giants (8–6–1) visit the Dallas Cowboys (5–10) at AT&T Stadium.",
+    "New York Giants: 1st in NFC East. Dallas Cowboys: 3rd in NFC East."
+   ]
   },
   {
    "wk": 18,
@@ -269,11 +269,11 @@
    "col": "Michigan",
    "st": [
     [
-     "1,893",
+     "2,075",
      "Passing yards"
     ],
     [
-     "8",
+     "9",
      "Passing TDs"
     ],
     [
@@ -281,10 +281,11 @@
      "Interceptions"
     ],
     [
-     "149",
+     "154",
      "Rushing yards"
     ]
    ],
+   "inj": "Questionable · Right Hand",
    "x": 50,
    "y": 70,
    "bk": "Jameis Winston",
@@ -304,7 +305,7 @@
    "col": "Arizona State",
    "st": [
     [
-     "745",
+     "761",
      "Rushing yards"
     ],
     [
@@ -312,11 +313,11 @@
      "Rushing TDs"
     ],
     [
-     "20",
+     "22",
      "Receptions"
     ],
     [
-     "156",
+     "163",
      "Receiving yards"
     ]
    ],
@@ -339,15 +340,15 @@
    "col": "Coastal Carolina",
    "st": [
     [
-     "783",
+     "879",
      "Receiving yards"
     ],
     [
-     "73",
+     "80",
      "Receptions"
     ],
     [
-     "9",
+     "10",
      "Receiving TDs"
     ]
    ],
@@ -386,7 +387,7 @@
    "exp": 7,
    "col": "Michigan",
    "st": [],
-   "inj": "Out · ankle",
+   "inj": "Out · Left Knee",
    "x": 40,
    "y": 48,
    "bk": "Josh Sills"
@@ -456,11 +457,11 @@
    "col": "LSU",
    "st": [
     [
-     "1,011",
+     "1,045",
      "Receiving yards"
     ],
     [
-     "84",
+     "87",
      "Receptions"
     ],
     [
@@ -487,11 +488,11 @@
    "col": "Notre Dame",
    "st": [
     [
-     "544",
+     "553",
      "Receiving yards"
     ],
     [
-     "31",
+     "32",
      "Receptions"
     ],
     [
@@ -525,7 +526,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Out · knee",
+   "inj": "Out · Knee",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -544,7 +545,7 @@
    "col": "Illinois State",
    "st": [
     [
-     "30",
+     "32",
      "Tackles"
     ],
     [
@@ -570,7 +571,7 @@
    "col": "Clemson",
    "st": [
     [
-     "40",
+     "44",
      "Tackles"
     ],
     [
@@ -596,7 +597,7 @@
    "col": "Auburn",
    "st": [
     [
-     "23",
+     "26",
      "Tackles"
     ]
    ],
@@ -618,7 +619,7 @@
    "col": "Oregon",
    "st": [
     [
-     "44",
+     "46",
      "Tackles"
     ],
     [
@@ -644,11 +645,11 @@
    "col": "Ohio State",
    "st": [
     [
-     "120",
+     "131",
      "Tackles"
     ],
     [
-     "4.5",
+     "5.5",
      "Sacks"
     ],
     [
@@ -674,7 +675,7 @@
    "col": "Indiana",
    "st": [
     [
-     "77",
+     "80",
      "Tackles"
     ],
     [
@@ -700,11 +701,11 @@
    "col": "Penn State",
    "st": [
     [
-     "43",
+     "48",
      "Tackles"
     ],
     [
-     "5.0",
+     "6.0",
      "Sacks"
     ]
    ],
@@ -735,7 +736,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out",
    "x": 7,
    "y": 44,
    "bk": "Korie Black"
@@ -754,7 +755,7 @@
    "col": "TCU",
    "st": [
     [
-     "57",
+     "65",
      "Tackles"
     ],
     [
@@ -781,8 +782,12 @@
    "col": "Oregon",
    "st": [
     [
-     "68",
+     "78",
      "Tackles"
+    ],
+    [
+     "1.0",
+     "Sacks"
     ],
     [
      "5",
@@ -885,7 +890,7 @@
    "col": "Stephen F. Austin",
    "st": [
     [
-     "31",
+     "34",
      "Receiving yards"
     ],
     [
@@ -893,7 +898,7 @@
      "Rushing yards"
     ],
     [
-     "3",
+     "4",
      "Receptions"
     ]
    ],
@@ -918,7 +923,7 @@
     "col": "Florida State",
     "st": [
      [
-      "1,028",
+      "1,054",
       "Passing yards"
      ],
      [
@@ -934,7 +939,7 @@
       "Rushing yards"
      ]
     ],
-    "desc": "QB · 1,028 pass yds"
+    "desc": "QB · 1,054 pass yds"
    },
    {
     "u": "off",
@@ -950,7 +955,7 @@
     "col": "Purdue",
     "st": [
      [
-      "112",
+      "146",
       "Rushing yards"
      ],
      [
@@ -958,15 +963,15 @@
       "Rushing TDs"
      ],
      [
-      "7",
+      "9",
       "Receptions"
      ],
      [
-      "70",
+      "84",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 112 rush yds"
+    "desc": "RB · 146 rush yds"
    },
    {
     "u": "off",
@@ -1051,15 +1056,15 @@
     "col": "Tennessee",
     "st": [
      [
-      "4",
+      "49",
       "Receiving yards"
      ],
      [
-      "1",
+      "3",
       "Receptions"
      ]
     ],
-    "desc": "WR · 4 rec yds"
+    "desc": "WR · 49 rec yds"
    },
    {
     "u": "off",
@@ -1093,7 +1098,7 @@
     "col": "Toledo",
     "st": [
      [
-      "13",
+      "14",
       "Tackles"
      ],
      [
@@ -1101,7 +1106,7 @@
       "Sacks"
      ]
     ],
-    "desc": "DE · 13 tackles"
+    "desc": "DE · 14 tackles"
    },
    {
     "u": "def",
@@ -1116,11 +1121,15 @@
     "exp": 2,
     "st": [
      [
+      "9",
+      "Tackles"
+     ],
+     [
       "1.0",
       "Sacks"
      ]
     ],
-    "desc": "NT · 1.0 sacks"
+    "desc": "NT · 9 tackles"
    },
    {
     "u": "def",
@@ -1192,11 +1201,11 @@
     "col": "Western Michigan",
     "st": [
      [
-      "20",
+      "23",
       "Tackles"
      ]
     ],
-    "desc": "ILB · 20 tackles"
+    "desc": "ILB · 23 tackles"
    },
    {
     "u": "def",
@@ -1212,15 +1221,11 @@
     "col": "Illinois",
     "st": [
      [
-      "8",
-      "Tackles"
-     ],
-     [
       "2.0",
       "Sacks"
      ]
     ],
-    "desc": "OLB · 8 tackles"
+    "desc": "OLB · 2.0 sacks"
    },
    {
     "u": "def",
@@ -1244,15 +1249,15 @@
   "receiving": [
    [
     "Malik Nabers",
-    1011
+    1045
    ],
    [
     "Isaiah Likely",
-    783
+    879
    ],
    [
     "Malachi Fields",
-    544
+    553
    ],
    [
     "Darnell Mooney",
@@ -1260,25 +1265,25 @@
    ],
    [
     "Cam Skattebo",
-    156
+    163
    ]
   ],
   "rushing": [
    [
     "Cam Skattebo",
-    745
+    761
    ],
    [
     "Devin Singletary",
-    182
+    192
    ],
    [
     "J.J. McCarthy",
-    149
+    154
    ],
    [
     "Tyrone Tracy Jr.",
-    112
+    146
    ],
    [
     "Jameis Winston",
@@ -1288,59 +1293,39 @@
  },
  "kpis": [
   [
-   "337.2",
+   "333.1",
    "passing yards per game"
   ],
   [
-   "110.7",
+   "107.8",
    "rushing yards per game"
   ],
   [
-   "27",
+   "30",
    "sacks by the defense"
   ],
   [
-   "19",
-   "takeaways (13 INT, 6 fumble recoveries)"
+   "21",
+   "takeaways (13 INT, 8 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "8‑5‑1",
-   "current record after week 15"
-  ],
-  [
-   "22.4 ppg",
-   "average points scored per game"
-  ],
-  [
-   "27",
-   "sacks recorded by the defense"
-  ],
-  [
-   "19",
-   "total takeaways (13 INT, 6 FR)"
-  ],
-  [
-   "1011",
-   "receiving yards for Malik Nabers"
-  ],
-  [
-   "73",
-   "receptions for Isaiah Likely"
-  ],
-  [
-   "-14",
-   "point differential (314 scored, 328 allowed)"
+   "-21",
+   "point differential (324 scored, 345 allowed)"
   ],
   [
    "5–3",
    "at home"
   ],
   [
-   "3–2–1",
+   "3–3–1",
    "on the road"
+  ],
+  [
+   "71.4%",
+   "field goals made (25 of 35)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }
