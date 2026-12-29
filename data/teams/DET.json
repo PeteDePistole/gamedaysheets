@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T17:04:54+02:00",
+  "updated": "2026-12-29T23:50:48+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win moves Lions to 12‑3",
@@ -364,18 +364,17 @@
   },
   {
    "u": "off",
-   "n": 64,
-   "name": "Chris Hubbard",
-   "short": "Hubbard",
+   "n": 79,
+   "name": "Larry Borom",
+   "short": "Borom",
    "pos": "LT",
    "role": "Left tackle",
-   "age": 35,
-   "ht": "6'4",
-   "wt": 285,
-   "exp": 12,
-   "col": "UAB",
+   "age": 27,
+   "ht": "6'5",
+   "wt": 325,
+   "exp": 6,
+   "col": "Missouri",
    "st": [],
-   "inj": "Questionable · knee",
    "x": 30,
    "y": 48,
    "bk": "Kelvin Beachum"
@@ -433,17 +432,18 @@
   },
   {
    "u": "off",
-   "n": 79,
-   "name": "Larry Borom",
-   "short": "Borom",
+   "n": 76,
+   "name": "Blake Miller",
+   "short": "Miller",
    "pos": "RT",
    "role": "Right tackle",
-   "age": 27,
-   "ht": "6'5",
-   "wt": 325,
-   "exp": 6,
-   "col": "Missouri",
+   "age": 22,
+   "ht": "6'6",
+   "wt": 320,
+   "exp": 0,
+   "col": "Clemson",
    "st": [],
+   "inj": "Questionable · Left Knee",
    "x": 70,
    "y": 48,
    "bk": "Devin Cochran"
@@ -893,34 +893,29 @@
   },
   {
    "u": "st",
-   "n": 14,
-   "name": "Amon-Ra St. Brown",
-   "short": "St. Brown",
+   "n": 86,
+   "name": "Cedrick Wilson Jr.",
+   "short": "Wilson Jr.",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 27,
-   "ht": "6'0",
-   "wt": 202,
-   "exp": 6,
-   "col": "USC",
+   "age": 31,
+   "ht": "6'2",
+   "wt": 205,
+   "exp": 9,
+   "col": "Boise State",
    "st": [
     [
-     "1,229",
+     "22",
      "Receiving yards"
     ],
     [
-     "9",
-     "Rushing yards"
-    ],
-    [
-     "101",
+     "2",
      "Receptions"
     ]
    ],
    "x": 50,
    "y": 14,
-   "bk": "Cedrick Wilson Jr.",
-   "note": "led the team with 1,229 receiving yards and played with a broken rib"
+   "bk": "Tay Martin"
   }
  ],
  "bench": {
@@ -1059,7 +1054,7 @@
     "exp": 3,
     "col": "Georgia Tech",
     "st": [],
-    "inj": "Questionable",
+    "inj": "Questionable · Knee - Meniscus",
     "desc": "RT"
    },
    {
@@ -1161,7 +1156,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Finger",
+    "inj": "Questionable",
     "desc": "DE · 18 tackles"
    },
    {

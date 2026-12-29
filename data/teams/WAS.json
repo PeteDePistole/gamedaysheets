@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T17:04:54+02:00",
+  "updated": "2026-12-29T23:50:48+02:00",
   "status": "Before Week 17",
   "changes": [
    "Improved to 7-7-1 after beating Minnesota 17-10",
@@ -557,7 +557,7 @@
    "inj": "Questionable · calf",
    "x": 36,
    "y": 40,
-   "bk": "Jer'Zhan Newton"
+   "bk": "Daniel Ekuale"
   },
   {
    "u": "def",
@@ -587,29 +587,29 @@
   },
   {
    "u": "def",
-   "n": 96,
-   "name": "Shy Tuttle",
-   "short": "Tuttle",
+   "n": 95,
+   "name": "Jer'Zhan Newton",
+   "short": "Newton",
    "pos": "DE",
    "role": "Defensive end",
-   "age": 31,
-   "ht": "6'3",
-   "wt": 300,
-   "exp": 8,
-   "col": "Tennessee",
+   "age": 24,
+   "ht": "6'2",
+   "wt": 295,
+   "exp": 3,
+   "col": "Illinois",
    "st": [
     [
-     "43",
+     "15",
      "Tackles"
     ],
     [
-     "2.0",
+     "1.0",
      "Sacks"
     ]
    ],
    "x": 64,
    "y": 40,
-   "bk": "Deatrich Wise Jr."
+   "bk": "Shy Tuttle"
   },
   {
    "u": "def",
@@ -1105,27 +1105,18 @@
   "def": [
    {
     "u": "def",
-    "n": 95,
-    "name": "Jer'Zhan Newton",
-    "short": "Newton",
+    "n": 93,
+    "name": "Daniel Ekuale",
+    "short": "Ekuale",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 24,
-    "ht": "6'2",
-    "wt": 295,
-    "exp": 3,
-    "col": "Illinois",
-    "st": [
-     [
-      "15",
-      "Tackles"
-     ],
-     [
-      "1.0",
-      "Sacks"
-     ]
-    ],
-    "desc": "DE · 15 tackles"
+    "age": 32,
+    "ht": "6'3",
+    "wt": 300,
+    "exp": 7,
+    "col": "Washington State",
+    "st": [],
+    "desc": "DE"
    },
    {
     "u": "def",
@@ -1154,24 +1145,27 @@
    },
    {
     "u": "def",
-    "n": 91,
-    "name": "Deatrich Wise Jr.",
-    "short": "Wise Jr.",
+    "n": 96,
+    "name": "Shy Tuttle",
+    "short": "Tuttle",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 32,
-    "ht": "6'5",
-    "wt": 280,
-    "exp": 9,
-    "col": "Arkansas",
+    "age": 31,
+    "ht": "6'3",
+    "wt": 300,
+    "exp": 8,
+    "col": "Tennessee",
     "st": [
      [
-      "24",
+      "43",
       "Tackles"
+     ],
+     [
+      "2.0",
+      "Sacks"
      ]
     ],
-    "inj": "Questionable · Right Shoulder",
-    "desc": "DE · 24 tackles"
+    "desc": "DE · 43 tackles"
    },
    {
     "u": "def",
