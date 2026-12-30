@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T23:50:48+02:00",
+  "updated": "2026-12-30T08:35:21+02:00",
   "status": "Before Week 17",
   "changes": [
    "Giants fell to 8-6-1 after the loss at Detroit",
@@ -865,20 +865,20 @@
   },
   {
    "u": "st",
-   "n": 30,
-   "name": "Ben Sauls",
-   "short": "Sauls",
+   "n": 34,
+   "name": "Dominic Zvada",
+   "short": "Zvada",
    "pos": "K",
    "role": "Kicker",
-   "age": 25,
-   "ht": "5'10",
-   "wt": 185,
-   "exp": 1,
-   "col": "Pittsburgh",
+   "age": 23,
+   "ht": "6'3",
+   "wt": 187,
+   "exp": 0,
+   "col": "Michigan",
    "st": [],
    "x": 40,
    "y": 86,
-   "bk": "Dominic Zvada"
+   "bk": "–"
   },
   {
    "u": "st",

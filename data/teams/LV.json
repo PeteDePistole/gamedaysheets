@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T23:50:48+02:00",
+  "updated": "2026-12-30T08:35:21+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat the Titans 16‑10 to improve to 6‑9",
@@ -355,7 +355,7 @@
    ],
    "x": 80,
    "y": 48,
-   "bk": "Michael Mayer",
+   "bk": "Ian Thomas",
    "note": "Caught nine passes for 99 yards, including the game‑winning fourth‑quarter throw."
   },
   {
@@ -407,7 +407,7 @@
    "st": [],
    "x": 50,
    "y": 48,
-   "bk": "Tyler Linderbaum"
+   "bk": "Will Putnam"
   },
   {
    "u": "off",
@@ -558,7 +558,7 @@
    ],
    "x": 36,
    "y": 40,
-   "bk": "–"
+   "bk": "Brandon Cleveland"
   },
   {
    "u": "def",
@@ -975,23 +975,23 @@
    },
    {
     "u": "off",
-    "n": 87,
-    "name": "Michael Mayer",
-    "short": "Mayer",
+    "n": 80,
+    "name": "Ian Thomas",
+    "short": "Thomas",
     "pos": "TE",
     "role": "Tight end",
-    "age": 25,
-    "ht": "6'4",
-    "wt": 256,
-    "exp": 4,
-    "col": "Notre Dame",
+    "age": 30,
+    "ht": "6'3",
+    "wt": 253,
+    "exp": 9,
+    "col": "Indiana",
     "st": [
      [
-      "526",
+      "170",
       "Receiving yards"
      ],
      [
-      "52",
+      "17",
       "Receptions"
      ],
      [
@@ -999,8 +999,8 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · knee",
-    "desc": "TE · 526 rec yds"
+    "inj": "Questionable",
+    "desc": "TE · 170 rec yds"
    },
    {
     "u": "off",
@@ -1019,18 +1019,17 @@
    },
    {
     "u": "off",
-    "n": 65,
-    "name": "Tyler Linderbaum",
-    "short": "Linderbaum",
+    "n": 67,
+    "name": "Will Putnam",
+    "short": "Putnam",
     "pos": "C",
     "role": "Center",
     "age": 26,
-    "ht": "6'2",
-    "wt": 305,
-    "exp": 5,
-    "col": "Iowa",
+    "ht": "6'4",
+    "wt": 301,
+    "exp": 2,
+    "col": "Clemson",
     "st": [],
-    "inj": "Out · biceps",
     "desc": "C"
    },
    {
@@ -1089,6 +1088,21 @@
    }
   ],
   "def": [
+   {
+    "u": "def",
+    "n": 90,
+    "name": "Brandon Cleveland",
+    "short": "Cleveland",
+    "pos": "DE",
+    "role": "Defensive end",
+    "age": 22,
+    "ht": "6'4",
+    "wt": 315,
+    "exp": 0,
+    "col": "NC State",
+    "st": [],
+    "desc": "DE"
+   },
    {
     "u": "def",
     "n": 72,
@@ -1227,26 +1241,6 @@
      ]
     ],
     "desc": "CB · 27 tackles"
-   },
-   {
-    "u": "def",
-    "n": 27,
-    "name": "Tristin McCollum",
-    "short": "McCollum",
-    "pos": "SS",
-    "role": "Strong safety",
-    "age": 27,
-    "ht": "6'3",
-    "wt": 195,
-    "exp": 3,
-    "col": "Sam Houston",
-    "st": [
-     [
-      "7",
-      "Tackles"
-     ]
-    ],
-    "desc": "SS · 7 tackles"
    }
   ],
   "st": []

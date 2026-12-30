@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T23:50:48+02:00",
+  "updated": "2026-12-30T08:35:21+02:00",
   "status": "Before Week 17",
   "changes": [
    "Improved to 7-7-1 after beating Minnesota 17-10",
@@ -367,6 +367,7 @@
    "exp": 3,
    "col": "TCU",
    "st": [],
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Andrew Wylie"
@@ -401,6 +402,7 @@
    "exp": 10,
    "col": "Duke",
    "st": [],
+   "inj": "Questionable · Elbow",
    "x": 50,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -418,6 +420,7 @@
    "exp": 6,
    "col": "Texas",
    "st": [],
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -465,6 +468,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable",
    "x": 7,
    "y": 46,
    "bk": "Van Jefferson",
@@ -581,6 +585,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 40,
    "bk": "Daron Payne"
@@ -1256,6 +1261,7 @@
       "Interceptions"
      ]
     ],
+    "inj": "Questionable",
     "desc": "OLB · 36 tackles",
     "note": "Intercepted Kirk Cousins at the 1‑yard line to seal the win"
    },

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T23:50:48+02:00",
+  "updated": "2026-12-30T08:35:21+02:00",
   "status": "Before Week 17",
   "changes": [
    "Jaguars beat Dallas 30-24 to improve to 11-4",
@@ -373,6 +373,7 @@
    "exp": 2,
    "col": "West Virginia",
    "st": [],
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Patrick Mekari"
@@ -392,7 +393,7 @@
    "st": [],
    "x": 40,
    "y": 48,
-   "bk": "Daniel Faalele"
+   "bk": "Michael Jordan"
   },
   {
    "u": "off",
@@ -441,7 +442,7 @@
    "exp": 5,
    "col": "Minnesota",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Patrick Mekari"
@@ -669,7 +670,7 @@
    ],
    "x": 30,
    "y": 58,
-   "bk": "Jahlani Tavai",
+   "bk": "Jared Bartlett",
    "note": "109 tackles and 2 sacks from OLB"
   },
   {
@@ -694,6 +695,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 58,
    "bk": "Branson Combs"
@@ -718,7 +720,7 @@
    ],
    "x": 70,
    "y": 58,
-   "bk": "Dennis Gardeck"
+   "bk": "Jahlani Tavai"
   },
   {
    "u": "def",
@@ -798,6 +800,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Rayuan Lane III"
@@ -1015,6 +1018,20 @@
    },
    {
     "u": "off",
+    "n": 0,
+    "name": "Michael Jordan",
+    "short": "Jordan",
+    "pos": "LG",
+    "role": "Left guard",
+    "age": 28,
+    "ht": "6'6",
+    "wt": 315,
+    "col": "Ohio State",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
     "n": 73,
     "name": "Robert Hainsey",
     "short": "Hainsey",
@@ -1144,23 +1161,19 @@
    },
    {
     "u": "def",
-    "n": 31,
-    "name": "Jahlani Tavai",
-    "short": "Tavai",
+    "n": 45,
+    "name": "Jared Bartlett",
+    "short": "Bartlett",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 30,
+    "age": 25,
     "ht": "6'2",
-    "wt": 255,
-    "exp": 9,
-    "col": "Hawai'i",
-    "st": [
-     [
-      "24",
-      "Tackles"
-     ]
-    ],
-    "desc": "OLB · 24 tackles"
+    "wt": 237,
+    "exp": 1,
+    "col": "Cincinnati",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "OLB"
    },
    {
     "u": "def",
@@ -1192,24 +1205,23 @@
    },
    {
     "u": "def",
-    "n": 47,
-    "name": "Dennis Gardeck",
-    "short": "Gardeck",
+    "n": 31,
+    "name": "Jahlani Tavai",
+    "short": "Tavai",
     "pos": "OLB",
     "role": "Outside linebacker / edge",
-    "age": 32,
-    "ht": "6'0",
-    "wt": 232,
+    "age": 30,
+    "ht": "6'2",
+    "wt": 255,
     "exp": 9,
-    "col": "Sioux Falls",
+    "col": "Hawai'i",
     "st": [
      [
-      "36",
+      "24",
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR) · Biceps",
-    "desc": "OLB · 36 tackles"
+    "desc": "OLB · 24 tackles"
    },
    {
     "u": "def",

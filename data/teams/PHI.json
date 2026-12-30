@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T23:50:48+02:00",
+  "updated": "2026-12-30T08:35:21+02:00",
   "status": "Before Week 17",
   "changes": [
    "Loss to Houston drops record to 4‑11",
@@ -686,7 +686,7 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Jeremiah Trotter Jr."
+   "bk": "Junior Colson"
   },
   {
    "u": "def",
@@ -1117,28 +1117,18 @@
    },
    {
     "u": "def",
-    "n": 54,
-    "name": "Jeremiah Trotter Jr.",
-    "short": "Trotter Jr.",
+    "n": 0,
+    "name": "Junior Colson",
+    "short": "Colson",
     "pos": "ILB",
     "role": "Inside linebacker",
     "age": 24,
-    "ht": "6'0",
-    "wt": 225,
+    "ht": "6'3",
+    "wt": 247,
     "exp": 3,
-    "col": "Clemson",
-    "st": [
-     [
-      "97",
-      "Tackles"
-     ],
-     [
-      "1.5",
-      "Sacks"
-     ]
-    ],
-    "inj": "Out · knee",
-    "desc": "ILB · 97 tackles"
+    "col": "Michigan",
+    "st": [],
+    "desc": "ILB"
    },
    {
     "u": "def",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T23:50:48+02:00",
+  "updated": "2026-12-30T08:35:21+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win moves Lions to 12‑3",
@@ -507,7 +507,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Cedrick Wilson Jr.",
+   "bk": "Tom Kennedy",
    "note": "caught 101 passes for 1,011 yards"
   },
   {
@@ -538,7 +538,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Lucky Jackson"
+   "bk": "Kendrick Law"
   },
   {
    "u": "def",
@@ -893,19 +893,19 @@
   },
   {
    "u": "st",
-   "n": 86,
-   "name": "Cedrick Wilson Jr.",
-   "short": "Wilson Jr.",
+   "n": 17,
+   "name": "Tay Martin",
+   "short": "Martin",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
-   "age": 31,
-   "ht": "6'2",
-   "wt": 205,
-   "exp": 9,
-   "col": "Boise State",
+   "age": 29,
+   "ht": "6'3",
+   "wt": 186,
+   "exp": 1,
+   "col": "Oklahoma State",
    "st": [
     [
-     "22",
+     "21",
      "Receiving yards"
     ],
     [
@@ -915,7 +915,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Tay Martin"
+   "bk": "Amon-Ra St. Brown"
   }
  ],
  "bench": {
@@ -1059,27 +1059,19 @@
    },
    {
     "u": "off",
-    "n": 17,
-    "name": "Tay Martin",
-    "short": "Martin",
+    "n": 85,
+    "name": "Tom Kennedy",
+    "short": "Kennedy",
     "pos": "WR",
     "role": "Wide receiver",
-    "age": 29,
-    "ht": "6'3",
-    "wt": 186,
-    "exp": 1,
-    "col": "Oklahoma State",
-    "st": [
-     [
-      "21",
-      "Receiving yards"
-     ],
-     [
-      "2",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 21 rec yds"
+    "age": 30,
+    "ht": "5'10",
+    "wt": 195,
+    "exp": 4,
+    "col": "Bryant",
+    "st": [],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR"
    }
   ],
   "def": [
