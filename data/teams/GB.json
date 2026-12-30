@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Lost to Chicago 19‑21, record now 8‑7",
@@ -388,7 +388,7 @@
    "st": [],
    "x": 40,
    "y": 48,
-   "bk": "Aaron Banks"
+   "bk": "Travis Glover"
   },
   {
    "u": "off",
@@ -423,7 +423,7 @@
    "inj": "Questionable · Quadriceps",
    "x": 60,
    "y": 48,
-   "bk": "Aaron Banks"
+   "bk": "Jacob Monk"
   },
   {
    "u": "off",
@@ -1002,33 +1002,33 @@
    },
    {
     "u": "off",
-    "n": 65,
-    "name": "Aaron Banks",
-    "short": "Banks",
-    "pos": "LG",
-    "role": "Left guard",
-    "age": 29,
-    "ht": "6'5",
-    "wt": 325,
-    "exp": 6,
-    "col": "Notre Dame",
-    "st": [],
-    "desc": "LG"
-   },
-   {
-    "u": "off",
     "n": 79,
     "name": "Travis Glover",
     "short": "Glover",
-    "pos": "RT",
-    "role": "Right tackle",
+    "pos": "LG",
+    "role": "Left guard",
     "age": 26,
     "ht": "6'6",
     "wt": 317,
     "exp": 3,
     "col": "Georgia State",
     "st": [],
-    "desc": "RT"
+    "desc": "LG"
+   },
+   {
+    "u": "off",
+    "n": 62,
+    "name": "Jacob Monk",
+    "short": "Monk",
+    "pos": "RG",
+    "role": "Right guard",
+    "age": 25,
+    "ht": "6'3",
+    "wt": 308,
+    "exp": 3,
+    "col": "Duke",
+    "st": [],
+    "desc": "RG"
    },
    {
     "u": "off",

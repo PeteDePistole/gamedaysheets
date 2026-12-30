@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Record fell to 8‑7 after loss to Seattle",
@@ -291,7 +291,7 @@
    ],
    "x": 50,
    "y": 70,
-   "bk": "Stetson Bennett IV",
+   "bk": "Ty Simpson",
    "note": "Completed 24 of 41 passes for 191 yards and threw two interceptions in the loss to Seattle."
   },
   {
@@ -700,6 +700,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 80,
    "y": 40,
    "bk": "Wesley Bailey"
@@ -894,27 +895,18 @@
   "off": [
    {
     "u": "off",
-    "n": 13,
-    "name": "Stetson Bennett IV",
-    "short": "Bennett IV",
+    "n": 15,
+    "name": "Ty Simpson",
+    "short": "Simpson",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 29,
-    "ht": "5'11",
-    "wt": 192,
-    "exp": 3,
-    "col": "Georgia",
-    "st": [
-     [
-      "13",
-      "Passing yards"
-     ],
-     [
-      "9",
-      "Rushing yards"
-     ]
-    ],
-    "desc": "QB · 13 pass yds"
+    "age": 24,
+    "ht": "6'1",
+    "wt": 211,
+    "exp": 0,
+    "col": "Alabama",
+    "st": [],
+    "desc": "QB"
    },
    {
     "u": "off",
@@ -1254,7 +1246,7 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable · Elbow",
+    "inj": "Questionable",
     "desc": "CB · 32 tackles"
    }
   ],

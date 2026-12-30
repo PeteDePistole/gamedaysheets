@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Record fell to 1‑14 after the loss to the Chargers",
@@ -322,6 +322,7 @@
      "Receiving yards"
     ]
    ],
+   "inj": "Questionable · Ankle",
    "x": 62,
    "y": 71,
    "bk": "Kaytron Allen",
@@ -767,6 +768,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Groin",
    "x": 64,
    "y": 76,
    "bk": "Zayne Anderson"
@@ -793,6 +795,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Elbow",
    "x": 36,
    "y": 80,
    "bk": "Kyle Louis"
@@ -1060,7 +1063,7 @@
       "Receptions"
      ]
     ],
-    "inj": "Questionable · Groin",
+    "inj": "Questionable",
     "desc": "WR · 6 rec yds"
    }
   ],
@@ -1168,6 +1171,7 @@
       "Tackles"
      ]
     ],
+    "inj": "Questionable · Hip",
     "desc": "OLB · 25 tackles"
    },
    {

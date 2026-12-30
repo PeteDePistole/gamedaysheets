@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Improved to 7-7-1 after beating Minnesota 17-10",
@@ -402,7 +402,7 @@
    "exp": 10,
    "col": "Duke",
    "st": [],
-   "inj": "Questionable · Elbow",
+   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Nick Allegretti"
@@ -468,7 +468,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Illness",
    "x": 7,
    "y": 46,
    "bk": "Van Jefferson",
@@ -1261,7 +1261,6 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable",
     "desc": "OLB · 36 tackles",
     "note": "Intercepted Kirk Cousins at the 1‑yard line to seal the win"
    },

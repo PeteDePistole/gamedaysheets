@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Loss to Jacksonville drops record to 5‑10",
@@ -373,6 +373,7 @@
    "exp": 3,
    "col": "Oklahoma",
    "st": [],
+   "inj": "Questionable · Shoulder",
    "x": 30,
    "y": 48,
    "bk": "Drew Shelton"
@@ -560,6 +561,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Ribs",
    "x": 36,
    "y": 40,
    "bk": "Zacch Pickens"
@@ -900,7 +902,7 @@
    ],
    "x": 50,
    "y": 14,
-   "bk": "Jonathan Mingo"
+   "bk": "Caleb Downs"
   }
  ],
  "bench": {
@@ -951,6 +953,7 @@
       "Receiving yards"
      ]
     ],
+    "inj": "Questionable · Knee",
     "desc": "RB · 184 rush yds"
    },
    {
@@ -1044,6 +1047,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Out",
     "desc": "WR · 53 rec yds"
    },
    {
@@ -1226,6 +1230,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable · Illness",
     "desc": "OLB · 23 tackles"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win over Indianapolis moves Bengals to 10‑5",
@@ -423,7 +423,7 @@
    "exp": 8,
    "col": "Kansas State",
    "st": [],
-   "inj": "Questionable · illness",
+   "inj": "Out · illness",
    "x": 60,
    "y": 48,
    "bk": "Jalen Rivers"
@@ -531,7 +531,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Mitchell Tinsley"
+   "bk": "–"
   },
   {
    "u": "def",
@@ -713,7 +713,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · neck",
+   "inj": "Out · neck",
    "x": 70,
    "y": 58,
    "bk": "Oren Burks"
@@ -736,7 +736,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 7,
    "y": 40,
    "bk": "Tacario Davis"
@@ -965,7 +965,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · knee",
     "desc": "RB · 456 rush yds",
     "note": "Career‑high 137 rushing yards and two TDs, first 20‑plus‑yard run of the season."
    },
@@ -1069,30 +1068,6 @@
      ]
     ],
     "desc": "WR · 49 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 82,
-    "name": "Mitchell Tinsley",
-    "short": "Tinsley",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 27,
-    "ht": "6'1",
-    "wt": 205,
-    "exp": 3,
-    "col": "Penn State",
-    "st": [
-     [
-      "64",
-      "Receiving yards"
-     ],
-     [
-      "6",
-      "Receptions"
-     ]
-    ],
-    "desc": "WR · 64 rec yds"
    }
   ],
   "def": [
@@ -1118,7 +1093,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out · Shoulder",
     "desc": "DE · 21 tackles"
    },
    {
@@ -1179,7 +1154,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Doubtful",
+    "inj": "Out · Knee",
     "desc": "DE · 2.0 sacks"
    },
    {
@@ -1220,7 +1195,6 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Calf",
     "desc": "MLB · 23 tackles"
    },
    {

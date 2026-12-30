@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat the Titans 16‑10 to improve to 6‑9",
@@ -556,6 +556,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Toe",
    "x": 36,
    "y": 40,
    "bk": "Brandon Cleveland"
@@ -970,7 +971,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Concussion",
     "desc": "RB · 509 rush yds"
    },
    {
@@ -999,7 +1000,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Concussion",
     "desc": "TE · 170 rec yds"
    },
    {

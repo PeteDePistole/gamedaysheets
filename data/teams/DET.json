@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win moves Lions to 12‑3",
@@ -325,7 +325,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · hip",
    "x": 62,
    "y": 71,
    "bk": "Sione Vaki",
@@ -375,6 +374,7 @@
    "exp": 6,
    "col": "Missouri",
    "st": [],
+   "inj": "Questionable · Ankle",
    "x": 30,
    "y": 48,
    "bk": "Kelvin Beachum"
@@ -970,6 +970,7 @@
       "Receiving yards"
      ]
     ],
+    "inj": "Questionable · Ribs",
     "desc": "RB · 277 rush yds"
    },
    {
@@ -1009,6 +1010,7 @@
     "exp": 14,
     "col": "SMU",
     "st": [],
+    "inj": "Questionable · Triceps",
     "desc": "LT"
    },
    {
@@ -1054,7 +1056,7 @@
     "exp": 3,
     "col": "Georgia Tech",
     "st": [],
-    "inj": "Questionable · Knee - Meniscus",
+    "inj": "Questionable",
     "desc": "RT"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Bucky Irving remains out (personal reasons/ankle)",
@@ -657,7 +657,7 @@
    ],
    "x": 40,
    "y": 56,
-   "bk": "SirVocea Dennis"
+   "bk": "Caden Fordham"
   },
   {
    "u": "def",
@@ -679,7 +679,7 @@
    ],
    "x": 60,
    "y": 56,
-   "bk": "Caden Fordham"
+   "bk": "SirVocea Dennis"
   },
   {
    "u": "def",
@@ -1176,7 +1176,23 @@
       "Interceptions"
      ]
     ],
+    "inj": "Questionable · Illness",
     "desc": "OLB · 16 tackles"
+   },
+   {
+    "u": "def",
+    "n": 46,
+    "name": "Caden Fordham",
+    "short": "Fordham",
+    "pos": "ILB",
+    "role": "Inside linebacker",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 223,
+    "exp": 0,
+    "col": "NC State",
+    "st": [],
+    "desc": "ILB"
    },
    {
     "u": "def",
@@ -1200,21 +1216,6 @@
    },
    {
     "u": "def",
-    "n": 46,
-    "name": "Caden Fordham",
-    "short": "Fordham",
-    "pos": "ILB",
-    "role": "Inside linebacker",
-    "age": 24,
-    "ht": "6'1",
-    "wt": 223,
-    "exp": 0,
-    "col": "NC State",
-    "st": [],
-    "desc": "ILB"
-   },
-   {
-    "u": "def",
     "n": 51,
     "name": "David Walker",
     "short": "Walker",
@@ -1235,7 +1236,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
     "desc": "OLB · 36 tackles"
    },
    {

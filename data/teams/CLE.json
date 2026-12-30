@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Lost to Baltimore 20-23 in OT, record now 8-7",
@@ -407,6 +407,7 @@
    "exp": 8,
    "col": "Mississippi State",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 48,
    "bk": "Luke Wypler"
@@ -441,6 +442,7 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones"
@@ -586,6 +588,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 42,
    "y": 40,
    "bk": "Adin Huntington",
@@ -613,7 +616,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Sam Kamara",
@@ -641,6 +644,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 74,
    "y": 40,
    "bk": "Sam Williams"
@@ -667,6 +671,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 30,
    "y": 58,
    "bk": "Jeremiah Owusu-Koramoah"
@@ -772,6 +777,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "Daniel Thomas"
@@ -802,6 +808,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Emmanuel McNeil-Warren"
@@ -828,7 +835,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Doubtful",
    "x": 93,
    "y": 40,
    "bk": "Mekhi Blackmon",

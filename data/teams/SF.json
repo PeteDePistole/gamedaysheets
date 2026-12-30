@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Lost to Chiefs 9‑20, record now 13‑2",
@@ -424,7 +424,7 @@
    "exp": 3,
    "col": "Kansas",
    "st": [],
-   "inj": "Questionable · Knee",
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Austen Pleasants"
@@ -472,7 +472,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Achilles",
    "x": 7,
    "y": 46,
    "bk": "Demarcus Robinson"
@@ -562,7 +562,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Romello Height",
+   "bk": "Khalid Kareem",
    "note": "Posted 28 tackles and 4.5 sacks this season."
   },
   {
@@ -832,7 +832,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · Right Knee - MCL",
+   "inj": "Questionable",
    "x": 93,
    "y": 40,
    "bk": "Nate Hobbs"
@@ -1118,28 +1118,23 @@
   "def": [
    {
     "u": "def",
-    "n": 94,
-    "name": "Romello Height",
-    "short": "Height",
+    "n": 47,
+    "name": "Khalid Kareem",
+    "short": "Kareem",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 25,
-    "ht": "6'2",
-    "wt": 239,
-    "exp": 0,
-    "col": "Texas Tech",
+    "age": 28,
+    "ht": "6'4",
+    "wt": 268,
+    "exp": 4,
+    "col": "Notre Dame",
     "st": [
      [
-      "16",
+      "12",
       "Tackles"
-     ],
-     [
-      "1.5",
-      "Sacks"
      ]
     ],
-    "inj": "Out · Knee - MCL",
-    "desc": "DE · 16 tackles"
+    "desc": "DE · 12 tackles"
    },
    {
     "u": "def",
@@ -1207,7 +1202,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Questionable",
     "desc": "DE · 20 tackles"
    },
    {

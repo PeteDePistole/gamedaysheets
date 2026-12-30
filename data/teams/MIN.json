@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Lost to Washington 10-17, dropping to 10-5",
@@ -581,6 +581,7 @@
      "Tackles"
     ]
    ],
+   "inj": "Questionable",
    "x": 50,
    "y": 40,
    "bk": "Domonique Orange"
@@ -607,6 +608,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "Tyrion Ingram-Dawkins",
@@ -1014,6 +1016,7 @@
     "exp": 4,
     "col": "UConn",
     "st": [],
+    "inj": "Questionable · Knee",
     "desc": "LT"
    },
    {
@@ -1162,6 +1165,7 @@
       "Sacks"
      ]
     ],
+    "inj": "Questionable · Ankle",
     "desc": "DE · 33 tackles"
    },
    {

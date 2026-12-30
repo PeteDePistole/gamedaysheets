@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat Green Bay 21‑19 to improve to 12‑3",
@@ -437,6 +437,7 @@
    "exp": 4,
    "col": "Tennessee",
    "st": [],
+   "inj": "Questionable · Back",
    "x": 70,
    "y": 48,
    "bk": "–"
@@ -740,6 +741,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Illness",
    "x": 7,
    "y": 40,
    "bk": "Josh Blackwell",
@@ -771,6 +773,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Hamstring",
    "x": 64,
    "y": 76,
    "bk": "Skyler Thomas"
@@ -1002,6 +1005,7 @@
       "Receptions"
      ]
     ],
+    "inj": "Questionable · Abdomen",
     "desc": "TE · 171 rec yds"
    },
    {

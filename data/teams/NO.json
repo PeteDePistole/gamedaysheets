@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T19:03:17+02:00",
+  "updated": "2026-12-31T01:40:01+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat Arizona 41-16 to improve to 5-10",
@@ -262,38 +262,38 @@
  "players": [
   {
    "u": "off",
-   "n": 6,
-   "name": "Tyler Shough",
-   "short": "Shough",
+   "n": 2,
+   "name": "Spencer Rattler",
+   "short": "Rattler",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 27,
-   "ht": "6'5",
-   "wt": 219,
-   "exp": 2,
-   "col": "Louisville",
+   "age": 26,
+   "ht": "6'0",
+   "wt": 211,
+   "exp": 3,
+   "col": "South Carolina",
    "st": [
     [
-     "2,633",
+     "975",
      "Passing yards"
     ],
     [
-     "17",
+     "8",
      "Passing TDs"
     ],
     [
-     "9",
+     "4",
      "Interceptions"
     ],
     [
-     "238",
+     "65",
      "Rushing yards"
     ]
    ],
-   "inj": "Out · Shoulder – AC joint",
    "x": 50,
    "y": 70,
-   "bk": "Spencer Rattler"
+   "bk": "Zach Wilson",
+   "note": "Completed 18 of 27 passes for 293 yards and three TDs vs. Arizona"
   },
   {
    "u": "off",
@@ -390,6 +390,7 @@
    "exp": 8,
    "col": "Wisconsin",
    "st": [],
+   "inj": "Questionable · Elbow",
    "x": 40,
    "y": 48,
    "bk": "Jeremiah Wright"
@@ -901,7 +902,7 @@
      "Receptions"
     ]
    ],
-   "inj": "Doubtful · Knee",
+   "inj": "Questionable · Knee",
    "x": 50,
    "y": 14,
    "bk": "Jalen Moreno-Cropper"
@@ -911,36 +912,18 @@
   "off": [
    {
     "u": "off",
-    "n": 2,
-    "name": "Spencer Rattler",
-    "short": "Rattler",
+    "n": 11,
+    "name": "Zach Wilson",
+    "short": "Wilson",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 26,
-    "ht": "6'0",
-    "wt": 211,
-    "exp": 3,
-    "col": "South Carolina",
-    "st": [
-     [
-      "975",
-      "Passing yards"
-     ],
-     [
-      "8",
-      "Passing TDs"
-     ],
-     [
-      "4",
-      "Interceptions"
-     ],
-     [
-      "65",
-      "Rushing yards"
-     ]
-    ],
-    "desc": "QB · 975 pass yds",
-    "note": "Completed 18 of 27 passes for 293 yards and three TDs vs. Arizona"
+    "age": 27,
+    "ht": "6'2",
+    "wt": 214,
+    "exp": 6,
+    "col": "BYU",
+    "st": [],
+    "desc": "QB"
    },
    {
     "u": "off",
@@ -972,6 +955,7 @@
       "Receiving yards"
      ]
     ],
+    "inj": "Questionable · Illness",
     "desc": "RB · 349 rush yds",
     "note": "Rushed for 349 yards and scored two TDs vs. Arizona"
    },
