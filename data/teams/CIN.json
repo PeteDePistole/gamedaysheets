@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T08:28:34+02:00",
+  "updated": "2026-12-31T17:54:24+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win over Indianapolis moves Bengals to 10‑5",
@@ -412,20 +412,21 @@
   },
   {
    "u": "off",
-   "n": 74,
-   "name": "Jalen Rivers",
-   "short": "Rivers",
+   "n": 66,
+   "name": "Dalton Risner",
+   "short": "Risner",
    "pos": "RG",
    "role": "Right guard",
-   "age": 24,
+   "age": 31,
    "ht": "6'5",
-   "wt": 319,
-   "exp": 2,
-   "col": "Miami",
+   "wt": 312,
+   "exp": 8,
+   "col": "Kansas State",
    "st": [],
+   "inj": "Out · illness",
    "x": 60,
    "y": 48,
-   "bk": "Jacob Bayer"
+   "bk": "Jalen Rivers"
   },
   {
    "u": "off",
@@ -1012,6 +1013,21 @@
    },
    {
     "u": "off",
+    "n": 74,
+    "name": "Jalen Rivers",
+    "short": "Rivers",
+    "pos": "LG",
+    "role": "Left guard",
+    "age": 24,
+    "ht": "6'5",
+    "wt": 319,
+    "exp": 2,
+    "col": "Miami",
+    "st": [],
+    "desc": "LG"
+   },
+   {
+    "u": "off",
     "n": 65,
     "name": "Connor Lew",
     "short": "Lew",
@@ -1024,21 +1040,6 @@
     "col": "Auburn",
     "st": [],
     "desc": "C"
-   },
-   {
-    "u": "off",
-    "n": 69,
-    "name": "Jacob Bayer",
-    "short": "Bayer",
-    "pos": "RG",
-    "role": "Right guard",
-    "age": 24,
-    "ht": "6'3",
-    "wt": 310,
-    "exp": 1,
-    "col": "Arkansas State",
-    "st": [],
-    "desc": "RG"
    },
    {
     "u": "off",

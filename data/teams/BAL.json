@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T08:28:34+02:00",
+  "updated": "2026-12-31T17:54:24+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat CLE 23‑20 in OT to improve to 5‑9‑1",
@@ -365,20 +365,22 @@
   },
   {
    "u": "off",
-   "n": 76,
-   "name": "Carson Vinson",
-   "short": "Vinson",
+   "n": 79,
+   "name": "Ronnie Stanley",
+   "short": "Stanley",
    "pos": "LT",
    "role": "Left tackle",
-   "age": 25,
-   "ht": "6'7",
-   "wt": 320,
-   "exp": 2,
-   "col": "Alabama A&M",
+   "age": 32,
+   "ht": "6'6",
+   "wt": 310,
+   "exp": 11,
+   "col": "Notre Dame",
    "st": [],
+   "inj": "Out · Ankle",
    "x": 30,
    "y": 48,
-   "bk": "Ronnie Stanley"
+   "bk": "Carson Vinson",
+   "note": "Left tackle now listed as questionable."
   },
   {
    "u": "off",
@@ -446,7 +448,7 @@
    "st": [],
    "x": 70,
    "y": 48,
-   "bk": "Chuma Edoga"
+   "bk": "Carson Vinson"
   },
   {
    "u": "off",
@@ -985,20 +987,18 @@
    },
    {
     "u": "off",
-    "n": 79,
-    "name": "Ronnie Stanley",
-    "short": "Stanley",
+    "n": 76,
+    "name": "Carson Vinson",
+    "short": "Vinson",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 32,
-    "ht": "6'6",
-    "wt": 310,
-    "exp": 11,
-    "col": "Notre Dame",
+    "age": 25,
+    "ht": "6'7",
+    "wt": 320,
+    "exp": 2,
+    "col": "Alabama A&M",
     "st": [],
-    "inj": "Out · Ankle",
-    "desc": "LT",
-    "note": "Left tackle now listed as questionable."
+    "desc": "LT"
    },
    {
     "u": "off",
