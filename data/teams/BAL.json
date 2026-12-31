@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T19:14:56+02:00",
+  "updated": "2027-01-01T01:38:59+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat CLE 23‑20 in OT to improve to 5‑9‑1",
@@ -505,7 +505,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Rashod Bateman"
+   "bk": "Gage Larvadain"
   },
   {
    "u": "off",
@@ -535,7 +535,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Devontez Walker",
+   "bk": "Rashod Bateman",
    "note": "Caught his first career TD pass in week 16."
   },
   {
@@ -750,7 +750,7 @@
    ],
    "x": 7,
    "y": 44,
-   "bk": "T.J. Tampa"
+   "bk": "T.J. Tampa Jr."
   },
   {
    "u": "def",
@@ -1032,6 +1032,30 @@
    },
    {
     "u": "off",
+    "n": 82,
+    "name": "Gage Larvadain",
+    "short": "Larvadain",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 23,
+    "ht": "5'8",
+    "wt": 171,
+    "exp": 2,
+    "col": "South Carolina",
+    "st": [
+     [
+      "6",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "desc": "WR · 6 rec yds"
+   },
+   {
+    "u": "off",
     "n": 7,
     "name": "Rashod Bateman",
     "short": "Bateman",
@@ -1058,35 +1082,6 @@
     ],
     "inj": "Out",
     "desc": "WR · 403 rec yds"
-   },
-   {
-    "u": "off",
-    "n": 81,
-    "name": "Devontez Walker",
-    "short": "Walker",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 25,
-    "ht": "6'1",
-    "wt": 198,
-    "exp": 3,
-    "col": "North Carolina",
-    "st": [
-     [
-      "179",
-      "Receiving yards"
-     ],
-     [
-      "7",
-      "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
-     ]
-    ],
-    "inj": "Injured reserve (IR)",
-    "desc": "WR · 179 rec yds"
    }
   ],
   "def": [
@@ -1233,8 +1228,8 @@
    {
     "u": "def",
     "n": 27,
-    "name": "T.J. Tampa",
-    "short": "Tampa",
+    "name": "T.J. Tampa Jr.",
+    "short": "Tampa Jr.",
     "pos": "CB",
     "role": "Cornerback",
     "age": 24,

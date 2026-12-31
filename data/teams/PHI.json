@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T19:14:56+02:00",
+  "updated": "2027-01-01T01:38:59+02:00",
   "status": "Before Week 17",
   "changes": [
    "Loss to Houston drops record to 4‑11",
@@ -418,7 +418,6 @@
    "exp": 4,
    "col": "Alabama",
    "st": [],
-   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Micah Morris"
@@ -466,7 +465,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Calf",
    "x": 7,
    "y": 46,
    "bk": "Elijah Moore",
@@ -532,7 +531,7 @@
    "inj": "Questionable · knee",
    "x": 19,
    "y": 54,
-   "bk": "Dontayvion Wicks"
+   "bk": "Emmanuel Henderson Jr."
   },
   {
    "u": "def",
@@ -641,7 +640,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Elbow",
+   "inj": "Questionable",
    "x": 20,
    "y": 40,
    "bk": "Mason Reiger",
@@ -691,7 +690,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Neck",
    "x": 60,
    "y": 56,
    "bk": "Junior Colson"
@@ -743,26 +741,25 @@
   },
   {
    "u": "def",
-   "n": 29,
-   "name": "Marcus Epps",
-   "short": "Epps",
+   "n": 38,
+   "name": "Cole Wisniewski",
+   "short": "Wisniewski",
    "pos": "SS",
    "role": "Strong safety",
-   "age": 30,
-   "ht": "6'0",
-   "wt": 198,
-   "exp": 8,
-   "col": "Wyoming",
+   "age": 24,
+   "ht": "6'3",
+   "wt": 219,
+   "exp": 0,
+   "col": "Texas Tech",
    "st": [
     [
-     "43",
+     "17",
      "Tackles"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 74,
-   "bk": "Cole Wisniewski"
+   "bk": "Marcus Epps"
   },
   {
    "u": "def",
@@ -1173,28 +1170,28 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
     "desc": "CB · 41 tackles"
    },
    {
     "u": "def",
-    "n": 38,
-    "name": "Cole Wisniewski",
-    "short": "Wisniewski",
+    "n": 29,
+    "name": "Marcus Epps",
+    "short": "Epps",
     "pos": "SS",
     "role": "Strong safety",
-    "age": 24,
-    "ht": "6'3",
-    "wt": 219,
-    "exp": 0,
-    "col": "Texas Tech",
+    "age": 30,
+    "ht": "6'0",
+    "wt": 198,
+    "exp": 8,
+    "col": "Wyoming",
     "st": [
      [
-      "17",
+      "43",
       "Tackles"
      ]
     ],
-    "desc": "SS · 17 tackles"
+    "inj": "Injured reserve (IR) · Shoulder",
+    "desc": "SS · 43 tackles"
    }
   ],
   "st": []

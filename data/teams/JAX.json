@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T19:14:56+02:00",
+  "updated": "2027-01-01T01:38:59+02:00",
   "status": "Before Week 17",
   "changes": [
    "Jaguars beat Dallas 30-24 to improve to 11-4",
@@ -373,7 +373,7 @@
    "exp": 2,
    "col": "West Virginia",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Out · Ankle",
    "x": 30,
    "y": 48,
    "bk": "Patrick Mekari"
@@ -442,7 +442,6 @@
    "exp": 5,
    "col": "Minnesota",
    "st": [],
-   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Patrick Mekari"
@@ -535,7 +534,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · hamstring",
+   "inj": "Out · hamstring",
    "x": 19,
    "y": 54,
    "bk": "CJ Williams",
@@ -775,7 +774,7 @@
    "inj": "Questionable · concussion",
    "x": 64,
    "y": 76,
-   "bk": "Kaevon Merriweather",
+   "bk": "Caleb Ransaw",
    "note": "33 tackles and 1 sack from safety"
   },
   {
@@ -905,7 +904,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 50,
    "y": 14,
    "bk": "Parker Washington"
@@ -999,7 +997,6 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Illness",
     "desc": "TE · 200 rec yds"
    },
    {
@@ -1226,23 +1223,23 @@
    },
    {
     "u": "def",
-    "n": 26,
-    "name": "Kaevon Merriweather",
-    "short": "Merriweather",
+    "n": 27,
+    "name": "Caleb Ransaw",
+    "short": "Ransaw",
     "pos": "SS",
     "role": "Strong safety",
-    "age": 27,
+    "age": 24,
     "ht": "6'0",
-    "wt": 212,
-    "exp": 4,
-    "col": "Iowa",
+    "wt": 196,
+    "exp": 2,
+    "col": "Tulane",
     "st": [
      [
-      "16",
+      "18",
       "Tackles"
      ]
     ],
-    "desc": "SS · 16 tackles"
+    "desc": "SS · 18 tackles"
    }
   ],
   "st": []

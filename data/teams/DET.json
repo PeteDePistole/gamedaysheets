@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T19:14:56+02:00",
+  "updated": "2027-01-01T01:38:59+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win moves Lions to 12‑3",
@@ -325,6 +325,7 @@
      "Receiving yards"
     ]
    ],
+   "inj": "Questionable · hip",
    "x": 62,
    "y": 71,
    "bk": "Sione Vaki",
@@ -374,7 +375,7 @@
    "exp": 6,
    "col": "Missouri",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable",
    "x": 30,
    "y": 48,
    "bk": "Kelvin Beachum"
@@ -443,7 +444,6 @@
    "exp": 0,
    "col": "Clemson",
    "st": [],
-   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Devin Cochran"
@@ -637,6 +637,7 @@
      "Sacks"
     ]
    ],
+   "inj": "Questionable · Back",
    "x": 74,
    "y": 40,
    "bk": "Tyler Lacy",
@@ -786,7 +787,7 @@
    ],
    "x": 64,
    "y": 76,
-   "bk": "Brian Branch"
+   "bk": "Thomas Harper"
   },
   {
    "u": "def",
@@ -1010,7 +1011,7 @@
     "exp": 14,
     "col": "SMU",
     "st": [],
-    "inj": "Questionable · Triceps",
+    "inj": "Questionable",
     "desc": "LT"
    },
    {
@@ -1056,7 +1057,6 @@
     "exp": 3,
     "col": "Georgia Tech",
     "st": [],
-    "inj": "Questionable",
     "desc": "RT"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T19:14:56+02:00",
+  "updated": "2027-01-01T01:38:59+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat Green Bay 21‑19 to improve to 12‑3",
@@ -437,7 +437,7 @@
    "exp": 4,
    "col": "Tennessee",
    "st": [],
-   "inj": "Questionable · Back",
+   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "–"
@@ -741,7 +741,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 7,
    "y": 40,
    "bk": "Josh Blackwell",
@@ -773,7 +772,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Hamstring",
+   "inj": "Questionable",
    "x": 64,
    "y": 76,
    "bk": "Skyler Thomas"
@@ -804,6 +803,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Illness",
    "x": 36,
    "y": 80,
    "bk": "Coby Bryant"
@@ -1036,6 +1036,7 @@
     "exp": 8,
     "col": "NC State",
     "st": [],
+    "inj": "Questionable · Elbow",
     "desc": "C"
    },
    {
