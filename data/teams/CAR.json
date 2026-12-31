@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T01:40:01+02:00",
+  "updated": "2026-12-31T08:28:34+02:00",
   "status": "Before Week 17",
   "changes": [
    "Panthers improved to 9‑6 after beating Pittsburgh 16‑6",
@@ -387,7 +387,6 @@
    "exp": 5,
    "col": "NC State",
    "st": [],
-   "inj": "Questionable · – right knee",
    "x": 40,
    "y": 48,
    "bk": "Damien Lewis"
@@ -1003,7 +1002,7 @@
     "short": "Forsythe",
     "pos": "LT",
     "role": "Left tackle",
-    "age": 28,
+    "age": 29,
     "ht": "6'8",
     "wt": 307,
     "exp": 6,
@@ -1040,6 +1039,7 @@
     "exp": 2,
     "col": "South Carolina",
     "st": [],
+    "inj": "Questionable · Ankle",
     "desc": "C"
    },
    {
