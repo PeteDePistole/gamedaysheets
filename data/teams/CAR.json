@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Panthers improved to 9‑6 after beating Pittsburgh 16‑6",
@@ -387,7 +387,7 @@
    "exp": 7,
    "col": "LSU",
    "st": [],
-   "inj": "Doubtful · – right knee MCL",
+   "inj": "Out · – right knee MCL",
    "x": 40,
    "y": 48,
    "bk": "Torricelli Simpkins III"
@@ -630,7 +630,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · – ankle",
    "x": 20,
    "y": 40,
    "bk": "Trevis Gipson"
@@ -993,7 +992,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · – knee",
+    "inj": "Out · – knee",
     "desc": "TE · 410 rec yds"
    },
    {
@@ -1024,7 +1023,7 @@
     "exp": 2,
     "col": "South Carolina",
     "st": [],
-    "inj": "Questionable · Ankle",
+    "inj": "Out · Ankle",
     "desc": "LG"
    },
    {

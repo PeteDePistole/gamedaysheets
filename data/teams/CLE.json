@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Lost to Baltimore 20-23 in OT, record now 8-7",
@@ -407,7 +407,6 @@
    "exp": 8,
    "col": "Mississippi State",
    "st": [],
-   "inj": "Questionable",
    "x": 50,
    "y": 48,
    "bk": "Luke Wypler"
@@ -442,7 +441,6 @@
    "exp": 8,
    "col": "Alabama State",
    "st": [],
-   "inj": "Questionable · Knee",
    "x": 70,
    "y": 48,
    "bk": "Dawand Jones"
@@ -504,7 +502,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Hamstring",
    "x": 93,
    "y": 46,
    "bk": "Malachi Corley",
@@ -589,7 +586,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 42,
    "y": 40,
    "bk": "Adin Huntington",
@@ -617,7 +613,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 58,
    "y": 40,
    "bk": "Sam Kamara",
@@ -645,7 +640,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 74,
    "y": 40,
    "bk": "Sam Williams"
@@ -777,7 +771,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ribs",
    "x": 64,
    "y": 76,
    "bk": "Daniel Thomas"
@@ -808,7 +802,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 36,
    "y": 80,
    "bk": "Emmanuel McNeil-Warren"
@@ -835,7 +828,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Doubtful",
+   "inj": "Out · Knee",
    "x": 93,
    "y": 40,
    "bk": "Mekhi Blackmon",
@@ -994,6 +987,7 @@
       "Receiving TDs"
      ]
     ],
+    "inj": "Questionable · Illness",
     "desc": "TE · 53 rec yds"
    },
    {

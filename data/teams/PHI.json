@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Loss to Houston drops record to 4‑11",
@@ -365,7 +365,7 @@
    "wt": 365,
    "exp": 9,
    "st": [],
-   "inj": "Questionable",
+   "inj": "Out · Knee",
    "x": 30,
    "y": 48,
    "bk": "John Ojukwu"
@@ -383,7 +383,6 @@
    "exp": 6,
    "col": "Alabama",
    "st": [],
-   "inj": "Questionable",
    "x": 40,
    "y": 48,
    "bk": "Willie Lampkin"
@@ -465,7 +464,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out",
    "x": 7,
    "y": 46,
    "bk": "Elijah Moore",
@@ -585,7 +584,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Neck",
+   "inj": "Doubtful",
    "x": 50,
    "y": 40,
    "bk": "Zion Wilson",
@@ -613,7 +612,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "–"
@@ -640,7 +638,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Elbow",
    "x": 20,
    "y": 40,
    "bk": "Mason Reiger",
@@ -809,7 +806,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Out · Shoulder",
    "x": 93,
    "y": 44,
    "bk": "Kelee Ringo"
@@ -943,7 +940,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Abdomen",
+    "inj": "Out · Abdomen",
     "desc": "RB · 160 rush yds"
    },
    {
@@ -1190,7 +1187,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Injured reserve (IR) · Shoulder",
+    "inj": "Injured reserve (IR)",
     "desc": "SS · 43 tackles"
    }
   ],

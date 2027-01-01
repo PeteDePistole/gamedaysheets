@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win moves Lions to 12‑3",
@@ -637,7 +637,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Back",
+   "inj": "Questionable",
    "x": 74,
    "y": 40,
    "bk": "Tyler Lacy",
@@ -815,6 +815,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Out · Personal",
    "x": 36,
    "y": 80,
    "bk": "Andre Cisco"
@@ -1011,7 +1012,7 @@
     "exp": 14,
     "col": "SMU",
     "st": [],
-    "inj": "Questionable",
+    "inj": "Out · Triceps",
     "desc": "LT"
    },
    {

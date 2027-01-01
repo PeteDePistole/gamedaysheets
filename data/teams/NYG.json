@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Giants fell to 8-6-1 after the loss at Detroit",
@@ -261,23 +261,23 @@
  "players": [
   {
    "u": "off",
-   "n": 18,
-   "name": "J.J. McCarthy",
-   "short": "McCarthy",
+   "n": 19,
+   "name": "Jameis Winston",
+   "short": "Winston",
    "pos": "QB",
    "role": "Quarterback",
-   "age": 23,
-   "ht": "6'3",
-   "wt": 219,
-   "exp": 3,
-   "col": "Michigan",
+   "age": 32,
+   "ht": "6'4",
+   "wt": 231,
+   "exp": 12,
+   "col": "Florida State",
    "st": [
     [
-     "2,075",
+     "1,054",
      "Passing yards"
     ],
     [
-     "9",
+     "8",
      "Passing TDs"
     ],
     [
@@ -285,15 +285,13 @@
      "Interceptions"
     ],
     [
-     "154",
+     "75",
      "Rushing yards"
     ]
    ],
-   "inj": "Out · hand",
    "x": 50,
    "y": 70,
-   "bk": "Jameis Winston",
-   "note": "Converted a fourth-and-18 with a 21‑yard pass to Isaiah Likely after returning from injury"
+   "bk": "Carson Wentz"
   },
   {
    "u": "off",
@@ -391,7 +389,6 @@
    "exp": 7,
    "col": "Michigan",
    "st": [],
-   "inj": "Questionable · (knee)",
    "x": 40,
    "y": 48,
    "bk": "Josh Sills"
@@ -426,7 +423,7 @@
    "exp": 0,
    "col": "Miami",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Out · Knee",
    "x": 60,
    "y": 48,
    "bk": "Josh Sills"
@@ -531,7 +528,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · (knee)",
    "x": 19,
    "y": 54,
    "bk": "Calvin Austin III"
@@ -825,7 +821,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable",
    "x": 93,
    "y": 44,
    "bk": "Colton Hood"
@@ -916,35 +911,18 @@
   "off": [
    {
     "u": "off",
-    "n": 19,
-    "name": "Jameis Winston",
-    "short": "Winston",
+    "n": 11,
+    "name": "Carson Wentz",
+    "short": "Wentz",
     "pos": "QB",
     "role": "Quarterback",
-    "age": 32,
-    "ht": "6'4",
-    "wt": 231,
-    "exp": 12,
-    "col": "Florida State",
-    "st": [
-     [
-      "1,054",
-      "Passing yards"
-     ],
-     [
-      "8",
-      "Passing TDs"
-     ],
-     [
-      "6",
-      "Interceptions"
-     ],
-     [
-      "75",
-      "Rushing yards"
-     ]
-    ],
-    "desc": "QB · 1,054 pass yds"
+    "age": 34,
+    "ht": "6'5",
+    "wt": 237,
+    "exp": 11,
+    "col": "North Dakota State",
+    "st": [],
+    "desc": "QB"
    },
    {
     "u": "off",
@@ -1230,7 +1208,7 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Doubtful · Hip",
     "desc": "OLB · 2.0 sacks"
    },
    {
@@ -1246,6 +1224,7 @@
     "exp": 2,
     "col": "Oklahoma State",
     "st": [],
+    "inj": "Out · Calf",
     "desc": "CB"
    }
   ],

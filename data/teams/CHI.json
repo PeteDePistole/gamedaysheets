@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat Green Bay 21‑19 to improve to 12‑3",
@@ -419,7 +419,6 @@
    "exp": 7,
    "col": "Ohio State",
    "st": [],
-   "inj": "Questionable · back",
    "x": 60,
    "y": 48,
    "bk": "Luke Newman"
@@ -437,7 +436,7 @@
    "exp": 4,
    "col": "Tennessee",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Back",
    "x": 70,
    "y": 48,
    "bk": "–"
@@ -772,7 +771,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Hamstring",
    "x": 64,
    "y": 76,
    "bk": "Skyler Thomas"
@@ -803,7 +801,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Illness",
    "x": 36,
    "y": 80,
    "bk": "Coby Bryant"
@@ -1036,7 +1033,6 @@
     "exp": 8,
     "col": "NC State",
     "st": [],
-    "inj": "Questionable · Elbow",
     "desc": "C"
    },
    {
@@ -1244,7 +1240,7 @@
     "exp": 5,
     "col": "Texas A&M",
     "st": [],
-    "inj": "Questionable · hamstring",
+    "inj": "Out · hamstring",
     "desc": "OLB"
    },
    {

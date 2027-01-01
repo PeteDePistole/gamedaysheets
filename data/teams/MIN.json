@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Lost to Washington 10-17, dropping to 10-5",
@@ -392,6 +392,7 @@
    "exp": 2,
    "col": "Wisconsin",
    "st": [],
+   "inj": "Questionable · Knee",
    "x": 40,
    "y": 48,
    "bk": "Caleb Tiernan"
@@ -608,7 +609,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
    "x": 64,
    "y": 40,
    "bk": "Tyrion Ingram-Dawkins",
@@ -636,7 +636,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · hamstring",
+   "inj": "Out · hamstring",
    "x": 20,
    "y": 40,
    "bk": "Jake Golday"
@@ -826,7 +826,6 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · concussion",
    "x": 93,
    "y": 44,
    "bk": "Zemaiah Vaughn"
@@ -1165,7 +1164,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Ankle",
     "desc": "DE · 33 tackles"
    },
    {

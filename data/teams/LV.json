@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat the Titans 16‑10 to improve to 6‑9",
@@ -500,6 +500,7 @@
      "Receiving TDs"
     ]
    ],
+   "inj": "Questionable · Illness",
    "x": 93,
    "y": 46,
    "bk": "Malik Benson"
@@ -556,7 +557,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Toe",
    "x": 36,
    "y": 40,
    "bk": "Brandon Cleveland"
@@ -583,7 +583,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Back",
+   "inj": "Questionable",
    "x": 50,
    "y": 40,
    "bk": "Chris Williams"
@@ -972,7 +972,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Out · Concussion",
     "desc": "RB · 509 rush yds"
    },
    {
@@ -1001,7 +1001,7 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Concussion",
+    "inj": "Out",
     "desc": "TE · 170 rec yds"
    },
    {
@@ -1086,6 +1086,7 @@
     "exp": 2,
     "col": "Tennessee",
     "st": [],
+    "inj": "Out · Concussion",
     "desc": "WR"
    }
   ],

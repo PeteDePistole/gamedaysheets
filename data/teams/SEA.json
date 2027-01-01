@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat the Rams 20‑13 to improve to 10‑5",
@@ -323,7 +323,6 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable · Concussion",
    "x": 62,
    "y": 71,
    "bk": "Emanuel Wilson"
@@ -389,7 +388,6 @@
    "exp": 9,
    "col": "Notre Dame",
    "st": [],
-   "inj": "Questionable · Knee",
    "x": 40,
    "y": 48,
    "bk": "Beau Stephens"
@@ -441,7 +439,6 @@
    "exp": 5,
    "col": "Washington State",
    "st": [],
-   "inj": "Questionable · Knee",
    "x": 70,
    "y": 48,
    "bk": "Josh Jones"
@@ -634,7 +631,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Shoulder",
+   "inj": "Out · Shoulder",
    "x": 20,
    "y": 40,
    "bk": "Dante Fowler Jr."
@@ -838,7 +835,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · Knee - MCL",
+   "inj": "Out · Knee - MCL",
    "x": 93,
    "y": 44,
    "bk": "Trevon Diggs"
@@ -856,7 +853,7 @@
    "exp": 4,
    "col": "Penn State",
    "st": [],
-   "inj": "Injured reserve (IR)",
+   "inj": "Injured reserve (IR) · Neck",
    "x": 50,
    "y": 58,
    "bk": "–"
@@ -941,6 +938,7 @@
     "exp": 2,
     "col": "Alabama",
     "st": [],
+    "inj": "Questionable · Oblique",
     "desc": "QB"
    },
    {

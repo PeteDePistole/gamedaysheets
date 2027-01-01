@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 18",
   "changes": [
    "Week 17: Lost to CIN 30–37 in overtime; now 5–10–1",
@@ -506,7 +506,7 @@
    ],
    "x": 93,
    "y": 46,
-   "bk": "Gage Larvadain"
+   "bk": "Rashod Bateman"
   },
   {
    "u": "off",
@@ -536,7 +536,7 @@
    ],
    "x": 19,
    "y": 54,
-   "bk": "Rashod Bateman",
+   "bk": "Devontez Walker",
    "note": "Caught his first career TD pass in week 16."
   },
   {
@@ -752,7 +752,7 @@
    "inj": "Questionable · Knee",
    "x": 7,
    "y": 44,
-   "bk": "Amani Oruwariye"
+   "bk": "Bilhal Kone"
   },
   {
    "u": "def",
@@ -1034,34 +1034,6 @@
    },
    {
     "u": "off",
-    "n": 82,
-    "name": "Gage Larvadain",
-    "short": "Larvadain",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 23,
-    "ht": "5'8",
-    "wt": 171,
-    "exp": 2,
-    "col": "South Carolina",
-    "st": [
-     [
-      "28",
-      "Receiving yards"
-     ],
-     [
-      "2",
-      "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
-     ]
-    ],
-    "desc": "WR · 28 rec yds"
-   },
-   {
-    "u": "off",
     "n": 7,
     "name": "Rashod Bateman",
     "short": "Bateman",
@@ -1088,6 +1060,35 @@
     ],
     "inj": "Out",
     "desc": "WR · 403 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 81,
+    "name": "Devontez Walker",
+    "short": "Walker",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 25,
+    "ht": "6'1",
+    "wt": 198,
+    "exp": 3,
+    "col": "North Carolina",
+    "st": [
+     [
+      "179",
+      "Receiving yards"
+     ],
+     [
+      "7",
+      "Receptions"
+     ],
+     [
+      "1",
+      "Receiving TDs"
+     ]
+    ],
+    "inj": "Injured reserve (IR)",
+    "desc": "WR · 179 rec yds"
    }
   ],
   "def": [
@@ -1233,16 +1234,16 @@
    },
    {
     "u": "def",
-    "n": 28,
-    "name": "Amani Oruwariye",
-    "short": "Oruwariye",
+    "n": 31,
+    "name": "Bilhal Kone",
+    "short": "Kone",
     "pos": "CB",
     "role": "Cornerback",
-    "age": 30,
-    "ht": "6'2",
-    "wt": 205,
-    "exp": 6,
-    "col": "Penn State",
+    "age": 24,
+    "ht": "6'1",
+    "wt": 190,
+    "exp": 2,
+    "col": "Western Michigan",
     "st": [],
     "desc": "CB"
    }

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 loss to Carolina drops Steelers to 8‑6‑1",
@@ -351,7 +351,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · knee",
    "x": 80,
    "y": 48,
    "bk": "Darnell Washington",
@@ -884,7 +883,6 @@
    "exp": 12,
    "col": "Rice",
    "st": [],
-   "inj": "Questionable · Illness",
    "x": 40,
    "y": 86,
    "bk": "–",
@@ -1239,7 +1237,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Ribs",
     "desc": "OLB · 34 tackles"
    },
    {

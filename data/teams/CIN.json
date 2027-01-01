@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 18",
   "changes": [
    "Week 17: Beat BAL 37–30 in overtime; now 11–5",
@@ -562,7 +562,7 @@
    ],
    "x": 26,
    "y": 40,
-   "bk": "Bud Dupree",
+   "bk": "Cedric Johnson",
    "note": "Posted 13.5 sacks on the season, leading the defensive line."
   },
   {
@@ -642,7 +642,7 @@
    ],
    "x": 74,
    "y": 40,
-   "bk": "Isaiah Foskey"
+   "bk": "Shemar Stewart"
   },
   {
    "u": "def",
@@ -1079,18 +1079,28 @@
   "def": [
    {
     "u": "def",
-    "n": 48,
-    "name": "Bud Dupree",
-    "short": "Dupree",
+    "n": 52,
+    "name": "Cedric Johnson",
+    "short": "Johnson",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 33,
-    "ht": "6'4",
-    "wt": 269,
-    "exp": 12,
-    "col": "Kentucky",
-    "st": [],
-    "desc": "DE"
+    "age": 24,
+    "ht": "6'3",
+    "wt": 264,
+    "exp": 3,
+    "col": "Ole Miss",
+    "st": [
+     [
+      "21",
+      "Tackles"
+     ],
+     [
+      "2.0",
+      "Sacks"
+     ]
+    ],
+    "inj": "Out",
+    "desc": "DE · 21 tackles"
    },
    {
     "u": "def",
@@ -1134,18 +1144,24 @@
    },
    {
     "u": "def",
-    "n": 51,
-    "name": "Isaiah Foskey",
-    "short": "Foskey",
+    "n": 94,
+    "name": "Shemar Stewart",
+    "short": "Stewart",
     "pos": "DE",
     "role": "Defensive end",
-    "age": 26,
+    "age": 23,
     "ht": "6'5",
-    "wt": 280,
-    "exp": 4,
-    "col": "Notre Dame",
-    "st": [],
-    "desc": "DE"
+    "wt": 267,
+    "exp": 2,
+    "col": "Texas A&M",
+    "st": [
+     [
+      "2.0",
+      "Sacks"
+     ]
+    ],
+    "inj": "Out",
+    "desc": "DE · 2.0 sacks"
    },
    {
     "u": "def",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Record fell to 8‑7 after loss to Seattle",
@@ -355,7 +355,6 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · hip",
    "x": 80,
    "y": 48,
    "bk": "Tyler Higbee"
@@ -672,7 +671,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Doubtful · knee - MCL",
+   "inj": "Out · knee - MCL",
    "x": 60,
    "y": 56,
    "bk": "Shaun Dolac"
@@ -699,7 +698,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Knee",
+   "inj": "Out · Knee",
    "x": 80,
    "y": 40,
    "bk": "Wesley Bailey"
@@ -1245,7 +1244,6 @@
       "Interceptions"
      ]
     ],
-    "inj": "Questionable",
     "desc": "CB · 32 tackles"
    }
   ],

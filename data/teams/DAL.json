@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Loss to Jacksonville drops record to 5‑10",
@@ -561,7 +561,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · Ribs",
    "x": 36,
    "y": 40,
    "bk": "Zacch Pickens"
@@ -588,7 +587,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · ankle",
+   "inj": "Out · ankle",
    "x": 50,
    "y": 40,
    "bk": "Jonathan Bullard",
@@ -791,7 +790,6 @@
      "Tackles"
     ]
    ],
-   "inj": "Questionable · back",
    "x": 36,
    "y": 80,
    "bk": "Alijah Clark"
@@ -953,7 +951,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Knee",
     "desc": "RB · 184 rush yds"
    },
    {
@@ -1250,7 +1247,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Knee",
     "desc": "CB · 21 tackles"
    }
   ],

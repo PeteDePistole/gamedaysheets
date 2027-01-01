@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Patriots fell to 8‑7 after a 34‑0 loss at New York Jets",
@@ -442,7 +442,6 @@
    "exp": 13,
    "col": "Virginia",
    "st": [],
-   "inj": "Questionable",
    "x": 70,
    "y": 48,
    "bk": "Marcus Bryant"
@@ -933,7 +932,7 @@
       "Rushing yards"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Questionable · Chest",
     "desc": "QB · 1,052 pass yds"
    },
    {
@@ -1095,7 +1094,6 @@
       "Receiving TDs"
      ]
     ],
-    "inj": "Questionable · Knee",
     "desc": "WR · 202 rec yds"
    }
   ],
@@ -1137,7 +1135,7 @@
     "exp": 2,
     "col": "Arkansas",
     "st": [],
-    "inj": "Questionable · Ankle",
+    "inj": "Out · Ankle",
     "desc": "NT"
    },
    {
@@ -1198,7 +1196,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable",
+    "inj": "Out · Shoulder",
     "desc": "ILB · 27 tackles"
    },
    {
@@ -1272,6 +1270,7 @@
       "Interceptions"
      ]
     ],
+    "inj": "Questionable · Ankle",
     "desc": "CB · 42 tackles"
    }
   ],

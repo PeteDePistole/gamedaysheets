@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Bucky Irving remains out (personal reasons/ankle)",
@@ -405,6 +405,7 @@
    "exp": 3,
    "col": "Duke",
    "st": [],
+   "inj": "Out · Concussion",
    "x": 50,
    "y": 48,
    "bk": "Dan Feeney"
@@ -422,7 +423,7 @@
    "exp": 4,
    "col": "North Dakota State",
    "st": [],
-   "inj": "Questionable · Ankle",
+   "inj": "Questionable",
    "x": 60,
    "y": 48,
    "bk": "Dan Feeney"
@@ -570,6 +571,7 @@
    "exp": 2,
    "col": "Tennessee",
    "st": [],
+   "inj": "Questionable · Toe",
    "x": 50,
    "y": 40,
    "bk": "Vita Vea"
@@ -600,6 +602,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Questionable · Knee",
    "x": 64,
    "y": 40,
    "bk": "Rakeem Nunez-Roches"
@@ -813,7 +816,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 93,
    "y": 44,
    "bk": "Ayden Garnes"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Record fell to 3‑12 after the 10‑16 loss at Las Vegas",
@@ -583,7 +583,6 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable · concussion",
    "x": 42,
    "y": 40,
    "bk": "Jackie Marshall",
@@ -810,7 +809,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Questionable · concussion",
+   "inj": "Out · concussion",
    "x": 93,
    "y": 40,
    "bk": "Micah Robinson",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat Philadelphia 17‑13 to snap three‑game skid",
@@ -325,7 +325,7 @@
      "Receiving yards"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 62,
    "y": 71,
    "bk": "Emari Demercado"
@@ -569,26 +569,25 @@
   },
   {
    "u": "def",
-   "n": 72,
-   "name": "Tommy Togiai",
-   "short": "Togiai",
+   "n": 93,
+   "name": "Kayden McDonald",
+   "short": "McDonald",
    "pos": "DT",
    "role": "Defensive tackle",
-   "age": 27,
-   "ht": "6'2",
-   "wt": 296,
-   "exp": 5,
+   "age": 21,
+   "ht": "6'3",
+   "wt": 326,
+   "exp": 0,
    "col": "Ohio State",
    "st": [
     [
-     "67",
+     "31",
      "Tackles"
     ]
    ],
-   "inj": "Out · hip",
    "x": 42,
    "y": 40,
-   "bk": "Kayden McDonald"
+   "bk": "Naquan Jones"
   },
   {
    "u": "def",
@@ -884,30 +883,34 @@
   },
   {
    "u": "st",
-   "n": 88,
-   "name": "Nikko Remigio",
-   "short": "Remigio",
+   "n": 1,
+   "name": "Tank Dell",
+   "short": "Dell",
    "pos": "KR/PR",
    "role": "Kick and punt returner",
    "age": 27,
-   "ht": "5'9",
-   "wt": 187,
-   "exp": 2,
-   "col": "Fresno State",
+   "ht": "5'10",
+   "wt": 165,
+   "exp": 4,
+   "col": "Houston",
    "st": [
     [
-     "2",
+     "383",
      "Receiving yards"
     ],
     [
-     "1",
+     "2",
+     "Rushing yards"
+    ],
+    [
+     "27",
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Concussion",
+   "inj": "Questionable · Abdomen",
    "x": 50,
    "y": 14,
-   "bk": "Tank Dell"
+   "bk": "Tremon Smith"
   }
  ],
  "bench": {
@@ -1036,35 +1039,6 @@
    },
    {
     "u": "off",
-    "n": 1,
-    "name": "Tank Dell",
-    "short": "Dell",
-    "pos": "WR",
-    "role": "Wide receiver",
-    "age": 27,
-    "ht": "5'10",
-    "wt": 165,
-    "exp": 4,
-    "col": "Houston",
-    "st": [
-     [
-      "383",
-      "Receiving yards"
-     ],
-     [
-      "27",
-      "Receptions"
-     ],
-     [
-      "1",
-      "Receiving TDs"
-     ]
-    ],
-    "inj": "Questionable · Abdomen",
-    "desc": "WR · 383 rec yds"
-   },
-   {
-    "u": "off",
     "n": 14,
     "name": "Kayshon Boutte",
     "short": "Boutte",
@@ -1090,6 +1064,31 @@
      ]
     ],
     "desc": "WR · 359 rec yds"
+   },
+   {
+    "u": "off",
+    "n": 88,
+    "name": "Nikko Remigio",
+    "short": "Remigio",
+    "pos": "WR",
+    "role": "Wide receiver",
+    "age": 27,
+    "ht": "5'9",
+    "wt": 187,
+    "exp": 2,
+    "col": "Fresno State",
+    "st": [
+     [
+      "2",
+      "Receiving yards"
+     ],
+     [
+      "1",
+      "Receptions"
+     ]
+    ],
+    "inj": "Injured reserve (IR) · Concussion",
+    "desc": "WR · 2 rec yds"
    }
   ],
   "def": [
@@ -1116,23 +1115,27 @@
    },
    {
     "u": "def",
-    "n": 93,
-    "name": "Kayden McDonald",
-    "short": "McDonald",
+    "n": 91,
+    "name": "Naquan Jones",
+    "short": "Jones",
     "pos": "DT",
     "role": "Defensive tackle",
-    "age": 21,
+    "age": 28,
     "ht": "6'3",
-    "wt": 326,
-    "exp": 0,
-    "col": "Ohio State",
+    "wt": 313,
+    "exp": 7,
+    "col": "Michigan State",
     "st": [
      [
-      "31",
+      "15",
       "Tackles"
+     ],
+     [
+      "1.0",
+      "Sacks"
      ]
     ],
-    "desc": "DT · 31 tackles"
+    "desc": "DT · 15 tackles"
    },
    {
     "u": "def",
@@ -1147,7 +1150,7 @@
     "exp": 6,
     "col": "Alabama",
     "st": [],
-    "inj": "Questionable · Knee",
+    "inj": "Questionable",
     "desc": "DT"
    },
    {

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:28:32+02:00",
+  "updated": "2027-01-02T01:43:37+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat Arizona 41-16 to improve to 5-10",
@@ -390,7 +390,6 @@
    "exp": 8,
    "col": "Wisconsin",
    "st": [],
-   "inj": "Questionable · Elbow",
    "x": 40,
    "y": 48,
    "bk": "Jeremiah Wright"
@@ -902,7 +901,6 @@
      "Receptions"
     ]
    ],
-   "inj": "Questionable · Knee",
    "x": 50,
    "y": 14,
    "bk": "Jalen Moreno-Cropper"
