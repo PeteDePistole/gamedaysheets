@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:38:59+02:00",
+ "updated": "2027-01-01T08:59:36+02:00",
  "season": 2026,
  "teams": [
   {
@@ -30,7 +30,7 @@
    "short": "Ravens",
    "location": "Baltimore",
    "division": "AFC North",
-   "record": "5–9–1",
+   "record": "5–10–1",
    "standing": "12th in American Football Conference",
    "color": "#29126f",
    "color2": "#000000"
@@ -75,7 +75,7 @@
    "short": "Bengals",
    "location": "Cincinnati",
    "division": "AFC North",
-   "record": "10–5",
+   "record": "11–5",
    "standing": "4th in American Football Conference",
    "color": "#fb4f14",
    "color2": "#000000"
@@ -366,7 +366,10 @@
     "home": "CIN",
     "away": "BAL",
     "tv": "Prime Video",
-    "state": "pre"
+    "state": "post",
+    "hs": 37,
+    "as": 30,
+    "detail": "Final/OT"
    },
    {
     "date": "2027-01-02T21:30Z",

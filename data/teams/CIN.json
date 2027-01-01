@@ -1,13 +1,10 @@
 {
  "meta": {
-  "updated": "2027-01-01T01:38:59+02:00",
-  "status": "Before Week 17",
+  "updated": "2027-01-01T08:59:36+02:00",
+  "status": "Before Week 18",
   "changes": [
-   "Week 16 win over Indianapolis moves Bengals to 10‑5",
-   "Chase Brown removed from injury report after ankle injury",
-   "Dalton Risner now listed as questionable (illness)",
-   "Dax Hill now listed as questionable (concussion)",
-   "Samaje Perine listed as questionable (knee)"
+   "Week 17: Beat BAL 37–30 in overtime; now 11–5",
+   "Bryan Cook (FS) now listed Out"
   ],
   "auto": true
  },
@@ -17,19 +14,18 @@
   "division": "AFC North",
   "coach": "Zac Taylor",
   "season": 2026,
-  "record": "10–5",
-  "ppg": "27.9",
-  "papg": "22.6",
+  "record": "11–5",
+  "ppg": "28.4",
+  "papg": "23.1",
   "color": "#fb4f14",
   "color2": "#000000"
  },
  "next": {
-  "week": 17,
-  "opp": "BAL",
-  "title": "Baltimore Ravens (5–9–1)",
-  "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
-  "short": "THU 12/31",
-  "kick": "2027-01-01T01:15Z"
+  "week": 18,
+  "opp": "CLE",
+  "title": "Cleveland Browns (8–7)",
+  "when": "Sun, Jan 10 · Time TBD",
+  "short": "SUN 1/10"
  },
  "games": [
   {
@@ -238,15 +234,14 @@
    "wk": 17,
    "opp": "BAL",
    "id": "401873156",
-   "label": "THU 12/31",
-   "kick": "2027-01-01T01:15Z",
-   "upcoming": true,
-   "head": "Bengals aim to clinch division at home vs. Ravens",
-   "when": "Thu, Dec 31 · 8:15 PM ET · Prime Video",
-   "preview": [
-    "Cincinnati (10‑5) hosts Baltimore (5‑9‑1) on Thursday night, a matchup that could seal the AFC North title for the Bengals. A win would give them a tiebreaker edge and keep the division crown within reach.",
-    "Key matchups include Ja'Marr Chase versus the Ravens secondary and the battle in the trenches between Orlando Brown Jr. and the Ravens' line. The Bengals will look to keep their 5‑1 home record intact.",
-    "Injury updates: Dax Hill (CB) remains questionable with a concussion, Samaje Perine (RB) is questionable with a knee issue, and Dalton Risner (RG) is listed as questionable due to illness. Baltimore lists several defensive backs as questionable or out, including Marlon Humphrey (neck) and Nate Wiggins (out)."
+   "pf": 37,
+   "pa": 30,
+   "ot": true,
+   "head": "Joe Burrow throws for 410 yards, 4 TDs",
+   "recap": [
+    "The Cincinnati Bengals beat the Baltimore Ravens 37–30 in overtime at Paycor Stadium.",
+    "Bengals: Joe Burrow 36/59, 410 yds, 4 TD; Samaje Perine 8 car, 22 yds; Ja'Marr Chase 12 rec, 185 yds, 3 TD.",
+    "Record after the game: 11–5."
    ]
   },
   {
@@ -254,8 +249,13 @@
    "opp": "CLE",
    "id": "401873174",
    "label": "SUN 1/10",
-   "future": true,
-   "when": "Sun, Jan 10 · Time TBD"
+   "upcoming": true,
+   "head": "vs. Cleveland Browns (8–7)",
+   "when": "Sun, Jan 10 · Time TBD",
+   "preview": [
+    "The Cincinnati Bengals (11–5) host the Cleveland Browns (8–7) at Paycor Stadium.",
+    "Cincinnati Bengals: 4th in the AFC. Cleveland Browns: 7th in the AFC."
+   ]
   }
  ],
  "players": [
@@ -273,11 +273,11 @@
    "col": "LSU",
    "st": [
     [
-     "4,133",
+     "4,543",
      "Passing yards"
     ],
     [
-     "36",
+     "40",
      "Passing TDs"
     ],
     [
@@ -285,7 +285,7 @@
      "Interceptions"
     ],
     [
-     "146",
+     "148",
      "Rushing yards"
     ]
    ],
@@ -308,7 +308,7 @@
    "col": "Illinois",
    "st": [
     [
-     "668",
+     "680",
      "Rushing yards"
     ],
     [
@@ -316,11 +316,11 @@
      "Rushing TDs"
     ],
     [
-     "63",
+     "68",
      "Receptions"
     ],
     [
-     "349",
+     "379",
      "Receiving yards"
     ]
    ],
@@ -342,11 +342,11 @@
    "col": "Penn State",
    "st": [
     [
-     "411",
+     "436",
      "Receiving yards"
     ],
     [
-     "30",
+     "33",
      "Receptions"
     ],
     [
@@ -423,7 +423,7 @@
    "exp": 8,
    "col": "Kansas State",
    "st": [],
-   "inj": "Out · illness",
+   "inj": "Out · Left Knee",
    "x": 60,
    "y": 48,
    "bk": "Jalen Rivers"
@@ -459,15 +459,15 @@
    "col": "LSU",
    "st": [
     [
-     "1,327",
+     "1,512",
      "Receiving yards"
     ],
     [
-     "103",
+     "115",
      "Receptions"
     ],
     [
-     "9",
+     "12",
      "Receiving TDs"
     ]
    ],
@@ -490,11 +490,11 @@
    "col": "Clemson",
    "st": [
     [
-     "1,012",
+     "1,118",
      "Receiving yards"
     ],
     [
-     "65",
+     "72",
      "Receptions"
     ],
     [
@@ -521,12 +521,16 @@
    "col": "Princeton",
    "st": [
     [
-     "127",
+     "142",
      "Receiving yards"
     ],
     [
-     "9",
+     "11",
      "Receptions"
+    ],
+    [
+     "1",
+     "Receiving TDs"
     ]
    ],
    "x": 19,
@@ -547,11 +551,11 @@
    "col": "Minnesota",
    "st": [
     [
-     "50",
+     "55",
      "Tackles"
     ],
     [
-     "13.5",
+     "14.5",
      "Sacks"
     ]
    ],
@@ -574,11 +578,11 @@
    "col": "Clemson",
    "st": [
     [
-     "41",
+     "47",
      "Tackles"
     ],
     [
-     "6.0",
+     "8.0",
      "Sacks"
     ]
    ],
@@ -601,11 +605,11 @@
    "col": "Alabama",
    "st": [
     [
-     "34",
+     "38",
      "Tackles"
     ],
     [
-     "4.0",
+     "5.0",
      "Sacks"
     ]
    ],
@@ -627,7 +631,7 @@
    "col": "Clemson",
    "st": [
     [
-     "39",
+     "40",
      "Tackles"
     ],
     [
@@ -653,7 +657,7 @@
    "col": "South Carolina",
    "st": [
     [
-     "102",
+     "108",
      "Tackles"
     ],
     [
@@ -679,7 +683,7 @@
    "col": "Clemson",
    "st": [
     [
-     "117",
+     "122",
      "Tackles"
     ],
     [
@@ -713,7 +717,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · neck",
+   "inj": "Out",
    "x": 70,
    "y": 58,
    "bk": "Oren Burks"
@@ -736,7 +740,7 @@
      "Tackles"
     ]
    ],
-   "inj": "Out · concussion",
+   "inj": "Out · Concussion",
    "x": 7,
    "y": 40,
    "bk": "Tacario Davis"
@@ -755,7 +759,7 @@
    "col": "Alabama",
    "st": [
     [
-     "85",
+     "92",
      "Tackles"
     ],
     [
@@ -785,7 +789,7 @@
    "col": "Cincinnati",
    "st": [
     [
-     "86",
+     "87",
      "Tackles"
     ],
     [
@@ -797,6 +801,7 @@
      "Interceptions"
     ]
    ],
+   "inj": "Out · Concussion",
    "x": 36,
    "y": 80,
    "bk": "PJ Jules"
@@ -815,7 +820,7 @@
    "col": "Michigan",
    "st": [
     [
-     "42",
+     "46",
      "Tackles"
     ],
     [
@@ -892,7 +897,7 @@
    "col": "Delta State",
    "st": [
     [
-     "284",
+     "294",
      "Receiving yards"
     ],
     [
@@ -900,7 +905,7 @@
      "Rushing yards"
     ],
     [
-     "25",
+     "26",
      "Receptions"
     ]
    ],
@@ -949,7 +954,7 @@
     "col": "Oklahoma",
     "st": [
      [
-      "456",
+      "478",
       "Rushing yards"
      ],
      [
@@ -957,15 +962,15 @@
       "Rushing TDs"
      ],
      [
-      "22",
+      "25",
       "Receptions"
      ],
      [
-      "213",
+      "226",
       "Receiving yards"
      ]
     ],
-    "desc": "RB · 456 rush yds",
+    "desc": "RB · 478 rush yds",
     "note": "Career‑high 137 rushing yards and two TDs, first 20‑plus‑yard run of the season."
    },
    {
@@ -982,11 +987,11 @@
     "col": "Washington",
     "st": [
      [
-      "120",
+      "134",
       "Receiving yards"
      ],
      [
-      "17",
+      "18",
       "Receptions"
      ],
      [
@@ -994,7 +999,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "TE · 120 rec yds"
+    "desc": "TE · 134 rec yds"
    },
    {
     "u": "off",
@@ -1055,11 +1060,11 @@
     "col": "Georgia",
     "st": [
      [
-      "49",
+      "61",
       "Receiving yards"
      ],
      [
-      "7",
+      "9",
       "Receptions"
      ],
      [
@@ -1067,7 +1072,7 @@
       "Receiving TDs"
      ]
     ],
-    "desc": "WR · 49 rec yds"
+    "desc": "WR · 61 rec yds"
    }
   ],
   "def": [
@@ -1100,11 +1105,11 @@
     "col": "Florida",
     "st": [
      [
-      "24",
+      "25",
       "Tackles"
      ]
     ],
-    "desc": "DT · 24 tackles"
+    "desc": "DT · 25 tackles"
    },
    {
     "u": "def",
@@ -1120,11 +1125,11 @@
     "col": "NC State",
     "st": [
      [
-      "39",
+      "42",
       "Tackles"
      ]
     ],
-    "desc": "DT · 39 tackles"
+    "desc": "DT · 42 tackles"
    },
    {
     "u": "def",
@@ -1175,11 +1180,11 @@
     "col": "Duke",
     "st": [
      [
-      "23",
+      "27",
       "Tackles"
      ]
     ],
-    "desc": "MLB · 23 tackles"
+    "desc": "MLB · 27 tackles"
    },
    {
     "u": "def",
@@ -1195,11 +1200,11 @@
     "col": "Vanderbilt",
     "st": [
      [
-      "17",
+      "19",
       "Tackles"
      ]
     ],
-    "desc": "OLB · 17 tackles"
+    "desc": "OLB · 19 tackles"
    },
    {
     "u": "def",
@@ -1228,37 +1233,37 @@
   "receiving": [
    [
     "Ja'Marr Chase",
-    1327
+    1512
    ],
    [
     "Tee Higgins",
-    1012
+    1118
    ],
    [
     "Mike Gesicki",
-    411
+    436
    ],
    [
     "Chase Brown",
-    349
+    379
    ],
    [
     "Dohnte Meyers",
-    284
+    294
    ]
   ],
   "rushing": [
    [
     "Chase Brown",
-    668
+    680
    ],
    [
     "Samaje Perine",
-    456
+    478
    ],
    [
     "Joe Burrow",
-    146
+    148
    ],
    [
     "Tahj Brooks",
@@ -1272,59 +1277,43 @@
  },
  "kpis": [
   [
-   "372.1",
+   "377.3",
    "passing yards per game"
   ],
   [
-   "93.7",
+   "90.8",
    "rushing yards per game"
   ],
   [
-   "37",
+   "41",
    "sacks by the defense"
   ],
   [
-   "22",
-   "takeaways (12 INT, 10 fumble recoveries)"
+   "23",
+   "takeaways (12 INT, 11 fumble recoveries)"
   ]
  ],
  "trivia": [
   [
-   "41",
-   "points scored in week 16 win over Colts"
+   "+86",
+   "point differential (455 scored, 369 allowed)"
   ],
   [
-   "137",
-   "career‑high rushing yards by Samaje Perine this season"
-  ],
-  [
-   "4",
-   "touchdown passes thrown by Burrow in week 16"
-  ],
-  [
-   "96.2%",
-   "field goal success rate (25 of 26)"
-  ],
-  [
-   "37",
-   "sacks recorded by the Bengals defense"
-  ],
-  [
-   "22",
-   "takeaways (12 INT, 10 fumble recoveries)"
-  ],
-  [
-   "+79",
-   "point differential (418 scored, 339 allowed)"
-  ],
-  [
-   "5–1",
+   "6–1",
    "at home"
   ],
   [
    "5–4",
    "on the road"
+  ],
+  [
+   "2",
+   "straight wins"
+  ],
+  [
+   "93.3%",
+   "field goals made (28 of 30)"
   ]
  ],
- "sources": "ESPN public API (updated automatically); weekly texts written by Claude from ESPN data and news."
+ "sources": "ESPN public API (updated automatically)."
 }

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T01:38:59+02:00",
+  "updated": "2027-01-01T08:59:36+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat the Rams 20‑13 to improve to 10‑5",
@@ -973,7 +973,6 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable",
     "desc": "RB · 724 rush yds",
     "note": "Rushed for 113 yards, his second 100‑yard performance"
    },
@@ -1215,7 +1214,7 @@
     "short": "O'Connell",
     "pos": "ILB",
     "role": "Inside linebacker",
-    "age": 27,
+    "age": 28,
     "ht": "6'1",
     "wt": 231,
     "exp": 3,
@@ -1250,7 +1249,6 @@
       "Sacks"
      ]
     ],
-    "inj": "Questionable · Shoulder",
     "desc": "OLB · 35 tackles"
    },
    {

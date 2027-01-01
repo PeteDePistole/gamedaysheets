@@ -951,7 +951,9 @@
     "highlights": "od_-0cyY_Ec"
    },
    "17": {
-    "preview": "OyCykj-iv8I"
+    "preview": "OyCykj-iv8I",
+    "hlRank": 3,
+    "highlights": "gHRX_kkJCtE"
    }
   },
   "NYJ": {
@@ -2303,7 +2305,9 @@
     "highlights": "j6oY1qLPcr4"
    },
    "17": {
-    "preview": "OyCykj-iv8I"
+    "preview": "OyCykj-iv8I",
+    "hlRank": 3,
+    "highlights": "gHRX_kkJCtE"
    }
   },
   "IND": {
@@ -2543,6 +2547,6 @@
    }
   }
  },
- "scanned": "2026-12-31T23:30:17Z",
+ "scanned": "2027-01-01T06:17:49Z",
  "full": true
 }
