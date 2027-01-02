@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-02T01:43:37+02:00",
+  "updated": "2027-01-02T08:27:10+02:00",
   "status": "Before Week 17",
   "changes": [
    "Beat the Titans 16‑10 to improve to 6‑9",
@@ -500,7 +500,7 @@
      "Receiving TDs"
     ]
    ],
-   "inj": "Questionable · Illness",
+   "inj": "Questionable",
    "x": 93,
    "y": 46,
    "bk": "Malik Benson"
@@ -583,7 +583,7 @@
      "Sacks"
     ]
    ],
-   "inj": "Questionable",
+   "inj": "Questionable · Back",
    "x": 50,
    "y": 40,
    "bk": "Chris Williams"
@@ -972,7 +972,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Out · Concussion",
+    "inj": "Out",
     "desc": "RB · 509 rush yds"
    },
    {

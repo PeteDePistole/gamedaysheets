@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-02T01:43:37+02:00",
+  "updated": "2027-01-02T08:27:10+02:00",
   "status": "Before Week 17",
   "changes": [
    "Loss to Jacksonville drops record to 5‑10",
@@ -373,7 +373,7 @@
    "exp": 3,
    "col": "Oklahoma",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Shoulder",
    "x": 30,
    "y": 48,
    "bk": "Drew Shelton"
@@ -660,7 +660,7 @@
    "col": "Florida",
    "st": [
     [
-     "69",
+     "68",
      "Tackles"
     ],
     [
@@ -1247,7 +1247,7 @@
       "Tackles"
      ]
     ],
-    "inj": "Questionable · Knee",
+    "inj": "Questionable",
     "desc": "CB · 21 tackles"
    }
   ],

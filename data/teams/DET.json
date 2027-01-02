@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-02T01:43:37+02:00",
+  "updated": "2027-01-02T08:27:10+02:00",
   "status": "Before Week 17",
   "changes": [
    "Week 16 win moves Lions to 12‑3",
@@ -375,7 +375,7 @@
    "exp": 6,
    "col": "Missouri",
    "st": [],
-   "inj": "Questionable",
+   "inj": "Questionable · Ankle",
    "x": 30,
    "y": 48,
    "bk": "Kelvin Beachum"
@@ -815,7 +815,7 @@
      "Interceptions"
     ]
    ],
-   "inj": "Out · Personal",
+   "inj": "Out",
    "x": 36,
    "y": 80,
    "bk": "Andre Cisco"
@@ -972,7 +972,7 @@
       "Receiving yards"
      ]
     ],
-    "inj": "Questionable · Ribs",
+    "inj": "Questionable",
     "desc": "RB · 277 rush yds"
    },
    {
